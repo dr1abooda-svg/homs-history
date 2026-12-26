@@ -7,7 +7,8 @@
       "آل عبود"
     ],
     "lookupForms": [
-      "رزق الله نعمة الله عبود"
+      "رزق الله نعمة الله عبود",
+      "نديم عبود"
     ],
     "evidence": [
       {
@@ -15,10 +16,17 @@
         "source": "atallah-diaries-aboud",
         "place": "homs",
         "info": "ينسب المحقّق رزق الله نعمة الله عبود إلى أسرة عبود الحمصية."
+      },
+      {
+        "kind": "record",
+        "source": "hims-nadim-aboud-front-page-1953",
+        "place": "homs",
+        "info": "نديم عبود رئيس النادي الحمصي بالأرجنتين في واجهة جريدة حمص."
       }
     ],
     "articles": [
-      "aboud-and-atallah"
+      "aboud-and-atallah",
+      "nadim-aboud-homs-club-argentina"
     ],
     "see": []
   },
@@ -79,7 +87,9 @@
       "عمر الدروبي",
       "صبري الدروبي",
       "محيي الدين الدروبي",
-      "سيباط الدروبي"
+      "سيباط الدروبي",
+      "خليل الدروبي",
+      "نادر الدروبي"
     ],
     "evidence": [
       {
@@ -135,6 +145,30 @@
         "source": "kassouha-homs-sibats",
         "place": "homs",
         "info": "سيباط الدروبي في عنوان مجموعة مناظر للأزقة والممرات."
+      },
+      {
+        "kind": "record",
+        "source": "thamarat-411-homs-roads",
+        "place": "homs",
+        "info": "عبد الحميد الدروبي في مراسلة حمص عن أعمال الطريق سنة ١٨٨٣."
+      },
+      {
+        "kind": "record",
+        "source": "bahiri-homs-new-street-1902",
+        "place": "homs",
+        "info": "ذكر فتح شارع في رئاسة عبد الحميد سنة ١٩٠٢ في طبعة الرحلة."
+      },
+      {
+        "kind": "record",
+        "source": "qafilah-april-1952-mastheads",
+        "place": "homs",
+        "info": "خليل الدروبي في ترويستَي نيسان ١٩٥٢."
+      },
+      {
+        "kind": "record",
+        "source": "qafilah-local-advertisements-1952",
+        "place": "homs",
+        "info": "مكتب نادر الدروبي في صفحة الإعلانات."
       }
     ],
     "articles": [
@@ -151,7 +185,11 @@
       "nebi-mend-bell-route",
       "homs-sabri-shukri-municipal-1934",
       "muhyiddin-droubi-municipal-service",
-      "homs-droubi-vaulted-lane"
+      "homs-droubi-vaulted-lane",
+      "droubi-national-roads-1883",
+      "bahiri-droubi-new-street",
+      "khalil-droubi-qafilah-1952",
+      "homs-qafilah-commercial-advertisements"
     ],
     "see": []
   },
@@ -221,6 +259,12 @@
         "source": "homs-municipal-decree-1954",
         "place": "homs",
         "info": "عبد الباسط الأخرس في ملخص مرسوم لجنة سنة ١٩٥٤."
+      },
+      {
+        "kind": "record",
+        "source": "harvard-syria-gazette-march-april-1954",
+        "place": "homs",
+        "info": "يضم الفهرس المجلد الذي يشمل العدد المتعلق بتعيين عبد الباسط الأخرس سنة ١٩٥٤."
       }
     ],
     "articles": [

@@ -43,7 +43,8 @@
     ],
     "articles": [
       "aboud-and-atallah",
-      "homs-paper-permits-and-first-issue"
+      "homs-paper-permits-and-first-issue",
+      "nadim-aboud-homs-club-argentina"
     ],
     "events": [
       "jubilee-print"
@@ -121,7 +122,10 @@
       "bell-diary-homs-1905",
       "bell-droubi-autograph",
       "homs-chamber-trade-lists",
-      "muhyiddin-droubi-biography"
+      "muhyiddin-droubi-biography",
+      "bahiri-homs-new-street-1902",
+      "thamarat-411-homs-roads",
+      "ottoman-national-roads-company-account"
     ],
     "places": [
       "homs",
@@ -134,7 +138,9 @@
       "bell-droubi-encounter",
       "droubi-merchants-and-chamber",
       "nebi-mend-bell-route",
-      "muhyiddin-droubi-municipal-service"
+      "muhyiddin-droubi-municipal-service",
+      "bahiri-droubi-new-street",
+      "droubi-national-roads-1883"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -834,6 +840,96 @@
     "events": [
       "homs-municipal-utilities-1927"
     ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "khalil-droubi-qafilah",
+    "type": "شخص",
+    "name": "خليل الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "تسميه ترويستا القافلة في ٢٥ و٢٦ نيسان ١٩٥٢ صاحب الامتياز المسؤول.",
+    "relation": "يلزم قيد الرخصة لتأريخ بداية امتيازه وتعيين اسم الأب وصلته بفروع الدروبي.",
+    "refs": [
+      "qafilah-april-1952-mastheads",
+      "qafilah-newspaper-catalogue"
+    ],
+    "articles": [
+      "khalil-droubi-qafilah-1952"
+    ],
+    "events": [
+      "qafilah-khalil-droubi-1952"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "nader-droubi-advertisement",
+    "type": "شخص",
+    "name": "نادر الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "يظهر اسمه في إعلان مكتب للتجهيزات المنزلية قرب سينما فاروق في حمص.",
+    "relation": "تُطلب رخصة المكتب والاسم الكامل. بقيت صلته بصاحب امتياز القافلة أو بغيره من أصحاب اللقب قيد التحقيق.",
+    "refs": [
+      "qafilah-local-advertisements-1952"
+    ],
+    "articles": [
+      "homs-qafilah-commercial-advertisements"
+    ],
+    "events": [],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "nadim-aboud-argentina",
+    "type": "شخص",
+    "name": "نديم عبود",
+    "aliases": [],
+    "period": "modern",
+    "summary": "وصفته جريدة حمص في ٢١ شباط ١٩٥٣ برئيس النادي الحمصي بالأرجنتين.",
+    "relation": "مدة الرئاسة والاسم الأبوي يحتاجان إلى محضر للنادي أو سجلّ للمهاجرين.",
+    "refs": [
+      "hims-nadim-aboud-front-page-1953"
+    ],
+    "articles": [
+      "nadim-aboud-homs-club-argentina"
+    ],
+    "events": [
+      "nadim-aboud-hims-front-page-1953"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "issa-asad-homs",
+    "type": "شخص",
+    "name": "الخوري عيسى أسعد",
+    "aliases": [
+      "عيسى أسعد",
+      "عيسى إسحق أسعد"
+    ],
+    "period": "mandate",
+    "summary": "ينسب عرض مجلة المجمع إليه القسم الأول من تاريخ حمص المطبوع سنة ١٩٣٩.",
+    "relation": "تذكر ترجمته تحرير جريدة حمص إلى ١٩٣١ وتفرد للقسم اللاحق اسم ابنه منير.",
+    "refs": [
+      "issa-asad-1939-academy-review",
+      "issa-asad-writings-biography",
+      "anton-tripoli-biography"
+    ],
+    "articles": [
+      "issa-asad-homs-history-book"
+    ],
+    "events": [],
     "places": [
       "homs"
     ],

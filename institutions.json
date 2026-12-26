@@ -54,13 +54,17 @@
     "articles": [
       "homs-paper-permits-and-first-issue",
       "diaspora-printing-gift",
-      "aboud-and-atallah"
+      "aboud-and-atallah",
+      "nadim-aboud-homs-club-argentina",
+      "issa-asad-homs-history-book"
     ],
     "docs": [
       "jubilee-press-donation",
       "jubilee-press-opening",
       "ottoman-homs-press-permits",
-      "jubilee-title"
+      "jubilee-title",
+      "issa-asad-1939-academy-review",
+      "hims-nadim-aboud-front-page-1953"
     ],
     "events": [
       "printing-gift-letter",
@@ -68,7 +72,9 @@
     ],
     "people": [
       "rizqallah-aboud",
-      "bishara-mahrdawi"
+      "bishara-mahrdawi",
+      "issa-asad-homs",
+      "nadim-aboud-argentina"
     ]
   },
   {
@@ -144,11 +150,13 @@
     ],
     "articles": [
       "homs-rushdiye-classes-1895",
-      "droubi-pupils-rushdiye"
+      "droubi-pupils-rushdiye",
+      "bahiri-homs-schools-at-1902"
     ],
     "docs": [
       "ottoman-homs-rushdiye-1895",
-      "homs-rushdiye-institution-report"
+      "homs-rushdiye-institution-report",
+      "bahiri-homs-schools-1902"
     ],
     "events": [
       "homs-rushdiye-exams-1895"
@@ -264,5 +272,48 @@
       "sabri-droubi-municipal-1934",
       "abdulbasit-akhras-1954"
     ]
+  },
+  {
+    "id": "homs-qafilah-newspaper",
+    "title": "جريدة القافلة في حمص",
+    "type": "جريدة يومية",
+    "summary": "تثبت ترويستا نيسان سنة ١٩٥٢ أسماء صاحب الامتياز وصاحبَي الجريدة، وتعرض الصفحات الداخلية شواهد من تجارة حمص وأخبارها.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "khalil-droubi-qafilah-1952",
+      "homs-qafilah-commercial-advertisements"
+    ],
+    "docs": [
+      "qafilah-newspaper-catalogue",
+      "qafilah-april-1952-mastheads",
+      "qafilah-local-advertisements-1952"
+    ],
+    "events": [
+      "qafilah-khalil-droubi-1952"
+    ],
+    "people": [
+      "khalil-droubi-qafilah"
+    ]
+  },
+  {
+    "id": "homs-popular-traditions-museum",
+    "title": "متحف التقاليد الشعبية في حمص",
+    "type": "متحف في دار تاريخية",
+    "summary": "تصف الدراسة المتحفية تسجيل الدار الأثرية ثم أعمال تهيئتها لعرض العادات والتقاليد الشعبية.",
+    "places": [
+      "homs",
+      "homs-zahrawi-palace"
+    ],
+    "articles": [
+      "homs-zahrawi-palace-study"
+    ],
+    "docs": [
+      "zahrawi-palace-museum-study",
+      "zahrawi-palace-archaeological-notice"
+    ],
+    "events": [],
+    "people": []
   }
 ]

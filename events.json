@@ -718,5 +718,61 @@
     ],
     "where": "حمص",
     "question": "muhyiddin-droubi-municipal-register"
+  },
+  {
+    "id": "qafilah-khalil-droubi-1952",
+    "sort": 1952.0425,
+    "date": "٢٥ نيسان ١٩٥٢",
+    "iso": "1952-04-25",
+    "precision": "day",
+    "period": "modern",
+    "axis": "daily",
+    "topic": "الصحافة",
+    "title": "خليل الدروبي في ترويسة العدد ١٨٨ من القافلة",
+    "description": "تصرح الترويسة بصفته صاحب الامتياز المسؤول. وتظهر الصفة في العدد التالي.",
+    "source": "qafilah-april-1952-mastheads",
+    "article": "khalil-droubi-qafilah-1952",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "question": "khalil-droubi-qafilah-license"
+  },
+  {
+    "id": "nadim-aboud-hims-front-page-1953",
+    "sort": 1953.0221,
+    "date": "٢١ شباط ١٩٥٣",
+    "iso": "1953-02-21",
+    "precision": "day",
+    "period": "modern",
+    "axis": "memory",
+    "topic": "الهجرة",
+    "title": "جريدة حمص تنشر خبر نديم عبود في الأرجنتين",
+    "description": "جاءت صورته وعنوان خبر رئاسته للنادي الحمصي في الصفحة الأولى.",
+    "source": "hims-nadim-aboud-front-page-1953",
+    "article": "nadim-aboud-homs-club-argentina",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص والأرجنتين",
+    "question": "nadim-aboud-argentina-club-register"
+  },
+  {
+    "id": "bahiri-homs-visit-1902",
+    "sort": 1902,
+    "date": "١٩٠٢",
+    "precision": "year",
+    "period": "ottoman",
+    "axis": "urban",
+    "topic": "العمران",
+    "title": "البحيري يصف الشارع الجديد في حمص",
+    "description": "ينسب الرحالة فتح الشارع إلى مدة رئاسة عبد الحميد الدروبي للبلدية.",
+    "source": "bahiri-homs-new-street-1902",
+    "article": "bahiri-droubi-new-street",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "question": "bahiri-droubi-new-street-footprint"
   }
 ]

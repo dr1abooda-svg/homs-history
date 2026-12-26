@@ -627,6 +627,90 @@
         "gap": "يتطلب تعيين الزقاق ومقابلته ببيت الباشا مخططًا أو تسمية للصورة المفردة.",
         "question": "homs-droubi-sibat-identification"
       }
+    },
+    {
+      "id": "abdulhamid-roads-delegation",
+      "section": "people",
+      "text": "تسمّي مراسلة حمص في ثمرات الفنون عبد الحميد الدروبي في وفد طرابلس من أجل طريق الشوسة.",
+      "refs": [
+        "thamarat-411-homs-roads"
+      ],
+      "profile": "abdulhamid-droubi",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "thamarat-411-homs-roads",
+            "type": "original",
+            "locator": "المجلد ٨، العدد ٤١١، ص ٤، مراسلتا حمص وطرابلس"
+          }
+        ],
+        "gap": "تُطلب وثيقة تأسيس الشركة ومحضر الاجتماع لتعيين المسؤولية في كل مرحلة.",
+        "question": "droubi-national-roads-assembly"
+      }
+    },
+    {
+      "id": "abdulhamid-street-bahiri",
+      "section": "places",
+      "text": "ينسب البحيري فتح شارع حمصي جديد إلى مدة رئاسة عبد الحميد الدروبي للبلدية في وصفه المطبوع سنة ١٩٠٢.",
+      "refs": [
+        "bahiri-homs-new-street-1902"
+      ],
+      "profile": "abdulhamid-droubi",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "bahiri-homs-new-street-1902",
+            "type": "original",
+            "locator": "ص ١٦ المطبوعة، ص ١٨ الرقمية، فقرة عمران حمص"
+          }
+        ],
+        "gap": "يُطلب اسم الشارع وحدوده وتاريخ الفتح من رسم المدينة ومحاضر البلدية.",
+        "question": "bahiri-droubi-new-street-footprint"
+      }
+    },
+    {
+      "id": "khalil-qafila-license-role",
+      "section": "history",
+      "text": "تضع ترويستا القافلة لسنة ١٩٥٢ خليل الدروبي في موضع صاحب الامتياز المسؤول.",
+      "refs": [
+        "qafilah-april-1952-mastheads"
+      ],
+      "profile": "khalil-droubi-qafilah",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "qafilah-april-1952-mastheads",
+            "type": "original",
+            "locator": "العدد ١٨٨ في ص ٤ الرقمية والعدد ١٨٩ في ص ٨ الرقمية من ملف المنصة ٦٣٤"
+          }
+        ],
+        "gap": "بقي قيد الرخصة واسمه الأبوي وصلته بفروع الأسرة قيد التحقيق.",
+        "question": "khalil-droubi-qafilah-license"
+      }
+    },
+    {
+      "id": "nader-commercial-advertisement",
+      "section": "people",
+      "text": "تُظهر صفحة إعلان في القافلة اسم مكتب نادر الدروبي قرب سينما فاروق في حمص.",
+      "refs": [
+        "qafilah-local-advertisements-1952"
+      ],
+      "profile": "nader-droubi-advertisement",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "qafilah-local-advertisements-1952",
+            "type": "original",
+            "locator": "ص ٢ المطبوعة، ص ١ الرقمية من الملف ٦٣٤، العمودان الأيسر والأوسط"
+          }
+        ],
+        "gap": "يُطلب ترخيص المكتب لتعيين عنوانه واسم صاحبه الكامل.",
+        "question": "homs-qafilah-advertised-addresses"
+      }
     }
   ],
   "family-akhras": [

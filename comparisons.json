@@ -208,5 +208,35 @@
     },
     "synthesis": "يؤرخ كل مرسوم تشكيلًا. وتتطلب مطابقة الأسماء بفروع الأسر سجلات تُظهر الاسم الكامل.",
     "followup": "abdulbasit-akhras-municipal-register"
+  },
+  {
+    "id": "homs-1883-road-company-and-paper",
+    "title": "عقد شركة الطرق ومراسلة ثمرات الفنون",
+    "question": "ما الدور الذي تسميه الوثيقة، وما الحدث الذي تغطيه الصحيفة؟",
+    "left": {
+      "source": "ottoman-national-roads-company-account",
+      "finding": "ينقل العرض اسم عبد الحميد الدروبي بين أصحاب العقد من حمص ويحيل إلى رقم حفظه."
+    },
+    "right": {
+      "source": "thamarat-411-homs-roads",
+      "finding": "تسمي الصحيفة وفد حمص وتصف اجتماع طرابلس ولجنة الطريق."
+    },
+    "synthesis": "يساعد اختلاف الموضعين في التمييز بين العضوية والسفر واجتماع إدارة الطريق.",
+    "followup": "droubi-national-roads-assembly"
+  },
+  {
+    "id": "homs-qafila-roles-index-and-masthead",
+    "title": "القافلة بين فهرس الصحيفة وترويستها",
+    "question": "كيف تُضبط الصفة المهنية لخليل الدروبي في نيسان ١٩٥٢؟",
+    "left": {
+      "source": "qafilah-newspaper-catalogue",
+      "finding": "يجمع الفهرس أسماءً يسندها إلى جريدة القافلة في وصفها العام."
+    },
+    "right": {
+      "source": "qafilah-april-1952-mastheads",
+      "finding": "تخصص الترويستان لخليل الدروبي صفة صاحب الامتياز المسؤول، ولماجد أتاسي وأحمد حاج يونس صفة صاحبي الجريدة."
+    },
+    "synthesis": "تحدد الترويسة الصفة وتاريخ ظهورها في العدد، ويظل أصل الترخيص مطلوبًا لبدء الامتياز.",
+    "followup": "khalil-droubi-qafilah-license"
   }
 ]
