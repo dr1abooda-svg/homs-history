@@ -20,11 +20,18 @@
       "castle-view",
       "husayni-house",
       "mosque-photographs",
-      "baba-amr-market"
+      "baba-amr-market",
+      "emesa-coin-types",
+      "makki-coffee",
+      "clock-square-memory"
     ],
     "sources": [
       "yaqut-homs",
-      "un-old-homs"
+      "un-old-homs",
+      "rpc-emesa-1926",
+      "rpc-emesa-1929",
+      "lafi-homs-coffee",
+      "memory-atassi-square"
     ],
     "questions": [],
     "area": "city",
@@ -152,5 +159,80 @@
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
+  },
+  {
+    "id": "nuri-mosque",
+    "name": "الجامع النوري",
+    "aliases": [
+      "جامع النوري",
+      "Jamiʿ an-Nuri",
+      "Al Nuri"
+    ],
+    "kind": "دار عبادة",
+    "lat": 34.73052,
+    "lon": 36.71465,
+    "reference": "https://mapcarta.com/W476690422",
+    "description": "تعيين الجامع على الخريطة الحديثة. تُراجع صورة المدخل الغربي ومحلّ السوق كلٌّ في مصدره.",
+    "articles": [
+      "nuri-entrance-market"
+    ],
+    "sources": [
+      "sha-nuri-entry",
+      "sha-nuri-suq"
+    ],
+    "questions": [
+      "nuri-camera-sites"
+    ],
+    "area": "city",
+    "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
+  },
+  {
+    "id": "mahatta",
+    "name": "المحطّة",
+    "aliases": [
+      "المحطة",
+      "Al Mahatta",
+      "Al Maḩaţţah"
+    ],
+    "kind": "حيّ",
+    "lat": 34.72146,
+    "lon": 36.70095,
+    "reference": "https://mapcarta.com/27620238",
+    "description": "علامة تمثيليّة لموضع المحطّة في دليل الأماكن. موضع منزل الفردوس على الشارع موضوع بحث مستقلّ.",
+    "articles": [
+      "mahatta-firdaws"
+    ],
+    "sources": [
+      "sha-firdaws"
+    ],
+    "questions": [
+      "firdaws-location"
+    ],
+    "area": "city",
+    "precision": "إحداثية تمثّل الحيّ في الدليل المعاصر."
+  },
+  {
+    "id": "new-clock",
+    "name": "الساعة الجديدة",
+    "aliases": [
+      "ساحة الساعة الجديدة",
+      "New Clock of Homs"
+    ],
+    "kind": "معلم",
+    "lat": 34.73077,
+    "lon": 36.70949,
+    "reference": "https://mapcarta.com/N2053290445",
+    "description": "موضع برج الساعة الجديدة في الدليل المعاصر. وتبقى مطابقة مواقع الشهادة والشارعين في خريطة وقت الواقعة من أعمال التحقيق.",
+    "articles": [
+      "clock-square-memory"
+    ],
+    "sources": [
+      "memory-atassi-square"
+    ],
+    "questions": [
+      "square-witnesses"
+    ],
+    "area": "city",
+    "precision": "موضع المعلم في الدليل المعاصر."
   }
 ]

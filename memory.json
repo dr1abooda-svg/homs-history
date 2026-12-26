@@ -51,9 +51,43 @@
       "note": "يُحيل التقرير إلى الشكل ١ لتعيين الحارات التي يدرسها.",
       "article": "baba-amr-market",
       "period": "recent"
+    },
+    {
+      "id": "firdaws-house",
+      "title": "منزل الفردوس في المحطّة",
+      "date": "١٩٨١ بحسب الفهرس",
+      "source": "sha-firdaws",
+      "place": "mahatta",
+      "kind": "صورة فوتوغرافية",
+      "note": "منظر من شرفة صوب مبنى شقق في الجهة المقابلة. يُرجع في الصورة إلى الجهة الحافظة.",
+      "article": "mahatta-firdaws",
+      "period": "modern"
+    },
+    {
+      "id": "nuri-door",
+      "title": "مدخل الجامع النوري الغربي",
+      "date": "٢٠٠٦ بحسب الفهرس",
+      "source": "sha-nuri-entry",
+      "place": "nuri-mosque",
+      "kind": "صورة فوتوغرافية",
+      "note": "صورة شتيفان فيبر من مجموعة متحف الفن الإسلامي في برلين. تُراجع البطاقة لدى ناشرها.",
+      "article": "nuri-entrance-market",
+      "period": "modern"
     }
   ],
-  "testimonies": [],
+  "testimonies": [
+    {
+      "id": "atassi-clock-witness",
+      "title": "بهجت الأتاسي عن ساحة الساعة",
+      "source": "memory-atassi-square",
+      "article": "clock-square-memory",
+      "place": "homs",
+      "published": "٢٧ كانون الأوّل ٢٠٢٢، تاريخ إجراء المقابلة",
+      "recalled": "٢٥ آذار ٢٠١١، بحسب حقل المجال الزمني لدى الجهة الحافظة",
+      "summary": "يذكر الشاهد الدبلان وشارع عبد المنعم رياض في وصفه تفرّق الناس من الساحة.",
+      "access": "وصف للشهادة المنشورة في الذاكرة السورية، كود SMI/OH/171-04/. تُقرأ وتُسمع في موضعها لدى الجهة الحافظة."
+    }
+  ],
   "pairs": [
     {
       "id": "mosque-photograph-pair",

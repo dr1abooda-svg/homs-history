@@ -48,7 +48,7 @@
       data-kind="مدينة" data-area="city" data-lat="34.7333" data-lon="36.7167" data-radius="0" data-search="حِمْص Homs Hims Ḥimṣ Emesa إيميسا">
         <a href="place-homs.html">حمص</a>
         <span>مدينة · نقطة تمثيلية</span>
-        <span>الملفات · ٥</span>
+        <span>الملفات · ٨</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="homs" hidden>أحداث حمص</button>
       </div><div class="place-chip" data-place="citadel"
@@ -86,6 +86,27 @@
         <span>الملفات · ١</span>
 
         <button type="button" data-select-place="husayni-house" hidden>أحداث بيت مصطفى باشا الحسيني</button>
+      </div><div class="place-chip" data-place="nuri-mosque"
+      data-kind="دار عبادة" data-area="city" data-lat="34.73052" data-lon="36.71465" data-radius="0" data-search="جامع النوري Jamiʿ an-Nuri Al Nuri">
+        <a href="place-nuri-mosque.html">الجامع النوري</a>
+        <span>دار عبادة · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="nuri-mosque" hidden>أحداث الجامع النوري</button>
+      </div><div class="place-chip" data-place="mahatta"
+      data-kind="حيّ" data-area="city" data-lat="34.72146" data-lon="36.70095" data-radius="0" data-search="المحطة Al Mahatta Al Maḩaţţah">
+        <a href="place-mahatta.html">المحطّة</a>
+        <span>حيّ · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="mahatta" hidden>أحداث المحطّة</button>
+      </div><div class="place-chip" data-place="new-clock"
+      data-kind="معلم" data-area="city" data-lat="34.73077" data-lon="36.70949" data-radius="0" data-search="ساحة الساعة الجديدة New Clock of Homs">
+        <a href="place-new-clock.html">الساعة الجديدة</a>
+        <span>معلم · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="new-clock" hidden>أحداث الساعة الجديدة</button>
       </div></div>
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
@@ -93,16 +114,28 @@
     <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
     <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
     <div id="timeline-filters" class="timeline-filters" hidden>
-      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="nuri-mosque">الجامع النوري</option><option value="mahatta">المحطّة</option><option value="new-clock">الساعة الجديدة</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="late-antique">العصر الكلاسيكي المتأخّر</option><option value="early-islamic">الفتح والجند</option><option value="medieval">العصور الوسطى</option><option value="ottoman">العهد العثماني</option><option value="mandate">أواخر العهد العثماني والانتداب</option><option value="modern">من الاستقلال إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
-      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option></select></label>
+      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option><option value="memory">السكان والهجرة والذاكرة</option></select></label>
       <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
       <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
       <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
-      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option><option>سكّ النقد</option><option>شهادة شفويّة</option></select></label>
     </div>
     <p id="timeline-status" role="status" hidden></p>
-    <div class="event-stream"><article class="event" id="event-castle-image" data-places="citadel"
+    <div class="event-stream"><article class="event" id="event-emesa-types" data-places="homs"
+    data-start="253" data-end="254" data-periods="ancient" data-axis="archaeology" data-precision="range" data-period="ancient" data-topic="سكّ النقد">
+    <p class="event-date">٢٥٣–٢٥٤م، بحسب تأريخ الطراز · فترة</p>
+    <span>الآثار والعمارة</span>
+    <h3>طرازان من نقد إيميسا</h3><p>يرد الطرازان ١٩٢٦ و١٩٢٩ في الفهرس لسنة واحدة يمتدّ مقابلها الميلادي عبر عامين.</p>
+    <p class="record-meta">إيميسا بحسب الفهرس · سكّ النقد</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٥٣ أو ٢٥٤م<br><a href="source-rpc-emesa-1926.html">الطراز ١٩٢٦ من نقد إيميسا</a></li>
+      <li><a href="article-emesa-coin-types.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-castle-image" data-places="citadel"
     data-start="1900" data-end="1920" data-periods="mandate" data-axis="urban" data-precision="range" data-period="mandate" data-topic="لحظة تصوير">
     <p class="event-date">نحو ١٩٠٠–١٩٢٠ · فترة</p>
     <span>الأحياء والعمران</span>
@@ -138,6 +171,18 @@
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-firdaws-image" data-places="mahatta"
+    data-start="1981" data-end="1981" data-periods="modern" data-axis="urban" data-precision="year" data-period="modern" data-topic="صورة">
+    <p class="event-date">١٩٨١ بحسب الفهرس · سنة</p>
+    <span>الأحياء والعمران</span>
+    <h3>صورة منزل الفردوس في المحطّة</h3><p>ترد السنة في حقل الفترة. زمن إقامة المبنى يحتاج إلى شاهد مستقلّ.</p>
+    <p class="record-meta">المحطّة، حمص · صورة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩٨١ بحسب الفهرس<br><a href="source-sha-firdaws.html">منزل الفردوس في مجموعة شتراوس</a></li>
+      <li><a href="article-mahatta-firdaws.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
   </article><article class="event" id="event-gardens-publication" data-places="orontes"
     data-start="2001" data-end="2001" data-periods="modern" data-axis="water" data-precision="year" data-period="modern" data-topic="نشر">
     <p class="event-date">٢٠٠١ · سنة</p>
@@ -150,6 +195,30 @@
 
     </ul>
 
+  </article><article class="event" id="event-nuri-door-image" data-places="nuri-mosque"
+    data-start="2006" data-end="2006" data-periods="modern" data-axis="trade" data-precision="year" data-period="modern" data-topic="صورة">
+    <p class="event-date">٢٠٠٦ بحسب الفهرس · سنة</p>
+    <span>الحرف والأسواق والتجارة</span>
+    <h3>صورة المدخل الغربي للجامع النوري</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-nuri-mosque.html">الجامع النوري</a></nav><p>صورة تفصيل من مجموعة شتيفان فيبر.</p>
+    <p class="record-meta">الجامع النوري، حمص · صورة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٠٠٦ بحسب الفهرس<br><a href="source-sha-nuri-entry.html">مدخل الجامع النوري الغربي في صورة شتيفان فيبر</a></li>
+      <li><a href="article-nuri-entrance-market.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-clock-account" data-places="homs"
+    data-start="2011" data-end="2011" data-periods="recent" data-axis="memory" data-precision="day" data-period="recent" data-topic="شهادة شفويّة">
+    <p class="event-date"><time datetime="2011-03-25">٢٥ آذار ٢٠١١، بحسب فهرس الشهادة</time> · يوم محدد</p>
+    <span>السكان والهجرة والذاكرة</span>
+    <h3>ساحة الساعة في رواية بهجت الأتاسي</h3><p>يرتبط التاريخ بزمن الواقعة الذي عيّنه فهرس المقابلة.</p>
+    <p class="record-meta">حمص، ساحة الساعة بحسب عنوان المقابلة · شهادة شفويّة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٧ كانون الأول ٢٠٢٢، تاريخ المقابلة<br><a href="source-memory-atassi-square.html">بهجت الأتاسي في شهادة عن ساحة الساعة</a></li>
+      <li><a href="article-clock-square-memory.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
   </article><article class="event" id="event-husayni-image" data-places="husayni-house"
     data-start="2011" data-end="2011" data-periods="recent" data-axis="archaeology" data-precision="year" data-period="recent" data-topic="صورة">
     <p class="event-date">٢٠١١ بحسب الوصف · سنة</p>

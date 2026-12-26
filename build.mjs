@@ -59,6 +59,7 @@ const familyGrades = {
   single: "رواية من مصدر واحد",
   conflicting: "مختلف فيه",
 };
+const reportGrades = { ...familyGrades, unresolved: "قيد التحقيق" };
 const witnessTypes = {
   original: "معاينة الأصل أو صورته",
   text: "معاينة نص المصدر",
@@ -213,6 +214,7 @@ function validateContent() {
     for (const section of article.sections) {
       assert.match(section.id, /^[a-z0-9]+(-[a-z0-9]+)*$/);
       assert.ok(section.title && section.text, article.id);
+      assert.ok(Object.hasOwn(reportGrades, section.grade), article.id + "#" + section.id);
       validateReferences(section);
     }
   }
@@ -807,6 +809,7 @@ page("articles.html", "الموسوعة", "مقالات أرشيف حمص بحس
     <label>الفترة<select id="search-period"><option value="">كل الفترات</option>${periods.map(period => `<option value="${period.id}">${html(period.name)}</option>`).join("")}</select></label>
     <label>المكان<select id="search-place"><option value="">جميع الأماكن</option>${places.map(place => `<option value="${place.id}">${html(place.name)}</option>`).join("")}</select></label>
     <label>الدفعة<select id="search-batch"><option value="">كل الدفعات</option>${program.filter(b=>articles.some(a=>a.batch===b.batch)).map(b=>`<option value="${b.batch}">${number(b.batch)}</option>`).join("")}</select></label>
+    <label>درجة الثبوت<select id="search-grade"><option value="">كل الدرجات</option>${Object.entries(reportGrades).map(([id,label])=>`<option value="${id}">${label}</option>`).join("")}</select></label>
       <label>المحور<select id="search-axis"><option value="">كل المحاور</option>${axes.map(axis => `<option value="${axis.id}">${html(axis.title)}</option>`).join("")}</select></label>
     <label>المطابقة<select id="search-mode"><option value="">بالاسم وصِيَغه</option><option value="exact">العبارة الحرفية</option></select></label>
     <button id="clear-search" class="map-event" type="button">امسح البحث والمرشّحات</button>
@@ -951,6 +954,7 @@ for (const article of articles) {
       <article class="reading" aria-label="الدراسة والشواهد">${article.sections.map(section =>
         `<section id="section-${section.id}"><h2>${html(section.title)}</h2><p>${html(section.text)}</p>
           <div class="proof"><span>الشواهد</span>${citations(section.refs, `${article.id}-${section.id}`)}
+          <a class="grade-summary" href="method.html#family-documentation">${reportGrades[section.grade]}</a>
           ${glossary.filter(e => e.path === articlePath(article.id) + "#section-" + section.id).map(e => `<a href="glossary.html#${e.id}">${html(e.display)} في المعجم</a>`).join(" ")}
           ${draftLink(articlePath(article.id), "#section-" + section.id)}</div></section>`).join("")}
         ${question ? `<p class="research-link">قيد التحقيق · <a href="${questionPath(question.id)}">${html(question.title)}</a></p>` : ""}
@@ -1065,7 +1069,14 @@ for (const record of searchRecords) {
   if (ref) for (const axis of relatedAxes.get(sourcePath(ref)) || []) axes.add(axis);
   record.axes = [...axes];
   const study = articles.find(article => record.path === articlePath(article.id));
-  if (study) record.batch = study.batch;
+  if (study) {
+    record.batch = study.batch;
+    record.grades = [...new Set(study.sections.map(section => section.grade))];
+  } else if (record.path.startsWith("question-")) {
+    record.grades = ["unresolved"];
+  } else {
+    record.grades = (familyResearch[record.path.replace(/\.html$/, "")] ?? []).map(note => note.assessment?.grade).filter(Boolean);
+  }
 }
 files.set("search-index.json", JSON.stringify(searchRecords));
 files.set("names.json", JSON.stringify(places.map(({id,name,aliases}) => ({id,name,aliases}))));

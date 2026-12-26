@@ -106,5 +106,75 @@
     "source": "un-baba-amr",
     "article": "baba-amr-market",
     "precision": "month"
+  },
+  {
+    "id": "emesa-types",
+    "sort": 253,
+    "until": 254,
+    "date": "٢٥٣–٢٥٤م، بحسب تأريخ الطراز",
+    "period": "ancient",
+    "axis": "archaeology",
+    "topic": "سكّ النقد",
+    "title": "طرازان من نقد إيميسا",
+    "description": "يرد الطرازان ١٩٢٦ و١٩٢٩ في الفهرس لسنة واحدة يمتدّ مقابلها الميلادي عبر عامين.",
+    "places": [
+      "homs"
+    ],
+    "where": "إيميسا بحسب الفهرس",
+    "source": "rpc-emesa-1926",
+    "article": "emesa-coin-types",
+    "precision": "range"
+  },
+  {
+    "id": "firdaws-image",
+    "sort": 1981,
+    "date": "١٩٨١ بحسب الفهرس",
+    "period": "modern",
+    "axis": "urban",
+    "topic": "صورة",
+    "title": "صورة منزل الفردوس في المحطّة",
+    "description": "ترد السنة في حقل الفترة. زمن إقامة المبنى يحتاج إلى شاهد مستقلّ.",
+    "places": [
+      "mahatta"
+    ],
+    "where": "المحطّة، حمص",
+    "source": "sha-firdaws",
+    "article": "mahatta-firdaws",
+    "precision": "year"
+  },
+  {
+    "id": "nuri-door-image",
+    "sort": 2006,
+    "date": "٢٠٠٦ بحسب الفهرس",
+    "period": "modern",
+    "axis": "trade",
+    "topic": "صورة",
+    "title": "صورة المدخل الغربي للجامع النوري",
+    "description": "صورة تفصيل من مجموعة شتيفان فيبر.",
+    "places": [
+      "nuri-mosque"
+    ],
+    "where": "الجامع النوري، حمص",
+    "source": "sha-nuri-entry",
+    "article": "nuri-entrance-market",
+    "precision": "year"
+  },
+  {
+    "id": "clock-account",
+    "sort": 2011,
+    "iso": "2011-03-25",
+    "date": "٢٥ آذار ٢٠١١، بحسب فهرس الشهادة",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "شهادة شفويّة",
+    "title": "ساحة الساعة في رواية بهجت الأتاسي",
+    "description": "يرتبط التاريخ بزمن الواقعة الذي عيّنه فهرس المقابلة.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص، ساحة الساعة بحسب عنوان المقابلة",
+    "source": "memory-atassi-square",
+    "article": "clock-square-memory",
+    "precision": "day"
   }
 ]

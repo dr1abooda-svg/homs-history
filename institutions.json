@@ -19,5 +19,25 @@
       "bianquis-mosque"
     ],
     "people": []
+  },
+  {
+    "id": "nuri-mosque",
+    "title": "الجامع النوري",
+    "type": "دار عبادة",
+    "summary": "تُقرأ عمارة المدخل الغربي في صورة شتيفان فيبر ويرتبط اسم الجامع بمشهد السوق المجاور.",
+    "places": [
+      "nuri-mosque"
+    ],
+    "articles": [
+      "nuri-entrance-market"
+    ],
+    "docs": [
+      "sha-nuri-entry",
+      "sha-nuri-suq"
+    ],
+    "events": [
+      "nuri-door-image"
+    ],
+    "people": []
   }
 ]

@@ -23,7 +23,8 @@
   const axis = document.querySelector("#search-axis");
   const mode = document.querySelector("#search-mode");
   const batch = document.querySelector("#search-batch");
-  const controls = {kind, period, place, axis, batch, mode};
+  const grade = document.querySelector("#search-grade");
+  const controls = {kind, period, place, axis, batch, grade, mode};
   const fmt = new Intl.NumberFormat("ar-EG");
   const size = 12;
   const normalize = value => value.normalize("NFKC").toLowerCase()
@@ -86,7 +87,7 @@
     const exact = mode.value === "exact";
     const phrase = exact ? query : normalize(query);
     const terms = phrase.split(" ").filter(Boolean);
-    const active = Boolean(query || kind.value || period.value || place.value || axis.value || batch.value);
+    const active = Boolean(query || kind.value || period.value || place.value || axis.value || batch.value || grade.value);
     setState({query, page, backTo, ...Object.fromEntries(Object.entries(controls).map(([key,c])=>[key,c.value]))});
     groups.replaceChildren();
     directory.hidden = active;
@@ -101,7 +102,8 @@
       const hits = [];
       for (const r of records) {
         if ((kind.value && r.group !== kind.value) || (place.value && !r.places.includes(place.value))
-          || (period.value && !r.periods.includes(period.value)) || (axis.value && !r.axes.includes(axis.value)) || (batch.value && Number(batch.value) !== r.batch)) continue;
+          || (period.value && !r.periods.includes(period.value)) || (axis.value && !r.axes.includes(axis.value))
+          || (batch.value && Number(batch.value) !== r.batch) || (grade.value && !r.grades.includes(grade.value))) continue;
         const text = exact ? r.fields : r.clean;
         const field = phrase ? text.findIndex(x => x.includes(phrase)) : -1;
         let rank, why;
