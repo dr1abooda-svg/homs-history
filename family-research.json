@@ -1522,7 +1522,7 @@
     {
       "id": "ghayath-akhras-atassi-invitation-dates",
       "section": "people",
-      "text": "يؤرخ سجل غاليري أتاسي معرض غياث الأخرس إلى ٤ تشرين الأول ١٩٩٣، ويختلف حقل إنشاء بطاقة الدعوة ٧٨٤ عن عنوانها.",
+      "text": "تحمل واجهتا مطوية معرض غياث الأخرس وبطاقة الدعوة عبارة «دمشق ١٩٩٣». ويحدد فهرس أتاسي يوم المعرض، ويسجل حقل إنشاء البطاقة ٧٨٤ سنة ١٩٩٤.",
       "refs": [
         "atassi-ghayath-akhras-1993-docket",
         "masa-ghayath-akhras-invitation-784",
@@ -1530,8 +1530,8 @@
       ],
       "profile": "ghayath-akhras",
       "assessment": {
-        "grade": "conflicting",
-        "gap": "تُعاين البطاقة لمعرفة التاريخ المطبوع وتُراجع الجهة الحافظة بشأن حقل إنشاء المادة.",
+        "grade": "original",
+        "gap": "تُطلب بقية وجوه الدعوة. ويظل سبب اختلاف حقل الإنشاء سؤالًا لجهة الفهرسة.",
         "question": "ghayath-akhras-atassi-exhibition-1993-evidence",
         "witnesses": [
           {
@@ -1541,13 +1541,13 @@
           },
           {
             "source": "masa-ghayath-akhras-invitation-784",
-            "type": "catalogue",
-            "locator": "المادة 784؛ عنوان السجل وحقل إنشاء المادة 1994"
+            "type": "original",
+            "locator": "المادة ٧٨٤؛ واجهة بطاقة الدعوة وحقل الإنشاء 1994"
           },
           {
             "source": "masa-ghayath-akhras-brochure-783",
-            "type": "catalogue",
-            "locator": "المادة 783؛ عنوان السجل وحقل إنشاء المادة 1993"
+            "type": "original",
+            "locator": "المادة ٧٨٣؛ واجهة المطوية وحقل الإنشاء 1993"
           }
         ]
       }
