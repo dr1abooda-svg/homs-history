@@ -1153,6 +1153,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-droubi-1295-1296-original-court-registers",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "تقرأ السالنامة لسنتَي ١٢٩٥ و١٢٩٦هـ «عبد الحميد أفندي» في رئاسة محكمة تجارة حمص. ويسميه نشر الغرفة عبد الحميد الدروبي في تسلسل الوظيفة.",
+      "refs": [
+        "isam-homs-commerce-court-1295-100",
+        "isam-homs-commerce-court-1296-101",
+        "homs-chamber-trade-lists"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "يُطلب قرار تعيين أو ختم يورد اللقب كاملاً في أصل يؤرخ انتقال الرئاسة من عبد الرزاق آغا.",
+        "question": "droubi-homs-trade-court-salname-1294-1296-evidence",
+        "witnesses": [
+          {
+            "source": "isam-homs-commerce-court-1295-100",
+            "type": "original",
+            "locator": "الدفعة العاشرة، ص ١٠٠ المطبوعة، ص ١٠٢ الرقمية، خانة «محكمه تجارت»"
+          },
+          {
+            "source": "isam-homs-commerce-court-1296-101",
+            "type": "original",
+            "locator": "الدفعة الحادية عشرة، ص ١٠١ المطبوعة، ص ١٠٢ الرقمية، خانة «محكمه تجارت»"
+          },
+          {
+            "source": "homs-chamber-trade-lists",
+            "type": "text",
+            "locator": "جدول المحكمة، وجداول رؤساء الغرفة، والمراجع أسفل البحث"
+          }
+        ]
+      }
+    },
+    {
+      "id": "salim-droubi-court-form-1294-1296",
+      "section": "people",
+      "profile": "salim-agha-droubi",
+      "text": "تتكرر صيغة «الحاج سليم أفندي» ضمن أعضاء المحكمة في حوليات ١٢٩٤–١٢٩٦هـ. ويعرّفه نشر الغرفة بسليم آغا الدروبي.",
+      "refs": [
+        "isam-homs-commerce-court-1294-110",
+        "isam-homs-commerce-court-1295-100",
+        "isam-homs-commerce-court-1296-101",
+        "homs-chamber-trade-lists"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تحتاج مطابقة الاسم المختصر باللقب إلى قلم المحكمة أو خاتم العضو أو وثيقة مباشرة تُسمّي نسبه.",
+        "question": "droubi-homs-trade-court-salname-1294-1296-evidence",
+        "witnesses": [
+          {
+            "source": "isam-homs-commerce-court-1294-110",
+            "type": "original",
+            "locator": "الدفعة التاسعة، ص ١١٠ المطبوعة والرقمية، خانة «محكمه تجارت»"
+          },
+          {
+            "source": "isam-homs-commerce-court-1295-100",
+            "type": "original",
+            "locator": "الدفعة العاشرة، ص ١٠٠ المطبوعة، ص ١٠٢ الرقمية، خانة «محكمه تجارت»"
+          },
+          {
+            "source": "isam-homs-commerce-court-1296-101",
+            "type": "original",
+            "locator": "الدفعة الحادية عشرة، ص ١٠١ المطبوعة، ص ١٠٢ الرقمية، خانة «محكمه تجارت»"
+          },
+          {
+            "source": "homs-chamber-trade-lists",
+            "type": "text",
+            "locator": "جدول المحكمة، وجداول رؤساء الغرفة، والمراجع أسفل البحث"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1915,6 +1987,60 @@
             "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
             "type": "text",
             "locator": "العدد ٧٦١٤ من «ألف باء» بحسب الحاشية ٢؛ خبر مؤرخ في ٢٣ أيلول"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-ten-group-differing-start-dates",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "تتفق دراسات مؤسسة أتاسي ومتحف على ذكر غياث الأخرس في تجمع العشرة، وتتباين التواريخ بحسب الفكرة والتأسيس والمعرض الذي يتناوله المؤلف.",
+      "refs": [
+        "atassi-damascus-art-associations-ghayath-siwann",
+        "mathaf-arnaout-artists-group-background",
+        "atassi-ghayath-akhras-group-of-ten-dates"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "تُطلب دعوات عروض دمشق وبيروت وقوائم المشاركين لتعيين تاريخ تجمع العشرة وعروض غياث فيه.",
+        "question": "ghayath-akhras-group-of-ten-dates-evidence",
+        "witnesses": [
+          {
+            "source": "atassi-damascus-art-associations-ghayath-siwann",
+            "type": "text",
+            "locator": "قسم الغاليريهات الأولى وفقرات «مجموعة العشرة» وصورة أرشيف عبد القادر الأرناؤوط"
+          },
+          {
+            "source": "mathaf-arnaout-artists-group-background",
+            "type": "text",
+            "locator": "السيرة المهنية لعبد القادر الأرناؤوط في دمشق وصلته بالتجمع الفني"
+          },
+          {
+            "source": "atassi-ghayath-akhras-group-of-ten-dates",
+            "type": "text",
+            "locator": "ملحق التعريفات والحاشية ٨ في النص الإنكليزي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-siwann-gallery-1962-1965",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "تنسب دراسة الجمعيات الفنية إدارة صالة صيوان إلى غياث الأخرس ومنى الأسطواني، وتورد معرضًا أقيم فيها سنة ١٩٦٥.",
+      "refs": [
+        "atassi-damascus-art-associations-ghayath-siwann"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب دعوات المعارض أو إعلانات تأسيس الصالة لتعيين مدد الإدارة وأدوارها.",
+        "question": "ghayath-akhras-mouna-ostiwani-siwann-gallery-evidence",
+        "witnesses": [
+          {
+            "source": "atassi-damascus-art-associations-ghayath-siwann",
+            "type": "text",
+            "locator": "قسم الغاليريهات الأولى وفقرات «مجموعة العشرة» وصورة أرشيف عبد القادر الأرناؤوط"
           }
         ]
       }

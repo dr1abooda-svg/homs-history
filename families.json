@@ -290,6 +290,18 @@
         "place": "homs",
         "source": "aco-ayyashi-alaeddin-droubi-cabinet-1920",
         "info": "يضع غالب العيّاشي تكليف علاء الدين الدروبي في سياق ٢٦ تموز ١٩٢٠، وتورد الترجمة والقائمة المنشورتان تاريخين آخرين في حقلَي التكليف وبدء المدة."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "isam-homs-commerce-court-1295-100",
+        "info": "تقرأ السالنامة لسنتَي ١٢٩٥ و١٢٩٦هـ «عبد الحميد أفندي» في رئاسة محكمة تجارة حمص. ويسميه نشر الغرفة عبد الحميد الدروبي في تسلسل الوظيفة."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "isam-homs-commerce-court-1294-110",
+        "info": "تتكرر صيغة «الحاج سليم أفندي» ضمن أعضاء المحكمة في حوليات ١٢٩٤–١٢٩٦هـ. ويعرّفه نشر الغرفة بسليم آغا الدروبي."
       }
     ],
     "articles": [
@@ -323,7 +335,8 @@
       "abdulhamid-droubi-canal-maintenance-and-water-plan",
       "khalil-droubi-qafilah-preservation-2026",
       "sami-droubi-dostoevsky-cairo-1967-edition",
-      "alaeddin-droubi-cabinet-dates-july-1920"
+      "alaeddin-droubi-cabinet-dates-july-1920",
+      "droubi-homs-trade-court-salname-1294-1296"
     ],
     "see": []
   },
@@ -487,6 +500,18 @@
         "place": "homs",
         "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
         "info": "يسميه نقل خبر «ألف باء» رئيسًا للاقتصاد الوطني ضمن وفد زار المشتل الزراعي وبساتين في حمص في أيلول ١٩٤٧."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "atassi-damascus-art-associations-ghayath-siwann",
+        "info": "تتفق دراسات مؤسسة أتاسي ومتحف على ذكر غياث الأخرس في تجمع العشرة، وتتباين التواريخ بحسب الفكرة والتأسيس والمعرض الذي يتناوله المؤلف."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "atassi-damascus-art-associations-ghayath-siwann",
+        "info": "تنسب دراسة الجمعيات الفنية إدارة صالة صيوان إلى غياث الأخرس ومنى الأسطواني، وتورد معرضًا أقيم فيها سنة ١٩٦٥."
       }
     ],
     "articles": [
@@ -510,7 +535,9 @@
       "ghayath-akhras-village-one-london-1978",
       "fawaz-akhras-early-medical-publications",
       "ghayath-akhras-printmaking-teaching",
-      "jamil-akhras-homs-agriculture-tour-1947"
+      "jamil-akhras-homs-agriculture-tour-1947",
+      "ghayath-akhras-group-of-ten-dates",
+      "ghayath-akhras-mouna-ostiwani-siwann-gallery"
     ],
     "see": []
   }

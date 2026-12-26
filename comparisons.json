@@ -433,5 +433,35 @@
     },
     "synthesis": "تبدأ قائمة الحكومة المدة في ٢٥ تموز. يطلب البحث مرسوم التكليف والبلاغ المؤرخين لتعيين منشأ كل تاريخ.",
     "followup": "alaeddin-droubi-cabinet-dates-july-1920-evidence"
+  },
+  {
+    "id": "homs-commerce-court-1294-1295-chair-comparison",
+    "title": "رئاسة محكمة التجارة بين حوليتَي ١٢٩٤ و١٢٩٥هـ",
+    "question": "أي قرار تعيين أو محضر جلسة يورد أسماء عبد الحميد والحاج سليم كاملة إلى جانب صيغها المختصرة في السالنامة؟",
+    "left": {
+      "source": "isam-homs-commerce-court-1294-110",
+      "finding": "عبد الرزاق آغا في الرئاسة والحاج سليم أفندي ضمن الأعضاء."
+    },
+    "right": {
+      "source": "isam-homs-commerce-court-1295-100",
+      "finding": "عبد الحميد أفندي في الرئاسة والحاج سليم أفندي ضمن الأعضاء."
+    },
+    "synthesis": "تثبّت الحولية الثالثة الصيغ الواردة في ١٢٩٥هـ. تُطلب محاضر المحكمة لتعيين الاسم الكامل ولقب كل عضو.",
+    "followup": "droubi-homs-trade-court-salname-1294-1296-evidence"
+  },
+  {
+    "id": "ghayath-akhras-group-ten-historical-dates",
+    "title": "تاريخ تجمع العشرة بين قراءتين فنيتين",
+    "question": "أي دعوة أو خبر معاصر يسمّي تجمع العشرة ويحدّد عملًا أو معرضًا شارك فيه غياث الأخرس؟",
+    "left": {
+      "source": "mathaf-arnaout-artists-group-background",
+      "finding": "تميّز السيرة بين فكرة سنة ١٩٦٥ وعرض أول في ١٩٦٩."
+    },
+    "right": {
+      "source": "atassi-ghayath-akhras-group-of-ten-dates",
+      "finding": "يذكر نص الفن السوري في باريس التجمع في سياق سنة ١٩٧٢."
+    },
+    "synthesis": "تُعين دراسة الجمعيات ١٩٦٩ للتأسيس و١٩٧٠ لعرض بعض الأعضاء في بيروت. وتُطلب فهارس العروض لضبط مشاركة كل فنان.",
+    "followup": "ghayath-akhras-group-of-ten-dates-evidence"
   }
 ]

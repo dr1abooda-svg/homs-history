@@ -339,6 +339,26 @@
         "creditUrl": "https://hal.science/hal-02504940",
         "licenseUrl": "https://download.data.grandlyon.com/files/grandlyon/LicenceOuverte.pdf"
       }
+    },
+    {
+      "id": "homs-covered-souk-october-2020",
+      "article": "homs-covered-souk-october-2020-photograph",
+      "title": "ممر السوق المسقوف في ١ تشرين الأول ٢٠٢٠",
+      "source": "commons-homs-covered-souk-october-2020",
+      "place": "homs-maqbi-market",
+      "kind": "صورة فوتوغرافية",
+      "period": "recent",
+      "date": "١ تشرين الأول ٢٠٢٠",
+      "image": {
+        "path": "assets/homs-covered-souk-anwarbakdones-2020.jpg",
+        "width": 900,
+        "height": 1200,
+        "alt": "ممر في سوق حمص القديمة تحت قبو حجري تعلوه فتحات للضوء، وعلى الجانبين محال تعرض ثيابًا، وباب مضاء في آخر الممر.",
+        "credit": "Anwarbakdones · ويكيميديا كومنز · CC BY-SA 4.0 · نسخة مصغرة من الأصل",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:السوق_المسقوف.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "note": "الصورة كما أودعها المصوّر في بطاقة السوق المسقوف، بحجم عرض مصغّر. الفرع الدقيق قيد التحقيق."
     }
   ],
   "testimonies": [

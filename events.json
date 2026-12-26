@@ -1344,5 +1344,58 @@
     "article": "jamil-akhras-homs-agriculture-tour-1947",
     "question": "jamil-akhras-homs-agriculture-tour-1947-evidence",
     "iso": "1947-09-23"
+  },
+  {
+    "id": "homs-commerce-court-1295-yearbook",
+    "title": "قيد رئاسة محكمة تجارة حمص",
+    "date": "١٢٩٥هـ بحسب الحولية",
+    "sort": 1878,
+    "precision": "year",
+    "period": "ottoman",
+    "axis": "people",
+    "topic": "مقابلة أسماء الدروبي المنقولة بصيغ سجلات المحكمة المطبوعة",
+    "description": "تسمي الخانة عبد الحميد أفندي للرئاسة والحاج سليم أفندي بين الأعضاء.",
+    "source": "isam-homs-commerce-court-1295-100",
+    "where": "قضاء حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "droubi-homs-trade-court-salname-1294-1296",
+    "question": "droubi-homs-trade-court-salname-1294-1296-evidence"
+  },
+  {
+    "id": "homs-market-cover-photo-2020",
+    "title": "تصوير ممر من أسواق حمص المسقوفة",
+    "date": "١ تشرين الأول ٢٠٢٠",
+    "sort": 2020.75,
+    "precision": "day",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "إسناد الصورة وتعيين ممر السوق في زمن تغير النشاط",
+    "description": "تؤرخ بطاقة الصورة ممر السوق بقبوه الحجري وواجهاته وبضائعه الظاهرة.",
+    "source": "commons-homs-covered-souk-october-2020",
+    "where": "حمص القديمة",
+    "places": [
+      "homs-maqbi-market"
+    ],
+    "article": "homs-covered-souk-october-2020-photograph",
+    "question": "homs-covered-souk-october-2020-photograph-evidence",
+    "iso": "2020-10-01"
+  },
+  {
+    "id": "siwann-damascus-group-show-1965",
+    "title": "معرض جماعة دمشق في صالة صيوان",
+    "date": "١٩٦٥ بحسب تاريخ الجمعيات",
+    "sort": 1965,
+    "precision": "year",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "أسماء القائمين على صالة عرض مبكرة ودورها في استضافة المعارض",
+    "description": "تسمي الدراسة الصالة والمعرض وتذكر بعض الفنانين المشاركين.",
+    "source": "atassi-damascus-art-associations-ghayath-siwann",
+    "where": "دمشق",
+    "places": [],
+    "article": "ghayath-akhras-mouna-ostiwani-siwann-gallery",
+    "question": "ghayath-akhras-mouna-ostiwani-siwann-gallery-evidence"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "version": "17.0.0",
+  "version": "18.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -3239,6 +3239,196 @@
       "locator": "الحاشيتان ٣ و٤، «ألف باء» العدد ٧٦١٤",
       "url": "https://syrmh.com/2017/08/15/العلاقات-السورية-الأميركية/",
       "note": "يُرجع العرض خبر الخبراء الزراعيين إلى عدد ألف باء الذي تحيل إليه صفحة الزراعة في حمص."
+    },
+    {
+      "id": "albayan-homs-nuri-covered-length-2001",
+      "title": "قياسات سوق النوري والقطاع المغطّى في وصف سنة ٢٠٠١",
+      "by": "البيان، جولة في أسواق حمص القديمة",
+      "year": "٣٠ نيسان ٢٠٠١",
+      "type": "وصف معماري منشور",
+      "locator": "فقرة سوق النوري، طول الجزء المغطّى وارتفاع السقف والرصف",
+      "url": "https://www.albayan.ae/one-world/2001-04-30-1.1173143",
+      "note": "يميز الوصف قياس السقف وقياس الجزء المغطّى وارتفاع المحال ويذكر البازلت في الرصف والأعمدة."
+    },
+    {
+      "id": "albayan-homs-textile-and-press-market-2001",
+      "title": "سوق المنسوجات وفروع المعصرة والعطّارين في وصف سنة ٢٠٠١",
+      "by": "البيان، جولة في أسواق حمص القديمة",
+      "year": "٣٠ نيسان ٢٠٠١",
+      "type": "وصف طرق ووظائف تجارية",
+      "locator": "فقرة سوق المنسوجات، الموضع بالنسبة إلى الجامع والأسواق المتصلة به",
+      "url": "https://www.albayan.ae/one-world/2001-04-30-1.1173143",
+      "note": "تضع المعاينة السوق قبالة الباب الجنوبي للجامع، وتذكر الفرع المسمّى سوق المعصرة وعدد محاله في وقت الوصف."
+    },
+    {
+      "id": "albayan-homs-gold-tailors-and-silk-2001",
+      "title": "أسواق الصاغة والخياطين والحرير في وصف سنة ٢٠٠١",
+      "by": "البيان، جولة في أسواق حمص القديمة",
+      "year": "٣٠ نيسان ٢٠٠١",
+      "type": "وصف معماري وتجاري منشور",
+      "locator": "الفقرات المخصصة للصاغة والعبي والخياطين والحرير",
+      "url": "https://www.albayan.ae/one-world/2001-04-30-1.1173143",
+      "note": "يعيّن الوصف صلات الأسواق بالمنسوجات والبازرباشي والفيبرية ويسمي المعالم التي تميز أقسامها."
+    },
+    {
+      "id": "albayan-homs-arab-market-hisba-2001",
+      "title": "سوق العرب وممر الحسبة في وصف أسواق حمص",
+      "by": "البيان، جولة في أسواق حمص القديمة",
+      "year": "٣٠ نيسان ٢٠٠١",
+      "type": "وصف عمراني وتجاري منشور",
+      "locator": "فقرتا سوق العرب والحسبة والسوق المتجه إلى خان الفيبرية",
+      "url": "https://www.albayan.ae/one-world/2001-04-30-1.1173143",
+      "note": "يضع النص مدخلًا يصل سوق العرب بالحسبة ويصف وظيفة الوساطة وتباين هيئة الأقواس في الممر."
+    },
+    {
+      "id": "enab-baladi-homs-market-shop-occupancy-2020",
+      "title": "تجارة أسواق حمص بعد ترميم محال وتبدل مواضع البيع",
+      "by": "عنب بلدي، نسخة محفوظة في أرشيف المطبوعات السورية",
+      "year": "٦ كانون الأول ٢٠٢٠",
+      "type": "تقرير مع شهادات وبيانات منقولة",
+      "locator": "العدد ٤٥٩، ص ٥ الرقمية، فقرات الترميم وإحصاء المتاجر قبل ٢٠١١",
+      "url": "https://cdn.syrianprints.org/uploads/issue/pdf/9349/enab_baladi-issue_459_2020-12-06.pdf#page=5",
+      "note": "ينقل التقرير إحصاءً سابقًا عن دائرة الآثار ويربط تباين العودة بظهور وجهات تجارية أخرى وتغير شروط العمل."
+    },
+    {
+      "id": "sana-homs-old-souks-trade-specialties",
+      "title": "أسماء الحرف والسلع في أسواق حمص القديمة",
+      "by": "سانا، حديث مع باحث ومشرفة على تنمية الأسواق",
+      "year": "تغطية معاصرة منشورة",
+      "type": "تقرير عن الحرف والأسواق",
+      "locator": "قسم «تنوع في الأسواق والمهن» ضمن المقال 2268667",
+      "url": "https://sana.sy/governorates/homs/2268667/",
+      "note": "تورد التغطية اسم الحرير والخياطين والصاغة والعطّارين ضمن تفرعات الأسواق الحديثة الاستعمال وتذكر اسمَي سوق الفيصل والجندي."
+    },
+    {
+      "id": "undp-homs-old-souk-rehabilitation-2016",
+      "title": "تأهيل خدمات منطقة الأسواق القديمة في تقرير برنامج الأمم المتحدة الإنمائي",
+      "by": "برنامج الأمم المتحدة الإنمائي في سورية، نسخة التقرير لدى ALNAP",
+      "year": "٢٠١٦",
+      "type": "تقرير سنوي مؤسسي",
+      "locator": "ص ٢٥ الرقمية، إعادة تفعيل خدمات منطقة الأسواق القديمة في حمص",
+      "url": "https://alnap.cdn.ngo/media/documents/undp-syria-annual-report-2016.pdf#page=25",
+      "note": "يذكر التقرير رفع الأنقاض والمخلفات وتأهيل بنية أساسية في منطقة السوق القديمة."
+    },
+    {
+      "id": "ouruba-homs-market-drains-arches-2025",
+      "title": "أعمال شباط ٢٠٢٥ في سوق الفرو والقاسمي والكندرجية",
+      "by": "العروبة، عن أعمال مجلس مدينة حمص",
+      "year": "٦ شباط ٢٠٢٥",
+      "type": "تقرير معاصر يصف أعمالًا منفذة",
+      "locator": "خبر تركيب أسقف وتصريف مطري وقناطر حجرية",
+      "url": "https://ouruba.alwehda.gov.sy/?p=105346",
+      "note": "يسمي الفرع الذي أضيف إليه سقف الفايبر، والمواضع التي وردت في خبر الرصف والقناطر والمصارف المطرية."
+    },
+    {
+      "id": "rebuilding-syria-homs-market-committee-2026",
+      "title": "الجهات المشاركة في ترميم أسواق حمص القديمة",
+      "by": "مشاريع إعمار سوريا، ملف المرحلة الثانية وتحديثاته",
+      "year": "٢٠٢٦",
+      "type": "ملف مشروع مع إحالات إلى تغطيات من تواريخ متعددة",
+      "locator": "الفقرات عن لجنة الأسواق وغرفتي التجارة والصناعة والتحديث الميداني",
+      "url": "https://www.rebuilding-syria.com/ar/projects/homs-old-markets-restoration-phase-two",
+      "note": "يضع الملف تاريخ الإعلان في أيار ويورد جهات المشاركة وأسماء مواضع العمل، ويُفرِد متابعةً في تموز عن عودة الاستعمال."
+    },
+    {
+      "id": "syriatv-homs-goldsmith-bath-and-passages-2026",
+      "title": "حمّام سوق الصاغة وممرات داخل الأسواق في حديث عن الترميم",
+      "by": "تلفزيون سوريا، نقل عن أمين سر لجنة الأسواق التراثية",
+      "year": "أيار ٢٠٢٦",
+      "type": "خبر مشروع يسمي معالم داخلية",
+      "locator": "فقرة الحمام العثماني الصغير وعبارتَي المعصراني وسوق الفضة",
+      "url": "https://www.syria.tv/بكلفة-11-مليار-ليرة-انطلاق-المرحلة-الثانية-لترميم-أسواق-حمص-القديمة",
+      "note": "يسمي الخبر المنشآت التي ذكر المتحدث أن أعمال الحفظ تشملها في نطاق السوق."
+    },
+    {
+      "id": "sana-homs-market-shops-counts-2025",
+      "title": "تعداد محال أسواق حمص وفئاتها في حديث مجلس المدينة",
+      "by": "سانا، عن المشرفة على لجنة تنمية الأسواق الأثرية",
+      "year": "آب ٢٠٢٥",
+      "type": "إحصاء منشور في تغطية صحفية",
+      "locator": "قسم تأهيل الأسواق وإحصاء المحال الأثرية وغير الأثرية والعائدة إلى العمل",
+      "url": "https://sana.sy/governorates/homs/2268667/",
+      "note": "يفصل العرض بين عدد المحال الأثرية وغير الأثرية ويدقق في عدد المحال التي عادت للعمل في كل فئة كما وردت في التقرير."
+    },
+    {
+      "id": "undp-homs-tailoring-workshop-story-2023",
+      "title": "تجار الملابس وتعلم الخياطة في قصة من حمص",
+      "by": "برنامج الأمم المتحدة الإنمائي في سورية",
+      "year": "١٥ شباط ٢٠٢٣",
+      "type": "قصة مهنية منشورة",
+      "locator": "متن شهادة عن استئجار آلة الخياطة وإنشاء ورشة صغيرة",
+      "url": "https://www.undp.org/syria/stories/stitching-your-way-through-tailoring-business-homs-0",
+      "note": "يصف صاحب التجربة انتقاله من بيع الملابس إلى إنتاجها، وبدء الورشة بآلة مستأجرة ثم زيادة عدد الآلات والعاملات."
+    },
+    {
+      "id": "commons-homs-covered-souk-october-2020",
+      "title": "لقطة للسوق المسقوف في حمص القديمة في تشرين الأول ٢٠٢٠",
+      "by": "Anwarbakdones، ويكيميديا كومنز",
+      "year": "١ تشرين الأول ٢٠٢٠",
+      "type": "صورة فوتوغرافية برخصة CC BY-SA 4.0",
+      "locator": "بطاقة «السوق المسقوف.jpg»، تاريخ الالتقاط ووصف البلد ورخصة الصورة",
+      "url": "https://commons.wikimedia.org/wiki/File:السوق_المسقوف.jpg",
+      "note": "تؤرّخ البطاقة لقطة من داخل ممر السوق المسقوف في مرحلة تلي أعمال التأهيل المبكرة، وتبقى نقطة التصوير التفصيلية قيد التحقيق."
+    },
+    {
+      "id": "atassi-ghayath-akhras-group-of-ten-dates",
+      "title": "غياث الأخرس بين الأسماء الواردة في تجمع العشرة",
+      "by": "مؤسسة أتاسي، الفن السوري في باريس",
+      "year": "١٩٧٢، التاريخ الذي ينسبه المقال إلى التجمع",
+      "type": "دراسة تاريخ فني وحاشية أعضاء التجمع",
+      "locator": "ملحق التعريفات والحاشية ٨ في النص الإنكليزي",
+      "url": "https://www.atassifoundation.com/features/syrian-art-in-paris",
+      "note": "يسمي المقال غياث الأخرس بين الأعضاء، ويضع التجمع في سياق تعاون الفنانين في سورية."
+    },
+    {
+      "id": "mathaf-arnaout-artists-group-background",
+      "title": "عبد القادر الأرناؤوط في سيرة متحف للفن الحديث",
+      "by": "متحف الفن العربي الحديث، موسوعة الفنانين",
+      "year": "القرن العشرون، زمن السيرة",
+      "type": "بطاقة مرجعية لسيرة فنان",
+      "locator": "السيرة المهنية لعبد القادر الأرناؤوط في دمشق وصلته بالتجمع الفني",
+      "url": "https://mathaf.org.qa/en/encyclopedia/artists-biographies/abdulkader-arnaout/",
+      "note": "تضع السيرة فكرة التجمع في ١٩٦٥ ومعرضه الأول في ١٩٦٩، وتذكر غياث الأخرس في مجموعة الفنانين."
+    },
+    {
+      "id": "atassi-damascus-art-associations-ghayath-siwann",
+      "title": "إدارة صيوان وتجمع العشرة في تاريخ الجمعيات الفنية",
+      "by": "مؤسسة أتاسي، تاريخ تأسيس الجمعيات الفنية بدمشق في القرن العشرين",
+      "year": "١٩٦٢–١٩٧٠، زمن الوقائع المختارة",
+      "type": "دراسة تاريخ معارض وجمعيات فنية",
+      "locator": "قسم الغاليريهات الأولى وفقرات «مجموعة العشرة» وصورة أرشيف عبد القادر الأرناؤوط",
+      "url": "https://www.atassifoundation.com/features/a-history-of-art-associations-in-damascus-during-the-20th-century-from-emergence-until-the-first-arab-conference-of-fine-arts-in-damascus-in-1971",
+      "note": "تنسب الدراسة إدارة صيوان إلى غياث الأخرس ومنى الأسطواني، وتؤرخ تأسيس تجمع العشرة إلى ١٩٦٩ وتذكر معارض لاحقة."
+    },
+    {
+      "id": "isam-homs-commerce-court-1294-110",
+      "title": "محكمة تجارة حمص في سالنامة ولاية سورية لسنة ١٢٩٤هـ",
+      "by": "ولاية سورية، سالنامة الولاية؛ نسخة مكتبة إسام",
+      "year": "١٢٩٤هـ / ١٨٧٧ بحسب فهرس الحفظ",
+      "type": "صورة قيد إداري أصلي",
+      "locator": "الدفعة التاسعة، ص ١١٠ المطبوعة والرقمية، خانة «محكمه تجارت»",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452129400000009#page=110",
+      "note": "يذكر القيد عبد الرزاق آغا للرئاسة والحاج سليم أفندي بين الأعضاء، ويضع الجدول قبل بدء مواد قضاء الحصن."
+    },
+    {
+      "id": "isam-homs-commerce-court-1295-100",
+      "title": "محكمة تجارة حمص في سالنامة ولاية سورية لسنة ١٢٩٥هـ",
+      "by": "ولاية سورية، سالنامة الولاية؛ نسخة مكتبة إسام",
+      "year": "١٢٩٥هـ / ١٨٧٨ بحسب فهرس الحفظ",
+      "type": "صورة قيد إداري أصلي",
+      "locator": "الدفعة العاشرة، ص ١٠٠ المطبوعة، ص ١٠٢ الرقمية، خانة «محكمه تجارت»",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452129500000010#page=102",
+      "note": "تطبع الحولية اسم عبد الحميد أفندي في الرئاسة والحاج سليم أفندي بين الأعضاء في جدول مستقل عن مجلس البلدية."
+    },
+    {
+      "id": "isam-homs-commerce-court-1296-101",
+      "title": "محكمة تجارة حمص في سالنامة ولاية سورية لسنة ١٢٩٦هـ",
+      "by": "ولاية سورية، سالنامة الولاية؛ نسخة مكتبة إسام",
+      "year": "١٢٩٦هـ / ١٨٧٩ بحسب فهرس الحفظ",
+      "type": "صورة قيد إداري أصلي",
+      "locator": "الدفعة الحادية عشرة، ص ١٠١ المطبوعة، ص ١٠٢ الرقمية، خانة «محكمه تجارت»",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452129600000011#page=102",
+      "note": "تتكرر صيغة عبد الحميد أفندي رئيسًا والحاج سليم أفندي عضوًا إلى جانب سليمان آغا وأحمد وأسعد وميخائيل أفندي."
     }
   ],
   "articles": [
@@ -3648,7 +3838,10 @@
         "castle-view",
         "homs-bazarbashi-market-neighbors",
         "emesa-sun-temple-site-archaeological-debate",
-        "homs-garden-produce-jundi-and-khudar-markets"
+        "homs-garden-produce-jundi-and-khudar-markets",
+        "homs-nuri-souk-2001-covered-section",
+        "homs-textile-souk-south-gate-branches",
+        "homs-goldsmith-souk-textile-bazarbashi-axis"
       ],
       "sections": [
         {
@@ -4932,7 +5125,8 @@
         "homs-land-reform-two-names",
         "abdulhalim-droubi-imperial-estates-promotion",
         "homs-bidaya-court-yearbook-layout",
-        "homs-al-fahm-waqf-garden-water-1810"
+        "homs-al-fahm-waqf-garden-water-1810",
+        "droubi-homs-trade-court-salname-1294-1296"
       ],
       "sections": [
         {
@@ -6505,7 +6699,10 @@
         "homs-sanjak-petition-1901",
         "bell-droubi-encounter",
         "anton-tripoli-chamber-and-shura",
-        "husni-droubi-chamber-1935"
+        "husni-droubi-chamber-1935",
+        "homs-trade-committees-restoration-2025-2026",
+        "droubi-homs-trade-court-salname-1294-1296",
+        "homs-commercial-court-and-municipal-register-headings"
       ],
       "edition": 7,
       "sections": [
@@ -6956,7 +7153,8 @@
         "droubi-merchants-and-chamber",
         "homs-hama-electric-company-notice-1954",
         "abdulhalim-droubi-imperial-estates-promotion",
-        "abdulhamid-droubi-canal-maintenance-and-water-plan"
+        "abdulhamid-droubi-canal-maintenance-and-water-plan",
+        "homs-commercial-court-and-municipal-register-headings"
       ],
       "sections": [
         {
@@ -7613,7 +7811,9 @@
         "homs-naoura-market-built-transition",
         "homs-bathhouse-daily-routines",
         "homs-maqbi-roof-stone-shops",
-        "homs-silk-qaysariyya-weaving"
+        "homs-silk-qaysariyya-weaving",
+        "homs-textile-souk-south-gate-branches",
+        "homs-goldsmith-souk-textile-bazarbashi-axis"
       ],
       "sections": [
         {
@@ -8589,7 +8789,8 @@
         "homs-bazarbashi-market-neighbors",
         "clock-square-memory",
         "homs-halawa-thursday-market-memories",
-        "homs-kawjakiyya-takiyya-townscape"
+        "homs-kawjakiyya-takiyya-townscape",
+        "homs-souk-reopening-statistics-2011-2025"
       ],
       "question": "homs-naoura-market-built-transition-evidence",
       "sections": [
@@ -9986,7 +10187,8 @@
         "anas-akhras-homs-september-2013",
         "ghayath-akhras-homs-early-studios",
         "ghayath-akhras-homs-group-kamel-2009",
-        "ghayath-akhras-village-one-london-1978"
+        "ghayath-akhras-village-one-london-1978",
+        "ghayath-akhras-mouna-ostiwani-siwann-gallery"
       ],
       "batch": 3,
       "edition": 13,
@@ -10613,7 +10815,8 @@
       "related": [
         "droubi-merchants-and-chamber",
         "homs-sabri-shukri-municipal-1934",
-        "abdallah-droubi-sindyaneh-1998"
+        "abdallah-droubi-sindyaneh-1998",
+        "droubi-homs-trade-court-salname-1294-1296"
       ],
       "focus": "ما رقم المرسوم الذي سمّى حسني دروبي وأي غرفة يعيّنها رأسه؟",
       "question": "husni-droubi-chamber-1935-evidence",
@@ -10772,7 +10975,8 @@
       "summary": "تكشف تغطية المعرض ما قاله فنانو مجموعة حمص عن صداقتهم بالأخرس وتجربتهم في العرض المشترك، وتحفظ رد الأخرس في المناسبة.",
       "related": [
         "ghayath-akhras-homs-early-studios",
-        "ghayath-akhras-atassi-exhibition-1993"
+        "ghayath-akhras-atassi-exhibition-1993",
+        "ghayath-akhras-group-of-ten-dates"
       ],
       "focus": "أين قائمة أعمال معرض ٢٠٠٩ وبرامج العروض المشتركة الأولى لمجموعة حمص؟",
       "question": "ghayath-akhras-homs-group-kamel-2009-evidence",
@@ -10823,7 +11027,11 @@
       "related": [
         "bell-homs-market-lanes",
         "homs-bazarbashi-market-neighbors",
-        "homs-five-roads-fountain-droubi"
+        "homs-five-roads-fountain-droubi",
+        "homs-nuri-souk-2001-covered-section",
+        "homs-silk-souk-vaults-and-ventilation",
+        "homs-market-water-drainage-repairs-2016-2025",
+        "homs-covered-souk-october-2020-photograph"
       ],
       "focus": "أي جزء سُقّف في أواخر القرن التاسع عشر وأين يقع في مخطط السوق؟",
       "question": "homs-maqbi-roof-stone-shops-evidence",
@@ -12074,7 +12282,8 @@
         "ghayath-akhras-printmaking-1965",
         "ghayath-akhras-homs-early-studios",
         "ghayath-akhras-atassi-exhibition-1993",
-        "ghayath-akhras-printmaking-teaching"
+        "ghayath-akhras-printmaking-teaching",
+        "ghayath-akhras-group-of-ten-dates"
       ],
       "focus": "ما بيانات طبعة الحفر في دليل معرض سنة ١٩٧٨ وما الذي تثبته عن موضوع العمل؟",
       "question": "ghayath-akhras-village-one-london-1978-evidence",
@@ -13332,7 +13541,9 @@
       "related": [
         "ghayath-akhras-printmaking-1965",
         "ghayath-akhras-homs-early-studios",
-        "ghayath-akhras-village-one-london-1978"
+        "ghayath-akhras-village-one-london-1978",
+        "ghayath-akhras-group-of-ten-dates",
+        "ghayath-akhras-mouna-ostiwani-siwann-gallery"
       ],
       "focus": "أي سجلات جامعية تثبت سنوات تدريس غياث الأخرس وأسماء مقررات الحفر والقائمين عليها؟",
       "question": "ghayath-akhras-printmaking-teaching-evidence",
@@ -14010,7 +14221,9 @@
       "related": [
         "nuri-entrance-market",
         "homs-fruit-vendors-railway-station",
-        "rastan-seasonal-crops-after-irrigation"
+        "rastan-seasonal-crops-after-irrigation",
+        "homs-asara-market-olive-press-name",
+        "homs-arab-souk-hisba-gate"
       ],
       "focus": "أي وثيقة وقف أو سجل بلدي يحدد بدء بيع الجملة في خان الجندي ومساحة سوق الحشيشة؟",
       "question": "homs-garden-produce-jundi-and-khudar-markets-evidence",
@@ -14200,6 +14413,975 @@
           "text": "يثبت النقل ظهور اسم جميل الأخرس في هذا الخبر عن حمص. وتسمية والده وتاريخ تقلده العمل وصلته برجال الأخرس المعروفين في سجلات أخرى تحتاج إلى وثيقة تعيين أو ترجمة مؤرخة.",
           "refs": [
             "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-nuri-souk-2001-covered-section",
+      "title": "القطاع المغطّى من سوق النوري في قياسات منشورة سنة ٢٠٠١",
+      "axis": "urban",
+      "also": [
+        "archaeology",
+        "trade"
+      ],
+      "period": "modern",
+      "topic": "أبعاد الممر والواجهات داخل كتلة السوق",
+      "scope": "سوق النوري بجوار الجامع النوري الكبير",
+      "summary": "يربط وصف سنة ٢٠٠١ طول السقف وارتفاعه بقطاع من سوق النوري، ويذكر ارتفاعًا آخر خاصًا بالمحال المتقابلة.",
+      "related": [
+        "nuri-entrance-market",
+        "homs-maqbi-roof-stone-shops",
+        "homs-textile-souk-south-gate-branches",
+        "homs-market-water-drainage-repairs-2016-2025",
+        "homs-fur-market-roof-material-2025"
+      ],
+      "focus": "أين تبدأ وتنتهي المسافة المغطاة البالغة ٧٥ مترًا في وصف سوق النوري سنة ٢٠٠١؟",
+      "question": "homs-nuri-souk-2001-covered-section-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "length",
+          "title": "طول التغطية وارتفاع السقف",
+          "text": "يقدّر الوصف طول القطاع المغطّى بخمسة وسبعين مترًا وارتفاع السقف بسبعة أمتار. ويسمي التوتياء مادة للتغطية ويصف هيئة السقف المرتفع في الوسط.",
+          "refs": [
+            "albayan-homs-nuri-covered-length-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "frontages",
+          "title": "المحال والرصف",
+          "text": "يورد النص ارتفاع أربعة أمتار في وصف سقوف المحال المحاذية للممر. ويذكر واجهات بقوس جزئي وأعمدة ورصفًا من البازلت في وصف القطاع نفسه.",
+          "refs": [
+            "albayan-homs-nuri-covered-length-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "limits",
+          "title": "موضع بداية القياس ونهايته",
+          "text": "تضبط القياسات صورة القطاع في تاريخ نشرها. وتحتاج مطابقته بصورة سوق النوري في أرشيف التراث السوري وبوابة الجامع إلى خريطة تعين طرفَي القياس وممراتهما.",
+          "refs": [
+            "albayan-homs-nuri-covered-length-2001",
+            "sha-nuri-suq"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-textile-souk-south-gate-branches",
+      "title": "تفرّع الأسواق من سوق المنسوجات قبالة الباب الجنوبي للنوري",
+      "axis": "urban",
+      "also": [
+        "trade",
+        "institutions"
+      ],
+      "period": "modern",
+      "topic": "علاقة أبواب الجامع بمحور المحال التجارية",
+      "scope": "سوق المنسوجات والباب الجنوبي للجامع النوري",
+      "summary": "يضع وصف الأسواق محور المنسوجات قبالة الباب الجنوبي، ويسمي الفروع على جانبيه، مما يساعد في مقابلة أسماء السوق بمداخل الجامع.",
+      "related": [
+        "homs-nuri-souk-2001-covered-section",
+        "nuri-entrance-market",
+        "homs-bazarbashi-market-neighbors",
+        "homs-asara-market-olive-press-name",
+        "homs-goldsmith-souk-textile-bazarbashi-axis",
+        "homs-tailors-fibriya-khan-name",
+        "homs-silk-souk-vaults-and-ventilation",
+        "homs-arab-souk-hisba-gate"
+      ],
+      "focus": "أين كانت مداخل فروع سوق المنسوجات بالنسبة إلى الباب الجنوبي للجامع النوري؟",
+      "question": "homs-textile-souk-south-gate-branches-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "door",
+          "title": "باب الجامع عند محور المنسوجات",
+          "text": "يصل الوصف سوق المنسوجات بسوق النوري ويضع امتداده قبالة باب الجامع الجنوبي. وتثبت بطاقة منفصلة صورة للمدخل الغربي؛ لكل إشارة جهة وموضع بحث خاصان بها.",
+          "refs": [
+            "albayan-homs-textile-and-press-market-2001",
+            "sha-nuri-entry"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "network",
+          "title": "أسماء الفروع المجاورة",
+          "text": "يضع الوصف أسواق العطارين والحرير والصاغة على جانبي مسار المنسوجات، ويذكر فرع المعصرة في الجوار. وتظهر أسماء ثلاثة من الفروع أيضًا في قائمة تفرعات السوق في تغطية لاحقة.",
+          "refs": [
+            "albayan-homs-textile-and-press-market-2001",
+            "sana-homs-old-souks-trade-specialties"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "junction",
+          "title": "تعيين نقاط الالتقاء",
+          "text": "يحتاج ضبط اتجاه كل فرع ومكان مدخله إلى خريطة محال أو صورة تُظهر العقدة بين الشارع والجامع. وتتيح الأسماء الظاهرة في الوصف البحث عن اللواصق وأرقام الدكاكين ومداخل الممرات.",
+          "refs": [
+            "albayan-homs-textile-and-press-market-2001",
+            "sha-nuri-entry"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-asara-market-olive-press-name",
+      "title": "سوق المعصرة وموضع معصرة الزيتون في وصف أسواق النوري",
+      "axis": "trade",
+      "also": [
+        "archaeology",
+        "urban"
+      ],
+      "period": "modern",
+      "topic": "بقاء اسم الصناعة بعد تسمية فرع من السوق",
+      "scope": "فرع المعصرة في جوار سوق المنسوجات",
+      "summary": "ينسب وصف سنة ٢٠٠١ اسم فرع السوق إلى معصرة للزيتون، ويعطي عدد المحال وبعض عناصر الواجهات فيه.",
+      "related": [
+        "homs-textile-souk-south-gate-branches",
+        "homs-garden-produce-jundi-and-khudar-markets",
+        "homs-souk-goldsmith-bath-and-passages-2026"
+      ],
+      "focus": "أي سجل ملكية أو حرفة يحدد موضع معصرة الزيتون التي سُمّي باسمها سوق المعصرة؟",
+      "question": "homs-asara-market-olive-press-name-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "name",
+          "title": "المعصرة عنصر في تسمية السوق",
+          "text": "يذكر الوصف فرعًا صغيرًا من مجموعة سوق المنسوجات ويسميه سوق المعصرة، ويعزو الاسم إلى معصرة زيتون كانت معروفة في المكان.",
+          "refs": [
+            "albayan-homs-textile-and-press-market-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "shops",
+          "title": "المحال والفتحات في الوصف",
+          "text": "يعدّ النص ثلاثة عشر محلًا تجاريًا عند عرض هذا الفرع، ويضيف عددًا للأبواب والنوافذ في الفقرة نفسها. وتساعد هذه التفاصيل على مطابقة الوصف برسوم الواجهات.",
+          "refs": [
+            "albayan-homs-textile-and-press-market-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "activity",
+          "title": "تحديد زمن عصر الزيت",
+          "text": "يثبت الوصف الاسم المنسوب إلى الصناعة في هذا الموضع. ويبقى تاريخ عمل المعصرة وآخر عهد باستعمالها واسم صاحبها في انتظار عقد إيجار أو رخصة تحمل عنوانها.",
+          "refs": [
+            "albayan-homs-textile-and-press-market-2001"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-goldsmith-souk-textile-bazarbashi-axis",
+      "title": "سوق الصاغة بين سوق المنسوجات والبازرباشي",
+      "axis": "trade",
+      "also": [
+        "urban",
+        "archaeology"
+      ],
+      "period": "modern",
+      "topic": "تخصص موضع الصاغة وصلته بسوقي الأقمشة والزينة",
+      "scope": "طريق السوق بين المنسوجات غربًا والبازرباشي شرقًا بحسب الوصف",
+      "summary": "تعيّن قراءة سنة ٢٠٠١ موقع تجار الذهب ضمن الأسواق المتصلة، وتسجّل مادة الرصف وطريقة تغطية الممر في تاريخ الوصف.",
+      "related": [
+        "homs-textile-souk-south-gate-branches",
+        "homs-bazarbashi-market-neighbors",
+        "nuri-entrance-market",
+        "homs-tailors-fibriya-khan-name",
+        "homs-trade-committees-restoration-2025-2026",
+        "homs-souk-goldsmith-bath-and-passages-2026"
+      ],
+      "focus": "أين تنتهي محال الصاغة عند البازرباشي في السجلات التجارية المؤرخة؟",
+      "question": "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "address",
+          "title": "موضع المحال المتقابلة",
+          "text": "يضع الوصف الشارع الذي يشغله باعة الذهب بين سوق المنسوجات في الطرف الغربي والبازرباشي في الطرف الشرقي. ويصف المحال على جهتين من الممر.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "trade",
+          "title": "الصاغة في فهرسة الأنشطة",
+          "text": "تورد تغطية الأسواق تسمية سوق الصاغة بين الفروع ذات الأسماء المهنية. ويقترن ذكر الحلي والزينة بمواضع من البازرباشي في الموسوعة الأثرية، مما يساعد في مقارنة صلة الجوار والاختصاص بين الممرين.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001",
+            "sana-homs-old-souks-trade-specialties",
+            "bazarbashi-souks-encyclopedia"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "boundary",
+          "title": "حدود الاختصاص في دليل المحال",
+          "text": "يحتاج تعيين توزع الحرفة داخل السوق إلى سجل محال يحدد عناوين الورش وأسماء تجار المجوهرات. وتتيح مقارنة سنوات القيد اختبار زمن تغير الاستعمال في أطراف السوق.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001",
+            "sana-homs-old-souks-trade-specialties"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-tailors-fibriya-khan-name",
+      "title": "الخياطون والتنجيد عند خان الفيبرية",
+      "axis": "trade",
+      "also": [
+        "urban",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "عنوان الحرفة ونسبة اسم السوق إلى الخان",
+      "scope": "ممر العبي والخياطين في غرب محور المنسوجات",
+      "summary": "يزاوج وصف سنة ٢٠٠١ بين اسم الخياطين واسم الفيبرية في ممر قريب من الخان، ويميّز ما كان يجري فيه من أعمال الخياطة والتنجيد.",
+      "related": [
+        "homs-textile-souk-south-gate-branches",
+        "homs-goldsmith-souk-textile-bazarbashi-axis",
+        "homs-silk-souk-vaults-and-ventilation",
+        "homs-fur-market-roof-material-2025",
+        "homs-tailoring-workshop-machine-2023"
+      ],
+      "focus": "أي قيد وقف أو ملكية يعيّن خان الفيبرية وعلاقته بمحلات الخياطين والتنجيد؟",
+      "question": "homs-tailors-fibriya-khan-name-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "work",
+          "title": "صنعتان في ممر واحد",
+          "text": "تذكر القراءة الخياطة والتنجيد في سوق العبي والخياطين، وتضعه في محاذاة سوق المنسوجات من الغرب. وتورد القائمة الحديثة اسم الخياطين بين تفرعات السوق ذات الأسماء المهنية.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001",
+            "sana-homs-old-souks-trade-specialties"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "khan",
+          "title": "اسم الفيبرية في الوصف",
+          "text": "يسمي الكاتب الممر بالفيبرية أيضًا، وينسب الاسم إلى الخان المجاور الذي يحمل الرسم نفسه. ويذكر سوق الفرو في وصف طريق قريب يقود إلى الخان.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "years",
+          "title": "تواريخ الرسم المهني والعقاري",
+          "text": "يحتاج الكشف عن تغير الحرف في الممر إلى قيد عقاري يثبت اسم الخان وإلى دفاتر مهنة تعين أصحاب الدكاكين بمواضعهم وسنوات عملهم.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-silk-souk-vaults-and-ventilation",
+      "title": "قبو سوق الحرير وفتحات التهوية فوق المحال",
+      "axis": "archaeology",
+      "also": [
+        "trade",
+        "water"
+      ],
+      "period": "modern",
+      "topic": "مواد الأسقف والإنارة والتهوية في فروع السوق",
+      "scope": "فرع الحرير بين المنسوجات والفيبرية",
+      "summary": "توثق معاينة منشورة سنة ٢٠٠١ الرصف والقبوات والفتحات في سوق الحرير والأسواق المجاورة، وتحدد معلمًا مائيًا في الممر.",
+      "related": [
+        "homs-textile-souk-south-gate-branches",
+        "homs-tailors-fibriya-khan-name",
+        "homs-maqbi-roof-stone-shops",
+        "homs-fur-market-roof-material-2025"
+      ],
+      "focus": "أي صور أو مقاطع تبيّن موضع فتحات التهوية والسبيل في سوق الحرير قبل أعمال الترميم؟",
+      "question": "homs-silk-souk-vaults-and-ventilation-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "two-ends",
+          "title": "صلة بين سوقين",
+          "text": "يصل سوق الحرير في الوصف بين المنسوجات من جهة والفيبرية من جهة أخرى. ويذكر الكاتب رصف الموزاييك وسبيلًا للماء ضمن الممر.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "cover",
+          "title": "الأقواس والفتحات العلوية",
+          "text": "يضع عرض سنة ٢٠٠١ الحرير ضمن فروع لها عقود مطلية بالكلس، ويذكر زخارف نباتية في السقوف وفتحات رباعية للتهوية فوق واجهات المحال.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "fabric",
+          "title": "فصل مراحل البناء والإصلاح",
+          "text": "تحتاج نسبة العقود والطلاء والزخارف إلى تواريخ مستقلة. وتساعد صور حملة ترميم وتوثيق مؤرخة على تمييز ما كان ظاهرًا سنة ٢٠٠١ من أعمال الإصلاح اللاحقة.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001",
+            "sana-homs-old-souks-trade-specialties"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-arab-souk-hisba-gate",
+      "title": "مدخل سوق الحسبة من سوق العرب في حمص القديمة",
+      "axis": "trade",
+      "also": [
+        "urban",
+        "archaeology"
+      ],
+      "period": "modern",
+      "topic": "مدخل الممر التجاري ووظيفة الوساطة بين المدينة وريفها",
+      "scope": "سوق العرب ومدخل الحسبة الجنوبي بحسب الوصف",
+      "summary": "يحدد وصف سنة ٢٠٠١ موضع اتصال سوق العرب بالحسبة، ويفتح سؤالًا عن تمييز الاسمين في قوائم الأسواق وصور المداخل.",
+      "related": [
+        "homs-garden-produce-jundi-and-khudar-markets",
+        "homs-textile-souk-south-gate-branches"
+      ],
+      "focus": "أي مدخل ظاهر في الصور والمخططات يطابق وصف العبور من سوق العرب إلى الحسبة؟",
+      "question": "homs-arab-souk-hisba-gate-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "south-gate",
+          "title": "مدخل جنوبي بين السوقين",
+          "text": "يصف الكاتب اتصال سوق العرب بممر الحسبة من مدخل جنوبي، ويذكر سقف الحسبة المصنوع من التوتياء وأقواسًا نصف دائرية ومنكسرة في الواجهات.",
+          "refs": [
+            "albayan-homs-arab-market-hisba-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "roles",
+          "title": "وظيفة الوساطة في رواية السوق",
+          "text": "يربط وصف سوق العرب نشأته بتجارة تصل بين البدو والحضر. ويعدّ إحصاء الأسواق كما نُقل سنة ٢٠٢٠ الحسبة والعرب اسمين بين مجموعة تخصصات السوق.",
+          "refs": [
+            "albayan-homs-arab-market-hisba-2001",
+            "enab-baladi-homs-market-shop-occupancy-2020"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "registers",
+          "title": "تعيين الاسم على المدخل",
+          "text": "يحتاج ضم الأسماء الواردة في الوصف إلى مخطط أو دفتر جبابةٍ يحدد أين يبدأ كل ممر. وتشكل الأقواس والرصف منطلقًا للتعرف إلى المدخل في صور السوق.",
+          "refs": [
+            "albayan-homs-arab-market-hisba-2001",
+            "enab-baladi-homs-market-shop-occupancy-2020"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-market-water-drainage-repairs-2016-2025",
+      "title": "مصارف المطر وبنية الأسواق القديمة في سجلّي تأهيل",
+      "axis": "services",
+      "also": [
+        "water",
+        "urban"
+      ],
+      "period": "recent",
+      "topic": "تسلسل تأهيل المرافق وتصريف المطر تحت الرصف",
+      "scope": "ممرات الأسواق القديمة في حمص",
+      "summary": "يتيح تقرير سنة ٢٠١٦ وخبر شباط ٢٠٢٥ تتبع الانتقال من تأهيل عام للبنية الأساسية إلى عمل يذكر المصارف المطرية والرصف.",
+      "related": [
+        "homs-nuri-souk-2001-covered-section",
+        "homs-maqbi-roof-stone-shops",
+        "homs-trade-committees-restoration-2025-2026"
+      ],
+      "focus": "ما الممرات التي شملتها الأعمال الموصوفة للمصارف المطرية في تقرير شباط ٢٠٢٥؟",
+      "question": "homs-market-water-drainage-repairs-2016-2025-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "infrastructure",
+          "title": "رفع الأنقاض قبل إعادة الخدمة",
+          "text": "يسجل تقرير البرنامج الإنمائي لسنة ٢٠١٦ إزالة الأنقاض والمخلفات من منطقة الأسواق القديمة وتأهيل جزء من بنيتها الأساسية. ويضع العمل في سياق إعادة الخدمات اللازمة لفتح المحال.",
+          "refs": [
+            "undp-homs-old-souk-rehabilitation-2016"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "drains",
+          "title": "المصارف في أخبار إعادة الرصف",
+          "text": "يذكر خبر العروبة في شباط ٢٠٢٥ أعمال المصارف المطرية استعدادًا للرصف. ويسمي في الفقرة نفسها أشغالًا في الفرو والقاسمي والكندرجية، ضمن متابعة أعمال مجلس المدينة في أكثر من فرع.",
+          "refs": [
+            "ouruba-homs-market-drains-arches-2025"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "location",
+          "title": "موضع المصرف تحت الممر",
+          "text": "يحتاج تعيين أي مصرف من أعمال ٢٠٢٥ إلى مخطط تنفيذ يبين الفرع الذي خدمه ومسار التصريف. وتفيد صور الرصف قبل التأهيل وبعده في تثبيت موضع الفتحات الظاهرة.",
+          "refs": [
+            "undp-homs-old-souk-rehabilitation-2016",
+            "ouruba-homs-market-drains-arches-2025"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-fur-market-roof-material-2025",
+      "title": "سقوف سوق الفرو من وصف الطريق القديم إلى خبر تركيب الفايبر",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "services"
+      ],
+      "period": "recent",
+      "topic": "تغير مواد تغطية السوق الموردة في الأخبار",
+      "scope": "سوق الفرو والطريق الممتد إلى خان الفيبرية",
+      "summary": "تصف قراءة سنة ٢٠٠١ موضع سوق الفرو، ثم يسمّيه خبر شباط ٢٠٢٥ فرعًا طالت أعماله إضافة ألواح الفايبر إلى السقف.",
+      "related": [
+        "homs-tailors-fibriya-khan-name",
+        "homs-silk-souk-vaults-and-ventilation",
+        "homs-nuri-souk-2001-covered-section"
+      ],
+      "focus": "ما طول القطاع الذي شهد تركيب الفايبر في سوق الفرو، وأي أجزاء سابقة من سقفه وثقها المسح؟",
+      "question": "homs-fur-market-roof-material-2025-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "route",
+          "title": "ممرّ إلى طريق خان الفيبرية",
+          "text": "يضع وصف سنة ٢٠٠١ مسار سوق الفرو بين جهتين من كتلة الأسواق حتى الطريق المؤدي إلى خان الفيبرية. ويربط تسمية الفرع بنشاط بيع الفرو الذي عرفه المكان.",
+          "refs": [
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "material",
+          "title": "أعمال شباط ٢٠٢٥",
+          "text": "تسمي العروبة تركيب أسقف الفايبر في سوق الفرو. وتورد متابعة للترميم في سنة ٢٠٢٦ استخدام ألواح ملونة في بعض الأسقف لتحسين توزيع الضوء بحسب المسؤول الذي تحدثت إليه الجهة الناقلة.",
+          "refs": [
+            "ouruba-homs-market-drains-arches-2025",
+            "rebuilding-syria-homs-market-committee-2026"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "segments",
+          "title": "حدود تغيير السقف",
+          "text": "تعيين طول القطاع الذي غطته الألواح، وما يتصل به من سقوف أقدم، يحتاج بيان كميات أو صورًا تبين الالتقاء عند مداخل الفرع. وتسمية الفايبر تظل منسوبة إلى لغة خبر الأشغال.",
+          "refs": [
+            "ouruba-homs-market-drains-arches-2025",
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-trade-committees-restoration-2025-2026",
+      "title": "لجنة أسواق حمص ودور غرفتي التجارة والصناعة في الإحياء",
+      "axis": "institutions",
+      "also": [
+        "administration",
+        "trade"
+      ],
+      "period": "recent",
+      "topic": "توزيع الأدوار بين البلدية واللجنة والغرفتين",
+      "scope": "أسواق حمص القديمة في تقارير ٢٠٢٥ و٢٠٢٦",
+      "summary": "تصف تغطية ٢٠٢٥ لجنة تنقل شؤون التجار إلى مجلس المدينة، وتسمّي متابعة ٢٠٢٦ الجهات المشاركة في مرحلة من ترميم الأسواق.",
+      "related": [
+        "homs-market-water-drainage-repairs-2016-2025",
+        "droubi-merchants-and-chamber",
+        "homs-goldsmith-souk-textile-bazarbashi-axis",
+        "homs-souk-reopening-statistics-2011-2025",
+        "homs-souk-goldsmith-bath-and-passages-2026"
+      ],
+      "focus": "أي محضر يبين توزيع مهام الإحياء التجاري والصيانة بين مجلس المدينة واللجنة والغرفتين؟",
+      "question": "homs-trade-committees-restoration-2025-2026-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "liaison",
+          "title": "اللجنة حلقة وصل",
+          "text": "تنقل سانا عن المشرفة على تنمية الأسواق أن لجنة تشكلت لتسهيل التواصل بين التجار ومجلس المدينة، وتورد في هذا السياق متابعة الإنارة والصيانة.",
+          "refs": [
+            "sana-homs-market-shops-counts-2025"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "bodies",
+          "title": "مشاركة غرفتي التجارة والصناعة",
+          "text": "يسمي ملف الترميم منظمة التنمية السورية وغرفتي تجارة حمص وصناعتها ضمن جهات المشاركة، ويرجع وصف الشراكة إلى تصريح من أمانة سر اللجنة في أيار ٢٠٢٦.",
+          "refs": [
+            "rebuilding-syria-homs-market-committee-2026",
+            "syriatv-homs-goldsmith-bath-and-passages-2026"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "records",
+          "title": "المهام المثبتة في المحاضر",
+          "text": "توضح التغطيات الجهات التي شاركت كما أُعلن عنها، ويحتاج تحديد وظائف اللجنة وأطراف تسليم الأعمال إلى قرار تشكيل ومحاضر استلام تبين اختصاص كل جهة.",
+          "refs": [
+            "sana-homs-market-shops-counts-2025",
+            "rebuilding-syria-homs-market-committee-2026"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-souk-reopening-statistics-2011-2025",
+      "title": "أعداد محال أسواق حمص قبل ٢٠١١ وفي جرد العودة سنة ٢٠٢٥",
+      "axis": "administration",
+      "also": [
+        "trade",
+        "institutions"
+      ],
+      "period": "recent",
+      "topic": "نطاق العدّ وتصنيف المحال في مصدرين",
+      "scope": "السوق المسقوف ومجموعات الأسواق التي شملتها إحصاءات البلدية",
+      "summary": "يقابل البحث تعدادًا منقولًا للسوق قبل ٢٠١١ بجرد منشور في ٢٠٢٥ يميّز المحال الأثرية وغير الأثرية وحالة التشغيل.",
+      "related": [
+        "homs-trade-committees-restoration-2025-2026",
+        "homs-naoura-market-built-transition",
+        "homs-covered-souk-october-2020-photograph"
+      ],
+      "focus": "أي فروع السوق تدخل في الإحصاءين، وكيف عُرِّفت حالة المحل المفتوح في جرد ٢٠٢٥؟",
+      "question": "homs-souk-reopening-statistics-2011-2025-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "historical",
+          "title": "السوق المسقوف قبل ٢٠١١",
+          "text": "ينقل تقرير سنة ٢٠٢٠ عن جهة الآثار إحصاءً سابقًا قدره ٨٩٠ متجرًا موزعة على ثلاثة عشر سوقًا. وترد أسماء الفروع في قائمة يربطها التقرير بكتلة السوق المسقوف.",
+          "refs": [
+            "enab-baladi-homs-market-shop-occupancy-2020"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "classes",
+          "title": "فئات جرد ٢٠٢٥",
+          "text": "تفصل تغطية سنة ٢٠٢٥ بين ٩٨١ محلًا أثريًا و١٢٠٠ محل غير أثري، وتورد ٤٧٥ و١٠٢٠ محلًا عادت للعمل في الفئتين على التوالي، وفق الأعداد المنسوبة إلى القائمين على الإحصاء.",
+          "refs": [
+            "sana-homs-market-shops-counts-2025"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "comparability",
+          "title": "ضبط حدود الجرد وحالة المحل",
+          "text": "يختلف تعريف مجموعة المحال في المصدرين، ويحتاج قياس تغير الإشغال إلى كشف يذكر عنوان كل محل، وصفته في القائمتين، وتاريخ معاينة نشاطه.",
+          "refs": [
+            "enab-baladi-homs-market-shop-occupancy-2020",
+            "sana-homs-market-shops-counts-2025"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-covered-souk-october-2020-photograph",
+      "title": "ممر السوق المسقوف في صورة مؤرخة من تشرين الأول ٢٠٢٠",
+      "axis": "memory",
+      "also": [
+        "urban",
+        "trade"
+      ],
+      "period": "recent",
+      "topic": "إسناد الصورة وتعيين ممر السوق في زمن تغير النشاط",
+      "scope": "السوق المسقوف في حمص القديمة",
+      "summary": "تعطي صورة منشورة برخصة مفتوحة شاهدًا مؤرخًا لداخل ممر من السوق المسقوف. ويتيح تقرير معاصر سياقًا لعودة نشاط بعض الأسواق آنذاك.",
+      "related": [
+        "homs-maqbi-roof-stone-shops",
+        "homs-souk-reopening-statistics-2011-2025",
+        "homs-tailoring-workshop-machine-2023"
+      ],
+      "focus": "أي فرع من فروع السوق المسقوف يظهر في لقطة ١ تشرين الأول ٢٠٢٠؟",
+      "question": "homs-covered-souk-october-2020-photograph-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "capture",
+          "title": "تأريخ اللقطة وما يظهر فيها",
+          "text": "تضع بطاقة المصوّر التقاط الصورة في ١ تشرين الأول ٢٠٢٠. يظهر فيها قبو حجري ذو فتحات علوية، وتبدو أمام بعض واجهات المحال ثياب معروضة إلى جانب أبواب معدنية مغلقة.",
+          "refs": [
+            "commons-homs-covered-souk-october-2020"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "record",
+          "title": "اللقطة والسياق المعاصر",
+          "text": "ينقل تقرير من كانون الأول ٢٠٢٠ روايات متفاوتة لأصحاب المحال عن ما عاد إلى العمل وما انتقل إلى مواقع أخرى. وتتيح الصورة معرفة هيئة الممر الملتقط في يوم واحد من الفترة التي يتناولها التقرير.",
+          "refs": [
+            "commons-homs-covered-souk-october-2020",
+            "enab-baladi-homs-market-shop-occupancy-2020"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "location",
+          "title": "موضع الوقوف داخل السوق",
+          "text": "يمكن البحث عن هذا الممر في الصور التي تُظهر الأقواس والواجهات من جهات معلومة. وتحديد سوق فرعي بعينه يتطلب علامة مكانية إضافية أو إفادة من بطاقة التصوير الأصلية.",
+          "refs": [
+            "commons-homs-covered-souk-october-2020",
+            "enab-baladi-homs-market-shop-occupancy-2020"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-tailoring-workshop-machine-2023",
+      "title": "من بيع الملابس إلى تشغيل مرسم خياطة صغير في حمص",
+      "axis": "daily",
+      "also": [
+        "trade"
+      ],
+      "period": "recent",
+      "topic": "الآلة المستأجرة والتدرب وإنتاج الملابس في شهادة مهنية",
+      "scope": "حمص، شهادة عن ورشة صغيرة منشورة في ٢٠٢٣",
+      "summary": "تذكر شهادة منشورة كيف بدأ صاحبها بآلة خياطة مستأجرة، ثم أعاد استثمار ريع البيع في معدات الورشة واستعان بعاملات خياطة.",
+      "related": [
+        "homs-tailors-fibriya-khan-name",
+        "homs-covered-souk-october-2020-photograph"
+      ],
+      "focus": "كيف كان صاحب الورشة يحصل على الأقمشة ويعرض الملابس بعد الانتقال من البيع إلى الخياطة؟",
+      "question": "homs-tailoring-workshop-machine-2023-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "machine",
+          "title": "آلة مستأجرة في بداية العمل",
+          "text": "يروي صاحب التجربة عمله في بيع الملابس قبل البدء بخياطتها. ويحكي عن استعانته بأخته في البداية واستئجاره آلة لخياطة الدفعة الأولى من الملابس.",
+          "refs": [
+            "undp-homs-tailoring-workshop-story-2023"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "activity",
+          "title": "اتساع الورشة مع البيع",
+          "text": "يذكر صاحب الورشة شراء آلة العمل وعدة آلات أخرى من عائد الملابس، ثم تشغيل خياطات في الورشة. وترد في الشهادة أيضًا مشاركة لاحقة في جلسات تدريب مهنية.",
+          "refs": [
+            "undp-homs-tailoring-workshop-story-2023"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "comparison",
+          "title": "عنوان الورشة وطرق العرض",
+          "text": "يعطي التقرير تسلسل العمل في حالة بعينها. ويحتاج بحث صلتها بالمسارات التجارية الأقدم إلى إفادة عن مواضع شراء القماش وتوزيع الثياب وكيف تغيرت في سنوات العمل.",
+          "refs": [
+            "undp-homs-tailoring-workshop-story-2023",
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-souk-goldsmith-bath-and-passages-2026",
+      "title": "حمّام الصاغة وعبارتا المعصراني والفضة في قوائم الترميم",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "institutions"
+      ],
+      "period": "recent",
+      "topic": "تعيين أبنية داخل أسواق حمص في ملفات الصون",
+      "scope": "سوق الصاغة وموضعا عبارة المعصراني وسوق الفضة",
+      "summary": "تورد تغطية أيار ٢٠٢٦ ثلاثة معالم صغيرة بأسمائها في حديث فريق الترميم، وتتيح ردّ كل اسم إلى مسح بناء أو صورة قطاع من السوق.",
+      "related": [
+        "homs-goldsmith-souk-textile-bazarbashi-axis",
+        "homs-asara-market-olive-press-name",
+        "homs-trade-committees-restoration-2025-2026"
+      ],
+      "focus": "أي خرائط تُعيّن الحمام وعبارتَي المعصراني وسوق الفضة وتصف مراحل كل بناء؟",
+      "question": "homs-souk-goldsmith-bath-and-passages-2026-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "bath",
+          "title": "الحمام الصغير في سوق الصاغة",
+          "text": "يسمي المتحدث في تقرير أيار حمامًا صغيرًا يصفه بالعثماني داخل سوق الصاغة. ويُحفظ وصف العصر في هذه المرحلة على أنه نسبة وردت في خبر أعمال الصون.",
+          "refs": [
+            "syriatv-homs-goldsmith-bath-and-passages-2026"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "passages",
+          "title": "اسما المعصراني والفضة",
+          "text": "يورد الخبر «عبارة المعصراني» ويصفها بأنها ذات طابقين، ويسجل «عبارة سوق الفضة» في القائمة نفسها. ويعيد ملف متابعة المشروع هذين الرسمين في جرد لأسماء المعالم.",
+          "refs": [
+            "syriatv-homs-goldsmith-bath-and-passages-2026",
+            "rebuilding-syria-homs-market-committee-2026"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "plans",
+          "title": "خريطة تسمّي الأبنية الثلاثة",
+          "text": "يُطلب تحديد كل اسم على مخطط الكتلة العقارية وقراءة مواده ومراحل بنائه في التقرير الإنشائي. وتساعد المقابلة على فهم دلالة لفظ عبارة عند القائمين على أعمال السوق.",
+          "refs": [
+            "syriatv-homs-goldsmith-bath-and-passages-2026",
+            "albayan-homs-gold-tailors-and-silk-2001"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-group-of-ten-dates",
+      "title": "غياث الأخرس في خبر تجمع العشرة للفنانين السوريين",
+      "axis": "people",
+      "also": [
+        "institutions",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "تعيين مشاركة فنية جماعية في مطلع السبعينيات",
+      "scope": "دمشق في قراءة التجمع الفني؛ حمص في سيرة غياث الأخرس",
+      "summary": "تتفق القراءات في ذكر غياث الأخرس ضمن تجمع العشرة، وتختلف في تأريخ التأسيس أو العرض. وتميز سيرة متحف بين ظهور الفكرة ومعرضها الأول.",
+      "related": [
+        "ghayath-akhras-printmaking-teaching",
+        "ghayath-akhras-village-one-london-1978",
+        "ghayath-akhras-homs-group-kamel-2009",
+        "ghayath-akhras-mouna-ostiwani-siwann-gallery"
+      ],
+      "focus": "أي دعوة أو خبر معاصر يسمّي تجمع العشرة ويحدّد عملًا أو معرضًا شارك فيه غياث الأخرس؟",
+      "question": "ghayath-akhras-group-of-ten-dates-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "list",
+          "title": "اسم الأخرس في قائمة التجمع",
+          "text": "تسمي دراستان غياث الأخرس بين فنانين منهم نذير نبعة ونعيم إسماعيل وعبد القادر الأرناؤوط وإلياس الزيات. وتربط دراسة الجمعيات أسماء بعضهم أيضًا بصورة في أرشيف الأرناؤوط.",
+          "refs": [
+            "atassi-ghayath-akhras-group-of-ten-dates",
+            "atassi-damascus-art-associations-ghayath-siwann",
+            "mathaf-arnaout-artists-group-background"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "time",
+          "title": "الفكرة والتأسيس والمعرض في ثلاث قراءات",
+          "text": "تضع سيرة الأرناؤوط الفكرة في ١٩٦٥ والمعرض الأول في ١٩٦٩، وتؤرخ دراسة الجمعيات إنشاء التجمع في ١٩٦٩. ويذكر «الفن السوري في باريس» محاولة التجمع في سياق ١٩٧٢، مما يستدعي مراجعة الحدث الذي يؤرخه كل نص.",
+          "refs": [
+            "atassi-ghayath-akhras-group-of-ten-dates",
+            "atassi-damascus-art-associations-ghayath-siwann",
+            "mathaf-arnaout-artists-group-background"
+          ],
+          "grade": "conflicting"
+        },
+        {
+          "id": "programme",
+          "title": "طلب سجل للعرض المشترك",
+          "text": "تذكر دراسة الجمعيات معارض في دمشق وظهور أعمال لبعض الأعضاء في بيروت سنة ١٩٧٠. ويُطلب فهرس تلك العروض لمعرفة المشاركين في كل واحد منها، واللوحات أو المطبوعات التي حملت اسم غياث.",
+          "refs": [
+            "atassi-damascus-art-associations-ghayath-siwann",
+            "mathaf-arnaout-artists-group-background",
+            "maia-akhras-village-one-1975"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-mouna-ostiwani-siwann-gallery",
+      "title": "غياث الأخرس ومنى الأسطواني وإدارة صالة صيوان",
+      "axis": "institutions",
+      "also": [
+        "people",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "أسماء القائمين على صالة عرض مبكرة ودورها في استضافة المعارض",
+      "scope": "دمشق في تاريخ صيوان، وحمص في سيرة الفنان غياث الأخرس",
+      "summary": "تنسب دراسة مؤسسة أتاسي إدارة صالة صيوان إلى غياث الأخرس ومنى الأسطواني، وتذكر عرضًا أقيم في الصالة سنة ١٩٦٥.",
+      "related": [
+        "ghayath-akhras-group-of-ten-dates",
+        "ghayath-akhras-atassi-exhibition-1993",
+        "ghayath-akhras-printmaking-teaching"
+      ],
+      "focus": "أين حُفظت دعوات صيوان وقوائم معارضها التي تثبت أسماء القائمين على إدارتها؟",
+      "question": "ghayath-akhras-mouna-ostiwani-siwann-gallery-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "venue",
+          "title": "إدارة الصالة في تاريخ الغاليريهات",
+          "text": "تعرض الدراسة صيوان ضمن صالات العرض التي ظهرت في دمشق مطلع الستينيات. وتضع نشاط الصالة بين ١٩٦٢ و١٩٦٥، وتسمي غياث الأخرس ومنى الأسطواني في وصف إدارتها.",
+          "refs": [
+            "atassi-damascus-art-associations-ghayath-siwann"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "exhibition",
+          "title": "صيوان تستقبل معرضًا سنة ١٩٦٥",
+          "text": "يورد المؤلف عرض جماعة دمشق في الصالة سنة ١٩٦٥، ويذكر ناصر شورى ومحمود حماد وإلياس الزيات في وصف أعمال التجمع. ويفتح هذا القيد بحث دور الصالة في عرض أعمال جماعات فنية ناشئة.",
+          "refs": [
+            "atassi-damascus-art-associations-ghayath-siwann"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "directories",
+          "title": "من اسم الصالة إلى برنامج معرضها",
+          "text": "يحتاج تحديد أدوار الإدارة وسنواتها الفعلية وعناوين المعارض المقامة في الصالة إلى دعوات أو إعلان صحفي أو دليلٍ معاصرٍ لأنشطتها.",
+          "refs": [
+            "atassi-damascus-art-associations-ghayath-siwann",
+            "atassi-gallery-history-archive"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "droubi-homs-trade-court-salname-1294-1296",
+      "title": "عبد الحميد والحاج سليم في ثلاثة قيود أصلية لمحكمة تجارة حمص",
+      "axis": "people",
+      "also": [
+        "trade",
+        "administration"
+      ],
+      "period": "ottoman",
+      "topic": "مقابلة أسماء الدروبي المنقولة بصيغ سجلات المحكمة المطبوعة",
+      "scope": "قضاء حمص في سالنامات ولاية سورية ١٢٩٤–١٢٩٦هـ",
+      "summary": "تبيّن ثلاث حوليات متتابعة انتقال رئاسة المحكمة من عبد الرزاق آغا إلى عبد الحميد أفندي. ويثبت فيها رسم الحاج سليم أفندي الذي يعرّفه النقل الحديث بالدروبي.",
+      "related": [
+        "droubi-merchants-and-chamber",
+        "droubi-credit-and-kin",
+        "husni-droubi-chamber-1935",
+        "homs-commercial-court-and-municipal-register-headings"
+      ],
+      "focus": "أي قرار تعيين أو محضر جلسة يورد أسماء عبد الحميد والحاج سليم كاملة إلى جانب صيغها المختصرة في السالنامة؟",
+      "question": "droubi-homs-trade-court-salname-1294-1296-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "before",
+          "title": "الحاج سليم في جدول ١٢٩٤هـ",
+          "text": "تطبع الحولية عبد الرزاق آغا رئيسًا للمحكمة، وتضع الحاج سليم أفندي وسليمان آغا ضمن الأعضاء. وتُقرأ هذه الأسماء في خانة المحكمة الواقعة قبل عنوان قضاء الحصن.",
+          "refs": [
+            "isam-homs-commerce-court-1294-110"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "next",
+          "title": "عبد الحميد في حوليتين متتابعتين",
+          "text": "يعرض جدولا ١٢٩٥هـ و١٢٩٦هـ عبد الحميد أفندي في الرئاسة، وفي صفوف الأعضاء الحاج سليم أفندي وسليمان آغا وأحمد وأسعد وميخائيل أفندي. وتتيح مطابقة رسم الألقاب تعيين الاستمرار الذي تسجله الحوليتان.",
+          "refs": [
+            "isam-homs-commerce-court-1295-100",
+            "isam-homs-commerce-court-1296-101"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "surname",
+          "title": "من الرسم المطبوع إلى تعيين اللقب",
+          "text": "تورد الجداول الأصلية الأسماء والألقاب الوظيفية بصيغ مختصرة. وينسب نشر الغرفة عبد الحميد والحاج سليم إلى الدروبي، ويعرّف سليمان بالجندي. يُطلب قيد تعيين أو ختم باسم كامل لتثبيت كل مطابقة على حدة.",
+          "refs": [
+            "isam-homs-commerce-court-1294-110",
+            "isam-homs-commerce-court-1295-100",
+            "isam-homs-commerce-court-1296-101",
+            "homs-chamber-trade-lists"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-commercial-court-and-municipal-register-headings",
+      "title": "محكمة التجارة ومجلس البلدية في صفحتين من سالنامة حمص",
+      "axis": "institutions",
+      "also": [
+        "administration",
+        "trade"
+      ],
+      "period": "ottoman",
+      "topic": "فصل صفوف كل هيئة في الجداول المتجاورة",
+      "scope": "قضاء حمص، جدولَا ١٢٩٥ و١٢٩٦هـ",
+      "summary": "تنظم سالنامة الولاية الوظائف المحلية في خانات مستقلة ضمن الصفحة الواحدة، وهو ترتيب يساعد على التحقق من الهيئة التي خدم فيها كل اسم.",
+      "related": [
+        "droubi-homs-trade-court-salname-1294-1296",
+        "droubi-merchants-and-chamber",
+        "muhyiddin-droubi-municipal-service"
+      ],
+      "focus": "أين حُفظت محاضر مجلس البلدية ومحكمة التجارة التي تقابل قوائم سالنامتَي حمص؟",
+      "question": "homs-commercial-court-and-municipal-register-headings-evidence",
+      "batch": 5,
+      "edition": 18,
+      "sections": [
+        {
+          "id": "headings",
+          "title": "موضع رأسي البلدية والمحكمة",
+          "text": "يتلو جدولَ مجلس البلدية عنوان مستقل لمحكمة التجارة في حوليتَي ١٢٩٥ و١٢٩٦هـ. ويظهر بين عناوين وظائف القضاء أيضًا مجلس الدعاوى وكتابة الوقوعات.",
+          "refs": [
+            "isam-homs-commerce-court-1295-100",
+            "isam-homs-commerce-court-1296-101"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "roles",
+          "title": "اسم الرئيس وصف الكاتب",
+          "text": "تسمي الصفحتان يحيى آغا في صدر جدول البلدية وعبد الحميد أفندي في صدر جدول المحكمة. وتظهر صفة الكاتب في خاتمة صفوف الأعضاء، مما يبين وظيفة الاسم عند نسخ القائمة.",
+          "refs": [
+            "isam-homs-commerce-court-1295-100",
+            "isam-homs-commerce-court-1296-101"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "minutes",
+          "title": "السجل السنوي ومحضر الجلسة",
+          "text": "تثبت الصفحة توزيع الأسماء في قوائم الولاية. ويحتاج وصف العمل الذي قام به كل مجلس أو إجراءات تعيين أعضائه إلى محضر أو قرار مؤرخ يمكن وصله بالجدول.",
+          "refs": [
+            "isam-homs-commerce-court-1295-100",
+            "isam-homs-commerce-court-1296-101",
+            "homs-chamber-trade-lists"
           ],
           "grade": "unresolved"
         }
@@ -16760,6 +17942,231 @@
         "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
         "syrmh-alifba-syrian-american-experts-1947"
       ]
+    },
+    {
+      "id": "homs-nuri-souk-2001-covered-section-evidence",
+      "title": "أين تبدأ وتنتهي المسافة المغطاة البالغة ٧٥ مترًا في وصف سوق النوري سنة ٢٠٠١؟",
+      "period": "modern",
+      "summary": "يربط وصف سنة ٢٠٠١ طول السقف وارتفاعه بقطاع من سوق النوري، ويذكر ارتفاعًا آخر خاصًا بالمحال المتقابلة.",
+      "next": "يُطلب المخطط الذي استُمدت منه الأبعاد، وتُقابل تفاصيل الرصف والواجهات بما تظهره الصور المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-nuri-covered-length-2001",
+        "sha-nuri-suq"
+      ]
+    },
+    {
+      "id": "homs-textile-souk-south-gate-branches-evidence",
+      "title": "أين كانت مداخل فروع سوق المنسوجات بالنسبة إلى الباب الجنوبي للجامع النوري؟",
+      "period": "modern",
+      "summary": "يضع وصف الأسواق محور المنسوجات قبالة الباب الجنوبي، ويسمي الفروع على جانبيه، مما يساعد في مقابلة أسماء السوق بمداخل الجامع.",
+      "next": "تُقابل لقطات الأبواب المؤرخة بمخطط السوق، وتُثبت الجهة التي يتخذها كل وصف مرجعًا له.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-textile-and-press-market-2001",
+        "sha-nuri-entry",
+        "sana-homs-old-souks-trade-specialties"
+      ]
+    },
+    {
+      "id": "homs-asara-market-olive-press-name-evidence",
+      "title": "أي سجل ملكية أو حرفة يحدد موضع معصرة الزيتون التي سُمّي باسمها سوق المعصرة؟",
+      "period": "modern",
+      "summary": "ينسب وصف سنة ٢٠٠١ اسم فرع السوق إلى معصرة للزيتون، ويعطي عدد المحال وبعض عناصر الواجهات فيه.",
+      "next": "تُطلب عقود الخان أو الدكاكين وملفات الرخص في محور المنسوجات، وتُقابل أرقام الواجهات بالمعاينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-textile-and-press-market-2001"
+      ]
+    },
+    {
+      "id": "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
+      "title": "أين تنتهي محال الصاغة عند البازرباشي في السجلات التجارية المؤرخة؟",
+      "period": "modern",
+      "summary": "تعيّن قراءة سنة ٢٠٠١ موقع تجار الذهب ضمن الأسواق المتصلة، وتسجّل مادة الرصف وطريقة تغطية الممر في تاريخ الوصف.",
+      "next": "تُفحص سجلات تراخيص المحال وحصر الحرف، وتُطابق أسماء الزوايا والأبواب بما يورده المخطط.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-gold-tailors-and-silk-2001",
+        "sana-homs-old-souks-trade-specialties",
+        "bazarbashi-souks-encyclopedia"
+      ]
+    },
+    {
+      "id": "homs-tailors-fibriya-khan-name-evidence",
+      "title": "أي قيد وقف أو ملكية يعيّن خان الفيبرية وعلاقته بمحلات الخياطين والتنجيد؟",
+      "period": "modern",
+      "summary": "يزاوج وصف سنة ٢٠٠١ بين اسم الخياطين واسم الفيبرية في ممر قريب من الخان، ويميّز ما كان يجري فيه من أعمال الخياطة والتنجيد.",
+      "next": "تُراجع دلائل المحال وسجلات عقار الخان، وتُطابق صيغ الفيبرية والفِبْرية إن اختلف رسمها في الوثائق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-gold-tailors-and-silk-2001",
+        "sana-homs-old-souks-trade-specialties"
+      ]
+    },
+    {
+      "id": "homs-silk-souk-vaults-and-ventilation-evidence",
+      "title": "أي صور أو مقاطع تبيّن موضع فتحات التهوية والسبيل في سوق الحرير قبل أعمال الترميم؟",
+      "period": "modern",
+      "summary": "توثق معاينة منشورة سنة ٢٠٠١ الرصف والقبوات والفتحات في سوق الحرير والأسواق المجاورة، وتحدد معلمًا مائيًا في الممر.",
+      "next": "تُراجع ملفات ترميم السوق وصور سطوحه وواجهاته، وتُعيّن العناصر المذكورة في الوصف على مقطع معماري.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-gold-tailors-and-silk-2001",
+        "sana-homs-old-souks-trade-specialties"
+      ]
+    },
+    {
+      "id": "homs-arab-souk-hisba-gate-evidence",
+      "title": "أي مدخل ظاهر في الصور والمخططات يطابق وصف العبور من سوق العرب إلى الحسبة؟",
+      "period": "modern",
+      "summary": "يحدد وصف سنة ٢٠٠١ موضع اتصال سوق العرب بالحسبة، ويفتح سؤالًا عن تمييز الاسمين في قوائم الأسواق وصور المداخل.",
+      "next": "تُطابق الأسماء المكتوبة في سجلات الحرف وأسواق الخضر مع اتجاه المدخل وأشكال واجهاته.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-arab-market-hisba-2001",
+        "enab-baladi-homs-market-shop-occupancy-2020"
+      ]
+    },
+    {
+      "id": "homs-market-water-drainage-repairs-2016-2025-evidence",
+      "title": "ما الممرات التي شملتها الأعمال الموصوفة للمصارف المطرية في تقرير شباط ٢٠٢٥؟",
+      "period": "recent",
+      "summary": "يتيح تقرير سنة ٢٠١٦ وخبر شباط ٢٠٢٥ تتبع الانتقال من تأهيل عام للبنية الأساسية إلى عمل يذكر المصارف المطرية والرصف.",
+      "next": "تُطلب مخططات تنفيذ الصرف وتواريخ التسليم، وتُقارن بأعمال البنية الأساسية الموثقة سنة ٢٠١٦.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "undp-homs-old-souk-rehabilitation-2016",
+        "ouruba-homs-market-drains-arches-2025"
+      ]
+    },
+    {
+      "id": "homs-fur-market-roof-material-2025-evidence",
+      "title": "ما طول القطاع الذي شهد تركيب الفايبر في سوق الفرو، وأي أجزاء سابقة من سقفه وثقها المسح؟",
+      "period": "recent",
+      "summary": "تصف قراءة سنة ٢٠٠١ موضع سوق الفرو، ثم يسمّيه خبر شباط ٢٠٢٥ فرعًا طالت أعماله إضافة ألواح الفايبر إلى السقف.",
+      "next": "تُقابل أوصاف التغطية بملف الأعمال وصور تحمل تاريخًا وموضعًا واضحين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "albayan-homs-gold-tailors-and-silk-2001",
+        "ouruba-homs-market-drains-arches-2025",
+        "rebuilding-syria-homs-market-committee-2026"
+      ]
+    },
+    {
+      "id": "homs-trade-committees-restoration-2025-2026-evidence",
+      "title": "أي محضر يبين توزيع مهام الإحياء التجاري والصيانة بين مجلس المدينة واللجنة والغرفتين؟",
+      "period": "recent",
+      "summary": "تصف تغطية ٢٠٢٥ لجنة تنقل شؤون التجار إلى مجلس المدينة، وتسمّي متابعة ٢٠٢٦ الجهات المشاركة في مرحلة من ترميم الأسواق.",
+      "next": "تُراجع قرارات التشكيل وبلاغات غرفتي التجارة والصناعة ومحاضر تنفيذ أعمال الفروع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-market-shops-counts-2025",
+        "rebuilding-syria-homs-market-committee-2026",
+        "syriatv-homs-goldsmith-bath-and-passages-2026"
+      ]
+    },
+    {
+      "id": "homs-souk-reopening-statistics-2011-2025-evidence",
+      "title": "أي فروع السوق تدخل في الإحصاءين، وكيف عُرِّفت حالة المحل المفتوح في جرد ٢٠٢٥؟",
+      "period": "recent",
+      "summary": "يقابل البحث تعدادًا منقولًا للسوق قبل ٢٠١١ بجرد منشور في ٢٠٢٥ يميّز المحال الأثرية وغير الأثرية وحالة التشغيل.",
+      "next": "تُراجع لوائح الفروع وسجلات الكشف الميداني وتعريف الصفة الأثرية في جداول البلدية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "enab-baladi-homs-market-shop-occupancy-2020",
+        "sana-homs-market-shops-counts-2025"
+      ]
+    },
+    {
+      "id": "homs-covered-souk-october-2020-photograph-evidence",
+      "title": "أي فرع من فروع السوق المسقوف يظهر في لقطة ١ تشرين الأول ٢٠٢٠؟",
+      "period": "recent",
+      "summary": "تعطي صورة منشورة برخصة مفتوحة شاهدًا مؤرخًا لداخل ممر من السوق المسقوف. ويتيح تقرير معاصر سياقًا لعودة نشاط بعض الأسواق آنذاك.",
+      "next": "تُطابق الواجهات وعمق الممر مع صور أرشيفية مؤرخة وخريطة مبينات الفروع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "commons-homs-covered-souk-october-2020",
+        "enab-baladi-homs-market-shop-occupancy-2020"
+      ]
+    },
+    {
+      "id": "homs-tailoring-workshop-machine-2023-evidence",
+      "title": "كيف كان صاحب الورشة يحصل على الأقمشة ويعرض الملابس بعد الانتقال من البيع إلى الخياطة؟",
+      "period": "recent",
+      "summary": "تذكر شهادة منشورة كيف بدأ صاحبها بآلة خياطة مستأجرة، ثم أعاد استثمار ريع البيع في معدات الورشة واستعان بعاملات خياطة.",
+      "next": "تُطلب مقابلات مهنية منشورة عن شراء القماش وتوزيع الإنتاج، وتُقابل بخرائط أسواق المنسوجات المعاصرة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "undp-homs-tailoring-workshop-story-2023",
+        "albayan-homs-gold-tailors-and-silk-2001"
+      ]
+    },
+    {
+      "id": "homs-souk-goldsmith-bath-and-passages-2026-evidence",
+      "title": "أي خرائط تُعيّن الحمام وعبارتَي المعصراني وسوق الفضة وتصف مراحل كل بناء؟",
+      "period": "recent",
+      "summary": "تورد تغطية أيار ٢٠٢٦ ثلاثة معالم صغيرة بأسمائها في حديث فريق الترميم، وتتيح ردّ كل اسم إلى مسح بناء أو صورة قطاع من السوق.",
+      "next": "تُراجع كشوف الترميم والمقاطع والصور الموقّعة من فريق المسح، ويُضبط الاسم المحلي لكل منشأة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syriatv-homs-goldsmith-bath-and-passages-2026",
+        "rebuilding-syria-homs-market-committee-2026",
+        "albayan-homs-gold-tailors-and-silk-2001"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-group-of-ten-dates-evidence",
+      "title": "أي دعوة أو خبر معاصر يسمّي تجمع العشرة ويحدّد عملًا أو معرضًا شارك فيه غياث الأخرس؟",
+      "period": "modern",
+      "summary": "تتفق القراءات في ذكر غياث الأخرس ضمن تجمع العشرة، وتختلف في تأريخ التأسيس أو العرض. وتميز سيرة متحف بين ظهور الفكرة ومعرضها الأول.",
+      "next": "تُراجع دعوات المعارض في أوائل السبعينيات وفهارس الفنون السورية، مع ضبط تأريخ التجمع ومعنى عضويته.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-ghayath-akhras-group-of-ten-dates",
+        "atassi-damascus-art-associations-ghayath-siwann",
+        "mathaf-arnaout-artists-group-background",
+        "maia-akhras-village-one-1975"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-mouna-ostiwani-siwann-gallery-evidence",
+      "title": "أين حُفظت دعوات صيوان وقوائم معارضها التي تثبت أسماء القائمين على إدارتها؟",
+      "period": "modern",
+      "summary": "تنسب دراسة مؤسسة أتاسي إدارة صالة صيوان إلى غياث الأخرس ومنى الأسطواني، وتذكر عرضًا أقيم في الصالة سنة ١٩٦٥.",
+      "next": "تُراجع صور عروض جماعة دمشق وفهارس الصالات والإعلانات الصحفية بين ١٩٦٢ و١٩٦٥.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-damascus-art-associations-ghayath-siwann",
+        "atassi-gallery-history-archive"
+      ]
+    },
+    {
+      "id": "droubi-homs-trade-court-salname-1294-1296-evidence",
+      "title": "أي قرار تعيين أو محضر جلسة يورد أسماء عبد الحميد والحاج سليم كاملة إلى جانب صيغها المختصرة في السالنامة؟",
+      "period": "ottoman",
+      "summary": "تبيّن ثلاث حوليات متتابعة انتقال رئاسة المحكمة من عبد الرزاق آغا إلى عبد الحميد أفندي. ويثبت فيها رسم الحاج سليم أفندي الذي يعرّفه النقل الحديث بالدروبي.",
+      "next": "تُقابل صفحات ١١٠ و١٠٠ و١٠١ بمحاضر المحكمة وأختام أعضائها، وتُوثق الأسماء الكاملة حيث يثبتها الأصل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-commerce-court-1294-110",
+        "isam-homs-commerce-court-1295-100",
+        "isam-homs-commerce-court-1296-101",
+        "homs-chamber-trade-lists"
+      ]
+    },
+    {
+      "id": "homs-commercial-court-and-municipal-register-headings-evidence",
+      "title": "أين حُفظت محاضر مجلس البلدية ومحكمة التجارة التي تقابل قوائم سالنامتَي حمص؟",
+      "period": "ottoman",
+      "summary": "تنظم سالنامة الولاية الوظائف المحلية في خانات مستقلة ضمن الصفحة الواحدة، وهو ترتيب يساعد على التحقق من الهيئة التي خدم فيها كل اسم.",
+      "next": "تُراجع عناوين المراسلات الإدارية وسجلات المحكمة، وتُطابق صفة كل اسم قبل بناء تسلسل زمني للوظائف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-commerce-court-1295-100",
+        "isam-homs-commerce-court-1296-101",
+        "homs-chamber-trade-lists"
+      ]
     }
   ],
   "releases": [
@@ -16847,6 +18254,11 @@
       "edition": 17,
       "count": 15,
       "notes": "اكتملت الدفعة الرابعة بدراسات العاصي وبساتين حمص وعمران الرستن، وأُضيفت صورتان جويتان مرخصتان من ١٩٣٢ و١٩٣٤. ووُسّع توثيق سوق الجندي ودوحة الميماس وتاريخ تكليف علاء الدين الدروبي. وأُضيفت إلى الدفعة السادسة دراسة عن جميل الأخرس في خبر وفد الزراعة."
+    },
+    {
+      "edition": 18,
+      "count": 18,
+      "notes": "توسعت الدفعة الخامسة بدراسات سوق النوري وفروعه والمهن وأعمال التأهيل، وأضيفت صورة مرخّصة من ٢٠٢٠. وربطت دراسات الأسرة ثلاثة أصول لسالنامة محكمة تجارة حمص بملف الدروبي، ووثقت اسم غياث الأخرس في إدارة صيوان وتجمع العشرة."
     }
   ]
 }

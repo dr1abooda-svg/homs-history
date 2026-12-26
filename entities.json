@@ -126,7 +126,9 @@
       "bahiri-homs-new-street-1902",
       "thamarat-411-homs-roads",
       "ottoman-national-roads-company-account",
-      "alraafed-homs-five-roads-basin"
+      "alraafed-homs-five-roads-basin",
+      "isam-homs-commerce-court-1295-100",
+      "isam-homs-commerce-court-1296-101"
     ],
     "places": [
       "homs",
@@ -143,12 +145,14 @@
       "bahiri-droubi-new-street",
       "droubi-national-roads-1883",
       "homs-five-roads-fountain-droubi",
-      "abdulhamid-droubi-canal-maintenance-and-water-plan"
+      "abdulhamid-droubi-canal-maintenance-and-water-plan",
+      "droubi-homs-trade-court-salname-1294-1296"
     ],
     "events": [
       "droubi-istanbul-1889",
       "droubi-palace-visit-1910",
-      "bell-droubi-meeting-1905"
+      "bell-droubi-meeting-1905",
+      "homs-commerce-court-1295-yearbook"
     ],
     "links": [
       {
@@ -607,15 +611,21 @@
     "relation": "ينسب ناشر عريضة ١٩٠١ عبد الخالق إلى سليم آغا. يبقى سند البنوة المستقل مطلوبًا.",
     "refs": [
       "homs-chamber-trade-lists",
-      "homs-petition-sanjak-1901"
+      "homs-petition-sanjak-1901",
+      "isam-homs-commerce-court-1294-110",
+      "isam-homs-commerce-court-1295-100",
+      "isam-homs-commerce-court-1296-101"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "droubi-merchants-and-chamber"
+      "droubi-merchants-and-chamber",
+      "droubi-homs-trade-court-salname-1294-1296"
     ],
-    "events": [],
+    "events": [
+      "homs-commerce-court-1295-yearbook"
+    ],
     "links": []
   },
   {
@@ -1177,7 +1187,10 @@
       "maia-akhras-village-one-1975",
       "nyu-contemporary-arab-graphics-1978-finding-aid",
       "aljasrah-ghayath-akhras-printmaking-teaching",
-      "israk-syrian-printmaking-ghayath-teaching"
+      "israk-syrian-printmaking-ghayath-teaching",
+      "atassi-damascus-art-associations-ghayath-siwann",
+      "mathaf-arnaout-artists-group-background",
+      "atassi-ghayath-akhras-group-of-ten-dates"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1185,7 +1198,9 @@
       "ghayath-akhras-homs-early-studios",
       "ghayath-akhras-homs-group-kamel-2009",
       "ghayath-akhras-village-one-london-1978",
-      "ghayath-akhras-printmaking-teaching"
+      "ghayath-akhras-printmaking-teaching",
+      "ghayath-akhras-group-of-ten-dates",
+      "ghayath-akhras-mouna-ostiwani-siwann-gallery"
     ],
     "places": [
       "homs",

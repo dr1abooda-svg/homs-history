@@ -193,7 +193,13 @@
       "homs-garden-dress-and-irrigated-work",
       "alaeddin-droubi-cabinet-dates-july-1920",
       "mimas-magazine-mary-shaqra-homs-1928",
-      "jamil-akhras-homs-agriculture-tour-1947"
+      "jamil-akhras-homs-agriculture-tour-1947",
+      "droubi-homs-trade-court-salname-1294-1296",
+      "homs-commercial-court-and-municipal-register-headings",
+      "homs-souk-reopening-statistics-2011-2025",
+      "ghayath-akhras-group-of-ten-dates",
+      "ghayath-akhras-mouna-ostiwani-siwann-gallery",
+      "homs-tailoring-workshop-machine-2023"
     ],
     "sources": [
       "yaqut-homs",
@@ -466,7 +472,17 @@
       "tarrazi-mimas-journal-homs-1928",
       "syrianprints-mary-shaqra-douha-2013",
       "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
-      "syrmh-alifba-syrian-american-experts-1947"
+      "syrmh-alifba-syrian-american-experts-1947",
+      "isam-homs-commerce-court-1294-110",
+      "isam-homs-commerce-court-1295-100",
+      "isam-homs-commerce-court-1296-101",
+      "enab-baladi-homs-market-shop-occupancy-2020",
+      "sana-homs-market-shops-counts-2025",
+      "atassi-ghayath-akhras-group-of-ten-dates",
+      "atassi-damascus-art-associations-ghayath-siwann",
+      "mathaf-arnaout-artists-group-background",
+      "undp-homs-tailoring-workshop-story-2023",
+      "albayan-homs-gold-tailors-and-silk-2001"
     ],
     "questions": [
       "aboud-prints",
@@ -638,7 +654,13 @@
       "homs-garden-dress-and-irrigated-work-evidence",
       "alaeddin-droubi-cabinet-dates-july-1920-evidence",
       "mimas-magazine-mary-shaqra-homs-1928-evidence",
-      "jamil-akhras-homs-agriculture-tour-1947-evidence"
+      "jamil-akhras-homs-agriculture-tour-1947-evidence",
+      "droubi-homs-trade-court-salname-1294-1296-evidence",
+      "homs-commercial-court-and-municipal-register-headings-evidence",
+      "homs-souk-reopening-statistics-2011-2025-evidence",
+      "ghayath-akhras-group-of-ten-dates-evidence",
+      "ghayath-akhras-mouna-ostiwani-siwann-gallery-evidence",
+      "homs-tailoring-workshop-machine-2023-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -886,7 +908,14 @@
       "homs-rushdiye-classes-1895",
       "homs-market-palmyra-gates",
       "emesa-sun-temple-site-archaeological-debate",
-      "homs-garden-produce-jundi-and-khudar-markets"
+      "homs-garden-produce-jundi-and-khudar-markets",
+      "homs-nuri-souk-2001-covered-section",
+      "homs-textile-souk-south-gate-branches",
+      "homs-goldsmith-souk-textile-bazarbashi-axis",
+      "homs-arab-souk-hisba-gate",
+      "homs-silk-souk-vaults-and-ventilation",
+      "homs-asara-market-olive-press-name",
+      "homs-tailors-fibriya-khan-name"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -898,12 +927,26 @@
       "sharjah-emesa-two-epigrams-2024",
       "gis-emesa-oval-temple-location",
       "ifpo-boissiere-homs-jundi-khudar-markets",
-      "boissiere-gardens"
+      "boissiere-gardens",
+      "albayan-homs-nuri-covered-length-2001",
+      "albayan-homs-textile-and-press-market-2001",
+      "sana-homs-old-souks-trade-specialties",
+      "albayan-homs-gold-tailors-and-silk-2001",
+      "bazarbashi-souks-encyclopedia",
+      "albayan-homs-arab-market-hisba-2001",
+      "enab-baladi-homs-market-shop-occupancy-2020"
     ],
     "questions": [
       "nuri-camera-sites",
       "emesa-sun-temple-site-archaeological-debate-evidence",
-      "homs-garden-produce-jundi-and-khudar-markets-evidence"
+      "homs-garden-produce-jundi-and-khudar-markets-evidence",
+      "homs-nuri-souk-2001-covered-section-evidence",
+      "homs-textile-souk-south-gate-branches-evidence",
+      "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
+      "homs-arab-souk-hisba-gate-evidence",
+      "homs-silk-souk-vaults-and-ventilation-evidence",
+      "homs-asara-market-olive-press-name-evidence",
+      "homs-tailors-fibriya-khan-name-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -1443,14 +1486,22 @@
     "description": "ترد تسمية الجامع في قراءة عريضة ١٨٨٩، وتصف موسوعة الآثار حوله مواضع تجارية متخصصة.",
     "precision": "تعيين نصي للجوار. تُطلب خريطة الأسواق لتعيين حدودها وتاريخ كل استعمال.",
     "articles": [
-      "homs-bazarbashi-market-neighbors"
+      "homs-bazarbashi-market-neighbors",
+      "homs-goldsmith-souk-textile-bazarbashi-axis",
+      "homs-souk-goldsmith-bath-and-passages-2026"
     ],
     "sources": [
       "bazarbashi-souks-encyclopedia",
-      "homs-ihsan-support-1889"
+      "homs-ihsan-support-1889",
+      "albayan-homs-gold-tailors-and-silk-2001",
+      "sana-homs-old-souks-trade-specialties",
+      "syriatv-homs-goldsmith-bath-and-passages-2026",
+      "rebuilding-syria-homs-market-committee-2026"
     ],
     "questions": [
-      "homs-bazarbashi-shops-map"
+      "homs-bazarbashi-shops-map",
+      "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
+      "homs-souk-goldsmith-bath-and-passages-2026-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -1867,17 +1918,37 @@
     "area": "city",
     "articles": [
       "homs-maqbi-roof-stone-shops",
-      "homs-silk-qaysariyya-weaving"
+      "homs-silk-qaysariyya-weaving",
+      "homs-covered-souk-october-2020-photograph",
+      "homs-market-water-drainage-repairs-2016-2025",
+      "homs-trade-committees-restoration-2025-2026",
+      "homs-souk-reopening-statistics-2011-2025",
+      "homs-souk-goldsmith-bath-and-passages-2026",
+      "homs-fur-market-roof-material-2025"
     ],
     "sources": [
       "sana-homs-maqbi-market-structure",
       "sana-homs-maqbi-market-chronology",
       "bell-b131-homs-market",
-      "gueno-homs-silk-qaysariyya"
+      "gueno-homs-silk-qaysariyya",
+      "commons-homs-covered-souk-october-2020",
+      "enab-baladi-homs-market-shop-occupancy-2020",
+      "undp-homs-old-souk-rehabilitation-2016",
+      "ouruba-homs-market-drains-arches-2025",
+      "sana-homs-market-shops-counts-2025",
+      "rebuilding-syria-homs-market-committee-2026",
+      "syriatv-homs-goldsmith-bath-and-passages-2026",
+      "albayan-homs-gold-tailors-and-silk-2001"
     ],
     "questions": [
       "homs-maqbi-roof-stone-shops-evidence",
-      "homs-silk-qaysariyya-weaving-evidence"
+      "homs-silk-qaysariyya-weaving-evidence",
+      "homs-covered-souk-october-2020-photograph-evidence",
+      "homs-market-water-drainage-repairs-2016-2025-evidence",
+      "homs-trade-committees-restoration-2025-2026-evidence",
+      "homs-souk-reopening-statistics-2011-2025-evidence",
+      "homs-souk-goldsmith-bath-and-passages-2026-evidence",
+      "homs-fur-market-roof-material-2025-evidence"
     ],
     "lat": null,
     "lon": null
@@ -2164,6 +2235,102 @@
     ],
     "questions": [
       "homs-garden-produce-jundi-and-khudar-markets-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-nuri-textile-souks",
+    "name": "سوق المنسوجات قرب الجامع النوري",
+    "aliases": [
+      "سوق المنسوجات",
+      "فرع المعصرة"
+    ],
+    "kind": "محور تجاري",
+    "description": "يُوصل وصف سنة ٢٠٠١ سوق المنسوجات بالنوري ويضعه قبالة الباب الجنوبي للجامع، ويذكر فروعًا عدة في جواره.",
+    "precision": "موضع وصفي في نطاق الجامع والسوق. يُطلب مخطط المحال لتعيين نقاط دخول الفروع.",
+    "area": "city",
+    "articles": [
+      "homs-nuri-souk-2001-covered-section",
+      "homs-textile-souk-south-gate-branches",
+      "homs-goldsmith-souk-textile-bazarbashi-axis",
+      "homs-asara-market-olive-press-name",
+      "homs-silk-souk-vaults-and-ventilation"
+    ],
+    "sources": [
+      "albayan-homs-nuri-covered-length-2001",
+      "sha-nuri-suq",
+      "albayan-homs-textile-and-press-market-2001",
+      "sha-nuri-entry",
+      "sana-homs-old-souks-trade-specialties",
+      "albayan-homs-gold-tailors-and-silk-2001",
+      "bazarbashi-souks-encyclopedia"
+    ],
+    "questions": [
+      "homs-nuri-souk-2001-covered-section-evidence",
+      "homs-textile-souk-south-gate-branches-evidence",
+      "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
+      "homs-asara-market-olive-press-name-evidence",
+      "homs-silk-souk-vaults-and-ventilation-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-fibriya-tailors-souk",
+    "name": "سوق الخياطين وخان الفيبرية",
+    "aliases": [
+      "سوق الفيبرية",
+      "سوق العبي والخياطين"
+    ],
+    "kind": "سوق تاريخي",
+    "description": "يضعه الوصف بمحاذاة سوق المنسوجات إلى الغرب، وينسب أحد أسمائه إلى خان قريب يحمل اسم الفيبرية.",
+    "precision": "تعيين بالعلاقة المكانية؛ يُطلب أصل قيد الخان وخريطة الممرات.",
+    "area": "city",
+    "articles": [
+      "homs-tailors-fibriya-khan-name",
+      "homs-silk-souk-vaults-and-ventilation",
+      "homs-fur-market-roof-material-2025"
+    ],
+    "sources": [
+      "albayan-homs-gold-tailors-and-silk-2001",
+      "sana-homs-old-souks-trade-specialties",
+      "ouruba-homs-market-drains-arches-2025",
+      "rebuilding-syria-homs-market-committee-2026"
+    ],
+    "questions": [
+      "homs-tailors-fibriya-khan-name-evidence",
+      "homs-silk-souk-vaults-and-ventilation-evidence",
+      "homs-fur-market-roof-material-2025-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-goldsmith-and-silver-passages",
+    "name": "سوق الصاغة وممرات صناعة الحلي",
+    "aliases": [
+      "سوق الصاغة",
+      "عبارة سوق الفضة"
+    ],
+    "kind": "سوق تاريخي ومعالم مجاورة",
+    "description": "يقع سوق الصاغة في الوصف بين المنسوجات والبازرباشي. وسمّت تغطية الترميم حمامًا صغيرًا وعبارة سوق الفضة ضمن معالم الأسواق.",
+    "precision": "يُطلب مخطط يميز ممر السوق عن مواضع الأبنية التي تذكرها الأوصاف الحديثة.",
+    "area": "city",
+    "articles": [
+      "homs-goldsmith-souk-textile-bazarbashi-axis",
+      "homs-souk-goldsmith-bath-and-passages-2026"
+    ],
+    "sources": [
+      "albayan-homs-gold-tailors-and-silk-2001",
+      "sana-homs-old-souks-trade-specialties",
+      "bazarbashi-souks-encyclopedia",
+      "syriatv-homs-goldsmith-bath-and-passages-2026",
+      "rebuilding-syria-homs-market-committee-2026"
+    ],
+    "questions": [
+      "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
+      "homs-souk-goldsmith-bath-and-passages-2026-evidence"
     ],
     "lat": null,
     "lon": null

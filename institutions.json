@@ -546,5 +546,45 @@
       "homs-dawhat-mimas-first-issue-1928"
     ],
     "people": []
+  },
+  {
+    "id": "homs-old-market-development-committee",
+    "title": "لجنة تنمية أسواق حمص الأثرية",
+    "type": "لجنة محلية",
+    "summary": "تعرض تغطيتان صلتها بمجلس المدينة والتجار وتذكران جهات التأهيل في ٢٠٢٥ و٢٠٢٦.",
+    "places": [
+      "homs-maqbi-market"
+    ],
+    "articles": [
+      "homs-trade-committees-restoration-2025-2026",
+      "homs-souk-reopening-statistics-2011-2025",
+      "homs-market-water-drainage-repairs-2016-2025",
+      "homs-souk-goldsmith-bath-and-passages-2026"
+    ],
+    "docs": [
+      "sana-homs-market-shops-counts-2025",
+      "rebuilding-syria-homs-market-committee-2026"
+    ],
+    "events": [],
+    "people": []
+  },
+  {
+    "id": "siwann-damascus-gallery",
+    "title": "صالة صيوان",
+    "type": "صالة عرض فني",
+    "summary": "تنسب دراسة تاريخ الجمعيات إدارة صيوان إلى غياث الأخرس ومنى الأسطواني، وتذكر عرض جماعة دمشق سنة ١٩٦٥.",
+    "places": [],
+    "articles": [
+      "ghayath-akhras-mouna-ostiwani-siwann-gallery"
+    ],
+    "docs": [
+      "atassi-damascus-art-associations-ghayath-siwann"
+    ],
+    "events": [
+      "siwann-damascus-group-show-1965"
+    ],
+    "people": [
+      "ghayath-akhras"
+    ]
   }
 ]
