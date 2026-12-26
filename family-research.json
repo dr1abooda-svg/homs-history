@@ -476,13 +476,96 @@
         "gap": "تُطلب خريطة أسماء أو سجلات طابو لإثبات اتفاق الموضعين وتاريخ الملك.",
         "question": "bell-droubi-place-spelling"
       }
+    },
+    {
+      "id": "droubi-court-and-chamber",
+      "section": "history",
+      "text": "تحيل القائمة المنشورة إلى ذكر سليم آغا الدروبي في محكمة التجارة، وتضع عبد الحميد في رئاسة المحكمة وسعيدًا في قائمة أعضاء غرفة الزراعة والتجارة أواخر القرن التاسع عشر.",
+      "refs": [
+        "homs-chamber-trade-lists"
+      ],
+      "profile": "salim-agha-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-chamber-trade-lists",
+            "type": "text",
+            "locator": "جدول المحكمة، وجداول رؤساء الغرفة، والمراجع أسفل البحث"
+          }
+        ],
+        "gap": "تبقى صفحات السالنامات ومحاضر الغرفة مطلوبة لضبط تسلسل الولايات وصيغ الأسماء.",
+        "question": "droubi-chamber-names"
+      }
+    },
+    {
+      "id": "droubi-two-names-1901",
+      "section": "branches",
+      "text": "تقرأ قائمة أختام عريضة سنة ١٩٠١ اسمَي الحاج عبد الرحمن الدروبي وعبد الرحيم الدروبي. حُفظ لكل اسم قيد مستقل بحسب ترتيبه في القراءة المنشورة.",
+      "refs": [
+        "homs-petition-sanjak-1901"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-petition-sanjak-1901",
+            "type": "excerpt",
+            "locator": "صورة العريضة والترجمة وقائمة الأسماء المطابقة في النسخة المنشورة"
+          }
+        ],
+        "gap": "تعيين الختم واسم الأب يسبق أي وصل بفرع من فروع الأسرة.",
+        "question": "droubi-chamber-names"
+      }
+    },
+    {
+      "id": "tell-nebi-mend-land-reference",
+      "section": "places",
+      "text": "تذكر بيل ملكًا لعبد الحميد الدروبي في موضع تسميه Tell Mendel. تساعد يوميتها السابقة ووصف أكسفورد في ضبط اسم التل والجهة.",
+      "refs": [
+        "bell-droubi-autograph"
+      ],
+      "profile": "abdulhamid-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "bell-droubi-autograph",
+            "type": "original",
+            "locator": "GB/2/9/3/10 · صورة IIIF ذات المعرّف p21051coll46:1229 · الأسطر الوسطى"
+          }
+        ],
+        "gap": "حدود الملك وتعيين مواضع القطع وتسلسلها إلى قيود الإصلاح الزراعي قيد التحقيق.",
+        "question": "nebi-mend-estate-boundaries"
+      }
+    },
+    {
+      "id": "umar-trader-1862",
+      "section": "history",
+      "text": "تضع القراءة المنشورة لكتاب أعيان حمص سنة ١٨٦٢ اسمه ضمن التجار. وتحفظ البطاقة احتمال المطابقة مع الاسم الوارد في نسب عبد الحميد بوصفه سؤالًا.",
+      "refs": [
+        "homs-currency-petitions-1862"
+      ],
+      "profile": "umar-droubi-1862",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-currency-petitions-1862",
+            "type": "excerpt",
+            "locator": "BOA, İ.DH. 500/33993 · مجموعة التجار في قائمة الأعيان"
+          }
+        ],
+        "gap": "تعيين الختم والاسم الأبوي والعثور على قيد يربط عمر بسليم.",
+        "question": "droubi-chamber-names"
+      }
     }
   ],
   "family-akhras": [
     {
       "section": "history",
       "id": "oldest-located-entry",
-      "text": "أقدم قيد عُوين نصه في هذا الملف هو خبر خطبة جرجس حنا الأخرس لابنة ميخايل عبد المسيح في ٣٠ كانون الأول ١٨٨٩. تسمي اليوميات الخاطب وأبا الخطيبة.",
+      "text": "أقدم قيد باللقب عُوين في صفحات يوميات عطالله هو خبر خطبة جرجس حنا الأخرس لابنة ميخايل عبد المسيح في ٣٠ كانون الأول ١٨٨٩. تسمي اليوميات الخاطب وأبا الخطيبة.",
       "refs": [
         "atallah-akhras-betrothal"
       ],
@@ -813,6 +896,27 @@
         ],
         "gap": "لا يسمّي الفهرس صلة مع أصحاب اللقب في القيود الأقدم.",
         "question": "akhras-nineteenth-century-links"
+      }
+    },
+    {
+      "id": "ahmad-in-merchants-1877",
+      "section": "history",
+      "text": "تضع القراءة المنشورة للورقة العربية من كتاب شكر أهالي حمص سنة ١٨٧٧ أحمد الأخرس ضمن مجموعة التجار. ظهر رقم الحفظ Y.EE. 68/33 على الورقتين المنشورتين، وبقي تعيين موضع الختم في سجل التحقيق.",
+      "refs": [
+        "homs-ottoman-petitions-1877"
+      ],
+      "profile": "ahmad-akhras-1877",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-ottoman-petitions-1877",
+            "type": "excerpt",
+            "locator": "Y.EE. 68/33 · الورقتان ١ و٢ · فقرتا التجار والمخاتير في قراءة الكتاب العربي"
+          }
+        ],
+        "gap": "يلزم تعيين الختم والاسم الكامل، ثم طلب شاهد يعيّن صلته بأصحاب اللقب اللاحقين.",
+        "question": "ahmad-akhras-1877-seal"
       }
     }
   ]

@@ -606,5 +606,61 @@
     "where": "حمص أو نواحيها في المصدر",
     "precision": "day",
     "iso": "2026-06-29"
+  },
+  {
+    "id": "homs-tripoli-rail-opening",
+    "sort": 1911.06,
+    "date": "حزيران ١٩١١",
+    "period": "ottoman",
+    "axis": "services",
+    "topic": "السكك",
+    "title": "افتتاح فرع طرابلس–حمص",
+    "description": "يذكر التقرير اكتمال الفرع في آذار وافتتاحه في حزيران من العام نفسه.",
+    "where": "طرابلس وحمص",
+    "places": [
+      "homs",
+      "mahatta"
+    ],
+    "source": "british-railways-homs-tripoli-1911",
+    "article": "homs-tripoli-rail-1911",
+    "question": "homs-tripoli-first-timetable",
+    "precision": "month"
+  },
+  {
+    "id": "homs-petitions-1877",
+    "sort": 1877,
+    "date": "١٨٧٧ بحسب النشر",
+    "period": "ottoman",
+    "axis": "administration",
+    "topic": "كتب الأهالي",
+    "title": "كتابا الشكر من أهالي حمص",
+    "description": "تعرض الورقتان كتابةً عربية وأخرى عثمانية، وتجمع القراءة المنشورة أسماء من التجار والمخاتير.",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "source": "homs-ottoman-petitions-1877",
+    "article": "homs-mukhtars-constitution-1877",
+    "question": "homs-1877-mukhtar-seals",
+    "precision": "year"
+  },
+  {
+    "id": "hanna-khabbaz-school-1906",
+    "sort": 1906.101,
+    "date": "١ تشرين الأول ١٩٠٦ بحسب الترجمة",
+    "iso": "1906-10-01",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "مدارس حمص",
+    "title": "افتتاح مدرسة حنا خباز الإنجيلية الداخلية",
+    "description": "تنسب الترجمة إلى هذا اليوم افتتاح المدرسة الداخلية، وتبقى التقارير المؤسسية في سنوات التأسيس مطلوبة.",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "source": "hanna-khabbaz-biography",
+    "article": "hanna-khabbaz-at-homs-1905",
+    "question": "hanna-khabbaz-school-records",
+    "precision": "day"
   }
 ]

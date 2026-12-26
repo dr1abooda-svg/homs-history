@@ -191,5 +191,46 @@
     ],
     "events": [],
     "people": []
+  },
+  {
+    "id": "homs-chamber-of-commerce",
+    "title": "غرفة تجارة حمص",
+    "type": "هيئة تجارية",
+    "summary": "تورد القائمة التاريخية أسماء رؤساء الغرفة وقرائن من قوائم محكمة التجارة، وتتيح تتبع دور أسماء حمصية في مؤسستين متمايزتين.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-merchants-and-chamber",
+      "homs-samman-aboud-petitions"
+    ],
+    "docs": [
+      "homs-chamber-trade-lists"
+    ],
+    "events": [],
+    "people": [
+      "said-droubi-chamber"
+    ]
+  },
+  {
+    "id": "hanna-khabbaz-boarding-school",
+    "title": "مدرسة حنا خباز الإنجيلية الداخلية",
+    "type": "مدرسة",
+    "summary": "تؤرخ ترجمة حنا خباز لافتتاحها في تشرين الأول ١٩٠٦. يُستكمل وصف بداياتها من تقارير الإرسالية ودفاتر المدرسة.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "hanna-khabbaz-at-homs-1905"
+    ],
+    "docs": [
+      "hanna-khabbaz-biography"
+    ],
+    "events": [
+      "hanna-khabbaz-school-1906"
+    ],
+    "people": [
+      "hanna-khabbaz"
+    ]
   }
 ]

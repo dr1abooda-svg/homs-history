@@ -60,7 +60,18 @@
       "homs-scientific-school-land",
       "khalid-mosque-works-panel",
       "sadiyya-takiyya-inscription-1908",
-      "akhras-nashiwati-name-evidence"
+      "akhras-nashiwati-name-evidence",
+      "nebi-mend-bell-route",
+      "nebi-mend-excavation-sectors",
+      "qadesh-louvre-cylinder-seal",
+      "nebi-mend-plant-samples",
+      "atallah-turkman-and-sbaa",
+      "homs-mukhtars-constitution-1877",
+      "ahmad-akhras-merchants-1877",
+      "homs-samman-aboud-petitions",
+      "hanna-khabbaz-at-homs-1905",
+      "homs-tripoli-rail-1911",
+      "droubi-merchants-and-chamber"
     ],
     "sources": [
       "yaqut-homs",
@@ -135,7 +146,21 @@
       "nashiwati-safarjalani-guide",
       "nashiwati-school-homs-2021",
       "nashiwati-school-map",
-      "fawaz-akhras-syrian-memory"
+      "fawaz-akhras-syrian-memory",
+      "bell-qadesh-route-1905",
+      "oxford-nebi-mend-project",
+      "pezard-qadesh-amar139",
+      "bourke-nebi-mend-stratigraphy",
+      "louvre-qadesh-seal-22492",
+      "atallah-gates-1890",
+      "souriatna-masdud-lintel",
+      "homs-ottoman-petitions-1877",
+      "homs-chamber-trade-lists",
+      "hanna-khabbaz-biography",
+      "british-railways-homs-tripoli-1911",
+      "marmara-damascus-hama-rail-thesis",
+      "nantes-homs-tripoli-files",
+      "homs-currency-petitions-1862"
     ],
     "questions": [
       "aboud-prints",
@@ -174,7 +199,18 @@
       "homs-school-title-and-barracks",
       "khalid-mosque-works-ledgers",
       "sadiyya-takiyya-stone-and-file",
-      "nashiwati-akhras-connection"
+      "nashiwati-akhras-connection",
+      "nebi-mend-estate-boundaries",
+      "nebi-mend-early-sectors",
+      "qadesh-seal-finds-inventory",
+      "nebi-mend-plant-context",
+      "atallah-two-gates-exact-route",
+      "homs-1877-mukhtar-seals",
+      "ahmad-akhras-1877-seal",
+      "samman-aboud-seals-and-identities",
+      "hanna-khabbaz-school-records",
+      "homs-tripoli-first-timetable",
+      "droubi-chamber-names"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -272,7 +308,8 @@
     "description": "يمتد العاصي عبر أقاليم عدّة. يخصّ هذا المدخل المجرى والبساتين المتصلة بحمص.",
     "articles": [
       "orontes-in-yaqut",
-      "bell-homs-marj-and-canal"
+      "bell-homs-marj-and-canal",
+      "nebi-mend-plant-samples"
     ],
     "sources": [
       "yaqut-homs",
@@ -354,13 +391,16 @@
     "reference": "https://mapcarta.com/27620238",
     "description": "علامة تمثيليّة لموضع المحطّة في دليل الأماكن. موضع منزل الفردوس على الشارع موضوع بحث مستقلّ.",
     "articles": [
-      "mahatta-firdaws"
+      "mahatta-firdaws",
+      "homs-tripoli-rail-1911"
     ],
     "sources": [
-      "sha-firdaws"
+      "sha-firdaws",
+      "british-railways-homs-tripoli-1911"
     ],
     "questions": [
-      "firdaws-location"
+      "firdaws-location",
+      "homs-tripoli-first-timetable"
     ],
     "area": "city",
     "precision": "إحداثية تمثّل الحيّ في الدليل المعاصر."
@@ -435,7 +475,8 @@
     "precision": "تعيين نسبي بالقصر القديم والمجمع اللاحق. تُطلب خريطة عقارية لتثبيت حدود موقع البناء.",
     "articles": [
       "droubi-palace-and-municipality",
-      "bell-droubi-encounter"
+      "bell-droubi-encounter",
+      "nebi-mend-bell-route"
     ],
     "sources": [
       "droubi-palace-visit",
@@ -528,7 +569,8 @@
     "sources": [
       "encyclopedia-medieval-homs",
       "sana-architecture-walls-walk",
-      "homs-gates-schematic-2017"
+      "homs-gates-schematic-2017",
+      "souriatna-masdud-lintel"
     ],
     "questions": [
       "homs-masdud-surviving-lintel"
@@ -577,11 +619,13 @@
     "precision": "دلالة وصفية لمحطات معاصرة. بقي تحديد حدود المحلة في كل عصر مطلوبًا.",
     "articles": [
       "homs-hud-dreib-walks",
-      "homs-gates-drawn-and-walked"
+      "homs-gates-drawn-and-walked",
+      "homs-mukhtars-constitution-1877"
     ],
     "sources": [
       "sana-bab-dreib-walk",
-      "encyclopedia-medieval-homs"
+      "encyclopedia-medieval-homs",
+      "homs-ottoman-petitions-1877"
     ],
     "questions": [
       "homs-hud-dreib-place-names"
@@ -638,6 +682,41 @@
     ],
     "questions": [
       "homs-saraya-plan-built-match"
+    ]
+  },
+  {
+    "id": "tell-nebi-mend",
+    "name": "تل النبي مندو",
+    "aliases": [
+      "تل النبي مند",
+      "قادش",
+      "Tell Nebi Mend",
+      "Tell Mendel"
+    ],
+    "kind": "تل أثري",
+    "area": "ريف حمص الجنوبي، منطقة القصير والعاصي",
+    "description": "تل عند التقاء أحد الروافد بالعاصي في ريف حمص الجنوبي. يعرّفه مشروع أكسفورد بقادش التي تذكرها المصادر القديمة. وتشهد يوميات سنة ١٩٠٥ لتداول التعريف نفسه على طريق القصير إلى حمص.",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "precision": "موضع وصفي مستند إلى وصف المشروع الأثري ومسار الرحلة. بقي تعيين حدود ملك الدروبي التاريخي قيد التحقيق.",
+    "articles": [
+      "nebi-mend-bell-route",
+      "nebi-mend-excavation-sectors",
+      "qadesh-louvre-cylinder-seal",
+      "nebi-mend-plant-samples"
+    ],
+    "sources": [
+      "oxford-nebi-mend-project",
+      "louvre-qadesh-seal-22492",
+      "bell-qadesh-route-1905",
+      "bell-droubi-autograph"
+    ],
+    "questions": [
+      "nebi-mend-estate-boundaries",
+      "nebi-mend-early-sectors",
+      "qadesh-seal-finds-inventory",
+      "nebi-mend-plant-context"
     ]
   }
 ]

@@ -21,6 +21,13 @@ const comparisons = JSON.parse(readFileSync(resolve(root, "comparisons.json"), "
 const memory = JSON.parse(readFileSync(resolve(root, "memory.json"), "utf8"));
 const glossary = JSON.parse(readFileSync(resolve(root, "glossary.json"), "utf8"));
 const program = JSON.parse(readFileSync(resolve(root, "program.json"), "utf8"));
+const batchAxisQuotas = new Map([
+  ["urban", 5], ["people", 6], ["archaeology", 5], ["water", 4], ["trade", 4],
+  ["institutions", 4], ["administration", 3], ["daily", 3], ["services", 3], ["memory", 3],
+]);
+const featuredAxes = [...batchAxisQuotas.keys()];
+const axisQuota = (axis, batch) =>
+  batchAxisQuotas.get(axis) + (axis === featuredAxes[(batch - 1) % featuredAxes.length] ? 10 : 0);
 const siteUrl = "https://dr1abooda-svg.github.io/homs-history/";
 const siteName = "أرشيف حمص";
 const draftLink = (path, anchor = "") => `<a class="draft-link" href="contribute.html?material=${encodeURIComponent(path + anchor)}">أعدّ مسوّدة تصحيح</a>`;
@@ -143,6 +150,12 @@ function validateContent() {
   assert.equal(byFamily.size,families.length);
   assert.equal(program.length, 30);
   assert.ok(program.every((batch, index) => batch.batch === index + 1 && batch.target === 50));
+  for (const batch of program) {
+    assert.equal(axes.reduce((sum, axis) => sum + axisQuota(axis.id, batch.batch), 0), batch.target);
+  }
+  for (const axis of axes) {
+    assert.equal(program.reduce((sum, batch) => sum + axisQuota(axis.id, batch.batch), 0), axis.target);
+  }
   assert.equal(new Set(glossary.map(entry => entry.id)).size, glossary.length);
   for(const [id,notes] of Object.entries(familyResearch)) {
     assert.ok(byFamily.has(id) && notes.length, id);
@@ -866,10 +879,21 @@ page("program.html", "برنامج الدراسات", "ثلاثون دفعة ل�
   ${heading("برنامج الدراسات", "يُعدّ كلّ معرّف لدراسة واحدة. تُحسب دراسة التأسيس ضمن دفعتها، وتُفهرس البطاقات والوثائق على حدة.")}
   <p>${number(articles.length)} دراسة من ${number(program.reduce((n,b) => n+b.target,0))} مستهدفة. <a href="topics.html">تقدّم المحاور العشرة</a></p>
   <div class="axis-grid">${program.map(batch => {
-    const done = articles.filter(a => a.batch === batch.batch).length;
+    const studies = articles.filter(a => a.batch === batch.batch);
+    const coverage = axes.map(axis => ({
+      axis,
+      done: studies.filter(study => study.axis === axis.id).length,
+      target: axisQuota(axis.id, batch.batch),
+    }));
+    const done = studies.length;
+    const remaining = coverage.reduce((sum, row) => sum + Math.max(0, row.target - row.done), 0);
+    const status = done === batch.target && remaining === 0 ? "مكتملة" : done ? "قيد العمل" : "في برنامج البحث";
     return `<section id="batch-${batch.batch}"><h2>${number(batch.batch)} · ${html(batch.title)}</h2>
-      <p>${number(done)} من ${number(batch.target)} · ${done === batch.target ? "مكتملة" : done ? "قيد العمل" : "في برنامج البحث"}</p>
-      <p>${html(batch.evidence)}. ${html(batch.check)}</p></section>`;
+      <p>${number(done)} من ${number(batch.target)} · ${status}</p>
+      <p>${html(batch.evidence)}. ${html(batch.check)}</p>
+      <details><summary>حصة المحاور${done && remaining ? ` · بقي ${number(remaining)} لاستيفائها` : ""}</summary>
+        <ul>${coverage.map(({axis, done, target}) => `<li><a href="topics.html#${axis.id}">${html(axis.title)}</a> · ${number(done)} من ${number(target)}</li>`).join("")}</ul>
+      </details></section>`;
   }).join("")}</div>`);
 
 page("contribute.html", "أعدّ مسوّدة مساهمة", "صحّح خبرًا أو أضف مرجعًا في مسوّدة تبقى على جهازك.", `

@@ -71,7 +71,12 @@
       "أحمد نجم الدين الدروبي",
       "نجيب أفندي دروبي",
       "رفيق بن نجيب الدروبي",
-      "صبري بن عبد الحميد الدروبي"
+      "صبري بن عبد الحميد الدروبي",
+      "سليم آغا الدروبي",
+      "سعيد الدروبي",
+      "الحاج عبد الرحمن الدروبي",
+      "عبد الرحيم الدروبي",
+      "عمر الدروبي"
     ],
     "evidence": [
       {
@@ -91,6 +96,24 @@
         "source": "bell-droubi-autograph",
         "place": "homs",
         "info": "تسمّي بيل عبد الحميد الدروبي بالعربية في قيد لقاء سنة ١٩٠٥."
+      },
+      {
+        "kind": "record",
+        "source": "homs-chamber-trade-lists",
+        "place": "homs",
+        "info": "تجمع القوائم شواهد سليم آغا وعبد الحميد وسعيد الدروبي في التجارة."
+      },
+      {
+        "kind": "record",
+        "source": "homs-petition-sanjak-1901",
+        "place": "homs",
+        "info": "تضم القراءة أيضًا الحاج عبد الرحمن وعبد الرحيم الدروبي."
+      },
+      {
+        "kind": "record",
+        "source": "homs-currency-petitions-1862",
+        "place": "homs",
+        "info": "تضع القراءة المنشورة لكتاب أعيان حمص سنة ١٨٦٢ اسمه ضمن التجار."
       }
     ],
     "articles": [
@@ -102,7 +125,9 @@
       "homs-land-reform-two-names",
       "bell-droubi-encounter",
       "droubi-pupils-rushdiye",
-      "najm-droubi-school-service"
+      "najm-droubi-school-service",
+      "droubi-merchants-and-chamber",
+      "nebi-mend-bell-route"
     ],
     "see": []
   },
@@ -129,7 +154,9 @@
       "نظير النشيواتي",
       "نظير النشواتي",
       "فواز الأخرس",
-      "Fawaz Akhras"
+      "Fawaz Akhras",
+      "أحمد الأخرس",
+      "أحمد أخرس"
     ],
     "evidence": [
       {
@@ -149,6 +176,12 @@
         "source": "fawaz-akhras-syrian-memory",
         "place": "homs",
         "info": "تحدد الذاكرة السورية مدينة حمص مولدًا لفواز الأخرس سنة ١٩٤٦."
+      },
+      {
+        "kind": "record",
+        "source": "homs-ottoman-petitions-1877",
+        "place": "homs",
+        "info": "تسمي القراءة المنشورة أحمد الأخرس بين التجار سنة ١٨٧٧."
       }
     ],
     "articles": [
@@ -157,7 +190,8 @@
       "akhras-1024-deed",
       "homs-land-reform-two-names",
       "hawarin-through-three-registers",
-      "akhras-nashiwati-name-evidence"
+      "akhras-nashiwati-name-evidence",
+      "ahmad-akhras-merchants-1877"
     ],
     "see": []
   }

@@ -119,7 +119,8 @@
       "homs-petition-election-1912",
       "droubi-ottoman-order-1887",
       "bell-diary-homs-1905",
-      "bell-droubi-autograph"
+      "bell-droubi-autograph",
+      "homs-chamber-trade-lists"
     ],
     "places": [
       "homs",
@@ -129,7 +130,9 @@
       "droubi-ihsan-1889",
       "droubi-palace-and-municipality",
       "droubi-and-homs-election",
-      "bell-droubi-encounter"
+      "bell-droubi-encounter",
+      "droubi-merchants-and-chamber",
+      "nebi-mend-bell-route"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -267,7 +270,7 @@
     ],
     "period": "ottoman",
     "summary": "يسجل المطران خطبته لابنة ميخايل عبد المسيح في يوميات كانون الأول ١٨٨٩.",
-    "relation": "هو أقدم اسم باللقب في الصفحات المعاينة لهذا الملف. أبقيت صيغة اسم الأب كما دونتها اليوميات.",
+    "relation": "هو أقدم اسم باللقب في صفحات يوميات عطالله المعاينة. يسبقها شاهد أحمد الأخرس في القراءة المنشورة لكتاب سنة ١٨٧٧.",
     "refs": [
       "atallah-akhras-betrothal"
     ],
@@ -545,6 +548,159 @@
       "homs"
     ],
     "articles": [],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "ahmad-akhras-1877",
+    "type": "شخص",
+    "name": "أحمد الأخرس",
+    "aliases": [
+      "أحمد أخرس"
+    ],
+    "period": "ottoman",
+    "summary": "تضع القراءة المنشورة لكتاب شكر أهالي حمص سنة ١٨٧٧ اسمه ضمن مجموعة التجار.",
+    "relation": "تعيين الختم والاسم الكامل وصلته بأصحاب اللقب اللاحقين قيد التحقيق.",
+    "refs": [
+      "homs-ottoman-petitions-1877"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "ahmad-akhras-merchants-1877"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "salim-agha-droubi",
+    "type": "شخص",
+    "name": "سليم آغا الدروبي",
+    "aliases": [
+      "سليم الدروبي"
+    ],
+    "period": "ottoman",
+    "summary": "يظهر في قوائم محكمة التجارة التي يحيل إليها العرض التاريخي للغرفة.",
+    "relation": "ينسب ناشر عريضة ١٩٠١ عبد الخالق إلى سليم آغا. يبقى سند البنوة المستقل مطلوبًا.",
+    "refs": [
+      "homs-chamber-trade-lists",
+      "homs-petition-sanjak-1901"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-merchants-and-chamber"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "said-droubi-chamber",
+    "type": "شخص",
+    "name": "سعيد الدروبي",
+    "aliases": [],
+    "period": "ottoman",
+    "summary": "يظهر اسمه في قائمة أعضاء غرفة الزراعة والتجارة في ١٨٩٩–١٩٠٠.",
+    "relation": "يُطلب محضر الغرفة لتعيين اسم الأب وصلته بفروع الأسرة.",
+    "refs": [
+      "homs-chamber-trade-lists"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-merchants-and-chamber"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "abdulrahman-droubi-1901",
+    "type": "شخص",
+    "name": "الحاج عبد الرحمن الدروبي",
+    "aliases": [
+      "عبد الرحمن الدروبي"
+    ],
+    "period": "ottoman",
+    "summary": "يرد بهذه الصيغة في القراءة المنشورة لعريضة ١٩٠١.",
+    "relation": "تعيين الختم واسم الأب والصلة بفرع الأسرة قيد التحقيق.",
+    "refs": [
+      "homs-petition-sanjak-1901"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-merchants-and-chamber"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "abdulrahim-droubi-1901",
+    "type": "شخص",
+    "name": "عبد الرحيم الدروبي",
+    "aliases": [],
+    "period": "ottoman",
+    "summary": "يرد بهذه الصيغة في القراءة المنشورة لعريضة ١٩٠١.",
+    "relation": "تعيين الختم واسم الأب والصلة بفرع الأسرة قيد التحقيق.",
+    "refs": [
+      "homs-petition-sanjak-1901"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-merchants-and-chamber"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "hanna-khabbaz",
+    "type": "شخص",
+    "name": "حنا خباز",
+    "aliases": [
+      "حنا الخباز",
+      "Hanna Khabbaz"
+    ],
+    "period": "ottoman",
+    "summary": "تسميه غيرترود بيل في يومية زيارتها إلى حمص سنة ١٩٠٥، وتؤرخ ترجمته لافتتاح المدرسة الداخلية في العام التالي.",
+    "relation": "توضع اليوميات والترجمة في مسار التعليم الإنجيلي، مع متابعة سجل المدرسة.",
+    "refs": [
+      "bell-diary-homs-1905",
+      "hanna-khabbaz-biography"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "hanna-khabbaz-at-homs-1905"
+    ],
+    "events": [
+      "hanna-khabbaz-school-1906"
+    ],
+    "links": []
+  },
+  {
+    "id": "umar-droubi-1862",
+    "type": "شخص",
+    "name": "عمر الدروبي",
+    "aliases": [],
+    "period": "ottoman",
+    "summary": "تضع القراءة المنشورة لكتاب أعيان حمص سنة ١٨٦٢ اسمه ضمن التجار.",
+    "relation": "يتفق الاسم الأول مع جد عبد الحميد في صيغة النسب المنشورة. مطابقة الشخص تحتاج إلى شاهد يربطه بسليم الدروبي.",
+    "refs": [
+      "homs-currency-petitions-1862"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-merchants-and-chamber"
+    ],
     "events": [],
     "links": []
   }
