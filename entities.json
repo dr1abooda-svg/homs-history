@@ -1450,10 +1450,12 @@
     ],
     "period": "ottoman",
     "summary": "يرد «دروبي زاده محمد علي» في قيد ذي الكلاع رقم ٤ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
-    "relation": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+    "relation": "يرد رقم ١١ إلى جوار حمص في هامش القيد. وتوجد ترجمة باسم محمد علي بن محمد العمر الدروبي، ويبقى تعيين الأب في قيد الطالب مطلوبًا قبل إثبات اتحادهما.",
     "refs": [
       "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
-      "syrmh-dhu-kalaa-muadh-school-roll-1913"
+      "syrmh-dhu-kalaa-muadh-school-roll-1913",
+      "droubi-family-muhammad-ali-1904-biographical-name",
+      "feneks-muhammad-ali-droubi-schooling-biography"
     ],
     "places": [
       "homs"
@@ -1540,9 +1542,10 @@
     "aliases": [],
     "period": "ottoman",
     "summary": "يضع تفريغ عريضة المدرسة العلمية سنة ١٩١٢ عمر الأخرس بين التجار، بعد راغب ناصيف وقبل خالد محسن السباعي.",
-    "relation": "موضع ختمه واسم أبيه ووصل اسمه بالأسماء الواردة في وثائق الأسرة الأخرى قيد التحقيق.",
+    "relation": "عُوينت صورة جزئية مرافقة للتفريغ. ويبقى تعيين موضع الختم واسم الأب في وثيقة أكمل قيد التحقيق.",
     "refs": [
-      "syrmh-homs-scientific-school-elders-1912"
+      "syrmh-homs-scientific-school-elders-1912",
+      "syrmh-scientific-school-1912-printed-seals-image"
     ],
     "places": [
       "homs"

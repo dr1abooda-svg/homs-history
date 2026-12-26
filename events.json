@@ -1489,5 +1489,23 @@
     ],
     "article": "homs-scientific-school-bab-hud-petition-site-1912",
     "question": "homs-scientific-school-bab-hud-petition-site-1912-evidence"
+  },
+  {
+    "id": "homs-hashimiya-school-photo-1920",
+    "title": "صورة طلاب المدرسة الهاشمية",
+    "date": "١٩٢٠ بحسب بطاقة الصورة",
+    "sort": 1920,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "التعريف بالصورة وتاريخها ونسبتها إلى حافظها",
+    "description": "يسمّي التعليق محمد علي المعاذ مديرًا للمدرسة ويعزو الصورة إلى أرشيفه.",
+    "source": "syrmh-homs-hashimiya-1920-class-photo",
+    "where": "حمص",
+    "places": [
+      "homs-hashimiya-school"
+    ],
+    "article": "homs-hashimiya-1920-photo-and-attribution",
+    "question": "homs-hashimiya-1920-photo-and-attribution-evidence"
   }
 ]

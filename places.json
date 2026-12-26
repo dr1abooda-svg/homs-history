@@ -222,7 +222,15 @@
       "homs-girls-boarding-school-presbyterian-catalogues",
       "homs-hadith-transmission-khalid-madan-baqiyya",
       "homs-boys-boarding-school-nelson-photo-1914",
-      "homs-school-desks-and-second-shifts-2026"
+      "homs-school-desks-and-second-shifts-2026",
+      "homs-hashimiya-premises-saraya-hamidiyya-jurat",
+      "homs-zahrawi-school-courts-and-room-layout",
+      "homs-jesuit-college-secondary-level-1961",
+      "homs-sobhi-shuayb-art-institute-workshops",
+      "homs-school-summer-clubs-in-theatre-halls",
+      "homs-manbaa-irfan-school-1913-and-muadh",
+      "homs-ibn-abi-asrun-schools-waqf-and-city",
+      "homs-inclusive-school-resource-rooms-2025"
     ],
     "sources": [
       "yaqut-homs",
@@ -531,7 +539,19 @@
       "dhahabi-homs-baqiyya-scholarly-links",
       "gutenberg-nelson-homs-boys-school-1914",
       "homsmd-education-schools-equipment-and-shifts-2026",
-      "ouruba-homs-schools-students-november-2026"
+      "ouruba-homs-schools-students-november-2026",
+      "syrmh-homs-hashimiya-locations-and-staff",
+      "syrmh-homs-hashimiya-1920-class-photo",
+      "sana-homs-zahrawi-school-reopening-and-rooms",
+      "sana-homs-zahrawi-school-restoration-scope",
+      "bc-jesuits-yearbook-homs-berchmans-1962",
+      "sana-homs-sobhi-shuayb-art-institute-courses",
+      "sana-homs-summer-clubs-theatre-halls",
+      "syrmh-homs-manbaa-al-irfan-school-1913",
+      "masaha-khutats-sham-asruniya-cities",
+      "masaha-khutats-sham-asruniya-bab-hims-hama",
+      "ouruba-homs-education-historical-timeline",
+      "sana-homs-inclusive-classroom-teachers-training"
     ],
     "questions": [
       "aboud-prints",
@@ -732,7 +752,15 @@
       "homs-girls-boarding-school-presbyterian-catalogues-evidence",
       "homs-hadith-transmission-khalid-madan-baqiyya-evidence",
       "homs-boys-boarding-school-nelson-photo-1914-evidence",
-      "homs-school-desks-and-second-shifts-2026-evidence"
+      "homs-school-desks-and-second-shifts-2026-evidence",
+      "homs-hashimiya-premises-saraya-hamidiyya-jurat-evidence",
+      "homs-zahrawi-school-courts-and-room-layout-evidence",
+      "homs-jesuit-college-secondary-level-1961-evidence",
+      "homs-sobhi-shuayb-art-institute-workshops-evidence",
+      "homs-school-summer-clubs-in-theatre-halls-evidence",
+      "homs-manbaa-irfan-school-1913-and-muadh-evidence",
+      "homs-ibn-abi-asrun-schools-waqf-and-city-evidence",
+      "homs-inclusive-school-resource-rooms-2025-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -835,13 +863,16 @@
     "reference": "https://mapcarta.com/N572549534",
     "description": "علامة تمثيليّة للحيّ في الدليل المعاصر، وترد في التقرير حاراته وطرق سوقه.",
     "articles": [
-      "baba-amr-market"
+      "baba-amr-market",
+      "homs-inshaat-well-neighborhood-water-service-2025"
     ],
     "sources": [
-      "un-baba-amr"
+      "un-baba-amr",
+      "sana-homs-inshaat-well-reopened-2279211"
     ],
     "questions": [
-      "baba-amr-boundaries"
+      "baba-amr-boundaries",
+      "homs-inshaat-well-neighborhood-water-service-2025-evidence"
     ],
     "area": "city",
     "precision": "نقطة تمثّل الحيّ بحسب الدليل المعاصر. لا ترسم حدوده."
@@ -1003,7 +1034,8 @@
       "homs-bab-suq-noria-water-route",
       "homs-public-water-fountains-market-types",
       "homs-nuri-courtyard-dosseman-2010-photograph",
-      "homs-mujahidiya-ditch-levy-and-waqf-decree"
+      "homs-mujahidiya-ditch-levy-and-waqf-decree",
+      "homs-nuri-prayer-hall-basalt-and-column-fabric"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -1031,7 +1063,8 @@
       "ksu-jabajki-medieval-homs-water-passages",
       "commons-homs-nuri-courtyard-dosseman-2010",
       "ejars-homs-mamluk-inscriptions-irrigation-waqf",
-      "bibalex-homs-mamluk-decrees-catalogue-1870"
+      "bibalex-homs-mamluk-decrees-catalogue-1870",
+      "zaman-homs-nuri-interior-hall-and-later-repairs"
     ],
     "questions": [
       "nuri-camera-sites",
@@ -1048,7 +1081,8 @@
       "homs-bab-suq-noria-water-route-evidence",
       "homs-public-water-fountains-market-types-evidence",
       "homs-nuri-courtyard-dosseman-2010-photograph-evidence",
-      "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence"
+      "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence",
+      "homs-nuri-prayer-hall-basalt-and-column-fabric-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -2682,19 +2716,22 @@
     "articles": [
       "homs-ghassania-bustan-diwan-building-stages",
       "homs-ghassania-language-teaching-recalled",
-      "homs-ghassania-clock-donation-and-mechanism"
+      "homs-ghassania-clock-donation-and-mechanism",
+      "homs-ghassania-separate-building-station-annex"
     ],
     "sources": [
       "syrmh-homs-ghassania-orthodox-building-1903",
       "ouruba-homs-ghassania-teaching-building-memory",
       "nasser-orthodox-homs-school-1928",
       "ottoman-homs-rushdiye-1895",
-      "ouruba-homs-ghassania-school-clock-1921-restoration"
+      "ouruba-homs-ghassania-school-clock-1921-restoration",
+      "syrmh-homs-ghassania-bustan-diwan-and-station"
     ],
     "questions": [
       "homs-ghassania-bustan-diwan-building-stages-evidence",
       "homs-ghassania-language-teaching-recalled-evidence",
-      "homs-ghassania-clock-donation-and-mechanism-evidence"
+      "homs-ghassania-clock-donation-and-mechanism-evidence",
+      "homs-ghassania-separate-building-station-annex-evidence"
     ]
   },
   {
@@ -2743,6 +2780,139 @@
     ],
     "questions": [
       "rastan-school-classrooms-and-administration-reopened-evidence"
+    ]
+  },
+  {
+    "id": "homs-hashimiya-school",
+    "name": "المدرسة الهاشمية في حمص",
+    "aliases": [
+      "المدرسة العثمانية",
+      "مدرسة الهاشمية"
+    ],
+    "kind": "مدرسة تاريخية ذات مقار متعاقبة",
+    "description": "تصف المصادر انتقال المدرسة بين السرايا العتيقة والحميدية وجورة الشياح.",
+    "precision": "موضع وصفي في بطاقة أو خبر، يُطلب تعيين الحدود بخريطة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-hashimiya-premises-saraya-hamidiyya-jurat",
+      "homs-hashimiya-1920-photo-and-attribution",
+      "homs-hashimiya-school-staff-1925"
+    ],
+    "sources": [
+      "syrmh-homs-hashimiya-locations-and-staff",
+      "syrmh-homs-hashimiya-1920-class-photo"
+    ],
+    "questions": [
+      "homs-hashimiya-premises-saraya-hamidiyya-jurat-evidence",
+      "homs-hashimiya-1920-photo-and-attribution-evidence",
+      "homs-hashimiya-school-staff-1925-evidence"
+    ]
+  },
+  {
+    "id": "homs-zahrawi-secondary-school",
+    "name": "ثانوية عبد الحميد الزهراوي",
+    "aliases": [
+      "التجهيز الأولى",
+      "ثانوية الزهراوي"
+    ],
+    "kind": "مبنى تعليمي تاريخي",
+    "description": "دوّن خبر تأهيل الثانوية عدد الطوابق والقاعات ووصف أعمال ترميم الحجر والسقف.",
+    "precision": "موضع وصفي في بطاقة أو خبر، يُطلب تعيين الحدود بخريطة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-zahrawi-school-courts-and-room-layout",
+      "homs-zahrawi-school-basalt-and-roof-conservation-2025",
+      "homs-zahrawi-school-sanitation-and-rainwater-protection",
+      "homs-zahrawi-name-decision-and-transfer"
+    ],
+    "sources": [
+      "sana-homs-zahrawi-school-reopening-and-rooms",
+      "sana-homs-zahrawi-school-restoration-scope",
+      "zahrawi-palace-archaeological-notice",
+      "zaman-homs-zahrawi-school-names-1919-1958",
+      "nasser-homs-school-merger-pages-157-158"
+    ],
+    "questions": [
+      "homs-zahrawi-school-courts-and-room-layout-evidence",
+      "homs-zahrawi-school-basalt-and-roof-conservation-2025-evidence",
+      "homs-zahrawi-school-sanitation-and-rainwater-protection-evidence",
+      "homs-zahrawi-name-decision-and-transfer-evidence"
+    ]
+  },
+  {
+    "id": "homs-jesuit-monastery-school",
+    "name": "الدير اليسوعي ومدرسة جان بركمانس",
+    "aliases": [
+      "دير الآباء اليسوعيين",
+      "Saint John Berchmans College"
+    ],
+    "kind": "مؤسسة تعليمية ودينية تاريخية",
+    "description": "يُذكر الدير ضمن جرد حمص القديمة ويضع دليل اليسوعيين سجل التعليم في حمص.",
+    "precision": "موضع وصفي في بطاقة أو خبر، يُطلب تعيين الحدود بخريطة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-jesuit-college-secondary-level-1961",
+      "homs-jesuit-monastery-courtyard-and-layout"
+    ],
+    "sources": [
+      "bc-jesuits-yearbook-homs-berchmans-1962",
+      "syriantreasures-homs-jesuit-stone-courtyard",
+      "diva-old-homs-jesuit-monastery-fig24"
+    ],
+    "questions": [
+      "homs-jesuit-college-secondary-level-1961-evidence",
+      "homs-jesuit-monastery-courtyard-and-layout-evidence"
+    ]
+  },
+  {
+    "id": "homs-sobhi-shuayb-art-institute",
+    "name": "معهد صبحي شعيب للفنون بحمص",
+    "aliases": [
+      "معهد صبحي شعيب"
+    ],
+    "kind": "مؤسسة تدريب فني",
+    "description": "تحدد تغطية الدورات مقر المعهد في شارع عبد الحميد الدروبي بحي الدبلان.",
+    "precision": "موضع وصفي في بطاقة أو خبر، يُطلب تعيين الحدود بخريطة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-sobhi-shuayb-art-institute-workshops"
+    ],
+    "sources": [
+      "sana-homs-sobhi-shuayb-art-institute-courses",
+      "aljasrah-ghayath-akhras-homs-studios"
+    ],
+    "questions": [
+      "homs-sobhi-shuayb-art-institute-workshops-evidence"
+    ]
+  },
+  {
+    "id": "homs-inshaat-community-well",
+    "name": "بئر حي الإنشاءات في حمص",
+    "aliases": [
+      "بئر الإنشاءات"
+    ],
+    "kind": "مورد ماء حضري",
+    "description": "أُعيد تشغيل البئر في ٢٠٢٥ ويصف الخبر قطاعًا من المدينة يتضمن الإنشاءات والتوزيع الإجباري وقسمًا من بابا عمرو.",
+    "precision": "موضع وصفي في بطاقة أو خبر، يُطلب تعيين الحدود بخريطة.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-inshaat-well-neighborhood-water-service-2025"
+    ],
+    "sources": [
+      "sana-homs-inshaat-well-reopened-2279211"
+    ],
+    "questions": [
+      "homs-inshaat-well-neighborhood-water-service-2025-evidence"
     ]
   }
 ]

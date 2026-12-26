@@ -553,5 +553,35 @@
     },
     "synthesis": "تُقرأ كل عريضة في زمنها والجهة التي رُفعت إليها، ويُطلب رد رسمي يحدد ترتيبات الأرض.",
     "followup": "homs-scientific-school-bab-hud-petition-site-1912-evidence"
+  },
+  {
+    "id": "homs-dhu-kalaa-muhammad-ali-1913-and-later-profile",
+    "title": "محمد علي في كشف ذي الكلاع وترجمة محمد علي بن محمد العمر",
+    "question": "أي سجل قيد أو انتقال يكمّل اسم الأب لأحد هؤلاء الطلبة ويعين فرعه؟",
+    "left": {
+      "source": "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+      "finding": "القيد ٤ يسمّي «دروبي زاده محمد علي» ويحمل الرقم ١١ بمحاذاة حمص في الحاشية."
+    },
+    "right": {
+      "source": "droubi-family-muhammad-ali-1904-biographical-name",
+      "finding": "تسمي ترجمة الأسرة محمد علي بن محمد العمر بن سليم، وتورد ١٩٠٤ للمولد."
+    },
+    "synthesis": "تشابه الاسم موضع بحث. يُطلب كشف تسجيل أو شهادة تذكر اسم الأب أو ذي الكلاع.",
+    "followup": "droubi-pupils-dhu-kalaa-register-1913-evidence"
+  },
+  {
+    "id": "homs-asruniya-of-homs-and-bab-homs-in-hama",
+    "title": "مدرسة في حمص وموضع يحمل اسم باب حمص في حماة",
+    "question": "أين تقع مدرسة حمص التي يذكرها خبر ابن أبي عصرون، وهل بقي سند وقف يحدد وظائفها؟",
+    "left": {
+      "source": "masaha-khutats-sham-asruniya-cities",
+      "finding": "حمص في تعداد مدن مدارس ابن أبي عصرون."
+    },
+    "right": {
+      "source": "masaha-khutats-sham-asruniya-bab-hims-hama",
+      "finding": "دار قرآن عند باب حمص في قسم مدارس حماة."
+    },
+    "synthesis": "لا ينقل نقش دار القرآن في حماة إلى مدرسة حمص. يُطلب سند يعيّن الوقف في الموضع الذي تذكره كل رواية.",
+    "followup": "homs-ibn-abi-asrun-schools-waqf-and-city-evidence"
   }
 ]

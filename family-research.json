@@ -1414,6 +1414,39 @@
           }
         ]
       }
+    },
+    {
+      "id": "muhammad-ali-school-1913-age-and-namesake",
+      "section": "people",
+      "profile": "muhammad-ali-droubi-dhu-kalaa-1913",
+      "text": "يظهر رقم ١١ بمحاذاة قيد الطالب محمد علي الدروبي في الأصل. وتذكر ترجمة آل الدروبي اسم محمد علي بن محمد العمر وسنة ١٩٠٤ لمولده.",
+      "refs": [
+        "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+        "droubi-family-muhammad-ali-1904-biographical-name",
+        "feneks-muhammad-ali-droubi-schooling-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يرد رقم ١١ إلى جوار حمص في هامش القيد. وتوجد ترجمة باسم محمد علي بن محمد العمر الدروبي، ويبقى تعيين الأب في قيد الطالب مطلوبًا قبل إثبات اتحادهما.",
+        "question": "droubi-pupils-dhu-kalaa-register-1913-evidence",
+        "witnesses": [
+          {
+            "source": "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+            "type": "original",
+            "locator": "MF.İBT.445/6، يمين الورقة قيد ٤، ويسارها القيود ٥–٩"
+          },
+          {
+            "source": "droubi-family-muhammad-ali-1904-biographical-name",
+            "type": "text",
+            "locator": "عنوان الترجمة الذي يثبت صيغة الاسم ومدة حياته"
+          },
+          {
+            "source": "feneks-muhammad-ali-droubi-schooling-biography",
+            "type": "text",
+            "locator": "الفقرة التي تسمي مولده ودراسته الابتدائية والإعدادية"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2365,6 +2398,33 @@
             "source": "atassi-syrian-art-education-ghayath-faculty-context",
             "type": "text",
             "locator": "فقرة إسهام الفنانين العائدين من الدراسة في الكادر الجامعي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "omar-akhras-1912-petition-fragment",
+      "section": "people",
+      "profile": "omar-akhras-1912",
+      "text": "تحتفظ صورة نشر عريضة المدرسة العلمية بجزء من صفوف الأختام. ويبقى اسم عمر الأخرس منسوبًا إلى تفريغ أسماء التجار.",
+      "refs": [
+        "syrmh-homs-scientific-school-elders-1912",
+        "syrmh-scientific-school-1912-printed-seals-image"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "عُوينت صورة جزئية مرافقة للتفريغ. ويبقى تعيين موضع الختم واسم الأب في وثيقة أكمل قيد التحقيق.",
+        "question": "omar-akhras-scientific-school-petition-1912-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-homs-scientific-school-elders-1912",
+            "type": "text",
+            "locator": "فقرة باب هود وشارع الخندق، وقائمة التجار في آخر التفريغ"
+          },
+          {
+            "source": "syrmh-scientific-school-1912-printed-seals-image",
+            "type": "original",
+            "locator": "الجزء الذي يظهر فيه متن الصفحة وأول صفوف بصمات الأختام"
           }
         ]
       }

@@ -1,5 +1,5 @@
 {
-  "version": "21.0.0",
+  "version": "22.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -4049,6 +4049,266 @@
       "locator": "الصورة بين ص ١٠٦ و١٠٧، ثم وصف المبنى في ص ١٠٧–١٠٨",
       "url": "https://www.gutenberg.org/files/44122/44122-h/44122-h.htm#i125.jpg",
       "note": "تفصل الصورة المبنى الحجري ذا الطابقين عن النص المصاحب الذي يصف الساحة وملحق الطعام. ولا يسمّي الكتاب المصوّر أو يوم الالتقاط."
+    },
+    {
+      "id": "droubi-family-muhammad-ali-1904-biographical-name",
+      "title": "ترجمة محمد علي بن محمد العمر الدروبي في نشر الأسرة",
+      "by": "موقع آل الدروبي",
+      "year": "١٩٠٤، سنة المولد في الترجمة",
+      "type": "ترجمة أسرية منشورة",
+      "locator": "عنوان الترجمة الذي يثبت صيغة الاسم ومدة حياته",
+      "url": "https://www.droubi-family.com/الشهيد-محمد-علي-الدروبي/",
+      "note": "يسمي عنوان الترجمة محمد علي بن محمد العمر بن سليم بن عمر بن سليم الدروبي. ويُقرأ شاهدًا على صاحب الترجمة من دون وصل اسمه بقيد مدرسي بعينه."
+    },
+    {
+      "id": "feneks-muhammad-ali-droubi-schooling-biography",
+      "title": "تعليم محمد علي بن محمد العمر الدروبي في وصف منشور",
+      "by": "فينيكس، نشر لسرد عن تاريخ حمص",
+      "year": "٢٠٢٢، تاريخ النشر",
+      "type": "ترجمة في مقال تاريخي",
+      "locator": "الفقرة التي تسمي مولده ودراسته الابتدائية والإعدادية",
+      "url": "https://feneks.net/study/poltical/56153-2022-05-24-12-10-03",
+      "note": "تذكر الفقرة مولده في حمص عام ١٩٠٤ وتلقيه التعليم الابتدائي والإعدادي في المدينة، من دون تسمية المدرسة."
+    },
+    {
+      "id": "syrmh-scientific-school-1912-printed-seals-image",
+      "title": "صورة جزئية منشورة لأختام عريضة المدرسة العلمية",
+      "by": "التاريخ السوري المعاصر، صورة مضمّنة في نشر العريضة",
+      "year": "١٩١٢ بحسب بطاقة النشر",
+      "type": "صورة جزئية لوثيقة أصلية",
+      "locator": "الجزء الذي يظهر فيه متن الصفحة وأول صفوف بصمات الأختام",
+      "url": "https://syrmh.com/wp-content/uploads/2023/08/عريضة-اعيان-حمص-المدرسة-العلمية-سوريا.png",
+      "note": "تظهر طوابع وبصمات أختام في الجزء المنشور. الصورة تصاحب التفريغ ولا تكفي لتعيين بصمة اسم عمر الأخرس."
+    },
+    {
+      "id": "syrmh-homs-hashimiya-locations-and-staff",
+      "title": "المدرسة الهاشمية ومقارّها ومعلموها في حمص",
+      "by": "التاريخ السوري المعاصر، عن ساطع المحلي",
+      "year": "٢٠٢٢، تاريخ النشر",
+      "type": "تاريخ مؤسسي منشور",
+      "locator": "الفقرات عن السرايا والحميدية وجورة الشياح، وعن هيئة سنة ١٩٢٥",
+      "url": "https://syrmh.com/2022/02/14/المدرسة-الهاشمية/",
+      "note": "يتتبع العرض تغيّر اسم المدرسة ومقارها ويذكر المعاذ وطلعت الأتاسي في أزمنة مختلفة."
+    },
+    {
+      "id": "syrmh-homs-hashimiya-1920-class-photo",
+      "title": "طلاب الهاشمية والمعاذ في صورة مؤرخة في البطاقة بسنة ١٩٢٠",
+      "by": "أرشيف محمد علي المعاذ، منشور في التاريخ السوري المعاصر",
+      "year": "١٩٢٠ بحسب البطاقة؛ نشرها الموقع سنة ٢٠٢٢",
+      "type": "بطاقة صورة منشورة لدى الجهة الناقلة",
+      "locator": "عنوان الصورة وتعليق تعيين مدير المدرسة ومصدر المقتنى",
+      "url": "https://syrmh.com/2022/03/14/طلاب-المدرسة-الهاشمية-بحمص-عام-1920/",
+      "note": "تحدد البطاقة توقيت الصورة وتربطها باسم الهاشمية، وتذكر في التعليق اسم محمد علي المعاذ."
+    },
+    {
+      "id": "ouruba-homs-education-historical-timeline",
+      "title": "تطور التعليم في حمص وأسماء المدارس والصفوف",
+      "by": "العروبة، عرض لندوة في تاريخ التعليم",
+      "year": "٢٠٢٦، تاريخ النشر",
+      "type": "تقرير مع رواية تاريخية",
+      "locator": "الفقرات عن مدارس البنات وأسماء المدارس والتوسع بعد ١٩٣٧",
+      "url": "https://ouruba.alwehda.gov.sy/?p=145902",
+      "note": "يورد العرض دفعات إحداث مدارس في الثلاثينيات وتسمياتها، ويسمي مؤسسات أقدم من أزمان مختلفة."
+    },
+    {
+      "id": "sana-homs-zahrawi-school-restoration-scope",
+      "title": "أعمال عزل وترميم الحجر في ثانوية الزهراوي",
+      "by": "سانا، عن دائرة الأبنية المدرسية في تربية حمص",
+      "year": "٢٠٢٥",
+      "type": "بيان ميداني عن أعمال قائمة",
+      "locator": "الفقرة التي تحدد عناصر تأهيل الأسقف والحجر والمرافق والحديقة",
+      "url": "https://sana.sy/governorates/homs/2268752/",
+      "note": "تذكر التغطية التعاون مع الآثار وتصف نطاق الأعمال الجاري تنفيذها قبل إعادة الافتتاح."
+    },
+    {
+      "id": "sana-homs-zahrawi-school-reopening-and-rooms",
+      "title": "إعادة افتتاح ثانوية الزهراوي وتوصيف قاعاتها",
+      "by": "سانا، عن مديرية التربية وإدارة المدرسة",
+      "year": "٢٠٢٥",
+      "type": "تقرير عن الافتتاح بعد أعمال صيانة",
+      "locator": "وصف الطوابق والقاعات والمخابر وتعداد الأعمال المنفذة",
+      "url": "https://sana.sy/locals/2316124/",
+      "note": "تورد التغطية ثلاث طبقات وأربعًا وثلاثين قاعة، وتعطي بنود الصيانة ضمن خبر العودة إلى العمل."
+    },
+    {
+      "id": "zaman-homs-zahrawi-school-names-1919-1958",
+      "title": "مدرسة التجهيز في حمص وتسمية ثانوية عبد الحميد الزهراوي",
+      "by": "زمان الوصل، تحقيق في معالم حمص",
+      "year": "٢٠١٤ بحسب النشر",
+      "type": "عرض لتاريخ ثانوية",
+      "locator": "الفقرة عن التجهيز الأولى وسنة حمل اسم عبد الحميد الزهراوي",
+      "url": "https://www.zamanalwsl.net/news/article/46046",
+      "note": "يربط التسلسل بين التجهيز الأولى وتسمية الزهراوي في القرن العشرين، ويعرض بدايات المدارس التي سبقتها."
+    },
+    {
+      "id": "ouruba-homs-stationery-market-school-return",
+      "title": "مشتريات العودة إلى المدارس في أسواق حمص",
+      "by": "العروبة، جولة في المكتبات ومحال القرطاسية",
+      "year": "٢٠٢٦",
+      "type": "تقرير سوق ميداني",
+      "locator": "القائمة الموصوفة من دفاتر وحقائب وألبسة والفقرة عن مراقبة الأسعار",
+      "url": "https://ouruba.alwehda.gov.sy/?p=153404",
+      "note": "تصف الجولة أصنافًا مختلفة من لوازم العودة إلى المدارس وطريقة احتساب بعض الأسر كلفة القائمة."
+    },
+    {
+      "id": "enab-homs-textbook-distribution-and-copies",
+      "title": "طباعة النسخ وتوزيع المقررات في مدارس حمص",
+      "by": "عنب بلدي، مقابلات مع أهالٍ ومعلمين ورد مديرية التربية",
+      "year": "٢٠٢٥",
+      "type": "تقرير ميداني عن توفر المقررات",
+      "locator": "الفقرات عن اختلاف الكتب وكلفة الطباعة والتوزيع من المستودعات",
+      "url": "https://www.enabbaladi.net/791265/طلاب-دون-كتب-مدرسية-في-حمص/",
+      "note": "يميز التقرير نسخ المدارس عن الطباعة التي امتدت إلى بعض الأسر في ظل اختلاف مقررات وغياب نسخ منها."
+    },
+    {
+      "id": "sana-homs-applied-industry-technical-institute",
+      "title": "أقسام معهد الصناعات التطبيقية في حمص وتدريب الطلاب",
+      "by": "سانا، عن إدارة المعهد التقاني",
+      "year": "٢٠٢٥",
+      "type": "مقابلات في تقرير عن مؤسسة تدريبية",
+      "locator": "التأسيس وتغير الاسم وأقسام التدريب وصلتها بالورش والمصانع",
+      "url": "https://sana.sy/governorates/homs/2200244/",
+      "note": "يؤرخ التقرير إحداث المعهد إلى ١٩٧٤ وآخر تعديل في اسمه إلى ٢٠٠٩، ويتابع صلة التدريب بالمصانع والمخابر."
+    },
+    {
+      "id": "homsmd-schools-heating-supply-1391-2026",
+      "title": "برنامج تدفئة مدارس حمص وعدد المدارس المشمولة بالخطة",
+      "by": "مديرية إعلام حمص، نقل لتصريح دائرة الدعم والتوريد",
+      "year": "كانون الأول ٢٠٢٦",
+      "type": "بيان توريد خدمات مدرسية",
+      "locator": "الفقرة عن بدء التوزيع وعدد المدارس ونسبة التسليم وقت التصريح",
+      "url": "https://www.homsmd.sy/news/trbyh-hms-twzya-85-percent-mn-mkhssat-almazwt-ala-1391-mdrsh",
+      "note": "يفصل الخبر بين المدارس المشمولة والمرحلة التي بلغها التسليم ويورد مثالًا لمدرسة تسلمت حصتها."
+    },
+    {
+      "id": "homsmd-qusur-schools-heating-delivery",
+      "title": "توزيع وقود تدفئة على مدارس حي القصور",
+      "by": "مديرية إعلام حمص",
+      "year": "٢٠٢٦",
+      "type": "خبر توزيع محلي",
+      "locator": "فقرة ذكر حي القصور والغرض التعليمي للتزويد",
+      "url": "https://homsmd.sy/news/trbyh-hms-twasl-tzwyd-almdars-bmadh-almazwt",
+      "note": "يسمي الخبر حي القصور في مرحلة محلية من توزيع مادة التدفئة."
+    },
+    {
+      "id": "sana-homs-inclusive-classroom-teachers-training",
+      "title": "تدريب معلمي حمص على الصفوف الدامجة وغرف المصادر",
+      "by": "سانا، عن مديرية التربية وجمعية محلية",
+      "year": "٢٠٢٥",
+      "type": "تغطية برنامج تدريب",
+      "locator": "الفقرات عن المعلمين المشاركين ومدة الدورة وأدوات الصف",
+      "url": "https://sana.sy/governorates/2273629/",
+      "note": "يصف الخبر تدريب خمسة وعشرين معلمًا في حمص ويعين محاور تتصل بتهيئة الصف وغرفة الموارد."
+    },
+    {
+      "id": "sana-homs-summer-clubs-theatre-halls",
+      "title": "أندية العطلة في صالات المسرح المدرسي بحمص",
+      "by": "سانا، عن شعبة المسرح المدرسي وصالة شاكر الفحام",
+      "year": "٢٠٢٦",
+      "type": "تقرير ميداني عن نشاط خارج الدوام",
+      "locator": "الفقرتان عن أربعة أندية وأساليب التدريب في صالة شاكر الفحام",
+      "url": "https://sana.sy/governorates/homs/2531859/",
+      "note": "يربط الخبر الأندية الصيفية بصالات المسرح المدرسي ويصف التدريب على الرسم والأنشطة الجماعية."
+    },
+    {
+      "id": "sana-homs-sobhi-shuayb-art-institute-courses",
+      "title": "دورات الرسم والخط في معهد صبحي شعيب بحمص",
+      "by": "سانا، عن مدرّبي معهد صبحي شعيب",
+      "year": "٢٠٢٦",
+      "type": "تقرير عن مؤسسة فنون",
+      "locator": "الفقرات عن مراحل الرسم والخط وموضع المقر",
+      "url": "https://sana.sy/culture-and-arts/2417743/",
+      "note": "تصف التغطية تعلم الرسم والخط وموضع المقر في شارع عبد الحميد الدروبي بحي الدبلان."
+    },
+    {
+      "id": "syrmh-homs-manbaa-al-irfan-school-1913",
+      "title": "تأسيس منبع العرفان وانتقالها داخل حمص",
+      "by": "التاريخ السوري المعاصر",
+      "year": "٢٠١٨، تاريخ النشر",
+      "type": "تاريخ مؤسسة تعليمية",
+      "locator": "الفقرة التي تسمي الحميدية وبني السباعي ومحمد علي المعاذ",
+      "url": "https://syrmh.com/2018/12/06/مدرسة-منبع-العرفان/",
+      "note": "يؤرخ العرض بدء المدرسة إلى ١٩١٣ ويذكر تأسيسها في الحميدية ثم انتقال موقعها."
+    },
+    {
+      "id": "bc-jesuits-yearbook-homs-berchmans-1962",
+      "title": "كلية القديس جان بركمانس في دليل اليسوعيين السنوي",
+      "by": "Society of Jesus، نسخة في مكتبة Boston College",
+      "year": "١٩٦١–١٩٦٢",
+      "type": "دليل مؤسسي مصوّر",
+      "locator": "ص ٢٨ الرقمية، فقرة HOMS – Saint John Berchmans College",
+      "url": "https://web.bc.edu/jsdc/jsl/annuarium_19620101.pdf#page=28",
+      "note": "يسرد الدليل انتقال المؤسسة بين الابتدائية والتعليم الثانوي ويذكر إقرار صفتها ككلية قرب زمن النشر."
+    },
+    {
+      "id": "syriantreasures-homs-jesuit-stone-courtyard",
+      "title": "الدير اليسوعي بحمص ووصف المبنى والفناء",
+      "by": "كنوز سورية، دليل مواقع تراثية",
+      "year": "تأريخ عثماني متأخر في البطاقة مع نشر معاصر",
+      "type": "بطاقة معمارية",
+      "locator": "الفقرة عن الطوابق الحجرية والفناء والوظيفة التعليمية",
+      "url": "https://syrian-treasures.com/دير-الآباء-اليسوعيين/",
+      "note": "تصف البطاقة مبنى حجريًا وفناءً وتربط استعمال المبنى بالتعليم والطباعة بحسب عرض الموقع."
+    },
+    {
+      "id": "diva-old-homs-jesuit-monastery-fig24",
+      "title": "دير اليسوعيين في فهرس مواقع حمص القديمة",
+      "by": "دراسة جامعية محفوظة في DiVA",
+      "year": "٢٠٢١، سنة إتاحة الدراسة",
+      "type": "رسم وجرد لأبنية حمص القديمة",
+      "locator": "ص ٣٩ الرقمية، المعلم رقم ٢٤ في الفهرس",
+      "url": "https://www.diva-portal.org/smash/get/diva2%3A1573169/FULLTEXT02.pdf#page=39",
+      "note": "يضع المسح الدير ضمن قائمة معالم المدينة القديمة ويؤرخه في مفتاح الخريطة إلى ١٨٨١."
+    },
+    {
+      "id": "syrmh-homs-ghassania-bustan-diwan-and-station",
+      "title": "مبنى الغسانية التاريخي والملحق في حي المحطة",
+      "by": "التاريخ السوري المعاصر، بطاقة صورة",
+      "year": "٢٠١٧، تاريخ النشر",
+      "type": "بطاقة صورة تاريخية",
+      "locator": "التعليق عن بستان الديوان والتوسع وإلحاق مقر في المحطة",
+      "url": "https://syrmh.com/2017/12/13/الكلية-الأرثوذكسية-في-حي-بستان-الديوا/",
+      "note": "يذكر التعليق توسعة المبنى في ١٨٩٦ وملحقًا في حي المحطة، ويضع المبنى الأقدم في بستان الديوان."
+    },
+    {
+      "id": "masaha-khutats-sham-asruniya-cities",
+      "title": "حمص في خبر مدارس ابن أبي عصرون في خطط الشام",
+      "by": "محمد كرد علي، خطط الشام؛ نسخة مكتبة مساحة",
+      "year": "العشرينيّات من القرن العشرين، زمن نشر الكتاب",
+      "type": "نص تاريخي منشور",
+      "locator": "ج ٦، ص ٢٦٦، ترجمة العصرونية الحلبيّة وذكر مدن أخرى",
+      "url": "https://www.masaha.org/book/view/4161/page/266",
+      "note": "يذكر النص حمص ضمن مدن أقيمت فيها مدارس لابن أبي عصرون، في سياق حديثه عن مدرسة حلب."
+    },
+    {
+      "id": "masaha-khutats-sham-asruniya-bab-hims-hama",
+      "title": "العصرونية عند باب حمص في باب مدارس حماة من خطط الشام",
+      "by": "محمد كرد علي، خطط الشام؛ نسخة مكتبة مساحة",
+      "year": "العشرينيّات من القرن العشرين، زمن نشر الكتاب",
+      "type": "نص تاريخي منشور",
+      "locator": "ج ٦، ص ٢٢١، المدرسة رقم ٣٢٩ في تعداد مدارس حماة",
+      "url": "https://www.masaha.org/book/view/4161/page/221",
+      "note": "يصف النص دار قرآن في منطقة باب حمص بمدينة حماة ويذكر كتابة بناء سنة ٥٨٤هـ في ذلك الموضع."
+    },
+    {
+      "id": "sana-homs-inshaat-well-reopened-2279211",
+      "title": "إعادة تشغيل بئر الإنشاءات ونطاق خدمتها",
+      "by": "سانا، عن مؤسسة مياه الشرب والصرف الصحي في حمص",
+      "year": "٢٠٢٥",
+      "type": "تقرير بنية تحتية معاصر",
+      "locator": "فقرتا الغزارة وإعلان العودة إلى الخدمة بعد الانقطاع",
+      "url": "https://sana.sy/governorates/2279211/",
+      "note": "يذكر التقرير غزارة تقديرية ويصف إعادة وصل خدمة البئر بنطاق من أحياء المدينة."
+    },
+    {
+      "id": "zaman-homs-nuri-interior-hall-and-later-repairs",
+      "title": "قاعة الجامع النوري وأقواسها في عرض عمارة حمص",
+      "by": "زمان الوصل، تقرير عن معالم حمص",
+      "year": "٢٠١٣ بحسب النشر",
+      "type": "وصف تاريخي معماري",
+      "locator": "الفقرات عن قاعة الصلاة والأقواس وطبقات البناء الموصوفة",
+      "url": "https://www.zamanalwsl.net/news/article/43727",
+      "note": "يفرد المقال وصف العمارة والمواد عن الآراء المتعددة في منشأ الموقع. تُراجع قياساته بمخطط المكان."
     }
   ],
   "articles": [
@@ -4462,7 +4722,8 @@
         "homs-nuri-souk-2001-covered-section",
         "homs-textile-souk-south-gate-branches",
         "homs-goldsmith-souk-textile-bazarbashi-axis",
-        "homs-nuri-courtyard-dosseman-2010-photograph"
+        "homs-nuri-courtyard-dosseman-2010-photograph",
+        "homs-nuri-prayer-hall-basalt-and-column-fabric"
       ],
       "sections": [
         {
@@ -6135,7 +6396,8 @@
         "homs-old-city-scope-2014",
         "homs-zayn-abidin-sibat-market-crossing",
         "homs-asiyati-bath-and-household-pipes",
-        "homs-scientific-school-bab-hud-petition-site-1912"
+        "homs-scientific-school-bab-hud-petition-site-1912",
+        "homs-jesuit-monastery-courtyard-and-layout"
       ],
       "sections": [
         {
@@ -6374,7 +6636,8 @@
         "homs-rushdiye-teaching-posts-salname-1318",
         "homs-dhu-kalaa-examination-roll-1913",
         "homs-ghassania-language-teaching-recalled",
-        "homs-hadith-transmission-khalid-madan-baqiyya"
+        "homs-hadith-transmission-khalid-madan-baqiyya",
+        "homs-hashimiya-school-staff-1925"
       ],
       "sections": [
         {
@@ -8156,7 +8419,8 @@
         "homs-girls-orphanage",
         "homs-maarif-bab-al-suq-properties",
         "homs-municipal-medal-haraki-1937",
-        "homs-kuttab-recitation-khatma"
+        "homs-kuttab-recitation-khatma",
+        "homs-jesuit-college-secondary-level-1961"
       ],
       "sections": [
         {
@@ -8374,7 +8638,8 @@
         "husayni-house",
         "homs-masdud-lintel",
         "homs-aga-farkouh-house-fabric",
-        "emesa-infant-hercules-mosaic-catalogue"
+        "emesa-infant-hercules-mosaic-catalogue",
+        "homs-zahrawi-school-basalt-and-roof-conservation-2025"
       ],
       "sections": [
         {
@@ -10449,7 +10714,8 @@
         "nuri-entrance-market",
         "emesa-infant-hercules-mosaic-catalogue",
         "emesa-louvre-marble-altar-6602",
-        "emesa-louvre-isis-and-horus-catalogues"
+        "emesa-louvre-isis-and-horus-catalogues",
+        "homs-nuri-prayer-hall-basalt-and-column-fabric"
       ],
       "question": "emesa-sun-temple-site-archaeological-debate-evidence",
       "sections": [
@@ -11615,7 +11881,8 @@
         "ghayath-akhras-village-one-london-1978",
         "ghayath-akhras-printmaking-teaching",
         "ghayath-akhras-national-visual-arts-center",
-        "ghayath-akhras-cairo-and-return-to-art-faculty"
+        "ghayath-akhras-cairo-and-return-to-art-faculty",
+        "homs-sobhi-shuayb-art-institute-workshops"
       ],
       "focus": "أين كان المرسمان، ومتى يظهر معلّما الرسم في سجلات التجهيز الأولى؟",
       "question": "ghayath-akhras-homs-early-studios-evidence",
@@ -12144,7 +12411,9 @@
         "homs-orthodox-scientific-school-1910-1914",
         "homs-namli-scientific-school-rent-and-income",
         "homs-ghassania-bustan-diwan-building-stages",
-        "sami-droubi-teachers-college-and-homs-classrooms"
+        "sami-droubi-teachers-college-and-homs-classrooms",
+        "homs-zahrawi-school-basalt-and-roof-conservation-2025",
+        "homs-zahrawi-name-decision-and-transfer"
       ],
       "focus": "ما تاريخ محضر الاندماج وقرار تحويل المدرسة إلى تجهيز حكومي؟",
       "question": "homs-ittihad-scientific-school-merger-1915-1916-evidence",
@@ -13196,7 +13465,8 @@
       "related": [
         "homs-hama-main-irrigation-canal",
         "qattina-dam-phases",
-        "jamil-akhras-homs-agriculture-tour-1947"
+        "jamil-akhras-homs-agriculture-tour-1947",
+        "homs-inshaat-well-neighborhood-water-service-2025"
       ],
       "focus": "ما المنشآت التي عدّها جيبير مكتملة في ١٩٣٩، وأي فروع أنجزت بعدها؟",
       "question": "homs-irrigation-works-ten-years-gibert-evidence",
@@ -14255,7 +14525,8 @@
         "ghayath-akhras-group-of-ten-dates",
         "ghayath-akhras-mouna-ostiwani-siwann-gallery",
         "ghayath-akhras-national-visual-arts-center",
-        "ghayath-akhras-cairo-and-return-to-art-faculty"
+        "ghayath-akhras-cairo-and-return-to-art-faculty",
+        "homs-sobhi-shuayb-art-institute-workshops"
       ],
       "focus": "أي سجلات جامعية تثبت سنوات تدريس غياث الأخرس وأسماء مقررات الحفر والقائمين عليها؟",
       "question": "ghayath-akhras-printmaking-teaching-evidence",
@@ -15813,7 +16084,8 @@
         "homs-tailors-fibriya-khan-name",
         "homs-covered-souk-october-2020-photograph",
         "homs-naddaf-handloom-shuttle-and-reed",
-        "talbiseh-vocational-school-sewing-and-drawing"
+        "talbiseh-vocational-school-sewing-and-drawing",
+        "homs-industrial-institute-workshops-and-apprenticeship"
       ],
       "focus": "كيف كان صاحب الورشة يحصل على الأقمشة ويعرض الملابس بعد الانتقال من البيع إلى الخياطة؟",
       "question": "homs-tailoring-workshop-machine-2023-evidence",
@@ -16357,7 +16629,8 @@
       "related": [
         "homs-droubi-vaulted-lane",
         "homs-garden-produce-jundi-and-khudar-markets",
-        "homs-hud-dreib-walks"
+        "homs-hud-dreib-walks",
+        "homs-hashimiya-premises-saraya-hamidiyya-jurat"
       ],
       "focus": "هل بقي نقش أو مخطط يثبت تاريخ إنشاء سيباط زين العابدين وموضعه؟",
       "question": "homs-zayn-abidin-sibat-market-crossing-evidence",
@@ -16626,7 +16899,9 @@
         "homs-bathhouse-daily-routines",
         "homs-textile-souk-south-gate-branches",
         "homs-holiday-market-shopping-dablan-and-maqbi",
-        "homs-school-desks-and-second-shifts-2026"
+        "homs-school-desks-and-second-shifts-2026",
+        "homs-inclusive-school-resource-rooms-2025",
+        "homs-school-summer-clubs-in-theatre-halls"
       ],
       "focus": "هل أعد القائمون على الجولة مسارًا مكتوبًا أو رسمًا لمحطاتها؟",
       "question": "homs-childrens-heritage-walk-2026-evidence",
@@ -17051,7 +17326,8 @@
         "homs-mujahidiya-canal-photo-sequence",
         "homs-nuri-souk-2001-covered-section",
         "homs-public-water-fountains-market-types",
-        "homs-mujahidiya-ditch-levy-and-waqf-decree"
+        "homs-mujahidiya-ditch-levy-and-waqf-decree",
+        "homs-inshaat-well-neighborhood-water-service-2025"
       ],
       "focus": "أي مخطط يبين قطاع القناة ومسار الماء عند باب السوق؟",
       "question": "homs-bab-suq-noria-water-route-evidence",
@@ -17634,7 +17910,8 @@
       "related": [
         "homs-silk-qaysariyya-weaving",
         "homs-tailors-fibriya-khan-name",
-        "homs-souk-reopening-statistics-2011-2025"
+        "homs-souk-reopening-statistics-2011-2025",
+        "homs-school-stationery-retail-2026"
       ],
       "focus": "أي محال كانت تعمل في ممر القيصرية حين صُوّرت الزيارة سنة ٢٠٢٣؟",
       "question": "homs-qaysariyya-retail-after-restoration-2023-evidence",
@@ -17686,7 +17963,8 @@
       "related": [
         "homs-ramadan-qanaqat-droubi-akhras",
         "homs-attarin-trade-goods-and-crossings",
-        "homs-childrens-heritage-walk-2026"
+        "homs-childrens-heritage-walk-2026",
+        "homs-school-stationery-retail-2026"
       ],
       "focus": "ما الذي تغيّر في مقصد أسر حمص من الأسواق في زيارتين موسميتين مختلفتين؟",
       "question": "homs-holiday-market-shopping-dablan-and-maqbi-evidence",
@@ -17738,7 +18016,8 @@
       "related": [
         "homs-nuri-souk-2001-covered-section",
         "nuri-entrance-market",
-        "homs-aerial-1933-ifpo-21535"
+        "homs-aerial-1933-ifpo-21535",
+        "homs-nuri-prayer-hall-basalt-and-column-fabric"
       ],
       "focus": "من أي نقطة في الصحن التُقطت الصورة، وكيف يصل مسارها إلى جهة السوق؟",
       "question": "homs-nuri-courtyard-dosseman-2010-photograph-evidence",
@@ -17957,7 +18236,9 @@
         "homs-zawiya-and-dhu-kalaa-primary-schools-1318",
         "homs-orphan-school-shaykh-said-1318",
         "homs-school-desks-and-second-shifts-2026",
-        "homs-girls-boarding-school-presbyterian-catalogues"
+        "homs-girls-boarding-school-presbyterian-catalogues",
+        "homs-girls-schools-public-names-1935-1938",
+        "homs-household-study-when-textbooks-were-missing"
       ],
       "focus": "هل توجد سجلات تسمّي معلمتي مكتب الإناث كاملًا وتحدد تاريخ افتتاحه؟",
       "question": "homs-girls-school-two-teachers-1318-evidence",
@@ -18011,7 +18292,8 @@
         "homs-rushdiye-classes-1895",
         "homs-rushdiye-teaching-posts-salname-1318",
         "homs-dhu-kalaa-examination-signoffs-1913",
-        "droubi-pupils-dhu-kalaa-register-1913"
+        "droubi-pupils-dhu-kalaa-register-1913",
+        "homs-hashimiya-school-staff-1925"
       ],
       "focus": "هل تكمل أوراق أخرى كشف ذي الكلاع، وأيّ مواد تقابل الدرجات في أعمدته المختلفة؟",
       "question": "homs-dhu-kalaa-examination-roll-1913-evidence",
@@ -18063,7 +18345,9 @@
       "related": [
         "homs-dhu-kalaa-examination-roll-1913",
         "homs-zawiya-and-dhu-kalaa-primary-schools-1318",
-        "homs-scientific-school-land"
+        "homs-scientific-school-land",
+        "homs-hashimiya-1920-photo-and-attribution",
+        "homs-manbaa-irfan-school-1913-and-muadh"
       ],
       "focus": "أيّ ختم في الكشف يحدد المسؤول عنه، وأيّ خانة تثبت صفته؟",
       "question": "homs-dhu-kalaa-examination-signoffs-1913-evidence",
@@ -18151,6 +18435,17 @@
             "ottoman-homs-rushdiye-1895"
           ],
           "grade": "unresolved"
+        },
+        {
+          "id": "age-and-namesake",
+          "title": "قرينة العمر وترجمة صاحب اسم مماثل",
+          "text": "تظهر في الحاشية بمحاذاة القيد ٤ كلمة حمص والرقم ١١ ضمن عمود يتعلق بالعمر والولادة. وتذكر ترجمة الأسرة محمد علي بن محمد العمر الدروبي مولودًا سنة ١٩٠٤، ويورد مقال تاريخي أنه درس الابتدائية والإعدادية في حمص. يبقى تعيين صلته بطالب ذي الكلاع متعلقًا بقيد يسمّي أب الطالب أو المدرسة في وثائق صاحب الترجمة.",
+          "refs": [
+            "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+            "droubi-family-muhammad-ali-1904-biographical-name",
+            "feneks-muhammad-ali-droubi-schooling-biography"
+          ],
+          "grade": "unresolved"
         }
       ]
     },
@@ -18206,6 +18501,16 @@
             "boa-homs-thanks-1877-yee-68-33-first-leaf"
           ],
           "grade": "unresolved"
+        },
+        {
+          "id": "printed-fragment",
+          "title": "موضع الأختام في الصورة الجزئية",
+          "text": "تظهر الطوابع وبداية صفوف الأختام في الصورة التي نشرها محرر العريضة إلى جوار التفريغ. يُستخدم ترتيب أسماء التجار في النص المنشور مفتاحًا للبحث عن الختم، وتظل حروف خاتم عمر الأخرس غير مقروءة في هذه المعاينة.",
+          "refs": [
+            "syrmh-scientific-school-1912-printed-seals-image",
+            "syrmh-homs-scientific-school-elders-1912"
+          ],
+          "grade": "original"
         }
       ]
     },
@@ -18274,7 +18579,9 @@
       "related": [
         "homs-scientific-school-land",
         "homs-hud-dreib-walks",
-        "omar-akhras-scientific-school-petition-1912"
+        "omar-akhras-scientific-school-petition-1912",
+        "homs-hashimiya-premises-saraya-hamidiyya-jurat",
+        "homs-manbaa-irfan-school-1913-and-muadh"
       ],
       "focus": "أي خريطة أو دفتر أملاك يرسم حد الأرض التي طلبتها المدرسة قرب الخندق؟",
       "question": "homs-scientific-school-bab-hud-petition-site-1912-evidence",
@@ -18329,7 +18636,12 @@
         "homs-ittihad-scientific-school-merger-1915-1916",
         "rural-schools-of-homs",
         "homs-ghassania-clock-donation-and-mechanism",
-        "homs-ghassania-language-teaching-recalled"
+        "homs-ghassania-language-teaching-recalled",
+        "homs-hashimiya-premises-saraya-hamidiyya-jurat",
+        "homs-zahrawi-school-basalt-and-roof-conservation-2025",
+        "homs-zahrawi-school-courts-and-room-layout",
+        "homs-jesuit-monastery-courtyard-and-layout",
+        "homs-ghassania-separate-building-station-annex"
       ],
       "focus": "هل بقي سند هبة عيسى فركوح أو رسم مؤرخ لبناء الغسانية؟",
       "question": "homs-ghassania-bustan-diwan-building-stages-evidence",
@@ -18381,7 +18693,8 @@
       "summary": "تتبع الدراسة تاريخ ساعة الغسانية الوارد في خبر ترميمها، ورواية تبرع سليم نسطة بها وطلب قيد تركيبها.",
       "related": [
         "homs-ghassania-bustan-diwan-building-stages",
-        "homs-five-roads-fountain-droubi"
+        "homs-five-roads-fountain-droubi",
+        "homs-ghassania-separate-building-station-annex"
       ],
       "focus": "ما أول صورة تظهر الساعة مثبتة، وأي قطعة تحمل رقم المصنع؟",
       "question": "homs-ghassania-clock-donation-and-mechanism-evidence",
@@ -18488,7 +18801,11 @@
         "homs-childrens-heritage-walk-2026",
         "homs-old-clock-nuri-khalid-public-axis-2026",
         "talbiseh-school-sanitation-and-hygiene-recovery",
-        "rastan-school-classrooms-and-administration-reopened"
+        "rastan-school-classrooms-and-administration-reopened",
+        "homs-textbook-warehouse-and-local-printing",
+        "homs-industrial-institute-workshops-and-apprenticeship",
+        "homs-school-heating-allocation-and-delivery",
+        "homs-inclusive-school-resource-rooms-2025"
       ],
       "focus": "أي إحصاء مفتوح يوزع المقاعد والدوام المسائي على المدينة وبلدات المحافظة؟",
       "question": "homs-school-desks-and-second-shifts-2026-evidence",
@@ -18593,7 +18910,8 @@
       "related": [
         "ghayath-akhras-homs-early-studios",
         "ghayath-akhras-printmaking-teaching",
-        "ghayath-akhras-national-visual-arts-center"
+        "ghayath-akhras-national-visual-arts-center",
+        "homs-sobhi-shuayb-art-institute-workshops"
       ],
       "focus": "ما اسم المؤسسة المثبت في سجل دراسة غياث الأخرس بالقاهرة، وما قيد بداية خدمته بدمشق؟",
       "question": "ghayath-akhras-cairo-and-return-to-art-faculty-evidence",
@@ -18649,7 +18967,9 @@
         "boarding-school-association",
         "homs-girls-school-two-teachers-1318",
         "hanna-khabbaz-at-homs-1905",
-        "homs-boys-boarding-school-nelson-photo-1914"
+        "homs-boys-boarding-school-nelson-photo-1914",
+        "homs-girls-schools-public-names-1935-1938",
+        "homs-jesuit-college-secondary-level-1961"
       ],
       "focus": "أي بطاقة أو تقرير من الإرسالية يثبت الاسم المحلي للمدرسة الداخلية للبنات وسنوات عملها في حمص؟",
       "question": "homs-girls-boarding-school-presbyterian-catalogues-evidence",
@@ -18702,7 +19022,9 @@
       "related": [
         "homs-ghassania-bustan-diwan-building-stages",
         "homs-rushdiye-classes-1895",
-        "homs-orthodox-scientific-school-1910-1914"
+        "homs-orthodox-scientific-school-1910-1914",
+        "homs-jesuit-college-secondary-level-1961",
+        "homs-ghassania-separate-building-station-annex"
       ],
       "focus": "أي جدول من الغسانية يذكر توزيع اللغات بحسب الصف والسنة؟",
       "question": "homs-ghassania-language-teaching-recalled-evidence",
@@ -18757,7 +19079,9 @@
         "rastan-northern-irrigation-rehabilitation-2020",
         "homs-asiyati-bath-and-household-pipes",
         "rastan-school-classrooms-and-administration-reopened",
-        "talbiseh-vocational-school-sewing-and-drawing"
+        "talbiseh-vocational-school-sewing-and-drawing",
+        "homs-zahrawi-school-sanitation-and-rainwater-protection",
+        "homs-inshaat-well-neighborhood-water-service-2025"
       ],
       "focus": "أي تقرير استلام يثبت تشغيل مرافق الماء في ثانوية تلبيسة بعد إعادة الفتح؟",
       "question": "talbiseh-school-sanitation-and-hygiene-recovery-evidence",
@@ -18809,7 +19133,9 @@
       "related": [
         "homs-school-desks-and-second-shifts-2026",
         "rural-schools-of-homs",
-        "talbiseh-school-sanitation-and-hygiene-recovery"
+        "talbiseh-school-sanitation-and-hygiene-recovery",
+        "homs-zahrawi-school-courts-and-room-layout",
+        "homs-school-heating-allocation-and-delivery"
       ],
       "focus": "ما مجال تغطية المدرسة بعد تأهيلها وكم شعبة استُخدمت من الصفوف العشرة؟",
       "question": "rastan-school-classrooms-and-administration-reopened-evidence",
@@ -18862,7 +19188,8 @@
       "related": [
         "homs-mujahidiya-canal-photo-sequence",
         "homs-bab-suq-noria-water-route",
-        "khalid-mosque-works-panel"
+        "khalid-mosque-works-panel",
+        "homs-ibn-abi-asrun-schools-waqf-and-city"
       ],
       "focus": "أي رقم للحفظ يتيح مقابلة سطر المجاهدية وسنة النقش في صورة هرتسفيلد؟",
       "question": "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence",
@@ -18916,7 +19243,8 @@
       "related": [
         "homs-medieval-water-journey-and-geography",
         "homs-kuttab-recitation-khatma",
-        "homs-rushdiye-classes-1895"
+        "homs-rushdiye-classes-1895",
+        "homs-ibn-abi-asrun-schools-waqf-and-city"
       ],
       "focus": "أي نص قديم يحدد مجلس رواية بعينه لخالد بن معدان أو لأحد تلاميذه في حمص؟",
       "question": "homs-hadith-transmission-khalid-madan-baqiyya-evidence",
@@ -18969,7 +19297,8 @@
       "related": [
         "talbiseh-school-sanitation-and-hygiene-recovery",
         "homs-tailoring-workshop-machine-2023",
-        "homs-milan-embroidery-and-materials"
+        "homs-milan-embroidery-and-materials",
+        "homs-industrial-institute-workshops-and-apprenticeship"
       ],
       "focus": "متى أُدرج كل اختصاص في برامج ثانوية تلبيسة المهنية؟",
       "question": "talbiseh-vocational-school-sewing-and-drawing-evidence",
@@ -19020,7 +19349,8 @@
       "related": [
         "boarding-school-association",
         "hanna-khabbaz-at-homs-1905",
-        "homs-girls-boarding-school-presbyterian-catalogues"
+        "homs-girls-boarding-school-presbyterian-catalogues",
+        "homs-hashimiya-1920-photo-and-attribution"
       ],
       "focus": "أي خريطة أو بطاقة تصوير تحدد موقع داخلية البنين الظاهرة في طبعة ١٩١٤؟",
       "question": "homs-boys-boarding-school-nelson-photo-1914-evidence",
@@ -19052,6 +19382,1209 @@
           "refs": [
             "gutenberg-nelson-homs-boys-school-1914",
             "jubilee-boarding-society"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-hashimiya-premises-saraya-hamidiyya-jurat",
+      "title": "مقارّ الهاشمية من السرايا العتيقة إلى جورة الشياح",
+      "axis": "urban",
+      "also": [
+        "institutions"
+      ],
+      "period": "mandate",
+      "topic": "انتقال موقع مدرسة بين ثلاثة أحياء",
+      "scope": "سوق الحشيش والحميدية وجورة الشياح في حمص",
+      "summary": "يسجل وصف الهاشمية ثلاثة مقارّ في المدينة، بدءًا من مسجد السرايا الصغير ثم الحميدية وصولًا إلى جورة الشياح.",
+      "related": [
+        "homs-zayn-abidin-sibat-market-crossing",
+        "homs-scientific-school-bab-hud-petition-site-1912",
+        "homs-ghassania-bustan-diwan-building-stages",
+        "homs-hashimiya-1920-photo-and-attribution"
+      ],
+      "focus": "متى انتقلت الهاشمية من الحميدية إلى جورة الشياح؟",
+      "question": "homs-hashimiya-premises-saraya-hamidiyya-jurat-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "saraya",
+          "title": "المقر الأول عند السرايا",
+          "text": "يربط النص المدرسة العثمانية بمسجد صغير في سوق الحشيش قريب من السرايا العتيقة، ويسميه مسجد وزاوية السرايا.",
+          "refs": [
+            "syrmh-homs-hashimiya-locations-and-staff"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "move",
+          "title": "حي الحميدية ثم جورة الشياح",
+          "text": "يذكر العرض مقرًا بجوار حمام الثغرة في الحميدية، ثم انتقال المدرسة إلى جورة الشياح. ويظل هذا الترتيب وصفًا لأطوار المكان قبل تعيين مبانيه.",
+          "refs": [
+            "syrmh-homs-hashimiya-locations-and-staff"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "map",
+          "title": "تعيين المدرسة في خريطة كل فترة",
+          "text": "يحمل تعليق صورة ١٩٢٠ اسم الهاشمية. وتحتاج مطابقة جدار الصورة بمقر معين إلى مدخل أو خريطة معاصرة توثق موضع المدرسة في وقت الالتقاط.",
+          "refs": [
+            "syrmh-homs-hashimiya-locations-and-staff",
+            "syrmh-homs-hashimiya-1920-class-photo"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-hashimiya-1920-photo-and-attribution",
+      "title": "طلاب الهاشمية في صورة من أرشيف المعاذ",
+      "axis": "memory",
+      "also": [
+        "institutions",
+        "urban"
+      ],
+      "period": "mandate",
+      "topic": "التعريف بالصورة وتاريخها ونسبتها إلى حافظها",
+      "scope": "حمص، بطاقة صورة مؤرخة في نشرها إلى ١٩٢٠",
+      "summary": "تحدد بطاقة الصورة مصدرها من أرشيف المعاذ وتصف مجموعة من طلاب الهاشمية وتعين مديرها في ذلك التاريخ.",
+      "related": [
+        "homs-hashimiya-premises-saraya-hamidiyya-jurat",
+        "homs-boys-boarding-school-nelson-photo-1914",
+        "homs-dhu-kalaa-examination-signoffs-1913",
+        "homs-hashimiya-school-staff-1925"
+      ],
+      "focus": "هل تحمل ظهر الصورة كتابة تحدد اليوم والمقر وأسماء من يظهرون فيها؟",
+      "question": "homs-hashimiya-1920-photo-and-attribution-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "caption",
+          "title": "تأريخ البطاقة وتعيين الشخص",
+          "text": "يضع العنوان الصورة في ١٩٢٠ ويسمي التعليق محمد علي المعاذ مديرًا للمدرسة، وتأتي نسبة المصدر إلى أرشيفه.",
+          "refs": [
+            "syrmh-homs-hashimiya-1920-class-photo"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "scene",
+          "title": "الصورة الجماعية وشاهد الأسماء",
+          "text": "تظهر في اللقطة صفوف من الطلاب تتوسطها شخصية جالسة، وخلفهم لوح مكتوب وأعلام. وترد نسبة الصورة إلى أرشيف محمد علي المعاذ في حافتها السفلى وفي بطاقة النشر.",
+          "refs": [
+            "syrmh-homs-hashimiya-1920-class-photo"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "times",
+          "title": "زمن الاسم وزمن أخذ الصورة",
+          "text": "يربط الناشر التسمية بعهد ما بعد ١٩١٨، وتشير البطاقة إلى ١٩٢٠ للصورة. ويظل تاريخ يوم الالتقاط والنسخة الورقية الأولى من أسئلة الحفظ.",
+          "refs": [
+            "syrmh-homs-hashimiya-locations-and-staff",
+            "syrmh-homs-hashimiya-1920-class-photo"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-hashimiya-school-staff-1925",
+      "title": "هيئة الهاشمية وصفوفها في سجل سنة ١٩٢٥",
+      "axis": "institutions",
+      "also": [
+        "administration",
+        "people"
+      ],
+      "period": "mandate",
+      "topic": "عدد المعلمين والصفوف في وصف تاريخ مؤسسة",
+      "scope": "مدرسة الهاشمية في حمص",
+      "summary": "يُحصي عرض يستند إلى تاريخ التعليم ثلاثة صفوف وثلاثة معلمين وثمانين طالبًا عند ذكر إدارة طلعت الأتاسي.",
+      "related": [
+        "homs-hashimiya-1920-photo-and-attribution",
+        "homs-rushdiye-classes-1895",
+        "homs-dhu-kalaa-examination-roll-1913",
+        "homs-girls-schools-public-names-1935-1938",
+        "homs-manbaa-irfan-school-1913-and-muadh"
+      ],
+      "focus": "أي كشف معارف يحمل أسماء معلمي الهاشمية الثلاثة ومدة إدارة طلعت الأتاسي؟",
+      "question": "homs-hashimiya-school-staff-1925-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "head",
+          "title": "من المعاذ إلى طلعت الأتاسي",
+          "text": "يسمي النشر محمد علي المعاذ في مرحلة تسمية الهاشمية، ويسجل تسلم طلعت الأتاسي إدارتها بحلول ١٩٢٥.",
+          "refs": [
+            "syrmh-homs-hashimiya-locations-and-staff",
+            "syrmh-homs-hashimiya-1920-class-photo"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "size",
+          "title": "الأعداد المنسوبة إلى سنة ١٩٢٥",
+          "text": "يذكر الوصف ثمانين طالبًا وثلاثة صفوف وثلاثة معلمين. وتبقى الأرقام مقيدة بسنة الإحصاء في النشر دون إسقاطها على صورة ١٩٢٠.",
+          "refs": [
+            "syrmh-homs-hashimiya-locations-and-staff"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "records",
+          "title": "ربط الأسماء بكشف التعيين",
+          "text": "يميز التفريق الزمني بين رواية إدارة المعاذ وشاهد هيئة ١٩٢٥. وتحتاج مدة كل مدير وأسماء باقي المعلمين إلى دفتر رسمي.",
+          "refs": [
+            "syrmh-homs-hashimiya-locations-and-staff",
+            "syrmh-homs-hashimiya-1920-class-photo"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-girls-schools-public-names-1935-1938",
+      "title": "تسميات مدارس البنات في حمص بين ١٩٣٥ و١٩٣٨",
+      "axis": "administration",
+      "also": [
+        "institutions",
+        "urban"
+      ],
+      "period": "mandate",
+      "topic": "متابعة التسمية الإدارية عند افتتاح أقسام جديدة",
+      "scope": "مدارس البنات الرسمية في مدينة حمص",
+      "summary": "يتتبع التقرير الانتقال من أرقام أو أوصاف مدرسية عامة إلى أسماء مميزة في التوسع التعليمي في الثلاثينيات.",
+      "related": [
+        "homs-girls-school-two-teachers-1318",
+        "homs-girls-boarding-school-presbyterian-catalogues",
+        "homs-hashimiya-school-staff-1925"
+      ],
+      "focus": "أي قرار رسمي يقابل أسماء المروانية والقرشية والعمرية بترقيمها السابق؟",
+      "question": "homs-girls-schools-public-names-1935-1938-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "name-pairs",
+          "title": "ما يسميه التقرير في ١٩٣٥",
+          "text": "يذكر التقرير التسميتين المروانية والقرشية في وصف تعديل الأسماء، ويذكر العمرية في السياق نفسه. يحتاج تحديد سلسلة كل مدرسة إلى قرار مستقل.",
+          "refs": [
+            "ouruba-homs-education-historical-timeline"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "new-schools",
+          "title": "مدرسة الفتاة ومدرسة الخنساء",
+          "text": "يؤرخ العرض افتتاح مدرسة الفتاة في ١٩٣٦ والخنساء في ١٩٣٨. ويستفاد من ذلك في طلب سجلات الافتتاح والهيئات لسنة الإنشاء.",
+          "refs": [
+            "ouruba-homs-education-historical-timeline"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "chain",
+          "title": "من الرقم إلى الاسم الرسمي",
+          "text": "يحوي الخبر تعدادًا بصياغة لا تحسم مقابلة الأرقام بكل اسم من الأسماء الثلاثة. يُطلب سجل معارف يجمع الرقم القديم والاسم الجديد وموضع المدرسة.",
+          "refs": [
+            "ouruba-homs-education-historical-timeline"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-basalt-and-roof-conservation-2025",
+      "title": "الحجر البازلتي وعزل السقف في تأهيل ثانوية الزهراوي",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "services"
+      ],
+      "period": "recent",
+      "topic": "توثيق تدخل معاصر في مبنى تعليمي تاريخي",
+      "scope": "ثانوية عبد الحميد الزهراوي في حمص",
+      "summary": "تضع أخبار التأهيل البازلت والسقف ضمن أعمال متميزة، وتسمح بالمقابلة بين قائمة التنفيذ المعلنة وخبر اكتمال الترميم.",
+      "related": [
+        "homs-zahrawi-palace-study",
+        "homs-ittihad-scientific-school-merger-1915-1916",
+        "homs-ghassania-bustan-diwan-building-stages",
+        "homs-zahrawi-school-courts-and-room-layout",
+        "homs-zahrawi-school-sanitation-and-rainwater-protection"
+      ],
+      "focus": "أي مقاطع من السقف والواجهات سُجلت في دفتر التدخلات عند التأهيل؟",
+      "question": "homs-zahrawi-school-basalt-and-roof-conservation-2025-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "stone",
+          "title": "معالجة الحجر الظاهر",
+          "text": "يذكر التصريح أثناء التأهيل تنظيف الحجر البازلتي وتلميعه. وتكرر التغطية بعد الافتتاح ذكر العمل على الحجر ضمن حصيلة المشروع.",
+          "refs": [
+            "sana-homs-zahrawi-school-restoration-scope",
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "roof",
+          "title": "العزل ضمن التدخلات",
+          "text": "تضع أخبار المشروع عزل الأسقف ودهانها في قائمة المعالجة، ويضيف التصريح الأول أن جهات الآثار شاركت في التأهيل. وتبقى مواصفات الطبقات بحاجة إلى رفع موثق.",
+          "refs": [
+            "sana-homs-zahrawi-school-restoration-scope",
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "identity",
+          "title": "نوع المبنى وصفة التدخل",
+          "text": "تتصل أخبار العمل بالثانوية التعليمية. ويتيح الاسم الكامل في الخبر فصل ملفها العمراني عن قصر الزهراوي الموثق في سجل معماري مستقل.",
+          "refs": [
+            "sana-homs-zahrawi-school-restoration-scope",
+            "zahrawi-palace-archaeological-notice"
+          ],
+          "grade": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-courts-and-room-layout",
+      "title": "ساحتا ثانوية الزهراوي وتوزيع القاعات بعد التأهيل",
+      "axis": "urban",
+      "also": [
+        "institutions",
+        "services"
+      ],
+      "period": "recent",
+      "topic": "تنظيم القاعات والخدمات داخل مبنى مدرسي تاريخي",
+      "scope": "مدينة حمص، ثانوية عبد الحميد الزهراوي",
+      "summary": "يحصي خبر إعادة الافتتاح القاعات في ثلاثة طوابق ويسمي المكتبة والمخابر والساحتين لتعيين الوظائف في وصف المبنى.",
+      "related": [
+        "homs-zahrawi-school-basalt-and-roof-conservation-2025",
+        "rastan-school-classrooms-and-administration-reopened",
+        "homs-ghassania-bustan-diwan-building-stages",
+        "homs-zahrawi-name-decision-and-transfer",
+        "homs-zahrawi-school-sanitation-and-rainwater-protection"
+      ],
+      "focus": "أين تقع المكتبة والمخابر والساحتان في مخطط المدرسة المؤرخ بعد التأهيل؟",
+      "question": "homs-zahrawi-school-courts-and-room-layout-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "levels",
+          "title": "ثلاثة طوابق وأربع وثلاثون قاعة",
+          "text": "يورد تعداد المدرسة ثلاث طبقات وأربعًا وثلاثين قاعة. وتدخل في التعداد وظائف غير التدريس الصفي، ومنها المخابر والمكتبة والغرف الإدارية.",
+          "refs": [
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "courts",
+          "title": "الساحتان والحديقة",
+          "text": "يسمي خبر الافتتاح ساحتين، وتورد قائمة التأهيل الحديقة والسور الخشبي. يساعد رسم كل عنصر في معرفة حدود المنطقة التي عمل فيها فريق التأهيل.",
+          "refs": [
+            "sana-homs-zahrawi-school-reopening-and-rooms",
+            "sana-homs-zahrawi-school-restoration-scope"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "floorplan",
+          "title": "كيف وُزعت الوظائف؟",
+          "text": "يتطلب معرفة طبقة كل قاعة والعلاقة بين الساحتين والمداخل مخطط طوابق. ويستفاد من التعداد في طلب وثائق تسمي استعمال كل فراغ في وقت إعادة الافتتاح.",
+          "refs": [
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-zahrawi-name-decision-and-transfer",
+      "title": "التجهيز الأولى واسم عبد الحميد الزهراوي في ذاكرة المدرسة",
+      "axis": "administration",
+      "also": [
+        "institutions",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "سلسلة التسمية بين المرحلة التجهيزية والثانوية",
+      "scope": "التجهيز الأولى في مدينة حمص",
+      "summary": "تضع رواية تاريخ المدرسة سنة ١٩١٩ في طور التجهيز و١٩٥٨ في طور التسمية باسم عبد الحميد الزهراوي.",
+      "related": [
+        "homs-zahrawi-school-courts-and-room-layout",
+        "homs-ittihad-scientific-school-merger-1915-1916"
+      ],
+      "focus": "ما رقم وتاريخ القرار الذي اعتمد اسم عبد الحميد الزهراوي للتجهيز الأولى؟",
+      "question": "homs-zahrawi-name-decision-and-transfer-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "preparatory",
+          "title": "التجهيز الأولى في الرواية",
+          "text": "تؤرخ رواية المدرسة انتقال العمل إلى مرحلة التجهيز بسنة ١٩١٩. ويفيد الرجوع إلى دراسة اندماج العلمية والاتحاد في فصل هذا الطور عن تاريخ جمع المدرستين.",
+          "refs": [
+            "zaman-homs-zahrawi-school-names-1919-1958",
+            "nasser-homs-school-merger-pages-157-158"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "name",
+          "title": "تسمية الثانوية سنة ١٩٥٨",
+          "text": "يسمي العرض عبد الحميد الزهراوي في قرار التسمية الذي ينسبه إلى ١٩٥٨، ويثبت خبر الافتتاح الحديث استعمال الاسم في الخدمة المدرسية.",
+          "refs": [
+            "zaman-homs-zahrawi-school-names-1919-1958",
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "order",
+          "title": "طلب أصل القرار",
+          "text": "يحتاج تعيين يوم التسمية والجهة المصدرة إلى النشرة المختصة أو كتاب وزارة المعارف. وتبقى عبارة التجهيز الأولى مرحلة تُفحص في فهارس المدارس.",
+          "refs": [
+            "zaman-homs-zahrawi-school-names-1919-1958"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-school-stationery-retail-2026",
+      "title": "الدفاتر والحقائب في سوق تجهيز المدرسة بحمص",
+      "axis": "trade",
+      "also": [
+        "daily"
+      ],
+      "period": "recent",
+      "topic": "عينة سلع والتزامات موسمية في تجارة التجزئة",
+      "scope": "مكتبات ومحال قرطاسية في مدينة حمص",
+      "summary": "ترصد جولة صحفية تجميع قائمة شراء مدرسية من سلع مختلفة وتربط حركة السوق بالوقت الذي تبدأ فيه المدارس.",
+      "related": [
+        "homs-holiday-market-shopping-dablan-and-maqbi",
+        "homs-qaysariyya-retail-after-restoration-2023",
+        "homs-textbook-warehouse-and-local-printing",
+        "homs-household-study-when-textbooks-were-missing"
+      ],
+      "focus": "أي قائمة أسبوعية متجانسة تتيح مقارنة أسعار القرطاسية في بداية العام ونهايته؟",
+      "question": "homs-school-stationery-retail-2026-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "basket",
+          "title": "أصناف القائمة واختلاف المواصفات",
+          "text": "تعرض الجولة القرطاسية والحقائب والألبسة، وتفرق في أوصاف الدفاتر بين عدد الأوراق ونوع الغلاف. لذلك تُقرأ مقارنة الأسعار في سياق مواصفات القطعة.",
+          "refs": [
+            "ouruba-homs-stationery-market-school-return"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "season",
+          "title": "شراء متزامن مع حاجات البيت",
+          "text": "يذكر التقرير أن شراء لوازم المدرسة جاء في وقت تجمع فيه بعض الأسر حاجات الخريف والشتاء. ويصف ذلك ظرف الطلب في السوق وقت الجولة.",
+          "refs": [
+            "ouruba-homs-stationery-market-school-return"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "checking",
+          "title": "حدود العيّنة ورصد الأسعار",
+          "text": "تنقل التغطية قولًا عن جولات مراقبة المكتبات ومحال القرطاسية، لكن قياس تغير السوق يحتاج مسحًا يحدد المحل والسلعة والزمن وفق عينة متسقة.",
+          "refs": [
+            "ouruba-homs-stationery-market-school-return"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-textbook-warehouse-and-local-printing",
+      "title": "الكتاب المدرسي بين المستودع والطباعة في حمص",
+      "axis": "trade",
+      "also": [
+        "administration",
+        "daily"
+      ],
+      "period": "recent",
+      "topic": "مساران لتوفير نسخة من المقرر",
+      "scope": "مدارس المدينة والريف في تغطية عن الكتب",
+      "summary": "يوثق التقرير حالات نقص في نسخ المقررات وبدائل لجأت إليها بعض الأسر، إلى جانب وصف توزيع الكتب من المستودعات.",
+      "related": [
+        "homs-school-stationery-retail-2026",
+        "homs-school-desks-and-second-shifts-2026",
+        "homs-household-study-when-textbooks-were-missing"
+      ],
+      "focus": "أي كشف يعيّن عناوين المقررات الناقصة والطبعات التي تحمل المناهج المعدلة؟",
+      "question": "homs-textbook-warehouse-and-local-printing-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "printing",
+          "title": "كلفة نسخة من كتاب مفقود",
+          "text": "تنقل التغطية عن معلمة لجوء بعض الطلاب إلى طباعة المقرر، وتورد تكلفة وصفية للنسخة في المقابلة. يرتبط هذا السعر بزمن التقرير ونوع النسخة.",
+          "refs": [
+            "enab-homs-textbook-distribution-and-copies"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "flow",
+          "title": "حركة النسخ عبر المطبوعات",
+          "text": "يروي المكتب الصحفي خطة توزيع بالتنسيق مع المستودعات. وترد في المقابلات روايات مختلفة عن النقص في المدينة والريف والمواد التي مسّها.",
+          "refs": [
+            "enab-homs-textbook-distribution-and-copies"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "editions",
+          "title": "التفريق بين كتاب قديم ومقرر محدث",
+          "text": "يذكر الخبر تغير بعض المقررات بين عامين. وتحتاج معرفة ما كان قابلًا لإعادة الاستعمال إلى مقابلة عناوين الطبعات ذاتها وفق الصف والمادة.",
+          "refs": [
+            "enab-homs-textbook-distribution-and-copies"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-industrial-institute-workshops-and-apprenticeship",
+      "title": "التدريب الصناعي بين معهد حمص والمصنع",
+      "axis": "trade",
+      "also": [
+        "institutions",
+        "services"
+      ],
+      "period": "recent",
+      "topic": "وصل اختصاصات التعليم التقاني بالورش الإنتاجية",
+      "scope": "المعهد التقاني للصناعات التطبيقية بحمص",
+      "summary": "تسمي التغطية اختصاصات المعهد ومقترح العمل في المصانع والورش، وتعين حاجات تشغيل المخابر.",
+      "related": [
+        "talbiseh-vocational-school-sewing-and-drawing",
+        "homs-tailoring-workshop-machine-2023",
+        "homs-school-desks-and-second-shifts-2026"
+      ],
+      "focus": "أي اتفاقية تدريب تحدد الورش المستضيفة واختصاصات الدفعات في السنوات المتعاقبة؟",
+      "question": "homs-industrial-institute-workshops-and-apprenticeship-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "tracks",
+          "title": "المناهج التي تلتقي فيها الصناعة والدرس",
+          "text": "تذكر إدارة المعهد الصناعات الكيميائية والغذائية والآليات والإنتاج والإلكترون والكهرباء ضمن الاختصاصات، وتربطها بخطط تطبيقية.",
+          "refs": [
+            "sana-homs-applied-industry-technical-institute"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "shop",
+          "title": "التدريب المقترح في الورش",
+          "text": "يدعو التصريح إلى انخراط الطلاب في ورش ومصانع خلال الدراسة، ويذكر توفر الكهرباء لتشغيل التجارب من تحديات التدريب في مخابر المعهد.",
+          "refs": [
+            "sana-homs-applied-industry-technical-institute"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "legacy",
+          "title": "تاريخ الاسم وتاريخ تطبيق التدريب الميداني",
+          "text": "يضع الخبر إنشاء المعهد في ١٩٧٤ وتعديل الاسم في ٢٠٠٩. ويظل تحديد متى التحق الطلاب بكل ورشة قيد البحث في اتفاقيات البرامج ودفاتر المتابعة.",
+          "refs": [
+            "sana-homs-applied-industry-technical-institute"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-school-heating-allocation-and-delivery",
+      "title": "تدفئة مدارس حمص بين المخصّص والتسليم",
+      "axis": "services",
+      "also": [
+        "administration",
+        "daily"
+      ],
+      "period": "recent",
+      "topic": "تمييز المدارس المشمولة بالتدفئة من المراحل المنفذة",
+      "scope": "مدارس المدينة والريف في خطة الشتاء",
+      "summary": "تقابل الدراسة إعلان برنامج تدفئة المدارس بخبر توزيع حي القصور ومثال مدرسة تسلمت حصتها في الإعلان العام.",
+      "related": [
+        "homs-school-desks-and-second-shifts-2026",
+        "rastan-school-classrooms-and-administration-reopened"
+      ],
+      "focus": "أي سجل منشور يميز بين المدارس التي تسلمت الوقود والتي بدأت تشغيل التدفئة؟",
+      "question": "homs-school-heating-allocation-and-delivery-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "plan",
+          "title": "عدد المدارس وخطة التخصيص",
+          "text": "يسمي بيان كانون الأول ٢٠٢٦ عدد ١٣٩١ مدرسة في المدينة والريف مشمولة بالخطة، ويذكر أن التسليم كان قد بلغ نسبة مرحلية وقت إعداد الخبر.",
+          "refs": [
+            "homsmd-schools-heating-supply-1391-2026"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "confirmed",
+          "title": "شاهد محلي من القصور",
+          "text": "تسمي تغطية محلية حي القصور في بدء إحدى جولات التوزيع. ويورد البيان الأوسع حالة مدرسة تسلمت حصتها، بما يساعد على اختبار الانتقال من الإعلان إلى التسليم.",
+          "refs": [
+            "homsmd-qusur-schools-heating-delivery",
+            "homsmd-schools-heating-supply-1391-2026"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "capacity",
+          "title": "البيانات اللازمة لحساب الخدمة",
+          "text": "يبقى زمن تشغيل التدفئة في كل مدرسة مرهونًا بساعات الدوام وحجم المبنى وبسجل الاستلام. وتحتاج المقارنة بين المناطق إلى بيانات على نطاق موحد.",
+          "refs": [
+            "homsmd-schools-heating-supply-1391-2026",
+            "homsmd-qusur-schools-heating-delivery"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-inclusive-school-resource-rooms-2025",
+      "title": "غرف المصادر وأدوات التعليم الدامج في تدريب معلمي حمص",
+      "axis": "services",
+      "also": [
+        "institutions",
+        "daily"
+      ],
+      "period": "recent",
+      "topic": "معينات التعلم وإعداد المعلمين",
+      "scope": "حمص، تدريب نظّمته جهة تربوية وأهلية",
+      "summary": "يصف تقرير عن دورة معلّمي حمص موارد التعليم الدامج وتنظيم الصف والتدريب على الوسائل المساندة.",
+      "related": [
+        "homs-school-desks-and-second-shifts-2026",
+        "homs-childrens-heritage-walk-2026",
+        "homs-school-summer-clubs-in-theatre-halls"
+      ],
+      "focus": "أي دليل حديث يحدد المدارس التي تعمل فيها غرف مصادر في محافظة حمص؟",
+      "question": "homs-inclusive-school-resource-rooms-2025-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "workshop",
+          "title": "دورة لعشرة أيام",
+          "text": "تورد التغطية مشاركة خمسة وعشرين معلمًا من مدارس حمص في تدريب لعشرة أيام. وتذكر تصميم الخطط الفردية وتكييف المنهج ضمن محتوى الدورة.",
+          "refs": [
+            "sana-homs-inclusive-classroom-teachers-training"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "tools",
+          "title": "أدوات الصف وغرفة المصادر",
+          "text": "يشير الخبر إلى وسائل مساندة تشمل المجسمات والمعينات البصرية، ويذكر التمرين على برايل ولغة الإشارة وتجهيز غرف المصادر.",
+          "refs": [
+            "sana-homs-inclusive-classroom-teachers-training"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "schools",
+          "title": "تعيين مدارس التطبيق",
+          "text": "يثبت الخبر التدريب وما عرضه من أدوات، وتحتاج معرفة عدد الغرف العاملة والمدارس التي تتوفر فيها إلى تقرير مجمع عن خدمة الدمج في المحافظة.",
+          "refs": [
+            "sana-homs-inclusive-classroom-teachers-training"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-manbaa-irfan-school-1913-and-muadh",
+      "title": "منبع العرفان ودور محمد علي المعاذ في افتتاحها",
+      "axis": "institutions",
+      "also": [
+        "urban",
+        "people"
+      ],
+      "period": "ottoman",
+      "topic": "الموقع والافتتاح وإدارة مدرسة أهلية",
+      "scope": "الحميدية وحي بني السباعي بحمص",
+      "summary": "تذكر ترجمة المعاذ مشاركته في تأسيس منبع العرفان وتضع رواية المدرسة مقرها الأول في الحميدية.",
+      "related": [
+        "homs-hashimiya-school-staff-1925",
+        "homs-dhu-kalaa-examination-signoffs-1913",
+        "homs-scientific-school-bab-hud-petition-site-1912"
+      ],
+      "focus": "أي دفتر مدرسة يحدد المقرين واسم مدير منبع العرفان في كل سنة؟",
+      "question": "homs-manbaa-irfan-school-1913-and-muadh-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "opening",
+          "title": "سنة ١٩١٣ في رواية المدرسة",
+          "text": "يؤرخ عرض المؤسسات بدءها إلى ١٩١٣ ويسمي محمد علي المعاذ في مساعي افتتاحها. وتورد ترجمة المعاذ سنة التأسيس نفسها وتذكر وضع المنهاج.",
+          "refs": [
+            "syrmh-homs-manbaa-al-irfan-school-1913",
+            "syrmh-dhu-kalaa-muadh-school-roll-1913"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "moves",
+          "title": "الحميدية ثم بني السباعي",
+          "text": "يضع العرض المدرسة في الحميدية ثم يذكر انتقالها إلى بني السباعي. ويحتاج تاريخ الانتقال وتسمية المقرين إلى قيد تثبت فيه حدود الموقع.",
+          "refs": [
+            "syrmh-homs-manbaa-al-irfan-school-1913"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "parallel",
+          "title": "أعمال المعاذ في مدارس متعددة",
+          "text": "يرد اسم المعاذ في نشر ذي الكلاع وفي شهادة منبع العرفان. وتفيد مراسلات التعيين في تعيين مدد مسؤوليته في كل مدرسة ودوره في اللوائح الأولى.",
+          "refs": [
+            "syrmh-homs-manbaa-al-irfan-school-1913",
+            "syrmh-dhu-kalaa-muadh-school-roll-1913"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-jesuit-college-secondary-level-1961",
+      "title": "مراحل التعليم في كلية جان بركمانس بحمص",
+      "axis": "institutions",
+      "also": [
+        "administration"
+      ],
+      "period": "modern",
+      "topic": "انتقال المؤسسة بين الابتدائية والثانوية",
+      "scope": "كلية جان بركمانس في دليل اليسوعيين",
+      "summary": "يعرض دليل ١٩٦١–١٩٦٢ تدرج المدرسة اليسوعية من التعليم الابتدائي إلى صفوف تُعدّ للبكالوريا، ثم إعادة اعتماد صفة الكلية.",
+      "related": [
+        "homs-girls-boarding-school-presbyterian-catalogues",
+        "homs-ghassania-language-teaching-recalled",
+        "bahiri-homs-schools-at-1902",
+        "homs-jesuit-monastery-courtyard-and-layout"
+      ],
+      "focus": "متى صدر قرار صفة الكلية، وكيف تدرجت الصفوف بعده؟",
+      "question": "homs-jesuit-college-secondary-level-1961-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "primary",
+          "title": "تعليم ابتدائي في سرد المؤسسة",
+          "text": "يصف الدليل البدء بمدرسة ابتدائية ويضبط استمرار هذه الصفة حتى الحرب العالمية الأولى. ويُقرأ السرد بشروط توثيق الجهة التي أصدرته.",
+          "refs": [
+            "bc-jesuits-yearbook-homs-berchmans-1962"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "secondary",
+          "title": "البكالوريا ثم انكماش الصفوف",
+          "text": "يسجل الدليل الإعداد للبكالوريا قبيل الحرب العالمية الثانية، ويذكر عودة التدريس بعد الحرب إلى الابتدائي وما يليه في ظل نقص المعلمين.",
+          "refs": [
+            "bc-jesuits-yearbook-homs-berchmans-1962"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "official",
+          "title": "الصفة الرسمية والتوسع بعد ذلك",
+          "text": "يذكر الدليل اعتماد صفة الكلية قبل نحو عامين من النشر. ويُطلب قرار الترخيص أو كراس المدرسة لتعيين العام واسم الجهة التي اعتمدت الصفة.",
+          "refs": [
+            "bc-jesuits-yearbook-homs-berchmans-1962"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-jesuit-monastery-courtyard-and-layout",
+      "title": "دير اليسوعيين في حمص بين الفناء الحجري والخريطة",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "institutions"
+      ],
+      "period": "ottoman",
+      "topic": "تفكيك بطاقة المبنى من حيث الوظيفة والتأريخ",
+      "scope": "حي من أحياء حمص القديمة في جرد معالمها",
+      "summary": "تربط الدراسة بطاقة المبنى وصف الفناء والطوابق بجرد خريطة المدينة، وتفصل بين سنة تأسيس تذكرها الرواية وبين تأريخ الخرائط.",
+      "related": [
+        "homs-jesuit-college-secondary-level-1961",
+        "homs-ghassania-bustan-diwan-building-stages",
+        "homs-hud-dreib-walks"
+      ],
+      "focus": "أي رسم يوضح حدود الفناء وما يخص التعليم أو الخدمات في كل طابق؟",
+      "question": "homs-jesuit-monastery-courtyard-and-layout-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "yard",
+          "title": "الفناء والطوابق في البطاقة",
+          "text": "يصف الدليل أبنية حجرية بثلاثة طوابق حول فناء. ويضع التعليم والطباعة في سرد وظائف المكان، وتحتاج كل وظيفة إلى تعيين الحيز وزمنه.",
+          "refs": [
+            "syriantreasures-homs-jesuit-stone-courtyard"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "map",
+          "title": "الدير بصفته معلمًا في الخريطة",
+          "text": "يسميه جرد حمص القديمة تحت الرقم ٢٤. ويُقرأ التاريخ الموضوع على الخريطة بوصفه تقديرًا مرتبطًا بالمدخل، إلى جانب تواريخ مختلفة في البطاقة الأخرى.",
+          "refs": [
+            "diva-old-homs-jesuit-monastery-fig24",
+            "syriantreasures-homs-jesuit-stone-courtyard"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "changes",
+          "title": "تغيرات المبنى ومقررات التعليم",
+          "text": "يشير دليل اليسوعيين إلى تجديدات في المباني في القرن العشرين. ويحتاج تمييز الجزء الأقدم من الأعمال اللاحقة إلى مخططات قبل التحويل وبعده.",
+          "refs": [
+            "syriantreasures-homs-jesuit-stone-courtyard",
+            "bc-jesuits-yearbook-homs-berchmans-1962"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-ghassania-separate-building-station-annex",
+      "title": "ملحق الغسانية في حي المحطة وإحالة بستان الديوان",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "institutions"
+      ],
+      "period": "modern",
+      "topic": "التمييز بين مواقع مبانٍ حملت اسم المؤسسة",
+      "scope": "بستان الديوان وحي المحطة في حمص",
+      "summary": "تُعين بطاقة الكلية موقع مبناها الأقدم في بستان الديوان وتذكر ملحقًا حديثًا في حي المحطة. وتبقى حدود كل مبنى قيد المقابلة.",
+      "related": [
+        "homs-ghassania-bustan-diwan-building-stages",
+        "homs-ghassania-clock-donation-and-mechanism",
+        "homs-ghassania-language-teaching-recalled"
+      ],
+      "focus": "ما موضع مبنى الغسانية الملحق في المحطة ومتى بدأ استخدامه؟",
+      "question": "homs-ghassania-separate-building-station-annex-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "caption",
+          "title": "التعليق الذي يميز المبنيين",
+          "text": "يسمي تعليق الصورة الكلية الأرثوذكسية في بستان الديوان ويذكر إلحاق بناء حديث بها في حي المحطة. يجعل التعليق الحي معيارًا لتمييز البطاقات.",
+          "refs": [
+            "syrmh-homs-ghassania-bustan-diwan-and-station"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "before",
+          "title": "زمن البناء الأول والتوسع",
+          "text": "يورد العرض التاريخي هبة الأرض في ١٨٩٦ واكتمال مبنى سنة ١٩٠٣، ويورد التعليق التوسع سنة ١٨٩٦. وتساعد المقارنة في تعيين دلالة التاريخ في وصف الهبة وفي وصف أعمال المبنى.",
+          "refs": [
+            "syrmh-homs-ghassania-bustan-diwan-and-station",
+            "syrmh-homs-ghassania-orthodox-building-1903"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "annex",
+          "title": "تاريخ المبنى الملحق وحدوده",
+          "text": "يظل تأريخ بناء المحطة محتاجًا إلى رخصة أو مخطط. وتُحفظ أسماء الإضافات في البطاقات وفق الحي إلى حين تعيين المبنيين.",
+          "refs": [
+            "syrmh-homs-ghassania-bustan-diwan-and-station",
+            "syrmh-homs-ghassania-orthodox-building-1903"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-nuri-prayer-hall-basalt-and-column-fabric",
+      "title": "قاعة الصلاة في النوري بين وصف الأعمدة ومخطط الجامع",
+      "axis": "archaeology",
+      "also": [
+        "institutions",
+        "urban"
+      ],
+      "period": "medieval",
+      "topic": "قراءة حيز داخلي يختلف عن البوابة والصحن",
+      "scope": "الجامع النوري الكبير في حمص",
+      "summary": "تقابل الدراسة وصف قاعة الصلاة والأقواس بمخطط الجامع المنشور في رحلة أثرية، وتفصل هيئة الداخل عن تأويل منشأ الموقع.",
+      "related": [
+        "nuri-entrance-market",
+        "homs-nuri-courtyard-dosseman-2010-photograph",
+        "emesa-sun-temple-site-archaeological-debate",
+        "homs-ibn-abi-asrun-schools-waqf-and-city"
+      ],
+      "focus": "ما الوحدات الحجرية التي يمكن ضبط موضعها وتاريخها داخل قاعة الصلاة؟",
+      "question": "homs-nuri-prayer-hall-basalt-and-column-fabric-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "hall",
+          "title": "القاعة في وصف البناء",
+          "text": "يعرض التقرير هيئة القاعة ضمن وصف عمارة الجامع ويذكر الأعمدة والأقواس. ويعالج وصف الداخل بوصفه وحدة مختلفة عن صحن الجامع ومدخله الغربي.",
+          "refs": [
+            "zaman-homs-nuri-interior-hall-and-later-repairs"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "plan",
+          "title": "مقابلة القاعة بالرسم",
+          "text": "ينشر فان برشم وفاتيو مخططًا للجامع في الصفحة ١٦٥. وتفيد مقابلة مواضع الجدران والأعمدة فيه في تحديد الجهات التي عنتها التغطية الأحدث.",
+          "refs": [
+            "berchem-fatio-homs-town-165",
+            "zaman-homs-nuri-interior-hall-and-later-repairs"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "phases",
+          "title": "التأريخ المادي وإعادة الاستخدام",
+          "text": "تُقرأ فرضيات المنشأ في سياقها القديم. ويحتاج ضبط الأعمدة المعاد استعمالها وأطوار القاعة إلى جرد حجري موثق قبل نسبة عنصر بعينه إلى منشأة أسبق.",
+          "refs": [
+            "zaman-homs-nuri-interior-hall-and-later-repairs",
+            "berchem-fatio-homs-town-165"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-ibn-abi-asrun-schools-waqf-and-city",
+      "title": "حمص في خبر مدارس ابن أبي عصرون وشواهد الوقف",
+      "axis": "institutions",
+      "also": [
+        "archaeology",
+        "urban"
+      ],
+      "period": "medieval",
+      "topic": "التفريق بين شبكة المدارس وموضع وقف بعينه",
+      "scope": "حمص في الأوصاف التاريخية وشبكة مدارس نور الدين",
+      "summary": "يتتبع النص ذكر حمص بين مدن مدارس ابن أبي عصرون، ويقابل ذلك بمدرسة تحمل الاسم قرب باب حمص في حماة.",
+      "related": [
+        "homs-hadith-transmission-khalid-madan-baqiyya",
+        "homs-nuri-prayer-hall-basalt-and-column-fabric",
+        "homs-mujahidiya-ditch-levy-and-waqf-decree"
+      ],
+      "focus": "أين تقع مدرسة حمص التي يذكرها خبر ابن أبي عصرون، وهل بقي سند وقف يحدد وظائفها؟",
+      "question": "homs-ibn-abi-asrun-schools-waqf-and-city-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "network",
+          "title": "حمص في تعداد المدارس",
+          "text": "يذكر كرد علي حمص بين مدن عدة أقيمت فيها مدارس لشرف الدين ابن أبي عصرون. ويُقرأ الخبر أثناء عرضه للعصرونية في حلب، وهي نقطة البدء الأصلية في الفقرة.",
+          "refs": [
+            "masaha-khutats-sham-asruniya-cities"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "hama",
+          "title": "مدينة حماة وباب يحمل اسم حمص",
+          "text": "يورد الفصل الخاص بحماة دار قرآن قرب باب حمص ويذكر كتابة حجرية مؤرخة في ٥٨٤هـ. ويثبت عنوان الفصل موضع الدار قبل مقارنة الأسماء.",
+          "refs": [
+            "masaha-khutats-sham-asruniya-bab-hims-hama"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "waqf",
+          "title": "طلب وثيقة موضع حمص",
+          "text": "ينسب عرض معاصر المدرسة في حمص إلى عهد نور الدين ويورد سنة متأخرة عن حياته. يُطلب شاهد يميز زمن تأسيس المؤسسة من زمن بناء عُرف باسمها لاحقًا، ويعين شرط الواقف حين يرد.",
+          "refs": [
+            "ouruba-homs-education-historical-timeline",
+            "masaha-khutats-sham-asruniya-cities"
+          ],
+          "grade": "conflicting"
+        }
+      ]
+    },
+    {
+      "id": "homs-sobhi-shuayb-art-institute-workshops",
+      "title": "معهد صبحي شعيب ودورات الفن خارج الدوام المدرسي",
+      "axis": "institutions",
+      "also": [
+        "daily",
+        "people"
+      ],
+      "period": "recent",
+      "topic": "مقرّ مهني للفنون ومراحل الالتحاق",
+      "scope": "شارع عبد الحميد الدروبي في حي الدبلان بحمص",
+      "summary": "تصف تغطية معهد صبحي شعيب مقرّه في الدبلان وتوضح المسارات التدريبية التي تنتهي بمعارض فنية في المدينة.",
+      "related": [
+        "ghayath-akhras-homs-early-studios",
+        "ghayath-akhras-printmaking-teaching",
+        "ghayath-akhras-cairo-and-return-to-art-faculty",
+        "homs-school-summer-clubs-in-theatre-halls"
+      ],
+      "focus": "متى اعتمدت تسمية المعهد وما أسماء مقراته السابقة إن وجدت؟",
+      "question": "homs-sobhi-shuayb-art-institute-workshops-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "premises",
+          "title": "المقر في الدبلان",
+          "text": "يسمي الخبر شارع عبد الحميد الدروبي موضع مقر المعهد. ويذكر حضور دورات ومعارض لفنانين من مستويات مختلفة.",
+          "refs": [
+            "sana-homs-sobhi-shuayb-art-institute-courses"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "courses",
+          "title": "الرسم والخط ضمن تدريب متدرج",
+          "text": "يسمي المدربون دروسًا في الرسم والخط. ويذكر أحدهم استخدام الرصاص في البداية ثم انتقال مستويات أعلى إلى ألوان وطرائق أخرى.",
+          "refs": [
+            "sana-homs-sobhi-shuayb-art-institute-courses"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "names",
+          "title": "اسم المعهد واسم المعلّم في ذاكرة المدينة",
+          "text": "يَرِد صبحي شعيب في شهادة الأخرس عن معلميه في تجهيز حمص. ويُطلب قرار إنشاء المعهد أو تسميته لتثبيت الصلة الزمنية بين الشخص والمقر.",
+          "refs": [
+            "sana-homs-sobhi-shuayb-art-institute-courses",
+            "aljasrah-ghayath-akhras-homs-studios"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-sanitation-and-rainwater-protection",
+      "title": "المرافق الصحية وحماية السقف من الماء في ثانوية الزهراوي",
+      "axis": "water",
+      "also": [
+        "services",
+        "archaeology"
+      ],
+      "period": "recent",
+      "topic": "وظائف الماء في تأهيل المدرسة",
+      "scope": "ثانوية الزهراوي في مدينة حمص",
+      "summary": "تميّز تغطيات التأهيل صيانة مرافق الاستعمال اليومي عن عزل أسقف المبنى، وتفتح طلب مواصفات التنفيذ.",
+      "related": [
+        "homs-zahrawi-school-basalt-and-roof-conservation-2025",
+        "homs-zahrawi-school-courts-and-room-layout",
+        "talbiseh-school-sanitation-and-hygiene-recovery"
+      ],
+      "focus": "هل يحدد محضر الترميم مسارات المطر وأعمال المرافق الصحية في الثانويّة؟",
+      "question": "homs-zahrawi-school-sanitation-and-rainwater-protection-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "sanitary",
+          "title": "المرافق الصحية في قائمة الأعمال",
+          "text": "تضع تغطية أثناء التأهيل صيانة المرافق الصحية في قائمة الأعمال، ويكرر خبر إعادة الافتتاح هذا البند ضمن ما أُنجز.",
+          "refs": [
+            "sana-homs-zahrawi-school-restoration-scope",
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "roof",
+          "title": "العزل وحماية الحيز الدراسي",
+          "text": "يرد عزل السقف في المصدرَين. وتحتاج معرفة موضع مجاري المطر وطريقة صرفها إلى مخطط للأعمال المائية يبين أين انتهى العزل وكيف حُمي السقف.",
+          "refs": [
+            "sana-homs-zahrawi-school-restoration-scope",
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "limits",
+          "title": "ما يمكن تتبعه بعد إعادة الفتح",
+          "text": "يُطلب محضر الاستلام لتعيين المرافق المتاحة وتاريخ تشغيلها بعد التأهيل. ويُقرأ تحديث المخابر والقاعات في أبوابه الأخرى دون افتراض مصدر محدد للماء.",
+          "refs": [
+            "sana-homs-zahrawi-school-reopening-and-rooms"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-inshaat-well-neighborhood-water-service-2025",
+      "title": "بئر الإنشاءات ونطاق خدمة جنوب حمص",
+      "axis": "water",
+      "also": [
+        "services",
+        "urban"
+      ],
+      "period": "recent",
+      "topic": "تعيين مورد ماء محلي ومدة عودته إلى العمل",
+      "scope": "الإنشاءات والتوزيع الإجباري وأجزاء من بابا عمرو",
+      "summary": "يسجل خبر ٢٠٢٥ إعادة تشغيل بئر الإنشاءات ويبيّن نطاق الخدمة المتوقع والغزارة بعد التأهيل.",
+      "related": [
+        "homs-bab-suq-noria-water-route",
+        "homs-irrigation-works-ten-years-gibert",
+        "talbiseh-school-sanitation-and-hygiene-recovery"
+      ],
+      "focus": "أي مخطط خدمة يحدد حدود الأحياء التي تصلها مياه البئر بعد التأهيل؟",
+      "question": "homs-inshaat-well-neighborhood-water-service-2025-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "shutdown",
+          "title": "مدة الانقطاع وإعادة التشغيل",
+          "text": "تذكر المؤسسة انقطاع البئر أكثر من خمس سنوات قبل التأهيل. وتورد التغطية تجديد الوصلات والمعدات ضمن شروط عودتها إلى العمل.",
+          "refs": [
+            "sana-homs-inshaat-well-reopened-2279211"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "flow",
+          "title": "الغزارة المنسوبة للبئر",
+          "text": "تقدر مؤسسة المياه غزارة البئر باثنين وثلاثين مترًا مكعبًا في الساعة. يُحفظ الرقم بوصفه بيانًا لحظة إعادة تشغيل، مع إمكان مقارنته بقياسات متابعة.",
+          "refs": [
+            "sana-homs-inshaat-well-reopened-2279211"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "neighborhoods",
+          "title": "مناطق الخدمة في الإعلان",
+          "text": "يسمي الخبر الإنشاءات والتوزيع الإجباري وجزءًا من بابا عمرو. وتحتاج معرفة أي مرفق تعليمي يستفيد من الربط إلى خريطة الشبكة وكشف تشغيل مستقل.",
+          "refs": [
+            "sana-homs-inshaat-well-reopened-2279211"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-school-summer-clubs-in-theatre-halls",
+      "title": "الرسم والنشاط الجماعي في أندية العطلة المدرسية بحمص",
+      "axis": "daily",
+      "also": [
+        "institutions"
+      ],
+      "period": "recent",
+      "topic": "استعمال قاعات المسرح بعد انتهاء الدوام المنتظم",
+      "scope": "صالات المسرح المدرسي في مدينة حمص",
+      "summary": "توضح الدورة الصيفية كيف استُعملت صالات المسرح المدرسي للرسم والأنشطة المجموعة خلال العطلة.",
+      "related": [
+        "homs-sobhi-shuayb-art-institute-workshops",
+        "homs-childrens-heritage-walk-2026",
+        "homs-inclusive-school-resource-rooms-2025"
+      ],
+      "focus": "أي برنامج صيفي يحدد دور كل صالة والنشاط والمدة؟",
+      "question": "homs-school-summer-clubs-in-theatre-halls-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "rooms",
+          "title": "أربع صالات بحسب الخبر",
+          "text": "تذكر شعبة المسرح المدرسي تجهيز أربعة أندية في صالات بمدينة حمص. وتسمّي التغطية صالة شاكر الفحام عند وصف نشاط الرسم.",
+          "refs": [
+            "sana-homs-summer-clubs-theatre-halls"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "drawing",
+          "title": "تمرين اللون والعمل الجماعي",
+          "text": "تصف مدرّبة الصالة تعليم الألوان الأساسية وكيفية مزجها واستخدام الرسم في طرح موضوعات توعوية. تشرح الشهادة وظيفة النشاط كما تديره الصالة.",
+          "refs": [
+            "sana-homs-summer-clubs-theatre-halls"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "registration",
+          "title": "نطاق المشاركة وتواريخها",
+          "text": "يُقرأ عدد الأندية في حدود الخطة المعلنة لذلك الصيف. ويظل تأريخ افتتاح كل صالة وعدد حصصها متعلقًا بتقرير تربوي لاحق.",
+          "refs": [
+            "sana-homs-summer-clubs-theatre-halls"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-household-study-when-textbooks-were-missing",
+      "title": "الدراسة المنزلية في حمص عند نقص الكتب المدرسية",
+      "axis": "daily",
+      "also": [
+        "trade",
+        "institutions"
+      ],
+      "period": "recent",
+      "topic": "أدوات المتابعة بين الدفتر والنسخة القديمة والمادة المرسلة",
+      "scope": "أسر في مدينة حمص وفق مقابلات منشورة",
+      "summary": "يرصد التقرير طرقًا تكيفت بها أسر مع غياب بعض الكتب، من البحث عن نسخة أقدم إلى متابعة المواد التي يرسلها المعلمون.",
+      "related": [
+        "homs-textbook-warehouse-and-local-printing",
+        "homs-school-stationery-retail-2026",
+        "homs-girls-school-two-teachers-1318"
+      ],
+      "focus": "كيف تغيرت متابعة الدرس بعد توفر النسخ المدرسية مجددًا؟",
+      "question": "homs-household-study-when-textbooks-were-missing-evidence",
+      "batch": 6,
+      "edition": 22,
+      "sections": [
+        {
+          "id": "house",
+          "title": "متابعة الدرس داخل البيت",
+          "text": "تصف مقابلات الأهالي حاجة الأسرة إلى كتاب تقابل به ما يكتبه الطفل في الدفتر. وذكرت أمهات محاولات استعادة نسخة أقدم أو استعمال مادة يرسلها المعلم.",
+          "refs": [
+            "enab-homs-textbook-distribution-and-copies"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "edition",
+          "title": "أثر تغيير المقرر على النسخة المستعارة",
+          "text": "تذكر التغطية أن تبدل بعض المحتويات أحدث فرقًا بين النسخ الحالية والقديمة. ويظل أثر الفرق في كل واجب مرتبطًا بالمادة والصف وتاريخ الطبعة.",
+          "refs": [
+            "enab-homs-textbook-distribution-and-copies"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "practice",
+          "title": "حدود تعميم المقابلات",
+          "text": "تعرض الروايات طرق متابعة استعملتها بعض الأسر. وتحتاج مقارنة الممارسات بين أحياء المدينة والريف إلى شهادات أوسع أو بيانات مدرسية مجمعة.",
+          "refs": [
+            "enab-homs-textbook-distribution-and-copies"
           ],
           "grade": "unresolved"
         }
@@ -22299,13 +23832,15 @@
       "title": "أي سجل قيد أو انتقال يكمّل اسم الأب لأحد هؤلاء الطلبة ويعين فرعه؟",
       "period": "ottoman",
       "summary": "تتكرر صيغة دروبي زاده في أربع خانات من صورتين للكشف. وتعين المقابلة موضع الأسماء ودرجة ما يمكن إثباته عن حضورهم المدرسي.",
-      "next": "تُقابل أرقام الخانات وأسماء الطلاب بدفاتر التسجيل وشهادات الدراسة وتُطلب وثائق مستقلة لكل صلة قرابة.",
+      "next": "يُقابل الرقم الهامشي واتفاق الاسم بسجل يعيّن الأب أو مؤسسة التعليم دون الاكتفاء بتقريب سنة المولد.",
       "status": "قيد التحقيق",
       "refs": [
         "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
         "boa-homs-dhu-kalaa-roll-14-15-21",
         "syrmh-dhu-kalaa-muadh-school-roll-1913",
-        "ottoman-homs-rushdiye-1895"
+        "ottoman-homs-rushdiye-1895",
+        "droubi-family-muhammad-ali-1904-biographical-name",
+        "feneks-muhammad-ali-droubi-schooling-biography"
       ]
     },
     {
@@ -22313,12 +23848,13 @@
       "title": "أين تقع بصمة عمر الأخرس في أصل عريضة ١٩١٢، وهل يذكر سجل تجارة اسمه الأبوي؟",
       "period": "ottoman",
       "summary": "يضع التفريغ عمر الأخرس بين التجار الذين وردت أسماؤهم في عريضة تخص مبنى المدرسة العلمية في حمص.",
-      "next": "تُطلب صورة كاملة عالية الدقة وتُقابل الخانات بمحاضر الغرفة وأدلة التجار.",
+      "next": "تُطلب ورقة أصلية كاملة من الأرشيف وتُقارن الصفوف بصورة نشرها محرر العريضة، ثم يُطلب قيد يذكر اسم الأب.",
       "status": "قيد التحقيق",
       "refs": [
         "syrmh-homs-scientific-school-elders-1912",
         "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
-        "boa-homs-thanks-1877-yee-68-33-first-leaf"
+        "boa-homs-thanks-1877-yee-68-33-first-leaf",
+        "syrmh-scientific-school-1912-printed-seals-image"
       ]
     },
     {
@@ -22515,6 +24051,277 @@
         "gutenberg-nelson-homs-boys-school-1914",
         "jubilee-boarding-society"
       ]
+    },
+    {
+      "id": "homs-hashimiya-premises-saraya-hamidiyya-jurat-evidence",
+      "title": "متى انتقلت الهاشمية من الحميدية إلى جورة الشياح؟",
+      "period": "mandate",
+      "summary": "يسجل وصف الهاشمية ثلاثة مقارّ في المدينة، بدءًا من مسجد السرايا الصغير ثم الحميدية وصولًا إلى جورة الشياح.",
+      "next": "تُطلب قيود الإشغال والتعليم التي تعين المبنى والحي في سنوات الانتقال.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-hashimiya-locations-and-staff",
+        "syrmh-homs-hashimiya-1920-class-photo"
+      ]
+    },
+    {
+      "id": "homs-hashimiya-1920-photo-and-attribution-evidence",
+      "title": "هل تحمل ظهر الصورة كتابة تحدد اليوم والمقر وأسماء من يظهرون فيها؟",
+      "period": "mandate",
+      "summary": "تحدد بطاقة الصورة مصدرها من أرشيف المعاذ وتصف مجموعة من طلاب الهاشمية وتعين مديرها في ذلك التاريخ.",
+      "next": "تُطلب قراءة الوجه الآخر من الجهة الحافظة ويُقابل التعليق بدليل المدرسة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-hashimiya-1920-class-photo",
+        "syrmh-homs-hashimiya-locations-and-staff"
+      ]
+    },
+    {
+      "id": "homs-hashimiya-school-staff-1925-evidence",
+      "title": "أي كشف معارف يحمل أسماء معلمي الهاشمية الثلاثة ومدة إدارة طلعت الأتاسي؟",
+      "period": "mandate",
+      "summary": "يُحصي عرض يستند إلى تاريخ التعليم ثلاثة صفوف وثلاثة معلمين وثمانين طالبًا عند ذكر إدارة طلعت الأتاسي.",
+      "next": "تُقابل إحالة ساطع المحلي بملفات التعيين وأدلة المدرسة إن بقيت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-hashimiya-locations-and-staff",
+        "syrmh-homs-hashimiya-1920-class-photo"
+      ]
+    },
+    {
+      "id": "homs-girls-schools-public-names-1935-1938-evidence",
+      "title": "أي قرار رسمي يقابل أسماء المروانية والقرشية والعمرية بترقيمها السابق؟",
+      "period": "mandate",
+      "summary": "يتتبع التقرير الانتقال من أرقام أو أوصاف مدرسية عامة إلى أسماء مميزة في التوسع التعليمي في الثلاثينيات.",
+      "next": "تُطلب نشرات المعارف وكشوف المقبولات من سنوات ١٩٣٥–١٩٣٨ وتُضبط صلة الاسم بالمبنى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-education-historical-timeline"
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-basalt-and-roof-conservation-2025-evidence",
+      "title": "أي مقاطع من السقف والواجهات سُجلت في دفتر التدخلات عند التأهيل؟",
+      "period": "recent",
+      "summary": "تضع أخبار التأهيل البازلت والسقف ضمن أعمال متميزة، وتسمح بالمقابلة بين قائمة التنفيذ المعلنة وخبر اكتمال الترميم.",
+      "next": "تُقابل صور ما قبل العمل وما بعده بمحضر الآثار والأبنية المدرسية لتسمي المواد والمواضع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-zahrawi-school-restoration-scope",
+        "sana-homs-zahrawi-school-reopening-and-rooms",
+        "zahrawi-palace-archaeological-notice"
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-courts-and-room-layout-evidence",
+      "title": "أين تقع المكتبة والمخابر والساحتان في مخطط المدرسة المؤرخ بعد التأهيل؟",
+      "period": "recent",
+      "summary": "يحصي خبر إعادة الافتتاح القاعات في ثلاثة طوابق ويسمي المكتبة والمخابر والساحتين لتعيين الوظائف في وصف المبنى.",
+      "next": "يُقابل تعداد القاعات بخرائط الطوابق قبل التدخل وبعده.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-zahrawi-school-reopening-and-rooms",
+        "sana-homs-zahrawi-school-restoration-scope"
+      ]
+    },
+    {
+      "id": "homs-zahrawi-name-decision-and-transfer-evidence",
+      "title": "ما رقم وتاريخ القرار الذي اعتمد اسم عبد الحميد الزهراوي للتجهيز الأولى؟",
+      "period": "modern",
+      "summary": "تضع رواية تاريخ المدرسة سنة ١٩١٩ في طور التجهيز و١٩٥٨ في طور التسمية باسم عبد الحميد الزهراوي.",
+      "next": "تُطلب أعداد النشرة التعليمية لسنة ١٩٥٨ ودليل مدارس المحافظة في السنة السابقة واللاحقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-zahrawi-school-names-1919-1958",
+        "nasser-homs-school-merger-pages-157-158",
+        "sana-homs-zahrawi-school-reopening-and-rooms"
+      ]
+    },
+    {
+      "id": "homs-school-stationery-retail-2026-evidence",
+      "title": "أي قائمة أسبوعية متجانسة تتيح مقارنة أسعار القرطاسية في بداية العام ونهايته؟",
+      "period": "recent",
+      "summary": "ترصد جولة صحفية تجميع قائمة شراء مدرسية من سلع مختلفة وتربط حركة السوق بالوقت الذي تبدأ فيه المدارس.",
+      "next": "تُقابل أوصاف العينة بمواصفات السلع وبأيام الرصد، وتُحفظ وحدات العملة كما وُثقت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-stationery-market-school-return"
+      ]
+    },
+    {
+      "id": "homs-textbook-warehouse-and-local-printing-evidence",
+      "title": "أي كشف يعيّن عناوين المقررات الناقصة والطبعات التي تحمل المناهج المعدلة؟",
+      "period": "recent",
+      "summary": "يوثق التقرير حالات نقص في نسخ المقررات وبدائل لجأت إليها بعض الأسر، إلى جانب وصف توزيع الكتب من المستودعات.",
+      "next": "تُراجع نشرات المطبوعات والتعليم وتحفظ اختلافات العناوين حسب العام والصف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "enab-homs-textbook-distribution-and-copies"
+      ]
+    },
+    {
+      "id": "homs-industrial-institute-workshops-and-apprenticeship-evidence",
+      "title": "أي اتفاقية تدريب تحدد الورش المستضيفة واختصاصات الدفعات في السنوات المتعاقبة؟",
+      "period": "recent",
+      "summary": "تسمي التغطية اختصاصات المعهد ومقترح العمل في المصانع والورش، وتعين حاجات تشغيل المخابر.",
+      "next": "تُقابل الاتفاقيات ووصف التدريب بجدول الأقسام وعدد فرص التطبيق دون إسناد أسماء لأفراد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-applied-industry-technical-institute"
+      ]
+    },
+    {
+      "id": "homs-school-heating-allocation-and-delivery-evidence",
+      "title": "أي سجل منشور يميز بين المدارس التي تسلمت الوقود والتي بدأت تشغيل التدفئة؟",
+      "period": "recent",
+      "summary": "تقابل الدراسة إعلان برنامج تدفئة المدارس بخبر توزيع حي القصور ومثال مدرسة تسلمت حصتها في الإعلان العام.",
+      "next": "تُقابل التواريخ والنطاقات في بيانات التسليم والتنفيذ عند اتساع التغطية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsmd-schools-heating-supply-1391-2026",
+        "homsmd-qusur-schools-heating-delivery"
+      ]
+    },
+    {
+      "id": "homs-inclusive-school-resource-rooms-2025-evidence",
+      "title": "أي دليل حديث يحدد المدارس التي تعمل فيها غرف مصادر في محافظة حمص؟",
+      "period": "recent",
+      "summary": "يصف تقرير عن دورة معلّمي حمص موارد التعليم الدامج وتنظيم الصف والتدريب على الوسائل المساندة.",
+      "next": "تُراجع قوائم الخدمات المدرسية المعلنة مع الحفاظ على خصوصية الطلاب.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-inclusive-classroom-teachers-training"
+      ]
+    },
+    {
+      "id": "homs-manbaa-irfan-school-1913-and-muadh-evidence",
+      "title": "أي دفتر مدرسة يحدد المقرين واسم مدير منبع العرفان في كل سنة؟",
+      "period": "ottoman",
+      "summary": "تذكر ترجمة المعاذ مشاركته في تأسيس منبع العرفان وتضع رواية المدرسة مقرها الأول في الحميدية.",
+      "next": "تُراجع سجلات المعارف ومنشورات التأسيس لتثبيت انتقال المقرات والهيئة التعليمية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-manbaa-al-irfan-school-1913",
+        "syrmh-dhu-kalaa-muadh-school-roll-1913"
+      ]
+    },
+    {
+      "id": "homs-jesuit-college-secondary-level-1961-evidence",
+      "title": "متى صدر قرار صفة الكلية، وكيف تدرجت الصفوف بعده؟",
+      "period": "modern",
+      "summary": "يعرض دليل ١٩٦١–١٩٦٢ تدرج المدرسة اليسوعية من التعليم الابتدائي إلى صفوف تُعدّ للبكالوريا، ثم إعادة اعتماد صفة الكلية.",
+      "next": "تُقابل طبعات الدليل بأرقام القرارات وكشوف دفعتي التعليم الثانوي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "bc-jesuits-yearbook-homs-berchmans-1962"
+      ]
+    },
+    {
+      "id": "homs-jesuit-monastery-courtyard-and-layout-evidence",
+      "title": "أي رسم يوضح حدود الفناء وما يخص التعليم أو الخدمات في كل طابق؟",
+      "period": "ottoman",
+      "summary": "تربط الدراسة بطاقة المبنى وصف الفناء والطوابق بجرد خريطة المدينة، وتفصل بين سنة تأسيس تذكرها الرواية وبين تأريخ الخرائط.",
+      "next": "تُقابل صورة الفناء بجرد المدينة ودليل المؤسسة، ثم تُقرأ تواريخ كل مرحلة على حدة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syriantreasures-homs-jesuit-stone-courtyard",
+        "diva-old-homs-jesuit-monastery-fig24",
+        "bc-jesuits-yearbook-homs-berchmans-1962"
+      ]
+    },
+    {
+      "id": "homs-ghassania-separate-building-station-annex-evidence",
+      "title": "ما موضع مبنى الغسانية الملحق في المحطة ومتى بدأ استخدامه؟",
+      "period": "modern",
+      "summary": "تُعين بطاقة الكلية موقع مبناها الأقدم في بستان الديوان وتذكر ملحقًا حديثًا في حي المحطة. وتبقى حدود كل مبنى قيد المقابلة.",
+      "next": "تُطلب صور تحمل عنوان البناء وسنة الإنشاء وتُقابل بتقارير ترميم المبنى الأقدم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-ghassania-bustan-diwan-and-station",
+        "syrmh-homs-ghassania-orthodox-building-1903"
+      ]
+    },
+    {
+      "id": "homs-nuri-prayer-hall-basalt-and-column-fabric-evidence",
+      "title": "ما الوحدات الحجرية التي يمكن ضبط موضعها وتاريخها داخل قاعة الصلاة؟",
+      "period": "medieval",
+      "summary": "تقابل الدراسة وصف قاعة الصلاة والأقواس بمخطط الجامع المنشور في رحلة أثرية، وتفصل هيئة الداخل عن تأويل منشأ الموقع.",
+      "next": "يُقابل المخطط بالنقوش والصور المتتابعة قبل ترجيح مرحلة العمارة لكل عنصر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-nuri-interior-hall-and-later-repairs",
+        "berchem-fatio-homs-town-165"
+      ]
+    },
+    {
+      "id": "homs-ibn-abi-asrun-schools-waqf-and-city-evidence",
+      "title": "أين تقع مدرسة حمص التي يذكرها خبر ابن أبي عصرون، وهل بقي سند وقف يحدد وظائفها؟",
+      "period": "medieval",
+      "summary": "يتتبع النص ذكر حمص بين مدن مدارس ابن أبي عصرون، ويقابل ذلك بمدرسة تحمل الاسم قرب باب حمص في حماة.",
+      "next": "تُفحص كتب التراجم والأوقاف والنقوش، مع التحقق من اسم المدينة في كل موضع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "masaha-khutats-sham-asruniya-cities",
+        "masaha-khutats-sham-asruniya-bab-hims-hama",
+        "ouruba-homs-education-historical-timeline"
+      ]
+    },
+    {
+      "id": "homs-sobhi-shuayb-art-institute-workshops-evidence",
+      "title": "متى اعتمدت تسمية المعهد وما أسماء مقراته السابقة إن وجدت؟",
+      "period": "recent",
+      "summary": "تصف تغطية معهد صبحي شعيب مقرّه في الدبلان وتوضح المسارات التدريبية التي تنتهي بمعارض فنية في المدينة.",
+      "next": "تُراجع أدلة مديرية الثقافة ومواعيد أول الدورات وقرارات التسمية والنقل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-sobhi-shuayb-art-institute-courses",
+        "aljasrah-ghayath-akhras-homs-studios"
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-sanitation-and-rainwater-protection-evidence",
+      "title": "هل يحدد محضر الترميم مسارات المطر وأعمال المرافق الصحية في الثانويّة؟",
+      "period": "recent",
+      "summary": "تميّز تغطيات التأهيل صيانة مرافق الاستعمال اليومي عن عزل أسقف المبنى، وتفتح طلب مواصفات التنفيذ.",
+      "next": "تُراجع الوثيقة الفنية ومحضر استلام المرافق مع تاريخ بدء الاستعمال.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-zahrawi-school-restoration-scope",
+        "sana-homs-zahrawi-school-reopening-and-rooms"
+      ]
+    },
+    {
+      "id": "homs-inshaat-well-neighborhood-water-service-2025-evidence",
+      "title": "أي مخطط خدمة يحدد حدود الأحياء التي تصلها مياه البئر بعد التأهيل؟",
+      "period": "recent",
+      "summary": "يسجل خبر ٢٠٢٥ إعادة تشغيل بئر الإنشاءات ويبيّن نطاق الخدمة المتوقع والغزارة بعد التأهيل.",
+      "next": "تُقابل بيانات الغزارة والقطاع المخدوم بقياسات متابعة من المؤسسة العامة للمياه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-inshaat-well-reopened-2279211"
+      ]
+    },
+    {
+      "id": "homs-school-summer-clubs-in-theatre-halls-evidence",
+      "title": "أي برنامج صيفي يحدد دور كل صالة والنشاط والمدة؟",
+      "period": "recent",
+      "summary": "توضح الدورة الصيفية كيف استُعملت صالات المسرح المدرسي للرسم والأنشطة المجموعة خلال العطلة.",
+      "next": "تُقابل جداول الأنشطة المعلنة بمواد المعارض المدرسية المسموح بعرضها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-summer-clubs-theatre-halls"
+      ]
+    },
+    {
+      "id": "homs-household-study-when-textbooks-were-missing-evidence",
+      "title": "كيف تغيرت متابعة الدرس بعد توفر النسخ المدرسية مجددًا؟",
+      "period": "recent",
+      "summary": "يرصد التقرير طرقًا تكيفت بها أسر مع غياب بعض الكتب، من البحث عن نسخة أقدم إلى متابعة المواد التي يرسلها المعلمون.",
+      "next": "تُقابل شهادات بداية العام بمتابعات نهاية الفصل وفق المقرر والصف، دون نشر بيانات الأسر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "enab-homs-textbook-distribution-and-copies"
+      ]
     }
   ],
   "releases": [
@@ -22622,6 +24429,11 @@
       "edition": 21,
       "count": 20,
       "notes": "توسعت دفعة التعليم بكشوف ذي الكلاع وأسماء الدروبي الأربعة فيها، وقيد عمر الأخرس في عريضة المدرسة العلمية، وصورة داخلية البنين من طبعة ١٩١٤. وشملت التكوين التربوي لسامي الدروبي وغياث الأخرس ومدارس الغسانية وتلبيسة والرستن."
+    },
+    {
+      "edition": 22,
+      "count": 23,
+      "notes": "اكتملت دفعة التعليم في الجوامع والكنائس والمدارس بخمسين دراسة، وبلغ الأرشيف ثلاثمئة دراسة. قوبلت مرافق الهاشمية والغسانية والزهراوي واليسوعيين، وأُضيفت قرائن إلى شواهد محمد علي الدروبي وعمر الأخرس."
     }
   ]
 }
