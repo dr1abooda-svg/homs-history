@@ -46,5 +46,92 @@
       "samman-school-and-qattina"
     ],
     "see": []
+  },
+  {
+    "id": "family-droubi",
+    "name": "الدروبي",
+    "variants": [
+      "دروبي",
+      "آل الدروبي",
+      "Droubi",
+      "Al-Droubi",
+      "al-Drubi",
+      "al-Drūbī"
+    ],
+    "lookupForms": [
+      "عبد الحميد بن سليم بن عمر الدروبي",
+      "علاء الدين الدروبي",
+      "عبد الخالق الدروبي",
+      "حبيب أفندي دروبي",
+      "عمر أفندي دروبي",
+      "برهان عبد الحميد الدروبي",
+      "محمد صفوح الدروبي"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "atallah-droubi-1889",
+        "place": "homs",
+        "info": "تسمي اليوميات عبد الحميد الدروبي في عرائض آذار ١٨٨٩ وسفره إلى الآستانة."
+      },
+      {
+        "kind": "record",
+        "source": "homs-petition-sanjak-1901",
+        "place": "homs",
+        "info": "تقرأ قائمة الأختام اسم عبد الخالق الدروبي في عريضة سنة ١٩٠١."
+      }
+    ],
+    "articles": [
+      "droubi-ihsan-1889",
+      "droubi-palace-and-municipality",
+      "droubi-and-homs-election",
+      "droubi-credit-and-kin",
+      "homs-sanjak-petition-1901",
+      "homs-land-reform-two-names"
+    ],
+    "see": []
+  },
+  {
+    "id": "family-akhras",
+    "name": "الأخرس",
+    "variants": [
+      "أخرس",
+      "الاخرس",
+      "اخرس",
+      "آل الأخرس",
+      "Akhras",
+      "Al-Akhras",
+      "al-Akhras"
+    ],
+    "lookupForms": [
+      "جرجس حنا الأخرس",
+      "يوحنا الأخرس",
+      "مطانس الأخرس",
+      "قبلان أخرس",
+      "شكر الله ميخائيل أخرس",
+      "عبد الوهاب الأخرس",
+      "عبد الوهاب راغب الأخرس"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "atallah-akhras-betrothal",
+        "place": "homs",
+        "info": "يسجل القيد ٢٠٤ خطبة جرجس حنا الأخرس في ٣٠ كانون الأول ١٨٨٩."
+      },
+      {
+        "kind": "record",
+        "source": "homs-petition-sanjak-1901",
+        "place": "homs",
+        "info": "تقرأ قائمة الأختام اسم شكر الله ميخائيل أخرس في عريضة سنة ١٩٠١."
+      }
+    ],
+    "articles": [
+      "akhras-atallah-registers",
+      "homs-sanjak-petition-1901",
+      "akhras-1024-deed",
+      "homs-land-reform-two-names"
+    ],
+    "see": []
   }
 ]

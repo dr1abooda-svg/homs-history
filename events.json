@@ -295,5 +295,130 @@
     "source": "jubilee-customs-society",
     "article": "economy-in-customs-society",
     "precision": "year"
+  },
+  {
+    "id": "droubi-istanbul-1889",
+    "sort": 1889.203,
+    "date": "١٥ آذار ١٨٨٩ في قيد اليوميات",
+    "axis": "administration",
+    "period": "ottoman",
+    "topic": "قيد مؤرخ",
+    "title": "سفر عبد الحميد الدروبي إلى الآستانة",
+    "description": "يسجل القيد السفر بعد خبر العرائض في العاشر من آذار.",
+    "source": "atallah-droubi-1889",
+    "article": "droubi-ihsan-1889",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "precision": "day",
+    "iso": "1889-03-15"
+  },
+  {
+    "id": "akhras-betrothal-1889",
+    "sort": 1889.996,
+    "date": "٣٠ كانون الأول ١٨٨٩ في قيد اليوميات",
+    "axis": "people",
+    "period": "ottoman",
+    "topic": "قيد مؤرخ",
+    "title": "خطبة جرجس حنا الأخرس",
+    "description": "يسمي المطران الخاطب وأبا الخطيبة ميخايل عبد المسيح.",
+    "source": "atallah-akhras-betrothal",
+    "article": "akhras-atallah-registers",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "precision": "day",
+    "iso": "1889-12-30"
+  },
+  {
+    "id": "akhras-yuhanna-1890",
+    "sort": 1890.015,
+    "date": "٦ كانون الثاني ١٨٩٠ كما في القيد",
+    "axis": "people",
+    "period": "ottoman",
+    "topic": "قيد مؤرخ",
+    "title": "يوحنا الأخرس في قيد القداس",
+    "description": "يرد اسمه في قيد خدمة القداس وتقديم مبلغ سلفًا.",
+    "source": "atallah-akhras-yuhanna",
+    "article": "akhras-atallah-registers",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "precision": "day",
+    "iso": "1890-01-06"
+  },
+  {
+    "id": "droubi-habib-omar-visit",
+    "sort": 1890.042,
+    "date": "١٦ كانون الثاني ١٨٩٠ كما في القيد",
+    "axis": "people",
+    "period": "ottoman",
+    "topic": "قيد مؤرخ",
+    "title": "زيارة حبيب دروبي وأخيه عمر",
+    "description": "يذكرهما المطران ضمن زوّاره في القيد ٢٢١.",
+    "source": "atallah-droubi-visit",
+    "article": "droubi-credit-and-kin",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "precision": "day",
+    "iso": "1890-01-16"
+  },
+  {
+    "id": "akhras-qablan-1890",
+    "sort": 1890.513,
+    "date": "٧ تموز ١٨٩٠ كما في القيد",
+    "axis": "people",
+    "period": "ottoman",
+    "topic": "قيد مؤرخ",
+    "title": "عشاء في بيت قبلان أخرس",
+    "description": "ذكر المطران البيت في القيد ٣٩٣.",
+    "source": "atallah-akhras-qablan",
+    "article": "akhras-atallah-registers",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "precision": "day",
+    "iso": "1890-07-07"
+  },
+  {
+    "id": "homs-sanjak-petition-date",
+    "sort": 1901.79,
+    "date": "تشرين الأول ١٩٠١ بحسب ناشر العريضة",
+    "axis": "administration",
+    "period": "ottoman",
+    "topic": "قيد مؤرخ",
+    "title": "عريضة تطلب رفع حمص إلى سنجق",
+    "description": "تورد قراءة الأختام عبد الخالق الدروبي وشكر الله ميخائيل أخرس.",
+    "source": "homs-petition-sanjak-1901",
+    "article": "homs-sanjak-petition-1901",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "precision": "month"
+  },
+  {
+    "id": "droubi-palace-visit-1910",
+    "sort": 1910,
+    "date": "١٩١٠، زمن الرحلة",
+    "axis": "urban",
+    "period": "ottoman",
+    "topic": "قيد مؤرخ",
+    "title": "زيارة الأمير محمد علي باشا لبيت الدروبي",
+    "description": "يصف الزائر طريقه من محطة حمص إلى منزل مضيفه.",
+    "source": "droubi-palace-visit",
+    "article": "droubi-palace-and-municipality",
+    "places": [
+      "homs",
+      "droubi-palace"
+    ],
+    "where": "حمص في المصدر",
+    "precision": "year"
   }
 ]

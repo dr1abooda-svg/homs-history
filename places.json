@@ -35,7 +35,15 @@
       "homs-textile-improvement-company",
       "economy-in-customs-society",
       "homs-citadel-basalt-and-limestone",
-      "hims-pre-reform-copper"
+      "hims-pre-reform-copper",
+      "akhras-atallah-registers",
+      "homs-sanjak-petition-1901",
+      "akhras-1024-deed",
+      "homs-land-reform-two-names",
+      "droubi-ihsan-1889",
+      "droubi-palace-and-municipality",
+      "droubi-and-homs-election",
+      "droubi-credit-and-kin"
     ],
     "sources": [
       "yaqut-homs",
@@ -60,7 +68,31 @@
       "jubilee-customs-society",
       "homs-citadel-fieldwork",
       "hims-coin-uvic",
-      "hims-fals-fitzwilliam"
+      "hims-fals-fitzwilliam",
+      "atallah-akhras-betrothal",
+      "atallah-akhras-yuhanna",
+      "atallah-akhras-mattanas",
+      "atallah-akhras-abdulwahhab",
+      "homs-land-reform-names",
+      "atallah-akhras-qablan",
+      "homs-petition-sanjak-1901",
+      "abdulhamid-droubi-lexicon",
+      "homs-petition-election-1912",
+      "akhras-family-account",
+      "kakhia-homs-family-index",
+      "homs-division-1952-hawarin",
+      "droubi-ottoman-order-1887",
+      "atallah-droubi-1889",
+      "homs-ihsan-support-1889",
+      "droubi-palace-architecture",
+      "droubi-palace-visit",
+      "droubi-basra-order-1913",
+      "alaeddin-droubi-biography",
+      "alaeddin-droubi-cabinet",
+      "droubi-court-credit",
+      "atallah-droubi-endowment",
+      "atallah-droubi-visit",
+      "droubi-family-account"
     ],
     "questions": [
       "aboud-prints",
@@ -74,7 +106,15 @@
       "homs-textile-company-ledgers",
       "economy-in-customs-statutes",
       "homs-citadel-limestone-provenance",
-      "hims-copper-mint-and-findspot"
+      "hims-copper-mint-and-findspot",
+      "akhras-nineteenth-century-links",
+      "homs-sanjak-seals-1901",
+      "akhras-deed-1024",
+      "homs-land-reform-originals",
+      "droubi-1889-petitions",
+      "droubi-palace-records",
+      "droubi-election-file",
+      "droubi-credit-identities"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -119,11 +159,13 @@
     "reference": "https://mapcarta.com/27620220",
     "description": "يتصل الموضع بصور الجامع المحفوظة في مجموعتَي ماتسون وبيانكيس.",
     "articles": [
-      "mosque-photographs"
+      "mosque-photographs",
+      "droubi-palace-and-municipality"
     ],
     "sources": [
       "matson-mosque",
-      "sha-mosque"
+      "sha-mosque",
+      "abdulhamid-droubi-lexicon"
     ],
     "questions": [
       "mosque-dating"
@@ -308,5 +350,83 @@
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
+  },
+  {
+    "id": "droubi-palace",
+    "name": "بيت الباشا الدروبي",
+    "aliases": [
+      "قصر عبد الحميد الدروبي",
+      "قصر الدروبي",
+      "بيت الباشا"
+    ],
+    "kind": "بيت تاريخي",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "city",
+    "description": "ينسب الوصف المعماري البيت إلى عبد الحميد الدروبي. وتصف الرحلة الشامية الوصول إليه من محطة حمص في زيارة سنة ١٩١٠. وتذكر فاطمة السليطي إزالة أجزاء مهمة منه وإقامة مجمع البلازا في موضعها.",
+    "precision": "تعيين نسبي بالقصر القديم والمجمع اللاحق. تُطلب خريطة عقارية لتثبيت حدود موقع البناء.",
+    "articles": [
+      "droubi-palace-and-municipality"
+    ],
+    "sources": [
+      "droubi-palace-visit",
+      "droubi-palace-architecture"
+    ],
+    "questions": [
+      "droubi-palace-records"
+    ]
+  },
+  {
+    "id": "hawarin",
+    "name": "حوارين",
+    "aliases": [
+      "حوارين حمص",
+      "Hawarin",
+      "Huwwarin"
+    ],
+    "kind": "قرية",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "near",
+    "description": "يسجل المطبوع الإداري لسنة ١٩٥٢ حوارين في ناحية القريتين، وتظهر في قيد عبد الوهاب راغب الأخرس في قائمة الإصلاح الزراعي.",
+    "precision": "تعيين إداري في المطبوع التاريخي. القطع المشمولة في قائمة الإصلاح غير ممثلة.",
+    "articles": [
+      "homs-land-reform-two-names"
+    ],
+    "sources": [
+      "homs-division-1952-hawarin",
+      "homs-land-reform-names"
+    ],
+    "questions": [
+      "homs-land-reform-originals"
+    ]
+  },
+  {
+    "id": "abu-al-faraj-hawarin",
+    "name": "أبو الفرج التابع لحوارين",
+    "aliases": [
+      "أبو الفرج",
+      "أبو فرج",
+      "أبو الفرج حوارين"
+    ],
+    "kind": "موضع تابع",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "near",
+    "description": "يسجل مطبوع ١٩٥٢ أبو الفرج في تبعية حوارين. ويقرن البند ٤٩ من القائمة المنشورة الموضعين في اسم واحد.",
+    "precision": "تعيين بالتبعية الإدارية في المطبوع. بقي ضبط موقعه على الخريطة قيد البحث.",
+    "articles": [
+      "homs-land-reform-two-names"
+    ],
+    "sources": [
+      "homs-division-1952-hawarin",
+      "homs-land-reform-names"
+    ],
+    "questions": [
+      "homs-land-reform-originals"
+    ]
   }
 ]

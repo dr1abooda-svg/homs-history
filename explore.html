@@ -49,7 +49,7 @@
       data-kind="مدينة" data-area="city" data-lat="34.7333" data-lon="36.7167" data-radius="0" data-search="حِمْص Homs Hims Ḥimṣ Emesa إيميسا">
         <a href="place-homs.html">حمص</a>
         <span>مدينة · نقطة تمثيلية</span>
-        <span>الملفات · ٢٠</span>
+        <span>الملفات · ٢٨</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="homs" hidden>أحداث حمص</button>
       </div><div class="place-chip" data-place="citadel"
@@ -63,7 +63,7 @@
       data-kind="دار عبادة" data-area="city" data-lat="34.7368" data-lon="36.71565" data-radius="0" data-search="مسجد خالد بن الوليد Khalid ibn al-Walid Mosque">
         <a href="place-khalid-mosque.html">جامع خالد بن الوليد</a>
         <span>دار عبادة · نقطة تمثيلية</span>
-        <span>الملفات · ١</span>
+        <span>الملفات · ٢</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="khalid-mosque" hidden>أحداث جامع خالد بن الوليد</button>
       </div><div class="place-chip" data-place="baba-amr"
@@ -115,6 +115,27 @@
         <span>الملفات · ٢</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="lake-qattina" hidden>أحداث بحيرة قطّينة</button>
+      </div><div class="place-chip" data-place="droubi-palace"
+      data-kind="بيت تاريخي" data-area="city" data-lat="" data-lon="" data-radius="0" data-search="قصر عبد الحميد الدروبي قصر الدروبي بيت الباشا">
+        <a href="place-droubi-palace.html">بيت الباشا الدروبي</a>
+        <span>بيت تاريخي · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="droubi-palace" hidden>أحداث بيت الباشا الدروبي</button>
+      </div><div class="place-chip" data-place="hawarin"
+      data-kind="قرية" data-area="near" data-lat="" data-lon="" data-radius="0" data-search="حوارين حمص Hawarin Huwwarin">
+        <a href="place-hawarin.html">حوارين</a>
+        <span>قرية · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="hawarin" hidden>أحداث حوارين</button>
+      </div><div class="place-chip" data-place="abu-al-faraj-hawarin"
+      data-kind="موضع تابع" data-area="near" data-lat="" data-lon="" data-radius="0" data-search="أبو الفرج أبو فرج أبو الفرج حوارين">
+        <a href="place-abu-al-faraj-hawarin.html">أبو الفرج التابع لحوارين</a>
+        <span>موضع تابع · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="abu-al-faraj-hawarin" hidden>أحداث أبو الفرج التابع لحوارين</button>
       </div></div>
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
@@ -122,13 +143,13 @@
     <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
     <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
     <div id="timeline-filters" class="timeline-filters" hidden>
-      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="nuri-mosque">الجامع النوري</option><option value="mahatta">المحطّة</option><option value="new-clock">الساعة الجديدة</option><option value="lake-qattina">بحيرة قطّينة</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="nuri-mosque">الجامع النوري</option><option value="mahatta">المحطّة</option><option value="new-clock">الساعة الجديدة</option><option value="lake-qattina">بحيرة قطّينة</option><option value="droubi-palace">بيت الباشا الدروبي</option><option value="hawarin">حوارين</option><option value="abu-al-faraj-hawarin">أبو الفرج التابع لحوارين</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="late-antique">العصر الكلاسيكي المتأخّر</option><option value="early-islamic">الفتح والجند</option><option value="medieval">العصور الوسطى</option><option value="ottoman">العهد العثماني</option><option value="mandate">أواخر العهد العثماني والانتداب</option><option value="modern">من الاستقلال إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
-      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="people">الأسر والأعلام</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option><option value="daily">الفنون والحياة اليومية</option><option value="services">النقل والمرافق والصحة</option><option value="memory">السكان والهجرة والذاكرة</option></select></label>
+      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="people">الأسر والأعلام</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option><option value="administration">الحكم والإدارة والسياسة</option><option value="daily">الفنون والحياة اليومية</option><option value="services">النقل والمرافق والصحة</option><option value="memory">السكان والهجرة والذاكرة</option></select></label>
       <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
       <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
       <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
-      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option><option>سكّ النقد</option><option>شهادة شفويّة</option><option>طباعة</option><option>قرار مدرسة</option><option>رسالة هبة</option><option>رخصة طباعة</option><option>جمعية تعليمية</option><option>توسعة ميتم</option><option>جمعية محلية</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option><option>سكّ النقد</option><option>شهادة شفويّة</option><option>طباعة</option><option>قرار مدرسة</option><option>رسالة هبة</option><option>رخصة طباعة</option><option>جمعية تعليمية</option><option>توسعة ميتم</option><option>جمعية محلية</option><option>قيد مؤرخ</option></select></label>
     </div>
     <p id="timeline-status" role="status" hidden></p>
     <div class="event-stream"><article class="event" id="event-emesa-types" data-places="homs"
@@ -152,6 +173,66 @@
     <ul class="citations">
       <li>تاريخ الشاهد · ١٨٨٨–١٨٩١، نطاق اليوميّات في عنوان الطبعة<br><a href="source-atallah-diaries-samman.html">جرجي نقولا السمّان في يوميّات سنة ١٨٨٨</a></li>
       <li><a href="article-samman-school-and-qattina.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-droubi-istanbul-1889" data-places="homs"
+    data-start="1889.203" data-end="1889.203" data-periods="ottoman" data-axis="administration" data-precision="day" data-period="ottoman" data-topic="قيد مؤرخ">
+    <p class="event-date"><time datetime="1889-03-15">١٥ آذار ١٨٨٩ في قيد اليوميات</time> · يوم محدد</p>
+    <span>الحكم والإدارة والسياسة</span>
+    <h3>سفر عبد الحميد الدروبي إلى الآستانة</h3><p>يسجل القيد السفر بعد خبر العرائض في العاشر من آذار.</p>
+    <p class="record-meta">حمص في المصدر · قيد مؤرخ</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٨٨٩<br><a href="source-atallah-droubi-1889.html">عبد الحميد الدروبي وإحسان بك في يوميات المطران</a></li>
+      <li><a href="article-droubi-ihsan-1889.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-akhras-betrothal-1889" data-places="homs"
+    data-start="1889.996" data-end="1889.996" data-periods="ottoman" data-axis="people" data-precision="day" data-period="ottoman" data-topic="قيد مؤرخ">
+    <p class="event-date"><time datetime="1889-12-30">٣٠ كانون الأول ١٨٨٩ في قيد اليوميات</time> · يوم محدد</p>
+    <span>الأسر والأعلام</span>
+    <h3>خطبة جرجس حنا الأخرس</h3><p>يسمي المطران الخاطب وأبا الخطيبة ميخايل عبد المسيح.</p>
+    <p class="record-meta">حمص في المصدر · قيد مؤرخ</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٣٠ كانون الأول ١٨٨٩ كما في القيد<br><a href="source-atallah-akhras-betrothal.html">خطبة جرجس حنا الأخرس</a></li>
+      <li><a href="article-akhras-atallah-registers.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-akhras-yuhanna-1890" data-places="homs"
+    data-start="1890.015" data-end="1890.015" data-periods="ottoman" data-axis="people" data-precision="day" data-period="ottoman" data-topic="قيد مؤرخ">
+    <p class="event-date"><time datetime="1890-01-06">٦ كانون الثاني ١٨٩٠ كما في القيد</time> · يوم محدد</p>
+    <span>الأسر والأعلام</span>
+    <h3>يوحنا الأخرس في قيد القداس</h3><p>يرد اسمه في قيد خدمة القداس وتقديم مبلغ سلفًا.</p>
+    <p class="record-meta">حمص في المصدر · قيد مؤرخ</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٦ كانون الثاني ١٨٩٠ كما في القيد<br><a href="source-atallah-akhras-yuhanna.html">يوحنا الأخرس في قيد خدمة القداس</a></li>
+      <li><a href="article-akhras-atallah-registers.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-droubi-habib-omar-visit" data-places="homs"
+    data-start="1890.042" data-end="1890.042" data-periods="ottoman" data-axis="people" data-precision="day" data-period="ottoman" data-topic="قيد مؤرخ">
+    <p class="event-date"><time datetime="1890-01-16">١٦ كانون الثاني ١٨٩٠ كما في القيد</time> · يوم محدد</p>
+    <span>الأسر والأعلام</span>
+    <h3>زيارة حبيب دروبي وأخيه عمر</h3><p>يذكرهما المطران ضمن زوّاره في القيد ٢٢١.</p>
+    <p class="record-meta">حمص في المصدر · قيد مؤرخ</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٨٩٠<br><a href="source-atallah-droubi-visit.html">حبيب أفندي دروبي وأخوه عمر في قيد زيارة</a></li>
+      <li><a href="article-droubi-credit-and-kin.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-akhras-qablan-1890" data-places="homs"
+    data-start="1890.513" data-end="1890.513" data-periods="ottoman" data-axis="people" data-precision="day" data-period="ottoman" data-topic="قيد مؤرخ">
+    <p class="event-date"><time datetime="1890-07-07">٧ تموز ١٨٩٠ كما في القيد</time> · يوم محدد</p>
+    <span>الأسر والأعلام</span>
+    <h3>عشاء في بيت قبلان أخرس</h3><p>ذكر المطران البيت في القيد ٣٩٣.</p>
+    <p class="record-meta">حمص في المصدر · قيد مؤرخ</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٧ تموز ١٨٩٠ كما في القيد<br><a href="source-atallah-akhras-qablan.html">قبلان أخرس ودار العشاء</a></li>
+      <li><a href="article-akhras-atallah-registers.html">اقرأ المقال</a></li>
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
@@ -188,6 +269,18 @@
     <ul class="citations">
       <li>تاريخ الشاهد · نحو ١٩٠٠–١٩٢٠<br><a href="source-matson-mosque.html">صورة جامع خالد بن الوليد في مجموعة ماتسون</a></li>
       <li><a href="article-mosque-photographs.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-homs-sanjak-petition-date" data-places="homs"
+    data-start="1901.79" data-end="1901.79" data-periods="ottoman" data-axis="administration" data-precision="month" data-period="ottoman" data-topic="قيد مؤرخ">
+    <p class="event-date">تشرين الأول ١٩٠١ بحسب ناشر العريضة · شهر</p>
+    <span>الحكم والإدارة والسياسة</span>
+    <h3>عريضة تطلب رفع حمص إلى سنجق</h3><p>تورد قراءة الأختام عبد الخالق الدروبي وشكر الله ميخائيل أخرس.</p>
+    <p class="record-meta">حمص في المصدر · قيد مؤرخ</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · تشرين الأول ١٩٠١ بحسب النشر<br><a href="source-homs-petition-sanjak-1901.html">عريضة أعيان حمص لرفع القضاء إلى سنجق</a></li>
+      <li><a href="article-homs-sanjak-petition-1901.html">اقرأ المقال</a></li>
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
@@ -236,6 +329,18 @@
     <ul class="citations">
       <li>تاريخ الشاهد · ١٩١١، تاريخ طبع الكتاب<br><a href="source-jubilee-press-opening.html">وصول المطبعة والرخصتان وبدء جريدة حمص</a></li>
       <li><a href="article-homs-paper-permits-and-first-issue.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-droubi-palace-visit-1910" data-places="homs droubi-palace"
+    data-start="1910" data-end="1910" data-periods="ottoman" data-axis="urban" data-precision="year" data-period="ottoman" data-topic="قيد مؤرخ">
+    <p class="event-date">١٩١٠، زمن الرحلة · سنة</p>
+    <span>الأحياء والعمران</span>
+    <h3>زيارة الأمير محمد علي باشا لبيت الدروبي</h3><p>يصف الزائر طريقه من محطة حمص إلى منزل مضيفه.</p>
+    <p class="record-meta">حمص في المصدر · قيد مؤرخ</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩١٠، زمن الرحلة<br><a href="source-droubi-palace-visit.html">ضيافة عبد الحميد الدروبي في الرحلة الشامية</a></li>
+      <li><a href="article-droubi-palace-and-municipality.html">اقرأ المقال</a></li>
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>

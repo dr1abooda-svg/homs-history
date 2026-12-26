@@ -8,7 +8,8 @@
       "khalid-mosque"
     ],
     "articles": [
-      "mosque-photographs"
+      "mosque-photographs",
+      "droubi-palace-and-municipality"
     ],
     "docs": [
       "matson-mosque",
@@ -105,5 +106,26 @@
     ],
     "events": [],
     "people": []
+  },
+  {
+    "id": "late-ottoman-homs-municipality",
+    "title": "بلدية حمص أواخر العهد العثماني",
+    "type": "إدارة محلية",
+    "summary": "تتبع الدراسة فترات رئاسة الدروبي وأعمال الإنارة والرصف والجامع، وتقرأ الخلاف الانتخابي من وثائق مستقلة.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-palace-and-municipality",
+      "droubi-and-homs-election"
+    ],
+    "docs": [
+      "homs-petition-election-1912",
+      "droubi-palace-visit"
+    ],
+    "events": [],
+    "people": [
+      "abdulhamid-droubi"
+    ]
   }
 ]

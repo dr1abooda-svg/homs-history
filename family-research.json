@@ -106,5 +106,501 @@
         "question": "samman-branches"
       }
     }
+  ],
+  "family-droubi": [
+    {
+      "section": "history",
+      "id": "administrative-name",
+      "text": "تعيّن المراجع عبد الحميد الدروبي شخصًا وله أدوار إدارية في حمص في أواخر العهد العثماني. يحدد المعجم اسمه بن سليم بن عمر، وتسمّيه تذكرة ١٨٨٧ في سياق تكريمه حين كان مأمور الأراضي السنية.",
+      "refs": [
+        "abdulhamid-droubi-lexicon",
+        "droubi-ottoman-order-1887"
+      ],
+      "profile": "abdulhamid-droubi",
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "abdulhamid-droubi-lexicon",
+            "type": "text",
+            "locator": "الموجز، تعييناته، خلافه مع قائمقام حمص، فترات البلدية، والحواشي ١–٢١"
+          },
+          {
+            "source": "droubi-ottoman-order-1887",
+            "type": "excerpt",
+            "locator": "COA, İ.DH.1041/081850، تذكرة تحريرات قصر يلدز"
+          }
+        ]
+      }
+    },
+    {
+      "section": "history",
+      "id": "court-credit-sheet",
+      "text": "تضع عينة دعاوى الكمبيالات المنشورة لأعوام ١٨٨٦–١٨٨٨ أربع دعاوى في صفّ الدروبي، وتذكر أربعة ورود للقب في خانة الدائنين.",
+      "refs": [
+        "droubi-court-credit"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "droubi-court-credit",
+            "type": "text",
+            "locator": "المجلد الأول، ص ٣٣٨–٣٣٩، الشكل ٤، دعاوى الكمبيالات في ١٨٨٦–١٨٨٨"
+          }
+        ],
+        "gap": "تُطلب قيود الدعاوى لتعيين الأشخاص وتاريخ كل مطالبة.",
+        "question": "droubi-credit-identities"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "alaeddin-father",
+      "text": "تصرّح ترجمة العريضة الانتخابية بأن علاء الدين ابن عبد الحميد. وتورد ترجمة علاء الدين مساره في الإدارة العثمانية ثم رئاسة الحكومة سنة ١٩٢٠.",
+      "refs": [
+        "homs-petition-election-1912",
+        "alaeddin-droubi-biography"
+      ],
+      "profile": "alaeddin-droubi",
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "homs-petition-election-1912",
+            "type": "excerpt",
+            "locator": "المقطع الأخير من الدراسة، العريضة المؤرخة في ٢٠ أيلول، وفهرس وثائق البحث"
+          },
+          {
+            "source": "alaeddin-droubi-biography",
+            "type": "text",
+            "locator": "النشأة والمناصب العثمانية، وما بعد سقوط الحكم الفيصلي"
+          }
+        ]
+      }
+    },
+    {
+      "section": "branches",
+      "id": "abdulkhalik-relation",
+      "text": "تنسب ملاحظة ناشر عريضة ١٩٠١ الموقّع عبد الخالق إلى سليم آغا وتعرّفه بأنه أخو عبد الحميد. تُحفظ تسمية الختم كما قرأها الناشر، مع الإشارة إلى أن تفصيل القرابة ورد في تعليقه.",
+      "refs": [
+        "homs-petition-sanjak-1901"
+      ],
+      "profile": "abdulkhalik-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-petition-sanjak-1901",
+            "type": "excerpt",
+            "locator": "صورة العريضة والترجمة وقائمة الأسماء المطابقة في النسخة المنشورة"
+          }
+        ],
+        "gap": "تُطلب صورة الختم وقيد يسمّي الأب في أصل مستقل.",
+        "question": "homs-sanjak-seals-1901"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "habib-omar-brothers",
+      "text": "يذكر القيد ٢٢١ صراحةً حبيب أفندي دروبي وأخاه عمر في زيارة للمطران سنة ١٨٩٠. يرد اسم عمر في قيد وقف سابق، وتبقى مطابقة الرجلين محتاجة إلى قرينة أخرى.",
+      "refs": [
+        "atallah-droubi-visit",
+        "atallah-droubi-endowment"
+      ],
+      "profile": "habib-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-droubi-visit",
+            "type": "text",
+            "locator": "ص ١٣٠، القيد ٢٢١، ص ١٢٢ الرقمية"
+          },
+          {
+            "source": "atallah-droubi-endowment",
+            "type": "contextual",
+            "locator": "ص ١١٧، القيد ١٩٦، ص ١٠٩ الرقمية"
+          }
+        ],
+        "gap": "يحسم اسم الأب أو معاملة مشتركة احتمال اتحاد اسمي عمر في الخبرين.",
+        "question": "droubi-credit-identities"
+      }
+    },
+    {
+      "section": "people",
+      "id": "death-year",
+      "text": "تضع ترجمة معهد الدوحة وفاة عبد الحميد في ١٩١٨، وتضعها حاشية نهاد سمعان والمدخل المعماري في ١٩١٧.",
+      "refs": [
+        "abdulhamid-droubi-lexicon",
+        "atallah-droubi-1889",
+        "droubi-palace-architecture"
+      ],
+      "profile": "abdulhamid-droubi",
+      "assessment": {
+        "grade": "conflicting",
+        "witnesses": [
+          {
+            "source": "abdulhamid-droubi-lexicon",
+            "type": "text",
+            "locator": "الموجز، تعييناته، خلافه مع قائمقام حمص، فترات البلدية، والحواشي ١–٢١"
+          },
+          {
+            "source": "atallah-droubi-1889",
+            "type": "text",
+            "locator": "ص ٩٦–٩٧، القيدان ٩٨ و١٠١، الصفحتان الرقميتان ٨٨–٨٩"
+          },
+          {
+            "source": "droubi-palace-architecture",
+            "type": "text",
+            "locator": "الفقرات الأولى ومقاطع الواجهة والتوزيع الداخلي"
+          }
+        ],
+        "gap": "يُطلب نعي مؤرخ أو قيد وفاة، مع فحص التقويم في أي شاهد يعثر عليه.",
+        "question": "droubi-1889-petitions"
+      }
+    },
+    {
+      "section": "places",
+      "id": "palace-visit",
+      "text": "يسجّل الأمير محمد علي باشا انتقاله من محطة حمص إلى منزل عبد الحميد الدروبي سنة ١٩١٠. ويعرّف المدخل المعماري بالبيت وواجهته وموقعه النسبي.",
+      "refs": [
+        "droubi-palace-visit",
+        "droubi-palace-architecture"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "droubi-palace-visit",
+            "type": "text",
+            "locator": "فصل حمص، فقرة النزول بمحطة حمص في ص ٨٨ الرقمية والصفحات التالية"
+          },
+          {
+            "source": "droubi-palace-architecture",
+            "type": "text",
+            "locator": "الفقرات الأولى ومقاطع الواجهة والتوزيع الداخلي"
+          }
+        ],
+        "gap": "تُطلب خريطة موثوقة لتعيين قطعة البناء.",
+        "question": "droubi-palace-records"
+      }
+    },
+    {
+      "section": "origins",
+      "id": "two-naming-accounts",
+      "text": "ينشر موقع الأسرة روايتين لتسمية الدروبي، ويقول إن صلة آل حمص بخطّ الموصل ما زالت قيد الفحص رغم وجود خبر عن مشجّر منقول.",
+      "refs": [
+        "droubi-family-account"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "droubi-family-account",
+            "type": "text",
+            "locator": "فقرتا أصل التسمية والمشجّر المنقول"
+          }
+        ],
+        "gap": "يُطلب التحقق من المشجر، وبيان أطرافه، وسلسلة الوثائق التي تصلها بالأسماء الحمصية.",
+        "question": "droubi-credit-identities"
+      }
+    },
+    {
+      "section": "places",
+      "id": "rural-reform",
+      "text": "تربط قائمة الإصلاح الزراعي برهان عبد الحميد الدروبي بمواضع منها الدمينة الغربية وتل النبي مندو. وتذكر بأرقام أخرى أسماء للدروبي تتكرر معها مواضع مثل عيفير وأبو دلي.",
+      "refs": [
+        "homs-land-reform-names"
+      ],
+      "profile": "burhan-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ],
+        "gap": "تُطلب القرارات لتحديد القطع وحصص كل اسم وتواريخ تنفيذها.",
+        "question": "homs-land-reform-originals"
+      }
+    },
+    {
+      "section": "people",
+      "id": "burhan-branch",
+      "text": "تعرف البطاقة المنشورة برهان الدروبي بأنه ابن عبد الحميد باشا، ويحمل بند الإصلاح الزراعي اسم برهان عبد الحميد الدروبي كاملًا.",
+      "refs": [
+        "burhan-droubi-biography",
+        "homs-land-reform-names"
+      ],
+      "profile": "burhan-droubi",
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "burhan-droubi-biography",
+            "type": "text",
+            "locator": "السطور التعريفية أسفل عنوان البطاقة"
+          },
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ]
+      }
+    }
+  ],
+  "family-akhras": [
+    {
+      "section": "history",
+      "id": "oldest-located-entry",
+      "text": "أقدم قيد عُوين نصه في هذا الملف هو خبر خطبة جرجس حنا الأخرس لابنة ميخايل عبد المسيح في ٣٠ كانون الأول ١٨٨٩. تسمي اليوميات الخاطب وأبا الخطيبة.",
+      "refs": [
+        "atallah-akhras-betrothal"
+      ],
+      "profile": "jiris-hanna-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-betrothal",
+            "type": "text",
+            "locator": "ص ١١٩، القيد ٢٠٤، ص ١١١ الرقمية"
+          }
+        ],
+        "gap": "بقي سجلّ الخطبة أو الزواج مطلوبًا لتعيين الزوجة وأب الخاطب.",
+        "question": "akhras-nineteenth-century-links"
+      }
+    },
+    {
+      "section": "history",
+      "id": "spelling-and-context",
+      "text": "تظهر «الأخرس» و«أخرس» في اليوميات، وتضع قائمة كاخيا «اخرس» في حرف الألف. تفيد الصيغ الثلاث في الفهرسة وإعادة البحث.",
+      "refs": [
+        "atallah-akhras-betrothal",
+        "atallah-akhras-qablan",
+        "kakhia-homs-family-index"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-betrothal",
+            "type": "text",
+            "locator": "ص ١١٩، القيد ٢٠٤، ص ١١١ الرقمية"
+          },
+          {
+            "source": "atallah-akhras-qablan",
+            "type": "text",
+            "locator": "ص ٢٤٦، القيد ٣٩٣، ص ٢٣٨ الرقمية"
+          },
+          {
+            "source": "kakhia-homs-family-index",
+            "type": "text",
+            "locator": "فقرتا الألف والدال من قائمة عائلات حمص"
+          }
+        ]
+      }
+    },
+    {
+      "section": "people",
+      "id": "yuhanna-name",
+      "text": "يذكر قيد ٦ كانون الثاني ١٨٩٠ يوحنا الأخرس في خدمة القداس مع تقديم مبلغ سلفًا. لا يعطي القيد اسم أبيه.",
+      "refs": [
+        "atallah-akhras-yuhanna"
+      ],
+      "profile": "yuhanna-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-yuhanna",
+            "type": "text",
+            "locator": "ص ١٢٤، القيد ٢١١، ص ١١٦ الرقمية"
+          }
+        ],
+        "gap": "تُطلب صفحة في سجل الرعية تصل يوحنا بجرجس حنا إن كانا من بيت واحد.",
+        "question": "akhras-nineteenth-century-links"
+      }
+    },
+    {
+      "section": "people",
+      "id": "mattanas-mediation",
+      "text": "في ٢٤ كانون الثاني ١٨٩٠ حضر مطانس الأخرس برفقة زائرَين من العيدمون في قيد المطران.",
+      "refs": [
+        "atallah-akhras-mattanas"
+      ],
+      "profile": "mattanas-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-mattanas",
+            "type": "text",
+            "locator": "ص ١٣٥–١٣٦، القيد ٢٢٩، الصفحة الرقمية ١٢٨ لموضع الاسم"
+          }
+        ],
+        "gap": "يخص اسم العيدمون الزائرين، وتبقى إقامة مطانس محتاجة إلى قيد آخر.",
+        "question": "akhras-nineteenth-century-links"
+      }
+    },
+    {
+      "section": "people",
+      "id": "teacher-report",
+      "text": "يسمي قيد ١٣ نيسان ١٨٩٠ عبد الوهاب الأخرس في شكوى نقلها المطران. يُفهرس الشخص بالصيغة الواردة في القيد.",
+      "refs": [
+        "atallah-akhras-abdulwahhab"
+      ],
+      "profile": "abdulwahhab-akhras-1890",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-abdulwahhab",
+            "type": "text",
+            "locator": "ص ١٨٧–١٨٨، القيد ٣٠٨، الصفحة الرقمية ١٨٠ لموضع الاسم"
+          }
+        ],
+        "gap": "تحتاج هويته واسم أبيه إلى شاهد مستقل. يبقى عبد الوهاب راغب في القائمة الزراعية مدخلًا مستقلًا.",
+        "question": "akhras-nineteenth-century-links"
+      }
+    },
+    {
+      "section": "places",
+      "id": "qablan-host",
+      "text": "ذكر المطران عشاء في بيت قبلان أخرس في ٧ تموز ١٨٩٠، وأورد في القيد نفسه عبارة «ابن الأخرس» من دون تعيين الأب.",
+      "refs": [
+        "atallah-akhras-qablan"
+      ],
+      "profile": "qablan-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-qablan",
+            "type": "text",
+            "locator": "ص ٢٤٦، القيد ٣٩٣، ص ٢٣٨ الرقمية"
+          }
+        ],
+        "gap": "يُطلب قيد للبيت يبيّن المحلة وشاهد يسمّي الشاب وأباه.",
+        "question": "akhras-nineteenth-century-links"
+      }
+    },
+    {
+      "section": "history",
+      "id": "shukrallah-seal",
+      "text": "تقرأ قائمة أختام عريضة سنة ١٩٠١ اسم شكر الله ميخائيل أخرس. وضعت القراءة المنشورة هذا الاسم في مجموعة تضم المطران أثناسيوس وأسماء مدينية أخرى.",
+      "refs": [
+        "homs-petition-sanjak-1901"
+      ],
+      "profile": "shukrallah-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-petition-sanjak-1901",
+            "type": "excerpt",
+            "locator": "صورة العريضة والترجمة وقائمة الأسماء المطابقة في النسخة المنشورة"
+          }
+        ],
+        "gap": "بقيت قراءة الختم من صورة عالية الدقة وربطه بسجل يسمي الأب والجد.",
+        "question": "homs-sanjak-seals-1901"
+      }
+    },
+    {
+      "section": "places",
+      "id": "hawarin-abufaraj",
+      "text": "تربط قائمة الإصلاح الزراعي عبد الوهاب راغب الأخرس بحوارين وأبو الفرج. ورود الموضعين في القائمة قيد لملكية منقولة في الجدول، وتبقى الإقامة والقطعة ومساحة الحصة مسائل تحقيق. ويثبت دليل سنة ١٩٥٢ تبعية أبو الفرج لحوارين في ناحية القريتين.",
+      "refs": [
+        "homs-land-reform-names",
+        "homs-division-1952-hawarin"
+      ],
+      "profile": "abdulwahhab-raghib-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          },
+          {
+            "source": "homs-division-1952-hawarin",
+            "type": "text",
+            "locator": "ص ٥٥ المطبوعة، ص ٦١ الرقمية، محافظة حمص، ناحية القريتين، البند ٣"
+          }
+        ],
+        "gap": "تُطلب القرارات التنفيذية والدفاتر التي تعيّن القطع.",
+        "question": "homs-land-reform-originals"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "same-first-name",
+      "text": "يفهرس الأرشيف عبد الوهاب الأخرس في قيد نيسان ١٨٩٠ وعبد الوهاب راغب الأخرس في قائمة الإصلاح الزراعي بمدخلين. ولا يرد اسم الأب في القيد الأقدم.",
+      "refs": [
+        "atallah-akhras-abdulwahhab",
+        "homs-land-reform-names"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-abdulwahhab",
+            "type": "text",
+            "locator": "ص ١٨٧–١٨٨، القيد ٣٠٨، الصفحة الرقمية ١٨٠ لموضع الاسم"
+          },
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ],
+        "gap": "تحتاج دعوى الاتحاد أو القرابة إلى سند مؤرّخ يربط الاسمين.",
+        "question": "akhras-nineteenth-century-links"
+      }
+    },
+    {
+      "section": "origins",
+      "id": "deed-1024",
+      "text": "تذكر رواية منشورة وثيقة من سنة ١٠٢٤هـ تتعلق بعقار للأخرس في حمص. لم يُعايَن أصل الحجة أو صورة له في المواد التي أمكن الوصول إليها.",
+      "refs": [
+        "akhras-family-account"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "akhras-family-account",
+            "type": "text",
+            "locator": "متن بطاقة الأخرس في حمص، فقرتا النسب ووثيقة ١٠٢٤هـ"
+          }
+        ],
+        "gap": "يُطلب موضع الحفظ ورقم القيد واسم صاحب العقار وقراءة التاريخ.",
+        "question": "akhras-deed-1024"
+      }
+    },
+    {
+      "section": "branches",
+      "id": "reported-descent",
+      "text": "يجمع المدخل الإلكتروني أخبار صلة بالصمصام والجندل والنشيواتي. أدرجت الأسماء بوصفها مداخل للبحث في روايات النسب.",
+      "refs": [
+        "akhras-family-account"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "akhras-family-account",
+            "type": "text",
+            "locator": "متن بطاقة الأخرس في حمص، فقرتا النسب ووثيقة ١٠٢٤هـ"
+          }
+        ],
+        "gap": "تحتاج كل صلة إلى وثيقة تسمي طرفيها وتسند تسلسل الأجيال.",
+        "question": "akhras-deed-1024"
+      }
+    }
   ]
 }
