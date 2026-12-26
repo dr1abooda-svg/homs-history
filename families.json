@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "family-aboud",
+    "name": "عبود",
+    "variants": [
+      "عبّود",
+      "آل عبود"
+    ],
+    "lookupForms": [
+      "رزق الله نعمة الله عبود"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "atallah-diaries-aboud",
+        "place": "homs",
+        "info": "ينسب المحقّق رزق الله نعمة الله عبود إلى أسرة عبود الحمصية."
+      }
+    ],
+    "articles": [
+      "aboud-and-atallah"
+    ],
+    "see": []
+  },
+  {
+    "id": "family-samman",
+    "name": "السمّان",
+    "variants": [
+      "السمان",
+      "سمّان"
+    ],
+    "lookupForms": [
+      "جرجي نقولا السمان",
+      "إبراهيم السمان",
+      "خليل بن داود السمان"
+    ],
+    "evidence": [
+      {
+        "kind": "record",
+        "source": "atallah-diaries-samman",
+        "place": "homs",
+        "info": "تسمّي الحاشية جرجيّ ابن نقولا من عائلة السمّان الحمصية."
+      }
+    ],
+    "articles": [
+      "samman-school-and-qattina"
+    ],
+    "see": []
+  }
+]

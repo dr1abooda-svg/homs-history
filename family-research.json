@@ -1,1 +1,86 @@
-{}
+{
+  "family-aboud": [
+    {
+      "section": "history",
+      "id": "aboud-atallah-edition",
+      "text": "عرّف نهاد منير سمعان برزق الله نعمة الله عبود ونسبه إلى أسرة عبود الحمصية. وأحال إلى تذكار أثناسيوس عطالله المطبوع في مطبعة جريدة حمص سنة ١٩١١.",
+      "refs": [
+        "atallah-diaries-aboud"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-diaries-aboud",
+            "type": "text",
+            "locator": "ص ٤٩، المتن والحاشية ٢"
+          }
+        ],
+        "gap": "تُطلب صورة طبعة ١٩١١ من التذكار، والمدخل الحديث شاهد على النسبة.",
+        "question": "aboud-prints"
+      }
+    },
+    {
+      "section": "places",
+      "id": "sao-paulo-press",
+      "text": "تنقل الحاشية خبر تعليق صورته في النادي الحمصي بسان باولو من جريدة حمص. يشهد الخبر على التكريم في المهجر بحسب النقل.",
+      "refs": [
+        "atallah-diaries-aboud"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-diaries-aboud",
+            "type": "excerpt",
+            "locator": "ص ٤٩، حاشية ٢، إحالة إلى العدد ٢٤ من السنة السابعة"
+          }
+        ],
+        "gap": "تحتاج صيغة الخبر وتاريخه إلى العدد المذكور.",
+        "question": "aboud-prints"
+      }
+    }
+  ],
+  "family-samman": [
+    {
+      "section": "history",
+      "id": "jurgi-origin",
+      "text": "يذكر متن قيد استدعاء المعلّم جرجي نقولا السمّان أن أصله من حمص. وتورد حاشية التحقيق اسمه بصيغة جرجي ابن نقولا وتنسبه إلى الأسرة الحمصية.",
+      "refs": [
+        "atallah-diaries-samman"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-diaries-samman",
+            "type": "text",
+            "locator": "ص ٧٠، القيد ٥ وحاشية ٧"
+          }
+        ],
+        "gap": "يبقى بدء عمله في المدارس محتاجًا إلى سجلّ مباشرة أو خبر لاحق.",
+        "question": "samman-branches"
+      }
+    },
+    {
+      "section": "people",
+      "id": "ibrahim-qattina",
+      "text": "يسمّي المتن الخوري إبراهيم السمّان، وتعرّفه الحاشية بخليل بن داود السمّان وتذكر حفيده في البرازيل.",
+      "refs": [
+        "atallah-diaries-ibrahim"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "atallah-diaries-ibrahim",
+            "type": "text",
+            "locator": "ص ٧١، القيد ٩ وحاشية ٣"
+          }
+        ],
+        "gap": "تحتاج القرابة بينه وبين جرجي إلى سند يسمّي طرفيها، ويحتاج خبر الحفيد إلى وثيقة مسمّية.",
+        "question": "samman-branches"
+      }
+    }
+  ]
+}

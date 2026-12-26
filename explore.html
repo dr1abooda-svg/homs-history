@@ -31,7 +31,8 @@
   <div class="page-heading"><h1>الخريطة والخط الزمني</h1><p>اختر موضعًا أو فترة لقراءة أحداث حمص وجوارها، وراجع شاهد كل حدث.</p></div>
   <section class="explore-map" aria-labelledby="place-heading">
     <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
-    <p>تبدأ الخريطة من حمص. تمثّل الدائرة مجالًا تقريبيًا، وتبقى المواضع التي لم يتحدّد موقعها في الدليل النصي. اختر صلة خارج المدينة لعرضها.</p>
+    <p>اختر طبقة الطرق أو المياه المعاصرة، أو افتح بطاقة موضع وراجِع تاريخه ودقّة إحداثياته. تبقى المواضع غير المعيّنة في الدليل النصّي.</p>
+    <p class="record-meta">طبقات الطرق والمياه من <a href="https://www.openstreetmap.org/copyright">© مساهمي OpenStreetMap</a>، بلقطة بيانات مؤرّخة في ٢٠ كانون الأوّل ٢٠٢٦. <a href="assets/homs-basemap.geojson">تنزيل البيانات المرخّصة</a></p>
     <div id="map-choices" class="map-choices" hidden>
       <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
       <button id="fit-map" type="button" hidden>عد إلى مدينة حمص</button>
@@ -48,7 +49,7 @@
       data-kind="مدينة" data-area="city" data-lat="34.7333" data-lon="36.7167" data-radius="0" data-search="حِمْص Homs Hims Ḥimṣ Emesa إيميسا">
         <a href="place-homs.html">حمص</a>
         <span>مدينة · نقطة تمثيلية</span>
-        <span>الملفات · ٨</span>
+        <span>الملفات · ١٠</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="homs" hidden>أحداث حمص</button>
       </div><div class="place-chip" data-place="citadel"
@@ -116,11 +117,11 @@
     <div id="timeline-filters" class="timeline-filters" hidden>
       <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="nuri-mosque">الجامع النوري</option><option value="mahatta">المحطّة</option><option value="new-clock">الساعة الجديدة</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="late-antique">العصر الكلاسيكي المتأخّر</option><option value="early-islamic">الفتح والجند</option><option value="medieval">العصور الوسطى</option><option value="ottoman">العهد العثماني</option><option value="mandate">أواخر العهد العثماني والانتداب</option><option value="modern">من الاستقلال إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
-      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option><option value="memory">السكان والهجرة والذاكرة</option></select></label>
+      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="people">الأسر والأعلام</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option><option value="memory">السكان والهجرة والذاكرة</option></select></label>
       <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
       <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
       <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
-      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option><option>سكّ النقد</option><option>شهادة شفويّة</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option><option>سكّ النقد</option><option>شهادة شفويّة</option><option>طباعة</option><option>قرار مدرسة</option></select></label>
     </div>
     <p id="timeline-status" role="status" hidden></p>
     <div class="event-stream"><article class="event" id="event-emesa-types" data-places="homs"
@@ -132,6 +133,18 @@
     <ul class="citations">
       <li>تاريخ الشاهد · ٢٥٣ أو ٢٥٤م<br><a href="source-rpc-emesa-1926.html">الطراز ١٩٢٦ من نقد إيميسا</a></li>
       <li><a href="article-emesa-coin-types.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-samman-school-decision" data-places="homs"
+    data-start="1888" data-end="1888" data-periods="ottoman" data-axis="institutions" data-precision="month" data-period="ottoman" data-topic="قرار مدرسة">
+    <p class="event-date">شباط ١٨٨٨ بحسب ترتيب اليوميات · شهر</p>
+    <span>العلم ودور العبادة والأوقاف</span>
+    <h3>قرار استدعاء جرجي نقولا السمّان</h3><p>يصف المتن قرار وكلاء المدارس، ويبقى تاريخ مباشرة التعليم محتاجًا إلى شاهد لاحق.</p>
+    <p class="record-meta">حمص وبيروت في نص القيد · قرار مدرسة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٨٨٨–١٨٩١، نطاق اليوميّات في عنوان الطبعة<br><a href="source-atallah-diaries-samman.html">جرجي نقولا السمّان في يوميّات سنة ١٨٨٨</a></li>
+      <li><a href="article-samman-school-and-qattina.html">اقرأ المقال</a></li>
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
@@ -156,6 +169,18 @@
     <ul class="citations">
       <li>تاريخ الشاهد · نحو ١٩٠٠–١٩٢٠<br><a href="source-matson-mosque.html">صورة جامع خالد بن الوليد في مجموعة ماتسون</a></li>
       <li><a href="article-mosque-photographs.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-jubilee-print" data-places="homs"
+    data-start="1911" data-end="1911" data-periods="mandate" data-axis="people" data-precision="year" data-period="mandate" data-topic="طباعة">
+    <p class="event-date">١٩١١ بحسب المقدّمة · سنة</p>
+    <span>الأسر والأعلام</span>
+    <h3>طباعة تذكار اليوبيل في حمص</h3><p>تعزو المقدّمة التذكار إلى رزق الله عبود وتذكر مطبعة جريدة حمص.</p>
+    <p class="record-meta">حمص · طباعة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٨٨٨–١٨٩١، نطاق اليوميّات في عنوان الطبعة<br><a href="source-atallah-diaries-aboud.html">عبود في حاشية ترجمة أثناسيوس عطالله</a></li>
+      <li><a href="article-aboud-and-atallah.html">اقرأ المقال</a></li>
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>

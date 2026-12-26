@@ -602,7 +602,7 @@ function familyAssessment({grade, witnesses, gap, question}) {
       <a href="${sourcePath(source)}">${html(sourcesById.get(source).title)}</a>
       <span> · ${witnessTypes[type]} · ${html(locator)}</span></li>`).join("")}</ul>
     ${gap ? `<p class="family-limitation"><strong>حدود التوثيق وفجوات البحث</strong><br>${html(gap)}
-      ${question ? ` <a href="${questionPath(question)}">قيد التحقيق</a>` : ""}</p>` : ""}
+      ${question ? ` <a href="${questionPath(question)}">${html(questions.find(entry => entry.id === question).title)}</a>` : ""}</p>` : ""}
   </div>`;
 }
 for (const family of families) {
@@ -646,7 +646,11 @@ const familyGradeCounts = Object.groupBy(familyReviewNotes.filter(note => note.a
 page("families-review.html", "حصيلة توثيق عائلات حمص", familyReviewDescription, `
   ${heading("حصيلة توثيق عائلات حمص", "تُحصى الصفحات والقراءات والمصادر كلٌّ على حدة.")}
   <article class="reading">
-    <p>${number(families.length)} صفحة و${number(familyReviewNotes.length)} قراءة مرتبطة بـ${number(new Set(familyReviewNotes.flatMap(note => note.refs)).size)} بطاقة مصدر.</p>
+    <dl class="source-facts">
+      <div><dt>صفحات الأسر</dt><dd>${number(families.length)}</dd></div>
+      <div><dt>القراءات المسندة</dt><dd>${number(familyReviewNotes.length)}</dd></div>
+      <div><dt>بطاقات المصادر</dt><dd>${number(new Set(familyReviewNotes.flatMap(note => note.refs)).size)}</dd></div>
+    </dl>
     <ul class="citations" aria-label="عدد القراءات بحسب درجة الثبوت">${familyReviewGrades.map(([grade,label]) => `<li>${label} · ${number(familyGradeCounts[grade]?.length ?? 0)}</li>`).join("")}</ul>
     <p><a href="families.html">فهرس العائلات</a> · <a href="method.html#family-documentation">كيف تُقرأ درجات التوثيق؟</a></p>
   </article>`);
@@ -702,7 +706,8 @@ page("explore.html", "الخريطة والخط الزمني", "استكشف م�
   ${heading("الخريطة والخط الزمني", "اختر موضعًا أو فترة لقراءة أحداث حمص وجوارها، وراجع شاهد كل حدث.")}
   <section class="explore-map" aria-labelledby="place-heading">
     <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
-    <p>تبدأ الخريطة من حمص. تمثّل الدائرة مجالًا تقريبيًا، وتبقى المواضع التي لم يتحدّد موقعها في الدليل النصي. اختر صلة خارج المدينة لعرضها.</p>
+    <p>اختر طبقة الطرق أو المياه المعاصرة، أو افتح بطاقة موضع وراجِع تاريخه ودقّة إحداثياته. تبقى المواضع غير المعيّنة في الدليل النصّي.</p>
+    <p class="record-meta">طبقات الطرق والمياه من <a href="https://www.openstreetmap.org/copyright">© مساهمي OpenStreetMap</a>، بلقطة بيانات مؤرّخة في ٢٠ كانون الأوّل ٢٠٢٦. <a href="assets/homs-basemap.geojson">تنزيل البيانات المرخّصة</a></p>
     <div id="map-choices" class="map-choices" hidden>
       <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
       <button id="fit-map" type="button" hidden>عد إلى مدينة حمص</button>

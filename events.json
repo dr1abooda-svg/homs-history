@@ -176,5 +176,39 @@
     "source": "memory-atassi-square",
     "article": "clock-square-memory",
     "precision": "day"
+  },
+  {
+    "id": "jubilee-print",
+    "sort": 1911,
+    "date": "١٩١١ بحسب المقدّمة",
+    "period": "mandate",
+    "axis": "people",
+    "topic": "طباعة",
+    "title": "طباعة تذكار اليوبيل في حمص",
+    "description": "تعزو المقدّمة التذكار إلى رزق الله عبود وتذكر مطبعة جريدة حمص.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "source": "atallah-diaries-aboud",
+    "article": "aboud-and-atallah",
+    "precision": "year"
+  },
+  {
+    "id": "samman-school-decision",
+    "sort": 1888,
+    "date": "شباط ١٨٨٨ بحسب ترتيب اليوميات",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "قرار مدرسة",
+    "title": "قرار استدعاء جرجي نقولا السمّان",
+    "description": "يصف المتن قرار وكلاء المدارس، ويبقى تاريخ مباشرة التعليم محتاجًا إلى شاهد لاحق.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص وبيروت في نص القيد",
+    "source": "atallah-diaries-samman",
+    "article": "samman-school-and-qattina",
+    "precision": "month"
   }
 ]

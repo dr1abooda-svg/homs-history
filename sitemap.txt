@@ -18,10 +18,18 @@ https://dr1abooda-svg.github.io/homs-history/document-sha-firdaws.html
 https://dr1abooda-svg.github.io/homs-history/document-sha-nuri-entry.html
 https://dr1abooda-svg.github.io/homs-history/document-sha-nuri-suq.html
 https://dr1abooda-svg.github.io/homs-history/document-memory-atassi-square.html
+https://dr1abooda-svg.github.io/homs-history/document-atallah-diaries-aboud.html
+https://dr1abooda-svg.github.io/homs-history/document-atallah-diaries-samman.html
+https://dr1abooda-svg.github.io/homs-history/document-atallah-diaries-ibrahim.html
+https://dr1abooda-svg.github.io/homs-history/document-atallah-diaries-welcome.html
 https://dr1abooda-svg.github.io/homs-history/families.html
+https://dr1abooda-svg.github.io/homs-history/family-samman.html
+https://dr1abooda-svg.github.io/homs-history/family-aboud.html
 https://dr1abooda-svg.github.io/homs-history/families-review.html
 https://dr1abooda-svg.github.io/homs-history/people.html
 https://dr1abooda-svg.github.io/homs-history/profile-yaqut.html
+https://dr1abooda-svg.github.io/homs-history/profile-rizqallah-aboud.html
+https://dr1abooda-svg.github.io/homs-history/profile-jurgi-samman.html
 https://dr1abooda-svg.github.io/homs-history/explore.html
 https://dr1abooda-svg.github.io/homs-history/place-homs.html
 https://dr1abooda-svg.github.io/homs-history/place-citadel.html
@@ -52,6 +60,8 @@ https://dr1abooda-svg.github.io/homs-history/article-makki-coffee.html
 https://dr1abooda-svg.github.io/homs-history/article-mahatta-firdaws.html
 https://dr1abooda-svg.github.io/homs-history/article-nuri-entrance-market.html
 https://dr1abooda-svg.github.io/homs-history/article-clock-square-memory.html
+https://dr1abooda-svg.github.io/homs-history/article-aboud-and-atallah.html
+https://dr1abooda-svg.github.io/homs-history/article-samman-school-and-qattina.html
 https://dr1abooda-svg.github.io/homs-history/source-yaqut-homs.html
 https://dr1abooda-svg.github.io/homs-history/source-boissiere-gardens.html
 https://dr1abooda-svg.github.io/homs-history/source-matson-castle.html
@@ -67,6 +77,10 @@ https://dr1abooda-svg.github.io/homs-history/source-sha-firdaws.html
 https://dr1abooda-svg.github.io/homs-history/source-sha-nuri-entry.html
 https://dr1abooda-svg.github.io/homs-history/source-sha-nuri-suq.html
 https://dr1abooda-svg.github.io/homs-history/source-memory-atassi-square.html
+https://dr1abooda-svg.github.io/homs-history/source-atallah-diaries-aboud.html
+https://dr1abooda-svg.github.io/homs-history/source-atallah-diaries-samman.html
+https://dr1abooda-svg.github.io/homs-history/source-atallah-diaries-ibrahim.html
+https://dr1abooda-svg.github.io/homs-history/source-atallah-diaries-welcome.html
 https://dr1abooda-svg.github.io/homs-history/question-orontes-channels.html
 https://dr1abooda-svg.github.io/homs-history/question-castle-direction.html
 https://dr1abooda-svg.github.io/homs-history/question-husayni-evidence.html
@@ -77,3 +91,5 @@ https://dr1abooda-svg.github.io/homs-history/question-makki-edition.html
 https://dr1abooda-svg.github.io/homs-history/question-firdaws-location.html
 https://dr1abooda-svg.github.io/homs-history/question-nuri-camera-sites.html
 https://dr1abooda-svg.github.io/homs-history/question-square-witnesses.html
+https://dr1abooda-svg.github.io/homs-history/question-aboud-prints.html
+https://dr1abooda-svg.github.io/homs-history/question-samman-branches.html

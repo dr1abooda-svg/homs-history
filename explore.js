@@ -32,6 +32,8 @@
   const initial = history.state?.atlas;
   const fmt = new Intl.NumberFormat("ar");
   let map;
+  let layerControl;
+  const baseLayers = new Map();
   let selectedMarkers = [];
 
   function setSelection() {
@@ -42,7 +44,10 @@
     const url = new URL(location.href);
     if (ids.size || !url.hash.startsWith("#event-")) url.hash = ids.toString();
     const center = map?.getCenter();
-    const atlas = {text:input.value,area:area.value,center:center && [center.lat,center.lng],zoom:map?.getZoom()};
+    const atlas = {
+      text: input.value, area: area.value, center: center && [center.lat, center.lng], zoom: map?.getZoom(),
+      baseLayers: Object.fromEntries([...baseLayers].map(([id, layer]) => [id, map.hasLayer(layer)])),
+    };
     history.replaceState({atlas}, "", url);
   }
 
@@ -104,6 +109,33 @@
     return popup;
   }
 
+  async function loadBaseMap(L) {
+    const roadKinds = new Set(["trunk", "primary", "secondary"]);
+    const layers = [
+      { id: "roads", title: "الطرق الحديثة", color: "#a18e6c", weight: 2, matches: feature => roadKinds.has(feature.properties.kind) },
+      { id: "water", title: "المياه المعاصرة", color: "#2c758e", weight: 3, matches: feature => ["river", "canal"].includes(feature.properties.kind) },
+    ];
+    try {
+      const response = await fetch("assets/homs-basemap.geojson");
+      if (!response.ok) throw new Error("Map data unavailable");
+      const collection = await response.json();
+      for (const { id, title, color, weight, matches } of layers) {
+        const layer = L.geoJSON(collection, {
+          interactive: false,
+          filter: matches,
+          style: { color, weight, opacity: 0.85 },
+        });
+        baseLayers.set(id, layer);
+        layerControl.addOverlay(layer, title);
+        if (initial?.baseLayers?.[id] !== false) layer.addTo(map);
+      }
+      setSelection();
+    } catch {
+      mapStatus.hidden = false;
+      mapStatus.textContent = "تعذّر تحميل طبقات الطرق والمياه. تتاح علامات الأرشيف وبطاقات الأماكن.";
+    }
+  }
+
   function initializeMap() {
     if (map) return true;
     if (!window.L) {
@@ -137,10 +169,12 @@
         filterEvents();
       });
     }
-    L.control.layers({}, Object.fromEntries(groups), {collapsed:false, position:"topright"}).addTo(map);
+    layerControl = L.control.layers({}, Object.fromEntries(groups), {collapsed:false, position:"topright"}).addTo(map);
+    map.on("overlayadd overlayremove", setSelection);
     map.on("moveend",setSelection);
     if (places.has(placeFilter.value)) selectMapPlaces([placeFilter.value]);
     setSelection();
+    void loadBaseMap(L);
     return true;
   }
 

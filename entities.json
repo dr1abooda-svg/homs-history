@@ -22,5 +22,54 @@
     ],
     "events": [],
     "links": []
+  },
+  {
+    "id": "rizqallah-aboud",
+    "type": "شخص",
+    "name": "رزق الله نعمة الله عبود",
+    "aliases": [
+      "رزق الله عبود"
+    ],
+    "period": "mandate",
+    "summary": "مؤلّف تذكار اليوبيل لأثناسيوس عطالله كما يعرّفه نهاد منير سمعان.",
+    "relation": "ينسبه محقّق اليوميّات إلى أسرة عبود الحمصية.",
+    "refs": [
+      "atallah-diaries-aboud",
+      "atallah-diaries-welcome"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "aboud-and-atallah"
+    ],
+    "events": [
+      "jubilee-print"
+    ],
+    "links": []
+  },
+  {
+    "id": "jurgi-samman",
+    "type": "شخص",
+    "name": "جرجي نقولا السمّان",
+    "aliases": [
+      "جرجي ابن نقولا السمان"
+    ],
+    "period": "ottoman",
+    "summary": "يسمّيه قيد من عام ١٨٨٨ في قرار استدعاء معلّم من بيروت لحاجة مدارس حمص.",
+    "relation": "يصفه متن القيد بأن أصله من حمص، وتعيّن حاشية التحقيق نسبته إلى عائلة السمّان الحمصية.",
+    "refs": [
+      "atallah-diaries-samman"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "samman-school-and-qattina"
+    ],
+    "events": [
+      "samman-school-decision"
+    ],
+    "links": []
   }
 ]

@@ -23,7 +23,9 @@
       "baba-amr-market",
       "emesa-coin-types",
       "makki-coffee",
-      "clock-square-memory"
+      "clock-square-memory",
+      "aboud-and-atallah",
+      "samman-school-and-qattina"
     ],
     "sources": [
       "yaqut-homs",
@@ -31,9 +33,16 @@
       "rpc-emesa-1926",
       "rpc-emesa-1929",
       "lafi-homs-coffee",
-      "memory-atassi-square"
+      "memory-atassi-square",
+      "atallah-diaries-aboud",
+      "atallah-diaries-samman",
+      "atallah-diaries-ibrahim",
+      "atallah-diaries-welcome"
     ],
-    "questions": [],
+    "questions": [
+      "aboud-prints",
+      "samman-branches"
+    ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
   },
