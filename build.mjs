@@ -241,6 +241,7 @@ function validateContent() {
     if (source.original) assert.ok(sourcesById.has(source.original) && source.original !== source.id && source.relation, source.id);
   }
   for (const place of places) {
+    assert.ok(place.area === undefined || ["city", "near", "far", "unknown"].includes(place.area), place.id);
     if (place.lat == null) {
       assert.ok(place.lon == null && place.precision && !place.reference, place.id);
     } else {

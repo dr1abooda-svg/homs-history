@@ -831,7 +831,7 @@
       "Tell Mendel"
     ],
     "kind": "تل أثري",
-    "area": "ريف حمص الجنوبي، منطقة القصير والعاصي",
+    "area": "near",
     "description": "تل عند التقاء أحد الروافد بالعاصي في ريف حمص الجنوبي. يعرّفه مشروع أكسفورد بقادش التي تذكرها المصادر القديمة. وتشهد يوميات سنة ١٩٠٥ لتداول التعريف نفسه على طريق القصير إلى حمص.",
     "lat": null,
     "lon": null,
@@ -1076,7 +1076,7 @@
     "questions": [
       "rastan-noria-1930-aqueduct-evidence"
     ],
-    "area": "region",
+    "area": "near",
     "lat": null,
     "lon": null,
     "reference": null
