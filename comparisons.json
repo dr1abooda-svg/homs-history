@@ -298,5 +298,35 @@
     },
     "synthesis": "تُختبر مطابقة الشخصين بكشف يحمل الاسم الأبوي أو بتعليق مؤرخ على صورة الفريق.",
     "followup": "droubi-names-khalid-sports-club-evidence"
+  },
+  {
+    "id": "homs-temple-location-nuri-citadel",
+    "title": "موقع معبد إيميسا بين دليل النقش والتحليل المكاني",
+    "question": "أيّ قرينة تصل المبنى المعروف بالنقش أو بموقع القلعة؟",
+    "left": {
+      "source": "abdulkarim-emesa-religious-transformation",
+      "finding": "تربط الدراسة نقوش قاعدة العمود بسؤال استمرار استخدام الموضع دينيًا."
+    },
+    "right": {
+      "source": "gis-emesa-oval-temple-location",
+      "finding": "يرجح التحليل المكاني موضع القلعة بين الفرضيات التي اختبرها."
+    },
+    "synthesis": "تختلف قرائن تحديد الموضع بين نقش على عنصر معماري ونموذج مكاني. يتطلب تعيين موضع المعبد شاهدًا يثبت سياق البناء.",
+    "followup": "emesa-sun-temple-site-archaeological-debate-evidence"
+  },
+  {
+    "id": "ghayath-akhras-two-1965-records",
+    "title": "عملان لغياث الأخرس في فهرس سنة ١٩٦٥",
+    "question": "كيف تُميّز بطاقتا العملين غير المعنونين؟",
+    "left": {
+      "source": "dalloul-ghayath-untitled-1965-small",
+      "finding": "الرقم 001 لعمل قياسه ٢٥ × ١٦٫٥ سم."
+    },
+    "right": {
+      "source": "dalloul-ghayath-untitled-1965-large",
+      "finding": "الرقم 002 لعمل قياسه ٤٢ × ٢٦ سم."
+    },
+    "synthesis": "يقود معرّف كل بطاقة وقياسها إلى سجل قائم بذاته، ويشترك العملان في اسم الفنان وسنة التأريخ.",
+    "followup": "ghayath-akhras-printmaking-1965-evidence"
   }
 ]

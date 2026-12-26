@@ -94,7 +94,9 @@
       "سامي الدروبي",
       "محمد علي الدروبي",
       "برهان الدروبي",
-      "عبد الله الدروبي"
+      "عبد الله الدروبي",
+      "عبد الحليم الدروبي",
+      "عبد الحليم بن عبد الحميد الدروبي"
     ],
     "evidence": [
       {
@@ -198,6 +200,12 @@
         "source": "khalid-sports-club-history-homs",
         "place": "homs",
         "info": "تذكر رواية النادي عبد الله الدروبي في الفريق الثاني."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "scscme-droubi-chronology-abdulhalim",
+        "info": "يذكر الفهرس ترفيع عبد الحليم الدروبي في ٤ شباط ١٣٠١، وتنسب إليه ترجمة منشورة مأمورية في الأراضي السلطانية."
       }
     ],
     "articles": [
@@ -220,7 +228,8 @@
       "khalil-droubi-qafilah-1952",
       "homs-qafilah-commercial-advertisements",
       "sami-misbah-droubi-loom-translation",
-      "droubi-names-khalid-sports-club"
+      "droubi-names-khalid-sports-club",
+      "abdulhalim-droubi-imperial-estates-promotion"
     ],
     "see": []
   },
@@ -254,7 +263,8 @@
       "شكري الأخرس",
       "عبد الباسط الأخرس",
       "بدري الأخرس",
-      "مطيع الأخرس"
+      "مطيع الأخرس",
+      "غياث الأخرس"
     ],
     "evidence": [
       {
@@ -316,6 +326,12 @@
         "source": "nahda-sadad-may-1946-transcript",
         "place": "homs",
         "info": "يرد مطيع الأخرس بصفة المدير في خبر زيارة وفد حمص إلى صدد وفق نقل عن صحيفة «صدى النهضة»."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "dalloul-ghayath-akhras-artist-record",
+        "info": "تسمي مؤسسة دلول وصالة ألف نون حمص مكان مولد غياث الأخرس. وتثبت بطاقتا دلول عملين مختلفين له مؤرخين بسنة ١٩٦٥."
       }
     ],
     "articles": [
@@ -328,7 +344,8 @@
       "ahmad-akhras-merchants-1877",
       "homs-sabri-shukri-municipal-1934",
       "abdulbasit-akhras-municipal-1954",
-      "badri-muti-akhras-sadad-1946"
+      "badri-muti-akhras-sadad-1946",
+      "ghayath-akhras-printmaking-1965"
     ],
     "see": []
   }

@@ -199,6 +199,46 @@
       "date": "١٩٥٩ بحسب البطاقة",
       "note": "يتصل تحديد التاريخ والشارع ببطاقة الصورة رقم 7009. تبقى مقابلة زاوية التصوير بالخريطة مطلوبة.",
       "article": "homs-quwatli-street-1959-urban-axis"
+    },
+    {
+      "id": "emesa-gold-mask-ifpo-03319",
+      "article": "emesa-gold-funerary-mask-7602",
+      "title": "قناع إيميسا الذهبي في صورة المعهد الفرنسي للشرق الأدنى",
+      "source": "ifpo-emesa-gold-mask-03319",
+      "place": "homs-tell-abu-sabun",
+      "kind": "صورة فوتوغرافية",
+      "period": "mandate",
+      "date": "نحو ١٩٣٦ بحسب بطاقة الأرشيف",
+      "note": "معرّف الصورة ٠٣٣١٩. يصل وصفها القناع برقم الجرد ٧٦٠٢ في المتحف الوطني بدمشق.",
+      "image": {
+        "path": "assets/ifpo-emesa-gold-mask-03319.jpg",
+        "alt": "صورة أرشيفية أمامية لقناع ذهبي بملامح وجه، تحمل معرّف الأرشيف ٠٣٣١٩ في الفهرس.",
+        "width": 834,
+        "height": 816,
+        "credit": "المعهد الفرنسي للشرق الأدنى (Ifpo) · الرخصة المفتوحة ١٫٠",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Emesa_necropolis_-_tomb_1_-_gold_mask_03319.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+      }
+    },
+    {
+      "id": "emesa-tomb14-ifpo-02787",
+      "article": "emesa-tomb-14-excavation-film-02787",
+      "title": "لقطة الحفر في المدفن الرابع عشر من إيميسا",
+      "source": "ifpo-emesa-tomb14-photo-02787",
+      "place": "homs-tell-abu-sabun",
+      "kind": "صورة فوتوغرافية",
+      "period": "mandate",
+      "date": "نحو ١٩٣٦ بحسب بطاقة الأرشيف",
+      "note": "معرّف السالب ٠٢٧٨٧. تؤرخ البطاقة الصورة تقريبًا وتُبقي يوم التصوير وطور الحفر مفتوحين للتحقيق.",
+      "image": {
+        "path": "assets/ifpo-emesa-tomb14-excavation-02787.jpg",
+        "alt": "صورة أرشيفية بالأبيض والأسود تبين كتلًا حجرية كبيرة ضمن موضع الحفر في المدفن الرابع عشر.",
+        "width": 1999,
+        "height": 1317,
+        "credit": "المعهد الفرنسي للشرق الأدنى (Ifpo) · الرخصة المفتوحة ١٫٠",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Emesa_necropolis_-_tomb_14_-_excavation_02787.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+      }
     }
   ],
   "testimonies": [

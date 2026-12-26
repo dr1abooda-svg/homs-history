@@ -1,5 +1,5 @@
 {
-  "version": "11.0.0",
+  "version": "12.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -1899,6 +1899,226 @@
       "locator": "NS.0020؛ منشأ المجموعة، نطاقها، وأحكام الوصول إلى المواد الرقمية",
       "url": "https://www.lib.ncsu.edu/findingaids/ns0020",
       "note": "يصف الفهرس صحفًا عربية وبرتغالية وإسبانية من البرازيل والأرجنتين، ويحيل إلى قاعدة ArabicSearch. تعيين مجلد مجلة الجالية في القاعدة يحتاج إلى بطاقة العدد."
+    },
+    {
+      "id": "igls-v-emesa-epigraphy",
+      "title": "المجلد الخامس من نقوش سورية اليونانية واللاتينية",
+      "by": "لويس جالابير، رينيه موترد، بمشاركة كلود موندِزير؛ بيرسيه",
+      "year": "١٩٥٩",
+      "type": "طبعة علمية مصوّرة",
+      "locator": "IGLS V، Émésène، الأرقام ١٩٩٨–٢٧١٠؛ منشورات BAH 66",
+      "url": "https://www.persee.fr/doc/bah_0768-2506_1959_cat_66_51",
+      "note": "يشمل المجلد مدينة إيميسا والإقليم المحيط بها. رقم كل قيد هو المرجع للمقابلة بين نص النقش ووصف مكان العثور."
+    },
+    {
+      "id": "badaracco-emesa-hamidiyya-stelae",
+      "title": "نشر مقارن لنقوش الضريح وشواهد الحميدية",
+      "by": "إدغاردو باداراكّو، جامعة ساساري",
+      "year": "٢٠١٥ بحسب بيانات المستودع",
+      "type": "أطروحة متاحة",
+      "locator": "ص ٢٩–٣١ المطبوعة؛ IGLS V 2212–2217 والهوامش ٩٣–٩٦",
+      "url": "https://iris.uniss.it/retrieve/e1dc1a2c-e15c-1507-e053-3a05fe0ac7a3/Badaracco_E_Culto_del_Deus_Elagabalus.pdf#page=31",
+      "note": "يعرض نصوص ستة نقوش ويصف إعادة استعمال الشواهد في الحميدية. تُقرأ مقترحات القرابة في سياق حدود الدليل الاسمي."
+    },
+    {
+      "id": "aliquot-emesa-epitaph-2336",
+      "title": "شاهد جنائزي من إيميسا ودلالته على شعر داماسكيوس",
+      "by": "جوليان أليكوت، Topoi",
+      "year": "٢٠١٣",
+      "type": "بحث محكّم متاح",
+      "locator": "المجلد ١٨، ص ٢٨٣–٢٩٤؛ الشكل ١؛ IGLS V 2336",
+      "url": "https://www.persee.fr/doc/topoi_1161-9473_2013_num_18_1_2467",
+      "note": "يصف اللوح البازلتي ومسار حفظه، ويحيل إلى نشرة ١٩٣٢. يناقش دلالة نسبة النص إلى داماسكيوس وحدود الاستنتاج الجغرافي."
+    },
+    {
+      "id": "phi-emesa-igls-2359-joannous",
+      "title": "تفريغ نقش يوأنوس وقيد الدفن في إيميسا",
+      "by": "مركز PHI للنقوش اليونانية",
+      "year": "٤٩٥–٤٩٦م، بحسب قاعدة النقوش",
+      "type": "تفريغ نقش",
+      "locator": "IGLSyr 5 2359؛ الحقول الأولى من السطور وبيان التاريخ",
+      "url": "https://epigraphy.packhum.org/text/244632",
+      "note": "ينقل التفريغ الاسم وعلاقته بأخيه ووالده؛ ويحفظ المعقوفات حيث اقتضت القراءة إكمال حروف ناقصة."
+    },
+    {
+      "id": "phi-emesa-igls-2211-telda",
+      "title": "تفريغ نقش رئيس الدير في قيد حمصي مؤرخ",
+      "by": "مركز PHI للنقوش اليونانية",
+      "year": "٥١٤م، بحسب قاعدة النقوش",
+      "type": "تفريغ نقش",
+      "locator": "IGLSyr 5 2211، أربعة أسطر وقراءة موضع الدير",
+      "url": "https://epigraphy.packhum.org/text/244483?bookid=475&location=1860",
+      "note": "يفهرس التفريغ إيميسا مكانًا للإحالة، ويورد عبارة عن دير وصفة كنسية. تبقى قراءة الاسم والتعيين الجغرافي بحاجة إلى مراجعة المصوّر."
+    },
+    {
+      "id": "ifpo-emesa-gold-mask-03319",
+      "title": "الصورة الأرشيفية لقناع إيميسا الذهبي، رقم الجرد ٧٦٠٢",
+      "by": "المعهد الفرنسي للشرق الأدنى؛ MédiHAL",
+      "year": "نحو ١٩٣٦، تاريخ الصورة في البطاقة",
+      "type": "صورة أرشيفية مرخّصة",
+      "locator": "03319 · medihal-01833591v1 · رقم الجرد 7602",
+      "url": "https://commons.wikimedia.org/wiki/File:Emesa_necropolis_-_tomb_1_-_gold_mask_03319.jpg",
+      "note": "تعرف البطاقة القناع بصفته صفيحة ذهبية مطروقة، وتورد أبعاده ١٩ × ١٨ سم ووزنه ١٤٧ غ، وتنسب حفظه للمتحف الوطني بدمشق."
+    },
+    {
+      "id": "ifpo-emesa-tomb14-photo-02787",
+      "title": "صورة حفر المدفن ١٤ في جبانة إيميسا",
+      "by": "المعهد الفرنسي للشرق الأدنى؛ MédiHAL",
+      "year": "نحو ١٩٣٦ بحسب بطاقة الأرشيف",
+      "type": "صورة أرشيفية مرخّصة",
+      "locator": "02787 · medihal-01828112v1 · المدفن ١٤",
+      "url": "https://commons.wikimedia.org/wiki/File:Emesa_necropolis_-_tomb_14_-_excavation_02787.jpg",
+      "note": "يعيّن الوصف رقم المدفن وتقنية التصوير، ويؤرخ اللقطة تقديريًا. الصورة متاحة بموجب الرخصة المفتوحة ١٫٠."
+    },
+    {
+      "id": "openbibart-seyrig-emesa-tomb11",
+      "title": "وصف ببليوغرافي لدراسة سيريغ عن المدفن ١١",
+      "by": "OpenBibArt، معهد المعلومات العلمية والتقنية الفرنسي",
+      "year": "١٩٥٣، سنة نشر المقال",
+      "type": "ملخص فهرسي لدراسة تنقيب",
+      "locator": "oba_0644635؛ Syria، المجلد ٣٠، ص ١٢–٢٤",
+      "url": "https://openbibart.fr/vibad/index.php?action=getRecordDetail&idt=oba_0644635&lang=en",
+      "note": "يفرد الملخص عناصر التابوت وملحقاته الفضية وصفائح الذهب في المدفن ١١. يُقابل البيان بمواضع الأشكال والقطع في نشر سيريغ."
+    },
+    {
+      "id": "berchem-fatio-homs-town-165",
+      "title": "قلعة حمص وبرجها الشمالي في «رحلة في سورية»",
+      "by": "ماكس فان برشم وإدمون فاتيو، معهد الآثار الشرقية بالقاهرة",
+      "year": "١٩١٤، تاريخ الطباعة؛ ١٨٩٥، زمن المعاينة",
+      "type": "رحلة أثرية مصوّرة",
+      "locator": "ص ١٦٥–١٦٦ المطبوعة، ص ١٩٣–١٩٤ الرقمية؛ نقش البرج والشكل ٨٩",
+      "url": "https://ignca.gov.in/Asi_data/11929.pdf#page=193",
+      "note": "يصف المؤلفان قلعة حمص في زمن زيارتهما ويذكران نقش سنة ٥٩٤هـ. وتعرض الصفحة مخططًا للجامع الكبير وملاحظات على المواضع المجاورة."
+    },
+    {
+      "id": "berchem-fatio-qattina-1895-route",
+      "title": "مسار فان برشم وفاتيو عند سد بحيرة حمص",
+      "by": "ماكس فان برشم وإدمون فاتيو، معهد الآثار الشرقية بالقاهرة",
+      "year": "١٩١٤، تاريخ الطباعة؛ ١٨٩٥، زمن المعاينة",
+      "type": "رحلة ميدانية مصوّرة",
+      "locator": "ص ٤٧–٤٨ المطبوعة، ص ٧٠–٧١ الرقمية؛ مسير ٦ أيار إلى حمص",
+      "url": "https://ignca.gov.in/Asi_data/11929.pdf#page=70",
+      "note": "يذكر المسار السد الحجري وفتحات خروج المياه والبرج المربع. تُسند أوصاف الحالة إلى معاينة ١٨٩٥."
+    },
+    {
+      "id": "abdulkarim-emesa-religious-transformation",
+      "title": "نقوش قاعدة عمود الجامع النوري وتحول الاستعمال الديني في إيميسا",
+      "by": "مأمون عبد الكريم، مجلة Shedet",
+      "year": "٢٠٢٦",
+      "type": "بحث أثري محكّم",
+      "locator": "المجلد ١٥٫١، ص ٨٨–٩٠، الأشكال ٦–٨؛ DOI 10.21608/SHEDET.2025.392640.1307",
+      "url": "https://shedet.journals.ekb.eg/article_455606_b4c9c88fa867f76f93de50047be2887f.pdf#page=8",
+      "note": "يسجل البحث النصوص والشواهد المعمارية ويعرض خلاف تعيين موضع معبد الشمس. تتصل صورة النقش بالعمود وبموضعه وقت الكشف."
+    },
+    {
+      "id": "sharjah-emesa-two-epigrams-2024",
+      "title": "توثيق نقشين شعريين في جامع النوري",
+      "by": "جامعة الشارقة؛ مأمون عبد الكريم وزملاؤه",
+      "year": "٢٠٢٦، سنة نشر الدراسة",
+      "type": "ملخص جامعي لبحث أثري",
+      "locator": "موجز التوثيق في ٢٠٢٤؛ ZPE 238، ص ٨٩–٩٨",
+      "url": "https://www.sharjah.ac.ae/ar/Academics/ahss/AHSS-Faculty-Publications/RS-004_Two-New-Epigrams-from-Emesa-Homs",
+      "note": "يذكر الملخص تعرّف نص شعري ثانٍ وظهور سطور إضافية للأول. يعرض التأريخ البيزنطي المحتمل في سياق خصائص النقشين."
+    },
+    {
+      "id": "gis-emesa-oval-temple-location",
+      "title": "فرضيات موضع معبد إيلاغابال في تحليل مكاني",
+      "by": "مجلة Levant",
+      "year": "٢٠٢٦، سنة الإتاحة",
+      "type": "ملخص بحث محكّم",
+      "locator": "DOI: 10.1080/00758914.2025.2599022؛ نتيجة المفاضلة المكانية",
+      "url": "https://doi.org/10.1080/00758914.2025.2599022",
+      "note": "يرجح البحث موقع القلعة وفق مقارنة طبوغرافية. تتوقف معرفة موضع المعبد الأثري على شواهد ميدانية تثبت القيد."
+    },
+    {
+      "id": "newson-dar-al-salam-basalt-graves",
+      "title": "معالم الدفن في بازلت دار السلام غربي حمص",
+      "by": "بول نيوسن، Levant؛ مستودع الجامعة الأميركية في بيروت",
+      "year": "٢٠١٥",
+      "type": "بحث أثري ميداني متاح",
+      "locator": "المجلد ٤٧، ص ٢٦٧–٢٩٢، الجدول ١ وص ٨–١٠ الرقمية",
+      "url": "https://scholarworks.aub.edu.lb/server/api/core/bitstreams/f2e022ef-f5a9-4a56-9cd9-b95203bc644a/content#page=10",
+      "note": "يفصّل أشكال معالم الدفن والمواد المعمارية والقرائن المعاد استعمالها. وتخص الخانات أبنية متقاربة مستقلة في التوثيق."
+    },
+    {
+      "id": "berytus-dar-al-salam-survey",
+      "title": "المسح الميداني لدار السلام والوعر شمال غربي حمص",
+      "by": "بول نيوسن، مأمون عبد الكريم وآخرون، Berytus",
+      "year": "٢٠٠٨–٢٠٠٩، سنوات المجلد",
+      "type": "تقرير مشروع منشور",
+      "locator": "المجلدان ٥١–٥٢، ص ١–٣٥؛ جدول وحدات الموقع ٦٧٣",
+      "url": "https://www.academia.edu/801876/Newson_P_Abdulkarim_M_McPhillips_S_Mills_P_and_Reynolds_P_and_Philip_G_2009_10_Landscape_Study_of_Dar_es_Salaam_and_the_Wa_ar_basalt_region_north_west_of_Homs_Syria_Report_on_work_undertaken_during_2005_2007_Berytus_51_52_1_35",
+      "note": "يصف التقرير أعمال المسح في ٢٠٠٥–٢٠٠٧. تُقرأ أرقام الوحدات المعمارية في الجداول والشرح، ومنها المنشأة ٦٧٣/٧٠١."
+    },
+    {
+      "id": "ancient-syria-homs-hercules-mosaic",
+      "title": "فسيفساء هرقل طفلًا في الكتالوج المصوّر للفن السوري",
+      "by": "Art of Ancient Syria؛ نسخة متاحة عبر جامعة جورجيا",
+      "year": "نحو ٣٠٠م بحسب بطاقة الشكل",
+      "type": "عرض متحفي مصوّر",
+      "locator": "الشكل ٢٣، ص ١٦ الرقمية، نسبة القطعة إلى حمص وبيان متحف المعرة",
+      "url": "https://ghss.ug.edu.ge/storage/themes/July2025/9wsE7phhzpQeaBOCBYEB.pdf#page=16",
+      "note": "يحدد العرض القياس ٢٩٠ × ٢٢٤ سم ويصف المشهد. يبقى موضع الكشف الأصلي وسجل النقل بعد العرض محتاجين إلى مصدر مؤرخ."
+    },
+    {
+      "id": "scscme-droubi-chronology-abdulhalim",
+      "title": "إشارة إلى ترفيع عبد الحليم الدروبي في فهرس زمني",
+      "by": "Wiki Akhbar، فهرس وثائق الدروبي",
+      "year": "٤ شباط ١٣٠١ كما في الفهرس",
+      "type": "إشارة فهرسية",
+      "locator": "قسم ١٣٠١ إلى ١٣٠٥؛ ترفيع عبد الحليم الدروبي",
+      "url": "https://scscme.org/wiki/index.php?title=%D9%88%D8%AB%D8%A7%D8%A6%D9%82_%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%A8%D9%8A_%D8%AD%D8%B3%D8%A8_%D8%A7%D9%84%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8_%D8%A7%D9%84%D8%B2%D9%85%D9%86%D9%8A",
+      "note": "يسمي الوصفُ الشخصَ والواقعة ويثبت صيغة التاريخ. يلزم فحص صورة الوثيقة قبل تعيين نظام التقويم ورقم الحفظ والرتبة."
+    },
+    {
+      "id": "syrmh-abdulhamid-and-abdulhalim-profile",
+      "title": "ذكر عبد الحليم الدروبي في ترجمة عبد الحميد الدروبي",
+      "by": "التاريخ السوري المعاصر",
+      "year": "٢٠١٩، تاريخ النشر الرقمي",
+      "type": "ترجمة تاريخية منشورة",
+      "locator": "فقرة الأبناء، البند الثالث؛ العمل في الأراضي السلطانية",
+      "url": "https://syrmh.com/2019/02/10/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%A8%D9%8A/",
+      "note": "تنسب الترجمة عبد الحليم إلى عبد الحميد وتذكر مأموريته في الأراضي السلطانية والرتبة الثانية. تُطلب وثيقة الترفيع لتعيين التاريخ والصفة الرسمية."
+    },
+    {
+      "id": "dalloul-ghayath-akhras-artist-record",
+      "title": "غياث الأخرس في سجل الفنانين بمؤسسة دلول",
+      "by": "مؤسسة رامزي وسعيدة دلول للفنون",
+      "year": "١٩٣٧، سنة الميلاد بحسب المؤسسة",
+      "type": "سجل فنان ومقتنيات",
+      "locator": "السيرة المختصرة وبطاقتا العملين غير المعنونين لسنة ١٩٦٥",
+      "url": "https://dafbeirut.org/artists/ghayath-akhras",
+      "note": "يذكر السجل حمص مكان مولد الفنان، ويوثق عملين مختلفَي القياس من سنة واحدة."
+    },
+    {
+      "id": "dalloul-ghayath-untitled-1965-small",
+      "title": "عمل حفر وطباعة لغياث الأخرس، غير معنون",
+      "by": "مؤسسة رامزي وسعيدة دلول للفنون",
+      "year": "١٩٦٥",
+      "type": "بطاقة عمل فني",
+      "locator": "العمل DAF.03.GAA.001؛ ٢٥ × ١٦٫٥ سم، بيان التقنية والتوقيع",
+      "url": "https://dafbeirut.org/collection/ghayath-akhras/untitled",
+      "note": "تفصل البطاقة التقنية والتوقيع عن العنوان، وتعرض العمل ضمن سجل المجموعة."
+    },
+    {
+      "id": "dalloul-ghayath-untitled-1965-large",
+      "title": "عمل ثانٍ لغياث الأخرس، غير معنون",
+      "by": "مؤسسة رامزي وسعيدة دلول للفنون",
+      "year": "١٩٦٥",
+      "type": "بطاقة عمل فني",
+      "locator": "العمل DAF.03.GAA.002؛ ٤٢ × ٢٦ سم",
+      "url": "https://dafbeirut.org/collection/ghayath-akhras/untitled-0",
+      "note": "يحفظ السجل الفرق بين المقاسين في عملين منسوبين إلى الفنان نفسه ومؤرخين في السنة نفسها."
+    },
+    {
+      "id": "alefnooon-ghayath-akhras-printmaking",
+      "title": "غياث الأخرس وتعليم الحفر الطباعي",
+      "by": "صالة ألف نون، سجل الفنانين",
+      "year": "حديث",
+      "type": "ترجمة فنية منشورة",
+      "locator": "قسم السيرة الذاتية؛ حمص ١٩٣٧، شعبة الغرافيك بدمشق",
+      "url": "https://alefnooon.com/alefnooon-artists/%D8%BA%D9%8A%D8%A7%D8%AB-%D8%A7%D9%84%D8%A3%D8%AE%D8%B1%D8%B3/",
+      "note": "تذكر البطاقة مولده في حمص وتكوينَه في الرسم والحفر. تتفق مع سجل دلول في سنة الولادة ومدة التدريس المذكورة."
     }
   ],
   "articles": [
@@ -2157,7 +2377,8 @@
         "castle-view",
         "emesa-sampsigeramus-mausoleum",
         "emesa-helmet-first-tomb",
-        "emesa-tomb-five-antioch-tetradrachm"
+        "emesa-tomb-five-antioch-tetradrachm",
+        "emesa-sun-temple-site-archaeological-debate"
       ],
       "sections": [
         {
@@ -2302,7 +2523,8 @@
       "related": [
         "orontes-in-yaqut",
         "castle-view",
-        "homs-bazarbashi-market-neighbors"
+        "homs-bazarbashi-market-neighbors",
+        "emesa-sun-temple-site-archaeological-debate"
       ],
       "sections": [
         {
@@ -2877,7 +3099,8 @@
       "related": [
         "castle-view",
         "husayni-house",
-        "homs-citadel-area-c-vaulting"
+        "homs-citadel-area-c-vaulting",
+        "homs-citadel-shirkuh-tower-inscription-594"
       ],
       "sections": [
         {
@@ -2927,7 +3150,8 @@
         "rural-schools-of-homs",
         "homs-mujahidiya-canal-photo-sequence",
         "rastan-noria-1930-aqueduct",
-        "upper-orontes-watermills-field-survey"
+        "upper-orontes-watermills-field-survey",
+        "qattina-dam-fatio-visit-1895"
       ],
       "sections": [
         {
@@ -2975,7 +3199,8 @@
       "related": [
         "qattina-dam-phases",
         "homs-citadel-basalt-and-limestone",
-        "upper-orontes-watermills-field-survey"
+        "upper-orontes-watermills-field-survey",
+        "homs-dar-al-salam-basalt-funerary-survey"
       ],
       "sections": [
         {
@@ -3356,7 +3581,8 @@
       "related": [
         "droubi-palace-and-municipality",
         "homs-sanjak-petition-1901",
-        "droubi-and-homs-election"
+        "droubi-and-homs-election",
+        "abdulhalim-droubi-imperial-estates-promotion"
       ],
       "sections": [
         {
@@ -3554,7 +3780,8 @@
       "batch": 2,
       "related": [
         "droubi-ihsan-1889",
-        "homs-land-reform-two-names"
+        "homs-land-reform-two-names",
+        "abdulhalim-droubi-imperial-estates-promotion"
       ],
       "sections": [
         {
@@ -3736,7 +3963,8 @@
         "orontes-in-yaqut",
         "bell-homs-stone-balconies",
         "bahiri-mimas-and-homs-gardens",
-        "homs-mujahidiya-canal-photo-sequence"
+        "homs-mujahidiya-canal-photo-sequence",
+        "qattina-dam-fatio-visit-1895"
       ],
       "sections": [
         {
@@ -3855,7 +4083,8 @@
       "batch": 1,
       "related": [
         "homs-gates-drawn-and-walked",
-        "homs-citadel-basalt-and-limestone"
+        "homs-citadel-basalt-and-limestone",
+        "homs-citadel-shirkuh-tower-inscription-594"
       ],
       "sections": [
         {
@@ -3973,7 +4202,8 @@
         "homs-gates-drawn-and-walked",
         "bell-droubi-encounter",
         "homs-quwatli-street-1959-urban-axis",
-        "oxford-homs-citadel-market-serail-postcards"
+        "oxford-homs-citadel-market-serail-postcards",
+        "emesa-epitaph-2336-basalt-damascius"
       ],
       "sections": [
         {
@@ -5335,7 +5565,8 @@
         "homs-gates-drawn-and-walked",
         "homs-market-palmyra-gates",
         "emesa-sampsigeramus-mausoleum",
-        "homs-workshop-al-amin-siraj-neighborhood"
+        "homs-workshop-al-amin-siraj-neighborhood",
+        "emesa-hamidiyya-five-stelae"
       ],
       "sections": [
         {
@@ -5552,7 +5783,8 @@
         "droubi-palace-and-municipality",
         "droubi-and-homs-election",
         "droubi-merchants-and-chamber",
-        "homs-hama-electric-company-notice-1954"
+        "homs-hama-electric-company-notice-1954",
+        "abdulhalim-droubi-imperial-estates-promotion"
       ],
       "sections": [
         {
@@ -6089,7 +6321,8 @@
         "homs-amin-mhesh-courtyards",
         "husayni-house",
         "homs-masdud-lintel",
-        "homs-aga-farkouh-house-fabric"
+        "homs-aga-farkouh-house-fabric",
+        "emesa-infant-hercules-mosaic-catalogue"
       ],
       "sections": [
         {
@@ -6248,7 +6481,8 @@
       "focus": "ما تسلسل طبعات «النول» العربية التي تحمل اسم سامي الدروبي؟",
       "related": [
         "khalil-droubi-qafilah-1952",
-        "issa-asad-homs-history-book"
+        "issa-asad-homs-history-book",
+        "ghayath-akhras-printmaking-1965"
       ],
       "batch": 2,
       "question": "sami-misbah-droubi-loom-translation-evidence",
@@ -6409,12 +6643,13 @@
       "topic": "العمارة الجنائزية",
       "scope": "إيميسا، الضريح المفقود",
       "summary": "تحفظ صورة كارل فاتسنغر هيئة الضريح ذي الطابقين. وترد سنة ١٩١١ زمنًا لزواله في عرضين يختلفان في وصف الجهة المسؤولة.",
-      "focus": "أين أصل قراءة نقش الضريح وأين قيد إزالته سنة ١٩١١؟",
+      "focus": "أين نشرة نقش ٢٢١٢ المصوّرة وأين قيد إزالة الضريح؟",
       "related": [
         "emesa-coin-types",
         "homs-old-city-scope-2014",
         "emesa-helmet-first-tomb",
-        "emesa-tomb-five-antioch-tetradrachm"
+        "emesa-tomb-five-antioch-tetradrachm",
+        "emesa-hamidiyya-five-stelae"
       ],
       "batch": 2,
       "question": "emesa-sampsigeramus-mausoleum-evidence",
@@ -6430,20 +6665,23 @@
         },
         {
           "id": "inscription",
-          "title": "تاريخ النقش كما تورده البطاقة",
-          "text": "تحيل بطاقة المتحف الافتراضي إلى نقش في سياق تأريخ الضريح بنحو ٧٨ أو ٧٩ م. يظل ضبط الصيغة الأصلية وأثر طريقة حساب السنة مرتبطين بنشر النقش أو صورته.",
+          "title": "نقش الضريح رقم ٢٢١٢",
+          "text": "تعرض الدراسة نص IGLS V 2212، المعروف أيضًا برقم OGIS 604. يسمي النص غايوس يوليوس شمسيغرام، المعروف كذلك بسيلاس، ابن غايوس يوليوس ألكسيون. وينسب إنشاء الضريح له ولأهله إلى السنة ٣٩٠ من العصر السلوقي، التي يقابلها ٧٨–٧٩م في الدراسة.",
           "refs": [
-            "damascus-emesa-helmet-card"
+            "damascus-emesa-helmet-card",
+            "igls-v-emesa-epigraphy",
+            "badaracco-emesa-hamidiyya-stelae"
           ],
           "grade": "single"
         },
         {
           "id": "demolition",
           "title": "سنة الزوال وتعيين الجهة",
-          "text": "يتفق العرضان على سنة ١٩١١. تنسب دراسة غيتي الإزالة إلى البلدية، ويذكر عرض المتحف السلطات العثمانية. يحتاج ضبط صفة الجهة الآمرة والمباشرة إلى قرار مؤرخ.",
+          "text": "يتفق العرضان على سنة ١٩١١. تنسب دراسة غيتي الإزالة إلى البلدية، ويذكر عرض المتحف السلطات العثمانية. يحتاج ضبط صفة الجهة الآمرة والمباشرة إلى قرار مؤرخ. ويذكر سيريغ زمنًا يقارب ١٩١١ في سياق إزالة المبنى لإنشاء مستودع نفط.",
           "refs": [
             "getty-old-homs-emesa-orontes",
-            "damascus-emesa-helmet-card"
+            "damascus-emesa-helmet-card",
+            "seyrig-emesa-necropolis-1952"
           ],
           "grade": "conflicting"
         }
@@ -6465,7 +6703,9 @@
       "related": [
         "emesa-coin-types",
         "emesa-sampsigeramus-mausoleum",
-        "emesa-tomb-five-antioch-tetradrachm"
+        "emesa-tomb-five-antioch-tetradrachm",
+        "emesa-gold-funerary-mask-7602",
+        "emesa-tomb-14-excavation-film-02787"
       ],
       "batch": 2,
       "question": "emesa-helmet-first-tomb-evidence",
@@ -6518,7 +6758,10 @@
       "focus": "أي مخطط يربط صور مراحل الكشف بالسطوح المرسومة في الكنيسة؟",
       "related": [
         "elian-society-bab-sbaa",
-        "homs-umm-zunnar-1852-1953-records"
+        "homs-umm-zunnar-1852-1953-records",
+        "emesa-epitaph-2336-basalt-damascius",
+        "emesa-late-antique-family-monastery-inscriptions",
+        "emesa-infant-hercules-mosaic-catalogue"
       ],
       "batch": 2,
       "question": "mar-elian-frescoes-homs-evidence",
@@ -6730,7 +6973,8 @@
         "qattina-dam-phases",
         "rastan-noria-1930-aqueduct",
         "homs-naoura-market-built-transition",
-        "homs-bathhouse-daily-routines"
+        "homs-bathhouse-daily-routines",
+        "qattina-dam-fatio-visit-1895"
       ],
       "batch": 2,
       "question": "homs-mujahidiya-canal-photo-sequence-evidence",
@@ -6887,7 +7131,8 @@
       "focus": "أين صور لوح التجديد والرسالة ومحضر الكشف التي تتيح مقابلة التواريخ؟",
       "related": [
         "elian-society-bab-sbaa",
-        "mar-elian-frescoes-homs"
+        "mar-elian-frescoes-homs",
+        "emesa-late-antique-family-monastery-inscriptions"
       ],
       "batch": 2,
       "question": "homs-umm-zunnar-1852-1953-records-evidence",
@@ -6992,7 +7237,8 @@
       "related": [
         "homs-qafilah-commercial-advertisements",
         "mahatta-firdaws",
-        "homs-halawa-thursday-market-memories"
+        "homs-halawa-thursday-market-memories",
+        "ghayath-akhras-printmaking-1965"
       ],
       "batch": 2,
       "question": "homs-cinemas-al-sharq-farouq-newsprint-evidence",
@@ -7095,7 +7341,8 @@
       "related": [
         "ahmad-akhras-merchants-1877",
         "abdulbasit-akhras-municipal-1954",
-        "nadim-aboud-homs-club-argentina"
+        "nadim-aboud-homs-club-argentina",
+        "ghayath-akhras-printmaking-1965"
       ],
       "question": "badri-muti-akhras-sadad-1946-evidence",
       "sections": [
@@ -7633,7 +7880,9 @@
       "related": [
         "homs-citadel-basalt-and-limestone",
         "castle-view",
-        "homs-gates-drawn-and-walked"
+        "homs-gates-drawn-and-walked",
+        "homs-citadel-shirkuh-tower-inscription-594",
+        "emesa-sun-temple-site-archaeological-debate"
       ],
       "question": "homs-citadel-area-c-vaulting-evidence",
       "sections": [
@@ -7686,7 +7935,11 @@
       "related": [
         "emesa-coin-types",
         "emesa-helmet-first-tomb",
-        "emesa-sampsigeramus-mausoleum"
+        "emesa-sampsigeramus-mausoleum",
+        "emesa-hamidiyya-five-stelae",
+        "emesa-gold-funerary-mask-7602",
+        "emesa-tomb-eleven-silver-and-gold",
+        "emesa-tomb-14-excavation-film-02787"
       ],
       "question": "emesa-tomb-five-antioch-tetradrachm-evidence",
       "sections": [
@@ -7721,6 +7974,696 @@
         }
       ],
       "edition": 11
+    },
+    {
+      "id": "emesa-hamidiyya-five-stelae",
+      "batch": 3,
+      "title": "خمسة شواهد بازلتية من حي الحميدية في إيميسا",
+      "axis": "archaeology",
+      "also": [
+        "people",
+        "urban"
+      ],
+      "period": "ancient",
+      "topic": "إعادة استعمال شواهد الدفن",
+      "scope": "الحميدية في حمص، IGLS V 2213–2217",
+      "summary": "تسجل طبعة النقوش خمسة شواهد متقاربة في الترقيم. وتصف دراسة منشورة العثور عليها في سياق إعادة استعمال الحجارة في الحميدية سنة ١٨٩٣.",
+      "focus": "أين حُفظت الشواهد ٢٢١٣–٢٢١٧، وما موضعها الجنائزي قبل إعادة الاستعمال؟",
+      "related": [
+        "emesa-sampsigeramus-mausoleum",
+        "emesa-tomb-five-antioch-tetradrachm",
+        "homs-old-city-scope-2014",
+        "emesa-epitaph-2336-basalt-damascius",
+        "homs-dar-al-salam-basalt-funerary-survey"
+      ],
+      "question": "emesa-hamidiyya-five-stelae-evidence",
+      "sections": [
+        {
+          "id": "reused",
+          "title": "البازلت وموضع العثور",
+          "text": "يصف باداراكّو العثور على خمسة شواهد بازلتية في الحميدية سنة ١٨٩٣، في موضع أعيد فيه استعمالها متجاورة. يساعد هذا الترتيب في فهم انتقال الحجارة من سياقها الجنائزي الأول إلى موضع اكتشافها.",
+          "refs": [
+            "badaracco-emesa-hamidiyya-stelae"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "names",
+          "title": "ألكسندر ويوتابي وشمسيغرام",
+          "text": "تورد النشرة اسم ألكسندر في الرقمين ٢٢١٣ و٢٢١٤، ويوتابي في ٢٢١٥، وصيغًا من شمسيغرام في ٢٢١٦ و٢٢١٧. وتُؤرخ الشواهد في مجموعها بين ١٠٨ و١٧٧ م بحسب تحويل التواريخ في الدراسة.",
+          "refs": [
+            "igls-v-emesa-epigraphy",
+            "badaracco-emesa-hamidiyya-stelae"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "kinship",
+          "title": "الاسم المشترك وقرائن القرابة",
+          "text": "تتكرر أسماء معروفة في تاريخ إيميسا، وتظهر أسماء آباء في بعض السطور. يحتاج وصل أصحاب الشواهد بفرع حاكم إلى نصوص تسمّي القرابة أو الألقاب، مع حفظ هوية كل صاحب اسم بحسب رقم شاهده.",
+          "refs": [
+            "badaracco-emesa-hamidiyya-stelae",
+            "igls-v-emesa-epigraphy"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "emesa-epitaph-2336-basalt-damascius",
+      "batch": 3,
+      "title": "لوح إيميسا البازلتي ٢٣٣٦ ونسبة قصيدته إلى داماسكيوس",
+      "axis": "archaeology",
+      "also": [
+        "memory",
+        "people"
+      ],
+      "period": "late-antique",
+      "topic": "النقوش وشواهد حفظها",
+      "scope": "إيميسا والبلدية، IGLS V 2336",
+      "summary": "تتابع دراسة محكّمة تاريخ لوح جنائزي أعيد نشر نصه تحت الرقم ٢٣٣٦. ويُبحث في نسبة القصيدة إلى داماسكيوس وفي مسار حفظ اللوح.",
+      "focus": "أين انتقل لوح النقش ٢٣٣٦ بعد إيداعه في بلدية حمص سنة ١٩٢٥؟",
+      "related": [
+        "emesa-hamidiyya-five-stelae",
+        "mar-elian-frescoes-homs",
+        "homs-saraya-plans-and-city",
+        "emesa-late-antique-family-monastery-inscriptions"
+      ],
+      "question": "emesa-epitaph-2336-basalt-damascius-evidence",
+      "sections": [
+        {
+          "id": "stone",
+          "title": "لوح ذو ستة أسطر",
+          "text": "يصف أليكوت لوحًا بازلتيًا بقياس ٢٨ × ٥٠ سم، يحمل ستة أسطر تجمع شعر تأبين وصيغة تاريخ نثرية. ويجعل موضع العثور المعروف في نطاق مدينة حمص أو منطقتها في عشرينيات القرن العشرين.",
+          "refs": [
+            "aliquot-emesa-epitaph-2336"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "deposit",
+          "title": "من بلدية حمص إلى النشرة العلمية",
+          "text": "تسجل الدراسة إيداع اللوح في البلدية سنة ١٩٢٥، وتحيل إلى نشر رينيه موترد سنة ١٩٣٢، ص ٩٠–٩١، رقم ٥، مع رسم يحاكي النقش. ويربط رقم ٢٣٣٦ النشرة القديمة بفهرس إيميسا.",
+          "refs": [
+            "aliquot-emesa-epitaph-2336",
+            "igls-v-emesa-epigraphy"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "attribution",
+          "title": "مقابلة النص المحفور بالنص الأدبي",
+          "text": "يقابل البحث القصيدة بنص من المختارات اليونانية تُنسب كتابته إلى داماسكيوس. تضبط المقابلة نسبة النص الأدبي. ويظل تعيين مكان إقامته من شهادة مستقلة سؤالًا آخر.",
+          "refs": [
+            "aliquot-emesa-epitaph-2336"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "emesa-late-antique-family-monastery-inscriptions",
+      "batch": 3,
+      "title": "القرابة والدير في نقشين من إيميسا البيزنطية",
+      "axis": "archaeology",
+      "also": [
+        "institutions",
+        "people"
+      ],
+      "period": "late-antique",
+      "topic": "النقوش الكنسية والجنائزية",
+      "scope": "إيميسا؛ IGLS V 2359 و2211",
+      "summary": "يصرّح نقش دفن بقرابة يوأنوس، ويسمي نقش آخر صفة رهبانية وديرًا. يقدم التفريغان شاهدين على الاستعمال الكتابي في حمص أواخر العصور القديمة.",
+      "focus": "أي قراءة مصوّرة تضبط الحروف المكمّلة وأسماء الدير وأصحاب النقشين؟",
+      "related": [
+        "emesa-epitaph-2336-basalt-damascius",
+        "mar-elian-frescoes-homs",
+        "homs-umm-zunnar-1852-1953-records"
+      ],
+      "question": "emesa-late-antique-family-monastery-inscriptions-evidence",
+      "sections": [
+        {
+          "id": "family",
+          "title": "يوأنوس وليونتيوس في قيد الدفن",
+          "text": "يفهرس PHI النقش ٢٣٥٩ في إيميسا ويؤرخه في ٤٩٥–٤٩٦ م. وفي تفريغه يرد دفن يوأنوس الصغيرة مع أخيها ليونتيوس، وتظهر صيغة اسم أبيها في قراءة السطر الخامس مع مواضع استكمال في النص.",
+          "refs": [
+            "phi-emesa-igls-2359-joannous"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "religious",
+          "title": "صفة رهبانية في نقش ٥١٤",
+          "text": "يفهرس القيد ٢٢١١ في ٥١٤ م، ويضم بحسب التفريغ ألفاظًا للراهب والكاهن ورئيس الدير. وتظهر إشارة إلى دير في موضع يقرأه الفهرس من حروف تامة وأخرى مستكملة.",
+          "refs": [
+            "phi-emesa-igls-2211-telda"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "reading",
+          "title": "علامات القراءة وموضع الدير",
+          "text": "تفيد مقارنة التفريغ بالمجلد الخامس في الفصل بين ظاهر السطور وما استكمله الناشر. ويتطلب تعيين الدير والروابط بين الأماكن والشخصيات قراءات أخرى لنقوش مؤرخة.",
+          "refs": [
+            "igls-v-emesa-epigraphy",
+            "phi-emesa-igls-2211-telda",
+            "phi-emesa-igls-2359-joannous"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "emesa-gold-funerary-mask-7602",
+      "batch": 3,
+      "title": "القناع الذهبي من جبانة إيميسا ورقم جرده ٧٦٠٢",
+      "axis": "archaeology",
+      "also": [
+        "memory"
+      ],
+      "period": "ancient",
+      "topic": "الفن الجنائزي وفهرسة القطع",
+      "scope": "تل أبو صابون، رقم الجرد ٧٦٠٢",
+      "summary": "توثق صورة المعهد الفرنسي للشرق الأدنى قناعًا ذهبيًا من جبانة إيميسا، وتربط البطاقة الصورة بقطعة تحمل رقم جرد في المتحف الوطني بدمشق.",
+      "focus": "أي قيد من الجرد ومحضر الكشف يثبتان رقم المدفن للقطعة ٧٦٠٢؟",
+      "related": [
+        "emesa-helmet-first-tomb",
+        "emesa-tomb-five-antioch-tetradrachm",
+        "emesa-tomb-eleven-silver-and-gold"
+      ],
+      "question": "emesa-gold-funerary-mask-7602-evidence",
+      "sections": [
+        {
+          "id": "photo",
+          "title": "وجه القناع في صورة الأرشيف",
+          "text": "تظهر في الصورة ٠٣٣١٩ ملامح الوجه وأثر حدود الصفيحة، وتصف بطاقة المعهد القناع بأنه من ذهب مطروق. وتورد قياسه ١٩ × ١٨ سم ووزنه ١٤٧ غ.",
+          "refs": [
+            "ifpo-emesa-gold-mask-03319"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "registry",
+          "title": "رقم القطعة ورقم الصورة",
+          "text": "تذكر البطاقة الرقم ٧٦٠٢ للقطعة في جرد المتحف الوطني بدمشق. وتحمل الصورة معرّفًا مستقلًا في أرشيف المعهد. يتيح الجمع بينهما مراجعة سجل القطعة والمواد البصرية.",
+          "refs": [
+            "ifpo-emesa-gold-mask-03319"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "tomb",
+          "title": "مقابلة القناع بسجل الجبانة",
+          "text": "يُدخل عنوان الملف الصورة ضمن مواد المدفن الأول، بينما يقف الوصف التفصيلي عند الإحالة إلى مدفن من الجبانة. يثبت التحقيق هذا الفرق ويطلب مقابلة الرقم بجدول سيريغ، ويفهرس القناع الذهبي مستقلاً عن الخوذة المقنّعة.",
+          "refs": [
+            "ifpo-emesa-gold-mask-03319",
+            "seyrig-emesa-necropolis-1952",
+            "damascus-emesa-helmet-card"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "emesa-tomb-eleven-silver-and-gold",
+      "batch": 3,
+      "title": "الفضة والذهب في المدفن الحادي عشر من جبانة إيميسا",
+      "axis": "archaeology",
+      "also": [
+        "memory",
+        "trade"
+      ],
+      "period": "ancient",
+      "topic": "ملحقات التابوت والحلي في تقرير تنقيب",
+      "scope": "تل أبو صابون، المدفن ١١",
+      "summary": "يخصص الوصف الببليوغرافي لتقرير سيريغ موضعًا لملحقات تابوت المدفن ١١ وصفائح الذهب وبعض الحلي، ويذكر سبق إخراج جزء من اللقى.",
+      "focus": "أين أرقام جرد ملحقات المدفن ١١، وما الذي عثر عليه داخل المدفن عند فتحه؟",
+      "related": [
+        "emesa-gold-funerary-mask-7602",
+        "emesa-tomb-five-antioch-tetradrachm",
+        "emesa-tomb-14-excavation-film-02787",
+        "homs-dar-al-salam-basalt-funerary-survey"
+      ],
+      "question": "emesa-tomb-eleven-silver-and-gold-evidence",
+      "sections": [
+        {
+          "id": "coffin",
+          "title": "حلقات وصفائح فضية",
+          "text": "يسجل الملخص الببليوغرافي للدراسة حلقات وصفائح فضية في سياق وصف التابوت. ويذكر أن إحدى الصفائح تحمل تمثيلًا نصفيًا لأثينا. تتحدد مواد كل جزء ونسبته بالرجوع إلى جدول النشر.",
+          "refs": [
+            "openbibart-seyrig-emesa-tomb11"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "gold",
+          "title": "صفائح الذهب وموضعها المحتمل",
+          "text": "ينص الملخص على وجود صفائح من الذهب يرجح أنها كانت مثبتة في ثوب المتوفاة. تُقرأ هذه العلاقة مع ما يورده التقرير عن إخراج بعض القطع قبل وصول المنقب، ما يؤثر في تعيين موضعها الأول.",
+          "refs": [
+            "openbibart-seyrig-emesa-tomb11",
+            "seyrig-emesa-necropolis-1953-tomb5"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "history",
+          "title": "حدود جمع لقى المدفن في مجموعة واحدة",
+          "text": "تحتاج حلية العنق وغيرها إلى مقارنة أرقام القطع ووقت استردادها. تبقى المقارنة بين الرواية العامة وتفصيل قائمة الجرد وسيلة لتعيين ما يتعلق بالمدفن وموقعه داخل المجموعة.",
+          "refs": [
+            "openbibart-seyrig-emesa-tomb11",
+            "seyrig-emesa-necropolis-1953-tomb5"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "emesa-tomb-14-excavation-film-02787",
+      "batch": 3,
+      "title": "المدفن الرابع عشر في صورة الحفر رقم ٠٢٧٨٧",
+      "axis": "memory",
+      "also": [
+        "archaeology"
+      ],
+      "period": "mandate",
+      "topic": "توثيق الحفر بالصور",
+      "scope": "تل أبو صابون، أرشيف صور المعهد الفرنسي للشرق الأدنى",
+      "summary": "تعرّف بطاقة المعهد لقطة حفر بالمدفن ١٤ من جبانة إيميسا وتؤرخها تقريبًا بسنة ١٩٣٦. تحمل الصورة والحفر والجرد أنواعًا مختلفة من البيانات.",
+      "focus": "أين مخطط المدفن ١٤ وما طور الحفر الذي تعرضه اللقطة؟",
+      "related": [
+        "emesa-tomb-eleven-silver-and-gold",
+        "emesa-tomb-five-antioch-tetradrachm",
+        "emesa-helmet-first-tomb"
+      ],
+      "question": "emesa-tomb-14-excavation-film-02787-evidence",
+      "sections": [
+        {
+          "id": "frame",
+          "title": "الطبعة المصورة ورقم المدفن",
+          "text": "تظهر في اللقطة كتل حجرية متقاربة وسط تراب الحفر. يربط وصف المعهد اللقطة بالمدفن ١٤ ويحفظ معرّفَي السالب والبطاقة الرقمية.",
+          "refs": [
+            "ifpo-emesa-tomb14-photo-02787"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "date",
+          "title": "صيغة «نحو ١٩٣٦» في الفهرس",
+          "text": "تفيد سنة الصورة في تعيين مجال البحث في سجلات العمل. يورد تقرير سيريغ الأول ظروف بدء كشف الجبانة، وتحتاج مطابقة تاريخ هذه اللقطة بزيارة أو يوم بعينه إلى دفتر الصور.",
+          "refs": [
+            "ifpo-emesa-tomb14-photo-02787",
+            "seyrig-emesa-necropolis-1952"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "collection",
+          "title": "ربط الصورة بدفتر الحفر",
+          "text": "تغطي تتمة سيريغ مجموعة من المدافن، ويصف فهرس OpenBibArt نطاق الأرقام ٢–٢٢. يحدد التعليق البصري المدفن ١٤ بالاسم؛ وتلزم مقابلة مع المخطط لتعيين ترتيب الكتل والطور الذي التُقطت فيه الصورة.",
+          "refs": [
+            "ifpo-emesa-tomb14-photo-02787",
+            "openbibart-seyrig-emesa-tomb11"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "homs-citadel-shirkuh-tower-inscription-594",
+      "batch": 3,
+      "title": "نقش شيركوه سنة ٥٩٤هـ على برج قلعة حمص",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "administration"
+      ],
+      "period": "medieval",
+      "topic": "نقوش التحصين ومراحل البناء",
+      "scope": "قلعة حمص، البرج في الواجهة الشمالية",
+      "summary": "عاين فان برشم وفاتيو بقايا برج على الواجهة الشمالية في ١٨٩٥ ونسبا نقشًا مؤرخًا سنة ٥٩٤هـ إلى الملك المجاهد شيركوه. وتقارن دراسة الحفر الخبر بما بقي من التحصين.",
+      "focus": "أين رسم البرج ونص نشر النقش الكامل، وكيف تُسند إليه أجزاء الواجهة الشمالية؟",
+      "related": [
+        "homs-citadel-area-c-vaulting",
+        "homs-citadel-basalt-and-limestone",
+        "homs-masdud-lintel"
+      ],
+      "question": "homs-citadel-shirkuh-tower-inscription-594-evidence",
+      "sections": [
+        {
+          "id": "front",
+          "title": "القراءة من صفحة الرحلة المطبوعة",
+          "text": "تصف ص ١٦٥ المطبوعة برجًا متهدمًا في الجهة الشمالية من قلعة حمص. وتسمي نقشًا عربيًا للملك المجاهد شيركوه يحمل سنة ٥٩٤هـ ويوافق ١١٩٨م في كتاب الرحلة.",
+          "refs": [
+            "berchem-fatio-homs-town-165"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "chronology",
+          "title": "أثر النقوش في تأريخ السور",
+          "text": "يورد تقرير فريق الحفر نقشين باسم شيركوه مؤرخين إلى ١١٩٨ و١٢٠٢، ويرد فيه خبر إصلاح في عهد بيبرس سنة ١٢٧١. يعين اختلاف التاريخ والموضع مراحل تحتاج إلى مقابلة كل نقش بنصه ومكانه.",
+          "refs": [
+            "berchem-fatio-homs-town-165",
+            "king-homs-citadel-excavations-1997-2001"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "attribution",
+          "title": "موضع البرج وموضع حجر الباب",
+          "text": "تسجل الرحلة أيضًا حجرًا باسم المنصور إبراهيم مؤرخًا بسنة ٦٤١هـ أمام ما بقي من الباب المسدود. يشهد لكل من البرج والباب وصف متميز من حيث الموضع والاسم والتاريخ.",
+          "refs": [
+            "berchem-fatio-homs-town-165",
+            "king-homs-citadel-excavations-1997-2001"
+          ],
+          "grade": "original"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "emesa-sun-temple-site-archaeological-debate",
+      "batch": 3,
+      "title": "معبد الشمس في إيميسا بين فرضيتي الجامع والقلعة",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "institutions"
+      ],
+      "period": "ancient",
+      "topic": "موضع مبنى روماني وإعادة استعمال عناصره",
+      "scope": "الجامع النوري وقلعة حمص",
+      "summary": "تتناول الدراسات موضع معبد الشمس بقراءة مخطط حمص والنقوش ونتائج الحفر. يختلف الاستدلال من دراسة الجامع والنقوش إلى التحليل المكاني الذي يرجح القلعة.",
+      "focus": "ما الدليل الطبقي الذي يمكنه تعيين موضع المعبد أو أصل قاعدة العمود المكتشفة؟",
+      "related": [
+        "emesa-coin-types",
+        "homs-citadel-area-c-vaulting",
+        "nuri-entrance-market",
+        "emesa-infant-hercules-mosaic-catalogue"
+      ],
+      "question": "emesa-sun-temple-site-archaeological-debate-evidence",
+      "sections": [
+        {
+          "id": "older",
+          "title": "أصل الخلاف في قراءة مخطط حمص",
+          "text": "تضع ص ١٦٥ المطبوعة من رحلة فان برشم وفاتيو مخططًا للجامع الكبير وتذكر فرضيتين عن المعبد في الحاشية. ينسبان اختيار الجامع إلى وادينغتون واختيار القلعة إلى كوندر. يسبق هذا الخلاف الحفريات الحديثة والقراءة الجديدة للعمود.",
+          "refs": [
+            "berchem-fatio-homs-town-165"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "inscriptions",
+          "title": "ما ظهر في قاعدة العمود",
+          "text": "يورد عبد الكريم خبر كشف نقش في أعمال سنة ٢٠١٦. ويبيّن موجز الأبحاث في جامعة الشارقة أن أعمال ٢٠٢٤ أظهرت سطورًا من نقش معروف جزئيًا ونصًا شعريًا ثانيًا. يفيد توثيق كل مرحلة في تحديد مقدار النص الذي قام عليه كل تأويل.",
+          "refs": [
+            "abdulkarim-emesa-religious-transformation",
+            "sharjah-emesa-two-epigrams-2024"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "hypotheses",
+          "title": "موضع العمود والفرضية المكانية",
+          "text": "يعرض بحث عبد الكريم ما يمكن أن يربط موضع الجامع بسياق المعبد، ويضع التحليل المكاني المنشور القلعة في مقدمة فرضياته. يقتضي ترجيح بناء بعينه قرينة على أصل العمود أو أثرًا معماريًا مؤرخًا في موضعه.",
+          "refs": [
+            "abdulkarim-emesa-religious-transformation",
+            "sharjah-emesa-two-epigrams-2024",
+            "gis-emesa-oval-temple-location"
+          ],
+          "grade": "conflicting"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "homs-dar-al-salam-basalt-funerary-survey",
+      "batch": 3,
+      "title": "منشآت الدفن البازلتية في مسح دار السلام والوعر",
+      "axis": "archaeology",
+      "also": [
+        "water",
+        "urban"
+      ],
+      "period": "ancient",
+      "topic": "قرائن الدفن في الريف الحمصي",
+      "scope": "دار السلام ومحيط الوعر شمال غربي حمص",
+      "summary": "يعين تقرير المسح منشآت دفن حجرية في الوعر ويحدد كل منشأة برقم. وتقارن دراسة لاحقة بين أشكال الأبنية واللقى المعاد استعمالها.",
+      "focus": "أي لُقى مؤرخة تربط منشآت الموقع ٦٧٣ بمراحل الاستعمال التي تقترحها الدراسة؟",
+      "related": [
+        "emesa-hamidiyya-five-stelae",
+        "upper-orontes-tells-and-offsite",
+        "emesa-tomb-eleven-silver-and-gold"
+      ],
+      "question": "homs-dar-al-salam-basalt-funerary-survey-evidence",
+      "sections": [
+        {
+          "id": "survey",
+          "title": "وحدات معمارية في تقرير المسح",
+          "text": "يتميز المسح المنشور بترقيم أجزاء الموقع. وتظهر المنشأة ٦٧٣/٧٠١ في جدوله مبنى مستطيلًا مكوّنًا من جدران حجرية وأجزاء لدعامات. ويربط التحليل هذا النوع من البناء بسياق الدفن الريفي.",
+          "refs": [
+            "berytus-dar-al-salam-survey",
+            "newson-dar-al-salam-basalt-graves"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "basalt",
+          "title": "المواد والصور في سجل المعالم",
+          "text": "يرد في دراسة نيوسن ذكر حجر البازلت في الشواهد المعمارية وعقاب حجري في الجوار من أحد المباني. تثبت المجاورة في وصف المسح، ويظل موضع العنصر في الترتيب الأصلي محتاجًا إلى معاينة السياق الطبقي.",
+          "refs": [
+            "newson-dar-al-salam-basalt-graves"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "dating",
+          "title": "من الشكل المعماري إلى تأريخ الاستعمال",
+          "text": "تقارن الدراسة هذه المعالم بأشكال أخرى في ريف إيميسا وتناقش مراحل الاستعمال. تفيد اللقى المكتشفة في موضعها والنقوش المؤرخة في اختبار ما يعود إلى البناء الأول وما يرتبط بإعادة استعمال.",
+          "refs": [
+            "berytus-dar-al-salam-survey",
+            "newson-dar-al-salam-basalt-graves"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "emesa-infant-hercules-mosaic-catalogue",
+      "batch": 3,
+      "title": "فسيفساء هرقل طفلًا من حمص في الكتالوجات المصوّرة",
+      "axis": "archaeology",
+      "also": [
+        "daily",
+        "memory"
+      ],
+      "period": "ancient",
+      "topic": "مشاهد الفسيفساء الرومانية",
+      "scope": "حمص القديمة؛ قطعة ينسب العرض حفظها إلى متحف المعرة",
+      "summary": "يصور كتالوج للفن السوري لوحة فسيفساء من حمص يظهر فيها هرقل طفلًا. وينسب العرض حفظها إلى متحف المعرة ويؤرخها بنحو سنة ٣٠٠م.",
+      "focus": "ما محضر الكشف عن فسيفساء هرقل وما سجل انتقالها من حمص إلى متحف المعرة؟",
+      "related": [
+        "emesa-sun-temple-site-archaeological-debate",
+        "mar-elian-frescoes-homs",
+        "homs-zahrawi-palace-study"
+      ],
+      "question": "emesa-infant-hercules-mosaic-catalogue-evidence",
+      "sections": [
+        {
+          "id": "catalogue",
+          "title": "بيان القياس والمكان المنسوب",
+          "text": "يعرض الشكل ٢٣ من الكتالوج لوحة هرقل طفلًا من حمص، ويورد قياس ٢٩٠ × ٢٢٤ سم ويشير إلى متحف المعرة. يحمل القيد تأريخًا تقريبيًا بنحو ٣٠٠م.",
+          "refs": [
+            "ancient-syria-homs-hercules-mosaic"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "image",
+          "title": "رواية هرقل في تصوير أرضي",
+          "text": "تظهر في صورة اللوحة هيئة الطفل الذي يمسك أفعوين ضمن مشهد متعدد الشخصيات. وتدخل صورة لنموذج من فسيفساء هرقل في دراسة عبد الكريم عن إيميسا. يلزم تعيين رقم القطعة المقابلة قبل استخدام صورة النموذج لقياس الأصل.",
+          "refs": [
+            "ancient-syria-homs-hercules-mosaic",
+            "abdulkarim-emesa-religious-transformation"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "provenance",
+          "title": "من اسم حمص إلى محضر العثور",
+          "text": "تحدد اللوحة موضوعًا مصورًا ويمكن فحص الأسماء المكتوبة فوق بعض الشخصيات. يبقى موضع الكشف الأول والسجل الذي يثبت نقل القطعة وترميمها مطلوبين لتعيين علاقة اللوحة بالمبنى الذي ضمها.",
+          "refs": [
+            "ancient-syria-homs-hercules-mosaic",
+            "abdulkarim-emesa-religious-transformation"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "qattina-dam-fatio-visit-1895",
+      "batch": 3,
+      "title": "سد قطينة وبرجه في معاينة ٦ أيار ١٨٩٥",
+      "axis": "water",
+      "also": [
+        "urban",
+        "memory"
+      ],
+      "period": "ottoman",
+      "topic": "العمران المائي في رحلة ميدانية",
+      "scope": "بحيرة حمص، طريق خربة التين إلى المدينة",
+      "summary": "يصف سجل رحلة فان برشم وفاتيو السد الحجري والبرج المربع ويسجل ملاحظات ميدانية عند بحيرة حمص. ويؤرخ الوصف إلى يوم المسير في ١٨٩٥.",
+      "focus": "أي مخطط مؤرخ يبين موضع برج البحيرة والفتحات المرصودة في رحلة ١٨٩٥؟",
+      "related": [
+        "qattina-dam-phases",
+        "homs-mujahidiya-canal-photo-sequence",
+        "bell-homs-marj-and-canal"
+      ],
+      "question": "qattina-dam-fatio-visit-1895-evidence",
+      "sections": [
+        {
+          "id": "visit",
+          "title": "المسير من خربة التين إلى البحيرة",
+          "text": "تضع الرحلة المشاهدة في مسير ٦ أيار، من خربة التين إلى حمص مرورًا بالبحيرة. وتحفظ تفاصيل سدّ البحيرة الحجري ومشاهدة خروج الماء من فتحات، في سياق وصف ميداني من الطريق.",
+          "refs": [
+            "berchem-fatio-qattina-1895-route"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "tower",
+          "title": "البرج المربع المشاهد عند طرف الدِّكة",
+          "text": "يذكر النص برجًا مربعًا في الطرف الشمالي الغربي من السد ويسميه البرج. ويرد في الرحلة وصف لأوضاع الرؤية من ذلك الموضع، يساعد في تعيينه على مخططات السد التاريخية.",
+          "refs": [
+            "berchem-fatio-qattina-1895-route"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "phases",
+          "title": "المرحلة التي يصفها النص",
+          "text": "يلحظ الرحالة اختلاف طرائق البناء في الدِّكة ويرجح تعدد أطوارها. وتعرض دراسة الحوض شبكة مياه تالية أوسع. تُقابل كل ملاحظة بالمرحلة التي تعود إليها قبل تأريخ قطعة من السد.",
+          "refs": [
+            "berchem-fatio-qattina-1895-route",
+            "orontes-atlas-homs-irrigation"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "ghayath-akhras-printmaking-1965",
+      "batch": 3,
+      "title": "غياث الأخرس في سجلَّي حفر طباعي مؤرخين بسنة ١٩٦٥",
+      "axis": "people",
+      "also": [
+        "daily",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "الحفر الطباعي وتوثيق أعمال الفنان",
+      "scope": "حمص، موطن الفنان؛ مجموعة دلول في بيروت",
+      "summary": "تحدد مؤسسة دلول حمص مكان مولد غياث الأخرس وتعرض عملين مؤرخين بسنة ١٩٦٥. وتضعهما بطاقتان منفصلتان في سجل المقتنيات.",
+      "focus": "أي فهرس للطبعات الأولى يحدد عدد النسخ وسياق عرض عملَي غياث الأخرس سنة ١٩٦٥؟",
+      "related": [
+        "badri-muti-akhras-sadad-1946",
+        "sami-misbah-droubi-loom-translation",
+        "homs-cinemas-al-sharq-farouq-newsprint"
+      ],
+      "question": "ghayath-akhras-printmaking-1965-evidence",
+      "sections": [
+        {
+          "id": "homs",
+          "title": "حمص والتكوين في الحفر",
+          "text": "تسمي مؤسسة دلول وصالة ألف نون حمص مكان مولده سنة ١٩٣٧. ويتفق المصدران في وصف تخصصه في الحفر الطباعي وتدريسه بدمشق خلال الفترة ١٩٦٤–١٩٧٨.",
+          "refs": [
+            "dalloul-ghayath-akhras-artist-record",
+            "alefnooon-ghayath-akhras-printmaking"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "small",
+          "title": "العمل الأول وتقنيته وتوقيعه",
+          "text": "تصف بطاقة عمل بمقاس ٢٥ × ١٦٫٥ سم الحفر بالأثر الحمضي والأكواتنت على الورق، وتحدد موضع التوقيع والتاريخ أسفل وجه العمل. يتيح الرقم 001 إحالة مستقلة لهذه النسخة.",
+          "refs": [
+            "dalloul-ghayath-untitled-1965-small"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "large",
+          "title": "عمل ثانٍ مؤرخ في السنة نفسها",
+          "text": "يفهرس سجل دلول عملًا ثانيًا باسم «غير معنون» وبمقاس ٤٢ × ٢٦ سم. يثبت اختلاف المقاس والمعرّف وجود بطاقتين مستقلتين. وتحتاج صلات غياث بغيره من أصحاب لقب الأخرس إلى وثائق تُسمّي أصحابها.",
+          "refs": [
+            "dalloul-ghayath-akhras-artist-record",
+            "dalloul-ghayath-untitled-1965-large"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
+    },
+    {
+      "id": "abdulhalim-droubi-imperial-estates-promotion",
+      "batch": 3,
+      "title": "عبد الحليم الدروبي في فهرس الترفيع والأراضي السلطانية",
+      "axis": "people",
+      "also": [
+        "administration",
+        "trade"
+      ],
+      "period": "ottoman",
+      "topic": "الرتبة والوظيفة في الوثائق العثمانية",
+      "scope": "حمص والأراضي السلطانية، أواخر القرن التاسع عشر",
+      "summary": "يظهر اسم عبد الحليم الدروبي في فهرس زمني لوثائق الترفيع. وتنسب إليه ترجمة عائلية في موقع التاريخ السوري مأمورية في الأراضي السلطانية ورتبة عثمانية.",
+      "focus": "أي اسم ورتبة يحمل أصل القيد المؤرخ ٤ شباط ١٣٠١؟",
+      "related": [
+        "droubi-ihsan-1889",
+        "droubi-credit-and-kin",
+        "muhyiddin-droubi-municipal-service"
+      ],
+      "question": "abdulhalim-droubi-imperial-estates-promotion-evidence",
+      "sections": [
+        {
+          "id": "index",
+          "title": "اسم عبد الحليم في بند الترفيع",
+          "text": "يعرض الفهرس الزمني تحت ٤ شباط ١٣٠١ بندًا باسم عبد الحليم الدروبي في سياق ترفيع إداري. يرسل الرابط إلى صفحة تحمل اسم عبد الحميد، ما يجعل تعيين الشخص في صورة الورقة خطوة ضرورية.",
+          "refs": [
+            "scscme-droubi-chronology-abdulhalim"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "biography",
+          "title": "رواية المأمورية في الأراضي السلطانية",
+          "text": "تذكر ترجمة عبد الحميد الدروبي أن ابنه عبد الحليم عمل مأمورًا في الأراضي السلطانية نحو ١٨٨٥–١٨٨٦ وحاز الرتبة الثانية. يُسند هذا البيان إلى الترجمة حتى تقابل الرتبة بتاريخها ونصها في الأصل.",
+          "refs": [
+            "syrmh-abdulhamid-and-abdulhalim-profile"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "comparison",
+          "title": "الاسم في القيد والعنوان الجامع",
+          "text": "يتشابه رسم الاسمين، وتضم الصفحة الجامعة وثائق متصلة بترفيعات الدروبي. تُختبر قراءة اسم صاحب المعاملة واسم الموظف والرتبة في متن الورقة، ويظل تأريخ القيد على صيغته إلى أن يتعين تقويمه.",
+          "refs": [
+            "scscme-droubi-chronology-abdulhalim",
+            "syrmh-abdulhamid-and-abdulhalim-profile"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 12
     }
   ],
   "questions": [
@@ -8783,14 +9726,17 @@
     },
     {
       "id": "emesa-sampsigeramus-mausoleum-evidence",
-      "title": "أين أصل قراءة نقش الضريح وأين قيد إزالته سنة ١٩١١؟",
+      "title": "أين نشرة نقش ٢٢١٢ المصوّرة وأين قيد إزالة الضريح؟",
       "period": "ancient",
       "summary": "تحفظ صورة كارل فاتسنغر هيئة الضريح ذي الطابقين. وترد سنة ١٩١١ زمنًا لزواله في عرضين يختلفان في وصف الجهة المسؤولة.",
-      "next": "تُطلب طبعة للنقش ومخطط تاريخي يحدد موضع الضريح، يليهما بحث قرار الإزالة أو سجل الأشغال سنة ١٩١١.",
+      "next": "قوبل رقم النقش IGLS V 2212 ومعادله OGIS 604 في دراسة تنشر النص. تُطلب صفحة نشره الأول أو رسمه المصوّر، ويُبحث عن قرار الإزالة في ملف أشغال حمص سنة ١٩١١.",
       "status": "قيد التحقيق",
       "refs": [
         "getty-old-homs-emesa-orontes",
-        "damascus-emesa-helmet-card"
+        "damascus-emesa-helmet-card",
+        "igls-v-emesa-epigraphy",
+        "badaracco-emesa-hamidiyya-stelae",
+        "seyrig-emesa-necropolis-1952"
       ]
     },
     {
@@ -9093,6 +10039,169 @@
         "seyrig-emesa-necropolis-1952",
         "damascus-emesa-helmet-card"
       ]
+    },
+    {
+      "id": "emesa-hamidiyya-five-stelae-evidence",
+      "title": "أين حُفظت الشواهد ٢٢١٣–٢٢١٧، وما موضعها الجنائزي قبل إعادة الاستعمال؟",
+      "period": "ancient",
+      "summary": "تسجل طبعة النقوش خمسة شواهد متقاربة في الترقيم. وتصف دراسة منشورة العثور عليها في سياق إعادة استعمال الحجارة في الحميدية سنة ١٨٩٣.",
+      "next": "تُراجع الصفحات الفردية من طبعة ١٩٥٩ وسجلات دخول الشواهد، وتُقابل الأسماء بالنص اليوناني لتعيين علاقات القرابة المصرّح بها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "badaracco-emesa-hamidiyya-stelae",
+        "igls-v-emesa-epigraphy"
+      ]
+    },
+    {
+      "id": "emesa-epitaph-2336-basalt-damascius-evidence",
+      "title": "أين انتقل لوح النقش ٢٣٣٦ بعد إيداعه في بلدية حمص سنة ١٩٢٥؟",
+      "period": "late-antique",
+      "summary": "تتابع دراسة محكّمة تاريخ لوح جنائزي أعيد نشر نصه تحت الرقم ٢٣٣٦. ويُبحث في نسبة القصيدة إلى داماسكيوس وفي مسار حفظ اللوح.",
+      "next": "تُطلب سجلات انتقال مقتنيات بلدية حمص وصورة الرسم المنشور سنة ١٩٣٢. ويُفصل تاريخ حفظ اللوح عن تاريخ النقش وتأريخ النص الأدبي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aliquot-emesa-epitaph-2336",
+        "igls-v-emesa-epigraphy"
+      ]
+    },
+    {
+      "id": "emesa-late-antique-family-monastery-inscriptions-evidence",
+      "title": "أي قراءة مصوّرة تضبط الحروف المكمّلة وأسماء الدير وأصحاب النقشين؟",
+      "period": "late-antique",
+      "summary": "يصرّح نقش دفن بقرابة يوأنوس، ويسمي نقش آخر صفة رهبانية وديرًا. يقدم التفريغان شاهدين على الاستعمال الكتابي في حمص أواخر العصور القديمة.",
+      "next": "تُقابل مواضع المعقوفات في PHI بصفحتَي طبعة IGLS، ويُطلب رسم أو صورة لكل نقش وبيانات مكان الحفظ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "phi-emesa-igls-2359-joannous",
+        "phi-emesa-igls-2211-telda",
+        "igls-v-emesa-epigraphy"
+      ]
+    },
+    {
+      "id": "emesa-gold-funerary-mask-7602-evidence",
+      "title": "أي قيد من الجرد ومحضر الكشف يثبتان رقم المدفن للقطعة ٧٦٠٢؟",
+      "period": "ancient",
+      "summary": "توثق صورة المعهد الفرنسي للشرق الأدنى قناعًا ذهبيًا من جبانة إيميسا، وتربط البطاقة الصورة بقطعة تحمل رقم جرد في المتحف الوطني بدمشق.",
+      "next": "يُقابل الرقم ٧٦٠٢ بفهرس متحف دمشق ونشر سيريغ الخاص بالمدفن الأول. تُسجّل هوية الصورة والقطعة وتاريخ الكشف في حقول منفصلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-emesa-gold-mask-03319",
+        "seyrig-emesa-necropolis-1952",
+        "damascus-emesa-helmet-card"
+      ]
+    },
+    {
+      "id": "emesa-tomb-eleven-silver-and-gold-evidence",
+      "title": "أين أرقام جرد ملحقات المدفن ١١، وما الذي عثر عليه داخل المدفن عند فتحه؟",
+      "period": "ancient",
+      "summary": "يخصص الوصف الببليوغرافي لتقرير سيريغ موضعًا لملحقات تابوت المدفن ١١ وصفائح الذهب وبعض الحلي، ويذكر سبق إخراج جزء من اللقى.",
+      "next": "يُطلب موضع المدفن ١١ والأشكال المقابلة في ص ١٢–٢٤ من التقرير، وتربط كل لُقية برقم الجرد وظروف استردادها حيث أمكن.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "openbibart-seyrig-emesa-tomb11",
+        "seyrig-emesa-necropolis-1953-tomb5"
+      ]
+    },
+    {
+      "id": "emesa-tomb-14-excavation-film-02787-evidence",
+      "title": "أين مخطط المدفن ١٤ وما طور الحفر الذي تعرضه اللقطة؟",
+      "period": "mandate",
+      "summary": "تعرّف بطاقة المعهد لقطة حفر بالمدفن ١٤ من جبانة إيميسا وتؤرخها تقريبًا بسنة ١٩٣٦. تحمل الصورة والحفر والجرد أنواعًا مختلفة من البيانات.",
+      "next": "يُقابل السالب ٠٢٧٨٧ بسجل تسلسل الصور ورسم المدفن ١٤ في تقرير الفريق، وتُراجع الأبعاد قبل تعريف عناصر المدفن.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-emesa-tomb14-photo-02787",
+        "seyrig-emesa-necropolis-1952",
+        "openbibart-seyrig-emesa-tomb11"
+      ]
+    },
+    {
+      "id": "homs-citadel-shirkuh-tower-inscription-594-evidence",
+      "title": "أين رسم البرج ونص نشر النقش الكامل، وكيف تُسند إليه أجزاء الواجهة الشمالية؟",
+      "period": "medieval",
+      "summary": "عاين فان برشم وفاتيو بقايا برج على الواجهة الشمالية في ١٨٩٥ ونسبا نقشًا مؤرخًا سنة ٥٩٤هـ إلى الملك المجاهد شيركوه. وتقارن دراسة الحفر الخبر بما بقي من التحصين.",
+      "next": "تُطلب لوحة رحلة ساخاو المشار إليها في حاشية الرحلة، ويقابل توزع الأبراج بخريطة القلعة ونشرات النقوش العربية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "berchem-fatio-homs-town-165",
+        "king-homs-citadel-excavations-1997-2001"
+      ]
+    },
+    {
+      "id": "emesa-sun-temple-site-archaeological-debate-evidence",
+      "title": "ما الدليل الطبقي الذي يمكنه تعيين موضع المعبد أو أصل قاعدة العمود المكتشفة؟",
+      "period": "ancient",
+      "summary": "تتناول الدراسات موضع معبد الشمس بقراءة مخطط حمص والنقوش ونتائج الحفر. يختلف الاستدلال من دراسة الجامع والنقوش إلى التحليل المكاني الذي يرجح القلعة.",
+      "next": "تُقابل مخططات القلعة والجامع وتقارير الترميم بقراءة النقشين سنة ٢٠٢٤. وتُراجع أسس التأريخ الطبقي لأي عنصر يُنسب للمعبد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "berchem-fatio-homs-town-165",
+        "abdulkarim-emesa-religious-transformation",
+        "sharjah-emesa-two-epigrams-2024",
+        "gis-emesa-oval-temple-location"
+      ]
+    },
+    {
+      "id": "homs-dar-al-salam-basalt-funerary-survey-evidence",
+      "title": "أي لُقى مؤرخة تربط منشآت الموقع ٦٧٣ بمراحل الاستعمال التي تقترحها الدراسة؟",
+      "period": "ancient",
+      "summary": "يعين تقرير المسح منشآت دفن حجرية في الوعر ويحدد كل منشأة برقم. وتقارن دراسة لاحقة بين أشكال الأبنية واللقى المعاد استعمالها.",
+      "next": "يُراجع جدول كل وحدة من الموقع ٦٧٣ في التقرير الأول وتُقابل رسومها بتحليل نيوسن. ويسند أي تاريخ مقترح إلى رقم وحدة ولُقية قابلة للتعيين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "berytus-dar-al-salam-survey",
+        "newson-dar-al-salam-basalt-graves"
+      ]
+    },
+    {
+      "id": "emesa-infant-hercules-mosaic-catalogue-evidence",
+      "title": "ما محضر الكشف عن فسيفساء هرقل وما سجل انتقالها من حمص إلى متحف المعرة؟",
+      "period": "ancient",
+      "summary": "يصور كتالوج للفن السوري لوحة فسيفساء من حمص يظهر فيها هرقل طفلًا. وينسب العرض حفظها إلى متحف المعرة ويؤرخها بنحو سنة ٣٠٠م.",
+      "next": "تُطلب بطاقة مقتنيات متحف المعرة وبيانات الاكتشاف في حمص، ثم يُقابل القياس والمشهد بملف الترميم والصورة المنشورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ancient-syria-homs-hercules-mosaic",
+        "abdulkarim-emesa-religious-transformation"
+      ]
+    },
+    {
+      "id": "qattina-dam-fatio-visit-1895-evidence",
+      "title": "أي مخطط مؤرخ يبين موضع برج البحيرة والفتحات المرصودة في رحلة ١٨٩٥؟",
+      "period": "ottoman",
+      "summary": "يصف سجل رحلة فان برشم وفاتيو السد الحجري والبرج المربع ويسجل ملاحظات ميدانية عند بحيرة حمص. ويؤرخ الوصف إلى يوم المسير في ١٨٩٥.",
+      "next": "تُقابل ص ٤٧–٤٨ من الرحلة بخريطة المناسيب والإصلاحات، ثم تُفحص صور البرج عند العثور عليها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "berchem-fatio-qattina-1895-route",
+        "orontes-atlas-homs-irrigation"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-printmaking-1965-evidence",
+      "title": "أي فهرس للطبعات الأولى يحدد عدد النسخ وسياق عرض عملَي غياث الأخرس سنة ١٩٦٥؟",
+      "period": "modern",
+      "summary": "تحدد مؤسسة دلول حمص مكان مولد غياث الأخرس وتعرض عملين مؤرخين بسنة ١٩٦٥. وتضعهما بطاقتان منفصلتان في سجل المقتنيات.",
+      "next": "تُطلب قوائم المعارض وفهارس الطبعات التي توثّق رقم النسخة ونطاق عرضها، وتُحفظ صورة كل عمل لدى الجهة الحافظة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dalloul-ghayath-akhras-artist-record",
+        "alefnooon-ghayath-akhras-printmaking",
+        "dalloul-ghayath-untitled-1965-small",
+        "dalloul-ghayath-untitled-1965-large"
+      ]
+    },
+    {
+      "id": "abdulhalim-droubi-imperial-estates-promotion-evidence",
+      "title": "أي اسم ورتبة يحمل أصل القيد المؤرخ ٤ شباط ١٣٠١؟",
+      "period": "ottoman",
+      "summary": "يظهر اسم عبد الحليم الدروبي في فهرس زمني لوثائق الترفيع. وتنسب إليه ترجمة عائلية في موقع التاريخ السوري مأمورية في الأراضي السلطانية ورتبة عثمانية.",
+      "next": "تُطلب صورة القيد وبيانات حفظه، ويقرَأ الاسم والرتبة والتاريخ من مواضعها. تُقارن الصيغة بالترجمة قبل إنشاء إحالة إلى أسرة أو وظيفة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "scscme-droubi-chronology-abdulhalim",
+        "syrmh-abdulhamid-and-abdulhalim-profile"
+      ]
     }
   ],
   "releases": [
@@ -9150,6 +10259,11 @@
       "edition": 11,
       "count": 12,
       "notes": "اكتملت دفعة أهل حمص في التراجم والقيود بحصصها العشر. أضيف خبر بدري ومطيع الأخرس ودراسة أسماء الدروبي في نادي خالد بن الوليد، وتوسعت دفعة إيميسا والقلعة بدراسة حفر القلعة وقراءة قيد مسكوكة من المدفن الخامس."
+    },
+    {
+      "edition": 12,
+      "count": 13,
+      "notes": "توسعت دفعة إيميسا والقلعة في النقوش واللقى والعمارة. عُيّن رقم نقش الضريح، ونُشرت صورتان مرخّصتان من أرشيف حفريات إيميسا. وأضيفت إلى ملفي الأخرس والدروبي دراسة غياث الأخرس ودراسة عبد الحليم الدروبي."
     }
   ]
 }

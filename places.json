@@ -119,7 +119,20 @@
       "homs-club-sao-paulo-library-jaliah",
       "droubi-names-khalid-sports-club",
       "homs-citadel-area-c-vaulting",
-      "emesa-tomb-five-antioch-tetradrachm"
+      "emesa-tomb-five-antioch-tetradrachm",
+      "emesa-hamidiyya-five-stelae",
+      "emesa-epitaph-2336-basalt-damascius",
+      "emesa-late-antique-family-monastery-inscriptions",
+      "emesa-gold-funerary-mask-7602",
+      "emesa-tomb-eleven-silver-and-gold",
+      "emesa-tomb-14-excavation-film-02787",
+      "homs-citadel-shirkuh-tower-inscription-594",
+      "emesa-sun-temple-site-archaeological-debate",
+      "homs-dar-al-salam-basalt-funerary-survey",
+      "emesa-infant-hercules-mosaic-catalogue",
+      "qattina-dam-fatio-visit-1895",
+      "ghayath-akhras-printmaking-1965",
+      "abdulhalim-droubi-imperial-estates-promotion"
     ],
     "sources": [
       "yaqut-homs",
@@ -283,7 +296,29 @@
       "king-homs-citadel-excavations-1997-2001",
       "levant-homs-citadel-fieldwork-1995-1999",
       "seyrig-emesa-necropolis-1953-tomb5",
-      "ncsu-usek-brazil-argentina-press-inventory"
+      "ncsu-usek-brazil-argentina-press-inventory",
+      "igls-v-emesa-epigraphy",
+      "badaracco-emesa-hamidiyya-stelae",
+      "aliquot-emesa-epitaph-2336",
+      "phi-emesa-igls-2359-joannous",
+      "phi-emesa-igls-2211-telda",
+      "ifpo-emesa-gold-mask-03319",
+      "ifpo-emesa-tomb14-photo-02787",
+      "openbibart-seyrig-emesa-tomb11",
+      "berchem-fatio-homs-town-165",
+      "berchem-fatio-qattina-1895-route",
+      "abdulkarim-emesa-religious-transformation",
+      "sharjah-emesa-two-epigrams-2024",
+      "gis-emesa-oval-temple-location",
+      "newson-dar-al-salam-basalt-graves",
+      "berytus-dar-al-salam-survey",
+      "ancient-syria-homs-hercules-mosaic",
+      "scscme-droubi-chronology-abdulhalim",
+      "syrmh-abdulhamid-and-abdulhalim-profile",
+      "dalloul-ghayath-akhras-artist-record",
+      "dalloul-ghayath-untitled-1965-small",
+      "dalloul-ghayath-untitled-1965-large",
+      "alefnooon-ghayath-akhras-printmaking"
     ],
     "questions": [
       "aboud-prints",
@@ -381,7 +416,20 @@
       "homs-club-sao-paulo-library-jaliah-evidence",
       "droubi-names-khalid-sports-club-evidence",
       "homs-citadel-area-c-vaulting-evidence",
-      "emesa-tomb-five-antioch-tetradrachm-evidence"
+      "emesa-tomb-five-antioch-tetradrachm-evidence",
+      "emesa-hamidiyya-five-stelae-evidence",
+      "emesa-epitaph-2336-basalt-damascius-evidence",
+      "emesa-late-antique-family-monastery-inscriptions-evidence",
+      "emesa-gold-funerary-mask-7602-evidence",
+      "emesa-tomb-eleven-silver-and-gold-evidence",
+      "emesa-tomb-14-excavation-film-02787-evidence",
+      "homs-citadel-shirkuh-tower-inscription-594-evidence",
+      "emesa-sun-temple-site-archaeological-debate-evidence",
+      "homs-dar-al-salam-basalt-funerary-survey-evidence",
+      "emesa-infant-hercules-mosaic-catalogue-evidence",
+      "qattina-dam-fatio-visit-1895-evidence",
+      "ghayath-akhras-printmaking-1965-evidence",
+      "abdulhalim-droubi-imperial-estates-promotion-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -402,20 +450,28 @@
       "castle-view",
       "homs-citadel-basalt-and-limestone",
       "homs-citadel-area-c-vaulting",
-      "oxford-homs-citadel-market-serail-postcards"
+      "oxford-homs-citadel-market-serail-postcards",
+      "homs-citadel-shirkuh-tower-inscription-594",
+      "emesa-sun-temple-site-archaeological-debate"
     ],
     "sources": [
       "matson-castle",
       "homs-citadel-fieldwork",
       "king-homs-citadel-excavations-1997-2001",
       "levant-homs-citadel-fieldwork-1995-1999",
-      "oxford-peter-clark-homs-postcards"
+      "oxford-peter-clark-homs-postcards",
+      "berchem-fatio-homs-town-165",
+      "abdulkarim-emesa-religious-transformation",
+      "sharjah-emesa-two-epigrams-2024",
+      "gis-emesa-oval-temple-location"
     ],
     "questions": [
       "castle-direction",
       "homs-citadel-limestone-provenance",
       "homs-citadel-area-c-vaulting-evidence",
-      "oxford-homs-citadel-market-serail-postcards-evidence"
+      "oxford-homs-citadel-market-serail-postcards-evidence",
+      "homs-citadel-shirkuh-tower-inscription-594-evidence",
+      "emesa-sun-temple-site-archaeological-debate-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -546,16 +602,22 @@
       "nuri-entrance-market",
       "bell-homs-market-lanes",
       "homs-rushdiye-classes-1895",
-      "homs-market-palmyra-gates"
+      "homs-market-palmyra-gates",
+      "emesa-sun-temple-site-archaeological-debate"
     ],
     "sources": [
       "sha-nuri-entry",
       "sha-nuri-suq",
       "bell-b131-homs-market",
-      "homs-rushdiye-institution-report"
+      "homs-rushdiye-institution-report",
+      "berchem-fatio-homs-town-165",
+      "abdulkarim-emesa-religious-transformation",
+      "sharjah-emesa-two-epigrams-2024",
+      "gis-emesa-oval-temple-location"
     ],
     "questions": [
-      "nuri-camera-sites"
+      "nuri-camera-sites",
+      "emesa-sun-temple-site-archaeological-debate-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -631,15 +693,19 @@
     "description": "نقطة للبحيرة جنوب غربي حمص في دليل الأماكن. وهي ليست إحداثية موضع السدّ؛ تتناول دراسة السدّ أطوار المنشأة عند البحيرة.",
     "articles": [
       "qattina-dam-phases",
-      "upper-orontes-tells-and-offsite"
+      "upper-orontes-tells-and-offsite",
+      "qattina-dam-fatio-visit-1895"
     ],
     "sources": [
       "qattina-dam-ads",
-      "homs-archaeology-lev-2005"
+      "homs-archaeology-lev-2005",
+      "berchem-fatio-qattina-1895-route",
+      "orontes-atlas-homs-irrigation"
     ],
     "questions": [
       "qattina-dam-building-date",
-      "upper-orontes-survey-coverage"
+      "upper-orontes-survey-coverage",
+      "qattina-dam-fatio-visit-1895-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -1262,6 +1328,94 @@
       "homs-club-sao-paulo-library-jaliah-evidence"
     ],
     "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "homs-tell-abu-sabun",
+    "name": "تل أبو صابون",
+    "aliases": [
+      "تل أبو صابون في حمص",
+      "جبانة إيميسا"
+    ],
+    "kind": "جبانة أثرية",
+    "description": "ترتبط الجبانة بحفريات نشرت نتائجها وتقارير مصورة. وتعين السجلات بعض المدافن بأرقام منفصلة.",
+    "precision": "تعيين نصي. تُحفظ تفاصيل الموضع التاريخي بحسب مخططات كل مرحلة.",
+    "area": "city",
+    "articles": [
+      "emesa-gold-funerary-mask-7602",
+      "emesa-tomb-eleven-silver-and-gold",
+      "emesa-tomb-14-excavation-film-02787",
+      "emesa-tomb-five-antioch-tetradrachm",
+      "emesa-helmet-first-tomb"
+    ],
+    "sources": [
+      "ifpo-emesa-gold-mask-03319",
+      "seyrig-emesa-necropolis-1952",
+      "damascus-emesa-helmet-card",
+      "openbibart-seyrig-emesa-tomb11",
+      "seyrig-emesa-necropolis-1953-tomb5",
+      "ifpo-emesa-tomb14-photo-02787",
+      "getty-old-homs-emesa-orontes"
+    ],
+    "questions": [
+      "emesa-gold-funerary-mask-7602-evidence",
+      "emesa-tomb-eleven-silver-and-gold-evidence",
+      "emesa-tomb-14-excavation-film-02787-evidence",
+      "emesa-tomb-five-antioch-tetradrachm-evidence",
+      "emesa-helmet-first-tomb-evidence"
+    ],
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "homs-hamidiyya-roman-reused-stelae",
+    "name": "شواهد الحميدية",
+    "aliases": [
+      "الحميدية",
+      "شواهد حمص البازلتية"
+    ],
+    "kind": "موضع العثور على نقوش",
+    "description": "تنسب دراسة خمسة شواهد بازلتية مدرجة في IGLS إلى سياق إعادة استعمال في حي الحميدية.",
+    "precision": "تعيين نصي بالحي. موضع الشواهد الجنائزي الأول قيد التحقيق.",
+    "area": "city",
+    "articles": [
+      "emesa-hamidiyya-five-stelae"
+    ],
+    "sources": [
+      "badaracco-emesa-hamidiyya-stelae",
+      "igls-v-emesa-epigraphy"
+    ],
+    "questions": [
+      "emesa-hamidiyya-five-stelae-evidence"
+    ],
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "dar-al-salam-waer-survey",
+    "name": "دار السلام والوعر في المسح الأثري",
+    "aliases": [
+      "دار السلام",
+      "الوعر البازلتي"
+    ],
+    "kind": "نطاق مسح أثري",
+    "description": "يصف فريق المسح منشآت بازلتية مرقمة في الجوار الشمالي الغربي لحمص.",
+    "precision": "تعيين في وصف التقرير. تُقرأ مواضع المنشآت في نطاق الدراسة دون إحداثيات منسوبة إلى المواقع الفردية.",
+    "area": "near",
+    "articles": [
+      "homs-dar-al-salam-basalt-funerary-survey"
+    ],
+    "sources": [
+      "berytus-dar-al-salam-survey",
+      "newson-dar-al-salam-basalt-graves"
+    ],
+    "questions": [
+      "homs-dar-al-salam-basalt-funerary-survey-evidence"
+    ],
     "lat": null,
     "lon": null,
     "reference": null

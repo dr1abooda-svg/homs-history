@@ -906,5 +906,59 @@
       "sao-paulo-clube-homs"
     ],
     "where": "ساو باولو"
+  },
+  {
+    "id": "emesa-hamidiyya-stelae-found-1893",
+    "sort": 1893,
+    "date": "١٨٩٣ بحسب الدراسة",
+    "precision": "year",
+    "period": "ottoman",
+    "axis": "archaeology",
+    "topic": "النقوش",
+    "title": "خبر العثور على شواهد الحميدية البازلتية",
+    "description": "يربط الخبر بين العثور على الشواهد الخمسة وسياق إعادة استعمالها.",
+    "source": "badaracco-emesa-hamidiyya-stelae",
+    "article": "emesa-hamidiyya-five-stelae",
+    "question": "emesa-hamidiyya-five-stelae-evidence",
+    "places": [
+      "homs-hamidiyya-roman-reused-stelae"
+    ],
+    "where": "حمص"
+  },
+  {
+    "id": "homs-citadel-shirkuh-inscription-1198",
+    "sort": 1198,
+    "date": "٥٩٤هـ / ١١٩٨م بحسب الرحلة",
+    "precision": "year",
+    "period": "medieval",
+    "axis": "archaeology",
+    "topic": "نقوش التحصين",
+    "title": "تاريخ نقش شيركوه في قلعة حمص",
+    "description": "أثبتت الرحلة الاسم والتاريخ على برج الجهة الشمالية الذي وصفته سنة ١٨٩٥.",
+    "source": "berchem-fatio-homs-town-165",
+    "article": "homs-citadel-shirkuh-tower-inscription-594",
+    "question": "homs-citadel-shirkuh-tower-inscription-594-evidence",
+    "places": [
+      "citadel"
+    ],
+    "where": "حمص"
+  },
+  {
+    "id": "ghayath-akhras-print-pair-1965",
+    "sort": 1965,
+    "date": "١٩٦٥ بحسب بطاقتَي دلول",
+    "precision": "year",
+    "period": "modern",
+    "axis": "people",
+    "topic": "الفن الطباعي",
+    "title": "عملان مطبوعان لغياث الأخرس",
+    "description": "تورد بطاقتا دلول عملين مستقلين، يتساويان في سنة التأريخ ويختلفان في القياس.",
+    "source": "dalloul-ghayath-akhras-artist-record",
+    "article": "ghayath-akhras-printmaking-1965",
+    "question": "ghayath-akhras-printmaking-1965-evidence",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص، موطن الفنان"
   }
 ]

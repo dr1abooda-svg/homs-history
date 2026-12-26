@@ -825,6 +825,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhalim-estates-surname-and-promotion",
+      "section": "people",
+      "text": "يذكر الفهرس ترفيع عبد الحليم الدروبي في ٤ شباط ١٣٠١، وتنسب إليه ترجمة منشورة مأمورية في الأراضي السلطانية.",
+      "refs": [
+        "scscme-droubi-chronology-abdulhalim",
+        "syrmh-abdulhamid-and-abdulhalim-profile"
+      ],
+      "profile": "abdulhalim-droubi",
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب صورة قيد الترفيع لضبط الاسم والدرجة ونظام التقويم.",
+        "question": "abdulhalim-droubi-imperial-estates-promotion-evidence",
+        "witnesses": [
+          {
+            "source": "scscme-droubi-chronology-abdulhalim",
+            "type": "catalogue",
+            "locator": "قسم ١٣٠١ إلى ١٣٠٥؛ ترفيع عبد الحليم الدروبي"
+          },
+          {
+            "source": "syrmh-abdulhamid-and-abdulhalim-profile",
+            "type": "text",
+            "locator": "فقرة الأبناء، البند الثالث؛ العمل في الأراضي السلطانية"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1304,6 +1331,39 @@
             "source": "saadeh-june-1946-sadad-letter",
             "type": "contextual",
             "locator": "صدر الكتاب المؤرخ في ١٦ حزيران، قصاصة من «صدى النهضة» عن صدد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-1965-print-records",
+      "section": "people",
+      "text": "تسمي مؤسسة دلول وصالة ألف نون حمص مكان مولد غياث الأخرس. وتثبت بطاقتا دلول عملين مختلفين له مؤرخين بسنة ١٩٦٥.",
+      "refs": [
+        "dalloul-ghayath-akhras-artist-record",
+        "alefnooon-ghayath-akhras-printmaking",
+        "dalloul-ghayath-untitled-1965-small"
+      ],
+      "profile": "ghayath-akhras",
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب فهارس الطبعات والمعارض لربط كل نسخة بفترة إنتاجها. وتبقى صلته بأصحاب اللقب في القيود الحمْصية قيد التحقيق.",
+        "question": "ghayath-akhras-printmaking-1965-evidence",
+        "witnesses": [
+          {
+            "source": "dalloul-ghayath-akhras-artist-record",
+            "type": "catalogue",
+            "locator": "السيرة المختصرة وبطاقتا العملين غير المعنونين لسنة ١٩٦٥"
+          },
+          {
+            "source": "alefnooon-ghayath-akhras-printmaking",
+            "type": "text",
+            "locator": "قسم السيرة الذاتية؛ حمص ١٩٣٧، شعبة الغرافيك بدمشق"
+          },
+          {
+            "source": "dalloul-ghayath-untitled-1965-small",
+            "type": "catalogue",
+            "locator": "العمل DAF.03.GAA.001؛ ٢٥ × ١٦٫٥ سم، بيان التقنية والتوقيع"
           }
         ]
       }

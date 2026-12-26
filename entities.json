@@ -1134,5 +1134,57 @@
     ],
     "events": [],
     "links": []
+  },
+  {
+    "id": "ghayath-akhras",
+    "name": "غياث الأخرس",
+    "aliases": [
+      "غياث الاخرس",
+      "Ghayath Al Akhras",
+      "Ghayath Al Akhrass"
+    ],
+    "period": "modern",
+    "summary": "ولد في حمص سنة ١٩٣٧ بحسب سجلَّي دلول وألف نون، وحفظت مؤسسة دلول عملين من الحفر الطباعي مؤرخين إلى ١٩٦٥.",
+    "relation": "يخصص له فهرس الأسرة مدخلًا باسمه. وتبقى القرابة بالأخرس في القيود الأقدم قيد التحقيق.",
+    "type": "شخص",
+    "refs": [
+      "dalloul-ghayath-akhras-artist-record",
+      "dalloul-ghayath-untitled-1965-small",
+      "dalloul-ghayath-untitled-1965-large",
+      "alefnooon-ghayath-akhras-printmaking"
+    ],
+    "articles": [
+      "ghayath-akhras-printmaking-1965"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [
+      "ghayath-akhras-print-pair-1965"
+    ],
+    "links": []
+  },
+  {
+    "id": "abdulhalim-droubi",
+    "name": "عبد الحليم الدروبي",
+    "aliases": [
+      "عبد الحليم بن عبد الحميد الدروبي"
+    ],
+    "period": "ottoman",
+    "summary": "يرد اسم عبد الحليم في فهرس ترفيع، وتربط ترجمته المنشورة اسمه بالعمل في الأراضي السلطانية.",
+    "relation": "نسبة الأب والرتبة من الترجمة المنشورة. وتبقى مطابقة أصل القيد واسمه وتاريخه مطلوبة.",
+    "type": "شخص",
+    "refs": [
+      "scscme-droubi-chronology-abdulhalim",
+      "syrmh-abdulhamid-and-abdulhalim-profile"
+    ],
+    "articles": [
+      "abdulhalim-droubi-imperial-estates-promotion"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
   }
 ]
