@@ -1108,5 +1108,77 @@
     ],
     "article": "homs-waer-exhibition-city-2003-2017",
     "question": "homs-waer-exhibition-city-2003-2017-evidence"
+  },
+  {
+    "id": "qattina-dam-awm-photographs-1918",
+    "title": "تصوير سدّ بحيرة حمص في سالبين",
+    "date": "١٩١٨ بحسب الأرشيف",
+    "sort": 1918,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "water",
+    "topic": "مشهد السدّ قبل التعلية الحديثة",
+    "description": "تسمي البطاقات السالبين وتجمعهما في بانوراما، وتؤرخ اللقطتين الأصليتين إلى سنة ١٩١٨.",
+    "source": "awm-qattina-dam-composite-b00373p",
+    "where": "بحيرة قطّينة",
+    "places": [
+      "lake-qattina"
+    ],
+    "article": "qattina-dam-awm-two-plates-1918",
+    "question": "qattina-dam-awm-two-plates-1918-evidence"
+  },
+  {
+    "id": "sindyaneh-lund-hydrology-1998",
+    "title": "بحث وادي السنديانة في ندوة لوند",
+    "date": "٢٩ حزيران–٢ تموز ١٩٩٨",
+    "sort": 1998.49,
+    "precision": "range",
+    "period": "modern",
+    "axis": "people",
+    "topic": "أسماء الباحثين في تاريخ دراسة مياه العاصي",
+    "description": "تذكر الصفحة الأولى عنوان العمل وأسماء الباحثين والجهات المشاركة.",
+    "source": "ird-droubi-sindyaneh-hydrology-1998",
+    "where": "لوند في السويد؛ موضوع البحث وادي السنديانة",
+    "places": [
+      "assy-sindyaneh-reservoir"
+    ],
+    "article": "abdallah-droubi-sindyaneh-1998",
+    "question": "abdallah-droubi-sindyaneh-1998-evidence",
+    "until": 1998
+  },
+  {
+    "id": "london-arab-graphics-akhras-1978",
+    "title": "معرض الكرافيك العربي في لندن",
+    "date": "١٩٧٨ بحسب دليل المعرض",
+    "sort": 1978,
+    "precision": "year",
+    "period": "modern",
+    "axis": "people",
+    "topic": "أعمال غياث الأخرس في أدلة المعارض",
+    "description": "يورد الفهرس معرضًا سنة ١٩٧٨، وتنشر مراجعة سنة ١٩٨٠ قيد عمل غياث الأخرس في قسمه.",
+    "source": "maia-akhras-village-one-1975",
+    "where": "لندن، المركز الثقافي العراقي",
+    "places": [],
+    "article": "ghayath-akhras-village-one-london-1978",
+    "question": "ghayath-akhras-village-one-london-1978-evidence"
+  },
+  {
+    "id": "homs-rastan-levelling-file-june-1935",
+    "title": "تأريخ كراسة التسوية بين حمص والرستن",
+    "date": "١٥ حزيران ١٩٣٥ بحسب الجرد",
+    "sort": 1935.45,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "administration",
+    "topic": "تاريخ القياسات والمساحة العامة",
+    "description": "يؤرخ جرد المساحة الكراسة والرسم والخريطة في البند ٣٤٦.",
+    "source": "frmae-homs-rastan-levelling-1935",
+    "where": "بين حمص والرستن",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-rastan-cadastre-levelling-1935",
+    "question": "homs-rastan-cadastre-levelling-1935-evidence",
+    "iso": "1935-06-15"
   }
 ]

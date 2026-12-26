@@ -239,6 +239,46 @@
         "creditUrl": "https://commons.wikimedia.org/wiki/File:Emesa_necropolis_-_tomb_14_-_excavation_02787.jpg",
         "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
       }
+    },
+    {
+      "id": "qattina-b00373-1918",
+      "article": "qattina-dam-awm-two-plates-1918",
+      "title": "الحافة الحجرية في القسم الأيسر من منظر قطّينة",
+      "source": "awm-qattina-dam-left-b00373",
+      "place": "lake-qattina",
+      "kind": "صورة فوتوغرافية",
+      "period": "mandate",
+      "date": "١٩١٨ بحسب البطاقة",
+      "note": "معرّف السالب B00373. النسخة المصغرة كما أتاحها الأرشيف، مع شارة الحفظ في الهامش.",
+      "image": {
+        "path": "assets/awm-qattina-dam-left-b00373.jpg",
+        "alt": "صورة أرشيفية بالأبيض والأسود تظهر حافة حجرية منحنية ومياه بحيرة قطّينة خلفها.",
+        "width": 640,
+        "height": 459,
+        "credit": "النصب التذكاري الحربي الأسترالي · مصوّر مجهول · الملك العام",
+        "creditUrl": "https://www.awm.gov.au/collection/B00373",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "id": "qattina-b00374-1918",
+      "article": "qattina-dam-awm-two-plates-1918",
+      "title": "امتداد الحافة في القسم الأيمن من منظر قطّينة",
+      "source": "awm-qattina-dam-right-b00374",
+      "place": "lake-qattina",
+      "kind": "صورة فوتوغرافية",
+      "period": "mandate",
+      "date": "١٩١٨ بحسب البطاقة",
+      "note": "معرّف السالب B00374. النسخة المصغرة كما أتاحها الأرشيف، مع شارة الحفظ في الهامش.",
+      "image": {
+        "path": "assets/awm-qattina-dam-right-b00374.jpg",
+        "alt": "صورة أرشيفية بالأبيض والأسود تظهر سطح بحيرة قطّينة وراء القسم الأيمن من حافة السد الحجرية.",
+        "width": 640,
+        "height": 481,
+        "credit": "النصب التذكاري الحربي الأسترالي · مصوّر مجهول · الملك العام",
+        "creditUrl": "https://www.awm.gov.au/collection/B00374",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
     }
   ],
   "testimonies": [
@@ -312,6 +352,24 @@
         }
       ],
       "conclusion": "تتيح الصورتان مقابلة استعمالين للفضاء المدني. ويحتاج رسم المسير بين اللقطتين إلى معلم مشترك أو موضع مصور مستقل."
+    },
+    {
+      "id": "qattina-awm-panorama-pair",
+      "type": "صور تاريخية",
+      "title": "سدّ قطّينة في قسمَي المشهد سنة ١٩١٨",
+      "items": [
+        {
+          "source": "awm-qattina-dam-left-b00373",
+          "article": "qattina-dam-awm-two-plates-1918",
+          "detail": "يظهر القطاع الأيسر والحافة الحجرية والجانب المقابل للبحيرة."
+        },
+        {
+          "source": "awm-qattina-dam-right-b00374",
+          "article": "qattina-dam-awm-two-plates-1918",
+          "detail": "يستمر خط الحافة الحجرية ويظهر سطح البحيرة بوضوح أكبر."
+        }
+      ],
+      "conclusion": "يعين ملف B00373P ترتيب السالبين في بانوراما رقمية. وتحتاج مطابقة الفتحات والبرج إلى مخطط السد."
     }
   ]
 }

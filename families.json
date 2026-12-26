@@ -254,6 +254,24 @@
         "place": "homs",
         "source": "syrmh-husni-droubi-chamber-1935",
         "info": "يسجل النشر حسني دروبي مقرونًا بحمص في قائمة مرتبطة بمرسوم سنة ١٩٣٥، ويسمي غرفة دمشق في رأس الفقرة."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "ird-droubi-sindyaneh-hydrology-1998",
+        "info": "توقّع ورقة السنديانة في ندوة لوند سنة ١٩٩٨ باسم عبد الله الدروبي وزملائه، ويورد فهرس الجامعة الأميركية في بيروت اسمه في دراسة أخرى عن المياه."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "alraafed-homs-five-roads-basin",
+        "info": "تنسب القراءة المنشورة لصورة ساحة الطرق الخمسة إنشاء نافورة إلى رئاسة عبد الحميد الدروبي للبلدية في حدود سنة ١٩١٣."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "abdulhamid-droubi-lexicon",
+        "info": "تذكر ترجمة عبد الحميد باشا أشغال إصلاح الساقية ومراقبتها وخطوات إعداد مشروع جلب ماء العاصي والكهرباء لحمص."
       }
     ],
     "articles": [
@@ -281,7 +299,10 @@
       "salma-dad-afaf-hind-droubi-land-reform",
       "homs-ramadan-qanaqat-droubi-akhras",
       "homs-khan-abdulhamid-droubi-bab-houd",
-      "husni-droubi-chamber-1935"
+      "husni-droubi-chamber-1935",
+      "abdallah-droubi-sindyaneh-1998",
+      "homs-five-roads-fountain-droubi",
+      "abdulhamid-droubi-canal-maintenance-and-water-plan"
     ],
     "see": []
   },
@@ -421,6 +442,12 @@
         "place": "homs",
         "source": "homschamber-exhibition-city-waer",
         "info": "تسمي غرفة التجارة الجهة المنفذة لمبنى المعارض «أخرس وأبو خاطر»، وتؤرخ تسليمها المبنى إلى نهاية ٢٠١١."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "maia-akhras-village-one-1975",
+        "info": "يحمل قيد «قرية رقم ١» اسم غياث الأخرس وسنة ١٩٧٥ في مراجعة المركز الثقافي العراقي. ويؤيد الفهرس الجامعي تاريخ المعرض في لندن سنة ١٩٧٨."
       }
     ],
     "articles": [
@@ -440,7 +467,8 @@
       "homs-ramadan-qanaqat-droubi-akhras",
       "ghayath-akhras-homs-early-studios",
       "ghayath-akhras-homs-group-kamel-2009",
-      "homs-waer-exhibition-city-2003-2017"
+      "homs-waer-exhibition-city-2003-2017",
+      "ghayath-akhras-village-one-london-1978"
     ],
     "see": []
   }

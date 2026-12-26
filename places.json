@@ -164,7 +164,25 @@
       "homs-kuttab-recitation-khatma",
       "homs-street-games-found-materials",
       "homs-baliqa-bus-station-1964-1965",
-      "homs-national-hospital-reopening-2018-2023"
+      "homs-national-hospital-reopening-2018-2023",
+      "qattina-dam-awm-two-plates-1918",
+      "homs-orontes-crossing-mills-road-report",
+      "homs-summer-irrigation-atlas-1985-2010",
+      "homs-al-fahm-waqf-garden-water-1810",
+      "homs-kharkhar-mill-wheat-plots-1886",
+      "homs-bab-sbaa-vineyards-1886",
+      "upper-orontes-channel-nabi-noah-shr14",
+      "homs-five-roads-fountain-droubi",
+      "homs-garden-land-tenancy-boissiere",
+      "abdallah-droubi-sindyaneh-1998",
+      "ghayath-akhras-village-one-london-1978",
+      "abdulhamid-droubi-canal-maintenance-and-water-plan",
+      "homs-fruit-vendors-railway-station",
+      "homs-orontes-matson-negative-00160",
+      "homs-irrigation-works-ten-years-gibert",
+      "homs-irrigated-land-water-sources-escwa-2019",
+      "homs-rastan-cadastre-levelling-1935",
+      "homs-medieval-water-journey-and-geography"
     ],
     "sources": [
       "yaqut-homs",
@@ -396,7 +414,31 @@
       "moogagate-homs-winter-1964-baliqa",
       "syrmh-baliqa-bus-photo-1965",
       "syriahome-sana-homs-national-hospital-2023",
-      "feneks-homs-hospital-opening-2023"
+      "feneks-homs-hospital-opening-2023",
+      "awm-qattina-dam-left-b00373",
+      "awm-qattina-dam-right-b00374",
+      "awm-qattina-dam-composite-b00373p",
+      "awm-al-orontes-crossing-route-1918",
+      "orontes-atlas-summer-irrigation-maps",
+      "gueno-al-fahm-garden-1810",
+      "gueno-kharkhar-mill-gardens-1886",
+      "gueno-bab-sbaa-vines-1886",
+      "philip-bradbury-channel-shr14",
+      "alraafed-homs-five-roads-basin",
+      "ifpo-boissiere-gardeners-2005",
+      "ird-droubi-sindyaneh-hydrology-1998",
+      "ird-sindyaneh-reservoir-sheet",
+      "aub-abdallah-droubi-water-policy-study",
+      "maia-akhras-village-one-1975",
+      "nyu-contemporary-arab-graphics-1978-finding-aid",
+      "loc-homs-station-fruit-vendors-2019695894",
+      "loc-homs-station-view-matpc-02146",
+      "loc-orontes-homs-matpc-00160",
+      "homsonline-orontes-river-image-index",
+      "persee-gibert-homs-irrigation-1949",
+      "escwa-homs-irrigation-water-sources-2019",
+      "frmae-homs-rastan-levelling-1935",
+      "ksu-jabajki-medieval-homs-water-passages"
     ],
     "questions": [
       "aboud-prints",
@@ -539,7 +581,25 @@
       "homs-kuttab-recitation-khatma-evidence",
       "homs-street-games-found-materials-evidence",
       "homs-baliqa-bus-station-1964-1965-evidence",
-      "homs-national-hospital-reopening-2018-2023-evidence"
+      "homs-national-hospital-reopening-2018-2023-evidence",
+      "qattina-dam-awm-two-plates-1918-evidence",
+      "homs-orontes-crossing-mills-road-report-evidence",
+      "homs-summer-irrigation-atlas-1985-2010-evidence",
+      "homs-al-fahm-waqf-garden-water-1810-evidence",
+      "homs-kharkhar-mill-wheat-plots-1886-evidence",
+      "homs-bab-sbaa-vineyards-1886-evidence",
+      "upper-orontes-channel-nabi-noah-shr14-evidence",
+      "homs-five-roads-fountain-droubi-evidence",
+      "homs-garden-land-tenancy-boissiere-evidence",
+      "abdallah-droubi-sindyaneh-1998-evidence",
+      "ghayath-akhras-village-one-london-1978-evidence",
+      "abdulhamid-droubi-canal-maintenance-and-water-plan-evidence",
+      "homs-fruit-vendors-railway-station-evidence",
+      "homs-orontes-matson-negative-00160-evidence",
+      "homs-irrigation-works-ten-years-gibert-evidence",
+      "homs-irrigated-land-water-sources-escwa-2019-evidence",
+      "homs-rastan-cadastre-levelling-1935-evidence",
+      "homs-medieval-water-journey-and-geography-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -661,16 +721,39 @@
       "bahiri-mimas-and-homs-gardens",
       "homs-mujahidiya-canal-photo-sequence",
       "upper-orontes-watermills-field-survey",
-      "rastan-noria-1930-aqueduct"
+      "rastan-noria-1930-aqueduct",
+      "qattina-dam-awm-two-plates-1918",
+      "homs-summer-irrigation-atlas-1985-2010",
+      "homs-al-fahm-waqf-garden-water-1810",
+      "homs-orontes-matson-negative-00160",
+      "upper-orontes-channel-nabi-noah-shr14",
+      "homs-medieval-water-journey-and-geography"
     ],
     "sources": [
       "yaqut-homs",
       "boissiere-gardens",
-      "bell-diary-homs-1905"
+      "bell-diary-homs-1905",
+      "awm-qattina-dam-left-b00373",
+      "awm-qattina-dam-right-b00374",
+      "awm-qattina-dam-composite-b00373p",
+      "berchem-fatio-qattina-1895-route",
+      "orontes-atlas-homs-hama-irrigation",
+      "orontes-atlas-summer-irrigation-maps",
+      "gueno-al-fahm-garden-1810",
+      "loc-orontes-homs-matpc-00160",
+      "homsonline-orontes-river-image-index",
+      "philip-bradbury-channel-shr14",
+      "ksu-jabajki-medieval-homs-water-passages"
     ],
     "questions": [
       "orontes-channels",
-      "bell-marj-water-structures"
+      "bell-marj-water-structures",
+      "qattina-dam-awm-two-plates-1918-evidence",
+      "homs-summer-irrigation-atlas-1985-2010-evidence",
+      "homs-al-fahm-waqf-garden-water-1810-evidence",
+      "homs-orontes-matson-negative-00160-evidence",
+      "upper-orontes-channel-nabi-noah-shr14-evidence",
+      "homs-medieval-water-journey-and-geography-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -809,20 +892,28 @@
       "qattina-dam-phases",
       "upper-orontes-tells-and-offsite",
       "qattina-dam-fatio-visit-1895",
-      "homs-hama-main-irrigation-canal"
+      "homs-hama-main-irrigation-canal",
+      "qattina-dam-awm-two-plates-1918",
+      "homs-irrigation-works-ten-years-gibert"
     ],
     "sources": [
       "qattina-dam-ads",
       "homs-archaeology-lev-2005",
       "berchem-fatio-qattina-1895-route",
       "orontes-atlas-homs-irrigation",
-      "orontes-atlas-homs-hama-irrigation"
+      "orontes-atlas-homs-hama-irrigation",
+      "awm-qattina-dam-left-b00373",
+      "awm-qattina-dam-right-b00374",
+      "awm-qattina-dam-composite-b00373p",
+      "persee-gibert-homs-irrigation-1949"
     ],
     "questions": [
       "qattina-dam-building-date",
       "upper-orontes-survey-coverage",
       "qattina-dam-fatio-visit-1895-evidence",
-      "homs-hama-main-irrigation-canal-evidence"
+      "homs-hama-main-irrigation-canal-evidence",
+      "qattina-dam-awm-two-plates-1918-evidence",
+      "homs-irrigation-works-ten-years-gibert-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -1665,6 +1756,78 @@
     "questions": [
       "homs-maqbi-roof-stone-shops-evidence",
       "homs-silk-qaysariyya-weaving-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-al-fahm-garden",
+    "name": "بستان الفهم في أرض السباعية",
+    "aliases": [
+      "بستان الفهم",
+      "أرض السباعية"
+    ],
+    "kind": "بستان تاريخي",
+    "description": "ينسب نقل وثيقة شراء البستان إلى موضع على العاصي خارج حمص، ويسمي مجرى السقاية على وجه عام.",
+    "precision": "تعيين نصي في نطاق البساتين خارج المدينة. يلزم سند يحدد معالم الحدود.",
+    "area": "near",
+    "articles": [
+      "homs-al-fahm-waqf-garden-water-1810"
+    ],
+    "sources": [
+      "gueno-al-fahm-garden-1810",
+      "boissiere-gardens"
+    ],
+    "questions": [
+      "homs-al-fahm-waqf-garden-water-1810-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "assy-sindyaneh-reservoir",
+    "name": "خزان وادي السنديانة",
+    "aliases": [
+      "السنديانة",
+      "Sindyaneh Wadi Basin"
+    ],
+    "kind": "خزان مياه",
+    "description": "تضع الدراسة الميدانية الخزان ضمن حوض العاصي وتصف رصد مياهه واستعمالها للري.",
+    "precision": "تعيين وفق بطاقة الخزان في الورقة، وتُطلب مقابلة إحداثيات المصدر بمرجع خرائطي.",
+    "area": "far",
+    "articles": [
+      "abdallah-droubi-sindyaneh-1998"
+    ],
+    "sources": [
+      "ird-droubi-sindyaneh-hydrology-1998",
+      "ird-sindyaneh-reservoir-sheet",
+      "aub-abdallah-droubi-water-policy-study"
+    ],
+    "questions": [
+      "abdallah-droubi-sindyaneh-1998-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "sh-r14-nabi-noah-channel",
+    "name": "القناة قرب تل سفينة النبي نوح",
+    "aliases": [
+      "تل سفينة النبي نوح",
+      "SHR 14"
+    ],
+    "kind": "موضع مسح أثري",
+    "description": "تظهر في مسح أعالي العاصي قناة تنعطف حول موضع التل ومقطع ردم دُرس جنوبه.",
+    "precision": "تعيين على خريطة الدراسة. بقي تحديد مأخذ القناة القديم قيد التحقيق.",
+    "area": "near",
+    "articles": [
+      "upper-orontes-channel-nabi-noah-shr14"
+    ],
+    "sources": [
+      "philip-bradbury-channel-shr14"
+    ],
+    "questions": [
+      "upper-orontes-channel-nabi-noah-shr14-evidence"
     ],
     "lat": null,
     "lon": null

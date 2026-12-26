@@ -388,5 +388,20 @@
     },
     "synthesis": "يحدد الفهرس نسختين من اللوحة NI-37-xiii-4a. ويلزم فحص صورة كل نسخة لتمييز علاماتها ومنشآتها.",
     "followup": "homs-topographic-maps-1934-1942-evidence"
+  },
+  {
+    "id": "qattina-fatio-and-awm-comparison",
+    "title": "وصف سدّ قطّينة سنة ١٨٩٥ وتصويره سنة ١٩١٨",
+    "question": "ما الذي يضيفه كل شاهد إلى وصف شكل السدّ؟",
+    "left": {
+      "source": "berchem-fatio-qattina-1895-route",
+      "finding": "يصف المارّان مخارج الماء وموضع برج أثناء المسير."
+    },
+    "right": {
+      "source": "awm-qattina-dam-left-b00373",
+      "finding": "يظهر السالب الأيسر شكل الحافة الحجرية والبحيرة وراءها."
+    },
+    "synthesis": "تقع المعاينتان قبل أعمال التعلية الحديثة، ويُطلب مخطط يحدد مواضع المخارج التي وردت في الرحلة.",
+    "followup": "qattina-dam-awm-two-plates-1918-evidence"
   }
 ]

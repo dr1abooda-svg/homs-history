@@ -997,6 +997,75 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdallah-droubi-sindyaneh-1998-professional-record",
+      "section": "people",
+      "profile": "abdallah-droubi-water-researcher",
+      "text": "توقّع ورقة السنديانة في ندوة لوند سنة ١٩٩٨ باسم عبد الله الدروبي وزملائه، ويورد فهرس الجامعة الأميركية في بيروت اسمه في دراسة أخرى عن المياه.",
+      "refs": [
+        "ird-droubi-sindyaneh-hydrology-1998",
+        "aub-abdallah-droubi-water-policy-study"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "يُبحث عن ترجمة مهنية توجه تحقيق صلته بحمص. وتحتاج صلته بأفراد أسرة بعينها إلى شاهد.",
+        "question": "abdallah-droubi-sindyaneh-1998-evidence",
+        "witnesses": [
+          {
+            "source": "ird-droubi-sindyaneh-hydrology-1998",
+            "type": "original",
+            "locator": "ص ١ الرقمية وصفحة الخصائص، ندوة لوند، ٢٩ حزيران–٢ تموز"
+          },
+          {
+            "source": "aub-abdallah-droubi-water-policy-study",
+            "type": "catalogue",
+            "locator": "حقل المؤلف Droubi, Abdallah والسجل Syria: Climate Change, Water and the Policy-Making Process"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdulhamid-droubi-basin-and-fountain",
+      "section": "places",
+      "profile": "abdulhamid-droubi",
+      "text": "تنسب القراءة المنشورة لصورة ساحة الطرق الخمسة إنشاء نافورة إلى رئاسة عبد الحميد الدروبي للبلدية في حدود سنة ١٩١٣.",
+      "refs": [
+        "alraafed-homs-five-roads-basin"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب صورة النافورة أو محضر البلدية لتعيين تاريخها وشكلها وموقعها.",
+        "question": "homs-five-roads-fountain-droubi-evidence",
+        "witnesses": [
+          {
+            "source": "alraafed-homs-five-roads-basin",
+            "type": "text",
+            "locator": "«حمص ١٩٠٢»، شرح البركة والموقع والنافورة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdulhamid-droubi-canal-and-water-plan",
+      "section": "history",
+      "profile": "abdulhamid-droubi",
+      "text": "تذكر ترجمة عبد الحميد باشا أشغال إصلاح الساقية ومراقبتها وخطوات إعداد مشروع جلب ماء العاصي والكهرباء لحمص.",
+      "refs": [
+        "abdulhamid-droubi-lexicon"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُفحص محاضر الأشغال ومراسلات التكليف، وتبقى الصلة بين اقتراحه ولجنة محيي الدين اللاحقة قيد التحقيق.",
+        "question": "abdulhamid-droubi-canal-maintenance-and-water-plan-evidence",
+        "witnesses": [
+          {
+            "source": "abdulhamid-droubi-lexicon",
+            "type": "text",
+            "locator": "الموجز، تعييناته، خلافه مع قائمقام حمص، فترات البلدية، والحواشي ١–٢١"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1651,6 +1720,33 @@
             "source": "homschamber-exhibition-city-waer",
             "type": "text",
             "locator": "فقرة تأسيس الشركة والعقار ٥٠٢ ثم مراحل ٢٠١١–٢٠١٧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-village-one-1975-and-1978",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "يحمل قيد «قرية رقم ١» اسم غياث الأخرس وسنة ١٩٧٥ في مراجعة المركز الثقافي العراقي. ويؤيد الفهرس الجامعي تاريخ المعرض في لندن سنة ١٩٧٨.",
+      "refs": [
+        "maia-akhras-village-one-1975",
+        "nyu-contemporary-arab-graphics-1978-finding-aid"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُطلب صفحة كاتالوغ ١٩٧٨ الأولى وتُراجع مسألة اتجاه القياس والموضوع الجغرافي للعمل.",
+        "question": "ghayath-akhras-village-one-london-1978-evidence",
+        "witnesses": [
+          {
+            "source": "maia-akhras-village-one-1975",
+            "type": "original",
+            "locator": "قسم Contemporary Arab Graphics — 1978، قيد G. Akhras"
+          },
+          {
+            "source": "nyu-contemporary-arab-graphics-1978-finding-aid",
+            "type": "catalogue",
+            "locator": "Series I: Exhibition Materials، ملف Contemporary Arab Graphics"
           }
         ]
       }

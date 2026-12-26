@@ -125,7 +125,8 @@
       "muhyiddin-droubi-biography",
       "bahiri-homs-new-street-1902",
       "thamarat-411-homs-roads",
-      "ottoman-national-roads-company-account"
+      "ottoman-national-roads-company-account",
+      "alraafed-homs-five-roads-basin"
     ],
     "places": [
       "homs",
@@ -140,7 +141,9 @@
       "nebi-mend-bell-route",
       "muhyiddin-droubi-municipal-service",
       "bahiri-droubi-new-street",
-      "droubi-national-roads-1883"
+      "droubi-national-roads-1883",
+      "homs-five-roads-fountain-droubi",
+      "abdulhamid-droubi-canal-maintenance-and-water-plan"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -1157,13 +1160,16 @@
       "masa-ghayath-akhras-brochure-783",
       "masa-ghayath-akhras-invitation-784",
       "aljasrah-ghayath-akhras-homs-studios",
-      "discover-syria-homs-group-akhras-2009"
+      "discover-syria-homs-group-akhras-2009",
+      "maia-akhras-village-one-1975",
+      "nyu-contemporary-arab-graphics-1978-finding-aid"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
       "ghayath-akhras-atassi-exhibition-1993",
       "ghayath-akhras-homs-early-studios",
-      "ghayath-akhras-homs-group-kamel-2009"
+      "ghayath-akhras-homs-group-kamel-2009",
+      "ghayath-akhras-village-one-london-1978"
     ],
     "places": [
       "homs",
@@ -1172,7 +1178,8 @@
     "events": [
       "ghayath-akhras-print-pair-1965",
       "atassi-akhras-exhibition-1993",
-      "homs-group-tribute-akhras-2009"
+      "homs-group-tribute-akhras-2009",
+      "london-arab-graphics-akhras-1978"
     ],
     "links": []
   },
@@ -1329,5 +1336,32 @@
     ],
     "events": [],
     "links": []
+  },
+  {
+    "id": "abdallah-droubi-water-researcher",
+    "name": "عبد الله الدروبي، باحث المياه",
+    "aliases": [
+      "عبد الله الدروبي",
+      "Abdallah Droubi"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "refs": [
+      "ird-droubi-sindyaneh-hydrology-1998",
+      "ird-sindyaneh-reservoir-sheet",
+      "aub-abdallah-droubi-water-policy-study"
+    ],
+    "places": [
+      "assy-sindyaneh-reservoir"
+    ],
+    "articles": [
+      "abdallah-droubi-sindyaneh-1998"
+    ],
+    "events": [
+      "sindyaneh-lund-hydrology-1998"
+    ],
+    "links": [],
+    "summary": "باحث يرد اسمه منسوبًا إلى قسم الموارد المائية في أكساد في ورقة السنديانة المقدمة في لوند سنة ١٩٩٨.",
+    "relation": "تعيّن المراجع اسمه وعمله الميداني. ويُطلب شاهد سيرة أو نسب لتحديد أي صلة بملفات أسر الدروبي في حمص."
   }
 ]
