@@ -302,6 +302,12 @@
         "place": "homs",
         "source": "isam-homs-commerce-court-1294-110",
         "info": "تتكرر صيغة «الحاج سليم أفندي» ضمن أعضاء المحكمة في حوليات ١٢٩٤–١٢٩٦هـ. ويعرّفه نشر الغرفة بسليم آغا الدروبي."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "isam-homs-commerce-industry-municipality-1318",
+        "info": "تحمل حولية ١٣١٨هـ اسم «شيخ سعيد أفندي» ضمن أعضاء غرفة التجارة والزراعة. ويعينه نشر الغرفة باسم سعيد الدروبي، وتؤيد المقابلة أسماء الرئيس والأعضاء الآخرين."
       }
     ],
     "articles": [
@@ -336,7 +342,8 @@
       "khalil-droubi-qafilah-preservation-2026",
       "sami-droubi-dostoevsky-cairo-1967-edition",
       "alaeddin-droubi-cabinet-dates-july-1920",
-      "droubi-homs-trade-court-salname-1294-1296"
+      "droubi-homs-trade-court-salname-1294-1296",
+      "said-droubi-commerce-agriculture-salname-1318"
     ],
     "see": []
   },
@@ -512,6 +519,18 @@
         "place": "homs",
         "source": "atassi-damascus-art-associations-ghayath-siwann",
         "info": "تنسب دراسة الجمعيات الفنية إدارة صالة صيوان إلى غياث الأخرس ومنى الأسطواني، وتورد معرضًا أقيم فيها سنة ١٩٦٥."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "artsyria-ghayath-akhras-visual-arts-workshop",
+        "info": "يسمي تقرير اتحاد الفنانين التشكيليين غياث الأخرس رئيسًا لمجلس إدارة المركز الوطني للفنون البصرية، وتعرض مقابلته الصحفية دوره في برنامج الورش بدمشق."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-thanks-1877-yee-68-33-first-leaf",
+        "info": "تظهر صفوف أختام التجار في أصل الورقة العربية Y.EE. 68/33. واسم أحمد الأخرس في قراءة الناشر، ويُطلب تعيين خاتمه في الأصل."
       }
     ],
     "articles": [
@@ -537,7 +556,8 @@
       "ghayath-akhras-printmaking-teaching",
       "jamil-akhras-homs-agriculture-tour-1947",
       "ghayath-akhras-group-of-ten-dates",
-      "ghayath-akhras-mouna-ostiwani-siwann-gallery"
+      "ghayath-akhras-mouna-ostiwani-siwann-gallery",
+      "ghayath-akhras-national-visual-arts-center"
     ],
     "see": []
   }

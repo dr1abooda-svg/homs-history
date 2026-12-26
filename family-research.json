@@ -1225,6 +1225,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "said-droubi-abbreviated-1318-commerce-roster",
+      "section": "people",
+      "profile": "said-droubi-chamber",
+      "text": "تحمل حولية ١٣١٨هـ اسم «شيخ سعيد أفندي» ضمن أعضاء غرفة التجارة والزراعة. ويعينه نشر الغرفة باسم سعيد الدروبي، وتؤيد المقابلة أسماء الرئيس والأعضاء الآخرين.",
+      "refs": [
+        "isam-homs-commerce-industry-municipality-1318",
+        "homs-chamber-trade-lists"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "الأصل يسمّي العضو بصيغة مختصرة. يلزم شاهد باسم الأب واللقب في سجل أو ختم لتعزيز تعيين الشخص وفرعه.",
+        "question": "said-droubi-commerce-agriculture-salname-1318-evidence",
+        "witnesses": [
+          {
+            "source": "isam-homs-commerce-industry-municipality-1318",
+            "type": "original",
+            "locator": "الدفعة ٣٢، ص ١٩٩ مطبوعة وص ١٩٧ رقمية، ثلاثة جداول متتالية"
+          },
+          {
+            "source": "homs-chamber-trade-lists",
+            "type": "text",
+            "locator": "جدول المحكمة، وجداول رؤساء الغرفة، والمراجع أسفل البحث"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2041,6 +2068,60 @@
             "source": "atassi-damascus-art-associations-ghayath-siwann",
             "type": "text",
             "locator": "قسم الغاليريهات الأولى وفقرات «مجموعة العشرة» وصورة أرشيف عبد القادر الأرناؤوط"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-visual-arts-chair-workshop-2017",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "يسمي تقرير اتحاد الفنانين التشكيليين غياث الأخرس رئيسًا لمجلس إدارة المركز الوطني للفنون البصرية، وتعرض مقابلته الصحفية دوره في برنامج الورش بدمشق.",
+      "refs": [
+        "artsyria-ghayath-akhras-visual-arts-workshop",
+        "alwatan-ghayath-akhras-visual-arts-interview-2016"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تثبت صفة رئاسة المجلس كما وردت في تقرير الورشة. تحديد بداية التكليف ونهايته متعلق بقرارات الوزارة أو محاضر المركز.",
+        "question": "ghayath-akhras-national-visual-arts-center-evidence",
+        "witnesses": [
+          {
+            "source": "artsyria-ghayath-akhras-visual-arts-workshop",
+            "type": "text",
+            "locator": "المتن، عدد المشاركين وتصريح رئيس مجلس الإدارة"
+          },
+          {
+            "source": "alwatan-ghayath-akhras-visual-arts-interview-2016",
+            "type": "text",
+            "locator": "المتن عن تأسيس المركز ونظامه الداخلي وبرنامج الورش"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ahmad-akhras-thanks-1877-original-leaf",
+      "section": "history",
+      "profile": "ahmad-akhras-1877",
+      "text": "عُوينت الورقة العربية Y.EE. 68/33 وتكرار وصف تاجر فوق صفوف الأختام. تذكر قراءة النص المنشورة أحمد الأخرس في هذه المجموعة.",
+      "refs": [
+        "boa-homs-thanks-1877-yee-68-33-first-leaf",
+        "homs-ottoman-petitions-1877"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تحتاج نسبة الاسم في التفريغ إلى تعيين موضع الختم الفردي وقراءة أحرفه. ويبقى وصل التاجر بأصحاب اللقب في الوثائق اللاحقة قيد التحقيق.",
+        "question": "ahmad-akhras-1877-seal",
+        "witnesses": [
+          {
+            "source": "boa-homs-thanks-1877-yee-68-33-first-leaf",
+            "type": "original",
+            "locator": "Y.EE. 68/33، الورقة المرقمة ١ أسفل اليمين، صفوف الأختام تحت متن العربية"
+          },
+          {
+            "source": "homs-ottoman-petitions-1877",
+            "type": "text",
+            "locator": "Y.EE. 68/33 · الورقتان ١ و٢ · فقرتا التجار والمخاتير في قراءة الكتاب العربي"
           }
         ]
       }

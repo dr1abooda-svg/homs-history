@@ -1397,5 +1397,59 @@
     "places": [],
     "article": "ghayath-akhras-mouna-ostiwani-siwann-gallery",
     "question": "ghayath-akhras-mouna-ostiwani-siwann-gallery-evidence"
+  },
+  {
+    "id": "homs-aerial-photo-ifpo-21535-1933",
+    "title": "التقاط صورة جوية لحمص تحمل رقم Ifpo-21535",
+    "date": "١٠ أيار ١٩٣٣",
+    "sort": 1933.36,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "قراءة هامش الصورة ومراجعة تعريف المعلم",
+    "description": "يَظهر اسم حمص وتاريخ الالتقاط على حافة السالب.",
+    "source": "commons-ifpo-homs-aerial-21535-1933",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-aerial-1933-ifpo-21535",
+    "question": "homs-aerial-1933-ifpo-21535-evidence",
+    "iso": "1933-05-10"
+  },
+  {
+    "id": "homs-childrens-old-market-heritage-tour-2026",
+    "title": "جولة صناع الأثر في حمص القديمة",
+    "date": "٣٠ تموز ٢٠٢٦",
+    "sort": 2026.58,
+    "precision": "day",
+    "period": "recent",
+    "axis": "daily",
+    "topic": "تعليم التراث في الموقع",
+    "description": "شملت الجولة فروعًا من السوق المسقوف والحمام العثماني.",
+    "source": "sana-homs-heritage-walk-children-2026",
+    "where": "حمص القديمة",
+    "places": [
+      "homs-maqbi-market"
+    ],
+    "article": "homs-childrens-heritage-walk-2026",
+    "question": "homs-childrens-heritage-walk-2026-evidence",
+    "iso": "2026-07-30"
+  },
+  {
+    "id": "ghayath-akhras-visual-center-infographic-workshop-2017",
+    "title": "عرض نتائج ورشة الإنفوغرافيك",
+    "date": "كانون الأول ٢٠١٧، تاريخ تغطية العرض",
+    "sort": 2017.95,
+    "precision": "month",
+    "period": "recent",
+    "axis": "people",
+    "topic": "رئاسة مجلس الإدارة وبرنامج الفنانين الشباب",
+    "description": "نشرت تغطية ١٢ كانون الأول صفة غياث الأخرس رئيسًا لمجلس الإدارة خلال عرض أعمال الورشة.",
+    "source": "artsyria-ghayath-akhras-visual-arts-workshop",
+    "where": "دمشق",
+    "places": [],
+    "article": "ghayath-akhras-national-visual-arts-center",
+    "question": "ghayath-akhras-national-visual-arts-center-evidence"
   }
 ]

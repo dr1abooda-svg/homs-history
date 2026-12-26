@@ -586,5 +586,42 @@
     "people": [
       "ghayath-akhras"
     ]
+  },
+  {
+    "id": "homs-arts-industry-chamber-1318",
+    "title": "غرفة الصنائع في حمص",
+    "type": "غرفة مهنية في حولية عثمانية",
+    "summary": "يُفرد قيد ١٣١٨هـ جدولًا لغرفة الصنائع يسمي رئيسًا وأربعة أعضاء.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-arts-and-industry-chamber-salname-1318"
+    ],
+    "docs": [
+      "isam-homs-commerce-industry-municipality-1318"
+    ],
+    "events": [],
+    "people": []
+  },
+  {
+    "id": "damascus-national-visual-arts-center",
+    "title": "المركز الوطني للفنون البصرية",
+    "type": "مركز ثقافي",
+    "summary": "توثق المصادر برنامج ورش الفنانين وصفة غياث الأخرس في مجلس إدارة المركز.",
+    "places": [],
+    "articles": [
+      "ghayath-akhras-national-visual-arts-center"
+    ],
+    "docs": [
+      "alwatan-ghayath-akhras-visual-arts-interview-2016",
+      "artsyria-ghayath-akhras-visual-arts-workshop"
+    ],
+    "events": [
+      "ghayath-akhras-visual-center-infographic-workshop-2017"
+    ],
+    "people": [
+      "ghayath-akhras"
+    ]
   }
 ]

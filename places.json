@@ -199,7 +199,13 @@
       "homs-souk-reopening-statistics-2011-2025",
       "ghayath-akhras-group-of-ten-dates",
       "ghayath-akhras-mouna-ostiwani-siwann-gallery",
-      "homs-tailoring-workshop-machine-2023"
+      "homs-tailoring-workshop-machine-2023",
+      "said-droubi-commerce-agriculture-salname-1318",
+      "homs-arts-and-industry-chamber-salname-1318",
+      "homs-municipal-council-salname-1318",
+      "homs-aerial-1933-ifpo-21535",
+      "emesa-jundi-bath-drains-and-rescue-1991",
+      "homs-coppersmith-engraving-hand-tools"
     ],
     "sources": [
       "yaqut-homs",
@@ -482,7 +488,13 @@
       "atassi-damascus-art-associations-ghayath-siwann",
       "mathaf-arnaout-artists-group-background",
       "undp-homs-tailoring-workshop-story-2023",
-      "albayan-homs-gold-tailors-and-silk-2001"
+      "albayan-homs-gold-tailors-and-silk-2001",
+      "isam-homs-commerce-industry-municipality-1318",
+      "commons-ifpo-homs-aerial-21535-1933",
+      "matson-mosque",
+      "arabency-emesa-jundi-bath-rescue-1991",
+      "alkhabar-homs-coppersmith-engraver-2026",
+      "aleqt-homs-traditional-crafts-2009"
     ],
     "questions": [
       "aboud-prints",
@@ -660,7 +672,13 @@
       "homs-souk-reopening-statistics-2011-2025-evidence",
       "ghayath-akhras-group-of-ten-dates-evidence",
       "ghayath-akhras-mouna-ostiwani-siwann-gallery-evidence",
-      "homs-tailoring-workshop-machine-2023-evidence"
+      "homs-tailoring-workshop-machine-2023-evidence",
+      "said-droubi-commerce-agriculture-salname-1318-evidence",
+      "homs-arts-and-industry-chamber-salname-1318-evidence",
+      "homs-municipal-council-salname-1318-evidence",
+      "homs-aerial-1933-ifpo-21535-evidence",
+      "emesa-jundi-bath-drains-and-rescue-1991-evidence",
+      "homs-coppersmith-engraving-hand-tools-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -722,18 +740,22 @@
     "articles": [
       "mosque-photographs",
       "droubi-palace-and-municipality",
-      "homs-khalid-northern-suburb-ottoman"
+      "homs-khalid-northern-suburb-ottoman",
+      "homs-aerial-1933-ifpo-21535"
     ],
     "sources": [
       "matson-mosque",
       "sha-mosque",
       "abdulhamid-droubi-lexicon",
       "gueno-homs-urban-gardens-court-records",
-      "berchem-fatio-qattina-1895-route"
+      "berchem-fatio-qattina-1895-route",
+      "commons-ifpo-homs-aerial-21535-1933",
+      "kassouha-homs-expansion-maps"
     ],
     "questions": [
       "mosque-dating",
-      "homs-khalid-northern-suburb-ottoman-evidence"
+      "homs-khalid-northern-suburb-ottoman-evidence",
+      "homs-aerial-1933-ifpo-21535-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1924,7 +1946,12 @@
       "homs-trade-committees-restoration-2025-2026",
       "homs-souk-reopening-statistics-2011-2025",
       "homs-souk-goldsmith-bath-and-passages-2026",
-      "homs-fur-market-roof-material-2025"
+      "homs-fur-market-roof-material-2025",
+      "homs-kandarji-stone-arches-2025",
+      "homs-market-bath-furnace-and-water-path",
+      "homs-childrens-heritage-walk-2026",
+      "homs-covered-market-stall-locations-2026",
+      "homs-zayn-abidin-sibat-market-crossing"
     ],
     "sources": [
       "sana-homs-maqbi-market-structure",
@@ -1938,7 +1965,14 @@
       "sana-homs-market-shops-counts-2025",
       "rebuilding-syria-homs-market-committee-2026",
       "syriatv-homs-goldsmith-bath-and-passages-2026",
-      "albayan-homs-gold-tailors-and-silk-2001"
+      "albayan-homs-gold-tailors-and-silk-2001",
+      "snacksyrian-homs-baths-furnace-and-water",
+      "zaman-rabahiya-homs-hammam-al-othmani-2007",
+      "sana-homs-heritage-walk-children-2026",
+      "sana-homs-old-souks-trade-specialties",
+      "ouruba-homs-covered-market-stalls-2026",
+      "ouruba-zayn-abidin-sibat-bab-hud-2026",
+      "syrmh-zayn-abidin-sibat-photo-1950s"
     ],
     "questions": [
       "homs-maqbi-roof-stone-shops-evidence",
@@ -1948,7 +1982,12 @@
       "homs-trade-committees-restoration-2025-2026-evidence",
       "homs-souk-reopening-statistics-2011-2025-evidence",
       "homs-souk-goldsmith-bath-and-passages-2026-evidence",
-      "homs-fur-market-roof-material-2025-evidence"
+      "homs-fur-market-roof-material-2025-evidence",
+      "homs-kandarji-stone-arches-2025-evidence",
+      "homs-market-bath-furnace-and-water-path-evidence",
+      "homs-childrens-heritage-walk-2026-evidence",
+      "homs-covered-market-stall-locations-2026-evidence",
+      "homs-zayn-abidin-sibat-market-crossing-evidence"
     ],
     "lat": null,
     "lon": null
@@ -2255,7 +2294,10 @@
       "homs-textile-souk-south-gate-branches",
       "homs-goldsmith-souk-textile-bazarbashi-axis",
       "homs-asara-market-olive-press-name",
-      "homs-silk-souk-vaults-and-ventilation"
+      "homs-silk-souk-vaults-and-ventilation",
+      "homs-milan-embroidery-and-materials",
+      "homs-naddaf-handloom-shuttle-and-reed",
+      "homs-dibo-textile-piecework-and-cloth-trade"
     ],
     "sources": [
       "albayan-homs-nuri-covered-length-2001",
@@ -2264,14 +2306,21 @@
       "sha-nuri-entry",
       "sana-homs-old-souks-trade-specialties",
       "albayan-homs-gold-tailors-and-silk-2001",
-      "bazarbashi-souks-encyclopedia"
+      "bazarbashi-souks-encyclopedia",
+      "ouruba-homs-milan-embroidery-2026",
+      "ouruba-homs-naddaf-handloom-2026",
+      "zmo-homs-headscarf-belt-weavers-1989",
+      "feneks-homs-dibo-textile-trade-interview"
     ],
     "questions": [
       "homs-nuri-souk-2001-covered-section-evidence",
       "homs-textile-souk-south-gate-branches-evidence",
       "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
       "homs-asara-market-olive-press-name-evidence",
-      "homs-silk-souk-vaults-and-ventilation-evidence"
+      "homs-silk-souk-vaults-and-ventilation-evidence",
+      "homs-milan-embroidery-and-materials-evidence",
+      "homs-naddaf-handloom-shuttle-and-reed-evidence",
+      "homs-dibo-textile-piecework-and-cloth-trade-evidence"
     ],
     "lat": null,
     "lon": null
@@ -2334,5 +2383,29 @@
     ],
     "lat": null,
     "lon": null
+  },
+  {
+    "id": "homs-zayn-abidin-sibat",
+    "name": "سيباط زين العابدين عند باب هود",
+    "aliases": [
+      "سيباط الأديب",
+      "معبر سوق الحشيش"
+    ],
+    "kind": "ممر تاريخي",
+    "description": "عقد مبني من البازلت يصل شارع أبي العوف بسوق الحشيش غرب جامع القاسمي، بحسب الوصف المنشور.",
+    "precision": "وصف مكاني من شاهد. تبقى نقطة المعلم مرتبطة بمخطط أو مسح.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-zayn-abidin-sibat-market-crossing"
+    ],
+    "sources": [
+      "ouruba-zayn-abidin-sibat-bab-hud-2026",
+      "syrmh-zayn-abidin-sibat-photo-1950s"
+    ],
+    "questions": [
+      "homs-zayn-abidin-sibat-market-crossing-evidence"
+    ]
   }
 ]

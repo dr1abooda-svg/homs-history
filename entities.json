@@ -588,7 +588,8 @@
     "summary": "تضع القراءة المنشورة لكتاب شكر أهالي حمص سنة ١٨٧٧ اسمه ضمن مجموعة التجار.",
     "relation": "تعيين الختم والاسم الكامل وصلته بأصحاب اللقب اللاحقين قيد التحقيق.",
     "refs": [
-      "homs-ottoman-petitions-1877"
+      "homs-ottoman-petitions-1877",
+      "boa-homs-thanks-1877-yee-68-33-first-leaf"
     ],
     "places": [
       "homs"
@@ -637,13 +638,15 @@
     "summary": "يظهر اسمه في قائمة أعضاء غرفة الزراعة والتجارة في ١٨٩٩–١٩٠٠.",
     "relation": "يُطلب محضر الغرفة لتعيين اسم الأب وصلته بفروع الأسرة.",
     "refs": [
-      "homs-chamber-trade-lists"
+      "homs-chamber-trade-lists",
+      "isam-homs-commerce-industry-municipality-1318"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "droubi-merchants-and-chamber"
+      "droubi-merchants-and-chamber",
+      "said-droubi-commerce-agriculture-salname-1318"
     ],
     "events": [],
     "links": []
@@ -1190,7 +1193,9 @@
       "israk-syrian-printmaking-ghayath-teaching",
       "atassi-damascus-art-associations-ghayath-siwann",
       "mathaf-arnaout-artists-group-background",
-      "atassi-ghayath-akhras-group-of-ten-dates"
+      "atassi-ghayath-akhras-group-of-ten-dates",
+      "artsyria-ghayath-akhras-visual-arts-workshop",
+      "alwatan-ghayath-akhras-visual-arts-interview-2016"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1200,7 +1205,8 @@
       "ghayath-akhras-village-one-london-1978",
       "ghayath-akhras-printmaking-teaching",
       "ghayath-akhras-group-of-ten-dates",
-      "ghayath-akhras-mouna-ostiwani-siwann-gallery"
+      "ghayath-akhras-mouna-ostiwani-siwann-gallery",
+      "ghayath-akhras-national-visual-arts-center"
     ],
     "places": [
       "homs",
@@ -1210,7 +1216,8 @@
       "ghayath-akhras-print-pair-1965",
       "atassi-akhras-exhibition-1993",
       "homs-group-tribute-akhras-2009",
-      "london-arab-graphics-akhras-1978"
+      "london-arab-graphics-akhras-1978",
+      "ghayath-akhras-visual-center-infographic-workshop-2017"
     ],
     "links": []
   },
