@@ -328,5 +328,35 @@
     },
     "synthesis": "يقود معرّف كل بطاقة وقياسها إلى سجل قائم بذاته، ويشترك العملان في اسم الفنان وسنة التأريخ.",
     "followup": "ghayath-akhras-printmaking-1965-evidence"
+  },
+  {
+    "id": "ghayath-akhras-1993-invitation-date-fields",
+    "title": "المطوية وبطاقة الدعوة لمعرض غياث الأخرس",
+    "question": "أين يختلف تأريخ المادتين في فهرس المعرض؟",
+    "left": {
+      "source": "masa-ghayath-akhras-brochure-783",
+      "finding": "يتفق عنوان المطوية وحقل إنشائها على سنة ١٩٩٣."
+    },
+    "right": {
+      "source": "masa-ghayath-akhras-invitation-784",
+      "finding": "يسمي العنوان سنة ١٩٩٣، ويظهر 1994 في حقل الإنشاء."
+    },
+    "synthesis": "يرجح سجل الغاليري يوم ٤ تشرين الأول ١٩٩٣ للمعرض، ويظل معنى اختلاف حقل البطاقة مفتوحًا للتحقق.",
+    "followup": "ghayath-akhras-atassi-exhibition-1993-evidence"
+  },
+  {
+    "id": "louvre-homs-horus-two-materials",
+    "title": "مادتان لذكر حورس في فهرس اللوفر",
+    "question": "ما الذي يميز القيدين على الرغم من اشتراكهما في موضع العثور؟",
+    "left": {
+      "source": "louvre-emesa-isis-4176",
+      "finding": "تمثال قيشاني بطبقة خضراء وكتابة هيروغليفية."
+    },
+    "right": {
+      "source": "louvre-emesa-horus-11109",
+      "finding": "حربة برونزية مصبوبة بطريق اقتناء مختلف."
+    },
+    "synthesis": "تحفظ البطاقتان رقمَي جرد مستقلين. ويحتاج وصل اللقيتين في سياق واحد إلى معطيات عن مكان الكشف والطبقة.",
+    "followup": "emesa-louvre-isis-and-horus-catalogues-evidence"
   }
 ]

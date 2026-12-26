@@ -1144,23 +1144,29 @@
       "Ghayath Al Akhrass"
     ],
     "period": "modern",
-    "summary": "ولد في حمص سنة ١٩٣٧ بحسب سجلَّي دلول وألف نون، وحفظت مؤسسة دلول عملين من الحفر الطباعي مؤرخين إلى ١٩٦٥.",
+    "summary": "ولد في حمص سنة ١٩٣٧ بحسب سجلَّي دلول وألف نون، وحفظت مؤسسة دلول عملين من الحفر الطباعي مؤرخين إلى ١٩٦٥. ويؤرخ فهرس أتاسي معرضه إلى ٤ تشرين الأول ١٩٩٣.",
     "relation": "يخصص له فهرس الأسرة مدخلًا باسمه. وتبقى القرابة بالأخرس في القيود الأقدم قيد التحقيق.",
     "type": "شخص",
     "refs": [
       "dalloul-ghayath-akhras-artist-record",
       "dalloul-ghayath-untitled-1965-small",
       "dalloul-ghayath-untitled-1965-large",
-      "alefnooon-ghayath-akhras-printmaking"
+      "alefnooon-ghayath-akhras-printmaking",
+      "atassi-ghayath-akhras-1993-docket",
+      "atassi-gallery-history-archive",
+      "masa-ghayath-akhras-brochure-783",
+      "masa-ghayath-akhras-invitation-784"
     ],
     "articles": [
-      "ghayath-akhras-printmaking-1965"
+      "ghayath-akhras-printmaking-1965",
+      "ghayath-akhras-atassi-exhibition-1993"
     ],
     "places": [
       "homs"
     ],
     "events": [
-      "ghayath-akhras-print-pair-1965"
+      "ghayath-akhras-print-pair-1965",
+      "atassi-akhras-exhibition-1993"
     ],
     "links": []
   },
@@ -1185,6 +1191,113 @@
       "homs"
     ],
     "events": [],
+    "links": []
+  },
+  {
+    "id": "salma-sabri-droubi",
+    "name": "سلمى صبري الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "تذكر القائمة سلمى صبري الدروبي في البند ١٤٤. يذكر القيد شتاي وأبا دلي ودلبوز والأعور.",
+    "relation": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+    "type": "شخص",
+    "refs": [
+      "homs-land-reform-names"
+    ],
+    "articles": [
+      "salma-dad-afaf-hind-droubi-land-reform"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "dad-sabri-droubi",
+    "name": "دعد صبري الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "تذكر القائمة دعد صبري الدروبي في البند ١٥١. يذكر القيد دلبوز وأبا دلي وشتاي عيفير.",
+    "relation": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+    "type": "شخص",
+    "refs": [
+      "homs-land-reform-names"
+    ],
+    "articles": [
+      "salma-dad-afaf-hind-droubi-land-reform"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "afaf-sabri-droubi",
+    "name": "عفاف صبري الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "تذكر القائمة عفاف صبري الدروبي في البند ١٥٢. يذكر القيد دلبوز وأبا دلي وشتاي عيفير.",
+    "relation": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+    "type": "شخص",
+    "refs": [
+      "homs-land-reform-names"
+    ],
+    "articles": [
+      "salma-dad-afaf-hind-droubi-land-reform"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "hind-sabri-droubi",
+    "name": "هند صبري الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "تذكر القائمة هند صبري الدروبي في البند ١٥٣. يذكر القيد دلبوز، وتظهر صيغة «شتاي أبو دلي» كما في القائمة المنشورة.",
+    "relation": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+    "type": "شخص",
+    "refs": [
+      "homs-land-reform-names"
+    ],
+    "articles": [
+      "salma-dad-afaf-hind-droubi-land-reform"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "anas-al-akhras",
+    "name": "أنس الأخرس",
+    "aliases": [
+      "أنس الاخرس",
+      "Anas al-Akhras"
+    ],
+    "period": "recent",
+    "summary": "طبيب يرد اسمه في نداء من حمص في ٢ أيلول ٢٠١٣ وفي خبر الوفاة في ٢٥ أيلول من العام نفسه.",
+    "relation": "تتعلق الشواهد بعمل الطبيب في حمص. وتحتاج صلته بأصحاب اللقب في القيود الأخرى إلى وثيقة مستقلة.",
+    "type": "شخص",
+    "refs": [
+      "zaman-anas-akhras-appeal-2013",
+      "zaman-anas-akhras-report-2013",
+      "observer-anas-akhras-translation-2013"
+    ],
+    "articles": [
+      "anas-akhras-homs-september-2013"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [
+      "homs-anas-akhras-appeal-2013"
+    ],
     "links": []
   }
 ]

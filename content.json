@@ -1,5 +1,5 @@
 {
-  "version": "12.0.0",
+  "version": "13.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -2119,6 +2119,206 @@
       "locator": "قسم السيرة الذاتية؛ حمص ١٩٣٧، شعبة الغرافيك بدمشق",
       "url": "https://alefnooon.com/alefnooon-artists/%D8%BA%D9%8A%D8%A7%D8%AB-%D8%A7%D9%84%D8%A3%D8%AE%D8%B1%D8%B3/",
       "note": "تذكر البطاقة مولده في حمص وتكوينَه في الرسم والحفر. تتفق مع سجل دلول في سنة الولادة ومدة التدريس المذكورة."
+    },
+    {
+      "id": "louvre-emesa-altar-6602",
+      "title": "مذبح إيميسا الرخامي في بطاقة اللوفر",
+      "by": "متحف اللوفر، قسم الآثار الشرقية",
+      "year": "العصر الروماني الإمبراطوري",
+      "type": "بطاقة متحفية",
+      "locator": "AO 6602، الوصف والنقش ومصدر الاقتناء",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010123277",
+      "note": "تفصل البطاقة بين التأريخ القديم واقتناء البعثة سنة ١٩١٣. وتحيل إلى ديسو، ص ٣٢٩–٣٣٠."
+    },
+    {
+      "id": "dussaud-syria-travel-1897",
+      "title": "نشر ديسو لرحلته في سورية سنة ١٨٩٦",
+      "by": "رينيه ديسو، المجلة الأثرية",
+      "year": "١٨٩٧",
+      "type": "إحالة ببليوغرافية",
+      "locator": "Revue archéologique 30، ص ٣٢٩–٣٣٠ بحسب إحالة اللوفر",
+      "url": "https://www.jstor.org/stable/41730920",
+      "note": "مرجع نشر يسنده فهرس اللوفر للمذبح. تُطلب مقابلة الصفحتين قبل نقل قراءة النقش."
+    },
+    {
+      "id": "louvre-emesa-isis-4176",
+      "title": "تمثال إيزيس وهي ترضع حورس في بطاقة اللوفر",
+      "by": "متحف اللوفر، قسم الآثار الشرقية",
+      "year": "القرنان السادس والرابع قبل الميلاد بحسب حقول البطاقة",
+      "type": "بطاقة متحفية",
+      "locator": "AO 4176 · CKM 259، المادة والمقاسات والنقش",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010165118",
+      "note": "تذكر البطاقة قيشانيًا بطبقة خضراء وكتابة هيروغليفية بقي جزء منها غير مقروء."
+    },
+    {
+      "id": "louvre-emesa-horus-11109",
+      "title": "حرْبة حورس في بطاقة اللوفر",
+      "by": "متحف اللوفر، قسم الآثار الشرقية",
+      "year": "١٩٢٧–١٩٢٨، إجراءات قبول الهبة",
+      "type": "بطاقة متحفية",
+      "locator": "AO 11109، المادة والمقاسات والاكتساب",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010135821",
+      "note": "تعيّن البطاقة حربة من البرونز المصبوب. ويخص تأريخ ١٩٢٧–١٩٢٨ إجراءات الهبة التي قدمها شارل فيرولو."
+    },
+    {
+      "id": "atassi-ghayath-akhras-1993-docket",
+      "title": "معرض غياث الأخرس في فهرس أتاسي",
+      "by": "مؤسسة أتاسي للثقافة والفنون",
+      "year": "٤ تشرين الأول ١٩٩٣",
+      "type": "فهرس معرض",
+      "locator": "صفحة الأرشيف «أخرس»، التاريخ أسفل اسم الفنان",
+      "url": "https://www.atassifoundation.com/ar/mwd-rshyfy/khrs",
+      "note": "تعيّن الصفحة اسم المعرض والفنان واليوم. يصف سجل المجموعة المعرض بعنوان «تحيّة إلى فاتح» ويذكر الندوة المصاحبة."
+    },
+    {
+      "id": "atassi-gallery-history-archive",
+      "title": "سجل مجموعة غاليري أتاسي ومعارضها",
+      "by": "مؤسسة أتاسي للثقافة والفنون",
+      "year": "١٩٩٣–٢٠١٠، مدة نشاط المجموعة",
+      "type": "وصف مجموعة أرشيفية",
+      "locator": "فقرة الندوات وبداية قائمة المعارض",
+      "url": "https://www.atassifoundation.com/ar/mjmw-t-rshyfy/rshyf-glyry-tsy",
+      "note": "يصف المجموعة ونشاطها في دمشق ويفصل ندوة معرض غياث الأخرس عن مشاركته في ندوة أخرى سنة ١٩٩٤."
+    },
+    {
+      "id": "masa-ghayath-akhras-brochure-783",
+      "title": "مطوية الدعوة لمعرض غياث الأخرس",
+      "by": "غاليري أتاسي؛ أرشيف الفن السوري الحديث (MASA)",
+      "year": "١٩٩٣ في عنوان السجل",
+      "type": "بطاقة مادة أرشيفية",
+      "locator": "المادة 783؛ عنوان السجل وحقل إنشاء المادة 1993",
+      "url": "https://masaarchive.org/ar/archive-details?item=Atassi+Gallery+Archive+Collection&object=783&open=2_Ghayath+Akhras_1993",
+      "note": "يتفق عنوان السجل وحقل إنشاء المادة على سنة ١٩٩٣."
+    },
+    {
+      "id": "masa-ghayath-akhras-invitation-784",
+      "title": "بطاقة الدعوة لمعرض غياث الأخرس",
+      "by": "غاليري أتاسي؛ أرشيف الفن السوري الحديث (MASA)",
+      "year": "١٩٩٣ في عنوان السجل",
+      "type": "بطاقة مادة أرشيفية",
+      "locator": "المادة 784؛ عنوان السجل وحقل إنشاء المادة 1994",
+      "url": "https://masaarchive.org/ar/archive-details?item=Atassi+Gallery+Archive+Collection&object=784&open=2_Ghayath+Akhras_1993",
+      "note": "يظهر ١٩٩٣ في عنوان السجل و1994 في DC.date.created وdateCreated. يتصل الاختلاف بوصف البطاقة."
+    },
+    {
+      "id": "zaman-anas-akhras-appeal-2013",
+      "title": "نداء يتعلق بالطبيب أنس الأخرس في حمص",
+      "by": "زمان الوصل عن ناشطين محليين",
+      "year": "٢ أيلول ٢٠١٣",
+      "type": "تغطية صحفية معاصرة",
+      "locator": "تاريخ النشر والفقرتان الأوليان",
+      "url": "https://www.zamanalwsl.net/news/article/40795",
+      "note": "يسمي الخبر الطبيب ويصف عمله مع المرضى خلال الحصار، ويحفظ ذكر نداء سبق خبر الوفاة."
+    },
+    {
+      "id": "zaman-anas-akhras-report-2013",
+      "title": "خبر وفاة الطبيب أنس الأخرس وذكر قداس في حمص",
+      "by": "زمان الوصل عن ناشطين محليين",
+      "year": "٢٥ أيلول ٢٠١٣",
+      "type": "تغطية صحفية معاصرة",
+      "locator": "تاريخ النشر وفقرة القداس",
+      "url": "https://www.zamanalwsl.net/news/article/41350",
+      "note": "ينقل الخبر إعلان الوفاة والإشارة إلى قداس مزمع في كنيسة دير اليسوعيين، ويعود إلى نداء سابق."
+    },
+    {
+      "id": "observer-anas-akhras-translation-2013",
+      "title": "خبر أنس الأخرس في النشر الإنكليزي",
+      "by": "The Syrian Observer عن زمان الوصل",
+      "year": "٢٦ أيلول ٢٠١٣",
+      "type": "ترجمة صحفية معزوة",
+      "locator": "العنوان ونسبة الخبر إلى مصدره العربي",
+      "url": "https://syrianobserver.com/syrian-actors/homs_laments_relief_doctor_anas_alakhras.html",
+      "note": "تساعد صيغة الاسم الإنكليزية في العثور على القيد. تظل الترجمة تابعة للمادة العربية التي تسميها."
+    },
+    {
+      "id": "syrian-land-reform-law-161-1958",
+      "title": "قانون الإصلاح الزراعي رقم ١٦١ لسنة ١٩٥٨",
+      "by": "منشورات قانونية، فهرس التشريعات",
+      "year": "١٩٥٨",
+      "type": "قيد تشريعي تاريخي",
+      "locator": "القانون ١٦١، بيانات التشريع والمادة الأولى",
+      "url": "https://www.manshurat.org/node/35121",
+      "note": "مرجع لتعريف الإطار التشريعي. تُطلب سجلات الحصر والتنفيذ لتعيين الأسماء والعقارات."
+    },
+    {
+      "id": "gueno-homs-urban-gardens-court-records",
+      "title": "أحياء حمص وبساتينها في سجلات أواخر العهد العثماني",
+      "by": "فانيسا غينو، مستودع HAL",
+      "year": "٢٠٠٨، سنة الأطروحة",
+      "type": "أطروحة تحيل إلى سجلات المحكمة",
+      "locator": "ص ١٦٤ و١٧٨–١٨٦ المطبوعة؛ الهوامش ٨٢–٨٤ و١٦٥–١٧١ و١٩٨–٢٠٥",
+      "url": "https://shs.hal.science/tel-01531186",
+      "note": "تُراجع المواضع داخل الأطروحة بحسب أرقام صفحاتها. تميّز المؤلفة السالنامة من دعوى المحكمة والرواية المحلية."
+    },
+    {
+      "id": "orontes-atlas-homs-hama-irrigation",
+      "title": "مشروع الري بين حمص وحماة في أطلس العاصي",
+      "by": "م. سعده، أ. حاج أسعد، ع. شمالي، ر. جوبير؛ معهد الدراسات العليا وGeo Expertise",
+      "year": "نسخة متاحة من الأطلس أُحيل إليها سنة ٢٠٢٢",
+      "type": "أطلس بحثي",
+      "locator": "فصل البنية المائية المعاصرة، فقرة The Homs-Hama irrigated perimeter",
+      "url": "https://geoexpertise.org/uploads/media/62ced6c01e614/atlas-orontes-basin-rivers.pdf#page=46",
+      "note": "ينقل الأطلس تقديرات جيبير ١٩٤٩، ويميّز مرحلتي حمص–الرستن والرستن–حماة من مساحة الري الفعلي في أواخر العقد الأول من الألفية."
+    },
+    {
+      "id": "syrmh-naoura-kawjakiyya-photo-1940s",
+      "title": "صورة ناعورة حمص والتكية الكوجكية",
+      "by": "شتشيبان مارسين ستانتشكيفيتش؛ توثيق عبد الهادي النجار",
+      "year": "أربعينيات القرن العشرين بحسب الناشر",
+      "type": "صورة تاريخية موصوفة",
+      "locator": "الصورة وتعليق المصور والموضع جنوب الناعورة",
+      "url": "https://syrmh.com/2017/12/13/ناعورة-حمص/",
+      "note": "يعرّف الناشر التكية خلف الناعورة، ويصف طريقة تعيين الموضع بمقابلة صورة ومخطط. تتوفر الصورة في صفحة ناشرها."
+    },
+    {
+      "id": "nasser-orthodox-homs-school-1928",
+      "title": "مدرسة حمص العلمية الأرثوذكسية في تاريخ موسى ناصر",
+      "by": "موسى رفول ناصر؛ مكتبات الجامعة الأميركية في بيروت والمجموعات العربية على الإنترنت",
+      "year": "١٩٢٨",
+      "type": "كتاب تاريخ تعليمي مصوّر",
+      "locator": "تاريخ كلية حمص الوطنية الأميركية، ص ١٨٣–١٨٤ الرقمية، فقرة التعليم الأرثوذكسي",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_hi.pdf#page=184",
+      "note": "يذكر النص سنة ١٩١٠ للتأسيس، وطلب المساعدة من جمعية فلسطين الروسية سنة ١٩١٢، والإغلاق في ١٩١٤ وإعادة الافتتاح بعد الحرب."
+    },
+    {
+      "id": "zaman-homs-ramadan-qanaqat",
+      "title": "قناقات حمص وسهرات رمضان في رواية منشورة",
+      "by": "خالد عواد الأحمد، زمان الوصل",
+      "year": "٢٤ تموز ٢٠١٤",
+      "type": "مقال عن الذاكرة الاجتماعية",
+      "locator": "فقرة القناقات وإحالتها إلى السباعي والزهراوي",
+      "url": "https://www.zamanalwsl.net/news/article/51926",
+      "note": "يصف المقال القناق المنزلي ثم قناق الأسرة، ويسمي الدروبي والأخرس في سياق القناقات العائلية. يُطلب أصل النقل وتاريخ كل قناق."
+    },
+    {
+      "id": "parenti-homs-alexandrette-post-cover",
+      "title": "غلاف رسالة من مطرانية حمص إلى الإسكندرونة",
+      "by": "جان برنار بارنتي، أكاديمية الطوابع الفرنسية",
+      "year": "٩ أيلول ٢٠٢٣، نشر الدراسة؛ العهد الانتدابي للمادة",
+      "type": "نشر مصوّر لمراسلة",
+      "locator": "ص ١، المثال الأول ووصف التعرفة",
+      "url": "https://www.academiedephilatelie.fr/uploads/pieces/mois_jbp_2309.pdf#page=1",
+      "note": "يربط الوصف الظرف بمطرانية الروم الأرثوذكس في حمص ويعيّن الإسكندرونة وجهة وتعرفة البريد الداخلي للرسالة البسيطة."
+    },
+    {
+      "id": "smithsonian-homs-cover-1920",
+      "title": "قيد ظرف حمص في ألبوم المتحف الوطني للبريد",
+      "by": "المتحف الوطني للبريد، مؤسسة سميثسونيان",
+      "year": "٥ آذار ١٩٢٠ بحسب الفهرس",
+      "type": "بطاقة متحفية",
+      "locator": "0.269561.18.85، مجموعة Sidney N. Shure",
+      "url": "https://postalmuseum.si.edu/object/npm_0.269561.18.85",
+      "note": "تُقرأ تسمية حمص وتاريخ المادة ورقمها من الوصف. يعين الختم جهة إرسال المادة ووجهتها عند معاينته."
+    },
+    {
+      "id": "homs-governorate-decree-5-lr-1936",
+      "title": "محافظة حمص في القرار ٥ ل.ر لسنة ١٩٣٦",
+      "by": "المفوضية العليا الفرنسية؛ تفريغ التاريخ السوري المعاصر",
+      "year": "١٠ كانون الثاني ١٩٣٦",
+      "type": "نص قرار منشور بالتفريغ",
+      "locator": "المواد ١–٣ والملحق رقم ١، صف محافظة حمص",
+      "url": "https://syrmh.com/2023/12/29/قرار-توزيع-وإدارة-المحافظات-السورية-ع/",
+      "note": "ينقل التفريغ تاريخ القرار وتعيين المراكز والملحق. يحتاج ضبط تهجئة النواحي إلى صورة الجدول المطبوع."
     }
   ],
   "articles": [
@@ -2623,7 +2823,9 @@
         "makki-coffee",
         "diaspora-printing-gift",
         "homs-paper-permits-and-first-issue",
-        "nadim-aboud-homs-club-argentina"
+        "nadim-aboud-homs-club-argentina",
+        "homs-orthodox-scientific-school-1910-1914",
+        "homs-mandate-post-homs-alexandrette"
       ],
       "sections": [
         {
@@ -3151,7 +3353,8 @@
         "homs-mujahidiya-canal-photo-sequence",
         "rastan-noria-1930-aqueduct",
         "upper-orontes-watermills-field-survey",
-        "qattina-dam-fatio-visit-1895"
+        "qattina-dam-fatio-visit-1895",
+        "homs-hama-main-irrigation-canal"
       ],
       "sections": [
         {
@@ -3299,7 +3502,10 @@
         "homs-sanjak-petition-1901",
         "akhras-1024-deed",
         "ahmad-akhras-merchants-1877",
-        "homs-sabri-shukri-municipal-1934"
+        "homs-sabri-shukri-municipal-1934",
+        "ghayath-akhras-atassi-exhibition-1993",
+        "anas-akhras-homs-september-2013",
+        "homs-ramadan-qanaqat-droubi-akhras"
       ],
       "sections": [
         {
@@ -3500,7 +3706,9 @@
       "batch": 2,
       "related": [
         "akhras-atallah-registers",
-        "droubi-credit-and-kin"
+        "droubi-credit-and-kin",
+        "salma-dad-afaf-hind-droubi-land-reform",
+        "homs-governorate-decree-1936"
       ],
       "sections": [
         {
@@ -3660,7 +3868,10 @@
         "muhyiddin-droubi-municipal-service",
         "bahiri-droubi-new-street",
         "droubi-national-roads-1883",
-        "droubi-names-khalid-sports-club"
+        "droubi-names-khalid-sports-club",
+        "salma-dad-afaf-hind-droubi-land-reform",
+        "homs-ramadan-qanaqat-droubi-akhras",
+        "homs-khan-abdulhamid-droubi-bab-houd"
       ],
       "sections": [
         {
@@ -4263,7 +4474,8 @@
       "batch": 1,
       "related": [
         "hawarin-through-three-registers",
-        "homs-sanjak-petition-1901"
+        "homs-sanjak-petition-1901",
+        "homs-governorate-decree-1936"
       ],
       "sections": [
         {
@@ -4598,7 +4810,8 @@
       "related": [
         "homs-rushdiye-classes-1895",
         "homs-saraya-plans-and-city",
-        "boarding-school-association"
+        "boarding-school-association",
+        "homs-orthodox-scientific-school-1910-1914"
       ],
       "sections": [
         {
@@ -4648,7 +4861,8 @@
       "batch": 1,
       "related": [
         "droubi-palace-and-municipality",
-        "mosque-photographs"
+        "mosque-photographs",
+        "homs-khalid-northern-suburb-ottoman"
       ],
       "sections": [
         {
@@ -6974,7 +7188,9 @@
         "rastan-noria-1930-aqueduct",
         "homs-naoura-market-built-transition",
         "homs-bathhouse-daily-routines",
-        "qattina-dam-fatio-visit-1895"
+        "qattina-dam-fatio-visit-1895",
+        "homs-zor-al-mufti-garden-boundaries-1889",
+        "homs-hama-main-irrigation-canal"
       ],
       "batch": 2,
       "question": "homs-mujahidiya-canal-photo-sequence-evidence",
@@ -7397,7 +7613,8 @@
         "homs-mujahidiya-canal-photo-sequence",
         "homs-bazarbashi-market-neighbors",
         "clock-square-memory",
-        "homs-halawa-thursday-market-memories"
+        "homs-halawa-thursday-market-memories",
+        "homs-kawjakiyya-takiyya-townscape"
       ],
       "question": "homs-naoura-market-built-transition-evidence",
       "sections": [
@@ -8048,7 +8265,8 @@
         "emesa-hamidiyya-five-stelae",
         "mar-elian-frescoes-homs",
         "homs-saraya-plans-and-city",
-        "emesa-late-antique-family-monastery-inscriptions"
+        "emesa-late-antique-family-monastery-inscriptions",
+        "emesa-louvre-marble-altar-6602"
       ],
       "question": "emesa-epitaph-2336-basalt-damascius-evidence",
       "sections": [
@@ -8365,7 +8583,9 @@
         "emesa-coin-types",
         "homs-citadel-area-c-vaulting",
         "nuri-entrance-market",
-        "emesa-infant-hercules-mosaic-catalogue"
+        "emesa-infant-hercules-mosaic-catalogue",
+        "emesa-louvre-marble-altar-6602",
+        "emesa-louvre-isis-and-horus-catalogues"
       ],
       "question": "emesa-sun-temple-site-archaeological-debate-evidence",
       "sections": [
@@ -8525,7 +8745,8 @@
       "related": [
         "qattina-dam-phases",
         "homs-mujahidiya-canal-photo-sequence",
-        "bell-homs-marj-and-canal"
+        "bell-homs-marj-and-canal",
+        "homs-hama-main-irrigation-canal"
       ],
       "question": "qattina-dam-fatio-visit-1895-evidence",
       "sections": [
@@ -8577,7 +8798,8 @@
       "related": [
         "badri-muti-akhras-sadad-1946",
         "sami-misbah-droubi-loom-translation",
-        "homs-cinemas-al-sharq-farouq-newsprint"
+        "homs-cinemas-al-sharq-farouq-newsprint",
+        "ghayath-akhras-atassi-exhibition-1993"
       ],
       "question": "ghayath-akhras-printmaking-1965-evidence",
       "sections": [
@@ -8664,6 +8886,711 @@
         }
       ],
       "edition": 12
+    },
+    {
+      "id": "emesa-louvre-marble-altar-6602",
+      "title": "مذبح إيميسا الرخامي في اللوفر",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "اللقى المنقوشة",
+      "scope": "إيميسا في بطاقة العثور المتحفية",
+      "summary": "يحمل مذبح AO 6602 إهداءً يونانيًا وصورتين لحيوانين. تتيح البطاقة تمييز مادة المذبح وتاريخ اقتنائه، وتفتح إحالة النشر سؤال موضع العثور وقراءة الإهداء.",
+      "focus": "ماذا تضيف نشرة ديسو إلى قراءة الإهداء وسياق العثور على المذبح؟",
+      "related": [
+        "emesa-sun-temple-site-archaeological-debate",
+        "emesa-epitaph-2336-basalt-damascius",
+        "emesa-louvre-isis-and-horus-catalogues"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "emesa-louvre-marble-altar-6602-evidence",
+      "sections": [
+        {
+          "id": "object",
+          "title": "رقم الجرد والهيئة",
+          "text": "يسجل اللوفر مذبحًا رخاميًا ذا طنف بارتفاع ٥٣ سم وعرض ٣٥ سم وسماكة ٣١ سم. وعلى وجهين منه صورتا ثور وأسد أمام مذبح بتقنية النحت النافر، وتذكر البطاقة تلفًا في الحواف.",
+          "refs": [
+            "louvre-emesa-altar-6602"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "inscription",
+          "title": "الإهداء اليوناني",
+          "text": "تصنّف البطاقة الكتابة إهداءً باليونانية القديمة وتؤرخ القطعة إلى العصر الروماني الإمبراطوري. يستند تعيين المهدي والمهدى إليه إلى قراءة النص في صورة مقروءة أو طبعة علمية.",
+          "refs": [
+            "louvre-emesa-altar-6602",
+            "dussaud-syria-travel-1897"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "provenance",
+          "title": "العثور والاقتناء",
+          "text": "يعيّن الفهرس إيميسا مكانًا للعثور، ويذكر سيباستيان رونزفال واقتناء سنة ١٩١٣. وينشأ سؤال الموضع الأضيق من غياب اسم بناء أو طبقة كشف في حقل العثور.",
+          "refs": [
+            "louvre-emesa-altar-6602"
+          ],
+          "grade": "single"
+        }
+      ]
+    },
+    {
+      "id": "emesa-louvre-isis-and-horus-catalogues",
+      "title": "إيزيس وحورس في لقيتين مفهرستين باسم إيميسا",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "اللقى الصغيرة",
+      "scope": "إيميسا في بطاقتَي متحف اللوفر",
+      "summary": "يتيح اختلاف المادة والاقتناء قراءة قيد التمثال القيشاني وقيد الحربة البرونزية كلًّا على حدة، على الرغم من اشتراكهما في اسم حورس ومكان العثور المفهرس.",
+      "focus": "أين ورد وصف موضع العثور على كل من التمثال والحربة؟",
+      "related": [
+        "emesa-louvre-marble-altar-6602",
+        "emesa-sun-temple-site-archaeological-debate"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "emesa-louvre-isis-and-horus-catalogues-evidence",
+      "sections": [
+        {
+          "id": "figurine",
+          "title": "إيزيس المرضعة في الجرد AO 4176",
+          "text": "يظهر في وصف اللوفر تمثال صغير لإيزيس جالسة وهي ترضع حورس. ارتفاعه ٧٫٤ سم، ومادته قيشاني مكسو بطبقة خضراء. تسجل البطاقة كتابة هيروغليفية وقراءة جزئية، مع رقم الفهرس العلمي CKM 259.",
+          "refs": [
+            "louvre-emesa-isis-4176"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "bronze",
+          "title": "حربة حورس في الجرد AO 11109",
+          "text": "تبلغ الحربة البرونزية المصبوبة ٦ سم طولًا رأسيًا في حقول المقاس. تتصل تواريخ ١٩٢٧–١٩٢٨ بقبول الهبة، ويبقى تأريخ صنع القطعة بحاجة إلى شاهد متخصص.",
+          "refs": [
+            "louvre-emesa-horus-11109"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "association",
+          "title": "ما يجمع السجلين",
+          "text": "تلتقي البطاقتان في تسمية إيميسا مكانًا للعثور وفي صلة الصورة بحورس. وتختلفان في المادة ومسار دخول القطعة إلى المجموعة. يتوقف إثبات علاقة أثرية بين القطعتين على توثيق موقع الكشف والطبقة لكل واحدة.",
+          "refs": [
+            "louvre-emesa-isis-4176",
+            "louvre-emesa-horus-11109"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-atassi-exhibition-1993",
+      "title": "غياث الأخرس ومعرض «تحيّة إلى فاتح» سنة ١٩٩٣",
+      "axis": "memory",
+      "also": [
+        "people",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "أرشيف المعارض",
+      "scope": "فنان من حمص عُرضت أعماله في دمشق",
+      "summary": "يؤرخ فهرس أتاسي المعرض إلى ٤ تشرين الأول ١٩٩٣. وتتيح المطوية وبطاقة الدعوة تتبّع مادته الأرشيفية، مع اختلاف سنة الإنشاء في حقل إحدى البطاقتين.",
+      "focus": "ما التاريخ المطبوع على بطاقة الدعوة رقم 784، وما معنى حقل إنشائها؟",
+      "related": [
+        "ghayath-akhras-printmaking-1965",
+        "akhras-atallah-registers",
+        "anas-akhras-homs-september-2013"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "ghayath-akhras-atassi-exhibition-1993-evidence",
+      "sections": [
+        {
+          "id": "opening",
+          "title": "افتتاح المعرض والندوة",
+          "text": "يضع فهرس غاليري أتاسي معرض الأخرس في ٤ تشرين الأول ١٩٩٣. ويصفه سجل المجموعة في دمشق بعنوان «تحيّة إلى فاتح»، ويذكر ندوة تناولت التراث والمعاصرة شارك فيها الفنان وفاتح المدرّس والياس الزيّات وأنطون مقدسي وصلاح الدين محمد.",
+          "refs": [
+            "atassi-ghayath-akhras-1993-docket",
+            "atassi-gallery-history-archive"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "records",
+          "title": "مطوية وبطاقة برقمين",
+          "text": "يسرد أرشيف الفن السوري الحديث المطوية برقم 783 والبطاقة برقم 784، وكلتاهما بعنوان يحيل إلى معرض سنة ١٩٩٣. تفيد أرقام المواد في طلب نسخة محددة وتوثيق وقائع العرض، فيما تحفظ بطاقات دلول شواهد مستقلة على أعمال أقدم من سنة ١٩٦٥.",
+          "refs": [
+            "masa-ghayath-akhras-brochure-783",
+            "masa-ghayath-akhras-invitation-784",
+            "dalloul-ghayath-akhras-artist-record"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "difference",
+          "title": "سنة مختلفة في حقل البطاقة",
+          "text": "يوافق حقل إنشاء المطوية سنة ١٩٩٣، فيما يسجل حقل إنشاء البطاقة ١٩٩٤. يُفهرس حدث المعرض وفق اليوم الظاهر في سجل أتاسي، ويُحفظ اختلاف حقل البطاقة إلى أن تتيسر قراءة مطبوع الدعوة وتعريف الحقل عند الجهة المفهرسة.",
+          "refs": [
+            "atassi-ghayath-akhras-1993-docket",
+            "masa-ghayath-akhras-brochure-783",
+            "masa-ghayath-akhras-invitation-784"
+          ],
+          "grade": "conflicting"
+        }
+      ]
+    },
+    {
+      "id": "anas-akhras-homs-september-2013",
+      "title": "الطبيب أنس الأخرس في تغطية حمص خلال أيلول ٢٠١٣",
+      "axis": "people",
+      "also": [
+        "services",
+        "memory"
+      ],
+      "period": "recent",
+      "topic": "تاريخ الطب في حمص",
+      "scope": "أخبار من حمص منشورة في أيلول ٢٠١٣",
+      "summary": "تتبع الدراسة حضور اسم الطبيب في نداء ٢ أيلول وخبر ٢٥ أيلول، وتبيّن اعتماد الخبر الإنكليزي اللاحق على التغطية العربية.",
+      "focus": "هل يوجد سجل مهني أو كنسي مستقل يوثق عمل أنس الأخرس في حمص وتاريخ تأبينه؟",
+      "related": [
+        "akhras-atallah-registers",
+        "ghayath-akhras-atassi-exhibition-1993"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "anas-akhras-homs-september-2013-evidence",
+      "sections": [
+        {
+          "id": "appeal",
+          "title": "النداء في مطلع أيلول",
+          "text": "تذكر المادة المنشورة في ٢ أيلول اختصاص الأخرس في الأمراض الداخلية والغدد الصم، وتروي عن ناشطين أنه اعتنى بالمرضى خلال الحصار. تحفظ الدراسة هذا القدر من سيرته المهنية كما ورد في شهادة وقت الحدث.",
+          "refs": [
+            "zaman-anas-akhras-appeal-2013"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "chronology",
+          "title": "خبر الوفاة والإعلان عن قداس",
+          "text": "في ٢٥ أيلول نشرت الصحيفة خبر الوفاة نقلًا عن ناشطين، وذكرت إعلانًا لإقامة قداس في كنيسة دير اليسوعيين في حمص. تاريخ نشر الخبر معلوم، أما يوم إقامة القداس وتفاصيله فيحتاجان إلى سجل لاحق.",
+          "refs": [
+            "zaman-anas-akhras-report-2013",
+            "zaman-anas-akhras-appeal-2013"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "transmission",
+          "title": "تداول الاسم خارج النشر العربي",
+          "text": "أعادت The Syrian Observer نشر الخبر بالإنكليزية مع عزوه إلى زمان الوصل. يثبت ذلك طريق تداول الخبر، وتبقى مطابقة عمل الطبيب في سجل مهني وصلته بأي اسم آخر من الأسرة خاضعة لشاهد مستقل.",
+          "refs": [
+            "observer-anas-akhras-translation-2013",
+            "zaman-anas-akhras-report-2013"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "salma-dad-afaf-hind-droubi-land-reform",
+      "title": "سلمى ودعد وعفاف وهند الدروبي في قائمة الإصلاح الزراعي",
+      "axis": "people",
+      "also": [
+        "trade"
+      ],
+      "period": "modern",
+      "topic": "الأسماء النسائية في السجلات العقارية",
+      "scope": "مواضع في ريف حمص تذكرها القائمة",
+      "summary": "أربعة قيود تحمل اسم صبري الدروبي ضمن الاسم المنشور. وتسمح قراءتها بجوار قيدٍ صريح في النسب بتمييز ما تنقله القائمة عمّا يحتاج إلى وثيقة تصل الأشخاص بالعقار والأسرة.",
+      "focus": "أين قرارات الاستيلاء أو الحصر التي تعيّن الأسماء الأربعة وأرقام القطع؟",
+      "related": [
+        "homs-land-reform-two-names",
+        "droubi-palace-and-municipality"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "salma-dad-afaf-hind-droubi-land-reform-evidence",
+      "sections": [
+        {
+          "id": "entries",
+          "title": "القيود ١٤٤ و١٥١–١٥٣",
+          "text": "يرتبط قيد سلمى ١٤٤ بشتاي وأبي دلي ودلبوز والأعور. ويربط السطران ١٥١ و١٥٢ اسمي دعد وعفاف بدلبوز وأبي دلي وشتاي عيفير. وفي السطر ١٥٣ يرد اسم هند مع دلبوز، ويظهر النص «شتاي أبو دلي» من دون فاصلة تفصل الاسمين.",
+          "refs": [
+            "homs-land-reform-names"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "kinship",
+          "title": "صيغة صبري في الأسماء",
+          "text": "يظهر صبري الدروبي في الأسماء الأربعة. وفي البند ١٤٣ المجاور، صرّحت القائمة بلفظ «بن» عند عبد الله أبي العلاء. تحفظ الدراسة صياغة كل قيد، وتطلب وثيقة تعيّن ما إذا كان صبري المقصود هو العضو المذكور في مرسوم بلدية حمص سنة ١٩٣٤.",
+          "refs": [
+            "homs-land-reform-names",
+            "homs-municipal-decree-1934"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "execution",
+          "title": "القانون وقرارات التنفيذ",
+          "text": "تصل حاشية القائمة المنشورة إلى المجلد الرابع من عمل عبد الله حنّا. ويوضح قانون ١٦١ الإطار الذي نشأت فيه هذه القيود. أما مساحة الأرض والحصص وأرقام القطع وتواريخ التنفيذ فتحتاج إلى القرار الفردي أو سجل العقار.",
+          "refs": [
+            "homs-land-reform-names",
+            "syrian-land-reform-law-161-1958"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-zor-al-mufti-garden-boundaries-1889",
+      "title": "بستان زور المفتي وحدوده في قيد سنة ١٨٨٩",
+      "axis": "water",
+      "also": [
+        "urban"
+      ],
+      "period": "ottoman",
+      "topic": "جغرافيا البساتين في سجلات المحكمة",
+      "scope": "زور المفتي خارج حمص",
+      "summary": "وثّق قيد قضائي بستانًا يحده العاصي شمالًا. وتربط دراستا السجلات والبساتين اسم الزور بشريط زراعي غربي المدينة.",
+      "focus": "أين تقع حدود البستان الموصوف في الوثيقة ٥٣ بالنسبة إلى مجرى العاصي التاريخي؟",
+      "related": [
+        "homs-mujahidiya-canal-photo-sequence"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-zor-al-mufti-garden-boundaries-1889-evidence",
+      "sections": [
+        {
+          "id": "court",
+          "title": "العاصي حدًّا شماليًا",
+          "text": "تحيل فانيسا غينو إلى الوثيقة ٥٣ من السجل الثاني، المؤرخة في ٢١ تشرين الأول ١٨٨٩. ويضع نقلها البستان في زور المفتي خارج المدينة، ويسمي العاصي حدًا شماليًا، ويعرّف الحدود الأخرى بأراضٍ وبساتين مجاورة.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "landscape",
+          "title": "الزور على خريطة البساتين",
+          "text": "تقابل غينو اسم الزور في السجل بخريطة القطاعات الزراعية عند تييري بواسيير. وتصف الشريط الزراعي باتجاه شمالي جنوبي على طرف المدينة الغربي، من جوار بابا عمرو جنوبًا إلى أنحاء باب هود وما بعدها نحو الشمال.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records",
+            "boissiere-gardens"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "limits",
+          "title": "قراءة الحد المائي",
+          "text": "يفيد ذكر المجرى في تحديد اتجاه الحد في وصف البستان سنة ١٨٨٩. ويتطلب رسم القطعة ومأخذ مياهها تعيين مجرى العاصي في خريطة مقاربة للقيد، ثم مقابلة أسماء الجوار بسجل أو مسح عقاري.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records",
+            "boissiere-gardens"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-main-irrigation-canal",
+      "title": "قناة حمص–حماة ومراحل إيصال الري إلى الرستن",
+      "axis": "water",
+      "also": [
+        "services"
+      ],
+      "period": "mandate",
+      "topic": "البنية التحتية للري",
+      "scope": "بحيرة قطينة وحمص والرستن وحماة",
+      "summary": "يفصّل أطلس العاصي طول القناة ومراحل الشبكة. وتتيح مقارنة ذلك بمعاينة سد قطينة في أواخر القرن التاسع عشر ضبط زمن المشروع ووظيفته.",
+      "focus": "أين تُظهر مخططات المشروع حدود مرحلتَي القناة ومآخذ الشبكة القديمة؟",
+      "related": [
+        "qattina-dam-phases",
+        "qattina-dam-fatio-visit-1895",
+        "homs-mujahidiya-canal-photo-sequence"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-hama-main-irrigation-canal-evidence",
+      "sections": [
+        {
+          "id": "start",
+          "title": "بداية المشروع في ١٩٣٦",
+          "text": "يؤرخ الأطلس بداية تطوير الري إلى ١٩٣٦، ويربطه بتعلية سد قطينة في ١٩٣٨–١٩٤٠ وبقناة رئيسة طولها نحو ٦٨ كم، تتفرع منها شبكات توزيع أصغر.",
+          "refs": [
+            "orontes-atlas-homs-hama-irrigation"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "segments",
+          "title": "مقطعان في تنفيذ شبكة واحدة",
+          "text": "يذكر الأطلس بناء شبكة حمص–الرستن بين ١٩٣٦ و١٩٤٢، ثم الرستن–حماة بين ١٩٤٤ و١٩٥٠. ويورد نحو ٢٠٬٢٠٠ هكتار مروية في أواخر العقد الأول من الألفية. لكل رقم زمنه، ويتعلق تقدير الري الفعلي بمدى استخدام الشبكة حينذاك.",
+          "refs": [
+            "orontes-atlas-homs-hama-irrigation"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "contrast",
+          "title": "المنشآت الأقدم عند بحيرة قطينة",
+          "text": "عاين فان برشم وفاتيو سدًا قائمًا ومخارج مياه سنة ١٨٩٥. ويذكر الأطلس قنوات كانت قائمة قبل مشروع الري الحديث، منها ما خدم حمص وبساتينها. تساعد السلسلة الزمنية على توجيه البحث إلى الخرائط التي تميّز رؤوس القنوات وأسماءها.",
+          "refs": [
+            "berchem-fatio-qattina-1895-route",
+            "orontes-atlas-homs-hama-irrigation"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-kawjakiyya-takiyya-townscape",
+      "title": "التكية الكوجكية بين وصف الرحلة وصورة الناعورة",
+      "axis": "institutions",
+      "also": [
+        "urban"
+      ],
+      "period": "mandate",
+      "topic": "التكايا وعمران المدينة",
+      "scope": "جوار السرايا والناعورة في حمص",
+      "summary": "تتبع الدراسة التكية عبر وصف الموضع في رحلة أثرية وصورة منشورة من أربعينيات القرن العشرين، وتفصل تعيين المبنى عن تاريخ بنائه وإزالته.",
+      "focus": "أين مخطط التكية أو قرار إزالتها الذي يثبت موقع المبنى وحدود عقاره؟",
+      "related": [
+        "homs-naoura-market-built-transition"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-kawjakiyya-takiyya-townscape-evidence",
+      "sections": [
+        {
+          "id": "visit",
+          "title": "التكية في مشهد السرايا",
+          "text": "يذكر فان برشم وفاتيو موضع المولوية في سياق وصف حمص وجوار السرايا. وتظهر في وصفهما حديقة وموضع للضريح، وهو وصف يعود إلى زمن المعاينة التي استندت إليها الرحلة المطبوعة سنة ١٩١٤.",
+          "refs": [
+            "berchem-fatio-homs-town-165"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "image",
+          "title": "التكية جنوب الناعورة",
+          "text": "يعرف عبد الهادي النجار البناء الظاهر خلف الناعورة بالتكية الكوجكية. ويذكر أن الناعورة تقع شمالها، ويؤرخ الصورة إلى الأربعينيات وينسبها إلى شتشيبان مارسين ستانتشكيفيتش.",
+          "refs": [
+            "syrmh-naoura-kawjakiyya-photo-1940s"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "alignment",
+          "title": "مقابلة الحديقة والبناء",
+          "text": "يسمح وصف الجوار بالبحث عن تقاطع بين منظر التكية في الرحلة ومنظرها في الصورة عبر السرايا والناعورة. ويحتاج تثبيت حدود العقار وزمن إزالة البناء إلى مخطط أو ملف أشغال يحمل اسم التكية.",
+          "refs": [
+            "berchem-fatio-homs-town-165",
+            "syrmh-naoura-kawjakiyya-photo-1940s"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-orthodox-scientific-school-1910-1914",
+      "title": "مدرسة حمص العلمية الأرثوذكسية من التأسيس إلى إعادة الفتح",
+      "axis": "institutions",
+      "also": [
+        "daily"
+      ],
+      "period": "mandate",
+      "topic": "تاريخ المدارس وبرامج التعليم",
+      "scope": "التعليم الأرثوذكسي في مدينة حمص",
+      "summary": "يسجل كتاب موسى رفول ناصر مسار المدرسة من تأسيسها سنة ١٩١٠ إلى توقفها في الحرب وعودتها ببرنامج البكالوريا السورية.",
+      "focus": "ما سنة استئناف الدراسة، وما مضمون المراسلات مع جمعية فلسطين الروسية؟",
+      "related": [
+        "homs-scientific-school-land",
+        "aboud-and-atallah",
+        "homs-mandate-post-homs-alexandrette"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-orthodox-scientific-school-1910-1914-evidence",
+      "sections": [
+        {
+          "id": "founding",
+          "title": "التأسيس والقسم الداخلي",
+          "text": "ينسب موسى ناصر تأسيس المدرسة العلمية الأرثوذكسية سنة ١٩١٠ إلى المطران أثناسيوس عطالله، ويسمي جرجس همام مديرًا ويذكر قسمًا داخليًا فيه أربعون تلميذًا. يقدم الخبر وصفًا لحجم القسم في رواية مؤلف من الوسط التعليمي الحمصي.",
+          "refs": [
+            "nasser-orthodox-homs-school-1928"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "curriculum",
+          "title": "طلب المساعدة سنة ١٩١٢",
+          "text": "يتحدث ناصر عن طلب مساعدة من جمعية فلسطين الروسية، وعن اشتراط الإشراف وتدريس اللغة الروسية. يفتح الخبر مسارًا للبحث في المكاتبات والمناهج، وتوضح سجلات الجمعية ما قُرر وما نُفذ فعليًا.",
+          "refs": [
+            "nasser-orthodox-homs-school-1928"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "reopening",
+          "title": "تبدل البرنامج بعد الحرب",
+          "text": "في رواية ناصر أغلقت المدرسة أبوابها سنة ١٩١٤، ثم فتحتها بعد الحرب ببرنامج البكالوريا السورية، وورد اسم الكلية الأرثوذكسية. يحتاج تعيين سنة الاستئناف وصفوفه إلى كشوف التسجيل أو إعلان مؤرخ.",
+          "refs": [
+            "nasser-orthodox-homs-school-1928"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-khalid-northern-suburb-ottoman",
+      "title": "حيّ سيدنا خالد على طريق حماة في أواخر العهد العثماني",
+      "axis": "urban",
+      "also": [
+        "institutions"
+      ],
+      "period": "ottoman",
+      "topic": "امتداد حمص شمالًا",
+      "scope": "محيط ضريح خالد بن الوليد وطريق حماة",
+      "summary": "حفظت السجلات تسمية قرية سيدنا خالد في زمن امتد فيه السكن شمالًا. يساعد اختلاف الوصف بين السجل والرحلة على دراسة نمو المنطقة اتصالًا بمدينة حمص.",
+      "focus": "أي خريطة أو قيد يبيّن الحد العمراني والإداري بين حمص وقرية سيدنا خالد؟",
+      "related": [
+        "khalid-mosque-works-panel"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-khalid-northern-suburb-ottoman-evidence",
+      "sections": [
+        {
+          "id": "road",
+          "title": "محور امتداد السكن",
+          "text": "تصف فانيسا غينو انتقال العمران على طريق حماة، من جوار المناطق الشمالية للمدينة إلى محيط ضريح خالد. وتقرأ وجود مبانٍ جديدة حول الضريح بوصفه مرحلة من اتساع عمران حمص.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "naming",
+          "title": "القرية والضاحية في مصدرين",
+          "text": "تذكر غينو استمرار اسم قرية سيدنا خالد في السالنامات وسجلات محكمة البداية. ويصف فان برشم وفاتيو موضع الضريح في افتتاح مسير ٦ أيار بأنه في الضاحية الشمالية. يحتفظ كل وصف بمنظور مصدره إلى الموضع نفسه.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records",
+            "berchem-fatio-qattina-1895-route"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "boundary",
+          "title": "حدود السكن وتاريخ التبعية",
+          "text": "تفيد الاستدلالات النصية في تحديد الاتجاه وعلاقة الضريح بالطريق. أما انتقال التبعية الإدارية أو حدود الحي في زمن معين فيحتاج إلى خريطة وقرار، ويُدرس تاريخ أشغال الجامع من لوحته ومصادره الخاصة.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records",
+            "berchem-fatio-qattina-1895-route"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-ramadan-qanaqat-droubi-akhras",
+      "title": "قناقات حمص في رمضان وورود اسمَي الدروبي والأخرس",
+      "axis": "daily",
+      "also": [
+        "people",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "الضيافة ومجالس الأحياء",
+      "scope": "مجالس الدور وقناقات الأسر في حمص",
+      "summary": "تسمي إحدى روايات حمص المنشورة الدروبي والأخرس في سياق قناقات الأسر، وتصف انتقال بعض المجالس من غرفة الضيافة في الدار إلى مكان تجتمع فيه العائلة.",
+      "focus": "ما أقدم إعلان أو صورة مؤرخة تعيّن قناق الدروبي أو الأخرس؟",
+      "related": [
+        "droubi-palace-and-municipality",
+        "akhras-atallah-registers"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-ramadan-qanaqat-droubi-akhras-evidence",
+      "sections": [
+        {
+          "id": "evenings",
+          "title": "المجلس والضيافة",
+          "text": "يعرض المقال القناق بوصفه موضعًا للتسامر وتداول أخبار الحارة في بعض السهرات. ويذكر القهوة المرة والشاي في سياق ضيافة يشارك أفراد الدار في تقديمها.",
+          "refs": [
+            "zaman-homs-ramadan-qanaqat"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "house",
+          "title": "ذكر قناق عبد الحميد في الرواية",
+          "text": "ينقل المقال عن السباعي والزهراوي ذكر قناق الميرلاي عبد الحميد، مدير الأراضي السنية. وتتيح رحلة زيارته المنشورة بحث أشكال استقبال الضيوف في منزله. ويبقى تعيين غرفة أو عنوان بعينه بحاجة إلى وصف يربط المصدرين بالموضع نفسه.",
+          "refs": [
+            "zaman-homs-ramadan-qanaqat",
+            "droubi-palace-visit"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "families",
+          "title": "الدروبي والأخرس في قناقات الأسر",
+          "text": "يرد الاسمان في قائمة أمثلة حديثة نسبيًا في المقال. وتفتح القائمة باب تحقيق تاريخ تأسيس كل مجلس ووظائفه في المناسبات الاجتماعية، مع حفظ الفرق في الفهرس بين زمن القناقات المنزلية الأولى وزمن وصف قناقات الأسر.",
+          "refs": [
+            "zaman-homs-ramadan-qanaqat"
+          ],
+          "grade": "single"
+        }
+      ]
+    },
+    {
+      "id": "homs-mandate-post-homs-alexandrette",
+      "title": "البريد بين حمص والإسكندرونة في شاهد من الانتداب",
+      "axis": "services",
+      "also": [
+        "institutions"
+      ],
+      "period": "mandate",
+      "topic": "المراسلات وتعرفة البريد",
+      "scope": "حمص والإسكندرونة، وقيد مقارن في ألبوم بريدي",
+      "summary": "ينشر بارنتي غلاف رسالة من مطرانية الروم الأرثوذكس بحمص، ويقرأ تعرفة بريدية مقدارها قرشان. وتبقى مطابقة أثر آخر باسم حمص في فهرس سميثسونيان بحثًا مستقلًا.",
+      "focus": "ما التاريخ الظاهر على الأختام وما جدول التعرفة البريدية المعمول به يوم الإرسال؟",
+      "related": [
+        "aboud-and-atallah",
+        "homs-orthodox-scientific-school-1910-1914"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-mandate-post-homs-alexandrette-evidence",
+      "sections": [
+        {
+          "id": "letter",
+          "title": "جهة الإرسال والمقصد",
+          "text": "يعرف بارنتي المرسِل بمطرانية الروم الأرثوذكس في حمص ويعيّن الإسكندرونة جهة وصول. وتنشر الدراسة صورة المادة في المثال الأول ضمن مراسلات زمن الانتداب.",
+          "refs": [
+            "parenti-homs-alexandrette-post-cover"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "rate",
+          "title": "تعرفة الرسالة البسيطة",
+          "text": "يقرأ الناشر القيمة البريدية بقرشين ويصنّفها ضمن تعرفة البريد الداخلي للرسالة البسيطة. تكشف التعرفة كيف عوملت هذه الرسالة في شبكة البريد في ذلك الوقت، وتظل مراجعة اللائحة ضرورية لتحديد مدة سريانها.",
+          "refs": [
+            "parenti-homs-alexandrette-post-cover"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "second",
+          "title": "قيد سنة ١٩٢٠ في مجموعة مختلفة",
+          "text": "تفهرس سميثسونيان مادة بعنوان ظرف حمص على ورقة ألبوم بتاريخ ٥ آذار ١٩٢٠. يبقى الرقم 0.269561.18.85 مدخلًا لمعاينة مادتها، وتظل قراءتها الجغرافية وخط سيرها رهينة الأختام في النسخة المقروءة.",
+          "refs": [
+            "smithsonian-homs-cover-1920"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-governorate-decree-1936",
+      "title": "حمص مركزًا لمحافظة في قرار سنة ١٩٣٦",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "التقسيم الإداري",
+      "scope": "مدينة حمص ونواحي المحافظة في قرار الانتداب",
+      "summary": "يُدرج القرار ٥ ل.ر حمص بين ثماني محافظات ويعين المدينة مركزًا لها. ويتيح الملحق قراءة التسمية الإدارية للنواحي آنذاك ومقارنتها بمطبوع سنة ١٩٥٢.",
+      "focus": "أين الصفحة الرسمية للملحق، ومتى ثُبتت تبعية القرى المذكورة في مطبوع ١٩٥٢؟",
+      "related": [
+        "homs-subdistricts-1904",
+        "homs-land-reform-two-names"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-governorate-decree-1936-evidence",
+      "sections": [
+        {
+          "id": "decision",
+          "title": "المحافظة ومركزها",
+          "text": "يؤرخ التفريغ القرار إلى ١٠ كانون الثاني ١٩٣٦. وتسمي مادته الأولى محافظات الجمهورية ومراكزها. وتحدد المادة الثانية المسؤولين في مستويات المحافظة والقضاء والناحية، وهو الإطار الذي يُقرأ فيه صف حمص.",
+          "refs": [
+            "homs-governorate-decree-5-lr-1936"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "schedule",
+          "title": "أسماء من جدول النواحي",
+          "text": "يرد في صف حمص أسماء منها حسية والرستن والقصير وجب جراح والقريتين وتدمر. وتحفظ الدراسة لفظ الناحية في سياق الملحق، وتؤجل تثبيت تهجئة بقية الأسماء إلى معاينة الجدول المطبوع.",
+          "refs": [
+            "homs-governorate-decree-5-lr-1936"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "chronology",
+          "title": "قيد على مستوى القرية في مطبوع ١٩٥٢",
+          "text": "يفصّل مطبوع مديرية الإحصاء سنة ١٩٥٢ تبعية أبي الفرج لحوارين في ناحية القريتين. ويبين جمع الشاهدين الفارق بين صف لنواحي المحافظة وقيد أدقّ على مستوى القرى. ويبقى تاريخ بدء هذه التبعية بحاجة إلى قرار مستقل.",
+          "refs": [
+            "homs-governorate-decree-5-lr-1936",
+            "homs-division-1952-hawarin"
+          ],
+          "grade": "corroborated"
+        }
+      ]
+    },
+    {
+      "id": "homs-khan-abdulhamid-droubi-bab-houd",
+      "title": "خان عبد الحميد الدروبي خارج باب هود في روايتين",
+      "axis": "trade",
+      "also": [
+        "urban",
+        "people"
+      ],
+      "period": "ottoman",
+      "topic": "الخانات ومسالك التجارة",
+      "scope": "جوار باب هود على طرف حمص",
+      "summary": "يظهر اسم خان عبد الحميد الدروبي خارج باب هود في مصادر محلية قابلتها فانيسا غينو. وتترك السالنامة سؤالًا عن معيار عدّ الخانات داخل المدينة وخارجها.",
+      "focus": "أين يظهر خان عبد الحميد الدروبي في خريطة أو قيد مبايعة أو وقف؟",
+      "related": [
+        "droubi-palace-and-municipality"
+      ],
+      "batch": 3,
+      "edition": 13,
+      "question": "homs-khan-abdulhamid-droubi-bab-houd-evidence",
+      "sections": [
+        {
+          "id": "locators",
+          "title": "خان خارج السور",
+          "text": "تورد غينو تحديد الزهراوي والسباعي خان عبد الحميد الدروبي خارج باب هود، وتذكر في الجوار خان العُشر. يتيح وصف الخارج توجيه البحث إلى طرق الاقتراب من الباب ومسالك التجارة المحيطة به.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "count",
+          "title": "الخان في العدّ العثماني",
+          "text": "تذكر الأطروحة أن السالنامات في مطلع سبعينيات القرن التاسع عشر أحصت خانًا واحدًا في المدينة، مع ورود أسماء خانات أكثر في الروايات المحلية عن أزمنة مختلفة. يؤثر نطاق العدّ وزمنه في تفسير هذا التفاوت.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "property",
+          "title": "تعيين الخان والعقار",
+          "text": "يُفهرس الخان باسمه الوارد في وصف الأسواق، ويسجل القصر في مادة مستقلة تستند إلى أوصاف العمارة والزيارة. وتحتاج مطابقة أي من الموضعين على خريطة أو وصل ملكيتهما إلى سند عقاري أو قيد وقف.",
+          "refs": [
+            "gueno-homs-urban-gardens-court-records",
+            "droubi-palace-architecture",
+            "droubi-palace-visit"
+          ],
+          "grade": "unresolved"
+        }
+      ]
     }
   ],
   "questions": [
@@ -10202,6 +11129,179 @@
         "scscme-droubi-chronology-abdulhalim",
         "syrmh-abdulhamid-and-abdulhalim-profile"
       ]
+    },
+    {
+      "id": "emesa-louvre-marble-altar-6602-evidence",
+      "title": "ماذا تضيف نشرة ديسو إلى قراءة الإهداء وسياق العثور على المذبح؟",
+      "period": "ancient",
+      "summary": "يحمل مذبح AO 6602 إهداءً يونانيًا وصورتين لحيوانين. تتيح البطاقة تمييز مادة المذبح وتاريخ اقتنائه، وتفتح إحالة النشر سؤال موضع العثور وقراءة الإهداء.",
+      "next": "تُراجع الصفحتان ٣٢٩–٣٣٠، وتُقابل قراءة الحروف والسياق الميداني برقم AO 6602 وأرقام نقوش إيميسا المنشورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "louvre-emesa-altar-6602",
+        "dussaud-syria-travel-1897"
+      ]
+    },
+    {
+      "id": "emesa-louvre-isis-and-horus-catalogues-evidence",
+      "title": "أين ورد وصف موضع العثور على كل من التمثال والحربة؟",
+      "period": "ancient",
+      "summary": "يتيح اختلاف المادة والاقتناء قراءة قيد التمثال القيشاني وقيد الحربة البرونزية كلًّا على حدة، على الرغم من اشتراكهما في اسم حورس ومكان العثور المفهرس.",
+      "next": "تُراجع بطاقة CKM 259 المطبوعة ودفاتر الاقتناء، ويُبحث لكل رقم جرد عن قيد كشف مستقل قبل اقتراح سياق مشترك.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "louvre-emesa-isis-4176",
+        "louvre-emesa-horus-11109"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-atassi-exhibition-1993-evidence",
+      "title": "ما التاريخ المطبوع على بطاقة الدعوة رقم 784، وما معنى حقل إنشائها؟",
+      "period": "modern",
+      "summary": "يؤرخ فهرس أتاسي المعرض إلى ٤ تشرين الأول ١٩٩٣. وتتيح المطوية وبطاقة الدعوة تتبّع مادته الأرشيفية، مع اختلاف سنة الإنشاء في حقل إحدى البطاقتين.",
+      "next": "تُطلب معاينة وجهي البطاقة والمطوية حسب الرقمين، وتُراجع الجهة الحافظة بشأن الحقل المختلف، مع إبقاء ندوة سنة ١٩٩٤ في قيد مستقل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-ghayath-akhras-1993-docket",
+        "atassi-gallery-history-archive",
+        "masa-ghayath-akhras-brochure-783",
+        "masa-ghayath-akhras-invitation-784",
+        "dalloul-ghayath-akhras-artist-record"
+      ]
+    },
+    {
+      "id": "anas-akhras-homs-september-2013-evidence",
+      "title": "هل يوجد سجل مهني أو كنسي مستقل يوثق عمل أنس الأخرس في حمص وتاريخ تأبينه؟",
+      "period": "recent",
+      "summary": "تتبع الدراسة حضور اسم الطبيب في نداء ٢ أيلول وخبر ٢٥ أيلول، وتبيّن اعتماد الخبر الإنكليزي اللاحق على التغطية العربية.",
+      "next": "يُبحث في النعوات العلنية لدير اليسوعيين وفهارس الأطباء المنشورة، وتُسجّل كل قرينة وفق مصدرها وتاريخها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-anas-akhras-appeal-2013",
+        "zaman-anas-akhras-report-2013",
+        "observer-anas-akhras-translation-2013"
+      ]
+    },
+    {
+      "id": "salma-dad-afaf-hind-droubi-land-reform-evidence",
+      "title": "أين قرارات الاستيلاء أو الحصر التي تعيّن الأسماء الأربعة وأرقام القطع؟",
+      "period": "modern",
+      "summary": "أربعة قيود تحمل اسم صبري الدروبي ضمن الاسم المنشور. وتسمح قراءتها بجوار قيدٍ صريح في النسب بتمييز ما تنقله القائمة عمّا يحتاج إلى وثيقة تصل الأشخاص بالعقار والأسرة.",
+      "next": "تُقابل البنود ١٤٤ و١٥١–١٥٣ بالمجلد الرابع لعبد الله حنّا، ويُبحث عن قرارات التنفيذ تحت أسماء الأشخاص والقرى، وعن وثيقة تسمّي صبري تسمية تامة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-land-reform-names",
+        "homs-municipal-decree-1934",
+        "syrian-land-reform-law-161-1958"
+      ]
+    },
+    {
+      "id": "homs-zor-al-mufti-garden-boundaries-1889-evidence",
+      "title": "أين تقع حدود البستان الموصوف في الوثيقة ٥٣ بالنسبة إلى مجرى العاصي التاريخي؟",
+      "period": "ottoman",
+      "summary": "وثّق قيد قضائي بستانًا يحده العاصي شمالًا. وتربط دراستا السجلات والبساتين اسم الزور بشريط زراعي غربي المدينة.",
+      "next": "تُطلب صفحات السجل الثاني ٥٤–٥٦ وتُقابل بملحق خرائط الأطروحة وخريطة قطاعات البساتين عند بواسيير.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-urban-gardens-court-records",
+        "boissiere-gardens"
+      ]
+    },
+    {
+      "id": "homs-hama-main-irrigation-canal-evidence",
+      "title": "أين تُظهر مخططات المشروع حدود مرحلتَي القناة ومآخذ الشبكة القديمة؟",
+      "period": "mandate",
+      "summary": "يفصّل أطلس العاصي طول القناة ومراحل الشبكة. وتتيح مقارنة ذلك بمعاينة سد قطينة في أواخر القرن التاسع عشر ضبط زمن المشروع ووظيفته.",
+      "next": "تُراجع خريطة جيبير لسنة ١٩٤٩ ومخططات الأشغال لتعيين مآخذ القنوات واتصال الفروع عند الرستن.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "orontes-atlas-homs-hama-irrigation",
+        "berchem-fatio-qattina-1895-route"
+      ]
+    },
+    {
+      "id": "homs-kawjakiyya-takiyya-townscape-evidence",
+      "title": "أين مخطط التكية أو قرار إزالتها الذي يثبت موقع المبنى وحدود عقاره؟",
+      "period": "mandate",
+      "summary": "تتبع الدراسة التكية عبر وصف الموضع في رحلة أثرية وصورة منشورة من أربعينيات القرن العشرين، وتفصل تعيين المبنى عن تاريخ بنائه وإزالته.",
+      "next": "تُراجع سجلات الوقف والأشغال والمخطط المستعمل لتعيين الناعورة، وتُقابل جهة الالتقاط بوصف الرحلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "berchem-fatio-homs-town-165",
+        "syrmh-naoura-kawjakiyya-photo-1940s"
+      ]
+    },
+    {
+      "id": "homs-orthodox-scientific-school-1910-1914-evidence",
+      "title": "ما سنة استئناف الدراسة، وما مضمون المراسلات مع جمعية فلسطين الروسية؟",
+      "period": "mandate",
+      "summary": "يسجل كتاب موسى رفول ناصر مسار المدرسة من تأسيسها سنة ١٩١٠ إلى توقفها في الحرب وعودتها ببرنامج البكالوريا السورية.",
+      "next": "تُبحث فهارس منشورات الجمعية وأخبار التعليم الحمصي عقب الحرب، ويُطلب إعلان فتح الكلية أو كشف تسجيلها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nasser-orthodox-homs-school-1928"
+      ]
+    },
+    {
+      "id": "homs-khalid-northern-suburb-ottoman-evidence",
+      "title": "أي خريطة أو قيد يبيّن الحد العمراني والإداري بين حمص وقرية سيدنا خالد؟",
+      "period": "ottoman",
+      "summary": "حفظت السجلات تسمية قرية سيدنا خالد في زمن امتد فيه السكن شمالًا. يساعد اختلاف الوصف بين السجل والرحلة على دراسة نمو المنطقة اتصالًا بمدينة حمص.",
+      "next": "تُقابل خريطتا الأطروحة ٢ و٣ في الملحق الأول بتوصيف السالنامات وبأقدم المخططات الطبوغرافية المتاحة للمدينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-urban-gardens-court-records",
+        "berchem-fatio-qattina-1895-route"
+      ]
+    },
+    {
+      "id": "homs-ramadan-qanaqat-droubi-akhras-evidence",
+      "title": "ما أقدم إعلان أو صورة مؤرخة تعيّن قناق الدروبي أو الأخرس؟",
+      "period": "modern",
+      "summary": "تسمي إحدى روايات حمص المنشورة الدروبي والأخرس في سياق قناقات الأسر، وتصف انتقال بعض المجالس من غرفة الضيافة في الدار إلى مكان تجتمع فيه العائلة.",
+      "next": "تُعاين طبعة السباعي والزهراوي لسنة ٢٠٠٣، وتُفحص إعلانات المناسبات وفهارس الصور بحثًا عن اسم المجلس وموضعه وزمنه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-ramadan-qanaqat",
+        "droubi-palace-visit"
+      ]
+    },
+    {
+      "id": "homs-mandate-post-homs-alexandrette-evidence",
+      "title": "ما التاريخ الظاهر على الأختام وما جدول التعرفة البريدية المعمول به يوم الإرسال؟",
+      "period": "mandate",
+      "summary": "ينشر بارنتي غلاف رسالة من مطرانية الروم الأرثوذكس بحمص، ويقرأ تعرفة بريدية مقدارها قرشان. وتبقى مطابقة أثر آخر باسم حمص في فهرس سميثسونيان بحثًا مستقلًا.",
+      "next": "تُقابل النسخ عالية الدقة مع نشرات البريد، وتُثبت جهة كل ظرف من الختم والعنوان قبل جمع مادتي الفهرسين في مسار واحد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "parenti-homs-alexandrette-post-cover",
+        "smithsonian-homs-cover-1920"
+      ]
+    },
+    {
+      "id": "homs-governorate-decree-1936-evidence",
+      "title": "أين الصفحة الرسمية للملحق، ومتى ثُبتت تبعية القرى المذكورة في مطبوع ١٩٥٢؟",
+      "period": "mandate",
+      "summary": "يُدرج القرار ٥ ل.ر حمص بين ثماني محافظات ويعين المدينة مركزًا لها. ويتيح الملحق قراءة التسمية الإدارية للنواحي آنذاك ومقارنتها بمطبوع سنة ١٩٥٢.",
+      "next": "تُراجع نشرة المفوضية العليا للقرار ٥ ل.ر وملحقه، ثم تُتبع تعديلات حدود النواحي بين تاريخَي الوثيقتين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-governorate-decree-5-lr-1936",
+        "homs-division-1952-hawarin"
+      ]
+    },
+    {
+      "id": "homs-khan-abdulhamid-droubi-bab-houd-evidence",
+      "title": "أين يظهر خان عبد الحميد الدروبي في خريطة أو قيد مبايعة أو وقف؟",
+      "period": "ottoman",
+      "summary": "يظهر اسم خان عبد الحميد الدروبي خارج باب هود في مصادر محلية قابلتها فانيسا غينو. وتترك السالنامة سؤالًا عن معيار عدّ الخانات داخل المدينة وخارجها.",
+      "next": "تُراجع مواضع الإحالة ٨٢–٨٤ من الأطروحة ومخططات باب هود، ويُبحث عن الخان باسمه وباسم صاحب العقار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-urban-gardens-court-records",
+        "droubi-palace-architecture",
+        "droubi-palace-visit"
+      ]
     }
   ],
   "releases": [
@@ -10264,6 +11364,11 @@
       "edition": 12,
       "count": 13,
       "notes": "توسعت دفعة إيميسا والقلعة في النقوش واللقى والعمارة. عُيّن رقم نقش الضريح، ونُشرت صورتان مرخّصتان من أرشيف حفريات إيميسا. وأضيفت إلى ملفي الأخرس والدروبي دراسة غياث الأخرس ودراسة عبد الحليم الدروبي."
+    },
+    {
+      "edition": 13,
+      "count": 14,
+      "notes": "قوبلت دعوتا معرض غياث الأخرس بقيد أتاسي، ودرس الأرشيف نداء أنس الأخرس وأربعة أسماء من الدروبي في قائمة الإصلاح الزراعي. واكتملت حصة الآثار في الدفعة الثالثة، مع دراسات في كل محور من محاورها العشرة."
     }
   ]
 }

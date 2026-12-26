@@ -960,5 +960,81 @@
       "homs"
     ],
     "where": "حمص، موطن الفنان"
+  },
+  {
+    "id": "atassi-akhras-exhibition-1993",
+    "sort": 1993.76,
+    "iso": "1993-10-04",
+    "date": "٤ تشرين الأول ١٩٩٣",
+    "precision": "day",
+    "period": "modern",
+    "axis": "memory",
+    "topic": "أرشيف المعارض",
+    "title": "معرض غياث الأخرس في غاليري أتاسي",
+    "description": "تاريخ المعرض في فهرس الغاليري. بقيت سنة إنشاء بطاقة الدعوة بحاجة إلى مقابلة.",
+    "source": "atassi-ghayath-akhras-1993-docket",
+    "article": "ghayath-akhras-atassi-exhibition-1993",
+    "question": "ghayath-akhras-atassi-exhibition-1993-evidence",
+    "places": [
+      "homs"
+    ],
+    "where": "دمشق، غاليري أتاسي"
+  },
+  {
+    "id": "homs-anas-akhras-appeal-2013",
+    "sort": 2013.67,
+    "iso": "2013-09-02",
+    "date": "٢ أيلول ٢٠١٣",
+    "precision": "day",
+    "period": "recent",
+    "axis": "people",
+    "topic": "تاريخ الطب في حمص",
+    "title": "نشر نداء يذكر الطبيب أنس الأخرس",
+    "description": "تاريخ نشر النداء من حمص في الصحافة المعاصرة.",
+    "source": "zaman-anas-akhras-appeal-2013",
+    "article": "anas-akhras-homs-september-2013",
+    "question": "anas-akhras-homs-september-2013-evidence",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص"
+  },
+  {
+    "id": "homs-governorate-decision-january-1936",
+    "sort": 1936.025,
+    "iso": "1936-01-10",
+    "date": "١٠ كانون الثاني ١٩٣٦",
+    "precision": "day",
+    "period": "mandate",
+    "axis": "administration",
+    "topic": "التقسيم الإداري",
+    "title": "قرار ٥ ل.ر وتسمية محافظة حمص",
+    "description": "يسمي القرار حمص مركزًا للمحافظة، ويوزع النواحي في الملحق الأول.",
+    "source": "homs-governorate-decree-5-lr-1936",
+    "article": "homs-governorate-decree-1936",
+    "question": "homs-governorate-decree-1936-evidence",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص"
+  },
+  {
+    "id": "homs-zor-al-mufti-court-1889",
+    "sort": 1889.8,
+    "iso": "1889-10-21",
+    "date": "٢١ تشرين الأول ١٨٨٩ بحسب الأطروحة",
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "water",
+    "topic": "جغرافيا البساتين في سجلات المحكمة",
+    "title": "قيد بستان في زور المفتي",
+    "description": "يذكر القيد العاصي حدًا شماليًا للبستان.",
+    "source": "gueno-homs-urban-gardens-court-records",
+    "article": "homs-zor-al-mufti-garden-boundaries-1889",
+    "question": "homs-zor-al-mufti-garden-boundaries-1889-evidence",
+    "places": [
+      "homs"
+    ],
+    "where": "جوار حمص"
   }
 ]

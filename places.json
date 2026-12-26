@@ -132,7 +132,21 @@
       "emesa-infant-hercules-mosaic-catalogue",
       "qattina-dam-fatio-visit-1895",
       "ghayath-akhras-printmaking-1965",
-      "abdulhalim-droubi-imperial-estates-promotion"
+      "abdulhalim-droubi-imperial-estates-promotion",
+      "emesa-louvre-marble-altar-6602",
+      "emesa-louvre-isis-and-horus-catalogues",
+      "ghayath-akhras-atassi-exhibition-1993",
+      "anas-akhras-homs-september-2013",
+      "salma-dad-afaf-hind-droubi-land-reform",
+      "homs-zor-al-mufti-garden-boundaries-1889",
+      "homs-hama-main-irrigation-canal",
+      "homs-kawjakiyya-takiyya-townscape",
+      "homs-orthodox-scientific-school-1910-1914",
+      "homs-khalid-northern-suburb-ottoman",
+      "homs-ramadan-qanaqat-droubi-akhras",
+      "homs-mandate-post-homs-alexandrette",
+      "homs-governorate-decree-1936",
+      "homs-khan-abdulhamid-droubi-bab-houd"
     ],
     "sources": [
       "yaqut-homs",
@@ -318,7 +332,28 @@
       "dalloul-ghayath-akhras-artist-record",
       "dalloul-ghayath-untitled-1965-small",
       "dalloul-ghayath-untitled-1965-large",
-      "alefnooon-ghayath-akhras-printmaking"
+      "alefnooon-ghayath-akhras-printmaking",
+      "louvre-emesa-altar-6602",
+      "dussaud-syria-travel-1897",
+      "louvre-emesa-isis-4176",
+      "louvre-emesa-horus-11109",
+      "atassi-ghayath-akhras-1993-docket",
+      "atassi-gallery-history-archive",
+      "masa-ghayath-akhras-brochure-783",
+      "masa-ghayath-akhras-invitation-784",
+      "zaman-anas-akhras-appeal-2013",
+      "zaman-anas-akhras-report-2013",
+      "observer-anas-akhras-translation-2013",
+      "syrian-land-reform-law-161-1958",
+      "gueno-homs-urban-gardens-court-records",
+      "boissiere-gardens",
+      "orontes-atlas-homs-hama-irrigation",
+      "syrmh-naoura-kawjakiyya-photo-1940s",
+      "nasser-orthodox-homs-school-1928",
+      "zaman-homs-ramadan-qanaqat",
+      "parenti-homs-alexandrette-post-cover",
+      "smithsonian-homs-cover-1920",
+      "homs-governorate-decree-5-lr-1936"
     ],
     "questions": [
       "aboud-prints",
@@ -429,7 +464,21 @@
       "emesa-infant-hercules-mosaic-catalogue-evidence",
       "qattina-dam-fatio-visit-1895-evidence",
       "ghayath-akhras-printmaking-1965-evidence",
-      "abdulhalim-droubi-imperial-estates-promotion-evidence"
+      "abdulhalim-droubi-imperial-estates-promotion-evidence",
+      "emesa-louvre-marble-altar-6602-evidence",
+      "emesa-louvre-isis-and-horus-catalogues-evidence",
+      "ghayath-akhras-atassi-exhibition-1993-evidence",
+      "anas-akhras-homs-september-2013-evidence",
+      "salma-dad-afaf-hind-droubi-land-reform-evidence",
+      "homs-zor-al-mufti-garden-boundaries-1889-evidence",
+      "homs-hama-main-irrigation-canal-evidence",
+      "homs-kawjakiyya-takiyya-townscape-evidence",
+      "homs-orthodox-scientific-school-1910-1914-evidence",
+      "homs-khalid-northern-suburb-ottoman-evidence",
+      "homs-ramadan-qanaqat-droubi-akhras-evidence",
+      "homs-mandate-post-homs-alexandrette-evidence",
+      "homs-governorate-decree-1936-evidence",
+      "homs-khan-abdulhamid-droubi-bab-houd-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -490,15 +539,19 @@
     "description": "يتصل الموضع بصور الجامع المحفوظة في مجموعتَي ماتسون وبيانكيس.",
     "articles": [
       "mosque-photographs",
-      "droubi-palace-and-municipality"
+      "droubi-palace-and-municipality",
+      "homs-khalid-northern-suburb-ottoman"
     ],
     "sources": [
       "matson-mosque",
       "sha-mosque",
-      "abdulhamid-droubi-lexicon"
+      "abdulhamid-droubi-lexicon",
+      "gueno-homs-urban-gardens-court-records",
+      "berchem-fatio-qattina-1895-route"
     ],
     "questions": [
-      "mosque-dating"
+      "mosque-dating",
+      "homs-khalid-northern-suburb-ottoman-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -694,18 +747,21 @@
     "articles": [
       "qattina-dam-phases",
       "upper-orontes-tells-and-offsite",
-      "qattina-dam-fatio-visit-1895"
+      "qattina-dam-fatio-visit-1895",
+      "homs-hama-main-irrigation-canal"
     ],
     "sources": [
       "qattina-dam-ads",
       "homs-archaeology-lev-2005",
       "berchem-fatio-qattina-1895-route",
-      "orontes-atlas-homs-irrigation"
+      "orontes-atlas-homs-irrigation",
+      "orontes-atlas-homs-hama-irrigation"
     ],
     "questions": [
       "qattina-dam-building-date",
       "upper-orontes-survey-coverage",
-      "qattina-dam-fatio-visit-1895-evidence"
+      "qattina-dam-fatio-visit-1895-evidence",
+      "homs-hama-main-irrigation-canal-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -761,17 +817,20 @@
     "articles": [
       "homs-land-reform-two-names",
       "hawarin-through-three-registers",
-      "homs-subdistricts-1904"
+      "homs-subdistricts-1904",
+      "homs-governorate-decree-1936"
     ],
     "sources": [
       "homs-division-1952-hawarin",
       "homs-land-reform-names",
       "ottoman-homs-two-subdistricts-1904",
-      "hawarin-contemporary-index"
+      "hawarin-contemporary-index",
+      "homs-governorate-decree-5-lr-1936"
     ],
     "questions": [
       "homs-land-reform-originals",
-      "hawarin-affiliation-and-cadastral-record"
+      "hawarin-affiliation-and-cadastral-record",
+      "homs-governorate-decree-1936-evidence"
     ]
   },
   {
@@ -1239,15 +1298,19 @@
     "description": "حمل السوق اسم الناعورة التي تصفها صور تاريخية وروايات محلية. وترصد الصحافة انتقال الموضع إلى المحال.",
     "precision": "تعيين في دليل المدينة. حدود الموقع قبل التنظيم قيد التحقيق.",
     "articles": [
-      "homs-naoura-market-built-transition"
+      "homs-naoura-market-built-transition",
+      "homs-kawjakiyya-takiyya-townscape"
     ],
     "sources": [
       "getty-old-homs-emesa-orontes",
       "naoura-tv-khabar-urban-history",
-      "enab-naoura-market-repair-2020"
+      "enab-naoura-market-repair-2020",
+      "berchem-fatio-homs-town-165",
+      "syrmh-naoura-kawjakiyya-photo-1940s"
     ],
     "questions": [
-      "homs-naoura-market-built-transition-evidence"
+      "homs-naoura-market-built-transition-evidence",
+      "homs-kawjakiyya-takiyya-townscape-evidence"
     ],
     "area": "city",
     "lat": null,

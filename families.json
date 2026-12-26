@@ -96,7 +96,11 @@
       "برهان الدروبي",
       "عبد الله الدروبي",
       "عبد الحليم الدروبي",
-      "عبد الحليم بن عبد الحميد الدروبي"
+      "عبد الحليم بن عبد الحميد الدروبي",
+      "سلمى صبري الدروبي",
+      "دعد صبري الدروبي",
+      "عفاف صبري الدروبي",
+      "هند صبري الدروبي"
     ],
     "evidence": [
       {
@@ -206,6 +210,42 @@
         "place": "homs",
         "source": "scscme-droubi-chronology-abdulhalim",
         "info": "يذكر الفهرس ترفيع عبد الحليم الدروبي في ٤ شباط ١٣٠١، وتنسب إليه ترجمة منشورة مأمورية في الأراضي السلطانية."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "homs-land-reform-names",
+        "info": "تذكر القائمة سلمى صبري الدروبي في البند ١٤٤. يذكر القيد شتاي وأبا دلي ودلبوز والأعور."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "homs-land-reform-names",
+        "info": "تذكر القائمة دعد صبري الدروبي في البند ١٥١. يذكر القيد دلبوز وأبا دلي وشتاي عيفير."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "homs-land-reform-names",
+        "info": "تذكر القائمة عفاف صبري الدروبي في البند ١٥٢. يذكر القيد دلبوز وأبا دلي وشتاي عيفير."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "homs-land-reform-names",
+        "info": "تذكر القائمة هند صبري الدروبي في البند ١٥٣. يذكر القيد دلبوز، وتظهر صيغة «شتاي أبو دلي» كما في القائمة المنشورة."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "zaman-homs-ramadan-qanaqat",
+        "info": "تذكر رواية خالد عواد الأحمد اسم الدروبي ضمن أمثلة قناقات الأسر في حمص."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "gueno-homs-urban-gardens-court-records",
+        "info": "تذكر دراسة فانيسا غينو خانًا باسم عبد الحميد الدروبي خارج باب هود نقلًا عن وصف محلي."
       }
     ],
     "articles": [
@@ -229,7 +269,10 @@
       "homs-qafilah-commercial-advertisements",
       "sami-misbah-droubi-loom-translation",
       "droubi-names-khalid-sports-club",
-      "abdulhalim-droubi-imperial-estates-promotion"
+      "abdulhalim-droubi-imperial-estates-promotion",
+      "salma-dad-afaf-hind-droubi-land-reform",
+      "homs-ramadan-qanaqat-droubi-akhras",
+      "homs-khan-abdulhamid-droubi-bab-houd"
     ],
     "see": []
   },
@@ -264,7 +307,8 @@
       "عبد الباسط الأخرس",
       "بدري الأخرس",
       "مطيع الأخرس",
-      "غياث الأخرس"
+      "غياث الأخرس",
+      "أنس الأخرس"
     ],
     "evidence": [
       {
@@ -332,6 +376,24 @@
         "place": "homs",
         "source": "dalloul-ghayath-akhras-artist-record",
         "info": "تسمي مؤسسة دلول وصالة ألف نون حمص مكان مولد غياث الأخرس. وتثبت بطاقتا دلول عملين مختلفين له مؤرخين بسنة ١٩٦٥."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "zaman-anas-akhras-appeal-2013",
+        "info": "ورد اسم أنس الأخرس بصفته طبيبًا في نداء ٢ أيلول ٢٠١٣ وخبر ٢٥ أيلول. وقد نقل الموقع الإنكليزي الخبر من الصحيفة العربية."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "atassi-ghayath-akhras-1993-docket",
+        "info": "يؤرخ سجل غاليري أتاسي معرض غياث الأخرس إلى ٤ تشرين الأول ١٩٩٣، ويختلف حقل إنشاء بطاقة الدعوة ٧٨٤ عن عنوانها."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "zaman-homs-ramadan-qanaqat",
+        "info": "تذكر رواية خالد عواد الأحمد اسم الأخرس ضمن أمثلة قناقات الأسر في حمص."
       }
     ],
     "articles": [
@@ -345,7 +407,10 @@
       "homs-sabri-shukri-municipal-1934",
       "abdulbasit-akhras-municipal-1954",
       "badri-muti-akhras-sadad-1946",
-      "ghayath-akhras-printmaking-1965"
+      "ghayath-akhras-printmaking-1965",
+      "anas-akhras-homs-september-2013",
+      "ghayath-akhras-atassi-exhibition-1993",
+      "homs-ramadan-qanaqat-droubi-akhras"
     ],
     "see": []
   }

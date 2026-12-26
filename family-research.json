@@ -852,6 +852,130 @@
           }
         ]
       }
+    },
+    {
+      "id": "salma-sabri-droubi-land-list",
+      "section": "people",
+      "text": "تذكر القائمة سلمى صبري الدروبي في البند ١٤٤. يذكر القيد شتاي وأبا دلي ودلبوز والأعور.",
+      "refs": [
+        "homs-land-reform-names"
+      ],
+      "profile": "salma-sabri-droubi",
+      "assessment": {
+        "grade": "single",
+        "gap": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+        "question": "salma-dad-afaf-hind-droubi-land-reform-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البند ١٤٤ وحاشية المجلد الرابع لعبد الله حنّا"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dad-sabri-droubi-land-list",
+      "section": "people",
+      "text": "تذكر القائمة دعد صبري الدروبي في البند ١٥١. يذكر القيد دلبوز وأبا دلي وشتاي عيفير.",
+      "refs": [
+        "homs-land-reform-names"
+      ],
+      "profile": "dad-sabri-droubi",
+      "assessment": {
+        "grade": "single",
+        "gap": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+        "question": "salma-dad-afaf-hind-droubi-land-reform-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البند ١٥١ وحاشية المجلد الرابع لعبد الله حنّا"
+          }
+        ]
+      }
+    },
+    {
+      "id": "afaf-sabri-droubi-land-list",
+      "section": "people",
+      "text": "تذكر القائمة عفاف صبري الدروبي في البند ١٥٢. يذكر القيد دلبوز وأبا دلي وشتاي عيفير.",
+      "refs": [
+        "homs-land-reform-names"
+      ],
+      "profile": "afaf-sabri-droubi",
+      "assessment": {
+        "grade": "single",
+        "gap": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+        "question": "salma-dad-afaf-hind-droubi-land-reform-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البند ١٥٢ وحاشية المجلد الرابع لعبد الله حنّا"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hind-sabri-droubi-land-list",
+      "section": "people",
+      "text": "تذكر القائمة هند صبري الدروبي في البند ١٥٣. يذكر القيد دلبوز، وتظهر صيغة «شتاي أبو دلي» كما في القائمة المنشورة.",
+      "refs": [
+        "homs-land-reform-names"
+      ],
+      "profile": "hind-sabri-droubi",
+      "assessment": {
+        "grade": "single",
+        "gap": "تعيين الاسم الكامل في القائمة محفوظ بحسب هذا البند. تُطلب وثيقة تثبت هوية صبري وتعين صلة صاحبة القيد بالأسماء الأخرى.",
+        "question": "salma-dad-afaf-hind-droubi-land-reform-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البند ١٥٣ وحاشية المجلد الرابع لعبد الله حنّا"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-qanaq-in-ramadan-account",
+      "section": "people",
+      "text": "تذكر رواية خالد عواد الأحمد اسم الدروبي ضمن أمثلة قناقات الأسر في حمص.",
+      "refs": [
+        "zaman-homs-ramadan-qanaqat"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يحتاج تاريخ القناق وعنوانه ومدة استعماله إلى صورة مؤرخة أو إعلان أو سجل منشور.",
+        "question": "homs-ramadan-qanaqat-droubi-akhras-evidence",
+        "witnesses": [
+          {
+            "source": "zaman-homs-ramadan-qanaqat",
+            "type": "text",
+            "locator": "فقرة القناقات وإحالتها إلى السباعي والزهراوي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdulhamid-droubi-khan-bab-houd",
+      "section": "people",
+      "text": "تذكر دراسة فانيسا غينو خانًا باسم عبد الحميد الدروبي خارج باب هود نقلًا عن وصف محلي.",
+      "refs": [
+        "gueno-homs-urban-gardens-court-records"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب خريطة أو وثيقة ملكية لتثبيت موقع الخان واسمَه وقت الإنشاء.",
+        "question": "homs-khan-abdulhamid-droubi-bab-houd-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-homs-urban-gardens-court-records",
+            "type": "excerpt",
+            "locator": "ص ١٦٤، الإحالات ٨٢–٨٤"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1364,6 +1488,86 @@
             "source": "dalloul-ghayath-untitled-1965-small",
             "type": "catalogue",
             "locator": "العمل DAF.03.GAA.001؛ ٢٥ × ١٦٫٥ سم، بيان التقنية والتوقيع"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anas-al-akhras-two-september-texts",
+      "section": "people",
+      "text": "ورد اسم أنس الأخرس بصفته طبيبًا في نداء ٢ أيلول ٢٠١٣ وخبر ٢٥ أيلول. وقد نقل الموقع الإنكليزي الخبر من الصحيفة العربية.",
+      "refs": [
+        "zaman-anas-akhras-appeal-2013",
+        "zaman-anas-akhras-report-2013"
+      ],
+      "profile": "anas-al-akhras",
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب مصدر مهني أو كنسي مستقل. ويحتاج وصل الاسم بفرع أسري إلى شاهد قرابة.",
+        "question": "anas-akhras-homs-september-2013-evidence",
+        "witnesses": [
+          {
+            "source": "zaman-anas-akhras-appeal-2013",
+            "type": "text",
+            "locator": "تاريخ النشر والفقرتان الأوليان"
+          },
+          {
+            "source": "zaman-anas-akhras-report-2013",
+            "type": "text",
+            "locator": "تاريخ النشر وفقرة القداس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-atassi-invitation-dates",
+      "section": "people",
+      "text": "يؤرخ سجل غاليري أتاسي معرض غياث الأخرس إلى ٤ تشرين الأول ١٩٩٣، ويختلف حقل إنشاء بطاقة الدعوة ٧٨٤ عن عنوانها.",
+      "refs": [
+        "atassi-ghayath-akhras-1993-docket",
+        "masa-ghayath-akhras-invitation-784",
+        "masa-ghayath-akhras-brochure-783"
+      ],
+      "profile": "ghayath-akhras",
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "تُعاين البطاقة لمعرفة التاريخ المطبوع وتُراجع الجهة الحافظة بشأن حقل إنشاء المادة.",
+        "question": "ghayath-akhras-atassi-exhibition-1993-evidence",
+        "witnesses": [
+          {
+            "source": "atassi-ghayath-akhras-1993-docket",
+            "type": "catalogue",
+            "locator": "صفحة الأرشيف «أخرس»، التاريخ أسفل اسم الفنان"
+          },
+          {
+            "source": "masa-ghayath-akhras-invitation-784",
+            "type": "catalogue",
+            "locator": "المادة 784؛ عنوان السجل وحقل إنشاء المادة 1994"
+          },
+          {
+            "source": "masa-ghayath-akhras-brochure-783",
+            "type": "catalogue",
+            "locator": "المادة 783؛ عنوان السجل وحقل إنشاء المادة 1993"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-qanaq-in-ramadan-account",
+      "section": "people",
+      "text": "تذكر رواية خالد عواد الأحمد اسم الأخرس ضمن أمثلة قناقات الأسر في حمص.",
+      "refs": [
+        "zaman-homs-ramadan-qanaqat"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يحتاج تاريخ القناق وعنوانه ومدة استعماله إلى صورة مؤرخة أو إعلان أو سجل منشور.",
+        "question": "homs-ramadan-qanaqat-droubi-akhras-evidence",
+        "witnesses": [
+          {
+            "source": "zaman-homs-ramadan-qanaqat",
+            "type": "text",
+            "locator": "فقرة القناقات وإحالتها إلى السباعي والزهراوي"
           }
         ]
       }
