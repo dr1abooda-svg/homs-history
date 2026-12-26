@@ -893,7 +893,10 @@ page("program.html", "برنامج الدراسات", "ثلاثون دفعة ل�
       <p>${html(batch.evidence)}. ${html(batch.check)}</p>
       <details><summary>حصة المحاور${done && remaining ? ` · بقي ${number(remaining)} لاستيفائها` : ""}</summary>
         <ul>${coverage.map(({axis, done, target}) => `<li><a href="topics.html#${axis.id}">${html(axis.title)}</a> · ${number(done)} من ${number(target)}</li>`).join("")}</ul>
-      </details></section>`;
+      </details>
+      ${done ? `<details><summary>دراسات الدفعة</summary>
+        <ul>${studies.map(study => `<li><a href="${articlePath(study.id)}">${html(study.title)}</a></li>`).join("")}</ul>
+      </details>` : ""}</section>`;
   }).join("")}</div>`);
 
 page("contribute.html", "أعدّ مسوّدة مساهمة", "صحّح خبرًا أو أضف مرجعًا في مسوّدة تبقى على جهازك.", `
@@ -975,7 +978,7 @@ for (const article of articles) {
     <div class="save-actions" hidden><button type="button" class="map-event" id="save-file" data-save="${article.id}" aria-pressed="false">أضف إلى المفضّلة</button>
       <a href="articles.html#saved">مفضّلتي</a><span id="saved-info" role="status"></span></div>
     <div class="study">
-      <aside><span class="record-meta">${html(article.scope)}</span><h2>${html(article.focus)}</h2>
+      <aside><span class="record-meta">${html(article.scope)}</span><a class="place-ref" href="program.html#batch-${article.batch}">الدفعة ${number(article.batch)}</a><h2>${html(article.focus)}</h2>
         <nav aria-label="فقرات الدراسة"><ol>${article.sections.map(s => `<li><a href="#section-${s.id}">${html(s.title)}</a></li>`).join("")}</ol></nav>
         ${(article.also||[]).map(id=>`<a class="place-ref" href="topics.html#${id}">${html(byAxis.get(id).title)}</a>`).join(" ")}
         ${localPlaces.map(p => `<a class="place-ref" href="${placePath(p.id)}">${html(p.name)}</a>`).join(" ")}

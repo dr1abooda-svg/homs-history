@@ -662,5 +662,61 @@
     "article": "hanna-khabbaz-at-homs-1905",
     "question": "hanna-khabbaz-school-records",
     "precision": "day"
+  },
+  {
+    "id": "homs-municipal-committee-1934",
+    "sort": 1934.016,
+    "date": "٦ كانون الثاني ١٩٣٤",
+    "iso": "1934-01-06",
+    "precision": "day",
+    "period": "mandate",
+    "axis": "administration",
+    "topic": "البلدية",
+    "title": "تشكيل اللجنة البلدية بموجب المرسوم ٢٠٠٨",
+    "description": "تسمّي المادة الأولى فيضي الأتاسي رئيسًا، وصبري الدروبي وشكري أخرس ضمن الأعضاء.",
+    "source": "homs-municipal-decree-1934",
+    "article": "homs-sabri-shukri-municipal-1934",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "question": "homs-municipal-members-1934-identities"
+  },
+  {
+    "id": "homs-municipal-committee-1954",
+    "sort": 1954.0311,
+    "date": "١١ آذار ١٩٥٤",
+    "iso": "1954-03-11",
+    "precision": "day",
+    "period": "modern",
+    "axis": "administration",
+    "topic": "البلدية",
+    "title": "تشكيل اللجنة البلدية بموجب المرسوم ٢٨",
+    "description": "يورد ملخصه عبد الباسط الأخرس ضمن التشكيل الجديد. نشر المرسوم في عدد ٢٥ آذار.",
+    "source": "homs-municipal-decree-1954",
+    "article": "abdulbasit-akhras-municipal-1954",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "question": "abdulbasit-akhras-municipal-register"
+  },
+  {
+    "id": "homs-municipal-utilities-1927",
+    "sort": 1927.07,
+    "date": "تموز ١٩٢٧",
+    "precision": "month",
+    "period": "mandate",
+    "axis": "services",
+    "topic": "المرافق",
+    "title": "لجنة دراسة تزويد حمص بالماء والكهرباء",
+    "description": "تظهر أسماء محيي الدين الدروبي وأنطون طرابلسي في ترجمة الأخير ضمن قائمة اللجنة.",
+    "source": "anton-tripoli-biography",
+    "article": "muhyiddin-droubi-municipal-service",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "question": "muhyiddin-droubi-municipal-register"
   }
 ]

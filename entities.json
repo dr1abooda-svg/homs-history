@@ -120,7 +120,8 @@
       "droubi-ottoman-order-1887",
       "bell-diary-homs-1905",
       "bell-droubi-autograph",
-      "homs-chamber-trade-lists"
+      "homs-chamber-trade-lists",
+      "muhyiddin-droubi-biography"
     ],
     "places": [
       "homs",
@@ -132,7 +133,8 @@
       "droubi-and-homs-election",
       "bell-droubi-encounter",
       "droubi-merchants-and-chamber",
-      "nebi-mend-bell-route"
+      "nebi-mend-bell-route",
+      "muhyiddin-droubi-municipal-service"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -465,14 +467,17 @@
     "summary": "طالب في السنة الثانية في القراءة المنشورة لجدول الرشدية.",
     "relation": "يُحفظ اسمه الأبوي للفصل عن صبري بن بكر بك الوارد في سنة دراسية أخرى في الجدول نفسه.",
     "refs": [
-      "ottoman-homs-rushdiye-1895"
+      "ottoman-homs-rushdiye-1895",
+      "homs-municipal-decree-1934",
+      "sabri-droubi-biography"
     ],
     "places": [
       "homs",
       "homs-rushdiye-site"
     ],
     "articles": [
-      "droubi-pupils-rushdiye"
+      "droubi-pupils-rushdiye",
+      "homs-sabri-shukri-municipal-1934"
     ],
     "events": [
       "homs-rushdiye-exams-1895"
@@ -702,6 +707,136 @@
       "droubi-merchants-and-chamber"
     ],
     "events": [],
+    "links": []
+  },
+  {
+    "id": "shukri-akhras-1934",
+    "type": "شخص",
+    "name": "شكري أخرس",
+    "aliases": [
+      "شكري اخرس",
+      "شكري الأخرس"
+    ],
+    "period": "mandate",
+    "summary": "اسم عضو في مرسوم تشكيل لجنة بلدية حمص سنة ١٩٣٤، قرئ من صورة المرسوم.",
+    "relation": "بقي اسم الأب وصلته بشكر الله ميخائيل أخرس وأصحاب اللقب اللاحقين قيد التحقيق.",
+    "refs": [
+      "homs-municipal-decree-1934"
+    ],
+    "articles": [
+      "homs-sabri-shukri-municipal-1934"
+    ],
+    "events": [
+      "homs-municipal-committee-1934"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "sabri-droubi-municipal-1934",
+    "type": "شخص",
+    "name": "صبري الدروبي، عضو لجنة ١٩٣٤",
+    "aliases": [
+      "صبري الدروبي"
+    ],
+    "period": "mandate",
+    "summary": "يسميه المرسوم عضوًا في اللجنة البلدية الجديدة في ٦ كانون الثاني ١٩٣٤.",
+    "relation": "تنسبه الترجمة إلى عبد الحميد. يطلب الأرشيف قيدًا بلديًا يتضمن اسم الأب لتعيينه في سجل الرشدية.",
+    "refs": [
+      "homs-municipal-decree-1934",
+      "sabri-droubi-biography"
+    ],
+    "articles": [
+      "homs-sabri-shukri-municipal-1934"
+    ],
+    "events": [
+      "homs-municipal-committee-1934"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "abdulbasit-akhras-1954",
+    "type": "شخص",
+    "name": "عبد الباسط الأخرس",
+    "aliases": [
+      "عبدالباسط الأخرس",
+      "عبد الباسط أخرس"
+    ],
+    "period": "modern",
+    "summary": "يسميه ملخص مرسوم سنة ١٩٥٤ في اللجنة البلدية الجديدة بحمص.",
+    "relation": "بقيت محاضر المباشرة واسم الأب والصلات بأصحاب اللقب في القيود السابقة ضمن مسائل التحقيق.",
+    "refs": [
+      "homs-municipal-decree-1954",
+      "homs-municipality-chronology"
+    ],
+    "articles": [
+      "abdulbasit-akhras-municipal-1954"
+    ],
+    "events": [
+      "homs-municipal-committee-1954"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "muhyiddin-droubi",
+    "type": "شخص",
+    "name": "محيي الدين الدروبي",
+    "aliases": [
+      "محي الدين الدروبي",
+      "محيي الدين بك الدروبي"
+    ],
+    "period": "mandate",
+    "summary": "تذكر الترجمة رئاسته لبلدية حمص سنة ١٩٠٨، وتسمّيه ترجمة أنطون في لجنة المرافق عام ١٩٢٧.",
+    "relation": "تنسبه الترجمة إلى عبد الحميد الدروبي، ويفيد بيان سنة ١٩١٨ في تعيين نطاق تكليفه في الضواحي.",
+    "refs": [
+      "muhyiddin-droubi-biography",
+      "anton-tripoli-biography"
+    ],
+    "articles": [
+      "muhyiddin-droubi-municipal-service"
+    ],
+    "events": [
+      "homs-municipal-utilities-1927"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "anton-jarji-tripoli",
+    "type": "شخص",
+    "name": "أنطون جرجي طرابلسي",
+    "aliases": [
+      "أنطون طرابلسي",
+      "أنطون الطرابلسي"
+    ],
+    "period": "mandate",
+    "summary": "يظهر اسمه الكامل في قراءة عريضة ١٩٠١، وتذكره المصادر التجارية رئيسًا للغرفة المستقلّة.",
+    "relation": "تورد الرسالة تعيينه في مجلس شورى حمص سنة ١٩١٨. تُطلب محاضر الغرفة والمجلس لتعيين حدود كل دور.",
+    "refs": [
+      "homs-petition-sanjak-1901",
+      "homs-chamber-trade-lists",
+      "anton-tripoli-biography",
+      "anton-tripoli-council-letter"
+    ],
+    "articles": [
+      "anton-tripoli-chamber-and-shura"
+    ],
+    "events": [
+      "homs-municipal-utilities-1927"
+    ],
+    "places": [
+      "homs"
+    ],
     "links": []
   }
 ]

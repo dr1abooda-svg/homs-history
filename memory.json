@@ -133,6 +133,17 @@
         "creditUrl": "https://commons.wikimedia.org/wiki/File:Old_Homs_City_Map.jpg",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
+    },
+    {
+      "id": "homs-old-city-map-scope-2014",
+      "title": "نطاق خريطة حمص القديمة لسنة ٢٠١٤",
+      "source": "unhabitat-old-homs-map-2014",
+      "place": "homs",
+      "kind": "خريطة",
+      "period": "recent",
+      "date": "حزيران ٢٠١٤",
+      "note": "ترقّم خريطة الرصد اثني عشر حيًا، وتُقرأ إلى جانب الرسم السكاني المنشور في الصفحة التالية.",
+      "article": "homs-old-city-scope-2014"
     }
   ],
   "testimonies": [

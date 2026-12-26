@@ -71,7 +71,16 @@
       "homs-samman-aboud-petitions",
       "hanna-khabbaz-at-homs-1905",
       "homs-tripoli-rail-1911",
-      "droubi-merchants-and-chamber"
+      "droubi-merchants-and-chamber",
+      "homs-market-palmyra-gates",
+      "homs-droubi-vaulted-lane",
+      "homs-amin-mhesh-courtyards",
+      "homs-old-city-scope-2014",
+      "homs-beyond-wall-to-1946",
+      "homs-sabri-shukri-municipal-1934",
+      "abdulbasit-akhras-municipal-1954",
+      "muhyiddin-droubi-municipal-service",
+      "anton-tripoli-chamber-and-shura"
     ],
     "sources": [
       "yaqut-homs",
@@ -160,7 +169,22 @@
       "british-railways-homs-tripoli-1911",
       "marmara-damascus-hama-rail-thesis",
       "nantes-homs-tripoli-files",
-      "homs-currency-petitions-1862"
+      "homs-currency-petitions-1862",
+      "homs-rabahiya-gates",
+      "kassouha-homs-sibats",
+      "kassouha-homs-house-plans",
+      "kassouha-homs-expansion-maps",
+      "aita-homs-historical-maps",
+      "unhabitat-old-homs-map-2014",
+      "unhabitat-old-homs-population-2004",
+      "sousou-homs-planning",
+      "homs-municipal-decree-1934",
+      "homs-municipal-decree-1954",
+      "homs-municipality-chronology",
+      "sabri-droubi-biography",
+      "muhyiddin-droubi-biography",
+      "anton-tripoli-biography",
+      "anton-tripoli-council-letter"
     ],
     "questions": [
       "aboud-prints",
@@ -210,7 +234,16 @@
       "samman-aboud-seals-and-identities",
       "hanna-khabbaz-school-records",
       "homs-tripoli-first-timetable",
-      "droubi-chamber-names"
+      "droubi-chamber-names",
+      "homs-market-palmyra-gate-footprints",
+      "homs-droubi-sibat-identification",
+      "homs-traditional-house-plans-originals",
+      "homs-mreijeh-karm-loaz-2014",
+      "homs-expansion-base-maps-1946",
+      "homs-municipal-members-1934-identities",
+      "abdulbasit-akhras-municipal-register",
+      "muhyiddin-droubi-municipal-register",
+      "anton-tripoli-institutional-records"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -363,7 +396,8 @@
     "articles": [
       "nuri-entrance-market",
       "bell-homs-market-lanes",
-      "homs-rushdiye-classes-1895"
+      "homs-rushdiye-classes-1895",
+      "homs-market-palmyra-gates"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -392,7 +426,8 @@
     "description": "علامة تمثيليّة لموضع المحطّة في دليل الأماكن. موضع منزل الفردوس على الشارع موضوع بحث مستقلّ.",
     "articles": [
       "mahatta-firdaws",
-      "homs-tripoli-rail-1911"
+      "homs-tripoli-rail-1911",
+      "homs-beyond-wall-to-1946"
     ],
     "sources": [
       "sha-firdaws",
@@ -476,7 +511,8 @@
     "articles": [
       "droubi-palace-and-municipality",
       "bell-droubi-encounter",
-      "nebi-mend-bell-route"
+      "nebi-mend-bell-route",
+      "homs-droubi-vaulted-lane"
     ],
     "sources": [
       "droubi-palace-visit",
@@ -592,7 +628,9 @@
     "precision": "دلالة وصفية للحي. حدود الحي التاريخي ونقطة الباب خارج التمثيل الرقمي الحالي.",
     "articles": [
       "homs-hud-dreib-walks",
-      "homs-gates-drawn-and-walked"
+      "homs-gates-drawn-and-walked",
+      "homs-old-city-scope-2014",
+      "homs-droubi-vaulted-lane"
     ],
     "sources": [
       "sana-bab-hud-walk",
@@ -620,7 +658,9 @@
     "articles": [
       "homs-hud-dreib-walks",
       "homs-gates-drawn-and-walked",
-      "homs-mukhtars-constitution-1877"
+      "homs-mukhtars-constitution-1877",
+      "homs-old-city-scope-2014",
+      "homs-droubi-vaulted-lane"
     ],
     "sources": [
       "sana-bab-dreib-walk",
@@ -718,5 +758,82 @@
       "qadesh-seal-finds-inventory",
       "nebi-mend-plant-context"
     ]
+  },
+  {
+    "id": "bab-market-gate",
+    "name": "باب السوق",
+    "aliases": [
+      "باب الرستن",
+      "باب المغلاق"
+    ],
+    "kind": "باب تاريخي",
+    "description": "يرد اسم باب السوق أو الرستن في تعداد الأبواب، وتضعه القراءة المحلية غرب الجامع النوري على مخرج شمالي.",
+    "precision": "موضع تاريخي وصفي. يلزم تحديد عتبة الباب من خريطة أو سجل مقارن.",
+    "articles": [
+      "homs-market-palmyra-gates"
+    ],
+    "sources": [
+      "homs-rabahiya-gates",
+      "atallah-gates-1890"
+    ],
+    "questions": [
+      "homs-market-palmyra-gate-footprints"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "bab-palmyra-neighborhood",
+    "name": "باب تدمر",
+    "aliases": [
+      "باب الجبل",
+      "Bab Tadmor",
+      "حي باب تدمر"
+    ],
+    "kind": "حي وباب تاريخي",
+    "description": "يحمل الحي اسم الباب الشرقي الذي ربطه الوصف المحلي بطريق تدمر.",
+    "precision": "يُحفظ تعريف الحي في خريطة ٢٠١٤ وتعيين الباب التاريخي في الوصف على حدة.",
+    "articles": [
+      "homs-market-palmyra-gates",
+      "homs-old-city-scope-2014"
+    ],
+    "sources": [
+      "homs-rabahiya-gates",
+      "unhabitat-old-homs-map-2014"
+    ],
+    "questions": [
+      "homs-market-palmyra-gate-footprints",
+      "homs-mreijeh-karm-loaz-2014"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "droubi-sibat",
+    "name": "سيباط الدروبي",
+    "aliases": [
+      "ساباط الدروبي",
+      "Sibat Al-Droubi"
+    ],
+    "kind": "ممر مسقوف",
+    "description": "يظهر الاسم في عنوان مجموعة صور لأزقة حمص. ممرات المجموعة متعددة، وموضع الصورة المتعلقة به قيد التحقيق.",
+    "precision": "إحالة وصفية إلى الشكل ٣٦ في أطروحة قسوحة. بقي اسم الزقاق والإحداثيات مطلوبين.",
+    "articles": [
+      "homs-droubi-vaulted-lane"
+    ],
+    "sources": [
+      "kassouha-homs-sibats"
+    ],
+    "questions": [
+      "homs-droubi-sibat-identification"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
   }
 ]

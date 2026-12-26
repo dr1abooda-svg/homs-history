@@ -559,6 +559,74 @@
         "gap": "تعيين الختم والاسم الأبوي والعثور على قيد يربط عمر بسليم.",
         "question": "droubi-chamber-names"
       }
+    },
+    {
+      "id": "sabri-municipal-1934",
+      "section": "history",
+      "text": "تثبت صورة مرسوم ٦ كانون الثاني ١٩٣٤ ورود صبري الدروبي عضوًا. وتذكر ترجمة صبري اسم عبد الحميد أبًا له، مع تباين في السنة داخل الترجمة.",
+      "refs": [
+        "homs-municipal-decree-1934"
+      ],
+      "profile": "sabri-droubi-municipal-1934",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1934",
+            "type": "original",
+            "locator": "المادة الأولى، قائمة رئيس اللجنة وأعضائها، وتاريخ التوقيع"
+          }
+        ],
+        "gap": "تُطلب صيغة الاسم الكامل في محضر البلدية لمقابلتها بقيد الرشدية.",
+        "question": "homs-municipal-members-1934-identities"
+      }
+    },
+    {
+      "id": "muhyiddin-public-roles",
+      "section": "people",
+      "text": "تنسب الترجمة محيي الدين إلى عبد الحميد وتورد رئاسته لبلدية حمص سنة ١٩٠٨. وتذكر ترجمة أنطون طرابلسي مشاركة محيي الدين في لجنة جلب الماء والكهرباء سنة ١٩٢٧.",
+      "refs": [
+        "muhyiddin-droubi-biography",
+        "anton-tripoli-biography"
+      ],
+      "profile": "muhyiddin-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "muhyiddin-droubi-biography",
+            "type": "text",
+            "locator": "النسب إلى عبد الحميد وقيود ١٩٠٨ و١٩١٨ و١٩٢٧"
+          },
+          {
+            "source": "anton-tripoli-biography",
+            "type": "text",
+            "locator": "أقسام رئاسة الغرفة وجريدة حمص والحكومة المؤقتة"
+          }
+        ],
+        "gap": "بقي قرار تولي البلدية ومحضر لجنة المرافق مطلوبين.",
+        "question": "muhyiddin-droubi-municipal-register"
+      }
+    },
+    {
+      "id": "sibat-historical-name",
+      "section": "places",
+      "text": "تضع أطروحة سناء قسوحة اسم سيباط الدروبي في شرح مجموعة من أربعة مناظر لأزقة حمص القديمة. يبقى تعيين الصورة المفردة والموضع قيد التحقيق.",
+      "refs": [
+        "kassouha-homs-sibats"
+      ],
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "kassouha-homs-sibats",
+            "type": "text",
+            "locator": "ص ٦٤، الشكل ٣٦، ص ٨٢ الرقمية"
+          }
+        ],
+        "gap": "يتطلب تعيين الزقاق ومقابلته ببيت الباشا مخططًا أو تسمية للصورة المفردة.",
+        "question": "homs-droubi-sibat-identification"
+      }
     }
   ],
   "family-akhras": [
@@ -917,6 +985,48 @@
         ],
         "gap": "يلزم تعيين الختم والاسم الكامل، ثم طلب شاهد يعيّن صلته بأصحاب اللقب اللاحقين.",
         "question": "ahmad-akhras-1877-seal"
+      }
+    },
+    {
+      "id": "shukri-municipal-1934",
+      "section": "history",
+      "text": "تظهر صيغة شكري اخرس في صورة مرسوم اللجنة البلدية بحمص سنة ١٩٣٤، ويقع الاسم في صف الأعضاء.",
+      "refs": [
+        "homs-municipal-decree-1934"
+      ],
+      "profile": "shukri-akhras-1934",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1934",
+            "type": "original",
+            "locator": "المادة الأولى، قائمة رئيس اللجنة وأعضائها، وتاريخ التوقيع"
+          }
+        ],
+        "gap": "بقي تعيين اسم الأب وصلته بأصحاب اللقب في العريضة والقيود الأخرى مطلوبًا.",
+        "question": "homs-municipal-members-1934-identities"
+      }
+    },
+    {
+      "id": "abdulbasit-municipal-1954",
+      "section": "history",
+      "text": "يضع ملخص مرسوم ١١ آذار ١٩٥٤ عبد الباسط الأخرس ضمن التشكيل الجديد لبلدية حمص.",
+      "refs": [
+        "homs-municipal-decree-1954"
+      ],
+      "profile": "abdulbasit-akhras-1954",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1954",
+            "type": "excerpt",
+            "locator": "الجريدة الرسمية، العدد ١٣، ٢٥ آذار ١٩٥٤؛ ص ١٤٧٠ وفق مدخل البلدية"
+          }
+        ],
+        "gap": "مقابلة الجريدة الرسمية ومحضر المباشرة لتعيين الاسم الكامل والصلات.",
+        "question": "abdulbasit-akhras-municipal-register"
       }
     }
   ]

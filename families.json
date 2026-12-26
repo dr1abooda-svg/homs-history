@@ -76,7 +76,10 @@
       "سعيد الدروبي",
       "الحاج عبد الرحمن الدروبي",
       "عبد الرحيم الدروبي",
-      "عمر الدروبي"
+      "عمر الدروبي",
+      "صبري الدروبي",
+      "محيي الدين الدروبي",
+      "سيباط الدروبي"
     ],
     "evidence": [
       {
@@ -114,6 +117,24 @@
         "source": "homs-currency-petitions-1862",
         "place": "homs",
         "info": "تضع القراءة المنشورة لكتاب أعيان حمص سنة ١٨٦٢ اسمه ضمن التجار."
+      },
+      {
+        "kind": "record",
+        "source": "homs-municipal-decree-1934",
+        "place": "homs",
+        "info": "صبري الدروبي في صورة مرسوم اللجنة البلدية سنة ١٩٣٤."
+      },
+      {
+        "kind": "record",
+        "source": "muhyiddin-droubi-biography",
+        "place": "homs",
+        "info": "محيي الدين بن عبد الحميد في ترجمة تذكر رئاسته للبلدية."
+      },
+      {
+        "kind": "record",
+        "source": "kassouha-homs-sibats",
+        "place": "homs",
+        "info": "سيباط الدروبي في عنوان مجموعة مناظر للأزقة والممرات."
       }
     ],
     "articles": [
@@ -127,7 +148,10 @@
       "droubi-pupils-rushdiye",
       "najm-droubi-school-service",
       "droubi-merchants-and-chamber",
-      "nebi-mend-bell-route"
+      "nebi-mend-bell-route",
+      "homs-sabri-shukri-municipal-1934",
+      "muhyiddin-droubi-municipal-service",
+      "homs-droubi-vaulted-lane"
     ],
     "see": []
   },
@@ -156,7 +180,10 @@
       "فواز الأخرس",
       "Fawaz Akhras",
       "أحمد الأخرس",
-      "أحمد أخرس"
+      "أحمد أخرس",
+      "شكري أخرس",
+      "شكري الأخرس",
+      "عبد الباسط الأخرس"
     ],
     "evidence": [
       {
@@ -182,6 +209,18 @@
         "source": "homs-ottoman-petitions-1877",
         "place": "homs",
         "info": "تسمي القراءة المنشورة أحمد الأخرس بين التجار سنة ١٨٧٧."
+      },
+      {
+        "kind": "record",
+        "source": "homs-municipal-decree-1934",
+        "place": "homs",
+        "info": "شكري أخرس في صورة مرسوم اللجنة البلدية سنة ١٩٣٤."
+      },
+      {
+        "kind": "record",
+        "source": "homs-municipal-decree-1954",
+        "place": "homs",
+        "info": "عبد الباسط الأخرس في ملخص مرسوم لجنة سنة ١٩٥٤."
       }
     ],
     "articles": [
@@ -191,7 +230,9 @@
       "homs-land-reform-two-names",
       "hawarin-through-three-registers",
       "akhras-nashiwati-name-evidence",
-      "ahmad-akhras-merchants-1877"
+      "ahmad-akhras-merchants-1877",
+      "homs-sabri-shukri-municipal-1934",
+      "abdulbasit-akhras-municipal-1954"
     ],
     "see": []
   }

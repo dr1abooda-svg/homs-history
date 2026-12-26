@@ -119,7 +119,8 @@
     ],
     "articles": [
       "droubi-palace-and-municipality",
-      "droubi-and-homs-election"
+      "droubi-and-homs-election",
+      "muhyiddin-droubi-municipal-service"
     ],
     "docs": [
       "homs-petition-election-1912",
@@ -127,7 +128,8 @@
     ],
     "events": [],
     "people": [
-      "abdulhamid-droubi"
+      "abdulhamid-droubi",
+      "muhyiddin-droubi"
     ]
   },
   {
@@ -202,14 +204,17 @@
     ],
     "articles": [
       "droubi-merchants-and-chamber",
-      "homs-samman-aboud-petitions"
+      "homs-samman-aboud-petitions",
+      "anton-tripoli-chamber-and-shura"
     ],
     "docs": [
-      "homs-chamber-trade-lists"
+      "homs-chamber-trade-lists",
+      "anton-tripoli-biography"
     ],
     "events": [],
     "people": [
-      "said-droubi-chamber"
+      "said-droubi-chamber",
+      "anton-jarji-tripoli"
     ]
   },
   {
@@ -231,6 +236,33 @@
     ],
     "people": [
       "hanna-khabbaz"
+    ]
+  },
+  {
+    "id": "homs-municipal-committees-1934-1954",
+    "title": "لجان بلدية حمص في مرسومَي ١٩٣٤ و١٩٥٤",
+    "type": "إدارة محلية",
+    "summary": "تفصل القراءتان بين تاريخ كل تشكيل والأسماء الواردة في قائمته. وتظهر أسماء شكري أخرس وصبري الدروبي وعبد الباسط الأخرس في قيود مختلفة.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-sabri-shukri-municipal-1934",
+      "abdulbasit-akhras-municipal-1954"
+    ],
+    "docs": [
+      "homs-municipal-decree-1934",
+      "homs-municipal-decree-1954",
+      "homs-municipality-chronology"
+    ],
+    "events": [
+      "homs-municipal-committee-1934",
+      "homs-municipal-committee-1954"
+    ],
+    "people": [
+      "shukri-akhras-1934",
+      "sabri-droubi-municipal-1934",
+      "abdulbasit-akhras-1954"
     ]
   }
 ]
