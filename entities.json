@@ -1,0 +1,26 @@
+[
+  {
+    "id": "yaqut",
+    "type": "شخص",
+    "name": "ياقوت الحموي",
+    "aliases": [
+      "ياقوت",
+      "مؤلّف معجم البلدان"
+    ],
+    "period": "medieval",
+    "summary": "صاحب «معجم البلدان». تُقرأ هنا مادّة حمص في كتابه وما يرويه عن نهرها وطريقها.",
+    "refs": [
+      "yaqut-homs"
+    ],
+    "places": [
+      "homs",
+      "orontes"
+    ],
+    "relation": "مصنّف وصف حمص في كتاب للبلدان.",
+    "articles": [
+      "orontes-in-yaqut"
+    ],
+    "events": [],
+    "links": []
+  }
+]

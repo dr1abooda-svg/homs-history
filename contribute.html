@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="صحّح خبرًا أو أضف مرجعًا في مسوّدة تبقى على جهازك.">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'">
+  <link rel="canonical" href="https://dr1abooda-svg.github.io/homs-history/contribute.html">
+  <link rel="icon" href="data:,">
+  <title>أعدّ مسوّدة مساهمة | أرشيف حمص</title>
+  <link rel="stylesheet" href="./archive.css">
+  <link rel="stylesheet" href="./homs.css">
+
+
+
+
+
+
+
+  <script defer src="contribute.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="masthead">
+    <div class="shell header-row">
+      <a class="brand" href="./" aria-label="أرشيف حمص، الرئيسية"><span class="brand-mark" aria-hidden="true">ح</span>أرشيف حمص</a>
+      <nav aria-label="أقسام الأرشيف"><a href="./articles.html">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./library.html">مكتبة الوثائق</a><a href="./memory.html">ذاكرة المدينة</a><a href="./glossary.html">المعجم</a><a href="./method.html">عن الأرشيف</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+  <div class="page-heading"><h1>أعدّ مسوّدة مساهمة</h1><p>تُنشأ المسوّدة على جهازك. ويمكنك تعديلها ونسخها أو طباعتها.</p></div>
+  <form id="draft-form" class="reading draft-form" method="dialog" autocomplete="off">
+    <p id="draft-context" hidden></p>
+    <label>نوع المساهمة<select name="kind"><option>تصحيح معلومة أو رابط</option><option>إضافة مرجع</option><option>تعليق</option><option>وصف صورة</option><option>وصف وثيقة</option></select></label>
+    <label>العنوان <input name="title" required maxlength="180"></label>
+    <label>نصّ المساهمة وموضع التصحيح <textarea name="body" rows="5" required maxlength="6000"></textarea></label>
+    <label>المكان أو التاريخ التقريبي <input name="where" maxlength="180"></label>
+    <label>رابط المرجع <input name="reference" type="url" maxlength="500"></label>
+    <label>وصف المرفق والجهة الحافظة <input name="material" maxlength="400"></label>
+    <label>الاسم الذي تودّ نسب المساهمة إليه <input name="credit" maxlength="180"></label>
+    <label>وسيلة اتصال اختيارية <input name="contact" maxlength="180"></label>
+    <fieldset><legend>أوجه الإذن عند تسليم المادّة</legend>
+      <label><input name="permissions" type="checkbox" value="المراجعة الخاصة"> المراجعة الخاصة</label>
+      <label><input name="permissions" type="checkbox" value="حفظ الأصل"> حفظ الأصل</label>
+      <label><input name="permissions" type="checkbox" value="عرض ما أملك حقّ نشره بعد الاعتماد"> عرض ما أملك حقّ نشره بعد الاعتماد</label>
+    </fieldset>
+    <button id="draft-make" type="button" hidden>أنشئ المسوّدة</button>
+    <noscript><p>يتطلّب إنشاء المسوّدة تشغيل البرمجة في المتصفّح. يمكنك نسخ الحقول يدويًّا.</p></noscript>
+    <section id="draft-result" hidden>
+      <label>المسوّدة <textarea id="draft-text" dir="auto" rows="10"></textarea></label>
+      <button type="button" id="draft-copy">انسخ</button> <button type="button" id="draft-print">اطبع</button> <button type="button" id="draft-save">نزّل نصًّا</button>
+    </section>
+    <button type="reset" id="draft-clear" hidden>امسح</button>
+    <p id="draft-status" role="status"></p>
+  </form></main>
+  <footer class="shell site-footer">
+    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="./contribute.html">أعدّ مسوّدة</a><a href="./releases.html">سجل الإصدارات</a></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "khalid-mosque",
+    "title": "جامع خالد بن الوليد",
+    "type": "دار عبادة",
+    "summary": "تتّصل بهذه البطاقة صورتان تحفظهما مجموعة ماتسون وأرشيف التراث السوري.",
+    "places": [
+      "khalid-mosque"
+    ],
+    "articles": [
+      "mosque-photographs"
+    ],
+    "docs": [
+      "matson-mosque",
+      "sha-mosque"
+    ],
+    "events": [
+      "matson-mosque",
+      "bianquis-mosque"
+    ],
+    "people": []
+  }
+]

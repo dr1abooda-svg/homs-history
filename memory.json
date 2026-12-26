@@ -1,0 +1,77 @@
+{
+  "visuals": [
+    {
+      "id": "matson-city",
+      "title": "حمص من القلعة، الصورة A",
+      "date": "نحو ١٩٠٠–١٩٢٠",
+      "source": "matson-castle",
+      "place": "citadel",
+      "kind": "صورة فوتوغرافية",
+      "note": "تظهر العمارة في المقدّمة وتتتابع السطوح إلى أفق المدينة.",
+      "image": {
+        "path": "assets/homs-matson-00153.jpg",
+        "alt": "منظر عمودي لحمص من القلعة، فيه أسطح متقاربة في المقدّمة ومآذن وقباب في الأفق.",
+        "width": 737,
+        "height": 1024,
+        "credit": "قسم التصوير في المستعمرة الأميركية بالقدس. مجموعة ماتسون، مكتبة الكونغرس. LC-DIG-matpc-00153.",
+        "creditUrl": "https://www.loc.gov/item/2019691867/",
+        "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats"
+      },
+      "article": "castle-view",
+      "period": "mandate"
+    },
+    {
+      "id": "house-undated",
+      "title": "بيت الحسيني في فهرس صورتين",
+      "date": "إحدى الصورتين ٢٠١١، والأخرى غير مؤرّخة",
+      "source": "sha-husayni",
+      "place": "husayni-house",
+      "kind": "صورة فوتوغرافية",
+      "note": "يُحال إلى الصورة المركّبة عند الجهة الحافظة. يذكر الفهرس أن مصدر إحدى اللقطتين مجهول.",
+      "article": "husayni-house",
+      "period": "recent"
+    },
+    {
+      "id": "old-city-map",
+      "title": "الخريطة الأولى في تقرير حمص القديمة",
+      "date": "حزيران ٢٠١٤",
+      "source": "un-old-homs",
+      "place": "homs",
+      "kind": "خريطة أحياء",
+      "note": "راجع نطاق الأحياء المرقّم داخل المدينة في الخريطة لدى الجهة الناشرة.",
+      "period": "recent"
+    },
+    {
+      "id": "baba-amr-map",
+      "title": "خريطة حارات بابا عمرو",
+      "date": "حزيران ٢٠١٥",
+      "source": "un-baba-amr",
+      "place": "baba-amr",
+      "kind": "خريطة أحياء",
+      "note": "يُحيل التقرير إلى الشكل ١ لتعيين الحارات التي يدرسها.",
+      "article": "baba-amr-market",
+      "period": "recent"
+    }
+  ],
+  "testimonies": [],
+  "pairs": [
+    {
+      "id": "mosque-photograph-pair",
+      "type": "صور تاريخية",
+      "title": "جامع خالد بن الوليد في فهرسين",
+      "items": [
+        {
+          "source": "matson-mosque",
+          "article": "mosque-photographs",
+          "detail": "يؤرّخ الفهرس الصورة نحو ١٩٠٠–١٩٢٠، ويبيّن ممّن ورد تعريف الجامع."
+        },
+        {
+          "source": "sha-mosque",
+          "article": "mosque-photographs",
+          "detail": "تتّسع فترة اللقطة الأخرى بين ١٩٢٤ و١٩٣٩ بحسب ملاحظة الفهرس."
+        }
+      ],
+      "conclusion": "يُذكر تاريخ كلّ لقطة بحسب مرجعها إلى أن يتيسّر سجلّ يضيّق المدى."
+    }
+  ]
+}

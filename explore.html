@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="استكشف مواضع حمص وجوارها، واربط الأحداث والمصادر بالمكان والزمن.">
+
+  <link rel="canonical" href="https://dr1abooda-svg.github.io/homs-history/explore.html">
+  <link rel="icon" href="data:,">
+  <title>الخريطة والخط الزمني | أرشيف حمص</title>
+  <link rel="stylesheet" href="./archive.css">
+  <link rel="stylesheet" href="./homs.css">
+  <link rel="stylesheet" href="leaflet.css">
+
+
+
+
+  <script defer src="leaflet.js"></script><script defer src="explore.js"></script>
+
+
+</head>
+<body>
+  <a class="skip" href="#main">انتقل إلى المحتوى</a>
+  <header class="masthead">
+    <div class="shell header-row">
+      <a class="brand" href="./" aria-label="أرشيف حمص، الرئيسية"><span class="brand-mark" aria-hidden="true">ح</span>أرشيف حمص</a>
+      <nav aria-label="أقسام الأرشيف"><a href="./articles.html">الموسوعة</a><a href="./sources.html">المصادر</a><a href="./questions.html">قيد التحقيق</a><a href="./explore.html" aria-current="true">الخريطة والزمن</a><a href="./people.html">الأعلام والعائلات</a><a href="./library.html">مكتبة الوثائق</a><a href="./memory.html">ذاكرة المدينة</a><a href="./glossary.html">المعجم</a><a href="./method.html">عن الأرشيف</a></nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+  <div class="page-heading"><h1>الخريطة والخط الزمني</h1><p>اختر موضعًا أو فترة لقراءة أحداث حمص وجوارها، وراجع شاهد كل حدث.</p></div>
+  <section class="explore-map" aria-labelledby="place-heading">
+    <div class="section-heading"><h2 id="place-heading">خريطة الأماكن</h2></div>
+    <p>تبدأ الخريطة من حمص. تمثّل الدائرة مجالًا تقريبيًا، وتبقى المواضع التي لم يتحدّد موقعها في الدليل النصي. اختر صلة خارج المدينة لعرضها.</p>
+    <div id="map-choices" class="map-choices" hidden>
+      <button id="show-map" type="button">افتح الخريطة التفاعلية</button>
+      <button id="fit-map" type="button" hidden>عد إلى مدينة حمص</button>
+      <button id="nearby-map" type="button" hidden>اعرض حمص وجوارها</button>
+    </div>
+    <p id="map-status" role="status" hidden></p>
+    <div id="archive-map" role="region" aria-label="خريطة حمص وما يجاورها" tabindex="0" hidden></div>
+    <p id="point-note" role="status"></p>
+    <div id="place-tools" hidden><label for="place-name">دليل المواضع</label>
+      <input type="search" id="place-name" placeholder="ابحث باسم المكان">
+      <select id="place-area" aria-label="نطاق المكان"><option value="">كل المواضع</option><option value="city">داخل المدينة</option><option value="near">جوار حمص</option><option value="far">صلات أبعد</option><option value="unknown">بلا إحداثيات</option></select>
+      <span id="place-count" role="status"></span></div>
+    <div class="place-strip" aria-label="قائمة المواضع"><div class="place-chip" data-place="homs"
+      data-kind="مدينة" data-area="city" data-lat="34.7333" data-lon="36.7167" data-radius="0" data-search="حِمْص Homs Hims Ḥimṣ Emesa إيميسا">
+        <a href="place-homs.html">حمص</a>
+        <span>مدينة · نقطة تمثيلية</span>
+        <span>الملفات · ٥</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="homs" hidden>أحداث حمص</button>
+      </div><div class="place-chip" data-place="citadel"
+      data-kind="معلم" data-area="city" data-lat="34.72344" data-lon="36.71441" data-radius="0" data-search="قلعة حمص Homs Citadel">
+        <a href="place-citadel.html">قلعة حمص</a>
+        <span>معلم · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="citadel" hidden>أحداث قلعة حمص</button>
+      </div><div class="place-chip" data-place="khalid-mosque"
+      data-kind="دار عبادة" data-area="city" data-lat="34.7368" data-lon="36.71565" data-radius="0" data-search="مسجد خالد بن الوليد Khalid ibn al-Walid Mosque">
+        <a href="place-khalid-mosque.html">جامع خالد بن الوليد</a>
+        <span>دار عبادة · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="khalid-mosque" hidden>أحداث جامع خالد بن الوليد</button>
+      </div><div class="place-chip" data-place="baba-amr"
+      data-kind="حيّ" data-area="city" data-lat="34.71095" data-lon="36.69085" data-radius="0" data-search="باب عمرو Baba Amr Bab Umar">
+        <a href="place-baba-amr.html">بابا عمرو</a>
+        <span>حيّ · نقطة تمثيلية</span>
+        <span>الملفات · ١</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="baba-amr" hidden>أحداث بابا عمرو</button>
+      </div><div class="place-chip" data-place="orontes"
+      data-kind="نهر" data-area="unknown" data-lat="" data-lon="" data-radius="0" data-search="الأرنط Orontes">
+        <a href="place-orontes.html">العاصي</a>
+        <span>نهر · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="orontes" hidden>أحداث العاصي</button>
+      </div><div class="place-chip" data-place="husayni-house"
+      data-kind="دار تاريخية" data-area="unknown" data-lat="" data-lon="" data-radius="0" data-search="دار الحسيني Bayt Mustafa Basha al-Husayni">
+        <a href="place-husayni-house.html">بيت مصطفى باشا الحسيني</a>
+        <span>دار تاريخية · موضع غير معيّن</span>
+        <span>الملفات · ١</span>
+
+        <button type="button" data-select-place="husayni-house" hidden>أحداث بيت مصطفى باشا الحسيني</button>
+      </div></div>
+  </section>
+  <section class="timeline" aria-labelledby="timeline-heading">
+    <div class="section-heading"><h2 id="timeline-heading">الخط الزمني</h2></div>
+    <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
+    <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
+    <div id="timeline-filters" class="timeline-filters" hidden>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="late-antique">العصر الكلاسيكي المتأخّر</option><option value="early-islamic">الفتح والجند</option><option value="medieval">العصور الوسطى</option><option value="ottoman">العهد العثماني</option><option value="mandate">أواخر العهد العثماني والانتداب</option><option value="modern">من الاستقلال إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
+      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option></select></label>
+      <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
+      <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
+      <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option></select></label>
+    </div>
+    <p id="timeline-status" role="status" hidden></p>
+    <div class="event-stream"><article class="event" id="event-castle-image" data-places="citadel"
+    data-start="1900" data-end="1920" data-periods="mandate" data-axis="urban" data-precision="range" data-period="mandate" data-topic="لحظة تصوير">
+    <p class="event-date">نحو ١٩٠٠–١٩٢٠ · فترة</p>
+    <span>الأحياء والعمران</span>
+    <h3>معاينة حمص من القلعة</h3><p>مدى تأريخ الصورة A في فهرس مجموعة ماتسون.</p>
+    <p class="record-meta">قلعة حمص · لحظة تصوير</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · نحو ١٩٠٠–١٩٢٠<br><a href="source-matson-castle.html">منظر حمص من القلعة في مجموعة ماتسون</a></li>
+      <li><a href="article-castle-view.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-matson-mosque" data-places="khalid-mosque"
+    data-start="1900" data-end="1920" data-periods="mandate" data-axis="institutions" data-precision="range" data-period="mandate" data-topic="صورة">
+    <p class="event-date">نحو ١٩٠٠–١٩٢٠ · فترة</p>
+    <span>العلم ودور العبادة والأوقاف</span>
+    <h3>جامع خالد بن الوليد في مجموعة ماتسون</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-khalid-mosque.html">جامع خالد بن الوليد</a></nav><p>تقريب تؤرّخ به المكتبة الصورة.</p>
+    <p class="record-meta">جامع خالد بن الوليد · صورة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · نحو ١٩٠٠–١٩٢٠<br><a href="source-matson-mosque.html">صورة جامع خالد بن الوليد في مجموعة ماتسون</a></li>
+      <li><a href="article-mosque-photographs.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-bianquis-mosque" data-places="khalid-mosque"
+    data-start="1924" data-end="1939" data-periods="mandate" data-axis="institutions" data-precision="range" data-period="mandate" data-topic="صورة">
+    <p class="event-date">١٩٢٤–١٩٣٩ · فترة</p>
+    <span>العلم ودور العبادة والأوقاف</span>
+    <h3>الجامع في مجموعة بيانكيس</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-khalid-mosque.html">جامع خالد بن الوليد</a></nav><p>مدى يورده الفهرس في ملاحظة الصورة.</p>
+    <p class="record-meta">جامع خالد بن الوليد · صورة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩٢٤–١٩٣٩ بحسب الملاحظة<br><a href="source-sha-mosque.html">صورة الجامع في مجموعة بيانكيس</a></li>
+      <li><a href="article-mosque-photographs.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-gardens-publication" data-places="orontes"
+    data-start="2001" data-end="2001" data-periods="modern" data-axis="water" data-precision="year" data-period="modern" data-topic="نشر">
+    <p class="event-date">٢٠٠١ · سنة</p>
+    <span>العاصي والبساتين والريف</span>
+    <h3>صدور دراسة «بساتين مدن العاصي»</h3><p>تاريخ النشر في الدورية، وفي متن الدراسة وصف لبساتين حمص.</p>
+    <p class="record-meta">العاصي · نشر</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٠٠١<br><a href="source-boissiere-gardens.html">بساتين حمص وحماة في وصف تييري بواسيير</a></li>
+      <li><a href="article-orontes-in-yaqut.html">اقرأ المقال</a></li>
+
+    </ul>
+
+  </article><article class="event" id="event-husayni-image" data-places="husayni-house"
+    data-start="2011" data-end="2011" data-periods="recent" data-axis="archaeology" data-precision="year" data-period="recent" data-topic="صورة">
+    <p class="event-date">٢٠١١ بحسب الوصف · سنة</p>
+    <span>الآثار والعمارة</span>
+    <h3>صورة مؤرّخة في بطاقة بيت الحسيني</h3><p>يعيّن الفهرس سنةً لإحدى اللقطتين. وتُعرض الأخرى في ذاكرة المدينة ضمن المواد غير المؤرّخة.</p>
+    <p class="record-meta">بيت مصطفى باشا الحسيني · صورة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ٢٠١١ لإحدى الصورتين بحسب الوصف<br><a href="source-sha-husayni.html">صورتا الجزء الشرقي من بيت مصطفى باشا الحسيني</a></li>
+      <li><a href="article-husayni-house.html">اقرأ المقال</a></li>
+
+    </ul>
+
+  </article><article class="event" id="event-baba-profile" data-places="baba-amr"
+    data-start="2015" data-end="2015" data-periods="recent" data-axis="trade" data-precision="month" data-period="recent" data-topic="نشر">
+    <p class="event-date">حزيران ٢٠١٥ · شهر</p>
+    <span>الحرف والأسواق والتجارة</span>
+    <h3>صدور تقرير حيّ بابا عمرو</h3><p>من التقرير توثيق معاصر لأسماء الحارات واتساع السوق.</p>
+    <p class="record-meta">بابا عمرو · نشر</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · حزيران ٢٠١٥<br><a href="source-un-baba-amr.html">خريطة حارات بابا عمرو ووصف سوقه</a></li>
+      <li><a href="article-baba-amr-market.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article></div>
+  </section></main>
+  <footer class="shell site-footer">
+    <div class="footer-row"><a href="./method.html">منهج الأرشيف</a><a href="./contribute.html">أعدّ مسوّدة</a><a href="./releases.html">سجل الإصدارات</a></div>
+  </footer>
+</body>
+</html>

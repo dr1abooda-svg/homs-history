@@ -1,0 +1,110 @@
+[
+  {
+    "id": "castle-image",
+    "sort": 1900,
+    "until": 1920,
+    "date": "نحو ١٩٠٠–١٩٢٠",
+    "period": "mandate",
+    "axis": "urban",
+    "topic": "لحظة تصوير",
+    "title": "معاينة حمص من القلعة",
+    "description": "مدى تأريخ الصورة A في فهرس مجموعة ماتسون.",
+    "places": [
+      "citadel"
+    ],
+    "where": "قلعة حمص",
+    "source": "matson-castle",
+    "article": "castle-view",
+    "precision": "range"
+  },
+  {
+    "id": "matson-mosque",
+    "sort": 1900,
+    "until": 1920,
+    "date": "نحو ١٩٠٠–١٩٢٠",
+    "period": "mandate",
+    "axis": "institutions",
+    "topic": "صورة",
+    "title": "جامع خالد بن الوليد في مجموعة ماتسون",
+    "description": "تقريب تؤرّخ به المكتبة الصورة.",
+    "places": [
+      "khalid-mosque"
+    ],
+    "where": "جامع خالد بن الوليد",
+    "source": "matson-mosque",
+    "article": "mosque-photographs",
+    "precision": "range"
+  },
+  {
+    "id": "bianquis-mosque",
+    "sort": 1924,
+    "until": 1939,
+    "date": "١٩٢٤–١٩٣٩",
+    "period": "mandate",
+    "axis": "institutions",
+    "topic": "صورة",
+    "title": "الجامع في مجموعة بيانكيس",
+    "description": "مدى يورده الفهرس في ملاحظة الصورة.",
+    "places": [
+      "khalid-mosque"
+    ],
+    "where": "جامع خالد بن الوليد",
+    "source": "sha-mosque",
+    "article": "mosque-photographs",
+    "precision": "range"
+  },
+  {
+    "id": "gardens-publication",
+    "sort": 2001,
+    "until": null,
+    "date": "٢٠٠١",
+    "period": "modern",
+    "axis": "water",
+    "topic": "نشر",
+    "title": "صدور دراسة «بساتين مدن العاصي»",
+    "description": "تاريخ النشر في الدورية، وفي متن الدراسة وصف لبساتين حمص.",
+    "places": [
+      "orontes"
+    ],
+    "where": "العاصي",
+    "source": "boissiere-gardens",
+    "article": "orontes-in-yaqut",
+    "precision": "year"
+  },
+  {
+    "id": "husayni-image",
+    "sort": 2011,
+    "until": null,
+    "date": "٢٠١١ بحسب الوصف",
+    "period": "recent",
+    "axis": "archaeology",
+    "topic": "صورة",
+    "title": "صورة مؤرّخة في بطاقة بيت الحسيني",
+    "description": "يعيّن الفهرس سنةً لإحدى اللقطتين. وتُعرض الأخرى في ذاكرة المدينة ضمن المواد غير المؤرّخة.",
+    "places": [
+      "husayni-house"
+    ],
+    "where": "بيت مصطفى باشا الحسيني",
+    "source": "sha-husayni",
+    "article": "husayni-house",
+    "precision": "year"
+  },
+  {
+    "id": "baba-profile",
+    "sort": 2015,
+    "until": null,
+    "date": "حزيران ٢٠١٥",
+    "period": "recent",
+    "axis": "trade",
+    "topic": "نشر",
+    "title": "صدور تقرير حيّ بابا عمرو",
+    "description": "من التقرير توثيق معاصر لأسماء الحارات واتساع السوق.",
+    "places": [
+      "baba-amr"
+    ],
+    "where": "بابا عمرو",
+    "source": "un-baba-amr",
+    "article": "baba-amr-market",
+    "precision": "month"
+  }
+]
