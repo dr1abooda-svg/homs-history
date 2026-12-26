@@ -91,7 +91,10 @@
       "خليل الدروبي",
       "نادر الدروبي",
       "سامي مصباح الدروبي",
-      "سامي الدروبي"
+      "سامي الدروبي",
+      "محمد علي الدروبي",
+      "برهان الدروبي",
+      "عبد الله الدروبي"
     ],
     "evidence": [
       {
@@ -177,6 +180,24 @@
         "source": "princeton-dib-loom-droubi",
         "place": "homs",
         "info": "تسمي طبعة «النول» سامي الدروبي مترجمًا."
+      },
+      {
+        "kind": "record",
+        "source": "khalid-sports-club-history-homs",
+        "place": "homs",
+        "info": "تذكر رواية إنشاء نادي خالد محمد الدروبي وتربط اسمه ببطاقة محمد علي الدروبي، ويظهر الاسم المختصر في كلام الحراكي المنقول."
+      },
+      {
+        "kind": "record",
+        "source": "khalid-sports-club-history-homs",
+        "place": "homs",
+        "info": "تضع الرواية الرياضية برهان الدروبي في الفريق الأول لنادي خالد، وتعرّف بطاقة منشورة برهان بن عبد الحميد."
+      },
+      {
+        "kind": "record",
+        "source": "khalid-sports-club-history-homs",
+        "place": "homs",
+        "info": "تذكر رواية النادي عبد الله الدروبي في الفريق الثاني."
       }
     ],
     "articles": [
@@ -198,7 +219,8 @@
       "bahiri-droubi-new-street",
       "khalil-droubi-qafilah-1952",
       "homs-qafilah-commercial-advertisements",
-      "sami-misbah-droubi-loom-translation"
+      "sami-misbah-droubi-loom-translation",
+      "droubi-names-khalid-sports-club"
     ],
     "see": []
   },
@@ -230,7 +252,9 @@
       "أحمد أخرس",
       "شكري أخرس",
       "شكري الأخرس",
-      "عبد الباسط الأخرس"
+      "عبد الباسط الأخرس",
+      "بدري الأخرس",
+      "مطيع الأخرس"
     ],
     "evidence": [
       {
@@ -280,6 +304,18 @@
         "source": "fajr-467-homs-advertisements",
         "place": "homs",
         "info": "عوينت الترويسة والصفحة الرابعة من العدد ٤٦٧. لم يظهر فيهما خبر يثبت تعيين عبد الباسط."
+      },
+      {
+        "kind": "record",
+        "source": "nahda-sadad-may-1946-transcript",
+        "place": "homs",
+        "info": "يسمي نقل صحفي عن ٤ أيار ١٩٤٦ بدري الأخرس في مسؤولية مالية لدى وفد حمص إلى صدد."
+      },
+      {
+        "kind": "record",
+        "source": "nahda-sadad-may-1946-transcript",
+        "place": "homs",
+        "info": "يرد مطيع الأخرس بصفة المدير في خبر زيارة وفد حمص إلى صدد وفق نقل عن صحيفة «صدى النهضة»."
       }
     ],
     "articles": [
@@ -291,7 +327,8 @@
       "akhras-nashiwati-name-evidence",
       "ahmad-akhras-merchants-1877",
       "homs-sabri-shukri-municipal-1934",
-      "abdulbasit-akhras-municipal-1954"
+      "abdulbasit-akhras-municipal-1954",
+      "badri-muti-akhras-sadad-1946"
     ],
     "see": []
   }

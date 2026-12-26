@@ -107,7 +107,19 @@
       "homs-umm-zunnar-1852-1953-records",
       "homs-maarif-bab-al-suq-properties",
       "homs-cinemas-al-sharq-farouq-newsprint",
-      "homs-hama-electric-company-notice-1954"
+      "homs-hama-electric-company-notice-1954",
+      "badri-muti-akhras-sadad-1946",
+      "homs-naoura-market-built-transition",
+      "homs-quwatli-street-1959-urban-axis",
+      "homs-bathhouse-daily-routines",
+      "homs-halawa-thursday-market-memories",
+      "homs-khalid-sports-club-origins",
+      "homs-municipal-medal-haraki-1937",
+      "oxford-homs-citadel-market-serail-postcards",
+      "homs-club-sao-paulo-library-jaliah",
+      "droubi-names-khalid-sports-club",
+      "homs-citadel-area-c-vaulting",
+      "emesa-tomb-five-antioch-tetradrachm"
     ],
     "sources": [
       "yaqut-homs",
@@ -247,7 +259,31 @@
       "ouruba-homs-watermills",
       "homs-syriac-umm-zunnar-record",
       "thawra-sami-misbah-droubi",
-      "bibalex-dib-loom-droubi"
+      "bibalex-dib-loom-droubi",
+      "nahda-sadad-may-1946-transcript",
+      "saadeh-june-1946-sadad-letter",
+      "enab-naoura-market-repair-2020",
+      "naoura-tv-khabar-urban-history",
+      "syrianhistory-quwatli-homs-photo-1959",
+      "ouruba-homs-quwatli-street",
+      "ammara-hammam-pasha-homs",
+      "zaman-homs-hammams-daily-use",
+      "ouruba-asiyati-bath-social-memory",
+      "suwar-homs-halawa-2015",
+      "horrya-halawa-homs-market-2018",
+      "khalid-sports-club-history-homs",
+      "enab-karamah-merger-2020",
+      "homs-municipal-haraki-medal-1937",
+      "muhammad-ali-droubi-biography-card",
+      "burhan-droubi-photo-biography",
+      "oxford-peter-clark-homs-postcards",
+      "fahrenthold-homs-club-sao-paulo",
+      "aramco-homs-club-library-jaliah",
+      "anba-arab-immigration-archive",
+      "king-homs-citadel-excavations-1997-2001",
+      "levant-homs-citadel-fieldwork-1995-1999",
+      "seyrig-emesa-necropolis-1953-tomb5",
+      "ncsu-usek-brazil-argentina-press-inventory"
     ],
     "questions": [
       "aboud-prints",
@@ -333,7 +369,19 @@
       "homs-umm-zunnar-1852-1953-records-evidence",
       "homs-maarif-bab-al-suq-properties-evidence",
       "homs-cinemas-al-sharq-farouq-newsprint-evidence",
-      "homs-hama-electric-company-notice-1954-evidence"
+      "homs-hama-electric-company-notice-1954-evidence",
+      "badri-muti-akhras-sadad-1946-evidence",
+      "homs-naoura-market-built-transition-evidence",
+      "homs-quwatli-street-1959-urban-axis-evidence",
+      "homs-bathhouse-daily-routines-evidence",
+      "homs-halawa-thursday-market-memories-evidence",
+      "homs-khalid-sports-club-origins-evidence",
+      "homs-municipal-medal-haraki-1937-evidence",
+      "oxford-homs-citadel-market-serail-postcards-evidence",
+      "homs-club-sao-paulo-library-jaliah-evidence",
+      "droubi-names-khalid-sports-club-evidence",
+      "homs-citadel-area-c-vaulting-evidence",
+      "emesa-tomb-five-antioch-tetradrachm-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -352,15 +400,22 @@
     "description": "موضع القلعة كما يرد في الدليل المعاصر، مع بقاء موضع المصوّر الدقيق في التحقيق.",
     "articles": [
       "castle-view",
-      "homs-citadel-basalt-and-limestone"
+      "homs-citadel-basalt-and-limestone",
+      "homs-citadel-area-c-vaulting",
+      "oxford-homs-citadel-market-serail-postcards"
     ],
     "sources": [
       "matson-castle",
-      "homs-citadel-fieldwork"
+      "homs-citadel-fieldwork",
+      "king-homs-citadel-excavations-1997-2001",
+      "levant-homs-citadel-fieldwork-1995-1999",
+      "oxford-peter-clark-homs-postcards"
     ],
     "questions": [
       "castle-direction",
-      "homs-citadel-limestone-provenance"
+      "homs-citadel-limestone-provenance",
+      "homs-citadel-area-c-vaulting-evidence",
+      "oxford-homs-citadel-market-serail-postcards-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -548,7 +603,8 @@
     "reference": "https://mapcarta.com/N2053290445",
     "description": "موضع برج الساعة الجديدة في الدليل المعاصر. وتبقى مطابقة مواقع الشهادة والشارعين في خريطة وقت الواقعة من أعمال التحقيق.",
     "articles": [
-      "clock-square-memory"
+      "clock-square-memory",
+      "homs-quwatli-street-1959-urban-axis"
     ],
     "sources": [
       "memory-atassi-square"
@@ -811,7 +867,9 @@
     "precision": "تعيين اسمي من المخططات والرواية. يبقى تحديد العقار القديم مطلوبًا.",
     "articles": [
       "homs-saraya-plans-and-city",
-      "bell-droubi-encounter"
+      "bell-droubi-encounter",
+      "oxford-homs-citadel-market-serail-postcards",
+      "homs-quwatli-street-1959-urban-axis"
     ],
     "sources": [
       "ottoman-homs-saraya-plans",
@@ -1100,6 +1158,110 @@
       "homs-umm-zunnar-1852-1953-records-evidence"
     ],
     "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "homs-naoura-market",
+    "name": "سوق الناعورة",
+    "aliases": [
+      "الناعورة",
+      "سوق الناعورة الأثري"
+    ],
+    "kind": "سوق وموضع تاريخي",
+    "description": "حمل السوق اسم الناعورة التي تصفها صور تاريخية وروايات محلية. وترصد الصحافة انتقال الموضع إلى المحال.",
+    "precision": "تعيين في دليل المدينة. حدود الموقع قبل التنظيم قيد التحقيق.",
+    "articles": [
+      "homs-naoura-market-built-transition"
+    ],
+    "sources": [
+      "getty-old-homs-emesa-orontes",
+      "naoura-tv-khabar-urban-history",
+      "enab-naoura-market-repair-2020"
+    ],
+    "questions": [
+      "homs-naoura-market-built-transition-evidence"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "homs-quwatli-street",
+    "name": "شارع شكري القوتلي في حمص",
+    "aliases": [
+      "شارع القوتلي"
+    ],
+    "kind": "شارع",
+    "description": "يظهر اسم الشارع في بطاقة مؤرخة بسنة ١٩٥٩ وتحدد الصحافة امتداده بين الساعتين.",
+    "precision": "تعيين نصي بحسب التقارير. زاوية لقطة ١٩٥٩ قيد التحقيق.",
+    "articles": [
+      "homs-quwatli-street-1959-urban-axis"
+    ],
+    "sources": [
+      "syrianhistory-quwatli-homs-photo-1959",
+      "ouruba-homs-quwatli-street",
+      "oxford-peter-clark-homs-postcards"
+    ],
+    "questions": [
+      "homs-quwatli-street-1959-urban-axis-evidence"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "sadad",
+    "name": "صدد",
+    "aliases": [
+      "بلدة صدد"
+    ],
+    "kind": "بلدة",
+    "description": "وردت مقصدًا لوفد من حمص في نقل عن صحيفة «صدى النهضة» سنة ١٩٤٦.",
+    "precision": "تعيين نصي للبلدة. بقي موضع الاجتماع في البلدة محتاجًا إلى خريطة أو وصف مؤرّخ.",
+    "articles": [
+      "badri-muti-akhras-sadad-1946"
+    ],
+    "sources": [
+      "nahda-sadad-may-1946-transcript",
+      "saadeh-june-1946-sadad-letter",
+      "homs-municipal-decree-1954",
+      "homs-municipal-decree-1934"
+    ],
+    "questions": [
+      "badri-muti-akhras-sadad-1946-evidence"
+    ],
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "sao-paulo-clube-homs",
+    "name": "النادي الحمصي في ساو باولو",
+    "aliases": [
+      "Club Homs",
+      "Clube Homs"
+    ],
+    "kind": "مؤسسة في المهجر",
+    "description": "نادي مهاجرين من حمص تأسس في ساو باولو سنة ١٩٢٠، وعُرف بحفظ مطبوعات عربية.",
+    "precision": "تعيين المدينة والمقر الأول في البحث المنشور. تُطلب تواريخ انتقال المقر.",
+    "articles": [
+      "homs-club-sao-paulo-library-jaliah"
+    ],
+    "sources": [
+      "fahrenthold-homs-club-sao-paulo",
+      "aramco-homs-club-library-jaliah",
+      "anba-arab-immigration-archive",
+      "ncsu-usek-brazil-argentina-press-inventory"
+    ],
+    "questions": [
+      "homs-club-sao-paulo-library-jaliah-evidence"
+    ],
+    "area": "far",
     "lat": null,
     "lon": null,
     "reference": null

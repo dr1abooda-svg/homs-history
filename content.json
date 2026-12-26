@@ -1,5 +1,5 @@
 {
-  "version": "10.0.2",
+  "version": "11.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -1659,6 +1659,246 @@
       "locator": "القيد 222330، رقم التصنيف 843 D543",
       "url": "https://balis.bibalex.org/AR/OPAC/RecordDetails/RecordDetails?bibid=222330",
       "note": "تعيّن البطاقة المؤلف والمترجم والمراجع ومكتبة أطلس، وتسجل سنة النشر بين معقوفين."
+    },
+    {
+      "id": "nahda-sadad-may-1946-transcript",
+      "title": "خبر زيارة وفد حمص إلى صدد في «صدى النهضة»",
+      "by": "لبيب ناصيف، نقل منشور في موقع الحزب السوري القومي الاجتماعي",
+      "year": "٤ أيار ١٩٤٦، تاريخ العدد المنقول عنه",
+      "type": "نقل صحفي لاحق",
+      "locator": "الفقرة الثانية في «متفرقات من تاريخنا»، تحت تاريخ السبت ٤ أيار ١٩٤٦",
+      "url": "https://ssnp.info/?article=141424",
+      "note": "يورد النص اسمَي بدري ومطيع الأخرس في سياق زيارة إلى صدد. رقم العدد ٢٠ يخص الخبر السابق في المادة. صورة خبر صدد مطلوبة."
+    },
+    {
+      "id": "saadeh-june-1946-sadad-letter",
+      "title": "كتاب إلى مدير مديرية خوخوي يذكر قصاصة عن صدد",
+      "by": "أنطون سعاده؛ مؤسسة سعاده للثقافة",
+      "year": "١٦ حزيران ١٩٤٦",
+      "type": "نص مراسلة منشور",
+      "locator": "صدر الكتاب المؤرخ في ١٦ حزيران، قصاصة من «صدى النهضة» عن صدد",
+      "url": "https://www.saadeh.co/view-article-details/subworks/446/%D8%A5%D9%84%D9%89-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%AF%D9%8A%D8%B1%D9%8A%D8%A9-%D8%AE%D9%88%D8%AE%D9%88%D9%8A",
+      "note": "يذكر الكتاب وصول قصاصة عن احتفال في صدد. يبقى تعيين القصاصة بعدد ٤ أيار وتعيين الأسماء محتاجين إلى أصل الخبر."
+    },
+    {
+      "id": "enab-naoura-market-repair-2020",
+      "title": "سوق الناعورة في تقرير عن إعادة فتح المحال",
+      "by": "عنب بلدي",
+      "year": "٢٠٢٠",
+      "type": "تقرير ميداني منشور",
+      "locator": "مطلع التقرير ووصف مرور السيارات بين الساعتين عبر سوق الناعورة",
+      "url": "https://www.enabbaladi.net/437438/",
+      "note": "يصور التقرير وضع السوق وقت الزيارة ويصف الطريق المتصل بمركز المدينة. يبقى أثر كل مرحلة من مراحل التنظيم على العقارات محتاجًا إلى مخطط."
+    },
+    {
+      "id": "naoura-tv-khabar-urban-history",
+      "title": "الناعورة وفتح شارع أبي العوف في رواية محلية",
+      "by": "تلفزيون الخبر، عبر نبض؛ حديث نهاد سمهان",
+      "year": "حديث",
+      "type": "تقرير تاريخ محلي",
+      "locator": "وصف تنظيم منطقة الناعورة في العقد الثالث من القرن العشرين",
+      "url": "https://nabdapp.com/t/142469284",
+      "note": "يربط الباحث بين خروج الناعورة من الخدمة وتنظيم الموقع وفتح شارع أبي العوف. تُطلب خرائط المشروع وسجل البلدية للمقابلة."
+    },
+    {
+      "id": "syrianhistory-quwatli-homs-photo-1959",
+      "title": "صورة معرّفة بشارع شكري القوتلي في حمص",
+      "by": "التاريخ السوري",
+      "year": "١٩٥٩ بحسب بطاقة الصورة",
+      "type": "بطاقة صورة",
+      "locator": "بطاقة الصورة 7009، شارع الرئيس شكري القوتلي في حمص",
+      "url": "https://syrianhistory.com/ar/photos/7009",
+      "note": "تضبط البطاقة العنوان والسنة المنسوبة. لم يرد في الوصف المفهرس تعيين زاوية التصوير أو أصل السالب."
+    },
+    {
+      "id": "ouruba-homs-quwatli-street",
+      "title": "وصف شارع شكري القوتلي بين الساعتين",
+      "by": "العروبة؛ حديث خالد الفرج",
+      "year": "حديث",
+      "type": "معاينة شارع وتقرير تاريخ محلي",
+      "locator": "صدر التقرير؛ امتداد الشارع بين الساعة الجديدة غربًا والقديمة شرقًا",
+      "url": "https://ouruba.alwehda.gov.sy/?p=156715",
+      "note": "يحدد وصف المنشور طرفي الشارع في زمن التقرير. تتطلب مطابقة مساره مع صورة ١٩٥٩ معلمًا ثابتًا أو خريطة مؤرخة."
+    },
+    {
+      "id": "ammara-hammam-pasha-homs",
+      "title": "حمام الباشا بمدينة حمص، دراسة أثرية معمارية تحليلية",
+      "by": "العربي صبري عبد الغني عمارة، مجلة البحوث والدراسات الأثرية",
+      "year": "آذار ٢٠٢٤",
+      "type": "بحث محكّم مفتوح",
+      "locator": "العدد ١٤، ص ٣٩٠ وما يليها، الملخص ومخطط توزيع الأقسام",
+      "url": "https://journals.ekb.eg/article_345731_90a125f21c89232cfd3784d3f1fbb0f2.pdf#page=1",
+      "note": "يرصد البحث ترتيب البراني والوسطاني والجواني وبعض الاقتطاعات لصالح المحال، وينسب تأريخ الحمام المملوكي إلى المقارنة والتحليل."
+    },
+    {
+      "id": "zaman-homs-hammams-daily-use",
+      "title": "الحمامات الأثرية في حمص واستعمال أقسامها",
+      "by": "زمان الوصل",
+      "year": "حديث",
+      "type": "تقرير عن عمارة الحمامات واستعمالها",
+      "locator": "وصف تدرّج حرارة البراني والوسطاني والجواني، وفقرة حمام العصياتي",
+      "url": "https://www.zamanalwsl.net/news/article/45509/",
+      "note": "يربط النص ترتيب الأقسام باستعمال الحمام في الحياة العامة. يُقرأ وصف الطقوس منفصلًا عن بيانات المداخل والزخارف."
+    },
+    {
+      "id": "ouruba-asiyati-bath-social-memory",
+      "title": "حمام صليبة العصياتي وطقوس الأعراس",
+      "by": "العروبة؛ حديث رامي الدويري",
+      "year": "حديث",
+      "type": "رواية تاريخ محلي منشورة",
+      "locator": "فقرة تخصيص أوقات للنساء في حمام العروس ورواية زفة العريس",
+      "url": "https://ouruba.alwehda.gov.sy/?p=157578",
+      "note": "ينقل تقريرًا معاصرًا عن استعمالات سابقة في حمام بعينه. تُطلب روايات مؤرخة ومنفصلة لتعيين مدة هذه العادة."
+    },
+    {
+      "id": "suwar-homs-halawa-2015",
+      "title": "خميس الحلاوة في شهادات صحفية من حمص",
+      "by": "لبنى سالم، مجلة صور",
+      "year": "١٠ آب ٢٠١٥",
+      "type": "تقرير صحفي وشهادات منشورة",
+      "locator": "الفقرات عن أسواق الحلاوة وتوزيعها وزيارة المقابر وتوقيت المناسبة",
+      "url": "https://www.suwar-magazine.org/articles/1094_%D8%A3%D9%87%D8%A7%D9%84%D9%8A-%D8%AD%D9%85%D8%B5-%D9%8A-%D8%AD-%D9%80%D9%8A-%D9%88%D9%86-%D8%AE%D9%85%D9%8A%D8%B3-%D8%A7%D9%84%D8%AD%D9%84%D8%A7%D9%88%D8%A9",
+      "note": "يضم التقرير شهادة معلّمة وبائع وأهالٍ عن أنواع الحلوى وأوقات عرضها. يُسند اختلاف الموعد إلى كل رواية."
+    },
+    {
+      "id": "horrya-halawa-homs-market-2018",
+      "title": "عيد الحلاوة في شهادات أهالي حمص عن الأسواق",
+      "by": "حرية برس",
+      "year": "٢٠١٨",
+      "type": "شهادات صحفية منشورة",
+      "locator": "فقرة سوق المدينة وزيارة المقابر ومقابلات من عايشوا المناسبة",
+      "url": "https://horrya.net/archives/55762",
+      "note": "يعرض أثر الغياب والنزوح في ممارسة التقليد. تُؤرخ الشهادة بتاريخ النشر وتُميّز من زمن ما يستعيده صاحبها."
+    },
+    {
+      "id": "khalid-sports-club-history-homs",
+      "title": "تأسيس نادي خالد بن الوليد وقوائم فريقَيه",
+      "by": "التاريخ السوري المعاصر",
+      "year": "٢٠٢١، تاريخ النشر الرقمي",
+      "type": "تاريخ ناد منشور",
+      "locator": "فقرات التأسيس والمقر وقائمتا الفريق الأول والثاني والملعب",
+      "url": "https://syrmh.com/2021/08/20/%D9%86%D8%A7%D8%AF%D9%8A-%D8%AE%D8%A7%D9%84%D8%AF-%D8%A8%D9%86-%D8%A7%D9%84%D9%88%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D9%81%D9%8A-%D8%AD%D9%85%D8%B5/",
+      "note": "تسمي الرواية أشخاصًا في التأسيس ثم تسجل قوائم لعب يصح تتبع أصحابها في سجلات النادي والصور المؤرخة."
+    },
+    {
+      "id": "enab-karamah-merger-2020",
+      "title": "نادي الكرامة واندماج الأندية الحمصية",
+      "by": "عنب بلدي",
+      "year": "١٢ نيسان ٢٠٢٠",
+      "type": "صحيفة مصوّرة",
+      "locator": "السنة التاسعة، العدد ٤٢٥، ص ١٩ من الملف، فقرة «كيف أسس النادي»",
+      "url": "https://cdn.syrianprints.org/uploads/issue/pdf/9221/enab_baladi-issue_425_2020-04-12.pdf#page=19",
+      "note": "ترجع المادة بدايات نادي خالد إلى ١٩٢٨ وتذكر أندية الاندماج سنة ١٩٧١. يبقى أصل القرار التنظيمي مطلوبًا."
+    },
+    {
+      "id": "homs-municipal-haraki-medal-1937",
+      "title": "تكريم عبد الحميد الحراكي وقرار بلدية حمص ١٥٢٦",
+      "by": "فارس الأتاسي؛ التاريخ السوري المعاصر، نقلًا عن نعيم الزهراوي ومجلة الوقت",
+      "year": "آب وأيلول ١٩٣٧",
+      "type": "قراءة وثائقية منشورة مع صور",
+      "locator": "قرار ٢٩ آب، مناسبة ٣ أيلول، وإحالة إلى «الوقت» في ١٩ أيلول ١٩٣٧",
+      "url": "https://syrmh.com/2023/09/03/%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%83%D9%8A-%D8%B9%D8%A7%D9%85-1937/",
+      "note": "يورد العرض رقم قرار البلدية ووصف الميدالية وكلام المكرَّم. تعود التواريخ إلى ثلاث مراحل، ويُطلب أصل القرار والعدد الخاص."
+    },
+    {
+      "id": "muhammad-ali-droubi-biography-card",
+      "title": "محمد علي الدروبي في بطاقة التعريف",
+      "by": "التاريخ السوري المعاصر",
+      "year": "٢٠٢٣، تاريخ النشر الرقمي",
+      "type": "بطاقة ترجمة",
+      "locator": "اسم محمد علي الدروبي وموطن ولادته، والإحالة إلى مقال تكريم الحراكي",
+      "url": "https://syrmh.com/2023/09/03/%D9%85%D8%AD%D9%85%D8%AF-%D8%B9%D9%84%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%A8%D9%8A/",
+      "note": "تعيّن البطاقة الاسم الكامل وتربطه نصيًا بخبر سنة ١٩٣٧. يلزم شاهد معاصر لتعيين الاسم في سجلات المدرسة والنادي."
+    },
+    {
+      "id": "burhan-droubi-photo-biography",
+      "title": "بطاقة برهان الدروبي وصورته المنشورة",
+      "by": "التاريخ السوري المعاصر؛ مصدر الصورة مجموعة أسرية",
+      "year": "٢٠٢٣، تاريخ النشر الرقمي",
+      "type": "بطاقة ترجمة وصورة",
+      "locator": "متن البطاقة؛ النسب إلى عبد الحميد الدروبي وصورة الشباب",
+      "url": "https://syrmh.com/2023/11/05/%D8%A8%D8%B1%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%A8%D9%8A-%D8%A2%D8%AE%D8%B1-%D8%A8%D9%8A%D9%83-%D9%81%D9%8A-%D8%AD%D9%85%D8%B5/",
+      "note": "يرد في البطاقة الاسم واسم الأب وسنتا ١٩١٠ و٢٠٠٦. تحتاج مقابلة الرياضي بالقيد إلى اسم أب في وثيقة النادي."
+    },
+    {
+      "id": "oxford-peter-clark-homs-postcards",
+      "title": "ثلاث بطاقات بريدية من حمص في مجموعة بيتر كلارك",
+      "by": "أرشيف مركز الشرق الأوسط، كلية سانت أنتوني، أكسفورد",
+      "year": "غير مؤرخة في الفهرس",
+      "type": "فهرس أرشيفي",
+      "locator": "GB165-0777/2/3/5، ص ٩ المطبوعة، ص ١٠ الرقمية",
+      "url": "https://www.sant.ox.ac.uk/wp-content/uploads/2023/12/gb165-0777-peter-clark-collection-1.pdf#page=10",
+      "note": "يفهرس القيد ثلاث بطاقات للقلعة وساحة السوق وشارع السرايا. أتيح وصف الفهرس، وتبقى قراءة البطاقات ذاتها مطلوبة."
+    },
+    {
+      "id": "fahrenthold-homs-club-sao-paulo",
+      "title": "افتتاح النادي الحمصي في ساو باولو وتاريخه المبكر",
+      "by": "ستايسي فارنتولد، المجلة الدولية لدراسات الشرق الأوسط",
+      "year": "٢٠١٤",
+      "type": "بحث تاريخي محكّم",
+      "locator": "المجلد ٤٦، ص ٢٥٩–٢٨٣، افتتاح ٢ أيار ١٩٢٠ وإحالة إلى كتاب النادي سنة ١٩٤٦",
+      "url": "https://escholarship.org/content/qt25g6h2hh/qt25g6h2hh_noSplash_cab64587ab4182092c92b3840551ebda.pdf#page=1",
+      "note": "يحدد البحث تاريخ افتتاح النادي في ساو باولو ويحيل إلى مطبوع تذكاري صدر عن النادي. يربط الانتساب بين حمص والبرازيل."
+    },
+    {
+      "id": "aramco-homs-club-library-jaliah",
+      "title": "مكتبة النادي الحمصي ورقمنة مجلد «الجالية» لسنة ١٩٢٣",
+      "by": "AramcoWorld",
+      "year": "٢٠٢٦",
+      "type": "تحقيق عن أرشيف صحفي",
+      "locator": "قسم Forums for Ideas؛ مكتبة النادي الحمصي ومجلد أعداد ١٩٢٣",
+      "url": "https://www.aramcoworld.com/articles/2026/nd26/digital-archive-reviving-brazils-arabic-press",
+      "note": "يميّز التحقيق بين المجلد الورقي في النادي وصوره الرقمية. يفيد وصفه في تحديد عناوين الصحف التي تُراجع بحثًا عن أسماء حمصية."
+    },
+    {
+      "id": "anba-arab-immigration-archive",
+      "title": "فهرسة ورقمنة ذاكرة الهجرة العربية في ساو باولو",
+      "by": "وكالة الأنباء العربية البرازيلية، ANBA",
+      "year": "٢٠٢٢",
+      "type": "تقرير مؤسسي",
+      "locator": "أرشيف ولاية ساو باولو ومبادرة تجميع المقتنيات عن الهجرة العربية",
+      "url": "https://anba.com.br/en/get-to-know-the-memories-of-arab-immigration/",
+      "note": "يعرّف التقرير مشروعًا يجمع مواد محفوظة لدى جهات متعددة. تختلف الجهة الحافظة باختلاف السجل والمطبوعة."
+    },
+    {
+      "id": "king-homs-citadel-excavations-1997-2001",
+      "title": "تنقيبات قلعة حمص ١٩٩٧–٢٠٠١",
+      "by": "جيفري كينغ، مؤسسة ماكس فان برشم",
+      "year": "٢٠٠١",
+      "type": "تقرير فريق التنقيب",
+      "locator": "Area C، القاعة ١ وطبقات الردم؛ فقرة الطبقات الرومانية والبيزنطية",
+      "url": "https://maxvanberchem.org/en/scientific-activities/projects/archeology/11-archeologie/49-the-excavations-at-homs-citadel",
+      "note": "يصف التقرير تتابع القاعات والسور ثم مواد أقدم في طبقات التل. تُنسب إحالات النقوش إلى أعمال المسح السابقة."
+    },
+    {
+      "id": "levant-homs-citadel-fieldwork-1995-1999",
+      "title": "الدراسة الميدانية في قلعة حمص قبل سنة ٢٠٠٠",
+      "by": "فريق التنقيب؛ Levant",
+      "year": "٢٠٠٢",
+      "type": "بحث ميداني محكّم",
+      "locator": "المجلد ٣٤، DOI: 10.1179/lev.2002.34.1.39، ملخص البحث",
+      "url": "https://doi.org/10.1179/lev.2002.34.1.39",
+      "note": "يجمع الملخص أعمال تسجيل ما بقي من التحصينات والتنقيب، ويرجح عهدًا أيوبيًا لبعض الأسوار وإصلاحات لبيبرس."
+    },
+    {
+      "id": "seyrig-emesa-necropolis-1953-tomb5",
+      "title": "تقرير سيريغ عن مدفن إيميسا رقم ٥",
+      "by": "هنري سيريغ، مجلة Syria، بيرسيه",
+      "year": "١٩٥٣",
+      "type": "تقرير تنقيب مصوّر",
+      "locator": "المجلد ٣٠، ص ١٢، المدفن ٥ واللوحة VIII.3",
+      "url": "https://www.persee.fr/doc/syria_0039-7946_1953_num_30_1_4859",
+      "note": "يسجل موضع المسكوكة ووضع البلاطات وباقي اللقى في مدفن بعينه. تأريخ الضرب أقدم حد محتمل للإيداع."
+    },
+    {
+      "id": "ncsu-usek-brazil-argentina-press-inventory",
+      "title": "فهرس مجموعة صحف البرازيل والأرجنتين في مكتبات ولاية كارولاينا الشمالية",
+      "by": "مكتبات جامعة ولاية كارولاينا الشمالية؛ مجموعة جامعة الروح القدس–الكسليك",
+      "year": "١٩٠٠–٢٠٢٠، مدى المجموعة في الفهرس",
+      "type": "فهرس مجموعة أرشيفية",
+      "locator": "NS.0020؛ منشأ المجموعة، نطاقها، وأحكام الوصول إلى المواد الرقمية",
+      "url": "https://www.lib.ncsu.edu/findingaids/ns0020",
+      "note": "يصف الفهرس صحفًا عربية وبرتغالية وإسبانية من البرازيل والأرجنتين، ويحيل إلى قاعدة ArabicSearch. تعيين مجلد مجلة الجالية في القاعدة يحتاج إلى بطاقة العدد."
     }
   ],
   "articles": [
@@ -1724,7 +1964,9 @@
       "batch": 1,
       "related": [
         "orontes-in-yaqut",
-        "husayni-house"
+        "husayni-house",
+        "oxford-homs-citadel-market-serail-postcards",
+        "homs-citadel-area-c-vaulting"
       ],
       "sections": [
         {
@@ -1914,7 +2156,8 @@
         "orontes-in-yaqut",
         "castle-view",
         "emesa-sampsigeramus-mausoleum",
-        "emesa-helmet-first-tomb"
+        "emesa-helmet-first-tomb",
+        "emesa-tomb-five-antioch-tetradrachm"
       ],
       "sections": [
         {
@@ -1963,7 +2206,8 @@
       "batch": 1,
       "related": [
         "orontes-in-yaqut",
-        "castle-view"
+        "castle-view",
+        "homs-halawa-thursday-market-memories"
       ],
       "sections": [
         {
@@ -2106,7 +2350,9 @@
       "batch": 1,
       "related": [
         "orontes-in-yaqut",
-        "castle-view"
+        "castle-view",
+        "homs-naoura-market-built-transition",
+        "homs-quwatli-street-1959-urban-axis"
       ],
       "sections": [
         {
@@ -2299,7 +2545,8 @@
       "batch": 1,
       "related": [
         "homs-paper-permits-and-first-issue",
-        "aboud-and-atallah"
+        "aboud-and-atallah",
+        "homs-club-sao-paulo-library-jaliah"
       ],
       "sections": [
         {
@@ -2629,7 +2876,8 @@
       "batch": 1,
       "related": [
         "castle-view",
-        "husayni-house"
+        "husayni-house",
+        "homs-citadel-area-c-vaulting"
       ],
       "sections": [
         {
@@ -3185,7 +3433,8 @@
         "homs-paper-permits-and-first-issue",
         "muhyiddin-droubi-municipal-service",
         "bahiri-droubi-new-street",
-        "droubi-national-roads-1883"
+        "droubi-national-roads-1883",
+        "droubi-names-khalid-sports-club"
       ],
       "sections": [
         {
@@ -3367,7 +3616,8 @@
       "related": [
         "nuri-entrance-market",
         "homs-textile-improvement-company",
-        "bell-homs-stone-balconies"
+        "bell-homs-stone-balconies",
+        "oxford-homs-citadel-market-serail-postcards"
       ],
       "sections": [
         {
@@ -3543,7 +3793,8 @@
         "homs-hud-dreib-walks",
         "homs-citadel-basalt-and-limestone",
         "atallah-turkman-and-sbaa",
-        "homs-market-palmyra-gates"
+        "homs-market-palmyra-gates",
+        "homs-citadel-area-c-vaulting"
       ],
       "sections": [
         {
@@ -3720,7 +3971,9 @@
       "related": [
         "droubi-palace-and-municipality",
         "homs-gates-drawn-and-walked",
-        "bell-droubi-encounter"
+        "bell-droubi-encounter",
+        "homs-quwatli-street-1959-urban-axis",
+        "oxford-homs-citadel-market-serail-postcards"
       ],
       "sections": [
         {
@@ -4637,7 +4890,8 @@
         "akhras-atallah-registers",
         "homs-sanjak-petition-1901",
         "akhras-1024-deed",
-        "abdulbasit-akhras-municipal-1954"
+        "abdulbasit-akhras-municipal-1954",
+        "badri-muti-akhras-sadad-1946"
       ],
       "edition": 7,
       "sections": [
@@ -4801,7 +5055,8 @@
         "droubi-palace-and-municipality",
         "mahatta-firdaws",
         "bahiri-homs-baalbek-rail-1902",
-        "droubi-national-roads-1883"
+        "droubi-national-roads-1883",
+        "homs-khalid-sports-club-origins"
       ],
       "edition": 7,
       "sections": [
@@ -5186,7 +5441,8 @@
       "related": [
         "droubi-pupils-rushdiye",
         "akhras-atallah-registers",
-        "homs-sanjak-petition-1901"
+        "homs-sanjak-petition-1901",
+        "homs-municipal-medal-haraki-1937"
       ],
       "sections": [
         {
@@ -5238,7 +5494,8 @@
       "related": [
         "homs-sabri-shukri-municipal-1934",
         "ahmad-akhras-merchants-1877",
-        "homs-land-reform-two-names"
+        "homs-land-reform-two-names",
+        "badri-muti-akhras-sadad-1946"
       ],
       "sections": [
         {
@@ -5455,7 +5712,8 @@
       "related": [
         "droubi-palace-and-municipality",
         "bell-homs-stone-balconies",
-        "homs-beyond-wall-to-1946"
+        "homs-beyond-wall-to-1946",
+        "homs-quwatli-street-1959-urban-axis"
       ],
       "sections": [
         {
@@ -5616,7 +5874,8 @@
         "homs-rushdiye-classes-1895",
         "hanna-khabbaz-at-homs-1905",
         "homs-girls-orphanage",
-        "homs-maarif-bab-al-suq-properties"
+        "homs-maarif-bab-al-suq-properties",
+        "homs-municipal-medal-haraki-1937"
       ],
       "sections": [
         {
@@ -5775,7 +6034,9 @@
       "related": [
         "aboud-and-atallah",
         "diaspora-printing-gift",
-        "homs-samman-aboud-petitions"
+        "homs-samman-aboud-petitions",
+        "badri-muti-akhras-sadad-1946",
+        "homs-club-sao-paulo-library-jaliah"
       ],
       "sections": [
         {
@@ -5881,7 +6142,8 @@
         "anton-tripoli-chamber-and-shura",
         "homs-paper-permits-and-first-issue",
         "homs-gates-drawn-and-walked",
-        "sami-misbah-droubi-loom-translation"
+        "sami-misbah-droubi-loom-translation",
+        "homs-club-sao-paulo-library-jaliah"
       ],
       "sections": [
         {
@@ -5934,7 +6196,9 @@
       "related": [
         "nuri-entrance-market",
         "homs-market-palmyra-gates",
-        "droubi-ihsan-1889"
+        "droubi-ihsan-1889",
+        "homs-naoura-market-built-transition",
+        "homs-bathhouse-daily-routines"
       ],
       "sections": [
         {
@@ -6149,7 +6413,8 @@
       "related": [
         "emesa-coin-types",
         "homs-old-city-scope-2014",
-        "emesa-helmet-first-tomb"
+        "emesa-helmet-first-tomb",
+        "emesa-tomb-five-antioch-tetradrachm"
       ],
       "batch": 2,
       "question": "emesa-sampsigeramus-mausoleum-evidence",
@@ -6199,7 +6464,8 @@
       "focus": "ما بيان رقم الجرد وتواريخ نقل خوذة إيميسا بعد الكشف؟",
       "related": [
         "emesa-coin-types",
-        "emesa-sampsigeramus-mausoleum"
+        "emesa-sampsigeramus-mausoleum",
+        "emesa-tomb-five-antioch-tetradrachm"
       ],
       "batch": 2,
       "question": "emesa-helmet-first-tomb-evidence",
@@ -6304,7 +6570,8 @@
       "related": [
         "homs-amin-mhesh-courtyards",
         "homs-zahrawi-palace-study",
-        "hanna-mikhail-farkouh-1877-1901"
+        "hanna-mikhail-farkouh-1877-1901",
+        "homs-bathhouse-daily-routines"
       ],
       "batch": 2,
       "question": "homs-aga-farkouh-house-fabric-evidence",
@@ -6461,7 +6728,9 @@
         "bahiri-mimas-and-homs-gardens",
         "bell-homs-marj-and-canal",
         "qattina-dam-phases",
-        "rastan-noria-1930-aqueduct"
+        "rastan-noria-1930-aqueduct",
+        "homs-naoura-market-built-transition",
+        "homs-bathhouse-daily-routines"
       ],
       "batch": 2,
       "question": "homs-mujahidiya-canal-photo-sequence-evidence",
@@ -6669,7 +6938,9 @@
       "related": [
         "homs-rushdiye-classes-1895",
         "bahiri-homs-schools-at-1902",
-        "muhammad-najib-atassi-road-petition-house"
+        "muhammad-najib-atassi-road-petition-house",
+        "homs-khalid-sports-club-origins",
+        "homs-municipal-medal-haraki-1937"
       ],
       "batch": 2,
       "question": "homs-maarif-bab-al-suq-properties-evidence",
@@ -6720,7 +6991,8 @@
       "focus": "ما عنوانا سينما الشرق وفاروق في أدلة دور العرض المعاصرة للإعلانات؟",
       "related": [
         "homs-qafilah-commercial-advertisements",
-        "mahatta-firdaws"
+        "mahatta-firdaws",
+        "homs-halawa-thursday-market-memories"
       ],
       "batch": 2,
       "question": "homs-cinemas-al-sharq-farouq-newsprint-evidence",
@@ -6806,6 +7078,649 @@
         }
       ],
       "edition": 10
+    },
+    {
+      "id": "badri-muti-akhras-sadad-1946",
+      "batch": 2,
+      "title": "بدري ومطيع الأخرس في خبر وفد حمص إلى صدد",
+      "axis": "people",
+      "also": [
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "أشخاص حمص في الصحافة",
+      "scope": "حمص وصدد، ١٩٤٦",
+      "summary": "يذكر نقل عن «صدى النهضة» اسمَي بدري ومطيع الأخرس في خبر زيارة وفد من حمص إلى صدد. وتشهد رسالة معاصرة لوصول قصاصة عن احتفال في صدد إلى الأرجنتين.",
+      "focus": "ما رقم العدد والصفحة اللذان يثبتان صيغتَي اسم بدري ومطيع الأخرس؟",
+      "related": [
+        "ahmad-akhras-merchants-1877",
+        "abdulbasit-akhras-municipal-1954",
+        "nadim-aboud-homs-club-argentina"
+      ],
+      "question": "badri-muti-akhras-sadad-1946-evidence",
+      "sections": [
+        {
+          "id": "news",
+          "title": "الاسمان في خبر ٤ أيار ١٩٤٦",
+          "text": "يسمي النقل المنشور بدري الأخرس في الوظيفة المالية ويذكر مطيع الأخرس بصفته مديرًا ضمن وصف وفد حمص إلى صدد. نُسب الخبر إلى تاريخ السبت ٤ أيار ١٩٤٦. ويخص رقم ٢٠ في المادة خبرًا سابقًا مؤرخًا في ٧ آذار.",
+          "refs": [
+            "nahda-sadad-may-1946-transcript"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "letter",
+          "title": "قصاصة وصلت إلى الأرجنتين",
+          "text": "يشير كتاب إلى مدير مديرية خوخوي مؤرخ في ١٦ حزيران ١٩٤٦ إلى وصول قصاصة من «صدى النهضة» تتناول احتفالًا في صدد. تتيح الرسالة مسارًا آخر للبحث عن الأرشيف، وتبقى مطابقة القصاصة بعدد ٤ أيار محتاجة إلى بياناتها أو صورتها.",
+          "refs": [
+            "saadeh-june-1946-sadad-letter",
+            "nahda-sadad-may-1946-transcript"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "identity",
+          "title": "ضبط هوية كل شخص",
+          "text": "يحفظ التحقيق بدري ومطيع في قيدين مستقلين. المرجع المتاح يسميهما في سياق واحد ويصف لكل منهما دورًا. يستكمل الضبط بالاسم الأبوي أو بتوقيع يربط كل اسم بوثيقة ثانية، وتبقى صلتهما بالأخرس الواردين في القيود البلدية قيد البحث.",
+          "refs": [
+            "nahda-sadad-may-1946-transcript",
+            "homs-municipal-decree-1954",
+            "homs-municipal-decree-1934"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-naoura-market-built-transition",
+      "batch": 2,
+      "title": "سوق الناعورة من موضع العجلة إلى المحال",
+      "axis": "urban",
+      "also": [
+        "water",
+        "trade"
+      ],
+      "period": "mandate",
+      "topic": "تحول استعمال الموقع",
+      "scope": "الناعورة في مركز حمص",
+      "summary": "بقي اسم الناعورة في وصف سوق حمص بعد تغيّر استعمال موضعها. ويصف البحث والصحافة أبنية تجارية وأعمال تنظيم لاحقة حول الموقع.",
+      "focus": "أي مخطط يحدد قطعة الناعورة وشارع أبي العوف قبل تنظيم السوق وبعده؟",
+      "related": [
+        "homs-mujahidiya-canal-photo-sequence",
+        "homs-bazarbashi-market-neighbors",
+        "clock-square-memory",
+        "homs-halawa-thursday-market-memories"
+      ],
+      "question": "homs-naoura-market-built-transition-evidence",
+      "sections": [
+        {
+          "id": "wheel",
+          "title": "العجلة التي عُرف بها الموضع",
+          "text": "يضع فصل غيتي الناعورة قرب السوق المركزي ويؤرخ إنشاء العجلة المعروفة إلى ١٧١٢. ويحفظ الشكل ١١٫١٠ أ صورة تاريخية للناعورة، فيما تشرح الرواية المحلية علاقة الموقع بالساقية والأبنية المجاورة.",
+          "refs": [
+            "getty-old-homs-emesa-orontes",
+            "naoura-tv-khabar-urban-history"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "street",
+          "title": "التنظيم وفتح شارع أبي العوف",
+          "text": "يربط التقرير المحلي بين تنظيم المنطقة في عشرينيات القرن العشرين وفتح شارع أبي العوف. ويصف فصل غيتي بناء محال في الطوابق الأرضية وعيادات أو مكاتب فوقها في منطقة الناعورة. يحتاج ترتيب عمليات الإزالة والإنشاء إلى مخطط البلدية.",
+          "refs": [
+            "naoura-tv-khabar-urban-history",
+            "getty-old-homs-emesa-orontes"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "shops",
+          "title": "السوق في تقرير سنة ٢٠٢٠",
+          "text": "تستعمل مادة عنب بلدي اسم سوق الناعورة وتصف بعض المحال التي أُصلحت وحركة المرور بين الساعتين. يشهد الوصف لاستمرار اسم الموضع في التداول وتطور طريقة الوصول إليه.",
+          "refs": [
+            "enab-naoura-market-repair-2020",
+            "getty-old-homs-emesa-orontes"
+          ],
+          "grade": "corroborated"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-quwatli-street-1959-urban-axis",
+      "batch": 2,
+      "title": "شارع شكري القوتلي في حمص وصورة سنة ١٩٥٩",
+      "axis": "urban",
+      "also": [
+        "memory",
+        "trade"
+      ],
+      "period": "modern",
+      "topic": "امتداد الشارع وعناوينه",
+      "scope": "محور الساعتين في مدينة حمص",
+      "summary": "يعرّف فهرس الصورة لقطة من حمص باسم شارع شكري القوتلي في ١٩٥٩. ويحدد وصف حديث امتداد الشارع بين الساعتين.",
+      "focus": "أين تقع نقطة التصوير في لقطة شارع القوتلي، وأي عناصر تسمح بمقارنتها بخريطة ١٩٥٩؟",
+      "related": [
+        "clock-square-memory",
+        "homs-saraya-plans-and-city",
+        "bahiri-droubi-new-street",
+        "oxford-homs-citadel-market-serail-postcards"
+      ],
+      "question": "homs-quwatli-street-1959-urban-axis-evidence",
+      "sections": [
+        {
+          "id": "catalogue",
+          "title": "اسم الشارع وسنة الصورة في البطاقة",
+          "text": "يورد فهرس التاريخ السوري عنوان شارع الرئيس شكري القوتلي في حمص وسنة ١٩٥٩. ويساعد المعرّف 7009 على العودة إلى البطاقة والبحث عن صورة أصلية تحمل وصفًا أوسع.",
+          "refs": [
+            "syrianhistory-quwatli-homs-photo-1959"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "ends",
+          "title": "طرفا الشارع في وصف حديث",
+          "text": "يضع الوصف الصحفي الساعة الجديدة عند الطرف الغربي والساعة القديمة عند الطرف الشرقي، ويربط الشارع بالأسواق التاريخية. تحدد هذه العلاقة مسار البحث عن واجهات يمكن مقارنتها بلقطة الخمسينيات.",
+          "refs": [
+            "ouruba-homs-quwatli-street"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "identification",
+          "title": "مطابقة اسم شارع السرايا",
+          "text": "يحفظ فهرس أكسفورد بطاقة لشارع السرايا الرئيس وبطاقتين لمواضع أخرى في حمص. يلزم مقابلة صورة البطاقة باللقطة المؤرخة وخريطة الشوارع حتى يتعين وجه الاتفاق في المسار والتسمية.",
+          "refs": [
+            "oxford-peter-clark-homs-postcards",
+            "ouruba-homs-quwatli-street",
+            "syrianhistory-quwatli-homs-photo-1959"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-bathhouse-daily-routines",
+      "batch": 2,
+      "title": "في حمّامات حمص العامة، تدرّج الحجرات وطقوس الزيارة",
+      "axis": "daily",
+      "also": [
+        "archaeology",
+        "water"
+      ],
+      "period": "ottoman",
+      "topic": "الاستحمام والزيارة والعرس",
+      "scope": "حمّام الباشا وحمّام صليبة العصياتي",
+      "summary": "توضح دراسة منشورة ترتيب حجرات حمام الباشا، وتصف شهادات صحفية استعمال حجرات الحمام العام وممارسات الأعراس في العصياتي.",
+      "focus": "أي وثائق توثّق مواقيت العمل وأيام الزيارة في حمّامات حمص؟",
+      "related": [
+        "homs-aga-farkouh-house-fabric",
+        "homs-bazarbashi-market-neighbors",
+        "homs-mujahidiya-canal-photo-sequence"
+      ],
+      "question": "homs-bathhouse-daily-routines-evidence",
+      "sections": [
+        {
+          "id": "sequence",
+          "title": "من البراني إلى الوسطاني والجواني",
+          "text": "يبيّن مخطط حمام الباشا تتابع الحجرات الثلاث. ويشرح وصف صحفي لحمامات المدينة تدرّج الحرارة عند المرور من المدخل إلى القسم الداخلي. تجمع الشهادتان بين شكل البناء ومسار استعماله.",
+          "refs": [
+            "ammara-hammam-pasha-homs",
+            "zaman-homs-hammams-daily-use"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "wedding",
+          "title": "العرس في ذاكرة حمام العصياتي",
+          "text": "ينقل تقرير عن حمام العصياتي ذكر أوقات خُصصت للنساء في تحضيرات العرس وزيارات تتصل بزفة العريس. تخص هذه التفاصيل رواية عن حمام بعينه، وتبقى مدة انتشارها بين الحمامات محتاجة إلى شهادات مماثلة.",
+          "refs": [
+            "ouruba-asiyati-bath-social-memory",
+            "zaman-homs-hammams-daily-use"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "operation",
+          "title": "السوق وتشغيل المرفق",
+          "text": "تشير دراسة حمام الباشا إلى محال أضيفت في مواضع من امتداده الداخلي. يساعد هذا التغير في قراءة العلاقة بين السوق والحمام، وتفيد سجلات الإجارة أو التزويد بالماء في تعرف مراحل التشغيل.",
+          "refs": [
+            "ammara-hammam-pasha-homs",
+            "bazarbashi-souks-encyclopedia"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-halawa-thursday-market-memories",
+      "batch": 2,
+      "title": "خميس الحلاوة في أسواق حمص وشهادات أهلها",
+      "axis": "daily",
+      "also": [
+        "memory",
+        "trade"
+      ],
+      "period": "recent",
+      "topic": "مناسبة شعبية وصناعة الحلوى",
+      "scope": "حمص، شهادات منشورة في ٢٠١٥ و٢٠١٨",
+      "summary": "تصف شهادتان صحفيتان عرض الحلوى وتوزيعها في حمص، وتبينان كيف ارتبطت المناسبة بالسوق وزيارة المقابر واستعادة الذاكرة في الغياب.",
+      "focus": "ما أقدم إعلان أو خبر حمصي يؤرخ لخميس الحلاوة ويشير إلى أنواعها؟",
+      "related": [
+        "makki-coffee",
+        "homs-cinemas-al-sharq-farouq-newsprint",
+        "homs-naoura-market-built-transition"
+      ],
+      "question": "homs-halawa-thursday-market-memories-evidence",
+      "sections": [
+        {
+          "id": "market",
+          "title": "ما كانت تعرضه الأسواق",
+          "text": "تنقل مجلة صور عن معلمة حمصية أسماء أصناف من الحلوى المتداولة في المناسبة، ومنها السمسمية والخبزية والراحة بالفستق. وتربط الشهادات المشترى بالزيارة والتقديم، وبمشاركة أصحاب محال الحلوى.",
+          "refs": [
+            "suwar-homs-halawa-2015",
+            "horrya-halawa-homs-market-2018"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "memory",
+          "title": "الزيارة في أخبار من عايشوا المناسبة",
+          "text": "تصف الشهادات توزيع الحلوى وزيارة المقابر، ويستعيد تقرير ٢٠١٨ أثر الغياب والنزوح في استمرار الممارسة. يُقرأ كل وصف من مكان صاحبه وزمن حديثه.",
+          "refs": [
+            "suwar-homs-halawa-2015",
+            "horrya-halawa-homs-market-2018"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "timing",
+          "title": "موعد الخميس في الروايات",
+          "text": "تناقش مادة ٢٠١٥ اختلاف تعيين الخميس بين الروايات، مع تداول نيسان في وصف المشهد. يتطلب إرجاع المناسبة إلى عصر محدد توثيقًا مؤرخًا من صحافة حمص أو تقويم محلي.",
+          "refs": [
+            "suwar-homs-halawa-2015",
+            "horrya-halawa-homs-market-2018"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-khalid-sports-club-origins",
+      "batch": 2,
+      "title": "نادي خالد بن الوليد في حمص، الفرق الأولى وملعبها",
+      "axis": "institutions",
+      "also": [
+        "daily",
+        "people"
+      ],
+      "period": "mandate",
+      "topic": "النادي الرياضي وتنظيم الفرق",
+      "scope": "حمص، من سنة ١٩٢٨ إلى تاريخ الاندماج",
+      "summary": "تؤرخ الروايات لبدايات نادي خالد بن الوليد عام ١٩٢٨، وتصف تنظيم فريقين ومواقع التدريب. ويدخل النادي لاحقًا في تاريخ تأسيس نادي الكرامة.",
+      "focus": "أين رخصة النادي وسجل فريقَيه المبكرين؟",
+      "related": [
+        "homs-tripoli-rail-1911",
+        "homs-maarif-bab-al-suq-properties",
+        "droubi-names-khalid-sports-club"
+      ],
+      "question": "homs-khalid-sports-club-origins-evidence",
+      "sections": [
+        {
+          "id": "founding",
+          "title": "التأسيس والاجتماعات الأولى",
+          "text": "تضع رواية النادي تأسيسه في حمص سنة ١٩٢٨ وتذكر اجتماعات في منازل أعضاء الفريق في البداية. وتورد عنب بلدي تاريخ ١٩٢٨ في الحديث عن النادي السابق الذي شارك لاحقًا في تأسيس الكرامة.",
+          "refs": [
+            "khalid-sports-club-history-homs",
+            "enab-karamah-merger-2020"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "teams",
+          "title": "فريقان وملعب قرب المحطة",
+          "text": "تنشر مادة النادي قائمتين منفصلتين للاعبي الفريقين وتصف التدريب في ملعب شرق محطة القطار. وتذكر عملًا على إنشاء ملعب للنادي في منتصف الثلاثينيات.",
+          "refs": [
+            "khalid-sports-club-history-homs"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "merger",
+          "title": "مسار الاندماج سنة ١٩٧١",
+          "text": "تضع المادة الصحفية نادي خالد بين خمسة أندية يرد اجتماعها في منشأ الكرامة. ويُطلب القرار التنظيمي ومحاضر الأندية للتحقق من ضبط الأسماء وتوقيت كل مرحلة.",
+          "refs": [
+            "enab-karamah-merger-2020",
+            "khalid-sports-club-history-homs"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-municipal-medal-haraki-1937",
+      "batch": 2,
+      "title": "قرار بلدية حمص تكريم عبد الحميد الحراكي سنة ١٩٣٧",
+      "axis": "administration",
+      "also": [
+        "institutions",
+        "people"
+      ],
+      "period": "mandate",
+      "topic": "البلدية والعمل الثقافي",
+      "scope": "حمص، بين قرار آب ومراسم أيلول سنة ١٩٣٧",
+      "summary": "يسجل نقل عن مجلة «الوقت» رقم قرار البلدية وميداليتها، ويضم رواية عن مراسم التكريم وخطاب عبد الحميد الحراكي.",
+      "focus": "أين أصل القرار البلدي ١٥٢٦ وماذا ينص على طريقة التكريم؟",
+      "related": [
+        "homs-sabri-shukri-municipal-1934",
+        "bahiri-homs-schools-at-1902",
+        "homs-maarif-bab-al-suq-properties",
+        "droubi-names-khalid-sports-club"
+      ],
+      "question": "homs-municipal-medal-haraki-1937-evidence",
+      "sections": [
+        {
+          "id": "decision",
+          "title": "قرار ٢٩ آب وميدالية البلدية",
+          "text": "يسند عرض فارس الأتاسي إلى رئاسة البلدية القرار ١٥٢٦ بتاريخ ٢٩ آب ١٩٣٧. ويذكر أن الميدالية حملت نقشًا يربط التكريم بأثر الحراكي في الحياة الأدبية بحمص.",
+          "refs": [
+            "homs-municipal-haraki-medal-1937"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "ceremony",
+          "title": "حفل ٣ أيلول والفاعلون فيه",
+          "text": "يؤرخ العرض الحفل في ٣ أيلول ويذكر أن سليمان المعصراني ترأسه وأن فيضي الأتاسي قدّم الميدالية بصفته رئيس البلدية. يثبت مرسوم ١٩٣٤ صفة فيضي عند تشكيل سابق. وتبقى الاستمرارية بين التاريخين قابلة للفحص من محاضر البلدية.",
+          "refs": [
+            "homs-municipal-haraki-medal-1937",
+            "homs-municipal-decree-1934"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "paper",
+          "title": "العدد الخاص من مجلة «الوقت»",
+          "text": "يحيل العرض إلى العدد الخاص في ١٩ أيلول ١٩٣٧ من خلال مؤلفات نعيم الزهراوي، ويورد خطاب الحراكي عن مدارس حمص. يفيد الرقم والتاريخ في طلب أصلين مستقلين، سجل القرار وعدد المجلة.",
+          "refs": [
+            "homs-municipal-haraki-medal-1937"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "oxford-homs-citadel-market-serail-postcards",
+      "batch": 2,
+      "title": "القلعة وساحة السوق والسرايا في بطاقات حمص البريدية",
+      "axis": "memory",
+      "also": [
+        "urban"
+      ],
+      "period": "mandate",
+      "topic": "حفظ الصور وتسمياتها",
+      "scope": "مجموعة بيتر كلارك في أكسفورد",
+      "summary": "يفهرس أرشيف أكسفورد ثلاث بطاقات غير مؤرخة باسم حمص، تصوّر القلعة وساحة السوق وشارع السرايا.",
+      "focus": "ما تواريخ طباعة بطاقات حمص وأي المشاهد يمكن وصلها بصور مؤرخة؟",
+      "related": [
+        "castle-view",
+        "bell-homs-market-lanes",
+        "homs-saraya-plans-and-city",
+        "homs-quwatli-street-1959-urban-axis"
+      ],
+      "question": "oxford-homs-citadel-market-serail-postcards-evidence",
+      "sections": [
+        {
+          "id": "register",
+          "title": "ثلاث بطاقات برقم حفظ واحد متفرع",
+          "text": "تظهر البطاقات في القسم ٢/٣/٥ من مجموعة GB165-0777. يسمي الفهرس كل بطاقة على حدة، ويصف المجموعة الفرعية بأنها غير مؤرخة. يعطي ذلك مدخلًا لطلب الوجه والظهر لكل بطاقة.",
+          "refs": [
+            "oxford-peter-clark-homs-postcards"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "subjects",
+          "title": "أوصاف القلعة والساحة والشارع",
+          "text": "يُفهرس العنوان الفرنسي للقلعة تحت ٢/٣/٥/١، ولساحة السوق تحت ٢/٣/٥/٢، ولشارع السرايا تحت ٢/٣/٥/٣. تعطي التسميات ثلاثة مشاهد حضرية تحددها عناوين البطاقات.",
+          "refs": [
+            "oxford-peter-clark-homs-postcards"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "date",
+          "title": "مقارنة فهارس التصوير",
+          "text": "توفر بطاقات ماتسون وبيل مصادر مستقلة للقلعة والأسواق. وتعطي مخططات السرايا سياقًا لقراءة تسمية الشارع. يتطلب تأريخ كل طبعة قراءة اسم الناشر وطابع البريد ومقابلة تفاصيل الصورة.",
+          "refs": [
+            "oxford-peter-clark-homs-postcards",
+            "matson-castle",
+            "bell-b131-homs-market",
+            "ottoman-homs-saraya-plans"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-club-sao-paulo-library-jaliah",
+      "batch": 2,
+      "title": "مكتبة النادي الحمصي في ساو باولو وحفظ مجلة «الجالية»",
+      "axis": "memory",
+      "also": [
+        "institutions",
+        "people"
+      ],
+      "period": "mandate",
+      "topic": "الهجرة وحفظ الصحافة",
+      "scope": "ساو باولو، النادي الحمصي ومجلد سنة ١٩٢٣",
+      "summary": "حفظت مكتبة النادي الحمصي في ساو باولو مجلدًا لأعداد «الجالية» سنة ١٩٢٣. وأصبحت رقمنته سبيلًا لدراسة أسماء المهاجرين وصلتهم بحمص.",
+      "focus": "أين فهرس أعداد «الجالية» لسنة ١٩٢٣، وأي صفحاتها تسمي أشخاصًا أو مؤسسات في حمص؟",
+      "related": [
+        "nadim-aboud-homs-club-argentina",
+        "diaspora-printing-gift",
+        "issa-asad-homs-history-book"
+      ],
+      "question": "homs-club-sao-paulo-library-jaliah-evidence",
+      "sections": [
+        {
+          "id": "club",
+          "title": "افتتاح ناد في المهجر سنة ١٩٢٠",
+          "text": "تحدد دراسة فارنتولد افتتاح النادي الحمصي في ٢ أيار ١٩٢٠ في ساو باولو. وتحيل إلى مطبوع للنادي صدر سنة ١٩٤٦، يتيح تعيين المواد المدوّنة عن سنواته الأولى.",
+          "refs": [
+            "fahrenthold-homs-club-sao-paulo"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "volume",
+          "title": "المجلد الذي حفظته مكتبة النادي",
+          "text": "يحدد تحقيق AramcoWorld مجلد «الجالية» المحفوظ لدى النادي على أنه يضم أعداد سنة ١٩٢٣، ويذكر أن فريق الرقمنة صوّره. ويصف تقرير وكالة الأنباء العربية البرازيلية مجال البحث في ممتلكات أخبرت عنها مؤسسات وأسر متعددة.",
+          "refs": [
+            "aramco-homs-club-library-jaliah",
+            "anba-arab-immigration-archive"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "names",
+          "title": "إسناد الأسماء إلى أعدادها",
+          "text": "يفيد المجلد في العثور على أخبار تصل المهاجرين بموطنهم. يقتضي توثيق كل خبر تعيين تاريخ العدد وصفحته وتهجئة الاسم في النص، وتبقى أسماء حمص الواردة في المجلد قيد المعاينة. يتيح فهرس جامعة ولاية كارولاينا الشمالية مدخلًا لمجموعات الصحف المتاحة جزئيًا في قاعدة ArabicSearch.",
+          "refs": [
+            "aramco-homs-club-library-jaliah",
+            "fahrenthold-homs-club-sao-paulo",
+            "ncsu-usek-brazil-argentina-press-inventory"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "droubi-names-khalid-sports-club",
+      "batch": 3,
+      "title": "محمد علي وبرهان وعبد الله الدروبي في تاريخ نادي خالد",
+      "axis": "people",
+      "also": [
+        "daily",
+        "institutions"
+      ],
+      "period": "mandate",
+      "topic": "أسماء الدروبي في الحياة الرياضية",
+      "scope": "حمص، نادي خالد بن الوليد وتراجم أعضائه",
+      "summary": "تذكر رواية تأسيس النادي محمد الدروبي، وتضع برهان في الفريق الأول وعبد الله في الثاني. وتقدم البطاقات المنشورة مفاتيح لمطابقة بعض الأسماء.",
+      "focus": "ما الأسماء الأبوية لمحمد وبرهان وعبد الله في رخص النادي وكشوف لاعبيه؟",
+      "related": [
+        "homs-khalid-sports-club-origins",
+        "droubi-palace-and-municipality",
+        "homs-municipal-medal-haraki-1937"
+      ],
+      "question": "droubi-names-khalid-sports-club-evidence",
+      "sections": [
+        {
+          "id": "muhammad",
+          "title": "محمد الدروبي في خبر التأسيس",
+          "text": "تورد رواية النادي اسم محمد الدروبي في خبر التأسيس، ويقود رابط الاسم فيها إلى بطاقة محمد علي الدروبي. وترد الصيغة المختصرة نفسها في خطاب الحراكي المنقول عن سنة ١٩٣٧، ويحيل ناشره إلى البطاقة نفسها. يظل الاسم في الأصل المعاصر مطلوبًا.",
+          "refs": [
+            "khalid-sports-club-history-homs",
+            "muhammad-ali-droubi-biography-card",
+            "homs-municipal-haraki-medal-1937"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "burhan",
+          "title": "برهان في الفريق الأول",
+          "text": "تسمّي قائمة الفريق الأول برهان الدروبي. وتعرّف بطاقة منفصلة برهان بن عبد الحميد الدروبي وتؤرخ ولادته إلى ١٩١٠. تقوي هذه البيانات إمكان الفحص، وتُطلب ورقة رياضية تحمل اسم الأب لإثبات المطابقة.",
+          "refs": [
+            "khalid-sports-club-history-homs",
+            "burhan-droubi-photo-biography"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "abdullah",
+          "title": "عبد الله في الفريق الثاني",
+          "text": "تضع القائمة الثانية عبد الله الدروبي بين لاعبيها. يشهد المصدر لورود الاسم في فريق مختلف، ويظل اتصاله بفرع معروف ومدة لعبه مع النادي قيد البحث.",
+          "refs": [
+            "khalid-sports-club-history-homs"
+          ],
+          "grade": "single"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "homs-citadel-area-c-vaulting",
+      "batch": 3,
+      "title": "قلعة حمص في تقرير الحفر، القاعة الأولى وتغيّر اتجاه العقد",
+      "axis": "archaeology",
+      "also": [
+        "urban"
+      ],
+      "period": "medieval",
+      "topic": "طبقات البناء وتسجيل التحصينات",
+      "scope": "قلعة حمص، القاعة الأولى في القطاع ج",
+      "summary": "يسجل تقرير الحفر تغيّر اتجاه عقد القاعة الأولى في قلعة حمص، ويربط القاعات المتجاورة بالسور الجنوبي في وصف مراحل التحصين.",
+      "focus": "ما قرائن تأريخ تجديد عقد القاعة الأولى، وأين مخطط مناسيبها؟",
+      "related": [
+        "homs-citadel-basalt-and-limestone",
+        "castle-view",
+        "homs-gates-drawn-and-walked"
+      ],
+      "question": "homs-citadel-area-c-vaulting-evidence",
+      "sections": [
+        {
+          "id": "rooms",
+          "title": "القاعة الأولى والقاعات المجاورة",
+          "text": "يصف تقرير فريق التنقيب جناحًا من أربع قاعات على الأقل قرب السور الجنوبي. ويسمي القاعة الأولى في القطاع ج ويشير إلى مدخل معقود وسلّم، وهو أساس قراءة موضعها ضمن التحصين.",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "vault",
+          "title": "تغير اتجاه العقد",
+          "text": "يرصد التقرير تبدل اتجاه حمل العقد من محور شرق–غرب إلى محور شمال–جنوب. ويترك زمن إعادة البناء دون تعيين، إذ تحتاج مرحلة التجديد إلى قرائن من المونة أو اللقى أو الفواصل المعمارية أو سجل مؤرخ.",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001",
+            "levant-homs-citadel-fieldwork-1995-1999"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "scope",
+          "title": "مراحل السور وعمر التل",
+          "text": "يجمع ملخص العمل المنشور وتقرير الفريق بين تقصي السور الأيوبي والإصلاحات اللاحقة وملاحظة لقى أقدم من التحصين. ينبغي إسناد تاريخ كل جدار أو لُقية إلى سياقها داخل الحفر.",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001",
+            "levant-homs-citadel-fieldwork-1995-1999"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
+    },
+    {
+      "id": "emesa-tomb-five-antioch-tetradrachm",
+      "batch": 3,
+      "title": "مسكوكة أنطاكية في المدفن الخامس من جبانة إيميسا",
+      "axis": "archaeology",
+      "also": [
+        "memory",
+        "trade"
+      ],
+      "period": "ancient",
+      "topic": "تأريخ اللقى الجنائزية",
+      "scope": "تل أبو صابون، المدفن رقم ٥",
+      "summary": "يسجل تقرير هنري سيريغ مسكوكة ضربت في أنطاكية سنة ٥ ق.م. في موضع الفم من دفن رقم ٥، ويصف ما أحاط بها من لقى.",
+      "focus": "ما الشاهد الذي يضيّق زمن إيداع المسكوكة في المدفن الخامس؟",
+      "related": [
+        "emesa-coin-types",
+        "emesa-helmet-first-tomb",
+        "emesa-sampsigeramus-mausoleum"
+      ],
+      "question": "emesa-tomb-five-antioch-tetradrachm-evidence",
+      "sections": [
+        {
+          "id": "context",
+          "title": "سياق المدفن في وصف المنقّب",
+          "text": "يصف سيريغ مدفنًا سجّل فيه ست عوارض بازلتية في مواضعها، وبقايا تابوت خشبي ومسامير حديدية ووعاء نحاسيًا. يعيّن هذا الوصف مجموعة اللقى المنسوبة إلى المدفن رقم ٥.",
+          "refs": [
+            "seyrig-emesa-necropolis-1953-tomb5"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "coin",
+          "title": "مسكوكة أنطاكية عند الفم",
+          "text": "يسجل المنقب قطعة رباعية الدراخما شديدة الاهتراء، ويعين موضعها عند الفم. وينسب ضربها إلى أنطاكية في سنة ٥ ق.م. يؤرخ القيد للضرب، ثم يبدأ البحث عن قرائن تحدد المدة بين تداول القطعة وإيداعها.",
+          "refs": [
+            "seyrig-emesa-necropolis-1953-tomb5"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "comparison",
+          "title": "المدفن الخامس والقطع المتحفية الأخرى",
+          "text": "تتيح أرقام المدافن مقارنة لقى الخامس بلقى المدفن الأول، ومنها الخوذة، ضمن تسلسل نشر الجبانة. يظهر الفرق في نوع اللقى وسياق تسجيلها، ويبقى ربط رقم المسكوكة بسجل المتحف مطلوبًا.",
+          "refs": [
+            "seyrig-emesa-necropolis-1953-tomb5",
+            "seyrig-emesa-necropolis-1952",
+            "damascus-emesa-helmet-card"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 11
     }
   ],
   "questions": [
@@ -8021,6 +8936,163 @@
         "fajr-467-homs-advertisements",
         "muhyiddin-droubi-biography"
       ]
+    },
+    {
+      "id": "badri-muti-akhras-sadad-1946-evidence",
+      "title": "ما رقم العدد والصفحة اللذان يثبتان صيغتَي اسم بدري ومطيع الأخرس؟",
+      "period": "modern",
+      "summary": "يذكر نقل عن «صدى النهضة» اسمَي بدري ومطيع الأخرس في خبر زيارة وفد من حمص إلى صدد. وتشهد رسالة معاصرة لوصول قصاصة عن احتفال في صدد إلى الأرجنتين.",
+      "next": "يُبحث عن أصل الصحيفة المؤرخ ٤ أيار ١٩٤٦ أو القصاصة المذكورة في رسالة حزيران، ثم يُقابل رسم الاسمين وأسماء المرافقين بقيد مستقل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nahda-sadad-may-1946-transcript",
+        "saadeh-june-1946-sadad-letter",
+        "homs-municipal-decree-1954",
+        "homs-municipal-decree-1934"
+      ]
+    },
+    {
+      "id": "homs-naoura-market-built-transition-evidence",
+      "title": "أي مخطط يحدد قطعة الناعورة وشارع أبي العوف قبل تنظيم السوق وبعده؟",
+      "period": "mandate",
+      "summary": "بقي اسم الناعورة في وصف سوق حمص بعد تغيّر استعمال موضعها. ويصف البحث والصحافة أبنية تجارية وأعمال تنظيم لاحقة حول الموقع.",
+      "next": "يُبحث عن مخطط تنظيم الناعورة وكشف قطع الأبنية ذات الطوابق، ثم يُقارن ببطاقات الصور ونصوص أسماء الشوارع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "getty-old-homs-emesa-orontes",
+        "naoura-tv-khabar-urban-history",
+        "enab-naoura-market-repair-2020"
+      ]
+    },
+    {
+      "id": "homs-quwatli-street-1959-urban-axis-evidence",
+      "title": "أين تقع نقطة التصوير في لقطة شارع القوتلي، وأي عناصر تسمح بمقارنتها بخريطة ١٩٥٩؟",
+      "period": "modern",
+      "summary": "يعرّف فهرس الصورة لقطة من حمص باسم شارع شكري القوتلي في ١٩٥٩. ويحدد وصف حديث امتداد الشارع بين الساعتين.",
+      "next": "تُطلب صورة أوضح وتفاصيل تاريخية عن بطاقة 7009، وتُقابل بشارع السرايا في الفهرس ومخطط مؤرخ قريب من سنة ١٩٥٩.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrianhistory-quwatli-homs-photo-1959",
+        "ouruba-homs-quwatli-street",
+        "oxford-peter-clark-homs-postcards"
+      ]
+    },
+    {
+      "id": "homs-bathhouse-daily-routines-evidence",
+      "title": "أي وثائق توثّق مواقيت العمل وأيام الزيارة في حمّامات حمص؟",
+      "period": "ottoman",
+      "summary": "توضح دراسة منشورة ترتيب حجرات حمام الباشا، وتصف شهادات صحفية استعمال حجرات الحمام العام وممارسات الأعراس في العصياتي.",
+      "next": "تُراجع صور المخططات وشواهد دكاكين الحمام، وتُطلب إعلانات مؤرخة أو سجلات إدارة تثبت أيام العمل وكيفية الانتفاع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ammara-hammam-pasha-homs",
+        "zaman-homs-hammams-daily-use",
+        "ouruba-asiyati-bath-social-memory",
+        "bazarbashi-souks-encyclopedia"
+      ]
+    },
+    {
+      "id": "homs-halawa-thursday-market-memories-evidence",
+      "title": "ما أقدم إعلان أو خبر حمصي يؤرخ لخميس الحلاوة ويشير إلى أنواعها؟",
+      "period": "recent",
+      "summary": "تصف شهادتان صحفيتان عرض الحلوى وتوزيعها في حمص، وتبينان كيف ارتبطت المناسبة بالسوق وزيارة المقابر واستعادة الذاكرة في الغياب.",
+      "next": "تُراجع الصحف المفهرسة في ربيع كل سنة بحثًا عن إعلان للحلوى أو خبر للمناسبة، ويُحفظ تاريخ العدد قبل مقارنة الموعد المتداول.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "suwar-homs-halawa-2015",
+        "horrya-halawa-homs-market-2018"
+      ]
+    },
+    {
+      "id": "homs-khalid-sports-club-origins-evidence",
+      "title": "أين رخصة النادي وسجل فريقَيه المبكرين؟",
+      "period": "mandate",
+      "summary": "تؤرخ الروايات لبدايات نادي خالد بن الوليد عام ١٩٢٨، وتصف تنظيم فريقين ومواقع التدريب. ويدخل النادي لاحقًا في تاريخ تأسيس نادي الكرامة.",
+      "next": "تُطلب الرخصة وصورة مؤرخة للفريق أو كشف لاعبين بتوقيع النادي، وتُراجع القرارات المنشورة بشأن الاندماج.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "khalid-sports-club-history-homs",
+        "enab-karamah-merger-2020"
+      ]
+    },
+    {
+      "id": "homs-municipal-medal-haraki-1937-evidence",
+      "title": "أين أصل القرار البلدي ١٥٢٦ وماذا ينص على طريقة التكريم؟",
+      "period": "mandate",
+      "summary": "يسجل نقل عن مجلة «الوقت» رقم قرار البلدية وميداليتها، ويضم رواية عن مراسم التكريم وخطاب عبد الحميد الحراكي.",
+      "next": "يُطلب قيد القرار ١٥٢٦ من سجل البلدية، ويُقابل الخطاب بنشرة ١٩ أيلول من «الوقت» وبصور الميدالية إن توفرت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-municipal-haraki-medal-1937",
+        "homs-municipal-decree-1934"
+      ]
+    },
+    {
+      "id": "oxford-homs-citadel-market-serail-postcards-evidence",
+      "title": "ما تواريخ طباعة بطاقات حمص وأي المشاهد يمكن وصلها بصور مؤرخة؟",
+      "period": "mandate",
+      "summary": "يفهرس أرشيف أكسفورد ثلاث بطاقات غير مؤرخة باسم حمص، تصوّر القلعة وساحة السوق وشارع السرايا.",
+      "next": "تُراجع صور البطاقات لدى الجهة الحافظة للتأكد من بيانات الظهر، ثم تُقابل بالأصول المعروفة عند ظهور معالم وواجهات يمكن تثبيتها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "oxford-peter-clark-homs-postcards",
+        "matson-castle",
+        "bell-b131-homs-market",
+        "ottoman-homs-saraya-plans"
+      ]
+    },
+    {
+      "id": "homs-club-sao-paulo-library-jaliah-evidence",
+      "title": "أين فهرس أعداد «الجالية» لسنة ١٩٢٣، وأي صفحاتها تسمي أشخاصًا أو مؤسسات في حمص؟",
+      "period": "mandate",
+      "summary": "حفظت مكتبة النادي الحمصي في ساو باولو مجلدًا لأعداد «الجالية» سنة ١٩٢٣. وأصبحت رقمنته سبيلًا لدراسة أسماء المهاجرين وصلتهم بحمص.",
+      "next": "يُبحث في فهرس NS.0020 وقاعدة ArabicSearch وفي مجموعة جامعة الكسليك عن بطاقة مجلد ١٩٢٣، ويُقيد كل ظهور لاسم حمصي مع العدد والصفحة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fahrenthold-homs-club-sao-paulo",
+        "aramco-homs-club-library-jaliah",
+        "anba-arab-immigration-archive",
+        "ncsu-usek-brazil-argentina-press-inventory"
+      ]
+    },
+    {
+      "id": "droubi-names-khalid-sports-club-evidence",
+      "title": "ما الأسماء الأبوية لمحمد وبرهان وعبد الله في رخص النادي وكشوف لاعبيه؟",
+      "period": "mandate",
+      "summary": "تذكر رواية تأسيس النادي محمد الدروبي، وتضع برهان في الفريق الأول وعبد الله في الثاني. وتقدم البطاقات المنشورة مفاتيح لمطابقة بعض الأسماء.",
+      "next": "يُبحث عن كشف أصلي يحمل الأسماء الأبوية، وعن محضر تأسيس النادي وتعريف صور الفريقين، ثم تُراجع صلة كل اسم ببطاقة أسرته.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "khalid-sports-club-history-homs",
+        "muhammad-ali-droubi-biography-card",
+        "homs-municipal-haraki-medal-1937",
+        "burhan-droubi-photo-biography"
+      ]
+    },
+    {
+      "id": "homs-citadel-area-c-vaulting-evidence",
+      "title": "ما قرائن تأريخ تجديد عقد القاعة الأولى، وأين مخطط مناسيبها؟",
+      "period": "medieval",
+      "summary": "يسجل تقرير الحفر تغيّر اتجاه عقد القاعة الأولى في قلعة حمص، ويربط القاعات المتجاورة بالسور الجنوبي في وصف مراحل التحصين.",
+      "next": "تُطلب الرسومات الطبقية الأصلية للقطاع ج وإحالات نقوش السور، ويُقابل موضع إعادة البناء بمحضر موسم الحفر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "king-homs-citadel-excavations-1997-2001",
+        "levant-homs-citadel-fieldwork-1995-1999"
+      ]
+    },
+    {
+      "id": "emesa-tomb-five-antioch-tetradrachm-evidence",
+      "title": "ما الشاهد الذي يضيّق زمن إيداع المسكوكة في المدفن الخامس؟",
+      "period": "ancient",
+      "summary": "يسجل تقرير هنري سيريغ مسكوكة ضربت في أنطاكية سنة ٥ ق.م. في موضع الفم من دفن رقم ٥، ويصف ما أحاط بها من لقى.",
+      "next": "تُقابل إحالة سيريغ إلى فهرس المسكوكات ببطاقة الجرد، ويُطلب ضبط تاريخ بقية لقى المدفن في تقرير الحفر وجداول المتحف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "seyrig-emesa-necropolis-1953-tomb5",
+        "seyrig-emesa-necropolis-1952",
+        "damascus-emesa-helmet-card"
+      ]
     }
   ],
   "releases": [
@@ -8073,6 +9145,11 @@
       "edition": 10,
       "count": 16,
       "notes": "أضيفت طبعة «النول» بترجمة سامي مصباح الدروبي، ومعاينات من «الفجر» سنة ١٩٥٤. وتوسّعت دراسات الأشخاص والعمران وآثار إيميسا والمياه والمؤسسات والحياة اليومية. سُجلت حدود ما أمكن معاينته عند تتبّع قيد عبد الباسط الأخرس."
+    },
+    {
+      "edition": 11,
+      "count": 12,
+      "notes": "اكتملت دفعة أهل حمص في التراجم والقيود بحصصها العشر. أضيف خبر بدري ومطيع الأخرس ودراسة أسماء الدروبي في نادي خالد بن الوليد، وتوسعت دفعة إيميسا والقلعة بدراسة حفر القلعة وقراءة قيد مسكوكة من المدفن الخامس."
     }
   ]
 }

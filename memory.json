@@ -177,6 +177,28 @@
       "date": "١٩٣٠ بحسب بطاقة الأرشيف",
       "note": "تُشاهد الصورة من رابط الأرشيف. تجمع اللقطة عجلة الناعورة والقناطر المجاورة.",
       "article": "rastan-noria-1930-aqueduct"
+    },
+    {
+      "id": "homs-postcards-peter-clark-finding-aid",
+      "title": "بطاقات القلعة وساحة السوق وشارع السرايا",
+      "source": "oxford-peter-clark-homs-postcards",
+      "place": "homs",
+      "kind": "وصف فهرسي لبطاقات بريدية",
+      "period": "mandate",
+      "date": "غير معيّنة في الفهرس",
+      "note": "يتناول الفهرس ثلاث مواد في المجموعة GB165-0777. تبقى معاينة بطاقات المجموعة مطلوبة.",
+      "article": "oxford-homs-citadel-market-serail-postcards"
+    },
+    {
+      "id": "homs-quwatli-1959-photo-record",
+      "title": "صورة معرّفة بشارع شكري القوتلي",
+      "source": "syrianhistory-quwatli-homs-photo-1959",
+      "place": "homs-quwatli-street",
+      "kind": "بطاقة صورة فوتوغرافية",
+      "period": "modern",
+      "date": "١٩٥٩ بحسب البطاقة",
+      "note": "يتصل تحديد التاريخ والشارع ببطاقة الصورة رقم 7009. تبقى مقابلة زاوية التصوير بالخريطة مطلوبة.",
+      "article": "homs-quwatli-street-1959-urban-axis"
     }
   ],
   "testimonies": [

@@ -430,7 +430,7 @@ function memoryCard(entry) {
 page("memory.html", "ذاكرة المدينة", "خرائط وصور مرخّصة وشهادات منشورة عن حمص وجوارها.", `
   ${heading("ذاكرة المدينة", "تصفّح صور الأماكن والخرائط والشهادات، مع تاريخ كل مادة وموضعها وحقوق عرضها.")}
   <nav class="memory-links" aria-label="داخل ذاكرة المدينة">
-    <a href="#pairs">قارن الشواهد</a><a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور</a><a href="#oral-history">الشهادات</a>
+    <a href="#pairs">قارن الشواهد</a><a href="#map-compare">الخرائط عبر الزمن</a><a href="#photographs">الصور والبطاقات</a><a href="#oral-history">الشهادات</a>
   </nav>
   <section class="period" id="pairs">
     <div class="section-heading"><h2>قارن الشواهد</h2><a href="library.html">مقارنات الوثائق</a></div>
@@ -456,8 +456,8 @@ page("memory.html", "ذاكرة المدينة", "خرائط وصور مرخّص
     <div class="compare-grid">${memory.visuals.filter(entry => entry.kind.includes("خريطة")).map(memoryCard).join("")}</div>
   </section>
   <section class="period" id="photographs">
-    <div class="section-heading"><h2>الصور</h2></div>
-    <p class="memory-note">لكلّ صورة بطاقة تثبت زمنها ومصدرها. تُحال الصورة إلى الجهة الحافظة حين تتعذّر إعادة إتاحتها.</p><div class="compare-grid">${memory.visuals.filter(entry => entry.kind === "صورة فوتوغرافية").map(memoryCard).join("")}</div>
+    <div class="section-heading"><h2>الصور والبطاقات البريدية</h2></div>
+    <p class="memory-note">تبيّن كل بطاقة مصدر المادة والتاريخ المتاح في سجلها. يقود الرابط إلى الجهة الحافظة.</p><div class="compare-grid">${memory.visuals.filter(entry => !entry.kind.includes("خريطة")).map(memoryCard).join("")}</div>
   </section>
   <section class="period" id="oral-history" ${memory.testimonies.length ? "" : "hidden"}>
     <div class="section-heading"><h2>الشهادات</h2></div>

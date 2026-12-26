@@ -744,6 +744,87 @@
           }
         ]
       }
+    },
+    {
+      "id": "muhammad-ali-droubi-sports-founders",
+      "section": "people",
+      "text": "تذكر رواية إنشاء نادي خالد محمد الدروبي وتربط اسمه ببطاقة محمد علي الدروبي، ويظهر الاسم المختصر في كلام الحراكي المنقول.",
+      "refs": [
+        "khalid-sports-club-history-homs",
+        "muhammad-ali-droubi-biography-card",
+        "homs-municipal-haraki-medal-1937"
+      ],
+      "profile": "muhammad-ali-droubi-sports",
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب سجل باسم معاصر كامل لتعيين صاحب الاسم المختصر في التأسيس والتكريم.",
+        "question": "droubi-names-khalid-sports-club-evidence",
+        "witnesses": [
+          {
+            "source": "khalid-sports-club-history-homs",
+            "type": "text",
+            "locator": "فقرات التأسيس والمقر وقائمتا الفريق الأول والثاني والملعب"
+          },
+          {
+            "source": "muhammad-ali-droubi-biography-card",
+            "type": "catalogue",
+            "locator": "اسم محمد علي الدروبي وموطن ولادته، والإحالة إلى مقال تكريم الحراكي"
+          },
+          {
+            "source": "homs-municipal-haraki-medal-1937",
+            "type": "excerpt",
+            "locator": "قرار ٢٩ آب، مناسبة ٣ أيلول، وإحالة إلى «الوقت» في ١٩ أيلول ١٩٣٧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "burhan-droubi-club-first-team",
+      "section": "people",
+      "text": "تضع الرواية الرياضية برهان الدروبي في الفريق الأول لنادي خالد، وتعرّف بطاقة منشورة برهان بن عبد الحميد.",
+      "refs": [
+        "khalid-sports-club-history-homs",
+        "burhan-droubi-photo-biography"
+      ],
+      "profile": "burhan-droubi-sports-record",
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "يُطلب اسم الأب في كشف الفريق قبل وصل قيد الرياضي بالبطاقة العائلية.",
+        "question": "droubi-names-khalid-sports-club-evidence",
+        "witnesses": [
+          {
+            "source": "khalid-sports-club-history-homs",
+            "type": "text",
+            "locator": "فقرات التأسيس والمقر وقائمتا الفريق الأول والثاني والملعب"
+          },
+          {
+            "source": "burhan-droubi-photo-biography",
+            "type": "catalogue",
+            "locator": "متن البطاقة؛ النسب إلى عبد الحميد الدروبي وصورة الشباب"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdullah-droubi-club-second-team",
+      "section": "people",
+      "text": "تذكر رواية النادي عبد الله الدروبي في الفريق الثاني.",
+      "refs": [
+        "khalid-sports-club-history-homs"
+      ],
+      "profile": "abdullah-droubi-sports-record",
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب كشف مؤرخ للاعبين لتعيين اسم الأب ومدة العضوية.",
+        "question": "droubi-names-khalid-sports-club-evidence",
+        "witnesses": [
+          {
+            "source": "khalid-sports-club-history-homs",
+            "type": "text",
+            "locator": "فقرات التأسيس والمقر وقائمتا الفريق الأول والثاني والملعب"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1169,6 +1250,60 @@
             "source": "harvard-syria-gazette-march-april-1954",
             "type": "catalogue",
             "locator": "السنة ٣٦، الأعداد ١٠–١٩، المعرّف doclist_002345785"
+          }
+        ]
+      }
+    },
+    {
+      "id": "badri-akhras-in-sadad-news",
+      "section": "people",
+      "text": "يسمي نقل صحفي عن ٤ أيار ١٩٤٦ بدري الأخرس في مسؤولية مالية لدى وفد حمص إلى صدد.",
+      "refs": [
+        "nahda-sadad-may-1946-transcript",
+        "saadeh-june-1946-sadad-letter"
+      ],
+      "profile": "badri-akhras-1946",
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب صفحة الخبر والاسم الأبوي. وتبقى مطابقة قصاصة صدد المذكورة في رسالة حزيران قيد التحقيق.",
+        "question": "badri-muti-akhras-sadad-1946-evidence",
+        "witnesses": [
+          {
+            "source": "nahda-sadad-may-1946-transcript",
+            "type": "excerpt",
+            "locator": "الفقرة الثانية في «متفرقات من تاريخنا»، تحت تاريخ السبت ٤ أيار ١٩٤٦"
+          },
+          {
+            "source": "saadeh-june-1946-sadad-letter",
+            "type": "contextual",
+            "locator": "صدر الكتاب المؤرخ في ١٦ حزيران، قصاصة من «صدى النهضة» عن صدد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "muti-akhras-in-sadad-news",
+      "section": "people",
+      "text": "يرد مطيع الأخرس بصفة المدير في خبر زيارة وفد حمص إلى صدد وفق نقل عن صحيفة «صدى النهضة».",
+      "refs": [
+        "nahda-sadad-may-1946-transcript",
+        "saadeh-june-1946-sadad-letter"
+      ],
+      "profile": "muti-akhras-1946",
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب صورة العدد لقراءة الموضع والسياق الإداري، ثم شاهد ثانٍ يعيّن الشخص وصلته بالأسماء الأخرى.",
+        "question": "badri-muti-akhras-sadad-1946-evidence",
+        "witnesses": [
+          {
+            "source": "nahda-sadad-may-1946-transcript",
+            "type": "excerpt",
+            "locator": "الفقرة الثانية في «متفرقات من تاريخنا»، تحت تاريخ السبت ٤ أيار ١٩٤٦"
+          },
+          {
+            "source": "saadeh-june-1946-sadad-letter",
+            "type": "contextual",
+            "locator": "صدر الكتاب المؤرخ في ١٦ حزيران، قصاصة من «صدى النهضة» عن صدد"
           }
         ]
       }

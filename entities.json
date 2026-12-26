@@ -1010,5 +1010,129 @@
       "homs"
     ],
     "links": []
+  },
+  {
+    "id": "badri-akhras-1946",
+    "type": "شخص",
+    "name": "بدري الأخرس",
+    "aliases": [
+      "بدري اخرس"
+    ],
+    "period": "modern",
+    "summary": "يذكره نقل عن خبر ٤ أيار ١٩٤٦ في الوظيفة المالية ضمن وفد حمص إلى صدد.",
+    "relation": "يُطلب القيد الأصلي والاسم الأبوي قبل تعيين صلته بأصحاب اللقب.",
+    "articles": [
+      "badri-muti-akhras-sadad-1946"
+    ],
+    "refs": [
+      "nahda-sadad-may-1946-transcript",
+      "saadeh-june-1946-sadad-letter"
+    ],
+    "places": [
+      "homs",
+      "sadad"
+    ],
+    "events": [
+      "sadad-news-1946-may-4"
+    ],
+    "links": []
+  },
+  {
+    "id": "muti-akhras-1946",
+    "type": "شخص",
+    "name": "مطيع الأخرس",
+    "aliases": [
+      "مطيع اخرس"
+    ],
+    "period": "modern",
+    "summary": "يذكره نقل عن خبر ٤ أيار ١٩٤٦ بصفة المدير في وصف وفد حمص إلى صدد.",
+    "relation": "استعمال الصفة في خبر واحد مدخل للبحث عن نطاق الإدارة ومدتها. بقيت القرابة قيد التحقيق.",
+    "articles": [
+      "badri-muti-akhras-sadad-1946"
+    ],
+    "refs": [
+      "nahda-sadad-may-1946-transcript",
+      "saadeh-june-1946-sadad-letter"
+    ],
+    "places": [
+      "homs",
+      "sadad"
+    ],
+    "events": [
+      "sadad-news-1946-may-4"
+    ],
+    "links": []
+  },
+  {
+    "id": "muhammad-ali-droubi-sports",
+    "type": "شخص",
+    "name": "محمد علي الدروبي",
+    "aliases": [
+      "محمد الدروبي"
+    ],
+    "period": "mandate",
+    "summary": "تحيل رواية تأسيس نادي خالد في الاسم المختصر محمد الدروبي إلى بطاقة محمد علي الدروبي.",
+    "relation": "يحمل شاهد النادي اسمًا مختصرًا. يلزم سجل مؤرخ أو توقيع لتعيين الاسم في نص معاصر.",
+    "articles": [
+      "droubi-names-khalid-sports-club",
+      "homs-khalid-sports-club-origins"
+    ],
+    "refs": [
+      "khalid-sports-club-history-homs",
+      "muhammad-ali-droubi-biography-card",
+      "homs-municipal-haraki-medal-1937"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "burhan-droubi-sports-record",
+    "type": "شخص",
+    "name": "برهان الدروبي في سجل الفريق الأول",
+    "aliases": [
+      "برهان الدروبي"
+    ],
+    "period": "mandate",
+    "summary": "يرد في قائمة الفريق الأول لنادي خالد بن الوليد في العرض المنشور.",
+    "relation": "يُطلب اسم الأب من كشف اللاعبين لمقابلته ببطاقة برهان بن عبد الحميد.",
+    "articles": [
+      "droubi-names-khalid-sports-club",
+      "homs-khalid-sports-club-origins"
+    ],
+    "refs": [
+      "khalid-sports-club-history-homs",
+      "burhan-droubi-photo-biography"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "abdullah-droubi-sports-record",
+    "type": "شخص",
+    "name": "عبد الله الدروبي في سجل الفريق الثاني",
+    "aliases": [
+      "عبد الله الدروبي"
+    ],
+    "period": "mandate",
+    "summary": "تسميه الرواية ضمن لاعبي الفريق الثاني لنادي خالد بن الوليد.",
+    "relation": "بقي الاسم الأبوي والفترة التي لعب فيها قيد التحقيق.",
+    "articles": [
+      "droubi-names-khalid-sports-club",
+      "homs-khalid-sports-club-origins"
+    ],
+    "refs": [
+      "khalid-sports-club-history-homs"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
   }
 ]

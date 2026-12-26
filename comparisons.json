@@ -268,5 +268,35 @@
     },
     "synthesis": "تتفق الروايتان على السنة. يحتاج تعيين الجهة صاحبة القرار إلى سجل معاصر.",
     "followup": "emesa-sampsigeramus-mausoleum-evidence"
+  },
+  {
+    "id": "sadad-nahda-paper-and-letter",
+    "title": "خبر صدد بين النقل الصحفي والرسالة",
+    "question": "أين الصفحة التي تجمع الاسمَين ورقم العدد في الخبر؟",
+    "left": {
+      "source": "nahda-sadad-may-1946-transcript",
+      "finding": "يذكر النقل اسمَي بدري ومطيع الأخرس ويعين ٤ أيار ١٩٤٦ زمنًا للعدد."
+    },
+    "right": {
+      "source": "saadeh-june-1946-sadad-letter",
+      "finding": "تذكر الرسالة وصول قصاصة من الصحيفة عن احتفال في صدد."
+    },
+    "synthesis": "تساعد الرسالة في البحث عن نسخة من الخبر. يلزم أصل القصاصة لمطابقة العدد وتأكيد ضبط الاسمين.",
+    "followup": "badri-muti-akhras-sadad-1946-evidence"
+  },
+  {
+    "id": "homs-sports-members-roster-and-burhan-card",
+    "title": "اسم برهان الدروبي بين قائمة اللاعبين والبطاقة",
+    "question": "هل يعيّن أصل كشف الفريق اسم الأب؟",
+    "left": {
+      "source": "khalid-sports-club-history-homs",
+      "finding": "تضع القائمة المنشورة اسم برهان الدروبي في الفريق الأول."
+    },
+    "right": {
+      "source": "burhan-droubi-photo-biography",
+      "finding": "تذكر البطاقة برهان بن عبد الحميد الدروبي وسنتي ولادته ووفاته."
+    },
+    "synthesis": "تُختبر مطابقة الشخصين بكشف يحمل الاسم الأبوي أو بتعليق مؤرخ على صورة الفريق.",
+    "followup": "droubi-names-khalid-sports-club-evidence"
   }
 ]

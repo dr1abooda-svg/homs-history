@@ -395,5 +395,52 @@
       "muhammad-najib-atassi"
     ],
     "events": []
+  },
+  {
+    "id": "homs-khalid-bin-walid-sports-club",
+    "title": "نادي خالد بن الوليد في حمص",
+    "type": "ناد رياضي",
+    "summary": "تصف المصادر بدايات سنة ١٩٢٨ وتنظيم فريقين في حمص، وتربط تاريخ النادي بتشكيل الكرامة اللاحق.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-khalid-sports-club-origins",
+      "droubi-names-khalid-sports-club"
+    ],
+    "docs": [
+      "khalid-sports-club-history-homs",
+      "enab-karamah-merger-2020"
+    ],
+    "people": [
+      "muhammad-ali-droubi-sports",
+      "burhan-droubi-sports-record",
+      "abdullah-droubi-sports-record"
+    ],
+    "events": [
+      "homs-khalid-club-1928"
+    ]
+  },
+  {
+    "id": "clube-homs-sao-paulo-library",
+    "title": "مكتبة النادي الحمصي في ساو باولو",
+    "type": "مكتبة ناد في المهجر",
+    "summary": "حفظت المكتبة مطبوعات عربية، منها مجلد أعداد مجلة «الجالية» لسنة ١٩٢٣.",
+    "places": [
+      "sao-paulo-clube-homs"
+    ],
+    "articles": [
+      "homs-club-sao-paulo-library-jaliah"
+    ],
+    "docs": [
+      "fahrenthold-homs-club-sao-paulo",
+      "aramco-homs-club-library-jaliah",
+      "anba-arab-immigration-archive",
+      "ncsu-usek-brazil-argentina-press-inventory"
+    ],
+    "people": [],
+    "events": [
+      "homs-club-sao-paulo-opening-1920"
+    ]
   }
 ]

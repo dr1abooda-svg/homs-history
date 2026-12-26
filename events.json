@@ -830,5 +830,81 @@
     "where": "حمص",
     "question": "homs-umm-zunnar-1852-1953-records-evidence",
     "iso": "1953-07-20"
+  },
+  {
+    "id": "sadad-news-1946-may-4",
+    "sort": 1946.0504,
+    "date": "٤ أيار ١٩٤٦",
+    "iso": "1946-05-04",
+    "precision": "day",
+    "period": "modern",
+    "axis": "people",
+    "topic": "الصحافة",
+    "title": "تاريخ الخبر المنقول عن زيارة وفد حمص إلى صدد",
+    "description": "تسمي الرواية المنشورة بدري ومطيع الأخرس في الخبر.",
+    "source": "nahda-sadad-may-1946-transcript",
+    "article": "badri-muti-akhras-sadad-1946",
+    "question": "badri-muti-akhras-sadad-1946-evidence",
+    "places": [
+      "homs",
+      "sadad"
+    ],
+    "where": "صدد"
+  },
+  {
+    "id": "homs-khalid-club-1928",
+    "sort": 1928,
+    "date": "١٩٢٨",
+    "precision": "year",
+    "period": "mandate",
+    "axis": "institutions",
+    "topic": "الرياضة",
+    "title": "بدايات نادي خالد بن الوليد في حمص",
+    "description": "تضع رواية النادي تأسيسه في سنة ١٩٢٨.",
+    "source": "khalid-sports-club-history-homs",
+    "article": "homs-khalid-sports-club-origins",
+    "question": "homs-khalid-sports-club-origins-evidence",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص"
+  },
+  {
+    "id": "homs-haraki-municipal-medal-1937",
+    "sort": 1937.0829,
+    "date": "٢٩ آب ١٩٣٧",
+    "iso": "1937-08-29",
+    "precision": "day",
+    "period": "mandate",
+    "axis": "administration",
+    "topic": "البلدية",
+    "title": "قرار تكريم الحراكي كما ترد بياناته في العرض المنشور",
+    "description": "يحمل القرار رقم ١٥٢٦ ويليه حفل في ٣ أيلول.",
+    "source": "homs-municipal-haraki-medal-1937",
+    "article": "homs-municipal-medal-haraki-1937",
+    "question": "homs-municipal-medal-haraki-1937-evidence",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص"
+  },
+  {
+    "id": "homs-club-sao-paulo-opening-1920",
+    "sort": 1920.0502,
+    "date": "٢ أيار ١٩٢٠",
+    "iso": "1920-05-02",
+    "precision": "day",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "الهجرة",
+    "title": "افتتاح النادي الحمصي في ساو باولو",
+    "description": "يثبت البحث المنشور تاريخ الافتتاح ويدل على مطبوع لاحق للنادي.",
+    "source": "fahrenthold-homs-club-sao-paulo",
+    "article": "homs-club-sao-paulo-library-jaliah",
+    "question": "homs-club-sao-paulo-library-jaliah-evidence",
+    "places": [
+      "sao-paulo-clube-homs"
+    ],
+    "where": "ساو باولو"
   }
 ]
