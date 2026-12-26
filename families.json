@@ -314,6 +314,36 @@
         "place": "homs",
         "source": "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
         "info": "تقرأ صورة عريضة ١٩٠١ «دروبي زاده» و«عبد الخالق» فوق بصمة الختم. وتسند القراءة إلى أصل الورقة مع إحالة إلى نشر الأسماء."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+        "info": "يرد «دروبي زاده محمد علي» في قيد ذي الكلاع رقم ٤ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-dhu-kalaa-roll-14-15-21",
+        "info": "يرد «دروبي زاده طيب» في قيد ذي الكلاع رقم ١٤ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-dhu-kalaa-roll-14-15-21",
+        "info": "يرد «دروبي زاده أنيس» في قيد ذي الكلاع رقم ١٥ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-dhu-kalaa-roll-14-15-21",
+        "info": "يرد «دروبي زاده لطفي» في قيد ذي الكلاع رقم ٢١ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "arab-encyclopedia-sami-droubi",
+        "info": "تذكر الموسوعة دراسة سامي الدروبي في حمص ودار المعلمين، ويسمي نشر سوريتنا تجهيز حمص ويروي انتقاله إلى التدريس."
       }
     ],
     "articles": [
@@ -350,7 +380,9 @@
       "alaeddin-droubi-cabinet-dates-july-1920",
       "droubi-homs-trade-court-salname-1294-1296",
       "said-droubi-commerce-agriculture-salname-1318",
-      "droubi-three-name-block-sanjak-petition-1901"
+      "droubi-three-name-block-sanjak-petition-1901",
+      "droubi-pupils-dhu-kalaa-register-1913",
+      "sami-droubi-teachers-college-and-homs-classrooms"
     ],
     "see": []
   },
@@ -544,6 +576,18 @@
         "place": "homs",
         "source": "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
         "info": "قُرئ شكر الله ميخائيل أخرس في صورة عريضة ١٩٠١ عند الطرف الأيمن من الصف قبل الأخير. ويطابق اسم حنا الكفروني المجاور ترتيب التفريغ."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-homs-scientific-school-elders-1912",
+        "info": "يضع تفريغ عريضة المدرسة العلمية سنة ١٩١٢ عمر الأخرس بين التجار، بعد راغب ناصيف وقبل خالد محسن السباعي."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "aljasrah-ghayath-akhras-homs-studios",
+        "info": "تذكر مقابلة الأخرس تعلم التصوير في القاهرة وتؤيدها بطاقة مؤسسة دلول. وتضعه دراسة أتاسي ضمن الفنانين العائدين إلى الهيئة التدريسية في دمشق."
       }
     ],
     "articles": [
@@ -571,7 +615,9 @@
       "ghayath-akhras-group-of-ten-dates",
       "ghayath-akhras-mouna-ostiwani-siwann-gallery",
       "ghayath-akhras-national-visual-arts-center",
-      "shukrallah-akhras-1901-autograph-location"
+      "shukrallah-akhras-1901-autograph-location",
+      "omar-akhras-scientific-school-petition-1912",
+      "ghayath-akhras-cairo-and-return-to-art-faculty"
     ],
     "see": []
   }

@@ -1279,6 +1279,141 @@
           }
         ]
       }
+    },
+    {
+      "id": "muhammad-ali-droubi-dhu-kalaa-1913-roll",
+      "section": "people",
+      "profile": "muhammad-ali-droubi-dhu-kalaa-1913",
+      "text": "يرد «دروبي زاده محمد علي» في قيد ذي الكلاع رقم ٤ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+      "refs": [
+        "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+        "syrmh-dhu-kalaa-muadh-school-roll-1913"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+        "question": "droubi-pupils-dhu-kalaa-register-1913-evidence",
+        "witnesses": [
+          {
+            "source": "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+            "type": "original",
+            "locator": "MF.İBT.445/6، يمين الورقة قيد ٤، ويسارها القيود ٥–٩"
+          },
+          {
+            "source": "syrmh-dhu-kalaa-muadh-school-roll-1913",
+            "type": "text",
+            "locator": "فقرة تعيين بستان الديوان ومحمد علي المعاذ قبل صورة الجدول"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tayyib-droubi-dhu-kalaa-1913-roll",
+      "section": "people",
+      "profile": "tayyib-droubi-dhu-kalaa-1913",
+      "text": "يرد «دروبي زاده طيب» في قيد ذي الكلاع رقم ١٤ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+      "refs": [
+        "boa-homs-dhu-kalaa-roll-14-15-21",
+        "syrmh-dhu-kalaa-muadh-school-roll-1913"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+        "question": "droubi-pupils-dhu-kalaa-register-1913-evidence",
+        "witnesses": [
+          {
+            "source": "boa-homs-dhu-kalaa-roll-14-15-21",
+            "type": "original",
+            "locator": "MF.İBT.00445، الجهة اليمنى، القيود ١٤ و١٥ و٢١"
+          },
+          {
+            "source": "syrmh-dhu-kalaa-muadh-school-roll-1913",
+            "type": "text",
+            "locator": "فقرة تعيين بستان الديوان ومحمد علي المعاذ قبل صورة الجدول"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anis-droubi-dhu-kalaa-1913-roll",
+      "section": "people",
+      "profile": "anis-droubi-dhu-kalaa-1913",
+      "text": "يرد «دروبي زاده أنيس» في قيد ذي الكلاع رقم ١٥ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+      "refs": [
+        "boa-homs-dhu-kalaa-roll-14-15-21",
+        "syrmh-dhu-kalaa-muadh-school-roll-1913"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+        "question": "droubi-pupils-dhu-kalaa-register-1913-evidence",
+        "witnesses": [
+          {
+            "source": "boa-homs-dhu-kalaa-roll-14-15-21",
+            "type": "original",
+            "locator": "MF.İBT.00445، الجهة اليمنى، القيود ١٤ و١٥ و٢١"
+          },
+          {
+            "source": "syrmh-dhu-kalaa-muadh-school-roll-1913",
+            "type": "text",
+            "locator": "فقرة تعيين بستان الديوان ومحمد علي المعاذ قبل صورة الجدول"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lutfi-droubi-dhu-kalaa-1913-roll",
+      "section": "people",
+      "profile": "lutfi-droubi-dhu-kalaa-1913",
+      "text": "يرد «دروبي زاده لطفي» في قيد ذي الكلاع رقم ٢١ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+      "refs": [
+        "boa-homs-dhu-kalaa-roll-14-15-21",
+        "syrmh-dhu-kalaa-muadh-school-roll-1913"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+        "question": "droubi-pupils-dhu-kalaa-register-1913-evidence",
+        "witnesses": [
+          {
+            "source": "boa-homs-dhu-kalaa-roll-14-15-21",
+            "type": "original",
+            "locator": "MF.İBT.00445، الجهة اليمنى، القيود ١٤ و١٥ و٢١"
+          },
+          {
+            "source": "syrmh-dhu-kalaa-muadh-school-roll-1913",
+            "type": "text",
+            "locator": "فقرة تعيين بستان الديوان ومحمد علي المعاذ قبل صورة الجدول"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sami-homs-education-and-teaching-course",
+      "section": "people",
+      "profile": "sami-misbah-droubi",
+      "text": "تذكر الموسوعة دراسة سامي الدروبي في حمص ودار المعلمين، ويسمي نشر سوريتنا تجهيز حمص ويروي انتقاله إلى التدريس.",
+      "refs": [
+        "arab-encyclopedia-sami-droubi",
+        "syrianprints-sami-droubi-homs-education-timeline"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب نتيجة الثانوية ومحاضر دار المعلمين وقرار التعيين لتأريخ المراحل.",
+        "question": "sami-droubi-teachers-college-and-homs-classrooms-evidence",
+        "witnesses": [
+          {
+            "source": "arab-encyclopedia-sami-droubi",
+            "type": "text",
+            "locator": "مدخل الدروبي (سامي)، الصدر وفقرة النقل إلى العربية"
+          },
+          {
+            "source": "syrianprints-sami-droubi-homs-education-timeline",
+            "type": "text",
+            "locator": "العدد ٨١، ص ١٧ رقمية، فقرتا تجهيز حمص ودار المعلمين"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2176,6 +2311,60 @@
             "source": "homs-petition-sanjak-1901",
             "type": "text",
             "locator": "صورة العريضة والترجمة وقائمة الأسماء المطابقة في النسخة المنشورة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "omar-akhras-1912-scientific-school-petition",
+      "section": "people",
+      "profile": "omar-akhras-1912",
+      "text": "يضع تفريغ عريضة المدرسة العلمية سنة ١٩١٢ عمر الأخرس بين التجار، بعد راغب ناصيف وقبل خالد محسن السباعي.",
+      "refs": [
+        "syrmh-homs-scientific-school-elders-1912"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "موضع ختمه واسم أبيه ووصل اسمه بالأسماء الواردة في وثائق الأسرة الأخرى قيد التحقيق.",
+        "question": "omar-akhras-scientific-school-petition-1912-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-homs-scientific-school-elders-1912",
+            "type": "text",
+            "locator": "فقرة باب هود وشارع الخندق، وقائمة التجار في آخر التفريغ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-cairo-and-visual-education-track",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "تذكر مقابلة الأخرس تعلم التصوير في القاهرة وتؤيدها بطاقة مؤسسة دلول. وتضعه دراسة أتاسي ضمن الفنانين العائدين إلى الهيئة التدريسية في دمشق.",
+      "refs": [
+        "aljasrah-ghayath-akhras-homs-studios",
+        "dalloul-ghayath-akhras-artist-record",
+        "atassi-syrian-art-education-ghayath-faculty-context"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب سجلات الانتساب والتخرج وقرار تكليف التدريس لتثبيت اسم المعهد وتاريخ كل مرحلة.",
+        "question": "ghayath-akhras-cairo-and-return-to-art-faculty-evidence",
+        "witnesses": [
+          {
+            "source": "aljasrah-ghayath-akhras-homs-studios",
+            "type": "text",
+            "locator": "فقرة «حمص»، خبر البغطاسية وشهادة الانتقال إلى جوار الميماس"
+          },
+          {
+            "source": "dalloul-ghayath-akhras-artist-record",
+            "type": "text",
+            "locator": "السيرة المختصرة وبطاقتا العملين غير المعنونين لسنة ١٩٦٥"
+          },
+          {
+            "source": "atassi-syrian-art-education-ghayath-faculty-context",
+            "type": "text",
+            "locator": "فقرة إسهام الفنانين العائدين من الدراسة في الكادر الجامعي"
           }
         ]
       }

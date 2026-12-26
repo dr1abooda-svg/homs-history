@@ -657,5 +657,53 @@
     ],
     "events": [],
     "people": []
+  },
+  {
+    "id": "homs-dhu-kalaa-primary-school",
+    "title": "ابتدائية ذي الكلاع",
+    "type": "مدرسة ابتدائية عثمانية",
+    "summary": "ترد في حولية ١٣١٨هـ وفي كشف امتحانات منشور بعنوان ١٩١٣، وتُقرأ في الكشف أسماء الطلاب وتوزع الدرجات.",
+    "places": [
+      "homs-dhu-kalaa-school"
+    ],
+    "articles": [
+      "homs-dhu-kalaa-examination-roll-1913",
+      "droubi-pupils-dhu-kalaa-register-1913",
+      "homs-dhu-kalaa-examination-signoffs-1913"
+    ],
+    "docs": [
+      "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+      "boa-homs-dhu-kalaa-roll-14-15-21",
+      "boa-homs-dhu-kalaa-roll-mf-ibt-445",
+      "isam-homs-primary-orphan-girls-salname-1318"
+    ],
+    "events": [],
+    "people": [
+      "muhammad-ali-droubi-dhu-kalaa-1913",
+      "tayyib-droubi-dhu-kalaa-1913",
+      "anis-droubi-dhu-kalaa-1913",
+      "lutfi-droubi-dhu-kalaa-1913"
+    ]
+  },
+  {
+    "id": "homs-ghassania-orthodox-schools",
+    "title": "المدارس الغسانية",
+    "type": "مؤسسة تعليمية",
+    "summary": "تتابع الدراسات بناء بستان الديوان وتطور بعض أسماء المؤسسة ومقرراتها وساعتها.",
+    "places": [
+      "homs-ghassania-school"
+    ],
+    "articles": [
+      "homs-ghassania-bustan-diwan-building-stages",
+      "homs-ghassania-language-teaching-recalled",
+      "homs-ghassania-clock-donation-and-mechanism"
+    ],
+    "docs": [
+      "syrmh-homs-ghassania-orthodox-building-1903",
+      "ouruba-homs-ghassania-teaching-building-memory",
+      "ouruba-homs-ghassania-school-clock-1921-restoration"
+    ],
+    "events": [],
+    "people": []
   }
 ]

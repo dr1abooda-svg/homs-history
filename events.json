@@ -1470,5 +1470,24 @@
     ],
     "article": "homs-nuri-courtyard-dosseman-2010-photograph",
     "question": "homs-nuri-courtyard-dosseman-2010-photograph-evidence"
+  },
+  {
+    "id": "homs-scientific-school-petition-november-1912",
+    "title": "رفع عريضة الأعيان عن مبنى المدرسة العلمية",
+    "date": "٤ تشرين الثاني ١٩١٢ بحسب النشر",
+    "sort": 1912.84,
+    "iso": "1912-11-04",
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "urban",
+    "topic": "تعيين موقع مقترح للتعليم في نسيج باب هود",
+    "description": "يؤرخ الناشر رفع العريضة إلى ولاية سورية ويقرأ عمر الأخرس بين التجار في قائمتها.",
+    "source": "syrmh-homs-scientific-school-elders-1912",
+    "where": "حمص",
+    "places": [
+      "bab-hud-neighborhood"
+    ],
+    "article": "homs-scientific-school-bab-hud-petition-site-1912",
+    "question": "homs-scientific-school-bab-hud-petition-site-1912-evidence"
   }
 ]

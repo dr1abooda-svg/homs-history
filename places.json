@@ -212,7 +212,17 @@
       "homs-zawiya-and-dhu-kalaa-primary-schools-1318",
       "homs-orphan-school-shaykh-said-1318",
       "homs-girls-school-two-teachers-1318",
-      "homs-old-clock-nuri-khalid-public-axis-2026"
+      "homs-old-clock-nuri-khalid-public-axis-2026",
+      "homs-dhu-kalaa-examination-roll-1913",
+      "droubi-pupils-dhu-kalaa-register-1913",
+      "omar-akhras-scientific-school-petition-1912",
+      "sami-droubi-teachers-college-and-homs-classrooms",
+      "ghayath-akhras-cairo-and-return-to-art-faculty",
+      "homs-orphanage-outdoor-reading-photo-1922",
+      "homs-girls-boarding-school-presbyterian-catalogues",
+      "homs-hadith-transmission-khalid-madan-baqiyya",
+      "homs-boys-boarding-school-nelson-photo-1914",
+      "homs-school-desks-and-second-shifts-2026"
     ],
     "sources": [
       "yaqut-homs",
@@ -506,7 +516,22 @@
       "boa-homs-thanks-1877-yee-68-33-first-leaf",
       "isam-homs-rushdiye-zawiya-salname-1318",
       "isam-homs-primary-orphan-girls-salname-1318",
-      "sana-homs-old-clock-public-space-and-waste-plan"
+      "sana-homs-old-clock-public-space-and-waste-plan",
+      "boa-homs-dhu-kalaa-roll-mf-ibt-445",
+      "syrmh-dhu-kalaa-muadh-school-roll-1913",
+      "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+      "boa-homs-dhu-kalaa-roll-14-15-21",
+      "syrmh-homs-scientific-school-elders-1912",
+      "syrianprints-sami-droubi-homs-education-timeline",
+      "atassi-syrian-art-education-ghayath-faculty-context",
+      "nerhs-homs-orphanage-reading-1922-90633",
+      "ptsem-syria-mission-homs-girls-boarding-school",
+      "pcusa-syria-mission-records-rg115-homs",
+      "dhahabi-homs-khalid-madan-reading-circle",
+      "dhahabi-homs-baqiyya-scholarly-links",
+      "gutenberg-nelson-homs-boys-school-1914",
+      "homsmd-education-schools-equipment-and-shifts-2026",
+      "ouruba-homs-schools-students-november-2026"
     ],
     "questions": [
       "aboud-prints",
@@ -697,7 +722,17 @@
       "homs-zawiya-and-dhu-kalaa-primary-schools-1318-evidence",
       "homs-orphan-school-shaykh-said-1318-evidence",
       "homs-girls-school-two-teachers-1318-evidence",
-      "homs-old-clock-nuri-khalid-public-axis-2026-evidence"
+      "homs-old-clock-nuri-khalid-public-axis-2026-evidence",
+      "homs-dhu-kalaa-examination-roll-1913-evidence",
+      "droubi-pupils-dhu-kalaa-register-1913-evidence",
+      "omar-akhras-scientific-school-petition-1912-evidence",
+      "sami-droubi-teachers-college-and-homs-classrooms-evidence",
+      "ghayath-akhras-cairo-and-return-to-art-faculty-evidence",
+      "homs-orphanage-outdoor-reading-photo-1922-evidence",
+      "homs-girls-boarding-school-presbyterian-catalogues-evidence",
+      "homs-hadith-transmission-khalid-madan-baqiyya-evidence",
+      "homs-boys-boarding-school-nelson-photo-1914-evidence",
+      "homs-school-desks-and-second-shifts-2026-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -761,7 +796,8 @@
       "droubi-palace-and-municipality",
       "homs-khalid-northern-suburb-ottoman",
       "homs-aerial-1933-ifpo-21535",
-      "homs-old-clock-nuri-khalid-public-axis-2026"
+      "homs-old-clock-nuri-khalid-public-axis-2026",
+      "homs-mujahidiya-ditch-levy-and-waqf-decree"
     ],
     "sources": [
       "matson-mosque",
@@ -771,13 +807,16 @@
       "berchem-fatio-qattina-1895-route",
       "commons-ifpo-homs-aerial-21535-1933",
       "kassouha-homs-expansion-maps",
-      "sana-homs-old-clock-public-space-and-waste-plan"
+      "sana-homs-old-clock-public-space-and-waste-plan",
+      "ejars-homs-mamluk-inscriptions-irrigation-waqf",
+      "bibalex-homs-mamluk-decrees-catalogue-1870"
     ],
     "questions": [
       "mosque-dating",
       "homs-khalid-northern-suburb-ottoman-evidence",
       "homs-aerial-1933-ifpo-21535-evidence",
-      "homs-old-clock-nuri-khalid-public-axis-2026-evidence"
+      "homs-old-clock-nuri-khalid-public-axis-2026-evidence",
+      "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -963,7 +1002,8 @@
       "homs-old-clock-nuri-khalid-public-axis-2026",
       "homs-bab-suq-noria-water-route",
       "homs-public-water-fountains-market-types",
-      "homs-nuri-courtyard-dosseman-2010-photograph"
+      "homs-nuri-courtyard-dosseman-2010-photograph",
+      "homs-mujahidiya-ditch-levy-and-waqf-decree"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -989,7 +1029,9 @@
       "getty-old-homs-emesa-orontes",
       "arabency-homs-islamic-public-water-fountains",
       "ksu-jabajki-medieval-homs-water-passages",
-      "commons-homs-nuri-courtyard-dosseman-2010"
+      "commons-homs-nuri-courtyard-dosseman-2010",
+      "ejars-homs-mamluk-inscriptions-irrigation-waqf",
+      "bibalex-homs-mamluk-decrees-catalogue-1870"
     ],
     "questions": [
       "nuri-camera-sites",
@@ -1005,7 +1047,8 @@
       "homs-old-clock-nuri-khalid-public-axis-2026-evidence",
       "homs-bab-suq-noria-water-route-evidence",
       "homs-public-water-fountains-market-types-evidence",
-      "homs-nuri-courtyard-dosseman-2010-photograph-evidence"
+      "homs-nuri-courtyard-dosseman-2010-photograph-evidence",
+      "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -1273,14 +1316,18 @@
       "homs-hud-dreib-walks",
       "homs-gates-drawn-and-walked",
       "homs-old-city-scope-2014",
-      "homs-droubi-vaulted-lane"
+      "homs-droubi-vaulted-lane",
+      "homs-scientific-school-bab-hud-petition-site-1912"
     ],
     "sources": [
       "sana-bab-hud-walk",
-      "homs-gates-schematic-2017"
+      "homs-gates-schematic-2017",
+      "syrmh-homs-scientific-school-elders-1912",
+      "ottoman-homs-scientific-school-1914"
     ],
     "questions": [
-      "homs-hud-dreib-place-names"
+      "homs-hud-dreib-place-names",
+      "homs-scientific-school-bab-hud-petition-site-1912-evidence"
     ]
   },
   {
@@ -2581,6 +2628,121 @@
     ],
     "questions": [
       "homs-asiyati-bath-and-household-pipes-evidence"
+    ]
+  },
+  {
+    "id": "homs-dhu-kalaa-school",
+    "name": "ابتدائية ذي الكلاع في بستان الديوان",
+    "aliases": [
+      "مدرسة ذو الكلاع",
+      "مدرسة ذي الكلاع الحميري"
+    ],
+    "kind": "مدرسة تاريخية",
+    "description": "يسمي السجل المدرسة ويضعها نشره في بستان الديوان. تُطلب وثيقة تحدد بابها ومبناها.",
+    "precision": "موضع وصفي من قيد المدرسة أو تقريرها.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-dhu-kalaa-examination-roll-1913",
+      "droubi-pupils-dhu-kalaa-register-1913",
+      "homs-dhu-kalaa-examination-signoffs-1913",
+      "homs-zawiya-and-dhu-kalaa-primary-schools-1318"
+    ],
+    "sources": [
+      "boa-homs-dhu-kalaa-roll-mf-ibt-445",
+      "isam-homs-primary-orphan-girls-salname-1318",
+      "syrmh-dhu-kalaa-muadh-school-roll-1913",
+      "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+      "boa-homs-dhu-kalaa-roll-14-15-21",
+      "ottoman-homs-rushdiye-1895",
+      "isam-homs-rushdiye-zawiya-salname-1318",
+      "ottoman-homs-scientific-school-1914"
+    ],
+    "questions": [
+      "homs-dhu-kalaa-examination-roll-1913-evidence",
+      "droubi-pupils-dhu-kalaa-register-1913-evidence",
+      "homs-dhu-kalaa-examination-signoffs-1913-evidence",
+      "homs-zawiya-and-dhu-kalaa-primary-schools-1318-evidence"
+    ]
+  },
+  {
+    "id": "homs-ghassania-school",
+    "name": "المدارس الغسانية في بستان الديوان",
+    "aliases": [
+      "الغسانية",
+      "التجهيزية الأرثوذكسية"
+    ],
+    "kind": "مدرسة تاريخية",
+    "description": "يضعها وصف المؤسسة في بستان الديوان ويربط بناءها بهبة أرض ودعم الجمعية الفلسطينية الروسية.",
+    "precision": "موضع وصفي من قيد المدرسة أو تقريرها.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-ghassania-bustan-diwan-building-stages",
+      "homs-ghassania-language-teaching-recalled",
+      "homs-ghassania-clock-donation-and-mechanism"
+    ],
+    "sources": [
+      "syrmh-homs-ghassania-orthodox-building-1903",
+      "ouruba-homs-ghassania-teaching-building-memory",
+      "nasser-orthodox-homs-school-1928",
+      "ottoman-homs-rushdiye-1895",
+      "ouruba-homs-ghassania-school-clock-1921-restoration"
+    ],
+    "questions": [
+      "homs-ghassania-bustan-diwan-building-stages-evidence",
+      "homs-ghassania-language-teaching-recalled-evidence",
+      "homs-ghassania-clock-donation-and-mechanism-evidence"
+    ]
+  },
+  {
+    "id": "talbiseh-girls-vocational-education",
+    "name": "ثانوية الفنون النسوية في تلبيسة",
+    "aliases": [
+      "ثانوية الفنون النسوية"
+    ],
+    "kind": "مرفق تعليمي",
+    "description": "يسميها التقرير في تلبيسة ويصف تأهيل مرافقها وموادها العملية.",
+    "precision": "موضع وصفي من قيد المدرسة أو تقريرها.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "talbiseh-school-sanitation-and-hygiene-recovery",
+      "talbiseh-vocational-school-sewing-and-drawing"
+    ],
+    "sources": [
+      "sana-talbiseh-vocational-girls-school-recovery",
+      "unicef-homs-hama-school-hygiene-may-2025"
+    ],
+    "questions": [
+      "talbiseh-school-sanitation-and-hygiene-recovery-evidence",
+      "talbiseh-vocational-school-sewing-and-drawing-evidence"
+    ]
+  },
+  {
+    "id": "rastan-judul-school",
+    "name": "مدرسة حذيفة جدل في الرستن",
+    "aliases": [
+      "مدرسة الشهيد حذيفة جدل"
+    ],
+    "kind": "مرفق تعليمي",
+    "description": "تضعها التغطية في الرستن وتورد توزيع صفوف المبنى الجاري بعد التأهيل.",
+    "precision": "موضع وصفي من قيد المدرسة أو تقريرها.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "rastan-school-classrooms-and-administration-reopened"
+    ],
+    "sources": [
+      "sana-rastan-judul-school-reopening-2026",
+      "homsmd-education-schools-equipment-and-shifts-2026"
+    ],
+    "questions": [
+      "rastan-school-classrooms-and-administration-reopened-evidence"
     ]
   }
 ]

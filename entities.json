@@ -984,7 +984,8 @@
     "relation": "تسمي ترجمة الثورة والده مصباحًا. وتحتاج القرابة بأصحاب لقب الدروبي الواردين في صحيفة القافلة إلى شاهد مستقل.",
     "articles": [
       "sami-misbah-droubi-loom-translation",
-      "sami-droubi-dostoevsky-cairo-1967-edition"
+      "sami-droubi-dostoevsky-cairo-1967-edition",
+      "sami-droubi-teachers-college-and-homs-classrooms"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -992,7 +993,8 @@
       "thawra-sami-misbah-droubi",
       "arab-encyclopedia-sami-droubi",
       "rakhawy-droubi-dostoevsky-edition-file",
-      "umc-sami-droubi-dostoevsky-vol-one-1967"
+      "umc-sami-droubi-dostoevsky-vol-one-1967",
+      "syrianprints-sami-droubi-homs-education-timeline"
     ],
     "events": [
       "droubi-translation-loom-1961"
@@ -1205,7 +1207,8 @@
       "mathaf-arnaout-artists-group-background",
       "atassi-ghayath-akhras-group-of-ten-dates",
       "artsyria-ghayath-akhras-visual-arts-workshop",
-      "alwatan-ghayath-akhras-visual-arts-interview-2016"
+      "alwatan-ghayath-akhras-visual-arts-interview-2016",
+      "atassi-syrian-art-education-ghayath-faculty-context"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1216,7 +1219,8 @@
       "ghayath-akhras-printmaking-teaching",
       "ghayath-akhras-group-of-ten-dates",
       "ghayath-akhras-mouna-ostiwani-siwann-gallery",
-      "ghayath-akhras-national-visual-arts-center"
+      "ghayath-akhras-national-visual-arts-center",
+      "ghayath-akhras-cairo-and-return-to-art-faculty"
     ],
     "places": [
       "homs",
@@ -1436,5 +1440,119 @@
     "links": [],
     "summary": "يسميه نقل خبر «ألف باء» رئيسًا للاقتصاد الوطني ضمن وفد زار المشتل الزراعي وبساتين في حمص في أيلول ١٩٤٧.",
     "relation": "يُطلب قيد تعيينه أو ترجمة مؤرخة لتثبيت اسمه الكامل أو تسمية أي صلة ببقية قيود الأخرس."
+  },
+  {
+    "id": "muhammad-ali-droubi-dhu-kalaa-1913",
+    "name": "محمد علي الدروبي",
+    "type": "شخص",
+    "aliases": [
+      "دروبي زاده محمد علي"
+    ],
+    "period": "ottoman",
+    "summary": "يرد «دروبي زاده محمد علي» في قيد ذي الكلاع رقم ٤ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+    "relation": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+    "refs": [
+      "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
+      "syrmh-dhu-kalaa-muadh-school-roll-1913"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-pupils-dhu-kalaa-register-1913"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "tayyib-droubi-dhu-kalaa-1913",
+    "name": "طيب الدروبي",
+    "type": "شخص",
+    "aliases": [
+      "دروبي زاده طيب"
+    ],
+    "period": "ottoman",
+    "summary": "يرد «دروبي زاده طيب» في قيد ذي الكلاع رقم ١٤ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+    "relation": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+    "refs": [
+      "boa-homs-dhu-kalaa-roll-14-15-21",
+      "syrmh-dhu-kalaa-muadh-school-roll-1913"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-pupils-dhu-kalaa-register-1913"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "anis-droubi-dhu-kalaa-1913",
+    "name": "أنيس الدروبي",
+    "type": "شخص",
+    "aliases": [
+      "دروبي زاده أنيس"
+    ],
+    "period": "ottoman",
+    "summary": "يرد «دروبي زاده أنيس» في قيد ذي الكلاع رقم ١٥ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+    "relation": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+    "refs": [
+      "boa-homs-dhu-kalaa-roll-14-15-21",
+      "syrmh-dhu-kalaa-muadh-school-roll-1913"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-pupils-dhu-kalaa-register-1913"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "lutfi-droubi-dhu-kalaa-1913",
+    "name": "لطفي الدروبي",
+    "type": "شخص",
+    "aliases": [
+      "دروبي زاده لطفي"
+    ],
+    "period": "ottoman",
+    "summary": "يرد «دروبي زاده لطفي» في قيد ذي الكلاع رقم ٢١ ضمن صور الكشف المؤرخ في النشر إلى ١٩١٣.",
+    "relation": "لم يُعيَّن اسم الأب أو اتصال الطالب بفرع معروف من الأسرة في أصل آخر.",
+    "refs": [
+      "boa-homs-dhu-kalaa-roll-14-15-21",
+      "syrmh-dhu-kalaa-muadh-school-roll-1913"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "droubi-pupils-dhu-kalaa-register-1913"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "omar-akhras-1912",
+    "name": "عمر الأخرس",
+    "type": "شخص",
+    "aliases": [],
+    "period": "ottoman",
+    "summary": "يضع تفريغ عريضة المدرسة العلمية سنة ١٩١٢ عمر الأخرس بين التجار، بعد راغب ناصيف وقبل خالد محسن السباعي.",
+    "relation": "موضع ختمه واسم أبيه ووصل اسمه بالأسماء الواردة في وثائق الأسرة الأخرى قيد التحقيق.",
+    "refs": [
+      "syrmh-homs-scientific-school-elders-1912"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "omar-akhras-scientific-school-petition-1912"
+    ],
+    "events": [
+      "homs-scientific-school-petition-november-1912"
+    ],
+    "links": []
   }
 ]

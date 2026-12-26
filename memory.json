@@ -399,6 +399,26 @@
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
       },
       "note": "صورة عمل المصوّر التي تحفظ هيئة الصحن قبل تغيّرات السنوات اللاحقة، أعيد تحجيمها للعرض."
+    },
+    {
+      "id": "homs-boys-boarding-school-nelson-photo-1914",
+      "article": "homs-boys-boarding-school-nelson-photo-1914",
+      "title": "داخلية البنين في حمص في طبعة سنة ١٩١٤",
+      "source": "gutenberg-nelson-homs-boys-school-1914",
+      "place": "homs",
+      "kind": "صورة مطبوعة في كتاب",
+      "period": "ottoman",
+      "date": "١٩١٤، سنة الطبعة",
+      "image": {
+        "path": "assets/homs-boys-boarding-school-nelson-1914.jpg",
+        "width": 450,
+        "height": 287,
+        "alt": "مبنى حجري ذو طابقين ونوافذ متتابعة، يقف أمامه عدد من الناس في صورة سوداء وبيضاء نشرت سنة ١٩١٤.",
+        "credit": "صورة من كتاب W. S. Nelson · Westminster Press، ١٩١٤ · Project Gutenberg · الملك العام في الولايات المتحدة",
+        "creditUrl": "https://www.gutenberg.org/files/44122/44122-h/44122-h.htm#i125.jpg",
+        "licenseUrl": "https://www.gutenberg.org/ebooks/44122"
+      },
+      "note": "تخص سنة ١٩١٤ نشر الصورة. ويظل موقع المبنى الدقيق ويوم التصوير موضع تحقيق."
     }
   ],
   "testimonies": [

@@ -523,5 +523,35 @@
     },
     "synthesis": "ثبت موضع الاسم بالكتابة أعلى الختم وبالاسم المجاور. وتبقى قراءة متن الختم وتعيين القرابة موضوعين مفتوحين.",
     "followup": "shukrallah-akhras-1901-autograph-location-evidence"
+  },
+  {
+    "id": "dhu-kalaa-salname-and-exam-register",
+    "title": "مدرسة ذي الكلاع في الحولية ودليل الامتحان",
+    "question": "هل تكمل أوراق أخرى كشف ذي الكلاع، وأيّ مواد تقابل الدرجات في أعمدته المختلفة؟",
+    "left": {
+      "source": "isam-homs-primary-orphan-girls-salname-1318",
+      "finding": "تسمي الحولية المعلم الأول والمعلم الثاني."
+    },
+    "right": {
+      "source": "boa-homs-dhu-kalaa-roll-mf-ibt-445",
+      "finding": "يعرض الكشف الأسماء والدرجات إلى جانب الأعداد والأختام."
+    },
+    "synthesis": "يخص كل أصل زمنه ووظيفته. تُطلب بقية أوراق الكشف لتحديد الدروس ومعنى الخانات الإحصائية.",
+    "followup": "homs-dhu-kalaa-examination-roll-1913-evidence"
+  },
+  {
+    "id": "homs-scientific-school-funding-and-plot",
+    "title": "طلب إعانة المدرسة العلمية وطلب تخصيص أرضها",
+    "question": "أي خريطة أو دفتر أملاك يرسم حد الأرض التي طلبتها المدرسة قرب الخندق؟",
+    "left": {
+      "source": "boa-namli-homs-scientific-school-request-317-64",
+      "finding": "يعرض المدير عجز التشغيل وكلفة الإيجار في طلبه."
+    },
+    "right": {
+      "source": "syrmh-homs-scientific-school-elders-1912",
+      "finding": "يظهر دعم من الأعيان لمطلب بناء مدرسة قرب الخندق."
+    },
+    "synthesis": "تُقرأ كل عريضة في زمنها والجهة التي رُفعت إليها، ويُطلب رد رسمي يحدد ترتيبات الأرض.",
+    "followup": "homs-scientific-school-bab-hud-petition-site-1912-evidence"
   }
 ]
