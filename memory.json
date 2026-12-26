@@ -279,6 +279,26 @@
         "creditUrl": "https://www.awm.gov.au/collection/B00374",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
       }
+    },
+    {
+      "id": "rastan-b03272-bridge",
+      "article": "rastan-bridge-travellers-and-photo",
+      "title": "جسر الرستن والسيارة في سالب نحو ١٩١٨",
+      "source": "awm-rastan-bridge-b03272",
+      "place": "rastan-orontes-bridge",
+      "kind": "صورة فوتوغرافية",
+      "period": "mandate",
+      "date": "نحو ١٩١٨",
+      "note": "السالب B03272. النسخة المصغرة كما نشرتها جهة الحفظ.",
+      "image": {
+        "path": "assets/awm-rastan-bridge-b03272.jpg",
+        "width": 640,
+        "height": 386,
+        "alt": "صورة تاريخية بالأبيض والأسود لسيارة تعبر جسرًا على نهر العاصي عند الرستن، ويقف أشخاص عند حافة الطريق من اليمين.",
+        "credit": "النصب التذكاري الحربي الأسترالي · B03272 · الملك العام",
+        "creditUrl": "https://www.awm.gov.au/collection/B03272",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
     }
   ],
   "testimonies": [

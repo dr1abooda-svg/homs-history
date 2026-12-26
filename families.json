@@ -272,6 +272,18 @@
         "place": "homs",
         "source": "abdulhamid-droubi-lexicon",
         "info": "تذكر ترجمة عبد الحميد باشا أشغال إصلاح الساقية ومراقبتها وخطوات إعداد مشروع جلب ماء العاصي والكهرباء لحمص."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "qafilah-april-1952-mastheads",
+        "info": "تُسمّي الترويستان المنشورتان في ٢٥ و٢٦ نيسان ١٩٥٢ خليل الدروبي صاحب امتياز «القافلة»، ويُسمي إعلان مديرية الإعلام الصحيفة ضمن أعمال الرقمنة في تشرين الثاني ٢٠٢٦."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "rakhawy-droubi-dostoevsky-edition-file",
+        "info": "تسجل بطاقة جامعة قسنطينة سامي الدروبي مترجمًا لجزء طُبع في القاهرة سنة ١٩٦٧، وتسند إليه صفحة بيانات نسخة لاحقة الترجمة عن الفرنسية."
       }
     ],
     "articles": [
@@ -302,7 +314,9 @@
       "husni-droubi-chamber-1935",
       "abdallah-droubi-sindyaneh-1998",
       "homs-five-roads-fountain-droubi",
-      "abdulhamid-droubi-canal-maintenance-and-water-plan"
+      "abdulhamid-droubi-canal-maintenance-and-water-plan",
+      "khalil-droubi-qafilah-preservation-2026",
+      "sami-droubi-dostoevsky-cairo-1967-edition"
     ],
     "see": []
   },
@@ -448,6 +462,18 @@
         "place": "homs",
         "source": "maia-akhras-village-one-1975",
         "info": "يحمل قيد «قرية رقم ١» اسم غياث الأخرس وسنة ١٩٧٥ في مراجعة المركز الثقافي العراقي. ويؤيد الفهرس الجامعي تاريخ المعرض في لندن سنة ١٩٧٨."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "jstage-akhras-rickards-qt-1981",
+        "info": "يسجل الناشر الياباني اسم فواز الأخرس مؤلفًا مشاركًا في بحث سنة ١٩٨١، ويظهر في صفحة نشر أخرى سنة ١٩٨٢. يورد فهرس الذاكرة السورية حمص في بطاقة الترجمة."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "aljasrah-ghayath-akhras-printmaking-teaching",
+        "info": "يصف غياث الأخرس العمل مع الطلبة في الدروس والورش، ويسمّي تاريخ فن الحفر الكلية والمركز في سياق عمله التدريسي."
       }
     ],
     "articles": [
@@ -468,7 +494,9 @@
       "ghayath-akhras-homs-early-studios",
       "ghayath-akhras-homs-group-kamel-2009",
       "homs-waer-exhibition-city-2003-2017",
-      "ghayath-akhras-village-one-london-1978"
+      "ghayath-akhras-village-one-london-1978",
+      "fawaz-akhras-early-medical-publications",
+      "ghayath-akhras-printmaking-teaching"
     ],
     "see": []
   }

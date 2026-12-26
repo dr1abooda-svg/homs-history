@@ -182,7 +182,12 @@
       "homs-irrigation-works-ten-years-gibert",
       "homs-irrigated-land-water-sources-escwa-2019",
       "homs-rastan-cadastre-levelling-1935",
-      "homs-medieval-water-journey-and-geography"
+      "homs-medieval-water-journey-and-geography",
+      "fawaz-akhras-early-medical-publications",
+      "khalil-droubi-qafilah-preservation-2026",
+      "sami-droubi-dostoevsky-cairo-1967-edition",
+      "ghayath-akhras-printmaking-teaching",
+      "homs-national-library-first-decade"
     ],
     "sources": [
       "yaqut-homs",
@@ -438,7 +443,16 @@
       "persee-gibert-homs-irrigation-1949",
       "escwa-homs-irrigation-water-sources-2019",
       "frmae-homs-rastan-levelling-1935",
-      "ksu-jabajki-medieval-homs-water-passages"
+      "ksu-jabajki-medieval-homs-water-passages",
+      "jstage-akhras-rickards-qt-1981",
+      "bmj-akhras-early-exercise-paper-1982",
+      "sana-homs-press-digitization-march-2026",
+      "homs-media-qafilah-digitization-2026",
+      "umc-sami-droubi-dostoevsky-vol-one-1967",
+      "rakhawy-droubi-dostoevsky-edition-file",
+      "israk-syrian-printmaking-ghayath-teaching",
+      "aljasrah-ghayath-akhras-printmaking-teaching",
+      "machreq-nahdat-homs-library-1947-1957"
     ],
     "questions": [
       "aboud-prints",
@@ -599,7 +613,12 @@
       "homs-irrigation-works-ten-years-gibert-evidence",
       "homs-irrigated-land-water-sources-escwa-2019-evidence",
       "homs-rastan-cadastre-levelling-1935-evidence",
-      "homs-medieval-water-journey-and-geography-evidence"
+      "homs-medieval-water-journey-and-geography-evidence",
+      "fawaz-akhras-early-medical-publications-evidence",
+      "khalil-droubi-qafilah-preservation-2026-evidence",
+      "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
+      "ghayath-akhras-printmaking-teaching-evidence",
+      "homs-national-library-first-decade-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -727,7 +746,14 @@
       "homs-al-fahm-waqf-garden-water-1810",
       "homs-orontes-matson-negative-00160",
       "upper-orontes-channel-nabi-noah-shr14",
-      "homs-medieval-water-journey-and-geography"
+      "homs-medieval-water-journey-and-geography",
+      "rastan-bridge-travellers-and-photo",
+      "rastan-dam-plan-and-completion",
+      "rastan-fajr-waterfall-power-history",
+      "rastan-submerged-building-memory-2017",
+      "rastan-northern-irrigation-rehabilitation-2020",
+      "rastan-river-mosaic-boat-and-bridge",
+      "upper-orontes-field-walls-qattina"
     ],
     "sources": [
       "yaqut-homs",
@@ -743,7 +769,18 @@
       "loc-orontes-homs-matpc-00160",
       "homsonline-orontes-river-image-index",
       "philip-bradbury-channel-shr14",
-      "ksu-jabajki-medieval-homs-water-passages"
+      "ksu-jabajki-medieval-homs-water-passages",
+      "alaraby-evliya-rastan-bridge-tekke",
+      "miknasi-rastan-night-crossing",
+      "awm-rastan-bridge-b03272",
+      "aco-syria-lebanon-rastan-dam-1954",
+      "aco-damascus-lectures-rastan-dam-1960-61",
+      "zaman-rastan-submerged-building-2017",
+      "fao-rastan-rehab-evaluation-2023",
+      "fao-rastan-rehab-field-update-2023",
+      "alrastan-ayyub-book-river-mosaic",
+      "arnaud-rastan-boat-mosaic-2019",
+      "philip-bradbury-orontes-field-walls"
     ],
     "questions": [
       "orontes-channels",
@@ -753,7 +790,14 @@
       "homs-al-fahm-waqf-garden-water-1810-evidence",
       "homs-orontes-matson-negative-00160-evidence",
       "upper-orontes-channel-nabi-noah-shr14-evidence",
-      "homs-medieval-water-journey-and-geography-evidence"
+      "homs-medieval-water-journey-and-geography-evidence",
+      "rastan-bridge-travellers-and-photo-evidence",
+      "rastan-dam-plan-and-completion-evidence",
+      "rastan-fajr-waterfall-power-history-evidence",
+      "rastan-submerged-building-memory-2017-evidence",
+      "rastan-northern-irrigation-rehabilitation-2020-evidence",
+      "rastan-river-mosaic-boat-and-bridge-evidence",
+      "upper-orontes-field-walls-qattina-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -894,7 +938,8 @@
       "qattina-dam-fatio-visit-1895",
       "homs-hama-main-irrigation-canal",
       "qattina-dam-awm-two-plates-1918",
-      "homs-irrigation-works-ten-years-gibert"
+      "homs-irrigation-works-ten-years-gibert",
+      "upper-orontes-field-walls-qattina"
     ],
     "sources": [
       "qattina-dam-ads",
@@ -905,7 +950,8 @@
       "awm-qattina-dam-left-b00373",
       "awm-qattina-dam-right-b00374",
       "awm-qattina-dam-composite-b00373p",
-      "persee-gibert-homs-irrigation-1949"
+      "persee-gibert-homs-irrigation-1949",
+      "philip-bradbury-orontes-field-walls"
     ],
     "questions": [
       "qattina-dam-building-date",
@@ -913,7 +959,8 @@
       "qattina-dam-fatio-visit-1895-evidence",
       "homs-hama-main-irrigation-canal-evidence",
       "qattina-dam-awm-two-plates-1918-evidence",
-      "homs-irrigation-works-ten-years-gibert-evidence"
+      "homs-irrigation-works-ten-years-gibert-evidence",
+      "upper-orontes-field-walls-qattina-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -1403,13 +1450,23 @@
     "description": "تحفظ بطاقة أرشيف التراث السوري صورة مؤرخة بسنة ١٩٣٠ للعجلة والقناطر.",
     "precision": "تعيين نصي بالرستن؛ تُطلب خريطة لمسار الماء.",
     "articles": [
-      "rastan-noria-1930-aqueduct"
+      "rastan-noria-1930-aqueduct",
+      "rastan-bridge-travellers-and-photo",
+      "rastan-submerged-building-memory-2017"
     ],
     "sources": [
-      "syrian-heritage-rastan-noria-1930"
+      "syrian-heritage-rastan-noria-1930",
+      "alaraby-evliya-rastan-bridge-tekke",
+      "miknasi-rastan-night-crossing",
+      "awm-rastan-bridge-b03272",
+      "zaman-rastan-submerged-building-2017",
+      "aco-syria-lebanon-rastan-dam-1954",
+      "aco-damascus-lectures-rastan-dam-1960-61"
     ],
     "questions": [
-      "rastan-noria-1930-aqueduct-evidence"
+      "rastan-noria-1930-aqueduct-evidence",
+      "rastan-bridge-travellers-and-photo-evidence",
+      "rastan-submerged-building-memory-2017-evidence"
     ],
     "area": "near",
     "lat": null,
@@ -1828,6 +1885,129 @@
     ],
     "questions": [
       "upper-orontes-channel-nabi-noah-shr14-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "rastan-orontes-bridge",
+    "name": "معبر العاصي عند الرستن",
+    "aliases": [
+      "جسر الرستن",
+      "Er Restan Bridge"
+    ],
+    "kind": "معبر تاريخي",
+    "description": "تصفه رحلتان عثمانيتان، وتضعه بطاقة السالب B03272 على طريق حلب.",
+    "precision": "تعيين فهرسي لموضع المعبر. يُطلب مخطط يحدد استمرار موضع أجزاء الجسر وتغيّرها.",
+    "area": "far",
+    "articles": [
+      "rastan-bridge-travellers-and-photo",
+      "rastan-tekke-hospitality-evliya",
+      "rastan-river-mosaic-boat-and-bridge"
+    ],
+    "sources": [
+      "alaraby-evliya-rastan-bridge-tekke",
+      "miknasi-rastan-night-crossing",
+      "awm-rastan-bridge-b03272",
+      "alrastan-ayyub-book-river-mosaic",
+      "arnaud-rastan-boat-mosaic-2019"
+    ],
+    "questions": [
+      "rastan-bridge-travellers-and-photo-evidence",
+      "rastan-tekke-hospitality-evliya-evidence",
+      "rastan-river-mosaic-boat-and-bridge-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "rastan-dam-and-lake",
+    "name": "سدّ الرستن وبحيرته",
+    "aliases": [
+      "سد الرستن",
+      "بحيرة الرستن"
+    ],
+    "kind": "سدّ وبحيرة",
+    "description": "تصف طبعة ١٩٥٤ مشروع السد، وتورد محاضرات سنة ١٩٦٠–١٩٦١ قياسات الأعمال وأثر الغمر في خط السكة.",
+    "precision": "تعيين موضعي في الوثائق. يُطلب مخطط يوضح مواضع المنشآت السابقة للغمر.",
+    "area": "far",
+    "articles": [
+      "rastan-dam-plan-and-completion",
+      "rastan-fajr-waterfall-power-history",
+      "rastan-railway-relocation-records",
+      "rastan-submerged-building-memory-2017"
+    ],
+    "sources": [
+      "aco-syria-lebanon-rastan-dam-1954",
+      "aco-damascus-lectures-rastan-dam-1960-61",
+      "zaman-rastan-submerged-building-2017"
+    ],
+    "questions": [
+      "rastan-dam-plan-and-completion-evidence",
+      "rastan-fajr-waterfall-power-history-evidence",
+      "rastan-railway-relocation-records-evidence",
+      "rastan-submerged-building-memory-2017-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "rastan-irrigation-service-area",
+    "name": "نطاق شبكة الريّ المؤهلة في الرستن",
+    "aliases": [
+      "شبكة ري الرستن",
+      "Ar-Rastan Irrigation Network"
+    ],
+    "kind": "نطاق ريّ إقليمي",
+    "description": "يصفه التقييم بأنه في القسم الشمالي من شبكة حمص–حماة، ويذكر العرض المؤسسي عشرين قرية في نطاق الخدمة.",
+    "precision": "نطاق خدمة في وثائق التقييم. تُطلب خريطة الفروع وتعيين حصة كل قرية.",
+    "area": "far",
+    "articles": [
+      "rastan-northern-irrigation-rehabilitation-2020",
+      "rastan-seasonal-crops-after-irrigation",
+      "rastan-water-users-associations-2023",
+      "north-homs-irrigation-land-leases-2020"
+    ],
+    "sources": [
+      "fao-rastan-rehab-evaluation-2023",
+      "fao-rastan-rehab-field-update-2023",
+      "orontes-atlas-homs-hama-irrigation",
+      "boissiere-gardens",
+      "syrianprints-enab-baladi-rastan-irrigation-2020"
+    ],
+    "questions": [
+      "rastan-northern-irrigation-rehabilitation-2020-evidence",
+      "rastan-seasonal-crops-after-irrigation-evidence",
+      "rastan-water-users-associations-2023-evidence",
+      "north-homs-irrigation-land-leases-2020-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "rastan-mosaic-find-area",
+    "name": "منطقة العثور على فسيفساء الرستن",
+    "aliases": [
+      "فسيفساء الرستن",
+      "Arethusa"
+    ],
+    "kind": "نطاق بحث أثري",
+    "description": "تربط الدراسات الرستن بعدة قطع فسيفساء ذات سياقات كشف مختلفة، ومنها أرضية أُعلن عنها سنة ٢٠٢٢.",
+    "precision": "يدل الاسم على المدينة ونطاق الكشف العام. لكل قطعة موضع وتعريف مطلوبان من سجل الجرد.",
+    "area": "far",
+    "articles": [
+      "rastan-roman-mosaic-disclosure-2022",
+      "rastan-river-mosaic-boat-and-bridge"
+    ],
+    "sources": [
+      "ap-rastan-mosaic-october-2022",
+      "enab-baladi-rastan-mosaic-chronology-2022",
+      "alrastan-ayyub-book-river-mosaic",
+      "arnaud-rastan-boat-mosaic-2019"
+    ],
+    "questions": [
+      "rastan-roman-mosaic-disclosure-2022-evidence",
+      "rastan-river-mosaic-boat-and-bridge-evidence"
     ],
     "lat": null,
     "lon": null

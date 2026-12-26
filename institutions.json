@@ -486,5 +486,45 @@
     ],
     "people": [],
     "events": []
+  },
+  {
+    "id": "rastan-irrigation-users",
+    "title": "جمعيات مستخدمي مياه الريّ في الرستن",
+    "type": "جمعيات خدمة زراعية",
+    "summary": "يحصي عرض سنة ٢٠٢٣ ست جمعيات منشأة ويصف تشغيل الفروع وصيانتها وتوزيع المياه.",
+    "places": [
+      "rastan-irrigation-service-area"
+    ],
+    "articles": [
+      "rastan-water-users-associations-2023",
+      "rastan-northern-irrigation-rehabilitation-2020"
+    ],
+    "docs": [
+      "fao-rastan-rehab-field-update-2023",
+      "fao-rastan-rehab-evaluation-2023"
+    ],
+    "events": [
+      "rastan-irrigation-rehab-works-2020"
+    ],
+    "people": []
+  },
+  {
+    "id": "homs-national-library",
+    "title": "دار الكتب الوطنية في حمص",
+    "type": "مكتبة عامة",
+    "summary": "تؤرخ دراسة نهضة حمص إنشاءها إلى ١٩٤٧ وتورد تقدير رصيد المجلدات وحركة الرواد في ١٩٥٧.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-national-library-first-decade"
+    ],
+    "docs": [
+      "machreq-nahdat-homs-library-1947-1957"
+    ],
+    "events": [
+      "homs-national-library-establishment-1947"
+    ],
+    "people": []
   }
 ]

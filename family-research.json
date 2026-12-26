@@ -1066,6 +1066,60 @@
           }
         ]
       }
+    },
+    {
+      "id": "khalil-droubi-qafilah-digitization-inventory",
+      "section": "history",
+      "profile": "khalil-droubi-qafilah",
+      "text": "تُسمّي الترويستان المنشورتان في ٢٥ و٢٦ نيسان ١٩٥٢ خليل الدروبي صاحب امتياز «القافلة»، ويُسمي إعلان مديرية الإعلام الصحيفة ضمن أعمال الرقمنة في تشرين الثاني ٢٠٢٦.",
+      "refs": [
+        "qafilah-april-1952-mastheads",
+        "homs-media-qafilah-digitization-2026"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "يلزم حصر الأعداد المنشورة والمحفوظة وتحديد أول ورود وآخر ورود لاسم صاحب الامتياز.",
+        "question": "khalil-droubi-qafilah-preservation-2026-evidence",
+        "witnesses": [
+          {
+            "source": "qafilah-april-1952-mastheads",
+            "type": "original",
+            "locator": "العدد ١٨٨ في ص ٤ الرقمية والعدد ١٨٩ في ص ٨ الرقمية من ملف المنصة ٦٣٤"
+          },
+          {
+            "source": "homs-media-qafilah-digitization-2026",
+            "type": "text",
+            "locator": "خبر «من ذاكرة حمص الصحفية» والرابط في آخره"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sami-droubi-dostoevsky-translation-editions",
+      "section": "people",
+      "profile": "sami-misbah-droubi",
+      "text": "تسجل بطاقة جامعة قسنطينة سامي الدروبي مترجمًا لجزء طُبع في القاهرة سنة ١٩٦٧، وتسند إليه صفحة بيانات نسخة لاحقة الترجمة عن الفرنسية.",
+      "refs": [
+        "rakhawy-droubi-dostoevsky-edition-file",
+        "umc-sami-droubi-dostoevsky-vol-one-1967"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "يُطلب ترتيب المجلدات بحسب تاريخ الطبع المثبت في كل جزء، مع تعيين النسخة الفرنسية إن ورد اسمها.",
+        "question": "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
+        "witnesses": [
+          {
+            "source": "rakhawy-droubi-dostoevsky-edition-file",
+            "type": "original",
+            "locator": "ص ٣ الرقمية، بيان الناشر واللغة والطبعات"
+          },
+          {
+            "source": "umc-sami-droubi-dostoevsky-vol-one-1967",
+            "type": "catalogue",
+            "locator": "التسجيلة 88047، الجزء الأول، القاهرة، ٥٨٥ صفحة"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1747,6 +1801,66 @@
             "source": "nyu-contemporary-arab-graphics-1978-finding-aid",
             "type": "catalogue",
             "locator": "Series I: Exhibition Materials، ملف Contemporary Arab Graphics"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fawaz-akhras-publications-1981-1982",
+      "section": "people",
+      "profile": "fawaz-akhras",
+      "text": "يسجل الناشر الياباني اسم فواز الأخرس مؤلفًا مشاركًا في بحث سنة ١٩٨١، ويظهر في صفحة نشر أخرى سنة ١٩٨٢. يورد فهرس الذاكرة السورية حمص في بطاقة الترجمة.",
+      "refs": [
+        "jstage-akhras-rickards-qt-1981",
+        "bmj-akhras-early-exercise-paper-1982",
+        "fawaz-akhras-syrian-memory"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "يُبحث عن قيد تعليم أو سيرة مبكرة في حمص وعن وثائق مستقلة تسمّي أي صلة بأفراد الأسرة الآخرين.",
+        "question": "fawaz-akhras-early-medical-publications-evidence",
+        "witnesses": [
+          {
+            "source": "jstage-akhras-rickards-qt-1981",
+            "type": "original",
+            "locator": "المجلد ٢٢، العدد ٣، ص ٣٤٥–٣٥١، DOI 10.1536/ihj.22.345"
+          },
+          {
+            "source": "bmj-akhras-early-exercise-paper-1982",
+            "type": "original",
+            "locator": "المجلد ٢٨٤، ص ١٢٩٣، العنوان وقائمة المؤلفين"
+          },
+          {
+            "source": "fawaz-akhras-syrian-memory",
+            "type": "catalogue",
+            "locator": "SMI/A300/1873 · حقل الاسم وسنة ومكان الميلاد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-printmaking-teaching-witness",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "يصف غياث الأخرس العمل مع الطلبة في الدروس والورش، ويسمّي تاريخ فن الحفر الكلية والمركز في سياق عمله التدريسي.",
+      "refs": [
+        "aljasrah-ghayath-akhras-printmaking-teaching",
+        "israk-syrian-printmaking-ghayath-teaching"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب أدلة الدراسة والورش لمعرفة سنة تعيينه وأسماء المقررات والمؤسسين.",
+        "question": "ghayath-akhras-printmaking-teaching-evidence",
+        "witnesses": [
+          {
+            "source": "aljasrah-ghayath-akhras-printmaking-teaching",
+            "type": "original",
+            "locator": "فقرات قسم الحفر وخروج الطلبة إلى الطبيعة وورش المركز"
+          },
+          {
+            "source": "israk-syrian-printmaking-ghayath-teaching",
+            "type": "text",
+            "locator": "ص ١٨ الرقمية، فقرة غياث الأخرس"
           }
         ]
       }

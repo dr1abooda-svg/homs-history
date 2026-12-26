@@ -1180,5 +1180,94 @@
     "article": "homs-rastan-cadastre-levelling-1935",
     "question": "homs-rastan-cadastre-levelling-1935-evidence",
     "iso": "1935-06-15"
+  },
+  {
+    "id": "rastan-b03272-bridge-photo",
+    "title": "تصوير عبور جسر الرستن",
+    "date": "نحو ١٩١٨",
+    "sort": 1918,
+    "precision": "approx",
+    "period": "mandate",
+    "axis": "services",
+    "topic": "الجسر على طريق حمص إلى حماة وحلب",
+    "description": "يظهر السالب B03272 سيارة ومارّة ويصف موضعه الفهرس بأنه على طريق حلب عند الرستن.",
+    "source": "awm-rastan-bridge-b03272",
+    "where": "جسر الرستن",
+    "places": [
+      "rastan-orontes-bridge"
+    ],
+    "article": "rastan-bridge-travellers-and-photo",
+    "question": "rastan-bridge-travellers-and-photo-evidence"
+  },
+  {
+    "id": "rastan-irrigation-rehab-works-2020",
+    "title": "اكتمال أعمال تأهيل شبكة الريّ في الرستن",
+    "date": "٢٠٢٠ بحسب عرض المنظمة",
+    "sort": 2020,
+    "precision": "year",
+    "period": "recent",
+    "axis": "water",
+    "topic": "تأهيل الريّ وقياس أثره في نطاق الرستن",
+    "description": "يعطي التقرير موعد إكمال أعمال التأهيل ويتبعه بتقييم المساحة والموسمين.",
+    "source": "fao-rastan-rehab-field-update-2023",
+    "where": "شبكة الرستن",
+    "places": [
+      "rastan-irrigation-service-area"
+    ],
+    "article": "rastan-northern-irrigation-rehabilitation-2020",
+    "question": "rastan-northern-irrigation-rehabilitation-2020-evidence"
+  },
+  {
+    "id": "rastan-mosaic-announcement-2022",
+    "title": "عرض أرضية الفسيفساء في الرستن",
+    "date": "١٢ تشرين الأول ٢٠٢٢",
+    "sort": 2022.78,
+    "precision": "day",
+    "period": "recent",
+    "axis": "archaeology",
+    "topic": "الجزء المعروض من أرضية فسيفساء ومراحل التعرف إليها",
+    "description": "عرض فريق التنقيب جزءًا من الأرضية ونُشرت تقديرات مساحته وشروح بعض لوحاته.",
+    "source": "ap-rastan-mosaic-october-2022",
+    "where": "الرستن",
+    "places": [
+      "rastan-mosaic-find-area"
+    ],
+    "article": "rastan-roman-mosaic-disclosure-2022",
+    "question": "rastan-roman-mosaic-disclosure-2022-evidence",
+    "iso": "2022-10-12"
+  },
+  {
+    "id": "homs-national-library-establishment-1947",
+    "title": "إنشاء دار الكتب الوطنية في حمص",
+    "date": "١٩٤٧ بحسب دراسة نهضة حمص",
+    "sort": 1947,
+    "precision": "year",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "نشأة مكتبة عامة وقراءة إحصاء مجموعاتها",
+    "description": "تنسب الدراسة بدء عمل الدار إلى سنة ١٩٤٧، وتورد بيانات لاحقة عن المجلدات والرواد.",
+    "source": "machreq-nahdat-homs-library-1947-1957",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-national-library-first-decade",
+    "question": "homs-national-library-first-decade-evidence"
+  },
+  {
+    "id": "fawaz-akhras-jstage-paper-1981",
+    "title": "بحث مشترك يحمل اسم فواز الأخرس",
+    "date": "١٩٨١ بحسب عدد الدورية",
+    "sort": 1981,
+    "precision": "year",
+    "period": "modern",
+    "axis": "people",
+    "topic": "ضبط الاسم المهني بصفحات النشر الأصلية",
+    "description": "تعين صفحة الناشر فواز الأخرس وأنتوني ريكاردز مؤلفين للعمل الذي بدأ ص ٣٤٥.",
+    "source": "jstage-akhras-rickards-qt-1981",
+    "where": "دورية Japanese Heart Journal",
+    "places": [],
+    "article": "fawaz-akhras-early-medical-publications",
+    "question": "fawaz-akhras-early-medical-publications-evidence"
   }
 ]

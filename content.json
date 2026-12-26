@@ -1,5 +1,5 @@
 {
-  "version": "15.0.0",
+  "version": "16.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -2809,6 +2809,236 @@
       "locator": "ص ٨ الرقمية، فقرة حمص عند ابن جبير وأبي الفداء وشيخ الربوة",
       "url": "https://direct.ksu.edu.sa/server/api/core/bitstreams/5ec0e87e-613b-4b71-9a39-486a8a6edb15/content#page=8",
       "note": "يعرض الباحث عبارات عن جلب ماء الشرب من العاصي وسقي البساتين ومياه بعض الدور. وتُقابل النقول بالطبعات الأصلية لتعيين صيغها."
+    },
+    {
+      "id": "fao-rastan-rehab-field-update-2023",
+      "title": "عودة مياه الري إلى الأراضي الزراعية في الرستن",
+      "by": "منظمة الأغذية والزراعة، مكتب سورية",
+      "year": "٢ شباط ٢٠٢٣",
+      "type": "عرض مؤسسي لنتائج مشروع",
+      "locator": "فقرات التأهيل والإنتاج وإدارة المياه",
+      "url": "https://www.fao.org/syria/news/details/Irrigation-is-a-top-priority-for-agriculture/",
+      "note": "يؤرخ اكتمال أعمال التأهيل إلى ٢٠٢٠، ويورد نطاق الخدمة وأرقام الجمعيات عند إعداد العرض."
+    },
+    {
+      "id": "fao-rastan-rehab-evaluation-2023",
+      "title": "دراسة تقييم تأهيل شبكة الري في الرستن",
+      "by": "منظمة الأغذية والزراعة",
+      "year": "٢٠٢٣",
+      "type": "فهرس تقرير مشروع",
+      "locator": "برنامج دعم صغار المزارعين، ISBN 978-92-5-137972-1",
+      "url": "https://www.fao.org/syria/news/details/PUBLICATION-Capitalization-of-the-rehabilitation-of-Al-Rastan-irrigation-network-study/",
+      "note": "تعرف البطاقة نطاق المشروع بالجزء الشمالي من شبكة حمص–حماة وتذكر مستويات القياس الزراعية والاجتماعية والبيئية."
+    },
+    {
+      "id": "awm-rastan-bridge-b03272",
+      "title": "سيارة ومارّة على جسر الرستن في سالب تاريخي",
+      "by": "النصب التذكاري الحربي الأسترالي",
+      "year": "نحو ١٩١٨",
+      "type": "سالب فوتوغرافي من الملك العام",
+      "locator": "B03272، السجل C988030؛ يرد كولسون ومصوّر مجهول في حقل الصانع",
+      "url": "https://www.awm.gov.au/collection/B03272",
+      "note": "يسمي وصف السالب جسر العاصي عند الرستن على طريق حلب. يحدد الأرشيف حالة الصورة بأنها ضمن الملك العام."
+    },
+    {
+      "id": "alaraby-evliya-rastan-bridge-tekke",
+      "title": "الرستن وجسرها وتكيتها في قراءة رحلة أوليا جلبي",
+      "by": "العربي الجديد، نقل عن أوليا جلبي",
+      "year": "١٦٤٨، تاريخ الرحلة بحسب القراءة",
+      "type": "دراسة صحفية تنقل عن رحلة",
+      "locator": "قسم «من الرستن إلى حمص وطلاسمها»",
+      "url": "https://www.alaraby.co.uk/culture/قصور-حماة-ونواعيرها-رحلة-أوليا-جلبي-إلى-وسط-سورية",
+      "note": "تورد الرواية الجسر على العاصي والقرية فوق الهضبة، وتصف التكية قرب الجامع وإطعام المارّة."
+    },
+    {
+      "id": "miknasi-rastan-night-crossing",
+      "title": "معبر الرستن في رحلة محمد بن عثمان المكناسي",
+      "by": "محمد بن عثمان المكناسي، إحراز المعلى والرقيب",
+      "year": "أواخر القرن الثامن عشر، زمن الرحلة",
+      "type": "نص رحلة منشور",
+      "locator": "مساحة، صفحة العرض ٦٠، وصف الطريق من حمص إلى حماة",
+      "url": "https://www.masaha.org/book/view/4382/page/60",
+      "note": "يفصل نص الرحلة بين عبور الجسر وذكر موضع الرستن على الارتفاع، وينقل خبر المزار."
+    },
+    {
+      "id": "homs-media-qafilah-digitization-2026",
+      "title": "إعلان رقمنة أعداد صحيفة القافلة",
+      "by": "مديرية إعلام حمص",
+      "year": "٦ تشرين الثاني ٢٠٢٦",
+      "type": "إعلان مؤسسي",
+      "locator": "خبر «من ذاكرة حمص الصحفية» والرابط في آخره",
+      "url": "https://www.homsmd.sy/news/mn-thakrh-hms-alshfyh-tawd-shyfh-alqaflh-ila-alwajhh-hamlhan-byn-sfhatha-shwahd-mn-tarykh-alblad-w-almdynh-whyatha-alsyasyh-w-althqafyh-walialamyh",
+      "note": "يسمي القافلة ضمن مواد العمل ويضع إتاحة التصفح والتحميل في صيغة مستقبلية وقت الخبر."
+    },
+    {
+      "id": "sana-homs-press-digitization-march-2026",
+      "title": "جمع الصحف الورقية ورقمنتها في مديرية ثقافة حمص",
+      "by": "سانا، عن العاملين في مديرية ثقافة حمص",
+      "year": "٩ آذار ٢٠٢٦",
+      "type": "تقرير عن مشروع حفظ",
+      "locator": "فقرتا بدء المشروع وحصر المجلدات",
+      "url": "https://sana.sy/governorates/homs/2422076/",
+      "note": "يؤرخ بدء العمل إلى حزيران ٢٠٢٥ ويوثق حصر نحو ٢٥٠ مجلدًا في رصيد المشروع ككل."
+    },
+    {
+      "id": "jstage-akhras-rickards-qt-1981",
+      "title": "اسم فواز الأخرس في بحث عن تخطيط القلب سنة ١٩٨١",
+      "by": "فواز الأخرس وأنتوني ريكاردز، Japanese Heart Journal",
+      "year": "١٩٨١",
+      "type": "ورقة علمية أصلية",
+      "locator": "المجلد ٢٢، العدد ٣، ص ٣٤٥–٣٥١، DOI 10.1536/ihj.22.345",
+      "url": "https://www.jstage.jst.go.jp/article/ihj1960/22/3/22_3_345/_article",
+      "note": "تسجل صفحة الناشر الاسمين، وتتيح عنوان الورقة وتاريخها ومعلومات الانتماء المؤسسي."
+    },
+    {
+      "id": "bmj-akhras-early-exercise-paper-1982",
+      "title": "اسم فواز الأخرس في بحث منشور في المجلة الطبية البريطانية",
+      "by": "فواز الأخرس وزملاؤه، British Medical Journal",
+      "year": "١٩٨٢",
+      "type": "صورة ورقة علمية أصلية",
+      "locator": "المجلد ٢٨٤، ص ١٢٩٣، العنوان وقائمة المؤلفين",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1498158/?page=1",
+      "note": "تثبت الصفحة المطبوعة اسم المؤلف وانتماءه المؤسسي حين النشر ضمن قائمة مؤلفي العمل."
+    },
+    {
+      "id": "philip-bradbury-orontes-field-walls",
+      "title": "جدران الحقول القديمة في مسح أعالي العاصي",
+      "by": "غراهام فيليب وجيني برادبري، دورية Syria",
+      "year": "٢٠١٦",
+      "type": "مسح أثري وصور جوية",
+      "locator": "قسم أنظمة الحقول، والمناقشة المرتبطة بالضفة الغربية للبحيرة",
+      "url": "https://journals.openedition.org/syria/4966",
+      "note": "تقارن الدراسة شبكات الجدران والمستوطنات وتناقش إطار تأريخها اعتمادًا على توزيع الشواهد الأثرية."
+    },
+    {
+      "id": "ap-rastan-mosaic-october-2022",
+      "title": "عرض أرضية فسيفساء الرستن للصحافة في تشرين الأول ٢٠٢٢",
+      "by": "أسوشيتد برس، عبر Courthouse News Service",
+      "year": "١٢ تشرين الأول ٢٠٢٢",
+      "type": "تغطية مع تصريح من فريق التنقيب",
+      "locator": "وصف المساحة ومشاهد طروادة والأمازون في متن التقرير",
+      "url": "https://www.courthousenews.com/syria-digs-up-rare-roman-mosaic-in-former-rebel-stronghold/",
+      "note": "يصف التقرير مساحة الجزء المعروض بنحو ١٢٠ مترًا مربعًا، وينقل قراءة بعض المشاهد عن همام سعد."
+    },
+    {
+      "id": "enab-baladi-rastan-mosaic-chronology-2022",
+      "title": "مراحل التعرف إلى الفسيفساء قبل كشفها الإعلامي",
+      "by": "عنب بلدي",
+      "year": "١٧ تشرين الأول ٢٠٢٢",
+      "type": "تغطية مع روايتين عن بدء الكشف",
+      "locator": "فقرات ٢٠١٧ و٢٠١٨ ووصف الأرضية تحت بناء سكني",
+      "url": "https://english.enabbaladi.net/archives/2022/10/rare-roman-mosaic-discovery-threatens-owners-of-neighboring-houses-of-al-rastan-homs/",
+      "note": "يفصل التحقيق بين خبر التعرف إلى القطعة قبل ٢٠٢٢ وإبلاغ الجهة الأثرية عنها، ويورد الروايتين بصيغتين مختلفتين."
+    },
+    {
+      "id": "arnaud-rastan-boat-mosaic-2019",
+      "title": "جسر خشبي ومشهد نهري في قراءة فسيفساء الرستن",
+      "by": "باسكال أرنو، دراسة في تصوير المرافئ والمدن القديمة",
+      "year": "٢٠١٩",
+      "type": "مقارنة أثرية منشورة",
+      "locator": "ص ١٤ الرقمية، الحاشيتان ٣٠–٣١",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/AUTHORS/Arnaud-PublGenerales/Arnaud-CittaDipinta2019.pdf#page=14",
+      "note": "يصف الباحث جسرًا بين برجين في المشهد وينسب تعيين المجرى بالعاصي إلى قراءة الصورة وتأويلها."
+    },
+    {
+      "id": "alrastan-ayyub-book-river-mosaic",
+      "title": "مشهد المركب في عرض كتاب الرستن لعبد الرحمن أيوب",
+      "by": "مدينة الرستن، عرض كتاب عبد الرحمن أيوب",
+      "year": "١٩٩١، سنة الكتاب",
+      "type": "عرض محلي لكتاب تاريخي",
+      "locator": "قسم لوحة الفسيفساء وبطاقة الكتاب",
+      "url": "https://alrastan.com/book-ayyub/?lang=en",
+      "note": "يعرض وصفًا لركاب القارب والجسر والأبنية في قطعة فسيفساء ترد في كتاب عن الرستن."
+    },
+    {
+      "id": "machreq-nahdat-homs-library-1947-1957",
+      "title": "دار الكتب الوطنية في دراسة نهضة حمص",
+      "by": "دار المشرق، مقتطف ناشر من دراسة نهضة حمص",
+      "year": "١٩٤٧–١٩٥٧، تاريخا الشاهد",
+      "type": "مقتطف منشور مع إحالات",
+      "locator": "البند ١٫٣، الحاشيتان ٦٩–٧٠",
+      "url": "https://www.darelmachreq.com/desc-almachreq-cat/101260-نهضة-حمص-19141976",
+      "note": "يؤرخ النص إنشاء الدار إلى ١٩٤٧ ويورد تقديرين لحجم الرصيد وحركة الرواد سنة ١٩٥٧."
+    },
+    {
+      "id": "aco-syria-lebanon-rastan-dam-1954",
+      "title": "مشروع سد الرستن في كتاب سورية ولبنان",
+      "by": "عبد العزيز عثمان ومحمد التقي عبد الرحيم، نسخة مكتبة برنستون",
+      "year": "١٩٥٤",
+      "type": "صورة كتاب معاصر للمشروع",
+      "locator": "الطبعة الأولى، ص ١٢١ و١٢٣ المطبوعة، نسخة ACO",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco002184/princeton_aco002184_lo.pdf#page=125",
+      "note": "يسمي الكتاب مشروع شلال الفجر الذي سبق السد، ويورد أبعاد السد بصيغة الإنشاء المرتقب."
+    },
+    {
+      "id": "aco-damascus-lectures-rastan-dam-1960-61",
+      "title": "وصف سد الرستن والأشغال المنجزة في محاضرات جامعة دمشق",
+      "by": "جامعة دمشق، المحاضرات العامة",
+      "year": "١٩٦٠–١٩٦١، العام الجامعي على الغلاف",
+      "type": "صورة مجموعة محاضرات معاصرة",
+      "locator": "ص ١٨٥–١٨٦ المطبوعة، ص ١٩٣–١٩٤ الرقمية، نسخة ACO",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco004788/princeton_aco004788_lo.pdf#page=193",
+      "note": "يحدد الكتاب قياس الطول بما يشمل جسرًا تابعًا للأشغال، ويسجل اكتمال أعمال محطة التوليد مع انتظار تشغيلها."
+    },
+    {
+      "id": "zaman-rastan-submerged-building-2017",
+      "title": "ظهور بقايا مبنى عند انحسار الماء في بحيرة الرستن",
+      "by": "زمان الوصل، نقل عن مصادر محلية",
+      "year": "٢٠١٧",
+      "type": "تغطية مصورة وشهادات محلية",
+      "locator": "فقرات المبنى القديم وموضعه قرب خربة البللور",
+      "url": "https://www.zamanalwsl.net/news/article/83417/",
+      "note": "تنشر التغطية صور بقايا ظهرت عند انخفاض الماء وتنقل تفسيرًا محليًا لوظيفتها وصلتها بتوليد الكهرباء."
+    },
+    {
+      "id": "syrianprints-enab-baladi-rastan-irrigation-2020",
+      "title": "عودة المياه التجريبية وتبدّل تكاليف الزراعة في ريف حمص الشمالي",
+      "by": "عنب بلدي، نسخة محفوظة في أرشيف المطبوعات السورية",
+      "year": "١٣ أيلول ٢٠٢٠",
+      "type": "عدد صحيفة مصوّر",
+      "locator": "العدد ٤٤٧، ص ٥، تقرير المراسلين عن سقاية ريف حمص الشمالي",
+      "url": "https://cdn.syrianprints.org/uploads/issue/pdf/9310/enab_baladi-issue_447_2020-09-13.pdf#page=5",
+      "note": "يؤرخ التقرير عودة الماء بصيغة التجريب وينقل روايات عن كلفة الضخ واستئجار الأرض خلال الانقطاع."
+    },
+    {
+      "id": "umc-sami-droubi-dostoevsky-vol-one-1967",
+      "title": "أول أجزاء أعمال دوستويفسكي في فهرس مكتبة قسنطينة",
+      "by": "المكتبة المركزية بجامعة الإخوة منتوري، قسنطينة",
+      "year": "١٩٦٧، تاريخ الطبعة المفهرسة",
+      "type": "بطاقة مكتبية",
+      "locator": "التسجيلة 88047، الجزء الأول، القاهرة، ٥٨٥ صفحة",
+      "url": "https://bu.umc.edu.dz/catalogue/index.php?lvl=notice_display&id=88047",
+      "note": "تعين البطاقة دار الكاتب العربي وسنة ١٩٦٧، وتضبط الدور بجوار اسم سامي الدروبي على أنه المترجم."
+    },
+    {
+      "id": "rakhawy-droubi-dostoevsky-edition-file",
+      "title": "بيانات طبع ترجمة الإخوة كارامازوف لسامي الدروبي",
+      "by": "النسخة الرقمية المنشورة لدى يحيى الرخاوي",
+      "year": "١٩٨٥، تاريخ الطبع المدوّن في النسخة",
+      "type": "صفحة بيانات طبع",
+      "locator": "ص ٣ الرقمية، بيان الناشر واللغة والطبعات",
+      "url": "https://rakhawy.net/wp-content/uploads/2021/08/الاخوة-كارامازوف1-..-دوستويفسكى.pdf#page=3",
+      "note": "تسمّي صفحة البيانات سامي الدروبي وتذكر النقل عن الفرنسية وتؤرخ طبعة القاهرة الأولى إلى ١٩٦٧."
+    },
+    {
+      "id": "aljasrah-ghayath-akhras-printmaking-teaching",
+      "title": "غياث الأخرس يصف تجربة تدريس الحفر",
+      "by": "الجسرة الثقافي، مقابلة غياث الأخرس",
+      "year": "٢٠١٦",
+      "type": "مقابلة فنية منشورة",
+      "locator": "فقرات قسم الحفر وخروج الطلبة إلى الطبيعة وورش المركز",
+      "url": "https://aljasrah.net/غياث-الأخرس-ملحمة-العِنب-والفولاذ/",
+      "note": "تورد الشهادة أسماء طلبة وتتحدث عن دروس الرسم في الطبيعة والعمل الجماعي في الورش."
+    },
+    {
+      "id": "israk-syrian-printmaking-ghayath-teaching",
+      "title": "تدريس غياث الأخرس للحفر في قراءة لتاريخ الفن الطباعي",
+      "by": "إشراق، نظرة على فن الحفر في سوريا",
+      "year": "العدد ١٧٤",
+      "type": "مقال تاريخ فني في دورية",
+      "locator": "ص ١٨ الرقمية، فقرة غياث الأخرس",
+      "url": "https://www.israkgazetesi.com/admin/uploads/file/174-sayi.pdf#page=18",
+      "note": "تسمي الدراسة كلية الفنون ومركز الفنون التشكيلية بدمشق، وتربط التدريس باستخدام مواد وتقنيات حفر متعددة."
     }
   ],
   "articles": [
@@ -3852,7 +4082,8 @@
         "qattina-dam-fatio-visit-1895",
         "homs-hama-main-irrigation-canal",
         "qattina-dam-awm-two-plates-1918",
-        "homs-irrigation-works-ten-years-gibert"
+        "homs-irrigation-works-ten-years-gibert",
+        "rastan-dam-plan-and-completion"
       ],
       "sections": [
         {
@@ -3902,7 +4133,9 @@
         "homs-citadel-basalt-and-limestone",
         "upper-orontes-watermills-field-survey",
         "homs-dar-al-salam-basalt-funerary-survey",
-        "upper-orontes-channel-nabi-noah-shr14"
+        "upper-orontes-channel-nabi-noah-shr14",
+        "upper-orontes-field-walls-qattina",
+        "rastan-roman-mosaic-disclosure-2022"
       ],
       "sections": [
         {
@@ -6457,7 +6690,8 @@
         "homs-sabri-shukri-municipal-1934",
         "ahmad-akhras-merchants-1877",
         "homs-land-reform-two-names",
-        "badri-muti-akhras-sadad-1946"
+        "badri-muti-akhras-sadad-1946",
+        "fawaz-akhras-early-medical-publications"
       ],
       "sections": [
         {
@@ -6896,7 +7130,8 @@
       "related": [
         "homs-paper-permits-and-first-issue",
         "homs-sabri-shukri-municipal-1934",
-        "sami-misbah-droubi-loom-translation"
+        "sami-misbah-droubi-loom-translation",
+        "khalil-droubi-qafilah-preservation-2026"
       ],
       "sections": [
         {
@@ -6951,7 +7186,8 @@
         "homs-textile-improvement-company",
         "homs-market-palmyra-gates",
         "homs-1954-ghouta-damascus-road-addresses",
-        "homs-cinemas-al-sharq-farouq-newsprint"
+        "homs-cinemas-al-sharq-farouq-newsprint",
+        "khalil-droubi-qafilah-preservation-2026"
       ],
       "sections": [
         {
@@ -7220,7 +7456,8 @@
       "related": [
         "khalil-droubi-qafilah-1952",
         "issa-asad-homs-history-book",
-        "ghayath-akhras-printmaking-1965"
+        "ghayath-akhras-printmaking-1965",
+        "sami-droubi-dostoevsky-cairo-1967-edition"
       ],
       "batch": 2,
       "question": "sami-misbah-droubi-loom-translation-evidence",
@@ -7769,7 +8006,9 @@
         "orontes-in-yaqut",
         "qattina-dam-phases",
         "homs-mujahidiya-canal-photo-sequence",
-        "upper-orontes-watermills-field-survey"
+        "upper-orontes-watermills-field-survey",
+        "rastan-bridge-travellers-and-photo",
+        "rastan-submerged-building-memory-2017"
       ],
       "batch": 2,
       "question": "rastan-noria-1930-aqueduct-evidence",
@@ -8521,7 +8760,8 @@
       "related": [
         "nadim-aboud-homs-club-argentina",
         "diaspora-printing-gift",
-        "issa-asad-homs-history-book"
+        "issa-asad-homs-history-book",
+        "homs-national-library-first-decade"
       ],
       "question": "homs-club-sao-paulo-library-jaliah-evidence",
       "sections": [
@@ -9333,7 +9573,8 @@
         "homs-cinemas-al-sharq-farouq-newsprint",
         "ghayath-akhras-atassi-exhibition-1993",
         "ghayath-akhras-homs-early-studios",
-        "ghayath-akhras-village-one-london-1978"
+        "ghayath-akhras-village-one-london-1978",
+        "ghayath-akhras-printmaking-teaching"
       ],
       "question": "ghayath-akhras-printmaking-1965-evidence",
       "sections": [
@@ -9593,7 +9834,8 @@
       "related": [
         "akhras-atallah-registers",
         "ghayath-akhras-atassi-exhibition-1993",
-        "homs-national-hospital-reopening-2018-2023"
+        "homs-national-hospital-reopening-2018-2023",
+        "fawaz-akhras-early-medical-publications"
       ],
       "batch": 3,
       "edition": 13,
@@ -9753,7 +9995,9 @@
         "homs-summer-irrigation-atlas-1985-2010",
         "homs-irrigation-works-ten-years-gibert",
         "homs-irrigated-land-water-sources-escwa-2019",
-        "homs-rastan-cadastre-levelling-1935"
+        "homs-rastan-cadastre-levelling-1935",
+        "rastan-northern-irrigation-rehabilitation-2020",
+        "rastan-dam-plan-and-completion"
       ],
       "batch": 3,
       "edition": 13,
@@ -10266,7 +10510,8 @@
         "bahiri-mimas-and-homs-gardens",
         "ghayath-akhras-homs-group-kamel-2009",
         "homs-douha-mimas-license-1933",
-        "ghayath-akhras-village-one-london-1978"
+        "ghayath-akhras-village-one-london-1978",
+        "ghayath-akhras-printmaking-teaching"
       ],
       "focus": "أين كان المرسمان، ومتى يظهر معلّما الرسم في سجلات التجهيز الأولى؟",
       "question": "ghayath-akhras-homs-early-studios-evidence",
@@ -10725,7 +10970,8 @@
         "homs-zor-al-mufti-garden-boundaries-1889",
         "homs-hama-main-irrigation-canal",
         "homs-summer-irrigation-atlas-1985-2010",
-        "homs-garden-land-tenancy-boissiere"
+        "homs-garden-land-tenancy-boissiere",
+        "rastan-water-users-associations-2023"
       ],
       "focus": "أين يثبت دفتر أو سجل أسماء نوبات السقاية في أحد أزوار حمص؟",
       "question": "homs-gardeners-irrigation-professional-organization-evidence",
@@ -11191,7 +11437,9 @@
         "homs-hama-main-irrigation-canal",
         "homs-gardeners-irrigation-professional-organization",
         "abdallah-droubi-sindyaneh-1998",
-        "homs-irrigated-land-water-sources-escwa-2019"
+        "homs-irrigated-land-water-sources-escwa-2019",
+        "rastan-northern-irrigation-rehabilitation-2020",
+        "rastan-seasonal-crops-after-irrigation"
       ],
       "focus": "كيف صُنّفت مساحات الري، وما مصدر ماء البقع التي تغيرت بين الخريطتين؟",
       "question": "homs-summer-irrigation-atlas-1985-2010-evidence",
@@ -11244,7 +11492,8 @@
         "homs-zor-al-mufti-garden-boundaries-1889",
         "droubi-credit-and-kin",
         "homs-kharkhar-mill-wheat-plots-1886",
-        "homs-garden-land-tenancy-boissiere"
+        "homs-garden-land-tenancy-boissiere",
+        "rastan-tekke-hospitality-evliya"
       ],
       "focus": "أي ساقية كانت تسقي بستان الفهم وكيف صيغ حقها في الوثيقة؟",
       "question": "homs-al-fahm-waqf-garden-water-1810-evidence",
@@ -11394,7 +11643,8 @@
       "summary": "قابل المسح خطّ قناة في صور جوية بمقطع أرضي ظهرت فيه أصداف مياه عذبة. ويضبط انعطاف المسار زمنه النسبي حول سور التل.",
       "related": [
         "nebi-mend-excavation-sectors",
-        "upper-orontes-tells-and-offsite"
+        "upper-orontes-tells-and-offsite",
+        "upper-orontes-field-walls-qattina"
       ],
       "focus": "أين كان مأخذ القناة وما طبقة بدء استعمالها؟",
       "question": "upper-orontes-channel-nabi-noah-shr14-evidence",
@@ -11602,7 +11852,8 @@
       "related": [
         "ghayath-akhras-printmaking-1965",
         "ghayath-akhras-homs-early-studios",
-        "ghayath-akhras-atassi-exhibition-1993"
+        "ghayath-akhras-atassi-exhibition-1993",
+        "ghayath-akhras-printmaking-teaching"
       ],
       "focus": "ما بيانات طبعة الحفر في دليل معرض سنة ١٩٧٨ وما الذي تثبته عن موضوع العمل؟",
       "question": "ghayath-akhras-village-one-london-1978-evidence",
@@ -11655,7 +11906,8 @@
       "related": [
         "homs-mujahidiya-canal-photo-sequence",
         "homs-five-roads-fountain-droubi",
-        "muhyiddin-droubi-municipal-service"
+        "muhyiddin-droubi-municipal-service",
+        "rastan-fajr-waterfall-power-history"
       ],
       "focus": "أين محضر الساقية ومخطط جلب الماء وأمر تشكيل لجنة سنة ١٩٢٧؟",
       "question": "abdulhamid-droubi-canal-maintenance-and-water-plan-evidence",
@@ -11908,7 +12160,9 @@
       "summary": "يخص الجرد كراسة تسوية إقليمية بين حمص والرستن في حزيران ١٩٣٥. ويفصلها رقم الحفظ عن ملف بلدية حمص السابق.",
       "related": [
         "homs-cadastre-levelling-register-345",
-        "homs-hama-main-irrigation-canal"
+        "homs-hama-main-irrigation-canal",
+        "rastan-bridge-travellers-and-photo",
+        "rastan-railway-relocation-records"
       ],
       "focus": "هل تُظهر الخريطة المرفقة نقاطًا اعتمدتها تصاميم قناة حمص–الرستن؟",
       "question": "homs-rastan-cadastre-levelling-1935-evidence",
@@ -11990,6 +12244,944 @@
           "text": "تنسب الدراسة إلى شيخ الربوة خبر ماء ينبع للشرب في مغائر تحت دور حمص. يُقرأ الخبر في حدود وصف مؤلفه ويقابَل بطبعة الكتاب، ويُطلب أثر عمراني مستقل قبل تعيين آبار أو دور بعينها.",
           "refs": [
             "ksu-jabajki-medieval-homs-water-passages"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-northern-irrigation-rehabilitation-2020",
+      "title": "عودة الريّ إلى القسم الشمالي من شبكة حمص–حماة سنة ٢٠٢٠",
+      "axis": "water",
+      "also": [
+        "administration"
+      ],
+      "period": "recent",
+      "topic": "تأهيل الريّ وقياس أثره في نطاق الرستن",
+      "scope": "ريف الرستن، الجزء الشمالي من شبكة حمص–حماة",
+      "summary": "يوثق تقييم برنامج صغار المزارعين استعادة مياه الريّ في نطاق يخدم عشرين قرية، ويبين كيف دُرس الأثر في موسمين متعاقبين.",
+      "related": [
+        "homs-hama-main-irrigation-canal",
+        "homs-summer-irrigation-atlas-1985-2010",
+        "rastan-water-users-associations-2023",
+        "rastan-seasonal-crops-after-irrigation",
+        "north-homs-irrigation-land-leases-2020"
+      ],
+      "focus": "أي القرى والفروع شملها تأهيل القسم الشمالي، وكيف وُزعت مساحة الخدمة المعلنة؟",
+      "question": "rastan-northern-irrigation-rehabilitation-2020-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "area",
+          "title": "نطاق الشبكة المؤهلة",
+          "text": "يحدد فهرس التقييم نطاق العمل بالقسم الشمالي من شبكة حمص–حماة. ويؤرخ العرض المؤسسي اكتمال التأهيل إلى سنة ٢٠٢٠، ويقدر الأرض التي عادت إليها الخدمة بنحو ١١ ألف هكتار موزعة على عشرين قرية.",
+          "refs": [
+            "fao-rastan-rehab-evaluation-2023",
+            "fao-rastan-rehab-field-update-2023"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "measurement",
+          "title": "الموسمان ومصادر القياس",
+          "text": "عرض الباحثون قياسًا تناول موسمي الزرع الشتوي والصيفي، وجمعوا مقابلات ونقاشات ميدانية وبيانات أرضية واستشعارًا عن بعد. تُقرأ الأرقام في حدود المساحات والفترات التي تناولها التقييم.",
+          "refs": [
+            "fao-rastan-rehab-field-update-2023"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "maps",
+          "title": "حدود الخدمة على الخرائط",
+          "text": "تتيح تسمية نطاق الرستن وصل الدراسة بتاريخ شبكة حمص–حماة. ويحتاج تعيين كل قرية ومساحة كل فرع إلى خرائط التنفيذ وجداول التوزيع.",
+          "refs": [
+            "fao-rastan-rehab-evaluation-2023",
+            "orontes-atlas-homs-hama-irrigation"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-water-users-associations-2023",
+      "title": "جمعيات مستخدمي مياه الريّ في الرستن سنة ٢٠٢٣",
+      "axis": "institutions",
+      "also": [
+        "water",
+        "administration"
+      ],
+      "period": "recent",
+      "topic": "تنظيم توزيع المياه وصيانة الفروع",
+      "scope": "الأراضي المخدومة من شبكة الرستن المؤهلة",
+      "summary": "يصف تقرير شباط ٢٠٢٣ مهام ست جمعيات مستخدمين في صيانة شبكة الرستن وتشغيلها وتوزيع الماء وفق جداول.",
+      "related": [
+        "rastan-northern-irrigation-rehabilitation-2020",
+        "homs-gardeners-irrigation-professional-organization"
+      ],
+      "focus": "ما أسماء الجمعيات الست المؤسسة وما نطاق كل منها وقواعد توزيع السقي فيها؟",
+      "question": "rastan-water-users-associations-2023-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "scope",
+          "title": "ست جمعيات قائمة وقت النشر",
+          "text": "عدّ عرض المنظمة ست جمعيات تغطي ١٥٢٣ هكتارًا. كما ذكر ست عشرة جمعية أخرى بصيغة الإعداد. تثبت العبارة عدد الجمعيات القائمة ساعة النشر وحدود المساحة التي نسبها العرض إليها.",
+          "refs": [
+            "fao-rastan-rehab-field-update-2023"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "duties",
+          "title": "الصيانة ومواعيد السقي",
+          "text": "يضع العرض التشغيل والصيانة وتوزيع الماء في نطاق مهام الجمعيات، ويذكر جداول للسقي أُعدت لهذا الغرض. ويضع التقييم هذه المهام في إطار إدارة شبكة أُعيد تأهيلها.",
+          "refs": [
+            "fao-rastan-rehab-field-update-2023",
+            "fao-rastan-rehab-evaluation-2023"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "rules",
+          "title": "بحث اللوائح والقرى المشمولة",
+          "text": "تتيح دراسة تنظيم البساتين التاريخية المقارنة بين آليات ترتيب مواعيد السقي في سياقين. وتبقى أسماء الجمعيات الجديدة ونطاق كل جمعية وسند صلاحيتها بحاجة إلى لوائحها أو وثيقة إنشائها.",
+          "refs": [
+            "fao-rastan-rehab-field-update-2023",
+            "boissiere-gardens"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-seasonal-crops-after-irrigation",
+      "title": "موسما الزراعة في الرستن بعد استعادة مياه الريّ",
+      "axis": "daily",
+      "also": [
+        "water",
+        "trade"
+      ],
+      "period": "recent",
+      "topic": "تغيّر الزرع الصيفي والعمل الزراعي الموسمي",
+      "scope": "الأراضي المدروسة في نطاق شبكة الرستن",
+      "summary": "يقارن العرض الميداني مساحات الزرع الصيفي والشتوي وإنتاج خضر الموسم في الأراضي المشمولة بالتقييم.",
+      "related": [
+        "rastan-northern-irrigation-rehabilitation-2020",
+        "homs-summer-irrigation-atlas-1985-2010",
+        "north-homs-irrigation-land-leases-2020"
+      ],
+      "focus": "كيف اختلف تعاقب المحاصيل والريّ بين القرى التي شملها التقييم؟",
+      "question": "rastan-seasonal-crops-after-irrigation-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "crops",
+          "title": "أسماء المزروعات والموسم",
+          "text": "يذكر العرض الذرة والسمسم ودوار الشمس والخضروات في الموسم الصيفي، ويسمي القمح والشعير والبقول في الشتاء. ويورد البطاطا في سياق المحاصيل التي أمكن زرعها بالري في الفترة بين الموسمين.",
+          "refs": [
+            "fao-rastan-rehab-field-update-2023"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "yield",
+          "title": "الدونم وحدة حساب الإنتاج",
+          "text": "ينقل التقرير ارتفاع متوسط محصول الخضر الصيفية من ٣٥٧ إلى ١٠٩٠ كغ للدونم في القياس الذي يعرضه. ويعطي تقديرًا مستقلًا لتغير المساحة الشتوية مستندًا إلى بيانات الاستشعار عن بعد.",
+          "refs": [
+            "fao-rastan-rehab-field-update-2023"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "plots",
+          "title": "طلب جداول القرية والمحصول",
+          "text": "تظهر المحاصيل في العرض على مستوى منطقة الدراسة. وتبقى تفاصيل تعاقب المحاصيل القطعةَ بعد القطعة وأثر اختلاف ظروف الموسم بحاجة إلى سجلات قياس أضيق.",
+          "refs": [
+            "fao-rastan-rehab-field-update-2023",
+            "fao-rastan-rehab-evaluation-2023"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-bridge-travellers-and-photo",
+      "title": "عبور العاصي عند الرستن بين نصوص الرحالة وصورة نحو ١٩١٨",
+      "axis": "services",
+      "also": [
+        "urban",
+        "memory"
+      ],
+      "period": "ottoman",
+      "topic": "الجسر على طريق حمص إلى حماة وحلب",
+      "scope": "معبر العاصي عند الرستن",
+      "summary": "تصف رحلتان معبر العاصي وتذكران الرستن على مرتفع مجاور. وتوثق صورة متأخرة عبور سيارة ومارّة عند الموضع الذي تسميه بطاقتها جسر الرستن.",
+      "related": [
+        "rastan-noria-1930-aqueduct",
+        "homs-rastan-cadastre-levelling-1935",
+        "rastan-tekke-hospitality-evliya",
+        "rastan-river-mosaic-boat-and-bridge",
+        "rastan-railway-relocation-records"
+      ],
+      "focus": "أي أجزاء معبر الرستن تعود إلى مراحل البناء التي سبقت الصورة المؤرخة نحو ١٩١٨؟",
+      "question": "rastan-bridge-travellers-and-photo-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "travellers",
+          "title": "المعبر بين النهر والقرية",
+          "text": "يضع نص الرحلة المنقول عن أوليا جلبي جسرًا على العاصي قرب مرتفع القرية. ويصف المكناسي عبور جسر الرستن ليلًا على طريق حماة في أواخر القرن الثامن عشر.",
+          "refs": [
+            "alaraby-evliya-rastan-bridge-tekke",
+            "miknasi-rastan-night-crossing"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "vehicle",
+          "title": "عابرون في صورة فوتوغرافية",
+          "text": "تظهر في السالب B03272 سيارة وأشخاص عند جانب الطريق. وتربط بطاقة الصورة هذا المعبر بطريق حلب وتؤرخه نحو سنة ١٩١٨.",
+          "refs": [
+            "awm-rastan-bridge-b03272"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "alignment",
+          "title": "تعيين الجسر المصوّر ومراحل بنائه",
+          "text": "يضبط كل شاهد موضعًا للعبور في زمنه. وتحتاج نسبة جسم الجسر الظاهر في الصورة إلى مرحلة سابقة إلى مخططات ومقاطع تبين البناء والإصلاح وتغيّر الطريق.",
+          "refs": [
+            "awm-rastan-bridge-b03272",
+            "alaraby-evliya-rastan-bridge-tekke",
+            "miknasi-rastan-night-crossing"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-tekke-hospitality-evliya",
+      "title": "تكية الرستن في وصف أوليا جلبي وخبر المزار عند المكناسي",
+      "axis": "institutions",
+      "also": [
+        "daily",
+        "services"
+      ],
+      "period": "ottoman",
+      "topic": "الإيواء والإطعام على الطريق",
+      "scope": "الرستن، جوار الجامع في وصف الرحلة",
+      "summary": "ينقل وصف أوليا جلبي خبر تكية تؤوي الفقراء والدراويش وأبناء السبيل قرب جامع الرستن، ويضيف المكناسي رواية محلية لاحقة عن المزار.",
+      "related": [
+        "rastan-bridge-travellers-and-photo",
+        "homs-al-fahm-waqf-garden-water-1810"
+      ],
+      "focus": "أي وقف أو حساب يصف تكية الرستن ومصادر الإنفاق على ضيافتها؟",
+      "question": "rastan-tekke-hospitality-evliya-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "hostel",
+          "title": "التكية قرب الجامع",
+          "text": "يصف النص المنقول عن أوليا جلبي تكية بجوار جامع الرستن، ويذكر الإيواء والإطعام ويعدد فئات من كانوا يقصدونها. ويظهر خبرها في سياق المرور على طريق حمص وحماة.",
+          "refs": [
+            "alaraby-evliya-rastan-bridge-tekke"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "shrine",
+          "title": "زيارة المزار في أخبار الطريق",
+          "text": "ينسب الرحالتان إلى أهل المكان قولًا عن مزار أبي يزيد البسطامي في الرستن. يميز العرض بين ذكر الزيارة في رواية الطريق ووصف التكية الذي انفرد به النقل عن أوليا جلبي هنا.",
+          "refs": [
+            "alaraby-evliya-rastan-bridge-tekke",
+            "miknasi-rastan-night-crossing"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "deed",
+          "title": "طلب سند إدارة التكية",
+          "text": "تساعد صياغة الرحلة في البحث عن معالم الجامع والتكية. ويحتاج تعيين الجهة القائمة على الإطعام أو الأموال التي أنفقت عليه إلى قيد وقف أو حساب مؤرخ.",
+          "refs": [
+            "alaraby-evliya-rastan-bridge-tekke"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "khalil-droubi-qafilah-preservation-2026",
+      "title": "صحيفة «القافلة» في مشروع رقمنة صحافة حمص",
+      "axis": "memory",
+      "also": [
+        "people",
+        "institutions"
+      ],
+      "period": "recent",
+      "topic": "حفظ سلسلة الأعداد التي تحمل اسم خليل الدروبي",
+      "scope": "أرشيف صحافة حمص ونسخ القافلة المفهرسة",
+      "summary": "يضيف إعلان مديرية إعلام حمص شاهدًا حديثًا لمسار حفظ «القافلة». ويصل البحث بين برنامج الرقمنة وما يشهد به عددان يحملان اسم خليل الدروبي.",
+      "related": [
+        "khalil-droubi-qafilah-1952",
+        "homs-qafilah-commercial-advertisements",
+        "homs-national-library-first-decade"
+      ],
+      "focus": "أي أعداد من «القافلة» حُفظت، وأين يبدأ وينتهي ورود اسم خليل الدروبي في ترويستها؟",
+      "question": "khalil-droubi-qafilah-preservation-2026-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "inventory",
+          "title": "من جمع المجلدات إلى التصوير",
+          "text": "تؤرخ متابعة سانا بداية مشروع المديرية إلى حزيران ٢٠٢٥. ويصف التقرير جرد نحو ٢٥٠ مجلدًا من رصيد الصحف الورقية وترتيب المواد تمهيدًا لتصويرها.",
+          "refs": [
+            "sana-homs-press-digitization-march-2026"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "announcement",
+          "title": "القافلة في إعلان تشرين الثاني",
+          "text": "سمت مديرية الإعلام «القافلة» عند إعلان استمرار العمل على رقمنة أعدادها، وذكرت أن التصفح والتحميل عبر موقع «صحف سوريا» كانا قيد الإعداد يوم نشر الخبر.",
+          "refs": [
+            "homs-media-qafilah-digitization-2026"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "run",
+          "title": "متابعة امتياز خليل الدروبي عبر الأعداد",
+          "text": "تسمي ترويستا ٢٥ و٢٦ نيسان ١٩٥٢ خليل الدروبي صاحب الامتياز المسؤول. وتتيح معرفة الأعداد المتاحة مستقبلًا البحث عن أول ظهور لهذا الوصف أو أي تغيير في الترويسة.",
+          "refs": [
+            "qafilah-april-1952-mastheads",
+            "homs-media-qafilah-digitization-2026"
+          ],
+          "grade": "original"
+        }
+      ]
+    },
+    {
+      "id": "fawaz-akhras-early-medical-publications",
+      "title": "فواز الأخرس في سجل نشر طبي بين ١٩٨١ و١٩٨٢",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط الاسم المهني بصفحات النشر الأصلية",
+      "scope": "حمص في بطاقة الترجمة؛ الدوريات الطبية في سجل النشر",
+      "summary": "تضيف ورقتان أصليتان سجلًا زمنيًا مبكرًا لاسم فواز الأخرس ومشاركته العلمية، وتوضعان إلى جانب قيد مولده في حمص.",
+      "related": [
+        "anas-akhras-homs-september-2013",
+        "abdulbasit-akhras-municipal-1954"
+      ],
+      "focus": "ما أقدم مادة منشورة توثّق تعليم فواز الأخرس في حمص وتصل مراحل سيرته؟",
+      "question": "fawaz-akhras-early-medical-publications-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "japan",
+          "title": "بحث مشترك سنة ١٩٨١",
+          "text": "تسجل صفحة الدورية الطبية اليابانية اسم Fawaz Akhras إلى جانب Anthony Rickards في بحث عن تخطيط القلب. ويحمل القيد رقم المجلد والعدد ومدى صفحات العمل.",
+          "refs": [
+            "jstage-akhras-rickards-qt-1981"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "britain",
+          "title": "الاسم في ورقة منشورة سنة ١٩٨٢",
+          "text": "تثبت الصفحة المصورة من المجلة الطبية البريطانية اسم Fawaz Akhras في عمل جماعي. وتتيح تسمية المؤلف وجهته مقارنة القيد بالعمل المنشور في العام السابق.",
+          "refs": [
+            "bmj-akhras-early-exercise-paper-1982",
+            "jstage-akhras-rickards-qt-1981"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "homs",
+          "title": "قرينة حمص في بطاقة السيرة",
+          "text": "ينسب فهرس الذاكرة السورية مولده إلى حمص. وتوثق الأوراق المنشورة عمله العلمي؛ ويتطلب وصل سيرته بأسماء أخرى في سجلات الأسرة مادة تسمّي الآباء أو تذكر صلة محددة.",
+          "refs": [
+            "fawaz-akhras-syrian-memory",
+            "jstage-akhras-rickards-qt-1981",
+            "bmj-akhras-early-exercise-paper-1982"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "upper-orontes-field-walls-qattina",
+      "title": "حدود الحقول الحجرية والمستوطنات غرب بحيرة قطّينة",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "water"
+      ],
+      "period": "ancient",
+      "topic": "قراءة المسح الأثري لنظام الحقول",
+      "scope": "ضفة بحيرة قطّينة الغربية، نطاق مسح أعالي العاصي",
+      "summary": "يربط مسح أعالي العاصي بين بقايا تقسيم الحقول وعدد من مواضع الاستيطان، ويبحث في حدود تأريخ الشبكة من اللقى والتوزيع المكاني.",
+      "related": [
+        "upper-orontes-channel-nabi-noah-shr14",
+        "upper-orontes-tells-and-offsite"
+      ],
+      "focus": "أي جدران الحقول يمكن وصلها زمنيًا بطور موثق من أطوار السكن؟",
+      "question": "upper-orontes-field-walls-qattina-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "walls",
+          "title": "شبكات تقسيم الأرض",
+          "text": "يعرض المسح جدرانًا تقسم مساحات من الأرض في جوار البحيرة، ويقابل أشكالها في القراءة الجوية بسمات شوهدت ميدانيًا. ويسمح تكرار بعض الخطوط بتتبع وحدات متجاورة ضمن المشهد الزراعي.",
+          "refs": [
+            "philip-bradbury-orontes-field-walls"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "villages",
+          "title": "العلاقة بمواضع السكن",
+          "text": "تناقش الدراسة موقع المستوطنات الريفية إزاء تجمعات جدران الحقول، وتستخدم مواد المسح لتقييد مراحل نشاطها. ويتعلق التأريخ بالمساحات التي عاينها الفريق وبنوع اللقى التي سُجلت فيها.",
+          "refs": [
+            "philip-bradbury-orontes-field-walls"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "sequence",
+          "title": "زمن الجدار واستعمال الأرض",
+          "text": "يتطلب ضبط أول بناء لبعض الجدران وتأريخ فترات تجديدها مقاطع تربط أساس الجدار بأرضية مؤرخة. وتقابل مثل هذه المقاطع بما تعطيه اللقى المتناثرة عن تاريخ استيطان الجوار.",
+          "refs": [
+            "philip-bradbury-orontes-field-walls"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-roman-mosaic-disclosure-2022",
+      "title": "فسيفساء الرستن الرومانية في إعلان تشرين الأول ٢٠٢٢",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "memory"
+      ],
+      "period": "late-antique",
+      "topic": "الجزء المعروض من أرضية فسيفساء ومراحل التعرف إليها",
+      "scope": "الرستن، موضع التنقيب المعلن في الوسط العمراني",
+      "summary": "توضح تغطيات الإعلان ما كُشف للجمهور في تشرين الأول ٢٠٢٢، وتحفظ التمييز بين تواريخ التعرف المرويّة ومعاينة أعمال التنقيب.",
+      "related": [
+        "upper-orontes-tells-and-offsite",
+        "rastan-river-mosaic-boat-and-bridge"
+      ],
+      "focus": "أي جزء من مخطط البناء يضم اللوحات المعلنة سنة ٢٠٢٢ وكيف وُثِّقت طبقته؟",
+      "question": "rastan-roman-mosaic-disclosure-2022-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "panels",
+          "title": "المساحة والمشاهد وقت العرض",
+          "text": "قدرت تغطية الإعلان مساحة الجزء الظاهر بنحو ١٢٠ مترًا مربعًا. ونقلت عن مدير التنقيب همام سعد تعريفه لبعض المشاهد بموضوعات من حكايات طروادة والأمازون.",
+          "refs": [
+            "ap-rastan-mosaic-october-2022",
+            "enab-baladi-rastan-mosaic-chronology-2022"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "dates",
+          "title": "سنوات معرفة الموقع والكشف عنه",
+          "text": "ذكر تحقيق محلي رواية عن مشاهدة الأرضية سنة ٢٠١٧، ونقل عن مسؤول الآثار في حمص علم المديرية بها في أواخر ٢٠١٨. وتثبت تغطية تشرين الأول ٢٠٢٢ عرض الأرضية من فريق التنقيب أمام الصحافة.",
+          "refs": [
+            "enab-baladi-rastan-mosaic-chronology-2022",
+            "ap-rastan-mosaic-october-2022"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "building",
+          "title": "وظيفة البناء الأصلية",
+          "text": "تعرض التغطيات موضع العثور وظروف كشف الأرضية، وتبقى وظيفة الفراغ المعماري وتتابع زينته بحاجة إلى مخطط طبقي ونشر أثري مفصل.",
+          "refs": [
+            "ap-rastan-mosaic-october-2022",
+            "enab-baladi-rastan-mosaic-chronology-2022"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-river-mosaic-boat-and-bridge",
+      "title": "المركب والجسر في فسيفساء نهرية من الرستن",
+      "axis": "archaeology",
+      "also": [
+        "water",
+        "urban"
+      ],
+      "period": "ancient",
+      "topic": "صور المراكب والمشهد الحضري في الفسيفساء",
+      "scope": "الرستن القديمة، القطعة التي تناولتها القراءات المنشورة",
+      "summary": "تعرض قراءتان مركبًا وجسرًا وبناءً في فسيفساء من الرستن. وتفتحان سؤالًا عن عناصر المشهد التي سمحت بقراءته على أنه تصوير للعاصي.",
+      "related": [
+        "rastan-roman-mosaic-disclosure-2022",
+        "rastan-bridge-travellers-and-photo"
+      ],
+      "focus": "ما رقم جرد قطعة المركب والجسر، ومتى نُقلت من موضع العثور؟",
+      "question": "rastan-river-mosaic-boat-and-bridge-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "boat",
+          "title": "ركاب المركب في وصف القطعة",
+          "text": "يعرض ملخص كتاب عبد الرحمن أيوب قاربًا صغيرًا وركابه، ويميز في الوصف أطفالًا مجنحين وشخصين يعملان في المركب، إلى جانب جسر وأبنية تملأ المشهد.",
+          "refs": [
+            "alrastan-ayyub-book-river-mosaic"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "bridge",
+          "title": "جسر بين برجين",
+          "text": "يعرض باسكال أرنو الجسر الخشبي بين برجين ضمن مقارنته لصور المداخل والمعابر. ويورد تعرف باحثين على العاصي في المجرى المصور، بصيغة إحالة إلى تأويل المشهد.",
+          "refs": [
+            "arnaud-rastan-boat-mosaic-2019",
+            "alrastan-ayyub-book-river-mosaic"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "catalogue",
+          "title": "موضع القطعة في سجل المتحف",
+          "text": "يساعد اقتران القارب بالجسر في تعيين رقم القطعة عند مراجعة سجل الآثار. ويحتاج تاريخ استخراجها ومسار حفظها ومقارنة تفاصيل صورتها إلى بطاقة الجرد والنشر الأول.",
+          "refs": [
+            "arnaud-rastan-boat-mosaic-2019",
+            "alrastan-ayyub-book-river-mosaic"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-national-library-first-decade",
+      "title": "العقد الأول لدار الكتب الوطنية في حمص",
+      "axis": "institutions",
+      "also": [
+        "daily",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "نشأة مكتبة عامة وقراءة إحصاء مجموعاتها",
+      "scope": "حمص، دار الكتب الوطنية",
+      "summary": "تؤرخ دراسة «نهضة حمص» لنشأة الدار في ١٩٤٧، وتشير إلى حجم مجموعاتها وحركة روادها في أواخر عقدها الأول.",
+      "related": [
+        "homs-club-sao-paulo-library-jaliah",
+        "khalil-droubi-qafilah-preservation-2026",
+        "sami-droubi-dostoevsky-cairo-1967-edition"
+      ],
+      "focus": "أين حُفظت محاضر إنشاء الدار وفهارس مجموعاتها وإحصاءات الرواد الأولى؟",
+      "question": "homs-national-library-first-decade-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "foundation",
+          "title": "تأريخ إنشاء الدار",
+          "text": "يضع مقتطف الدراسة إنشاء دار الكتب الوطنية في سنة ١٩٤٧، ضمن مؤسسات الثقافة والتعليم في حمص. ويرد التاريخ في بند يصف دور المكتبة في جمع القرّاء وذوي الاهتمام بالمعرفة.",
+          "refs": [
+            "machreq-nahdat-homs-library-1947-1957"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "volumes",
+          "title": "حجم الرصيد وحركة الرواد سنة ١٩٥٧",
+          "text": "يورد المقتطف تقديرًا يقارب عشرين ألف مجلد وخمسين ألفًا من الرواد سنويًا. ويحتاج لفظ الرواد إلى سجل معاصر يبين إن كانت وحدة العد زيارةً أو اشتراكًا أو غير ذلك.",
+          "refs": [
+            "machreq-nahdat-homs-library-1947-1957"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "inventory",
+          "title": "طلب السجل الإداري والفهرس",
+          "text": "يحيل المقتطف إلى مرجعين ضمن فقرة الدار. يتيح الرجوع إليهما التحقق من نوع الإحصاء والبحث عن قوائم الإهداء والاشتراك في سنوات الإنشاء.",
+          "refs": [
+            "machreq-nahdat-homs-library-1947-1957"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-dam-plan-and-completion",
+      "title": "سدّ الرستن بين أبعاد المشروع وقياس الأعمال المنجزة",
+      "axis": "water",
+      "also": [
+        "administration"
+      ],
+      "period": "modern",
+      "topic": "قراءة السدّ في وثيقتين متعاقبتين",
+      "scope": "العاصي عند الرستن، مشروع السد المرتبط بريّ الغاب",
+      "summary": "تعطي طبعة سنة ١٩٥٤ أبعادًا متوقعة لسد الرستن، ثم تسجل محاضرات ١٩٦٠–١٩٦١ أبعادًا مختلفة وتوضح ما يدخل في حساب الطول.",
+      "related": [
+        "qattina-dam-phases",
+        "homs-hama-main-irrigation-canal",
+        "rastan-fajr-waterfall-power-history",
+        "rastan-submerged-building-memory-2017",
+        "rastan-railway-relocation-records"
+      ],
+      "focus": "أي تعريف للطول والارتفاع استُخدم في وثائق إنجاز سد الرستن؟",
+      "question": "rastan-dam-plan-and-completion-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "draft",
+          "title": "أبعاد المشروع سنة ١٩٥٤",
+          "text": "يعرض كتاب سورية ولبنان المشروع بصيغة ما تقرر إنشاؤه، ويذكر للسد طولًا متوقعًا قدره ٤٠٠ متر وارتفاعًا مقداره ٥٦ مترًا. ويربطه بتخزين جزء من المياه اللازمة لريّ أراضٍ في الغاب والعشارنة.",
+          "refs": [
+            "aco-syria-lebanon-rastan-dam-1954"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "count",
+          "title": "قياس يتضمن الجسر",
+          "text": "تورد محاضرات جامعة دمشق طولًا مقداره ٤٤٦ مترًا، وتصرّح بدخول الجسر التابع للأعمال في هذا القياس، كما تعطي ارتفاعًا مقداره ٦٩ مترًا.",
+          "refs": [
+            "aco-damascus-lectures-rastan-dam-1960-61"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "difference",
+          "title": "مقابلة تعريف الأطوال والمناسيب",
+          "text": "يختلف الرقمان في الطول والارتفاع بين وصف المشروع ووصف ما أُنجز. ويحتاج مقدار ما تغيّر أثناء التنفيذ إلى دفتر القياس ومناسيب المرجع وتعريف الجزء المحتسب في كل وثيقة.",
+          "refs": [
+            "aco-syria-lebanon-rastan-dam-1954",
+            "aco-damascus-lectures-rastan-dam-1960-61"
+          ],
+          "grade": "conflicting"
+        }
+      ]
+    },
+    {
+      "id": "rastan-fajr-waterfall-power-history",
+      "title": "كهرباء شلّال الفجر ومحطة سدّ الرستن في وثيقتين",
+      "axis": "services",
+      "also": [
+        "water",
+        "urban"
+      ],
+      "period": "modern",
+      "topic": "التوليد المائي في تاريخ خدمات المنطقة",
+      "scope": "العاصي قبيل الرستن وموقع محطة السد",
+      "summary": "يذكر كتاب سنة ١٩٥٤ توليد الكهرباء من شلال الفجر، وتعطي محاضرات مطلع الستينيات خبرًا عن اكتمال أشغال محطة مرتبطة بالسد.",
+      "related": [
+        "rastan-dam-plan-and-completion",
+        "abdulhamid-droubi-canal-maintenance-and-water-plan",
+        "rastan-submerged-building-memory-2017"
+      ],
+      "focus": "متى بدأت كل منشأة توليد عملها، وما الاسم الذي استعملته سجلات الكهرباء لكل واحدة؟",
+      "question": "rastan-fajr-waterfall-power-history-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "fajr",
+          "title": "محطة قائمة في خبر سنة ١٩٥٤",
+          "text": "يذكر كتاب سورية ولبنان توليد الكهرباء من شلال الفجر قبيل الرستن ضمن الأعمال التي تحققت. ويجعل نقل منشأة التوليد وزيادة إنتاج الكهرباء ضمن وصف مشروع السد المرتقب.",
+          "refs": [
+            "aco-syria-lebanon-rastan-dam-1954"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "opening",
+          "title": "اكتمال الأعمال قبل التشغيل",
+          "text": "تسجل محاضرات العام الجامعي ١٩٦٠–١٩٦١ اكتمال أشغال محطة توليد الكهرباء. وتضع بدء تشغيلها في صيغة الانتظار، مما يحدد المرحلة التي كان الكاتب يصفها.",
+          "refs": [
+            "aco-damascus-lectures-rastan-dam-1960-61"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "records",
+          "title": "دفاتر تشغيل المنشأتين",
+          "text": "تضبط الوثيقتان أطوارًا من تاريخ الخدمة في زمنين. وتبقى أسماء المشغلين والتاريخ الأول لإمداد الشبكة من كل محطة بحاجة إلى دفاتر استلام أو تقارير إنتاج مؤرخة.",
+          "refs": [
+            "aco-syria-lebanon-rastan-dam-1954",
+            "aco-damascus-lectures-rastan-dam-1960-61"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-submerged-building-memory-2017",
+      "title": "بناء ظهر عند انخفاض مياه بحيرة الرستن في خبر سنة ٢٠١٧",
+      "axis": "memory",
+      "also": [
+        "services",
+        "water"
+      ],
+      "period": "recent",
+      "topic": "ذاكرة منشآت قديمة غمرتها البحيرة",
+      "scope": "بحيرة سد الرستن؛ قرب خربة البللور بحسب الرواية",
+      "summary": "تنقل تغطية مصورة خبر ظهور بقايا مبنى عند انخفاض الماء، وتورد رواية محلية تربطه بتوليد الكهرباء قبل إقامة سد الرستن.",
+      "related": [
+        "rastan-fajr-waterfall-power-history",
+        "rastan-dam-plan-and-completion",
+        "rastan-noria-1930-aqueduct"
+      ],
+      "focus": "أي مخطط سابق للغمر يحدد المبنى الذي ظهر في الصور ويصف وظيفته؟",
+      "question": "rastan-submerged-building-memory-2017-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "exposure",
+          "title": "عودة بقايا البناء إلى المشهد",
+          "text": "نشر التقرير صورًا لبقايا ظهرت عند انخفاض الماء. وحدد الشهود الذين نقل عنهم الموقع بقرب خربة البللور في ذاكرة المنطقة.",
+          "refs": [
+            "zaman-rastan-submerged-building-2017"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "claim",
+          "title": "سند رواية الوظيفة",
+          "text": "تنسب المصادر المحلية في الخبر للبقايا وظيفة تتصل بتوليد الكهرباء. ويثبت كتاب سنة ١٩٥٤ وجود مشروع توليد قرب الرستن قبل إنشاء السد، وتحتاج نسبة البقايا بعينها إلى شاهد موضعي.",
+          "refs": [
+            "zaman-rastan-submerged-building-2017",
+            "aco-syria-lebanon-rastan-dam-1954"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "match",
+          "title": "مقارنة الصور بخريطة سابقة للغمر",
+          "text": "يتطلب وصل البناء بصورة أو مخطط قديم تعيين واجهاته وخط النهر ومعالم الجوار كما كانت قبل نشوء البحيرة. ويمكن عندئذ مراجعة تاريخ البناء والاستعمال المسندين في الروايات.",
+          "refs": [
+            "zaman-rastan-submerged-building-2017",
+            "aco-damascus-lectures-rastan-dam-1960-61"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "north-homs-irrigation-land-leases-2020",
+      "title": "ضمان الأرض الزراعية وكلفة السقاية في شهادات من ريف حمص سنة ٢٠٢٠",
+      "axis": "trade",
+      "also": [
+        "daily",
+        "water"
+      ],
+      "period": "recent",
+      "topic": "الإيجار الزراعي عند تغير مورد السقي",
+      "scope": "روايات من تلبيسة والرستن وسهل الفرحانية",
+      "summary": "يسجل عدد أيلول ٢٠٢٠ أثر الانقطاع وعودة الماء التجريبية، كما وصفه مزارعون ومهندسون تحدثوا عن الإيجار والضخ وبيع المحصول.",
+      "related": [
+        "rastan-northern-irrigation-rehabilitation-2020",
+        "rastan-seasonal-crops-after-irrigation"
+      ],
+      "focus": "أي عقود أو سجلات من ٢٠١٩–٢٠٢١ تكشف تغير ضمان الأراضي بحسب مصدر سقيها؟",
+      "question": "north-homs-irrigation-land-leases-2020-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "rent",
+          "title": "أجرة ضمان الأرض",
+          "text": "تنقل الجريدة إفادة مهندس زراعي من تلبيسة عن استئجاره أراضي إضافية وارتفاع أجور الضمان مع بدء عودة الماء التجريبية. يُنسب هذا التغير إلى التجربة التي وصفها المصدر.",
+          "refs": [
+            "syrianprints-enab-baladi-rastan-irrigation-2020"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "pumping",
+          "title": "كلفة الماء عند غياب ماء القناة",
+          "text": "تصف الشهادات اعتماد بعض المزارعين على ضخ مياه الآبار بالمولدات خلال الانقطاع. ويعود تقرير التأهيل إلى أثر وقود الضخ في نفقات الزراعة، ويربط توفر مياه الشبكة بتغير هذا البند.",
+          "refs": [
+            "syrianprints-enab-baladi-rastan-irrigation-2020",
+            "fao-rastan-rehab-field-update-2023"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "prices",
+          "title": "مقابلة رواية الضمان بالعقود",
+          "text": "تدل الشهادات على الصلة التي رآها المتحدثون بين السقاية وكلفة زراعة الأرض وتأجيرها. ويحتاج تقدير مقدار تغير الأجرة إلى عقود أو سجلات متعددة ومساحات محددة.",
+          "refs": [
+            "syrianprints-enab-baladi-rastan-irrigation-2020"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "sami-droubi-dostoevsky-cairo-1967-edition",
+      "title": "سامي الدروبي في قيد طبعة القاهرة لأعمال دوستويفسكي سنة ١٩٦٧",
+      "axis": "people",
+      "also": [
+        "institutions"
+      ],
+      "period": "modern",
+      "topic": "توثيق الترجمة وسلسلة طبعاتها",
+      "scope": "حمص في سيرة المترجم؛ القاهرة في سجل النشر",
+      "summary": "يسمي فهرس مكتبة قسنطينة سامي الدروبي مترجمًا لجزء صدر في القاهرة سنة ١٩٦٧، وتحفظ طبعة لاحقة بيان اللغة التي نقل عنها وتاريخ الطبعة الأولى.",
+      "related": [
+        "sami-misbah-droubi-loom-translation",
+        "homs-national-library-first-decade"
+      ],
+      "focus": "ما تواريخ الإيداع وصفحات العنوان التي توثق نشر كل جزء من ترجمة سامي الدروبي؟",
+      "question": "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "catalogue",
+          "title": "الجزء الأول في قيد المكتبة",
+          "text": "تسجل مكتبة جامعة الإخوة منتوري جزءًا أول من أعمال دوستويفسكي في ٥٨٥ صفحة، من نشر دار الكاتب العربي بالقاهرة سنة ١٩٦٧. وتسمي البطاقة سامي الدروبي مترجم الجزء.",
+          "refs": [
+            "umc-sami-droubi-dostoevsky-vol-one-1967"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "language",
+          "title": "اللغة المثبتة في بيانات الطبع",
+          "text": "تضع صفحة البيانات المطبوعة في النسخة الرقمية من «الإخوة كارامازوف» اسم سامي الدروبي إلى جانب الإشارة إلى النقل عن الفرنسية. وتفرق الصفحة بين طبعة القاهرة الأولى وطبعة لاحقة يرد فيها اسم دار ابن رشد.",
+          "refs": [
+            "rakhawy-droubi-dostoevsky-edition-file"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "copies",
+          "title": "تاريخ نشر كل مجلد",
+          "text": "تحدد البطاقة الجامعية سنة طبعة جزء معين، وتعطي صفحة البيانات تاريخ أولى الطبعات بصيغة عامة. ويتطلب تأريخ نشر المجلدات واحدًا واحدًا مراجعة صفحات العنوان أو إيصالات الإيداع.",
+          "refs": [
+            "umc-sami-droubi-dostoevsky-vol-one-1967",
+            "rakhawy-droubi-dostoevsky-edition-file",
+            "arab-encyclopedia-sami-droubi"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-printmaking-teaching",
+      "title": "غياث الأخرس وتعليم الحفر الطباعي بين الكلية وورش المركز",
+      "axis": "people",
+      "also": [
+        "institutions",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "سيرة التدريس وانتقال تقنيات الحفر بين الأجيال",
+      "scope": "حمص في سيرة الفنان؛ دمشق في روايات التدريس",
+      "summary": "تحدد روايتان الإطار المؤسسي لتدريس غياث الأخرس فن الحفر، وتصف مقابلته العمل في الورش والخروج للرسم خارج القاعة.",
+      "related": [
+        "ghayath-akhras-printmaking-1965",
+        "ghayath-akhras-homs-early-studios",
+        "ghayath-akhras-village-one-london-1978"
+      ],
+      "focus": "أي سجلات جامعية تثبت سنوات تدريس غياث الأخرس وأسماء مقررات الحفر والقائمين عليها؟",
+      "question": "ghayath-akhras-printmaking-teaching-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "venues",
+          "title": "كلية الفنون ومركز الفنون التشكيلية",
+          "text": "يذكر عرض تاريخ الحفر في سورية تدريسه في الكلية والمركز، ضمن توسع العمل على الخشب والمعدن وطرائق الطباعة. ويتصل هذا الجانب من سيرته بعمله الفني الذي توثقه بطاقات أعمال مؤرخة.",
+          "refs": [
+            "israk-syrian-printmaking-ghayath-teaching",
+            "dalloul-ghayath-untitled-1965-small"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "workshops",
+          "title": "الدرس في المرسم وخارجه",
+          "text": "يصف الأخرس في مقابلته الخروج إلى الطبيعة والبلدات مع الطلبة، ويذكر العمل الجماعي في ورش المركز. وترد أسماء لفنانين تعلموا في هذا المحيط، من بينهم يوسف عبدلكي وزياد دلول.",
+          "refs": [
+            "aljasrah-ghayath-akhras-printmaking-teaching"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "registers",
+          "title": "ضبط تواريخ التدريس وأسماء المدرسين",
+          "text": "تتلاقى الشهادة والمقال في بيان دور الأخرس في تدريس الحفر. ويحتاج تاريخ فتح القسم، وتعيين كل مدرس وتوزيع الحصص، إلى أدلة دراسية أو محاضر كلية مؤرخة.",
+          "refs": [
+            "aljasrah-ghayath-akhras-printmaking-teaching",
+            "israk-syrian-printmaking-ghayath-teaching"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-railway-relocation-records",
+      "title": "تغيير مسار الطريق والسكة في وثائق إنشاء سد الرستن",
+      "axis": "administration",
+      "also": [
+        "services",
+        "urban"
+      ],
+      "period": "modern",
+      "topic": "تعديل شبكات النقل مع نشوء بحيرة السد",
+      "scope": "جوار الرستن وحرفيتسه بحسب رسم الاسم في المحاضرة",
+      "summary": "يذكر كتاب سنة ١٩٥٤ خططًا لتحويل مسار السكة وتغيير الطريق، ثم يسجل وصف الأشغال أثر الغمر على جسر للسكة قرب حرفيتسه.",
+      "related": [
+        "rastan-dam-plan-and-completion",
+        "rastan-bridge-travellers-and-photo",
+        "homs-rastan-cadastre-levelling-1935"
+      ],
+      "focus": "أين كان جسر الخط الحديدي الذي غمرته البحيرة، وما تاريخ دخول الميل المحوّل في الخدمة؟",
+      "question": "rastan-railway-relocation-records-evidence",
+      "batch": 4,
+      "edition": 16,
+      "sections": [
+        {
+          "id": "planning",
+          "title": "تحويل السكة وتعديل الطريق في تصور المشروع",
+          "text": "يسمي وصف سنة ١٩٥٤ تحويل جزء من الخط الحديدي وتعديل الطريق من الرستن إلى حماة. ويعرضهما ضمن أثر المشروع على الطرق السابقة لإنشاء البحيرة.",
+          "refs": [
+            "aco-syria-lebanon-rastan-dam-1954"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "bridge",
+          "title": "جسر السكة في حساب الأشغال",
+          "text": "يذكر وصف عام ١٩٦٠–١٩٦١ وصول الغمر إلى جسر الخط الحديدي قرب موضع ترسمه الصفحة «حرفيتسه». وتورد المحاضرة الأمر في سياق زيادة ما استلزمه اختيار الموقع من أشغال.",
+          "refs": [
+            "aco-damascus-lectures-rastan-dam-1960-61"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "route",
+          "title": "حدود التحويل على مخطط النقل",
+          "text": "يتطلب وصل مسار السكة قبل الغمر بمسارها بعده تحديد الجسر على خريطة سابقة وقراءة محضر التحويل. ويُبحث كذلك عن رسم موحد لاسم الموضع في أدلة المحطات.",
+          "refs": [
+            "aco-damascus-lectures-rastan-dam-1960-61",
+            "aco-syria-lebanon-rastan-dam-1954"
           ],
           "grade": "unresolved"
         }
@@ -14145,6 +15337,228 @@
       "refs": [
         "ksu-jabajki-medieval-homs-water-passages"
       ]
+    },
+    {
+      "id": "rastan-northern-irrigation-rehabilitation-2020-evidence",
+      "title": "أي القرى والفروع شملها تأهيل القسم الشمالي، وكيف وُزعت مساحة الخدمة المعلنة؟",
+      "period": "recent",
+      "summary": "يوثق تقييم برنامج صغار المزارعين استعادة مياه الريّ في نطاق يخدم عشرين قرية، ويبين كيف دُرس الأثر في موسمين متعاقبين.",
+      "next": "تُقابل فهارس منشورات المنظمة بملاحق التقييم وخرائط الفروع وجداول مساحة القرى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fao-rastan-rehab-evaluation-2023",
+        "fao-rastan-rehab-field-update-2023",
+        "orontes-atlas-homs-hama-irrigation"
+      ]
+    },
+    {
+      "id": "rastan-water-users-associations-2023-evidence",
+      "title": "ما أسماء الجمعيات الست المؤسسة وما نطاق كل منها وقواعد توزيع السقي فيها؟",
+      "period": "recent",
+      "summary": "يصف تقرير شباط ٢٠٢٣ مهام ست جمعيات مستخدمين في صيانة شبكة الرستن وتشغيلها وتوزيع الماء وفق جداول.",
+      "next": "تُطلب بطاقات إنشاء الجمعيات ومواعيد بدء عملها ولوائحها وما نُشر من جداول الخدمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fao-rastan-rehab-field-update-2023",
+        "fao-rastan-rehab-evaluation-2023",
+        "boissiere-gardens"
+      ]
+    },
+    {
+      "id": "rastan-seasonal-crops-after-irrigation-evidence",
+      "title": "كيف اختلف تعاقب المحاصيل والريّ بين القرى التي شملها التقييم؟",
+      "period": "recent",
+      "summary": "يقارن العرض الميداني مساحات الزرع الصيفي والشتوي وإنتاج خضر الموسم في الأراضي المشمولة بالتقييم.",
+      "next": "تُطلب جداول الموسمين وأوصاف العينات، وتُراجع وحدات المساحة ومواعيد القياس لكل محصول.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fao-rastan-rehab-field-update-2023",
+        "fao-rastan-rehab-evaluation-2023"
+      ]
+    },
+    {
+      "id": "rastan-bridge-travellers-and-photo-evidence",
+      "title": "أي أجزاء معبر الرستن تعود إلى مراحل البناء التي سبقت الصورة المؤرخة نحو ١٩١٨؟",
+      "period": "ottoman",
+      "summary": "تصف رحلتان معبر العاصي وتذكران الرستن على مرتفع مجاور. وتوثق صورة متأخرة عبور سيارة ومارّة عند الموضع الذي تسميه بطاقتها جسر الرستن.",
+      "next": "تُقابل زاوية الصورة بمخططات الطرق والجسور، وتُقرأ أوصاف الرحلتين وخرائط ما قبل السد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alaraby-evliya-rastan-bridge-tekke",
+        "miknasi-rastan-night-crossing",
+        "awm-rastan-bridge-b03272"
+      ]
+    },
+    {
+      "id": "rastan-tekke-hospitality-evliya-evidence",
+      "title": "أي وقف أو حساب يصف تكية الرستن ومصادر الإنفاق على ضيافتها؟",
+      "period": "ottoman",
+      "summary": "ينقل وصف أوليا جلبي خبر تكية تؤوي الفقراء والدراويش وأبناء السبيل قرب جامع الرستن، ويضيف المكناسي رواية محلية لاحقة عن المزار.",
+      "next": "تُستقصى دفاتر الأوقاف ومحاضر الكشف على المباني، وتُراجع مقابلات أسماء الجامع والتكية في نص الرحلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alaraby-evliya-rastan-bridge-tekke",
+        "miknasi-rastan-night-crossing"
+      ]
+    },
+    {
+      "id": "khalil-droubi-qafilah-preservation-2026-evidence",
+      "title": "أي أعداد من «القافلة» حُفظت، وأين يبدأ وينتهي ورود اسم خليل الدروبي في ترويستها؟",
+      "period": "recent",
+      "summary": "يضيف إعلان مديرية إعلام حمص شاهدًا حديثًا لمسار حفظ «القافلة». ويصل البحث بين برنامج الرقمنة وما يشهد به عددان يحملان اسم خليل الدروبي.",
+      "next": "تُبنى قائمة بالأعداد وأرقامها بحسب الفهارس المتاحة، وتُقابل الترويستان بالأعداد الأقدم والأحدث ومحاضر الترخيص.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-press-digitization-march-2026",
+        "homs-media-qafilah-digitization-2026",
+        "qafilah-april-1952-mastheads"
+      ]
+    },
+    {
+      "id": "fawaz-akhras-early-medical-publications-evidence",
+      "title": "ما أقدم مادة منشورة توثّق تعليم فواز الأخرس في حمص وتصل مراحل سيرته؟",
+      "period": "modern",
+      "summary": "تضيف ورقتان أصليتان سجلًا زمنيًا مبكرًا لاسم فواز الأخرس ومشاركته العلمية، وتوضعان إلى جانب قيد مولده في حمص.",
+      "next": "تُراجع المقابلات المنشورة وسجلات المدارس المتاحة وتراجم الجهات الطبية، ويُضبط لكل شاهد الاسم والزمن ونطاق الدلالة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jstage-akhras-rickards-qt-1981",
+        "bmj-akhras-early-exercise-paper-1982",
+        "fawaz-akhras-syrian-memory"
+      ]
+    },
+    {
+      "id": "upper-orontes-field-walls-qattina-evidence",
+      "title": "أي جدران الحقول يمكن وصلها زمنيًا بطور موثق من أطوار السكن؟",
+      "period": "ancient",
+      "summary": "يربط مسح أعالي العاصي بين بقايا تقسيم الحقول وعدد من مواضع الاستيطان، ويبحث في حدود تأريخ الشبكة من اللقى والتوزيع المكاني.",
+      "next": "تُقابل رسوم المسح وأرقام المواقع وبيانات اللقى، ويُستقصى ما نشر عن المقاطع المؤرخة للجدران.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "philip-bradbury-orontes-field-walls"
+      ]
+    },
+    {
+      "id": "rastan-roman-mosaic-disclosure-2022-evidence",
+      "title": "أي جزء من مخطط البناء يضم اللوحات المعلنة سنة ٢٠٢٢ وكيف وُثِّقت طبقته؟",
+      "period": "late-antique",
+      "summary": "توضح تغطيات الإعلان ما كُشف للجمهور في تشرين الأول ٢٠٢٢، وتحفظ التمييز بين تواريخ التعرف المرويّة ومعاينة أعمال التنقيب.",
+      "next": "تُطلب تقارير مواسم التنقيب وأرقام اللوحات ومخطط توزيعها، ثم تُراجع قراءات المشاهد وفق مواضعها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ap-rastan-mosaic-october-2022",
+        "enab-baladi-rastan-mosaic-chronology-2022"
+      ]
+    },
+    {
+      "id": "rastan-river-mosaic-boat-and-bridge-evidence",
+      "title": "ما رقم جرد قطعة المركب والجسر، ومتى نُقلت من موضع العثور؟",
+      "period": "ancient",
+      "summary": "تعرض قراءتان مركبًا وجسرًا وبناءً في فسيفساء من الرستن. وتفتحان سؤالًا عن عناصر المشهد التي سمحت بقراءته على أنه تصوير للعاصي.",
+      "next": "يُراجع فهرس فسيفساء الرستن وسجل مستودعها أو عرضها، وتُقابل صورة القطعة بالحواشي المنشورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alrastan-ayyub-book-river-mosaic",
+        "arnaud-rastan-boat-mosaic-2019"
+      ]
+    },
+    {
+      "id": "homs-national-library-first-decade-evidence",
+      "title": "أين حُفظت محاضر إنشاء الدار وفهارس مجموعاتها وإحصاءات الرواد الأولى؟",
+      "period": "modern",
+      "summary": "تؤرخ دراسة «نهضة حمص» لنشأة الدار في ١٩٤٧، وتشير إلى حجم مجموعاتها وحركة روادها في أواخر عقدها الأول.",
+      "next": "تُراجع إحالتا الدراسة ٦٩–٧٠، وتُقابل مادتهما بأخبار الافتتاح وسجل الجرد والاشتراك.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "machreq-nahdat-homs-library-1947-1957"
+      ]
+    },
+    {
+      "id": "rastan-dam-plan-and-completion-evidence",
+      "title": "أي تعريف للطول والارتفاع استُخدم في وثائق إنجاز سد الرستن؟",
+      "period": "modern",
+      "summary": "تعطي طبعة سنة ١٩٥٤ أبعادًا متوقعة لسد الرستن، ثم تسجل محاضرات ١٩٦٠–١٩٦١ أبعادًا مختلفة وتوضح ما يدخل في حساب الطول.",
+      "next": "تُقابل صفحات الكتابين بدفتر الاستلام والمقاطع المؤرخة التي تصف وضع القياسات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-syria-lebanon-rastan-dam-1954",
+        "aco-damascus-lectures-rastan-dam-1960-61"
+      ]
+    },
+    {
+      "id": "rastan-fajr-waterfall-power-history-evidence",
+      "title": "متى بدأت كل منشأة توليد عملها، وما الاسم الذي استعملته سجلات الكهرباء لكل واحدة؟",
+      "period": "modern",
+      "summary": "يذكر كتاب سنة ١٩٥٤ توليد الكهرباء من شلال الفجر، وتعطي محاضرات مطلع الستينيات خبرًا عن اكتمال أشغال محطة مرتبطة بالسد.",
+      "next": "تُقابل صياغة الكتابين ونشرات التشغيل ومحاضر الاستلام الأولى لمحطة السد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-syria-lebanon-rastan-dam-1954",
+        "aco-damascus-lectures-rastan-dam-1960-61"
+      ]
+    },
+    {
+      "id": "rastan-submerged-building-memory-2017-evidence",
+      "title": "أي مخطط سابق للغمر يحدد المبنى الذي ظهر في الصور ويصف وظيفته؟",
+      "period": "recent",
+      "summary": "تنقل تغطية مصورة خبر ظهور بقايا مبنى عند انخفاض الماء، وتورد رواية محلية تربطه بتوليد الكهرباء قبل إقامة سد الرستن.",
+      "next": "تُقابل واجهات المبنى بمعالم صور ما قبل السد ومخططات إنشاء محطة مبكرة، وتُراجع نسبة خربة البللور.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-rastan-submerged-building-2017",
+        "aco-syria-lebanon-rastan-dam-1954",
+        "aco-damascus-lectures-rastan-dam-1960-61"
+      ]
+    },
+    {
+      "id": "north-homs-irrigation-land-leases-2020-evidence",
+      "title": "أي عقود أو سجلات من ٢٠١٩–٢٠٢١ تكشف تغير ضمان الأراضي بحسب مصدر سقيها؟",
+      "period": "recent",
+      "summary": "يسجل عدد أيلول ٢٠٢٠ أثر الانقطاع وعودة الماء التجريبية، كما وصفه مزارعون ومهندسون تحدثوا عن الإيجار والضخ وبيع المحصول.",
+      "next": "تُراجع تقارير الأسواق الزراعية وسجلات الجمعيات، وتُقارن الحالات بحسب القرية والمساحة ونوع الزرع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrianprints-enab-baladi-rastan-irrigation-2020",
+        "fao-rastan-rehab-field-update-2023"
+      ]
+    },
+    {
+      "id": "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
+      "title": "ما تواريخ الإيداع وصفحات العنوان التي توثق نشر كل جزء من ترجمة سامي الدروبي؟",
+      "period": "modern",
+      "summary": "يسمي فهرس مكتبة قسنطينة سامي الدروبي مترجمًا لجزء صدر في القاهرة سنة ١٩٦٧، وتحفظ طبعة لاحقة بيان اللغة التي نقل عنها وتاريخ الطبعة الأولى.",
+      "next": "تُقابل تسجيلة 88047 بتسجيلات بقية المجلدات، وتُفهرس صفحات العنوان وتواريخ الطبع والناشرين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "umc-sami-droubi-dostoevsky-vol-one-1967",
+        "rakhawy-droubi-dostoevsky-edition-file",
+        "arab-encyclopedia-sami-droubi"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-printmaking-teaching-evidence",
+      "title": "أي سجلات جامعية تثبت سنوات تدريس غياث الأخرس وأسماء مقررات الحفر والقائمين عليها؟",
+      "period": "modern",
+      "summary": "تحدد روايتان الإطار المؤسسي لتدريس غياث الأخرس فن الحفر، وتصف مقابلته العمل في الورش والخروج للرسم خارج القاعة.",
+      "next": "تُفحص أدلة الكلية السنوية ومحاضر المركز وشهادات الخريجين المنشورة بحسب السنة والمقرر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "israk-syrian-printmaking-ghayath-teaching",
+        "dalloul-ghayath-untitled-1965-small",
+        "aljasrah-ghayath-akhras-printmaking-teaching"
+      ]
+    },
+    {
+      "id": "rastan-railway-relocation-records-evidence",
+      "title": "أين كان جسر الخط الحديدي الذي غمرته البحيرة، وما تاريخ دخول الميل المحوّل في الخدمة؟",
+      "period": "modern",
+      "summary": "يذكر كتاب سنة ١٩٥٤ خططًا لتحويل مسار السكة وتغيير الطريق، ثم يسجل وصف الأشغال أثر الغمر على جسر للسكة قرب حرفيتسه.",
+      "next": "تُراجع مخططات السكك قبل المشروع وبعده، ويُبحث عن محضر يحدد موعد الانتقال للمسار الجديد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-syria-lebanon-rastan-dam-1954",
+        "aco-damascus-lectures-rastan-dam-1960-61"
+      ]
     }
   ],
   "releases": [
@@ -14222,6 +15636,11 @@
       "edition": 15,
       "count": 18,
       "notes": "بدأت الدفعة الرابعة بدراسات العاصي وبساتين حمص، ونُشرت نسختا المعاينة من سالبَي سد قطينة لسنة ١٩١٨. وتوسع ملفا الدروبي والأخرس ببحث السنديانة، وشواهد أشغال الساقية، وقيد «قرية رقم ١» في وثائق معرض لندن."
+    },
+    {
+      "edition": 16,
+      "count": 18,
+      "notes": "توسعت الدفعة الرابعة بتاريخ العاصي والرستن، وأُضيفت صورة جسر الرستن وبطاقات السد والمحطة والفسيفساء. وحُققت شواهد عن ترجمة سامي الدروبي وحفظ صحيفة خليل الدروبي وتدريس غياث الأخرس ونشر فواز الأخرس العلمي."
     }
   ]
 }

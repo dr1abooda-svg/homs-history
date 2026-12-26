@@ -403,5 +403,20 @@
     },
     "synthesis": "تقع المعاينتان قبل أعمال التعلية الحديثة، ويُطلب مخطط يحدد مواضع المخارج التي وردت في الرحلة.",
     "followup": "qattina-dam-awm-two-plates-1918-evidence"
+  },
+  {
+    "id": "rastan-dam-project-and-built-measurements",
+    "title": "أبعاد مشروع سدّ الرستن وقياسات أعماله في وثيقتين",
+    "question": "أي تعريف للطول والارتفاع استُخدم في وثائق إنجاز سد الرستن؟",
+    "left": {
+      "source": "aco-syria-lebanon-rastan-dam-1954",
+      "finding": "يعرض وصف المشروع طولًا قدره ٤٠٠ متر وارتفاعًا مقداره ٥٦ مترًا."
+    },
+    "right": {
+      "source": "aco-damascus-lectures-rastan-dam-1960-61",
+      "finding": "يسجل وصف الأشغال طولًا قدره ٤٤٦ مترًا مع الجسر وارتفاعًا مقداره ٦٩ مترًا."
+    },
+    "synthesis": "تعين الوثيقة اللاحقة حدود الطول الذي تقيسه. ويلزم دفتر المقاطع والاستلام لتعيين منشأ الفرق في كل رقم.",
+    "followup": "rastan-dam-plan-and-completion-evidence"
   }
 ]

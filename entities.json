@@ -556,13 +556,19 @@
     "summary": "شخصية عامة يذكر فهرس الذاكرة السورية أنها وُلدت في حمص سنة ١٩٤٦، وتورد صلته بالجمعية البريطانية السورية.",
     "relation": "شاهد حديث على الاسم وصلته بالمدينة. تبقى أسماء الأجيال التي قبله في سجلات مستقلة.",
     "refs": [
-      "fawaz-akhras-syrian-memory"
+      "fawaz-akhras-syrian-memory",
+      "jstage-akhras-rickards-qt-1981",
+      "bmj-akhras-early-exercise-paper-1982"
     ],
     "places": [
       "homs"
     ],
-    "articles": [],
-    "events": [],
+    "articles": [
+      "fawaz-akhras-early-medical-publications"
+    ],
+    "events": [
+      "fawaz-akhras-jstage-paper-1981"
+    ],
     "links": []
   },
   {
@@ -859,10 +865,12 @@
     "relation": "يلزم قيد الرخصة لتأريخ بداية امتيازه وتعيين اسم الأب وصلته بفروع الدروبي.",
     "refs": [
       "qafilah-april-1952-mastheads",
-      "qafilah-newspaper-catalogue"
+      "qafilah-newspaper-catalogue",
+      "homs-media-qafilah-digitization-2026"
     ],
     "articles": [
-      "khalil-droubi-qafilah-1952"
+      "khalil-droubi-qafilah-1952",
+      "khalil-droubi-qafilah-preservation-2026"
     ],
     "events": [
       "qafilah-khalil-droubi-1952"
@@ -950,13 +958,16 @@
     "summary": "مترجم وُلد في حمص سنة ١٩٢١. تسميه صفحة عنوان «النول» مترجمًا في الطبعة المحفوظة في برنستون.",
     "relation": "تسمي ترجمة الثورة والده مصباحًا. وتحتاج القرابة بأصحاب لقب الدروبي الواردين في صحيفة القافلة إلى شاهد مستقل.",
     "articles": [
-      "sami-misbah-droubi-loom-translation"
+      "sami-misbah-droubi-loom-translation",
+      "sami-droubi-dostoevsky-cairo-1967-edition"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
       "bibalex-dib-loom-droubi",
       "thawra-sami-misbah-droubi",
-      "arab-encyclopedia-sami-droubi"
+      "arab-encyclopedia-sami-droubi",
+      "rakhawy-droubi-dostoevsky-edition-file",
+      "umc-sami-droubi-dostoevsky-vol-one-1967"
     ],
     "events": [
       "droubi-translation-loom-1961"
@@ -1162,14 +1173,17 @@
       "aljasrah-ghayath-akhras-homs-studios",
       "discover-syria-homs-group-akhras-2009",
       "maia-akhras-village-one-1975",
-      "nyu-contemporary-arab-graphics-1978-finding-aid"
+      "nyu-contemporary-arab-graphics-1978-finding-aid",
+      "aljasrah-ghayath-akhras-printmaking-teaching",
+      "israk-syrian-printmaking-ghayath-teaching"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
       "ghayath-akhras-atassi-exhibition-1993",
       "ghayath-akhras-homs-early-studios",
       "ghayath-akhras-homs-group-kamel-2009",
-      "ghayath-akhras-village-one-london-1978"
+      "ghayath-akhras-village-one-london-1978",
+      "ghayath-akhras-printmaking-teaching"
     ],
     "places": [
       "homs",
