@@ -1120,6 +1120,39 @@
           }
         ]
       }
+    },
+    {
+      "id": "alaeddin-droubi-july-1920-three-dates",
+      "section": "people",
+      "profile": "alaeddin-droubi",
+      "text": "يضع غالب العيّاشي تكليف علاء الدين الدروبي في سياق ٢٦ تموز ١٩٢٠، وتورد الترجمة والقائمة المنشورتان تاريخين آخرين في حقلَي التكليف وبدء المدة.",
+      "refs": [
+        "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+        "alaeddin-droubi-biography",
+        "alaeddin-droubi-cabinet"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "question": "alaeddin-droubi-cabinet-dates-july-1920-evidence",
+        "gap": "يلزم أصل مرسوم التكليف أو بلاغ التشكيل لتعيين التاريخ الذي يدل عليه كل شاهد.",
+        "witnesses": [
+          {
+            "source": "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+            "type": "text",
+            "locator": "ص ١٢٦ المطبوعة، ص ١٣٢ الرقمية، قسم تأليف الوزارة الدروبية"
+          },
+          {
+            "source": "alaeddin-droubi-biography",
+            "type": "text",
+            "locator": "النشأة والمناصب العثمانية، وما بعد سقوط الحكم الفيصلي"
+          },
+          {
+            "source": "alaeddin-droubi-cabinet",
+            "type": "text",
+            "locator": "الفترة وقائمة تشكيل الحكومة"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1861,6 +1894,27 @@
             "source": "israk-syrian-printmaking-ghayath-teaching",
             "type": "text",
             "locator": "ص ١٨ الرقمية، فقرة غياث الأخرس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jamil-akhras-1947-agricultural-mission-record",
+      "section": "people",
+      "profile": "jamil-akhras-agriculture-tour-1947",
+      "text": "يسميه نقل خبر «ألف باء» رئيسًا للاقتصاد الوطني ضمن وفد زار المشتل الزراعي وبساتين في حمص في أيلول ١٩٤٧.",
+      "refs": [
+        "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
+      ],
+      "assessment": {
+        "grade": "single",
+        "question": "jamil-akhras-homs-agriculture-tour-1947-evidence",
+        "gap": "يُطلب قيد تعيينه أو ترجمة مؤرخة لتثبيت اسمه الكامل أو تسمية أي صلة ببقية قيود الأخرس.",
+        "witnesses": [
+          {
+            "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+            "type": "text",
+            "locator": "العدد ٧٦١٤ من «ألف باء» بحسب الحاشية ٢؛ خبر مؤرخ في ٢٣ أيلول"
           }
         ]
       }

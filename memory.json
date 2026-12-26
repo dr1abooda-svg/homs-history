@@ -299,6 +299,46 @@
         "creditUrl": "https://www.awm.gov.au/collection/B03272",
         "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
       }
+    },
+    {
+      "id": "rastan-ifpo-21579",
+      "title": "معبر العاصي ومباني الرستن في لقطة أيار ١٩٣٢",
+      "source": "ifpo-rastan-aerial-21579-1932",
+      "place": "rastan-orontes-bridge",
+      "article": "rastan-hillside-aerial-1932-1934",
+      "kind": "صورة جوية",
+      "period": "mandate",
+      "date": "٢١ أيار ١٩٣٢",
+      "note": "تبرز أقواس المعبر والبناء المسوّر والزرع بمحاذاة النهر. تظهر كتابة السالب معكوسة في هذه النسخة.",
+      "image": {
+        "path": "assets/ifpo-rastan-21579.jpg",
+        "alt": "صورة جوية مائلة للرستن، يظهر فيها تجمع مبانٍ على ارتفاع، وأسفلها نهر وجسر معقود وبناء محاط بجدار.",
+        "width": 2098,
+        "height": 1574,
+        "credit": "المعهد الفرنسي للشرق الأدنى Ifpo؛ مؤسسة ALIPH · Ifpo 21579 · Licence Ouverte 1.0",
+        "creditUrl": "https://hal.science/hal-02521355",
+        "licenseUrl": "https://download.data.grandlyon.com/files/grandlyon/LicenceOuverte.pdf"
+      }
+    },
+    {
+      "id": "rastan-ifpo-21580",
+      "title": "الرستن والحقول والطريق في لقطة آذار ١٩٣٤",
+      "source": "ifpo-rastan-aerial-21580-1934",
+      "place": "rastan-orontes-bridge",
+      "article": "rastan-hillside-aerial-1932-1934",
+      "kind": "صورة جوية",
+      "period": "mandate",
+      "date": "١ آذار ١٩٣٤",
+      "note": "تتضح كتلة السكن على حافة المنحدر وعلاقتها بالحقول والطريق في منظر أوسع.",
+      "image": {
+        "path": "assets/ifpo-rastan-21580.jpg",
+        "alt": "صورة جوية مائلة تظهر بيوت الرستن على حافة مرتفعة، وحقولًا تحتها وطريقًا يلتف عند الوادي.",
+        "width": 2098,
+        "height": 1574,
+        "credit": "المعهد الفرنسي للشرق الأدنى Ifpo؛ مؤسسة ALIPH · Ifpo 21580 · Licence Ouverte 1.0",
+        "creditUrl": "https://hal.science/hal-02504940",
+        "licenseUrl": "https://download.data.grandlyon.com/files/grandlyon/LicenceOuverte.pdf"
+      }
     }
   ],
   "testimonies": [
@@ -390,6 +430,24 @@
         }
       ],
       "conclusion": "يعين ملف B00373P ترتيب السالبين في بانوراما رقمية. وتحتاج مطابقة الفتحات والبرج إلى مخطط السد."
+    },
+    {
+      "id": "rastan-ifpo-aerial-pair",
+      "type": "صور تاريخية",
+      "title": "صورتا الرستن الجويتان من ١٩٣٢ و١٩٣٤",
+      "items": [
+        {
+          "source": "ifpo-rastan-aerial-21579-1932",
+          "article": "rastan-hillside-aerial-1932-1934",
+          "detail": "تبرز أقواس المعبر والبناء المسوّر والزرع بمحاذاة النهر. تظهر كتابة السالب معكوسة في هذه النسخة."
+        },
+        {
+          "source": "ifpo-rastan-aerial-21580-1934",
+          "article": "rastan-hillside-aerial-1932-1934",
+          "detail": "تتضح كتلة السكن على حافة المنحدر وعلاقتها بالحقول والطريق في منظر أوسع."
+        }
+      ],
+      "conclusion": "تظهر زاويتان مختلفتان خط المباني والمعبر وأرض الزرع. ويحتاج قياس تغير المساحة المبنية في السنتين إلى صور أو خرائط موحدة المقياس."
     }
   ]
 }

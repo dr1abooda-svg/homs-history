@@ -1269,5 +1269,80 @@
     "places": [],
     "article": "fawaz-akhras-early-medical-publications",
     "question": "fawaz-akhras-early-medical-publications-evidence"
+  },
+  {
+    "id": "rastan-ifpo-21579-aerial-1932",
+    "title": "تصوير الرستن من الجو",
+    "date": "٢١ أيار ١٩٣٢",
+    "sort": 1932.39,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "urban",
+    "topic": "قراءة العمران والعبور قبل بناء سدّ الرستن",
+    "description": "تُظهر اللقطة كتلة المباني على المرتفع والطريق المعقود على النهر وبناءً مسورًا قريبًا من الجسر.",
+    "source": "ifpo-rastan-aerial-21579-1932",
+    "where": "الرستن",
+    "places": [
+      "rastan-orontes-bridge"
+    ],
+    "article": "rastan-hillside-aerial-1932-1934",
+    "question": "rastan-hillside-aerial-1932-1934-evidence",
+    "iso": "1932-05-21"
+  },
+  {
+    "id": "rastan-ifpo-21580-aerial-1934",
+    "title": "تصوير الرستن من الجو",
+    "date": "١ آذار ١٩٣٤",
+    "sort": 1934.16,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "urban",
+    "topic": "قراءة العمران والعبور قبل بناء سدّ الرستن",
+    "description": "تعرض اللقطة خط العمران على المرتفع وقطع الزرع السفلى والطريق عند انعطافه في الوادي.",
+    "source": "ifpo-rastan-aerial-21580-1934",
+    "where": "الرستن",
+    "places": [
+      "rastan-orontes-bridge"
+    ],
+    "article": "rastan-hillside-aerial-1932-1934",
+    "question": "rastan-hillside-aerial-1932-1934-evidence",
+    "iso": "1934-03-01"
+  },
+  {
+    "id": "homs-dawhat-mimas-first-issue-1928",
+    "title": "بدء صدور مجلة دوحة الميماس",
+    "date": "نيسان ١٩٢٨ بحسب فهرس طرّازي",
+    "sort": 1928.25,
+    "precision": "month",
+    "period": "mandate",
+    "axis": "institutions",
+    "topic": "إصدار مجلة أدبية واجتماعية في حمص",
+    "description": "يقيد فهرس المجلات اسم المجلة وماري عبده شقرا وشهر بدء صدورها.",
+    "source": "tarrazi-mimas-journal-homs-1928",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "mimas-magazine-mary-shaqra-homs-1928",
+    "question": "mimas-magazine-mary-shaqra-homs-1928-evidence"
+  },
+  {
+    "id": "homs-agriculture-delegation-1947",
+    "title": "جولة وفد زراعي إلى حمص",
+    "date": "٢٣ أيلول ١٩٤٧ بحسب الخبر المنقول",
+    "sort": 1947.73,
+    "precision": "day",
+    "period": "modern",
+    "axis": "people",
+    "topic": "توثيق اسم مسؤول ومشاركة في دراسة زراعية مبكرة",
+    "description": "يسمّي النقل المشتل والبساتين النموذجية، ويورد جميل الأخرس وأمين ناظيف في الوفد.",
+    "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "jamil-akhras-homs-agriculture-tour-1947",
+    "question": "jamil-akhras-homs-agriculture-tour-1947-evidence",
+    "iso": "1947-09-23"
   }
 ]

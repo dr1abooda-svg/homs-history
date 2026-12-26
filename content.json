@@ -1,5 +1,5 @@
 {
-  "version": "16.0.0",
+  "version": "17.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -3039,6 +3039,206 @@
       "locator": "ص ١٨ الرقمية، فقرة غياث الأخرس",
       "url": "https://www.israkgazetesi.com/admin/uploads/file/174-sayi.pdf#page=18",
       "note": "تسمي الدراسة كلية الفنون ومركز الفنون التشكيلية بدمشق، وتربط التدريس باستخدام مواد وتقنيات حفر متعددة."
+    },
+    {
+      "id": "bridgland-upper-orontes-terrace-survey-2003",
+      "title": "مصاطب أعالي العاصي في مسح منطقة حمص",
+      "by": "ديفيد بريدغلاند وغراهام فيليب وروب وستاواي ومارك وايت، Current Science",
+      "year": "٢٠٠٣",
+      "type": "مسح جيومورفولوجي منشور",
+      "locator": "المجلد ٨٤، ص ١٠٨٠–١٠٨٩، الشكلان ١ و٢ وخلاصة الدراسة",
+      "url": "https://durham-repository.worktribe.com/OutputFile/1572047#page=1",
+      "note": "تعيّن الدراسة سلسلة من المصاطب على الجانب الشرقي من أعالي العاصي وتناقش صلة رواسبها بتغيّر موضع المجرى."
+    },
+    {
+      "id": "kba-qattina-seasonal-reported-area",
+      "title": "بحيرة قطّينة وتغير سطح الماء في دليل مناطق التنوع الحيوي",
+      "by": "World Database of Key Biodiversity Areas",
+      "year": "ستينيات وسبعينيات القرن العشرين، زمن التقديرات المفهرسة",
+      "type": "بطاقة بيئية مع إحالات ميدانية",
+      "locator": "الموقع 8308، وصف الموقع وتعليل حدوده",
+      "url": "https://www.keybiodiversityareas.org/en/site/factsheet/8308",
+      "note": "تنقل البطاقة تقديرات مختلفة لسطح الماء وفق الفصل وفترة القياس وتحدد أثر انخفاض الضفة الجنوبية الغربية."
+    },
+    {
+      "id": "jjce-qattina-eutrophication-sampling-2009",
+      "title": "عينات مياه قطينة السطحية والعميقة في دراسة الإغناء الغذائي",
+      "by": "K. Manssour وB. Al-Mufti، Jordan Journal of Civil Engineering",
+      "year": "٢٠١٠، سنة نشر قياسات ٢٠٠٩",
+      "type": "ورقة علمية أصلية",
+      "locator": "المجلد ٤، العدد ٤، ص ٣٥١ وقسم أخذ العينات، نيسان–تشرين الأول ٢٠٠٩",
+      "url": "https://www.iiste.org/Journals/index.php/JJCE/article/download/17927/18306#page=1",
+      "note": "يحدد الباحثون نطاق حملة الرصد ويوردون قيمًا إجمالية للفوسفور في المواقع التي أخذت منها عيناتهم."
+    },
+    {
+      "id": "inderscience-qattina-quality-series-2025",
+      "title": "سلسلة قياس نوعية المياه في سبع محطات على بحيرة قطّينة",
+      "by": "International Journal of Masonry Research and Innovation، صفحة الناشر",
+      "year": "٢٠٢٥",
+      "type": "ملخص بحث محكّم منشور",
+      "locator": "المجلد ١٠، العدد ٢، ص ١٤٥–١٥٧؛ البطاقة 144876",
+      "url": "https://www.inderscience.com/info/inarticle.php?artid=144876",
+      "note": "يصف الملخص تحليل ثمانية عشر مؤشرًا في سبع محطات خلال ست عشرة سنة، ويعدد مؤشرات بقيت ذات أثر في التحليل الإحصائي."
+    },
+    {
+      "id": "enab-baladi-qattina-water-release-report",
+      "title": "تقديم موعد إطلاق ماء الريّ من قطّينة في تغطية معاصرة",
+      "by": "عنب بلدي، تقرير من محافظة حمص",
+      "year": "١٥ آذار ٢٠٢٣",
+      "type": "شهادات ميدانية معاصرة",
+      "locator": "مقدمة التقرير وفقرات توقيت الإطلاق ومدد السقاية",
+      "url": "https://www.enabbaladi.net/633579/إطلاق-مياه-قطينة-بحمص-حلول-غير-كافية-ل/?amp=1",
+      "note": "يورد التقرير تقديم موعد فتح مياه الريّ كما وصفه المراسل، وينقل شهادة عن أثر قلة التدفق في حصة الزرع."
+    },
+    {
+      "id": "escwa-bgr-orontes-shared-water-1994-annex",
+      "title": "اتفاق ١٩٩٤ وملحق ١٩٩٧ في جرد حوض العاصي",
+      "by": "الإسكوا والمعهد الاتحادي الألماني لعلوم الأرض والموارد الطبيعية",
+      "year": "٢٠١٣",
+      "type": "جرد إقليمي للمياه المشتركة",
+      "locator": "الفصل السابع، الاتفاقيات الثنائية في حوض العاصي",
+      "url": "https://waterinventory.org/sites/waterinventory.org/files/chapters/Chapter-07-Orontes-River-Basin-web_0.pdf",
+      "note": "يعرض الجرد حصة سنوية في الاتفاق ويذكر ما عيّنه ملحق ١٩٩٧ من أحواض وينبوع في حساب المياه."
+    },
+    {
+      "id": "un-escwa-orontes-regional-cooperation-2021",
+      "title": "عرض اتفاقات المياه المشتركة في تقرير الإسكوا الإقليمي",
+      "by": "الإسكوا، مكتبة الأمم المتحدة الرقمية",
+      "year": "٢٠٢١",
+      "type": "تقرير رصد التعاون الإقليمي",
+      "locator": "ص ٥٧ الرقمية، مثال التعاون في حوض العاصي",
+      "url": "https://digitallibrary.un.org/nanna/record/4000570/files/E_ESCWA_CL1.CCS_2021_TP.10-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=57",
+      "note": "يؤرخ توقيع اتفاق العاصي إلى أيلول ١٩٩٤ ويصف اللجنة المشتركة والسياق المؤسسي."
+    },
+    {
+      "id": "ifpo-rastan-aerial-21579-1932",
+      "title": "لقطة جوية مائلة للرستن وجسر العاصي في أيار ١٩٣٢",
+      "by": "جيش المشرق؛ محفوظات المعهد الفرنسي للشرق الأدنى ومشروع ALIPH",
+      "year": "٢١ أيار ١٩٣٢",
+      "type": "صورة فوتوغرافية موثقة بترخيص مفتوح",
+      "locator": "Ifpo 21579، HAL-02521355، نسخة الحفظ ذات الكتابة المعكوسة في الحافة",
+      "url": "https://hal.science/hal-02521355",
+      "note": "تُظهر اللقطة كتلة المباني على المرتفع والطريق المعقود على النهر وبناءً مسورًا قريبًا من الجسر."
+    },
+    {
+      "id": "ifpo-rastan-aerial-21580-1934",
+      "title": "لقطة جوية مائلة لمباني الرستن فوق الوادي في آذار ١٩٣٤",
+      "by": "جيش المشرق؛ محفوظات المعهد الفرنسي للشرق الأدنى ومشروع ALIPH",
+      "year": "١ آذار ١٩٣٤",
+      "type": "صورة فوتوغرافية موثقة بترخيص مفتوح",
+      "locator": "Ifpo 21580، HAL-02504940، منظر أوسع للبناء والوادي",
+      "url": "https://hal.science/hal-02504940",
+      "note": "تعرض اللقطة خط العمران على المرتفع وقطع الزرع السفلى والطريق عند انعطافه في الوادي."
+    },
+    {
+      "id": "ifpo-boissiere-homs-garden-urban-plans",
+      "title": "حدود منطقة بساتين حمص في خطط العمران",
+      "by": "تييري بواسيير، المعهد الفرنسي للشرق الأدنى",
+      "year": "٢٠٠٥، سنة الكتاب",
+      "type": "دراسة ميدانية في التخطيط والعمران",
+      "locator": "الفصل الثاني من الجزء الرابع، الفقرات ٤–٨ والفصل في مخططات حمص",
+      "url": "https://books.openedition.org/ifpo/6305",
+      "note": "يحدد الفصل مكان البساتين في مخططات ١٩٤٦ و١٩٦٤ والدراسة التي بدأت سنة ١٩٦٦، ويرسم حدود النطاق في وصفه."
+    },
+    {
+      "id": "ifpo-boissiere-homs-waer-road-and-gardens",
+      "title": "أثر طرق الوعر العابرة لبساتين حمص في النسيج الزراعي",
+      "by": "تييري بواسيير، المعهد الفرنسي للشرق الأدنى",
+      "year": "٢٠٠٥، سنة نشر المعاينات",
+      "type": "دراسة عمرانية وشهادات عمل ميداني",
+      "locator": "الفصل الثاني من الجزء الرابع، الفقرات ٨–١٤، موقع زور الخراب",
+      "url": "https://books.openedition.org/ifpo/6305#bodyftn5",
+      "note": "يصف الفصل الطريق الواصل من الوعر إلى ضفة العاصي اليمنى وتقطّع مسارات السقي والتنقل في البساتين."
+    },
+    {
+      "id": "masaha-oudah-almasalik-rastan-masonry",
+      "title": "بقايا الجدران والعقود والأبواب في وصف الرستن",
+      "by": "ابن سباهي زاده، أوضح المسالك إلى معرفة البلدان والممالك",
+      "year": "العصر العثماني، زمن المصنف",
+      "type": "نص جغرافي تاريخي منشور",
+      "locator": "مدخل الرستن، وضع الموقع جنوب العاصي وصفة ما بقي من العمارة",
+      "url": "https://www.masaha.org/book/view/4656/page/522",
+      "note": "يذكر المدخل بيوتًا على هيئة قرية وبقايا من الجدران والعقود والأبواب، ويفصل الوصف عن رواية خراب المدينة."
+    },
+    {
+      "id": "sana-lake-qattina-weekend-visits-2026",
+      "title": "زيارة الأسر لبحيرة قطّينة في عطلة الأسبوع",
+      "by": "سانا، نافذة Tour Syria",
+      "year": "٢٤ آب ٢٠٢٦",
+      "type": "تغطية معاصرة مع شهادات زائرين",
+      "locator": "التقرير 2338215، الفقرات عن أماكن الجلوس والأسر والأطفال",
+      "url": "https://sana.sy/en/tour-syria/2338215/",
+      "note": "ينقل التقرير شهادات عن النزهات وأماكن الجلوس في وقت الزيارة، ضمن وصف استعمال جانب من الشاطئ للترفيه."
+    },
+    {
+      "id": "ifpo-boissiere-gardener-dress-and-water-work",
+      "title": "لباس البستانيين والحركة في الأرض المسقاة",
+      "by": "تييري بواسيير، المعهد الفرنسي للشرق الأدنى",
+      "year": "٢٠٠٥، سنة الدراسة المنشورة",
+      "type": "قراءة إثنوغرافية للحياة اليومية",
+      "locator": "فصل «بستانيون في المدينة»، الفقرات ٤–٨",
+      "url": "https://books.openedition.org/ifpo/6295",
+      "note": "يسمي بعض قطع اللباس التي شوهدت أو وُصفت، ويبين صلة المشي حافيًا بحالة الأحواض والسدود الترابية الصغيرة."
+    },
+    {
+      "id": "ifpo-boissiere-homs-jundi-khudar-markets",
+      "title": "سوق الجندي وسوق الخضار في دراسة بستانيي حمص",
+      "by": "تييري بواسيير، المعهد الفرنسي للشرق الأدنى",
+      "year": "٢٠٠٥، سنة النشر؛ الثلاثينيات والأربعينيات زمن الوصف",
+      "type": "دراسة سوقين وخريطة عمرانية",
+      "locator": "فصل «بستانيون في المدينة»، الفقرات ١٨–٢٣ والشكل ١٧",
+      "url": "https://books.openedition.org/ifpo/6295",
+      "note": "يحدد الباحث موضع كل سوق على خريطة حمص ويصف اختلاف وظائفهما وخدمة خان الجندي لتجارة الجملة."
+    },
+    {
+      "id": "tarrazi-mimas-journal-homs-1928",
+      "title": "مجلة دوحة الميماس في فهرس فيليب دي طرّازي",
+      "by": "فيليب دي طرّازي، تاريخ الصحافة العربية، النسخة الرقمية لمؤسسة هنداوي",
+      "year": "١٩٢٨، تاريخ بدء الصدور في القيد",
+      "type": "فهرس تاريخي للصحافة",
+      "locator": "فهارس جميع المجلات العربية في آسيا، بند حمص رقم ٥ وحاشيته",
+      "url": "https://www.safahat.org/books/47590408/5.1.2/",
+      "note": "يربط قيد حمص اسم المجلة بماري عبده شقرا ويؤرخ بدء الصدور إلى نيسان ١٩٢٨."
+    },
+    {
+      "id": "syrianprints-mary-shaqra-douha-2013",
+      "title": "ماري عبده شقرا وإدارة مجلة دوحة الميماس",
+      "by": "سوريتنا، أرشيف المطبوعات السورية",
+      "year": "شباط ٢٠١٣",
+      "type": "سيرة منشورة في عدد صحيفة مصوّر",
+      "locator": "العدد ٧٢، ص ١٣ الرقمية، ترجمة ماري عبده شقرا",
+      "url": "https://cdn.syrianprints.org/uploads/issue/pdf/417/souriatna_issue_72_02-02-2013.pdf#page=13",
+      "note": "يصف المقال المجلة من حيث موضوعاتها الأدبية والفنية والاجتماعية، ويورد تاريخ بدء الصدور."
+    },
+    {
+      "id": "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+      "title": "تأليف وزارة علاء الدين الدروبي في قراءة غالب العيّاشي",
+      "by": "غالب العيّاشي، تاريخ سورية السياسي؛ نسخة مكتبة برنستون",
+      "year": "تموز ١٩٢٠، زمن الحدث الموصوف",
+      "type": "صورة كتاب تاريخي",
+      "locator": "ص ١٢٦ المطبوعة، ص ١٣٢ الرقمية، قسم تأليف الوزارة الدروبية",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco004262/princeton_aco004262_lo.pdf#page=132",
+      "note": "تؤرخ رواية العيّاشي مرسوم التعيين في سياق يوم ٢٦ تموز وتوزع الحقائب على أسماء الوزراء."
+    },
+    {
+      "id": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+      "title": "جميل الأخرس ووفد الزراعة في حمص في خبر «ألف باء»",
+      "by": "التاريخ السوري المعاصر، عن صحيفة ألف باء الدمشقية",
+      "year": "٢٤ أيلول ١٩٤٧، تاريخ العدد المحال إليه",
+      "type": "نقل صحفي مع تحديد العدد",
+      "locator": "العدد ٧٦١٤ من «ألف باء» بحسب الحاشية ٢؛ خبر مؤرخ في ٢٣ أيلول",
+      "url": "https://syrmh.com/2022/10/02/الزراعة-في-حمص/",
+      "note": "يسمي النقل جميل الأخرس وأمين ناظيف، ويورد زيارة مشتل حمص وبعض البساتين النموذجية."
+    },
+    {
+      "id": "syrmh-alifba-syrian-american-experts-1947",
+      "title": "خبر الخبراء الزراعيين في سياق العلاقات السورية الأميركية",
+      "by": "التاريخ السوري المعاصر، عن صحيفة ألف باء الدمشقية",
+      "year": "٢٤ أيلول ١٩٤٧، تاريخ العدد المحال إليه",
+      "type": "قراءة سياقية تحيل إلى العدد نفسه",
+      "locator": "الحاشيتان ٣ و٤، «ألف باء» العدد ٧٦١٤",
+      "url": "https://syrmh.com/2017/08/15/العلاقات-السورية-الأميركية/",
+      "note": "يُرجع العرض خبر الخبراء الزراعيين إلى عدد ألف باء الذي تحيل إليه صفحة الزراعة في حمص."
     }
   ],
   "articles": [
@@ -3447,7 +3647,8 @@
         "orontes-in-yaqut",
         "castle-view",
         "homs-bazarbashi-market-neighbors",
-        "emesa-sun-temple-site-archaeological-debate"
+        "emesa-sun-temple-site-archaeological-debate",
+        "homs-garden-produce-jundi-and-khudar-markets"
       ],
       "sections": [
         {
@@ -4083,7 +4284,8 @@
         "homs-hama-main-irrigation-canal",
         "qattina-dam-awm-two-plates-1918",
         "homs-irrigation-works-ten-years-gibert",
-        "rastan-dam-plan-and-completion"
+        "rastan-dam-plan-and-completion",
+        "qattina-seasonal-lake-shore-measurements"
       ],
       "sections": [
         {
@@ -4135,7 +4337,8 @@
         "homs-dar-al-salam-basalt-funerary-survey",
         "upper-orontes-channel-nabi-noah-shr14",
         "upper-orontes-field-walls-qattina",
-        "rastan-roman-mosaic-disclosure-2022"
+        "rastan-roman-mosaic-disclosure-2022",
+        "upper-orontes-quaternary-terrace-staircase"
       ],
       "sections": [
         {
@@ -4604,7 +4807,8 @@
         "droubi-names-khalid-sports-club",
         "salma-dad-afaf-hind-droubi-land-reform",
         "homs-ramadan-qanaqat-droubi-akhras",
-        "homs-khan-abdulhamid-droubi-bab-houd"
+        "homs-khan-abdulhamid-droubi-bab-houd",
+        "alaeddin-droubi-cabinet-dates-july-1920"
       ],
       "sections": [
         {
@@ -4663,7 +4867,8 @@
       "batch": 2,
       "related": [
         "droubi-ihsan-1889",
-        "homs-sanjak-petition-1901"
+        "homs-sanjak-petition-1901",
+        "alaeddin-droubi-cabinet-dates-july-1920"
       ],
       "sections": [
         {
@@ -6691,7 +6896,8 @@
         "ahmad-akhras-merchants-1877",
         "homs-land-reform-two-names",
         "badri-muti-akhras-sadad-1946",
-        "fawaz-akhras-early-medical-publications"
+        "fawaz-akhras-early-medical-publications",
+        "jamil-akhras-homs-agriculture-tour-1947"
       ],
       "sections": [
         {
@@ -7021,7 +7227,8 @@
         "homs-beyond-wall-to-1946",
         "muhammad-najib-atassi-road-petition-house",
         "homs-mujahidiya-canal-photo-sequence",
-        "ghayath-akhras-homs-early-studios"
+        "ghayath-akhras-homs-early-studios",
+        "homs-orchards-defined-planning-area-1946-1966"
       ],
       "sections": [
         {
@@ -7131,7 +7338,8 @@
         "homs-paper-permits-and-first-issue",
         "homs-sabri-shukri-municipal-1934",
         "sami-misbah-droubi-loom-translation",
-        "khalil-droubi-qafilah-preservation-2026"
+        "khalil-droubi-qafilah-preservation-2026",
+        "mimas-magazine-mary-shaqra-homs-1928"
       ],
       "sections": [
         {
@@ -9997,7 +10205,10 @@
         "homs-irrigated-land-water-sources-escwa-2019",
         "homs-rastan-cadastre-levelling-1935",
         "rastan-northern-irrigation-rehabilitation-2020",
-        "rastan-dam-plan-and-completion"
+        "rastan-dam-plan-and-completion",
+        "qattina-seasonal-lake-shore-measurements",
+        "qattina-early-irrigation-release-2023",
+        "upper-orontes-shared-water-accounting-1994-1997"
       ],
       "batch": 3,
       "edition": 13,
@@ -10919,7 +11130,8 @@
       "summary": "يروي سجل غرفة تجارة حمص انتقال مبنى المعارض من الإنشاء إلى استعمال تعليمي ثم سوق مؤقت. ويحفظ اسم المقاول كما ورد في الرواية المؤسسية.",
       "related": [
         "baba-amr-market",
-        "homs-khan-abdulhamid-droubi-bab-houd"
+        "homs-khan-abdulhamid-droubi-bab-houd",
+        "homs-waer-orchard-crossing-zor-al-kharab"
       ],
       "focus": "أين عقد العقار ومحضر التسليم الذي يعيّن شركة «أخرس وأبو خاطر»؟",
       "question": "homs-waer-exhibition-city-2003-2017-evidence",
@@ -10971,7 +11183,10 @@
         "homs-hama-main-irrigation-canal",
         "homs-summer-irrigation-atlas-1985-2010",
         "homs-garden-land-tenancy-boissiere",
-        "rastan-water-users-associations-2023"
+        "rastan-water-users-associations-2023",
+        "homs-orchards-defined-planning-area-1946-1966",
+        "homs-waer-orchard-crossing-zor-al-kharab",
+        "homs-garden-dress-and-irrigated-work"
       ],
       "focus": "أين يثبت دفتر أو سجل أسماء نوبات السقاية في أحد أزوار حمص؟",
       "question": "homs-gardeners-irrigation-professional-organization-evidence",
@@ -11076,7 +11291,8 @@
       "summary": "يروي مراد السباعي توسع فرقة دوحة الميماس وتقديم طلب للترخيص باسم مظهر طلبيات. ويذكر رئيس النادي وجيه الحافظ سنة التأسيس في حديث صحفي لاحق.",
       "related": [
         "homs-khalid-sports-club-origins",
-        "ghayath-akhras-homs-early-studios"
+        "ghayath-akhras-homs-early-studios",
+        "mimas-magazine-mary-shaqra-homs-1928"
       ],
       "focus": "أين موافقة الترخيص، ومتى حملت الفرقة اسم النادي على أول برنامج؟",
       "question": "homs-douha-mimas-license-1933-evidence",
@@ -11330,7 +11546,9 @@
         "qattina-dam-fatio-visit-1895",
         "qattina-dam-phases",
         "homs-orontes-crossing-mills-road-report",
-        "homs-orontes-matson-negative-00160"
+        "homs-orontes-matson-negative-00160",
+        "qattina-seasonal-lake-shore-measurements",
+        "qattina-weekend-shore-life-2026"
       ],
       "focus": "ما المعالم التي تصل القسمين المصورين بمخطط السد قبل التعلية؟",
       "question": "qattina-dam-awm-two-plates-1918-evidence",
@@ -11543,7 +11761,8 @@
       "summary": "تذكر وثيقة أواخر سنة ١٨٨٦ قطعتين موصوفتين بأرض بستان قرب طاحونة، وتسمي القمح بين المزروعات. وتصل الدراسة هذا اللفظ بحدود الماء في القيد.",
       "related": [
         "upper-orontes-watermills-field-survey",
-        "homs-al-fahm-waqf-garden-water-1810"
+        "homs-al-fahm-waqf-garden-water-1810",
+        "homs-garden-dress-and-irrigated-work"
       ],
       "focus": "أين تقع الطاحونة بين النهر والساقية وكيف كُتب اسمها في سجل ١٨٨٦؟",
       "question": "homs-kharkhar-mill-wheat-plots-1886-evidence",
@@ -11644,7 +11863,8 @@
       "related": [
         "nebi-mend-excavation-sectors",
         "upper-orontes-tells-and-offsite",
-        "upper-orontes-field-walls-qattina"
+        "upper-orontes-field-walls-qattina",
+        "upper-orontes-quaternary-terrace-staircase"
       ],
       "focus": "أين كان مأخذ القناة وما طبقة بدء استعمالها؟",
       "question": "upper-orontes-channel-nabi-noah-shr14-evidence",
@@ -11748,7 +11968,8 @@
       "related": [
         "homs-gardeners-irrigation-professional-organization",
         "homs-land-reform-two-names",
-        "homs-al-fahm-waqf-garden-water-1810"
+        "homs-al-fahm-waqf-garden-water-1810",
+        "homs-garden-dress-and-irrigated-work"
       ],
       "focus": "أي عقود أو سجلات تعاونيات تُظهر كيف تبدل الاستغلال في أحد بساتين حمص؟",
       "question": "homs-garden-land-tenancy-boissiere-evidence",
@@ -11958,7 +12179,8 @@
       "summary": "يسمي شرح السالب الزجاجي المرقمن تجار الفاكهة في محطة حمص، ويتيح مع قيد صورة المحطة تتبّع المشهد التجاري عند السكة.",
       "related": [
         "bahiri-homs-baalbek-rail-1902",
-        "baba-amr-market"
+        "baba-amr-market",
+        "homs-garden-produce-jundi-and-khudar-markets"
       ],
       "focus": "أي إعلان أو قيد يعرّف باعة المحطة ومصادر الفاكهة؟",
       "question": "homs-fruit-vendors-railway-station-evidence",
@@ -12060,7 +12282,8 @@
       "summary": "تسأل قراءة جيبير عن آثار الأشغال بعد نحو عشر سنوات على إنجاز أعمالها الأساسية، وتضعها ضمن تضاريس السهل ومجرى العاصي.",
       "related": [
         "homs-hama-main-irrigation-canal",
-        "qattina-dam-phases"
+        "qattina-dam-phases",
+        "jamil-akhras-homs-agriculture-tour-1947"
       ],
       "focus": "ما المنشآت التي عدّها جيبير مكتملة في ١٩٣٩، وأي فروع أنجزت بعدها؟",
       "question": "homs-irrigation-works-ten-years-gibert-evidence",
@@ -12110,7 +12333,10 @@
       "summary": "يفصل الشكل الحادي عشر في الطبعة العربية من دراسة الإسكوا المساحات المروية بحسب مصادر الماء، ويسمح بمقارنة أوزان الآبار والمشروعات العامة في أربعة قطاعات.",
       "related": [
         "homs-summer-irrigation-atlas-1985-2010",
-        "homs-hama-main-irrigation-canal"
+        "homs-hama-main-irrigation-canal",
+        "qattina-water-quality-sampling-history",
+        "qattina-early-irrigation-release-2023",
+        "upper-orontes-shared-water-accounting-1994-1997"
       ],
       "focus": "كيف ترسم الدراسة حدود كل عمود، وكيف تعرّف المساحة المروية في الجدول؟",
       "question": "homs-irrigated-land-water-sources-escwa-2019-evidence",
@@ -12162,7 +12388,8 @@
         "homs-cadastre-levelling-register-345",
         "homs-hama-main-irrigation-canal",
         "rastan-bridge-travellers-and-photo",
-        "rastan-railway-relocation-records"
+        "rastan-railway-relocation-records",
+        "rastan-hillside-aerial-1932-1934"
       ],
       "focus": "هل تُظهر الخريطة المرفقة نقاطًا اعتمدتها تصاميم قناة حمص–الرستن؟",
       "question": "homs-rastan-cadastre-levelling-1935-evidence",
@@ -12265,7 +12492,8 @@
         "homs-summer-irrigation-atlas-1985-2010",
         "rastan-water-users-associations-2023",
         "rastan-seasonal-crops-after-irrigation",
-        "north-homs-irrigation-land-leases-2020"
+        "north-homs-irrigation-land-leases-2020",
+        "qattina-early-irrigation-release-2023"
       ],
       "focus": "أي القرى والفروع شملها تأهيل القسم الشمالي، وكيف وُزعت مساحة الخدمة المعلنة؟",
       "question": "rastan-northern-irrigation-rehabilitation-2020-evidence",
@@ -12317,7 +12545,8 @@
       "summary": "يصف تقرير شباط ٢٠٢٣ مهام ست جمعيات مستخدمين في صيانة شبكة الرستن وتشغيلها وتوزيع الماء وفق جداول.",
       "related": [
         "rastan-northern-irrigation-rehabilitation-2020",
-        "homs-gardeners-irrigation-professional-organization"
+        "homs-gardeners-irrigation-professional-organization",
+        "jamil-akhras-homs-agriculture-tour-1947"
       ],
       "focus": "ما أسماء الجمعيات الست المؤسسة وما نطاق كل منها وقواعد توزيع السقي فيها؟",
       "question": "rastan-water-users-associations-2023-evidence",
@@ -12370,7 +12599,8 @@
       "related": [
         "rastan-northern-irrigation-rehabilitation-2020",
         "homs-summer-irrigation-atlas-1985-2010",
-        "north-homs-irrigation-land-leases-2020"
+        "north-homs-irrigation-land-leases-2020",
+        "homs-garden-produce-jundi-and-khudar-markets"
       ],
       "focus": "كيف اختلف تعاقب المحاصيل والريّ بين القرى التي شملها التقييم؟",
       "question": "rastan-seasonal-crops-after-irrigation-evidence",
@@ -12424,7 +12654,8 @@
         "homs-rastan-cadastre-levelling-1935",
         "rastan-tekke-hospitality-evliya",
         "rastan-river-mosaic-boat-and-bridge",
-        "rastan-railway-relocation-records"
+        "rastan-railway-relocation-records",
+        "rastan-hillside-aerial-1932-1934"
       ],
       "focus": "أي أجزاء معبر الرستن تعود إلى مراحل البناء التي سبقت الصورة المؤرخة نحو ١٩١٨؟",
       "question": "rastan-bridge-travellers-and-photo-evidence",
@@ -12529,7 +12760,8 @@
       "related": [
         "khalil-droubi-qafilah-1952",
         "homs-qafilah-commercial-advertisements",
-        "homs-national-library-first-decade"
+        "homs-national-library-first-decade",
+        "mimas-magazine-mary-shaqra-homs-1928"
       ],
       "focus": "أي أعداد من «القافلة» حُفظت، وأين يبدأ وينتهي ورود اسم خليل الدروبي في ترويستها؟",
       "question": "khalil-droubi-qafilah-preservation-2026-evidence",
@@ -12630,7 +12862,8 @@
       "summary": "يربط مسح أعالي العاصي بين بقايا تقسيم الحقول وعدد من مواضع الاستيطان، ويبحث في حدود تأريخ الشبكة من اللقى والتوزيع المكاني.",
       "related": [
         "upper-orontes-channel-nabi-noah-shr14",
-        "upper-orontes-tells-and-offsite"
+        "upper-orontes-tells-and-offsite",
+        "upper-orontes-quaternary-terrace-staircase"
       ],
       "focus": "أي جدران الحقول يمكن وصلها زمنيًا بطور موثق من أطوار السكن؟",
       "question": "upper-orontes-field-walls-qattina-evidence",
@@ -12680,7 +12913,8 @@
       "summary": "توضح تغطيات الإعلان ما كُشف للجمهور في تشرين الأول ٢٠٢٢، وتحفظ التمييز بين تواريخ التعرف المرويّة ومعاينة أعمال التنقيب.",
       "related": [
         "upper-orontes-tells-and-offsite",
-        "rastan-river-mosaic-boat-and-bridge"
+        "rastan-river-mosaic-boat-and-bridge",
+        "rastan-walls-arches-and-gates-in-geography"
       ],
       "focus": "أي جزء من مخطط البناء يضم اللوحات المعلنة سنة ٢٠٢٢ وكيف وُثِّقت طبقته؟",
       "question": "rastan-roman-mosaic-disclosure-2022-evidence",
@@ -12733,7 +12967,8 @@
       "summary": "تعرض قراءتان مركبًا وجسرًا وبناءً في فسيفساء من الرستن. وتفتحان سؤالًا عن عناصر المشهد التي سمحت بقراءته على أنه تصوير للعاصي.",
       "related": [
         "rastan-roman-mosaic-disclosure-2022",
-        "rastan-bridge-travellers-and-photo"
+        "rastan-bridge-travellers-and-photo",
+        "rastan-walls-arches-and-gates-in-geography"
       ],
       "focus": "ما رقم جرد قطعة المركب والجسر، ومتى نُقلت من موضع العثور؟",
       "question": "rastan-river-mosaic-boat-and-bridge-evidence",
@@ -13150,7 +13385,8 @@
       "related": [
         "rastan-dam-plan-and-completion",
         "rastan-bridge-travellers-and-photo",
-        "homs-rastan-cadastre-levelling-1935"
+        "homs-rastan-cadastre-levelling-1935",
+        "rastan-hillside-aerial-1932-1934"
       ],
       "focus": "أين كان جسر الخط الحديدي الذي غمرته البحيرة، وما تاريخ دخول الميل المحوّل في الخدمة؟",
       "question": "rastan-railway-relocation-records-evidence",
@@ -13182,6 +13418,788 @@
           "refs": [
             "aco-damascus-lectures-rastan-dam-1960-61",
             "aco-syria-lebanon-rastan-dam-1954"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "upper-orontes-quaternary-terrace-staircase",
+      "title": "مصاطب أعالي العاصي وتغيّر موضع المجرى في مسح حمص",
+      "axis": "water",
+      "also": [
+        "archaeology"
+      ],
+      "period": "ancient",
+      "topic": "تاريخ الوادي من الرواسب وتدرج المصاطب",
+      "scope": "الجانب الشرقي من أعالي العاصي في نطاق مسح حمص",
+      "summary": "رسم مسح منشور سنة ٢٠٠٣ سلسلة من المصاطب في وادي العاصي الأعلى، وقرأ تدرجها في ضوء اختلاف الرواسب والصخور التي قطعها المجرى.",
+      "related": [
+        "upper-orontes-field-walls-qattina",
+        "upper-orontes-tells-and-offsite",
+        "upper-orontes-channel-nabi-noah-shr14"
+      ],
+      "focus": "أي مستويات المصاطب في قطاع حمص وقطّينة قيس عمر رواسبها في دراسات لاحقة؟",
+      "question": "upper-orontes-quaternary-terrace-staircase-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "mapping",
+          "title": "سلسلة المصاطب على جانب الوادي",
+          "text": "يفرّق فريق المسح بين مواضع تراكم رواسب النهر ومستوياتها على جانب الوادي. واختتم رصده بتعيين اثنتي عشرة مصطبة على الأقل في نطاق أعالي العاصي.",
+          "refs": [
+            "bridgland-upper-orontes-terrace-survey-2003"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "migration",
+          "title": "انتقال المجرى باتجاه الغرب",
+          "text": "يربط تفسير الفريق بين بقاء رواسب متماسكة في المصاطب وبين قابلية مواد مجاورة أكثر ليونة للتعرية. وطرح هذا الفرق عاملًا في انتقال المجرى على مدى طويل نحو الغرب.",
+          "refs": [
+            "bridgland-upper-orontes-terrace-survey-2003"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "relative",
+          "title": "العمر النسبي للمصاطب",
+          "text": "تسمح علاقة كل مستوى بالمجرى القديم بترتيب نسبي. ويقتضي تأريخ سطح بعينه مقابلة موقعه بأوصاف الرواسب وطرق القياس اللاحقة، مع تمييز المواد التي وجدت في موضعها من المواد السطحية.",
+          "refs": [
+            "bridgland-upper-orontes-terrace-survey-2003"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "qattina-seasonal-lake-shore-measurements",
+      "title": "قطّينة بين حافتي الماء الصيفية والشتوية",
+      "axis": "water",
+      "also": [
+        "urban",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "مساحة الغمر بحسب الفصل وسنة الرصد",
+      "scope": "بحيرة قطّينة، الحافة الجنوبية الغربية",
+      "summary": "يجمع دليل التنوع الحيوي تقديرات تاريخية تتغير فيها مساحة سطح الماء بين الفصول، ويعين الضفة الجنوبية الغربية ضمن نطاق الامتداد الموسمي.",
+      "related": [
+        "qattina-dam-phases",
+        "qattina-dam-awm-two-plates-1918",
+        "homs-hama-main-irrigation-canal",
+        "qattina-water-quality-sampling-history",
+        "upper-orontes-shared-water-accounting-1994-1997",
+        "qattina-weekend-shore-life-2026"
+      ],
+      "focus": "أين مرت حافة ماء قطّينة عند القياسين الصيفي والشتوي في سجل السبعينيات؟",
+      "question": "qattina-seasonal-lake-shore-measurements-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "banks",
+          "title": "الفرق بين الضفتين",
+          "text": "يصف الدليل انحدارًا شديدًا على أجزاء من الضفة الشمالية الشرقية، وسطحًا قليل الانحدار إلى الجنوب الغربي. ويضع توسع الماء الموسمي الذي تناوله الرصد في النطاق الثاني.",
+          "refs": [
+            "kba-qattina-seasonal-reported-area"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "estimates",
+          "title": "مساحة بحسب فصل الرصد",
+          "text": "تنقل البطاقة تقديرًا من السبعينيات يبلغ ثلاثين كيلومترًا مربعًا عند الانخفاض الصيفي وثلاثة وخمسين عند ارتفاع الشتاء. وتورد تقديرًا آخر من أواخر الستينيات للبحيرة في سياق مختلف.",
+          "refs": [
+            "kba-qattina-seasonal-reported-area"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "shorelines",
+          "title": "مقابلة الأرقام بخطوط الشاطئ",
+          "text": "يحتاج تفسير اختلاف التقديرات التاريخية إلى تاريخ المعاينة، ومنسوب الماء، والطريقة التي رُسم بها الحد بين سطح الماء وأرض الضفة الرطبة.",
+          "refs": [
+            "kba-qattina-seasonal-reported-area"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "qattina-water-quality-sampling-history",
+      "title": "مواقع قياس الفوسفور في بحيرة قطّينة منذ حملة سنة ٢٠٠٩",
+      "axis": "water",
+      "also": [
+        "administration"
+      ],
+      "period": "recent",
+      "topic": "تاريخ رصد نوعية المياه وحدود المقارنة بين الدراسات",
+      "scope": "بحيرة قطّينة، المواقع السطحية والعميقة في الدراسات المنشورة",
+      "summary": "تسمح حملة ٢٠٠٩ ودراسة منشورة سنة ٢٠٢٥ بتتبع طريقتين لوصف اختلاف نوعية المياه بحسب الموقع والموسم.",
+      "related": [
+        "qattina-seasonal-lake-shore-measurements",
+        "homs-irrigated-land-water-sources-escwa-2019"
+      ],
+      "focus": "أي محطات الرصد تكررت بين حملة ٢٠٠٩ والسلسلة المنشورة سنة ٢٠٢٥؟",
+      "question": "qattina-water-quality-sampling-history-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "sampling",
+          "title": "الحملة الميدانية في سنة ٢٠٠٩",
+          "text": "جمع الباحثون بين نيسان وتشرين الأول عينات من السطح والعمق في مواقع متعددة. وعرضوا الفوسفور الكلي ضمن مؤشرات الإغناء الغذائي للبحيرة، مع بيان تباين القيم بين مواقع العينات.",
+          "refs": [
+            "jjce-qattina-eutrophication-sampling-2009"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "series",
+          "title": "سلسلة أطول من القياس",
+          "text": "تعرض صفحة نشر دراسة سنة ٢٠٢٥ تحليل ثمانية عشر مؤشرًا من سبع محطات على امتداد ست عشرة سنة. وتورد في ملخصها الفوسفات والنترات ضمن المتغيرات التي برزت في التمييز الإحصائي الزمني.",
+          "refs": [
+            "inderscience-qattina-quality-series-2025"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "comparison",
+          "title": "أسماء المحطات ووحدات المقارنة",
+          "text": "يتطلب وصل الحملة الأولى بالسلسلة الأطول مطابقة أسماء المحطات، وأعماق العينات، وطريقة الإبلاغ عن الفوسفور. ويمكن عندئذ تعيين النقاط والفترات القابلة للمقارنة.",
+          "refs": [
+            "jjce-qattina-eutrophication-sampling-2009",
+            "inderscience-qattina-quality-series-2025"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "qattina-early-irrigation-release-2023",
+      "title": "تقديم موعد إطلاق ماء قطّينة للريّ في آذار ٢٠٢٣",
+      "axis": "water",
+      "also": [
+        "daily",
+        "administration"
+      ],
+      "period": "recent",
+      "topic": "موعد فتح ماء الشبكة وحدود السقاية في الحقول",
+      "scope": "بحيرة قطّينة وأراضي الريّ في ريف حمص الشمالي",
+      "summary": "تصف متابعة صحفية في آذار ٢٠٢٣ تقديم موعد إطلاق الماء، وتثبت نوع الشكاوى التي رفعها المزارعون بشأن كفاية الخدمة في الحقل.",
+      "related": [
+        "homs-hama-main-irrigation-canal",
+        "rastan-northern-irrigation-rehabilitation-2020",
+        "homs-irrigated-land-water-sources-escwa-2019"
+      ],
+      "focus": "أي فروع ريف حمص الشمالي استقبلت إطلاق ماء قطّينة المبكر في آذار ٢٠٢٣؟",
+      "question": "qattina-early-irrigation-release-2023-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "opening",
+          "title": "توقيت الإطلاق في خبر المراسل",
+          "text": "نسب التقرير تقديم موعد فتح المياه في ذلك العام إلى قلة الأمطار، وذكر أن الموعد المعتاد في روايته يقع بعد منتصف نيسان. ويتعلق الوصف بقرار التوزيع في موسم بعينه.",
+          "refs": [
+            "enab-baladi-qattina-water-release-report"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "rotation",
+          "title": "مدّة السقاية وحجم الماء في الحقل",
+          "text": "تنقل التغطية إفادة عن تخصيص مدة للسقاية بحسب مساحة الأرض، وعن شكاية ضعف التدفق في أثناء تلك المدة. ويميز الشاهد بين موعد وصول الدور وكمية الماء المنتفَع بها خلاله.",
+          "refs": [
+            "enab-baladi-qattina-water-release-report"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "logs",
+          "title": "دفتر التشغيل وجدول الأدوار",
+          "text": "تحتاج مقارنة القرار بما وصل فعليًا إلى فروع الريّ إلى دفتر تشغيل يبين التاريخ والتدفق المقاس وساعات الخدمة، وإلى جدول الأدوار في القرى التي تناولتها الشهادات.",
+          "refs": [
+            "enab-baladi-qattina-water-release-report",
+            "orontes-atlas-homs-hama-irrigation"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "upper-orontes-shared-water-accounting-1994-1997",
+      "title": "حساب مياه أعالي العاصي في اتفاق ١٩٩٤ وملحق ١٩٩٧",
+      "axis": "administration",
+      "also": [
+        "water"
+      ],
+      "period": "modern",
+      "topic": "مؤسسات تسجيل الحصص وإدارة الماء العابر للحدود",
+      "scope": "أعالي حوض العاصي قبل وصوله إلى قطاع حمص",
+      "summary": "توضح تقارير الإسكوا تاريخ الاتفاق وتنظيم احتساب المياه، وتتيح بحث العلاقة بين القياس عند الحوض الأعلى وما يسجل في منطقة قطّينة.",
+      "related": [
+        "qattina-seasonal-lake-shore-measurements",
+        "homs-hama-main-irrigation-canal",
+        "homs-irrigated-land-water-sources-escwa-2019"
+      ],
+      "focus": "كيف كانت بيانات قياس الحوض الأعلى تظهر في دفاتر الوارد المائي لقطّينة؟",
+      "question": "upper-orontes-shared-water-accounting-1994-1997-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "agreement",
+          "title": "اتفاق أيلول ١٩٩٤",
+          "text": "يؤرخ التقرير الإقليمي لاتفاق خاص بالعاصي في أيلول ١٩٩٤ ضمن تاريخ التعاون الثنائي. ويورد رقم ثمانين مليون متر مكعب سنويًا للبنان في عرضه لترتيب التوزيع يومئذ.",
+          "refs": [
+            "escwa-bgr-orontes-shared-water-1994-annex",
+            "un-escwa-orontes-regional-cooperation-2021"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "annex",
+          "title": "الأحواض والينبوع في حساب الحصص",
+          "text": "يفرد جرد سنة ٢٠١٣ ملحق ١٩٩٧ ويشرح تعيين أحواض فرعية وينبوع في حساب المياه. وتدل تسمية هذه المواضع على أهمية تعريف حدود ما يدخل في القياس.",
+          "refs": [
+            "escwa-bgr-orontes-shared-water-1994-annex"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "local",
+          "title": "من سجل الحوض إلى سجل البحيرة",
+          "text": "تتعلق الأرقام بترتيب ثنائي على مستوى الحوض الأعلى. ويحتاج تقدير المورد الذي وصل إلى قطّينة سنة بعينها إلى سجلات الجريان والواردات المحلية والتخزين في تلك السنة.",
+          "refs": [
+            "escwa-bgr-orontes-shared-water-1994-annex",
+            "kba-qattina-seasonal-reported-area"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-hillside-aerial-1932-1934",
+      "title": "مباني الرستن على حافة الوادي في صورتين جويتين",
+      "axis": "urban",
+      "also": [
+        "services",
+        "memory"
+      ],
+      "period": "mandate",
+      "topic": "قراءة العمران والعبور قبل بناء سدّ الرستن",
+      "scope": "الرستن والعاصي، صورتا أيار ١٩٣٢ وآذار ١٩٣٤",
+      "summary": "توضح صورتا المعهد الفرنسي للشرق الأدنى موقع كتلة الرستن المبنية على المرتفع بالنسبة إلى النهر والمعبر وقطع الزرع.",
+      "related": [
+        "rastan-bridge-travellers-and-photo",
+        "rastan-railway-relocation-records",
+        "homs-rastan-cadastre-levelling-1935",
+        "rastan-walls-arches-and-gates-in-geography"
+      ],
+      "focus": "أي أسماء تضعها خرائط الثلاثينيات على طرق الرستن والمبنى المسوّر عند الجسر؟",
+      "question": "rastan-hillside-aerial-1932-1934-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "early",
+          "title": "لقطة ٢١ أيار ١٩٣٢",
+          "text": "تمتد المباني المتقاربة على جهة من الوادي، وتظهر عقود الجسر ومساحة مسوّرة قريبة منه. وتبدو الكتابة في أعلى نسخة الحفظ معكوسة، وهو ما يلزم مراعاته قبل إسناد الجهات إلى أطراف الصورة.",
+          "refs": [
+            "ifpo-rastan-aerial-21579-1932"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "wide",
+          "title": "لقطة ١ آذار ١٩٣٤",
+          "text": "يظهر خطّ المباني أعلى المنحدر في منظر أوسع يتسع للأرض المزروعة على مستوى أدنى. وتظهر طريق تلتف حول قاعدة المرتفع، وتضيف اللقطة موضع الكتلة المبنية في نطاق ما تراه الكاميرا من الوادي.",
+          "refs": [
+            "ifpo-rastan-aerial-21580-1934"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "parcel",
+          "title": "تعيين معالم الطريق والعمران",
+          "text": "تثبت اللقطتان تجاور المباني المرتفعة والطريق والنهر قبل إقامة السد. ويحتاج تحديد استعمال المساحة المسورة وأسماء الطرق وحصر التغير بين التاريخين إلى مخطط يربط المعالم بالقطع العقارية.",
+          "refs": [
+            "ifpo-rastan-aerial-21579-1932",
+            "ifpo-rastan-aerial-21580-1934",
+            "frmae-homs-rastan-levelling-1935"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-orchards-defined-planning-area-1946-1966",
+      "title": "حدّ بساتين حمص في مخططات ١٩٤٦ و١٩٦٤ وما بعدها",
+      "axis": "urban",
+      "also": [
+        "water",
+        "administration"
+      ],
+      "period": "modern",
+      "topic": "حماية نطاق الزرع في تخطيط المدينة",
+      "scope": "من الدوير إلى زور الباشا في وصف بواسيير",
+      "summary": "يتتبع تييري بواسيير إدراج البساتين في التخطيط العمراني، ويذكر حدَّي النطاق المدروس وصلته بطريق طرطوس–طرابلس وبابا عمرو.",
+      "related": [
+        "homs-gardeners-irrigation-professional-organization",
+        "bahiri-mimas-and-homs-gardens",
+        "homs-waer-orchard-crossing-zor-al-kharab"
+      ],
+      "focus": "أين رُسم الحد التنظيمي لبساتين حمص في كل مخطط من مخططات النصف الثاني من القرن العشرين؟",
+      "question": "homs-orchards-defined-planning-area-1946-1966-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "plans",
+          "title": "ثلاث مراحل من التخطيط",
+          "text": "يرجع الباحث حضور حماية البساتين في خطط حمص إلى مخطط سنة ١٩٤٦، ثم مخطط فريق دوكسياديس المؤرخ سنة ١٩٦٤. ويذكر تكليفًا بدراسة تخطيطية ثالثة بدأت سنة ١٩٦٦.",
+          "refs": [
+            "ifpo-boissiere-homs-garden-urban-plans"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "limits",
+          "title": "من الدوير إلى زور الباشا",
+          "text": "يصف الفصل نطاقًا داخل المحيط العمراني يبدأ عند حد قرية الدوير شمالًا وينتهي عند زور الباشا إلى جنوب طريق طرطوس–طرابلس. ويضع أراضي بابا عمرو الزراعية خارج حدود ذلك النطاق بحسب القراءة.",
+          "refs": [
+            "ifpo-boissiere-homs-garden-urban-plans"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "map",
+          "title": "حد الحماية في الخرائط المطبوعة",
+          "text": "يدل وصف الحد على نطاق جغرافي تعرّفه وثائق التخطيط. وتحديد أي الحدود بقي في كل إصدار يتطلب مقارنة النسخ المؤرخة والمفاتيح البلدية، وقراءة تاريخ دخول كل نسخة في الاستعمال.",
+          "refs": [
+            "ifpo-boissiere-homs-garden-urban-plans",
+            "kassouha-homs-expansion-maps"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-waer-orchard-crossing-zor-al-kharab",
+      "title": "طريق الوعر عبر زور الخراب وتقطّع مسارات البساتين",
+      "axis": "urban",
+      "also": [
+        "water",
+        "services"
+      ],
+      "period": "modern",
+      "topic": "وصل الوعر بالضفة اليمنى وتغيّر الحركة الزراعية",
+      "scope": "زور الخراب في القطاع الأوسط من بساتين حمص",
+      "summary": "يصف بواسيير طريقًا عابرًا لنطاق البساتين ويبين أثر إنشاء المحاور في اتصال المسارات التي كان يتبعها البستانيون والماء.",
+      "related": [
+        "homs-orchards-defined-planning-area-1946-1966",
+        "homs-waer-exhibition-city-2003-2017",
+        "homs-gardeners-irrigation-professional-organization"
+      ],
+      "focus": "أي الطرق والقنوات الفرعية تغيّر مسارها عند إنشاء طريق الوعر عبر زور الخراب؟",
+      "question": "homs-waer-orchard-crossing-zor-al-kharab-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "route",
+          "title": "معبر بين الوعر وضفة العاصي",
+          "text": "يصف الباحث طريقًا مزدوجًا يربط الوعر بضفة العاصي اليمنى عبر وسط البساتين، ويسمي زور الخراب عند هذا العبور. ويضع هذه الطريق في سلسلة محاور بدأت تتغير خلال العقود السابقة.",
+          "refs": [
+            "ifpo-boissiere-homs-waer-road-and-gardens"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "movement",
+          "title": "مسارات البستانيين والماء",
+          "text": "يعزو البحث إلى الطرق العابرة تفرق بعض مسالك البساتين وانقطاع قنوات فرعية في مواضع. ويورد أن بعض البستانيين صاروا يخرجون إلى الطريق ثم يعودون إلى البساتين من مدخل آخر.",
+          "refs": [
+            "ifpo-boissiere-homs-waer-road-and-gardens"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "maps",
+          "title": "مقابلة الطريق بمحاور الريّ",
+          "text": "يحتاج تحديد موضع القنوات التي أعيد وصلها أو غُيّر مسارها إلى خرائط الأشغال وسجلات الصيانة. ويمكن أن تُقابل مساراتها بما حفظه مسح البساتين من أسماء الأزوار والطرق.",
+          "refs": [
+            "ifpo-boissiere-homs-waer-road-and-gardens",
+            "boissiere-gardens"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "rastan-walls-arches-and-gates-in-geography",
+      "title": "الجدران والعقود وأبواب الرستن في وصف جغرافي عثماني",
+      "axis": "archaeology",
+      "also": [
+        "urban"
+      ],
+      "period": "ottoman",
+      "topic": "قراءة أثر العمارة القائمة في وصف بلد قديم",
+      "scope": "الرستن على المرتفع جنوب العاصي في نص أوضح المسالك",
+      "summary": "يجمع وصف الرستن بين بيوت قائمة وآثار جدران وعقود وأبواب. ويتيح هذا الوصف سؤالًا عن موضع تلك البقايا في مسح البلدة اللاحق.",
+      "related": [
+        "rastan-hillside-aerial-1932-1934",
+        "rastan-river-mosaic-boat-and-bridge",
+        "rastan-roman-mosaic-disclosure-2022"
+      ],
+      "focus": "أي أجزاء من الجدران والأبواب الموصوفة في النص يمكن تعيينها في مسح الرستن الأثري؟",
+      "question": "rastan-walls-arches-and-gates-in-geography-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "walls",
+          "title": "آثار ظاهرة في موضع البيوت",
+          "text": "يسمي مدخل الرستن بيوتًا على هيئة قرية ويفرد ذكر الجدران والعقود وبعض الأبواب والأسوار. ويرسم علاقة الموقع بمجرى العاصي إذ يضعه على ارتفاع إلى جنوب النهر.",
+          "refs": [
+            "masaha-oudah-almasalik-rastan-masonry"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "attribution",
+          "title": "تاريخ الخراب في رواية المدخل",
+          "text": "يقدم النص تأريخ الخراب بصيغة المنقول، ويتبعه وصف الموقع وما بقي فيه. ويقتضي تعيين زمن كل جدار أو عقد بحث طبقة البناء أو قراءة أوصاف أقرب إلى الموضع من الرواية العامة.",
+          "refs": [
+            "masaha-oudah-almasalik-rastan-masonry"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "survey",
+          "title": "من وصف البقايا إلى موضعها",
+          "text": "تعرض صور الثلاثينيات عمارةً مأهولة على المرتفع. وتحتاج مطابقة بقايا الأبواب والأسوار مع شيء ظاهر في الصور إلى جرد أثري يصف المادة واتجاه الامتداد والنقاط الباقية.",
+          "refs": [
+            "masaha-oudah-almasalik-rastan-masonry",
+            "ifpo-rastan-aerial-21579-1932",
+            "ifpo-rastan-aerial-21580-1934"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "qattina-weekend-shore-life-2026",
+      "title": "زيارة الأسر لشاطئ قطّينة في عطلة الأسبوع",
+      "axis": "daily",
+      "also": [
+        "memory",
+        "water"
+      ],
+      "period": "recent",
+      "topic": "استعمال البحيرة للنزهة في شهادات حديثة",
+      "scope": "مواقع استقبال الزائرين على شاطئ قطّينة",
+      "summary": "يحفظ تقرير آب ٢٠٢٦ شهادات عن اختيار البحيرة للنزهة في عطلة الأسبوع، وتتيح بطاقة البحيرة وضع الاستعمال الترفيهي في سياق أقدم.",
+      "related": [
+        "qattina-seasonal-lake-shore-measurements",
+        "qattina-dam-awm-two-plates-1918"
+      ],
+      "focus": "أي نقاط من شاطئ قطّينة تُستخدم للنزهة في مواسم مختلفة، وكيف تغيرت مع مستوى الماء؟",
+      "question": "qattina-weekend-shore-life-2026-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "visits",
+          "title": "الجلوس والزيارة في يوم العطلة",
+          "text": "تحدث زوّار في التغطية عن اختيار البحيرة لخروج الأسرة، وأشاروا إلى أماكن الجلوس والمساحات المخصصة للأطفال. وتصف الإفادات تجربة الزائرين في الموضع والوقت اللذين تناولهما التقرير.",
+          "refs": [
+            "sana-lake-qattina-weekend-visits-2026"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "coexistence",
+          "title": "تعدد استعمالات الشاطئ",
+          "text": "تذكر بطاقة المنطقة البيئية الترفيه والصيد في وصفها لاستعمالات الموقع. ويرد الريّ وصيد السمك في التغطية الحديثة ضمن صورة أوسع لوظائف البحيرة في حياة المنطقة.",
+          "refs": [
+            "sana-lake-qattina-weekend-visits-2026",
+            "kba-qattina-seasonal-reported-area"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "season",
+          "title": "متى تغيرت نقاط النزهة؟",
+          "text": "تعطي الشهادات أمثلة عن استعمال الشاطئ في آب. ويتطلب وصف توزع النزهات على الفصول الأخرى أدلةً مؤرخة تحدد نقاط الوصول ومرافقها وتغيّر مستوى الماء.",
+          "refs": [
+            "sana-lake-qattina-weekend-visits-2026",
+            "kba-qattina-seasonal-reported-area"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-garden-dress-and-irrigated-work",
+      "title": "لباس البستاني وحركة القدم في الأرض المسقاة",
+      "axis": "daily",
+      "also": [
+        "water",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "تفاصيل العناية بالأرض في الحياة اليومية للبساتين",
+      "scope": "بساتين حمص، في مقارنة ميدانية مع بساتين حماة",
+      "summary": "يصف بواسيير بعض قطع اللباس وعادة المشي حافيًا في البستان، ويربط المشي بحالة التربة وحماية الغراس والحواجز الترابية في أثناء العمل.",
+      "related": [
+        "homs-garden-land-tenancy-boissiere",
+        "homs-gardeners-irrigation-professional-organization",
+        "homs-kharkhar-mill-wheat-plots-1886"
+      ],
+      "focus": "أي صور أو شهادات من بساتين حمص تبين اللباس وأدوات العمل في أحواض السقاية؟",
+      "question": "homs-garden-dress-and-irrigated-work-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "dress",
+          "title": "السروال وغطاء الرأس في الوصف المقارن",
+          "text": "يذكر الباحث السروال الأسود في حمص وحماة ويورد غطاءً من الصوف في الشتاء والقطن في الصيف تحت الكوفية. وتُقرأ عناصر اللباس تبعًا للموضع الذي يسنده لكل منها في متن الدراسة.",
+          "refs": [
+            "ifpo-boissiere-gardener-dress-and-water-work"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "soil",
+          "title": "حركة العامل في الحوض",
+          "text": "يربط وصف المشي حافيًا بين تربة مغمورة أو موحلة وبين مراعاة شتلات الخضر وحافات الأحواض الترابية. ويبين هذا التفصيل أثر حالة الأرض في أدوات العمل اليومية.",
+          "refs": [
+            "ifpo-boissiere-gardener-dress-and-water-work",
+            "boissiere-gardens"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "images",
+          "title": "مقابلة الوصف بصورة العمل",
+          "text": "تحتاج نسبة الهيئة إلى وقت معلوم من العمل إلى صورة فهرسية مؤرخة أو وصف قريب من موضع البستان. وتساعد هذه المقابلة في تمييز لباس العمل داخل الأرض عن اللباس الموصوف عند دخول المدينة.",
+          "refs": [
+            "ifpo-boissiere-gardener-dress-and-water-work"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-garden-produce-jundi-and-khudar-markets",
+      "title": "خضر بساتين حمص بين سوق الجندي وسوق الحشيشة",
+      "axis": "trade",
+      "also": [
+        "daily",
+        "urban"
+      ],
+      "period": "mandate",
+      "topic": "مواقع بيع محاصيل البساتين وتوزيع أدوار التجار",
+      "scope": "سوق الجندي قرب الجامع النوري وسوق الخضار داخل المدينة",
+      "summary": "تعيّن خريطة بواسيير موضعَي بيع الخضر في الثلاثينيات والأربعينيات، وتصف وظيفة خان الجندي في البيع بالجملة.",
+      "related": [
+        "nuri-entrance-market",
+        "homs-fruit-vendors-railway-station",
+        "rastan-seasonal-crops-after-irrigation"
+      ],
+      "focus": "أي وثيقة وقف أو سجل بلدي يحدد بدء بيع الجملة في خان الجندي ومساحة سوق الحشيشة؟",
+      "question": "homs-garden-produce-jundi-and-khudar-markets-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "two-markets",
+          "title": "سوقان قريبان من باب السوق",
+          "text": "يضع البحث سوق الجندي شمال باب السوق تقريبًا بمحاذاة نطاق الجامع النوري، ويسمي سوق الخضار أو الحشيشة في زقاق وساحة داخل السور. ويبين الشكل ١٧ موقع السوقين في الحيز التجاري يومئذ.",
+          "refs": [
+            "ifpo-boissiere-homs-jundi-khudar-markets"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "wholesale",
+          "title": "الخان موزعًا للفواكه والخضر",
+          "text": "يصف بواسيير سوق الجندي بأنه خان تحول من موضع تخزين وخدمة المسافرين إلى سوق جملة يزود الدكاكين وتجار التجزئة والباعة المتجولين. ويسمي بحسب وصفه وقفًا أهليًا للخان.",
+          "refs": [
+            "ifpo-boissiere-homs-jundi-khudar-markets"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "records",
+          "title": "دفاتر السوق والوقف",
+          "text": "يسمح تعريف السوقين بالبحث عن عقود الخان وسجلات رسوم البسط والتجار. ويحتاج تأريخ انتقال كل نشاط وتغير أسماء المواضع إلى أصل بلدي أو قيد مؤرخ يخص كل سوق.",
+          "refs": [
+            "ifpo-boissiere-homs-jundi-khudar-markets",
+            "boissiere-gardens"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "mimas-magazine-mary-shaqra-homs-1928",
+      "title": "مجلة دوحة الميماس وماري عبده شقرا في فهرس صحافة حمص",
+      "axis": "institutions",
+      "also": [
+        "daily",
+        "people"
+      ],
+      "period": "mandate",
+      "topic": "إصدار مجلة أدبية واجتماعية في حمص",
+      "scope": "حمص، موضع صدور مجلة دوحة الميماس",
+      "summary": "يثبت فهرس فيليب دي طرّازي اسم المجلة وماري عبده شقرا ونيسان ١٩٢٨، ويصف شاهد لاحق موضوعات المجلة ومكانها في صحافة المدينة.",
+      "related": [
+        "homs-douha-mimas-license-1933",
+        "khalil-droubi-qafilah-1952",
+        "khalil-droubi-qafilah-preservation-2026"
+      ],
+      "focus": "أين حُفظت أعداد دوحة الميماس، وأي ترويسة تعين رقم الإصدار وهيئة التحرير؟",
+      "question": "mimas-magazine-mary-shaqra-homs-1928-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "entry",
+          "title": "اسم المجلة في فهرس حمص",
+          "text": "يسمي طرّازي «دوحة الميماس» في فهرس مجلات حمص، ويربطها بماري عبده شقرا ونيسان ١٩٢٨. وتتفق ترجمة ماري المنشورة لاحقًا مع اسم المجلة وشهر بدء الصدور.",
+          "refs": [
+            "tarrazi-mimas-journal-homs-1928",
+            "syrianprints-mary-shaqra-douha-2013"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "themes",
+          "title": "موضوعات التحرير",
+          "text": "تصف السيرة المنشورة في «سوريتنا» مجلّة تعنى بالأدب والفن والشؤون الاجتماعية، مع اهتمامها بقضايا النساء. وتقدم مادتها خيطًا للبحث عن عناوين الأبواب التي ظهرت بالفعل في الأعداد.",
+          "refs": [
+            "syrianprints-mary-shaqra-douha-2013"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "editions",
+          "title": "من الفهرس إلى ترويسة العدد",
+          "text": "يذكر الباحث بري العواني أنه عاين أعدادًا منها، ويَرد الاسم أيضًا لنادٍ مُرخّص سنة ١٩٣٣. وتحتاج حدود مدة الإصدار وأسماء هيئة التحرير إلى ترويسات مؤرخة ووثيقة الترخيص الخاصة بالمجلة.",
+          "refs": [
+            "tarrazi-mimas-journal-homs-1928",
+            "awu-murad-sibai-douha-mimas-interview"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "alaeddin-droubi-cabinet-dates-july-1920",
+      "title": "علاء الدين الدروبي وتاريخ تكليف وزارته في تموز ١٩٢٠",
+      "axis": "people",
+      "also": [
+        "administration"
+      ],
+      "period": "mandate",
+      "topic": "مقابلة تواريخ التكليف وبداية الوزارة وتوزيع الحقائب",
+      "scope": "حمص في سيرة علاء الدين؛ دمشق في تاريخ تكليف الوزارة",
+      "summary": "تضيف قراءة غالب العيّاشي المؤرخة في سياق ٢٦ تموز شاهدًا إلى تاريخ التكليف المنشور في ٢٧ تموز وبداية المدة في قائمة تؤرخها في ٢٥ منه.",
+      "related": [
+        "droubi-and-homs-election",
+        "droubi-palace-and-municipality"
+      ],
+      "focus": "أي وثيقتين مؤرختين تثبتان يوم التكليف ويوم بدء عمل حكومة علاء الدين الدروبي؟",
+      "question": "alaeddin-droubi-cabinet-dates-july-1920-evidence",
+      "batch": 4,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "ayashi",
+          "title": "تاريخ الرواية المطبوعة",
+          "text": "يضع العيّاشي تكليف علاء الدين في سياق يوم الاثنين ٢٦ تموز، ويذكر أن علاء الدين شغل مجلس الشورى والداخلية قبل تشكيل الوزارة الجديدة. وتورد الصفحة أسماء أصحاب الحقائب في التشكيل الذي وصفته.",
+          "refs": [
+            "aco-ayyashi-alaeddin-droubi-cabinet-1920"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "three-dates",
+          "title": "تواريخ التكليف وبداية المدة",
+          "text": "تعطي الترجمة المنشورة ٢٧ تموز لكتاب التكليف، وتبدأ قائمة الحكومة مدتها يوم ٢٥ تموز. ويظل تاريخ ٢٦ تموز الذي تذكره رواية العيّاشي شاهدًا ثالثًا إلى حين تعيين أصل كل تاريخ وما يؤرخه.",
+          "refs": [
+            "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+            "alaeddin-droubi-biography",
+            "alaeddin-droubi-cabinet"
+          ],
+          "grade": "conflicting"
+        },
+        {
+          "id": "portfolios",
+          "title": "أسماء الحقائب في متن السرد",
+          "text": "يسمي العيّاشي يوسف الحكيم للزراعة وفارس الخوري للمالية، ويضع عبد الرحمن اليوسف في الشورى. ويُطلب أصل قائمة التشكيل لقراءة ألقاب الوظائف والتعديلات وتاريخ مباشرتها.",
+          "refs": [
+            "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+            "alaeddin-droubi-cabinet"
+          ],
+          "grade": "original"
+        }
+      ]
+    },
+    {
+      "id": "jamil-akhras-homs-agriculture-tour-1947",
+      "title": "جميل الأخرس في خبر جولة إلى مشتل حمص وبساتينها سنة ١٩٤٧",
+      "axis": "people",
+      "also": [
+        "institutions",
+        "administration",
+        "water"
+      ],
+      "period": "modern",
+      "topic": "توثيق اسم مسؤول ومشاركة في دراسة زراعية مبكرة",
+      "scope": "حمص والمشتل الزراعي والبساتين النموذجية بحسب خبر الجولة",
+      "summary": "تسمّي قراءةٌ لعدد «ألف باء» جميل الأخرس في وفد زار المشتل الزراعي وبساتين نموذجية، وتضبط صفته في سياق الجولة.",
+      "related": [
+        "abdulbasit-akhras-municipal-1954",
+        "rastan-water-users-associations-2023",
+        "homs-irrigation-works-ten-years-gibert"
+      ],
+      "focus": "أي قيد تعيين أو تقرير يضبط اسم جميل الأخرس وصفته وأسماء المواضع التي شملتها جولة ١٩٤٧؟",
+      "question": "jamil-akhras-homs-agriculture-tour-1947-evidence",
+      "batch": 6,
+      "edition": 17,
+      "sections": [
+        {
+          "id": "role",
+          "title": "الاسم والصفة في الخبر",
+          "text": "يسمي خبر يوم ٢٣ أيلول جميل الأخرس رئيسًا للاقتصاد الوطني، وأمين ناظيف مديرًا للزراعة العام. ويحيل ناقل الخبر إلى عدد «ألف باء» الصادر في اليوم التالي، وهو شاهد مطلوب لمقابلة رسم الصفتين في الأصل.",
+          "refs": [
+            "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "nursery",
+          "title": "المشتل والبساتين النموذجية",
+          "text": "تذكر القراءة اجتماع الوفد بمحافظ حمص وزيارة مشتل وبساتين نموذجية للاطلاع على المزروعات. ويعرض خبر سياقي عمل الخبراء ويحيل إلى العدد الصحفي نفسه، فتظل إحالة العدد هي طريق مراجعة الواقعة.",
+          "refs": [
+            "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+            "syrmh-alifba-syrian-american-experts-1947"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "identity",
+          "title": "تعيين العامل العام في سجلات الوظيفة",
+          "text": "يثبت النقل ظهور اسم جميل الأخرس في هذا الخبر عن حمص. وتسمية والده وتاريخ تقلده العمل وصلته برجال الأخرس المعروفين في سجلات أخرى تحتاج إلى وثيقة تعيين أو ترجمة مؤرخة.",
+          "refs": [
+            "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
           ],
           "grade": "unresolved"
         }
@@ -15559,6 +16577,189 @@
         "aco-syria-lebanon-rastan-dam-1954",
         "aco-damascus-lectures-rastan-dam-1960-61"
       ]
+    },
+    {
+      "id": "upper-orontes-quaternary-terrace-staircase-evidence",
+      "title": "أي مستويات المصاطب في قطاع حمص وقطّينة قيس عمر رواسبها في دراسات لاحقة؟",
+      "period": "ancient",
+      "summary": "رسم مسح منشور سنة ٢٠٠٣ سلسلة من المصاطب في وادي العاصي الأعلى، وقرأ تدرجها في ضوء اختلاف الرواسب والصخور التي قطعها المجرى.",
+      "next": "تُقابل خرائط المسح وأرقام مستوياتها بمواقع التأريخ المخبري والمقاطع التي نُشرت بعد ٢٠٠٣.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "bridgland-upper-orontes-terrace-survey-2003"
+      ]
+    },
+    {
+      "id": "qattina-seasonal-lake-shore-measurements-evidence",
+      "title": "أين مرت حافة ماء قطّينة عند القياسين الصيفي والشتوي في سجل السبعينيات؟",
+      "period": "modern",
+      "summary": "يجمع دليل التنوع الحيوي تقديرات تاريخية تتغير فيها مساحة سطح الماء بين الفصول، ويعين الضفة الجنوبية الغربية ضمن نطاق الامتداد الموسمي.",
+      "next": "تُطلب دراسة Macfarlane المؤرخة سنة ١٩٧٨ وتُقابل خطوط الشاطئ بصور الموسم وتواريخ القياس.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "kba-qattina-seasonal-reported-area"
+      ]
+    },
+    {
+      "id": "qattina-water-quality-sampling-history-evidence",
+      "title": "أي محطات الرصد تكررت بين حملة ٢٠٠٩ والسلسلة المنشورة سنة ٢٠٢٥؟",
+      "period": "recent",
+      "summary": "تسمح حملة ٢٠٠٩ ودراسة منشورة سنة ٢٠٢٥ بتتبع طريقتين لوصف اختلاف نوعية المياه بحسب الموقع والموسم.",
+      "next": "تُستخرج جداول المحطات والأعماق ووحدات المؤشرات وتُراجع تواريخ جمع العينات قبل جمع السلاسل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jjce-qattina-eutrophication-sampling-2009",
+        "inderscience-qattina-quality-series-2025"
+      ]
+    },
+    {
+      "id": "qattina-early-irrigation-release-2023-evidence",
+      "title": "أي فروع ريف حمص الشمالي استقبلت إطلاق ماء قطّينة المبكر في آذار ٢٠٢٣؟",
+      "period": "recent",
+      "summary": "تصف متابعة صحفية في آذار ٢٠٢٣ تقديم موعد إطلاق الماء، وتثبت نوع الشكاوى التي رفعها المزارعون بشأن كفاية الخدمة في الحقل.",
+      "next": "تُراجع دفاتر التشغيل والشهادات المؤرخة وجداول توزيع الريّ للموسم، ويُفرق بين تاريخ القرار والماء المقيس في الحقل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "enab-baladi-qattina-water-release-report",
+        "orontes-atlas-homs-hama-irrigation"
+      ]
+    },
+    {
+      "id": "upper-orontes-shared-water-accounting-1994-1997-evidence",
+      "title": "كيف كانت بيانات قياس الحوض الأعلى تظهر في دفاتر الوارد المائي لقطّينة؟",
+      "period": "modern",
+      "summary": "توضح تقارير الإسكوا تاريخ الاتفاق وتنظيم احتساب المياه، وتتيح بحث العلاقة بين القياس عند الحوض الأعلى وما يسجل في منطقة قطّينة.",
+      "next": "يُراجع نصا الاتفاق والملحق التاريخيان مع دفاتر الوارد السنوية، وتُحفظ فروق وحدات القياس ومواضعه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "escwa-bgr-orontes-shared-water-1994-annex",
+        "un-escwa-orontes-regional-cooperation-2021",
+        "kba-qattina-seasonal-reported-area"
+      ]
+    },
+    {
+      "id": "rastan-hillside-aerial-1932-1934-evidence",
+      "title": "أي أسماء تضعها خرائط الثلاثينيات على طرق الرستن والمبنى المسوّر عند الجسر؟",
+      "period": "mandate",
+      "summary": "توضح صورتا المعهد الفرنسي للشرق الأدنى موقع كتلة الرستن المبنية على المرتفع بالنسبة إلى النهر والمعبر وقطع الزرع.",
+      "next": "تُقابل صورتا Ifpo بجرد المساحة وخريطة حمص–الرستن، وتُضبط الجهة في كل صورة قبل تعيين المعالم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-rastan-aerial-21579-1932",
+        "ifpo-rastan-aerial-21580-1934",
+        "frmae-homs-rastan-levelling-1935"
+      ]
+    },
+    {
+      "id": "homs-orchards-defined-planning-area-1946-1966-evidence",
+      "title": "أين رُسم الحد التنظيمي لبساتين حمص في كل مخطط من مخططات النصف الثاني من القرن العشرين؟",
+      "period": "modern",
+      "summary": "يتتبع تييري بواسيير إدراج البساتين في التخطيط العمراني، ويذكر حدَّي النطاق المدروس وصلته بطريق طرطوس–طرابلس وبابا عمرو.",
+      "next": "تُطلب نسخ المخططات ومفاتيح تصنيف الأرض، وتُطابق أسماء الأزوار مع الخرائط الزراعية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-boissiere-homs-garden-urban-plans",
+        "kassouha-homs-expansion-maps"
+      ]
+    },
+    {
+      "id": "homs-waer-orchard-crossing-zor-al-kharab-evidence",
+      "title": "أي الطرق والقنوات الفرعية تغيّر مسارها عند إنشاء طريق الوعر عبر زور الخراب؟",
+      "period": "modern",
+      "summary": "يصف بواسيير طريقًا عابرًا لنطاق البساتين ويبين أثر إنشاء المحاور في اتصال المسارات التي كان يتبعها البستانيون والماء.",
+      "next": "تُراجع خرائط الأشغال والصور قبل العبور وبعده، ويُقابل رسم كل قناة ببيانات الإصلاح أو الاستبدال.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-boissiere-homs-waer-road-and-gardens",
+        "boissiere-gardens"
+      ]
+    },
+    {
+      "id": "rastan-walls-arches-and-gates-in-geography-evidence",
+      "title": "أي أجزاء من الجدران والأبواب الموصوفة في النص يمكن تعيينها في مسح الرستن الأثري؟",
+      "period": "ottoman",
+      "summary": "يجمع وصف الرستن بين بيوت قائمة وآثار جدران وعقود وأبواب. ويتيح هذا الوصف سؤالًا عن موضع تلك البقايا في مسح البلدة اللاحق.",
+      "next": "تُراجع إحالات المدخل الجغرافي إلى مصادره، ثم تُقابل عباراته بمخطط السور والجرد الميداني والمناظر الجوية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "masaha-oudah-almasalik-rastan-masonry",
+        "ifpo-rastan-aerial-21579-1932",
+        "ifpo-rastan-aerial-21580-1934"
+      ]
+    },
+    {
+      "id": "qattina-weekend-shore-life-2026-evidence",
+      "title": "أي نقاط من شاطئ قطّينة تُستخدم للنزهة في مواسم مختلفة، وكيف تغيرت مع مستوى الماء؟",
+      "period": "recent",
+      "summary": "يحفظ تقرير آب ٢٠٢٦ شهادات عن اختيار البحيرة للنزهة في عطلة الأسبوع، وتتيح بطاقة البحيرة وضع الاستعمال الترفيهي في سياق أقدم.",
+      "next": "تُقابل تقارير الزيارات والصور المرخصة حسب الفصل، وتُحدد الأماكن التي تذكرها كل مقابلة أو بطاقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-lake-qattina-weekend-visits-2026",
+        "kba-qattina-seasonal-reported-area"
+      ]
+    },
+    {
+      "id": "homs-garden-dress-and-irrigated-work-evidence",
+      "title": "أي صور أو شهادات من بساتين حمص تبين اللباس وأدوات العمل في أحواض السقاية؟",
+      "period": "modern",
+      "summary": "يصف بواسيير بعض قطع اللباس وعادة المشي حافيًا في البستان، ويربط المشي بحالة التربة وحماية الغراس والحواجز الترابية في أثناء العمل.",
+      "next": "تُراجع البطاقات المصورة بحسب موضع التصوير وتاريخه، ويُطلب شاهد يصف العمل داخل الحوض.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-boissiere-gardener-dress-and-water-work",
+        "boissiere-gardens"
+      ]
+    },
+    {
+      "id": "homs-garden-produce-jundi-and-khudar-markets-evidence",
+      "title": "أي وثيقة وقف أو سجل بلدي يحدد بدء بيع الجملة في خان الجندي ومساحة سوق الحشيشة؟",
+      "period": "mandate",
+      "summary": "تعيّن خريطة بواسيير موضعَي بيع الخضر في الثلاثينيات والأربعينيات، وتصف وظيفة خان الجندي في البيع بالجملة.",
+      "next": "تُطلب خريطة الشكل ١٧ وسجلات تكليف الأسواق والأوقاف وعقود الحوانيت في الثلاثينيات والأربعينيات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-boissiere-homs-jundi-khudar-markets",
+        "boissiere-gardens"
+      ]
+    },
+    {
+      "id": "mimas-magazine-mary-shaqra-homs-1928-evidence",
+      "title": "أين حُفظت أعداد دوحة الميماس، وأي ترويسة تعين رقم الإصدار وهيئة التحرير؟",
+      "period": "mandate",
+      "summary": "يثبت فهرس فيليب دي طرّازي اسم المجلة وماري عبده شقرا ونيسان ١٩٢٨، ويصف شاهد لاحق موضوعات المجلة ومكانها في صحافة المدينة.",
+      "next": "تُراجع إحالة طرّازي وفهرس المتحف الصحفي وخبر بري العواني بحثًا عن نسخة أولى وأعداد لاحقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "tarrazi-mimas-journal-homs-1928",
+        "syrianprints-mary-shaqra-douha-2013",
+        "awu-murad-sibai-douha-mimas-interview"
+      ]
+    },
+    {
+      "id": "alaeddin-droubi-cabinet-dates-july-1920-evidence",
+      "title": "أي وثيقتين مؤرختين تثبتان يوم التكليف ويوم بدء عمل حكومة علاء الدين الدروبي؟",
+      "period": "mandate",
+      "summary": "تضيف قراءة غالب العيّاشي المؤرخة في سياق ٢٦ تموز شاهدًا إلى تاريخ التكليف المنشور في ٢٧ تموز وبداية المدة في قائمة تؤرخها في ٢٥ منه.",
+      "next": "يُبحث عن صورة مرسوم التكليف والبلاغ الحكومي، ثم تُقابل حقولهما بالتواريخ الثلاثة التي توردها المصادر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+        "alaeddin-droubi-biography",
+        "alaeddin-droubi-cabinet"
+      ]
+    },
+    {
+      "id": "jamil-akhras-homs-agriculture-tour-1947-evidence",
+      "title": "أي قيد تعيين أو تقرير يضبط اسم جميل الأخرس وصفته وأسماء المواضع التي شملتها جولة ١٩٤٧؟",
+      "period": "modern",
+      "summary": "تسمّي قراءةٌ لعدد «ألف باء» جميل الأخرس في وفد زار المشتل الزراعي وبساتين نموذجية، وتضبط صفته في سياق الجولة.",
+      "next": "تُطلب نسخة «ألف باء» رقم ٧٦١٤، ثم تُقابل بمرسوم التعيين ومحاضر مديرية الزراعة وسجلات المشتل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+        "syrmh-alifba-syrian-american-experts-1947"
+      ]
     }
   ],
   "releases": [
@@ -15641,6 +16842,11 @@
       "edition": 16,
       "count": 18,
       "notes": "توسعت الدفعة الرابعة بتاريخ العاصي والرستن، وأُضيفت صورة جسر الرستن وبطاقات السد والمحطة والفسيفساء. وحُققت شواهد عن ترجمة سامي الدروبي وحفظ صحيفة خليل الدروبي وتدريس غياث الأخرس ونشر فواز الأخرس العلمي."
+    },
+    {
+      "edition": 17,
+      "count": 15,
+      "notes": "اكتملت الدفعة الرابعة بدراسات العاصي وبساتين حمص وعمران الرستن، وأُضيفت صورتان جويتان مرخصتان من ١٩٣٢ و١٩٣٤. ووُسّع توثيق سوق الجندي ودوحة الميماس وتاريخ تكليف علاء الدين الدروبي. وأُضيفت إلى الدفعة السادسة دراسة عن جميل الأخرس في خبر وفد الزراعة."
     }
   ]
 }

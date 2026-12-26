@@ -187,7 +187,13 @@
       "khalil-droubi-qafilah-preservation-2026",
       "sami-droubi-dostoevsky-cairo-1967-edition",
       "ghayath-akhras-printmaking-teaching",
-      "homs-national-library-first-decade"
+      "homs-national-library-first-decade",
+      "homs-orchards-defined-planning-area-1946-1966",
+      "homs-garden-produce-jundi-and-khudar-markets",
+      "homs-garden-dress-and-irrigated-work",
+      "alaeddin-droubi-cabinet-dates-july-1920",
+      "mimas-magazine-mary-shaqra-homs-1928",
+      "jamil-akhras-homs-agriculture-tour-1947"
     ],
     "sources": [
       "yaqut-homs",
@@ -452,7 +458,15 @@
       "rakhawy-droubi-dostoevsky-edition-file",
       "israk-syrian-printmaking-ghayath-teaching",
       "aljasrah-ghayath-akhras-printmaking-teaching",
-      "machreq-nahdat-homs-library-1947-1957"
+      "machreq-nahdat-homs-library-1947-1957",
+      "ifpo-boissiere-homs-garden-urban-plans",
+      "ifpo-boissiere-homs-jundi-khudar-markets",
+      "ifpo-boissiere-gardener-dress-and-water-work",
+      "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+      "tarrazi-mimas-journal-homs-1928",
+      "syrianprints-mary-shaqra-douha-2013",
+      "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+      "syrmh-alifba-syrian-american-experts-1947"
     ],
     "questions": [
       "aboud-prints",
@@ -618,7 +632,13 @@
       "khalil-droubi-qafilah-preservation-2026-evidence",
       "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
       "ghayath-akhras-printmaking-teaching-evidence",
-      "homs-national-library-first-decade-evidence"
+      "homs-national-library-first-decade-evidence",
+      "homs-orchards-defined-planning-area-1946-1966-evidence",
+      "homs-garden-produce-jundi-and-khudar-markets-evidence",
+      "homs-garden-dress-and-irrigated-work-evidence",
+      "alaeddin-droubi-cabinet-dates-july-1920-evidence",
+      "mimas-magazine-mary-shaqra-homs-1928-evidence",
+      "jamil-akhras-homs-agriculture-tour-1947-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -753,7 +773,13 @@
       "rastan-submerged-building-memory-2017",
       "rastan-northern-irrigation-rehabilitation-2020",
       "rastan-river-mosaic-boat-and-bridge",
-      "upper-orontes-field-walls-qattina"
+      "upper-orontes-field-walls-qattina",
+      "rastan-hillside-aerial-1932-1934",
+      "rastan-walls-arches-and-gates-in-geography",
+      "homs-waer-orchard-crossing-zor-al-kharab",
+      "upper-orontes-quaternary-terrace-staircase",
+      "qattina-seasonal-lake-shore-measurements",
+      "upper-orontes-shared-water-accounting-1994-1997"
     ],
     "sources": [
       "yaqut-homs",
@@ -780,7 +806,16 @@
       "fao-rastan-rehab-field-update-2023",
       "alrastan-ayyub-book-river-mosaic",
       "arnaud-rastan-boat-mosaic-2019",
-      "philip-bradbury-orontes-field-walls"
+      "philip-bradbury-orontes-field-walls",
+      "ifpo-rastan-aerial-21579-1932",
+      "ifpo-rastan-aerial-21580-1934",
+      "frmae-homs-rastan-levelling-1935",
+      "masaha-oudah-almasalik-rastan-masonry",
+      "ifpo-boissiere-homs-waer-road-and-gardens",
+      "bridgland-upper-orontes-terrace-survey-2003",
+      "kba-qattina-seasonal-reported-area",
+      "escwa-bgr-orontes-shared-water-1994-annex",
+      "un-escwa-orontes-regional-cooperation-2021"
     ],
     "questions": [
       "orontes-channels",
@@ -797,7 +832,13 @@
       "rastan-submerged-building-memory-2017-evidence",
       "rastan-northern-irrigation-rehabilitation-2020-evidence",
       "rastan-river-mosaic-boat-and-bridge-evidence",
-      "upper-orontes-field-walls-qattina-evidence"
+      "upper-orontes-field-walls-qattina-evidence",
+      "rastan-hillside-aerial-1932-1934-evidence",
+      "rastan-walls-arches-and-gates-in-geography-evidence",
+      "homs-waer-orchard-crossing-zor-al-kharab-evidence",
+      "upper-orontes-quaternary-terrace-staircase-evidence",
+      "qattina-seasonal-lake-shore-measurements-evidence",
+      "upper-orontes-shared-water-accounting-1994-1997-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -844,7 +885,8 @@
       "bell-homs-market-lanes",
       "homs-rushdiye-classes-1895",
       "homs-market-palmyra-gates",
-      "emesa-sun-temple-site-archaeological-debate"
+      "emesa-sun-temple-site-archaeological-debate",
+      "homs-garden-produce-jundi-and-khudar-markets"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -854,11 +896,14 @@
       "berchem-fatio-homs-town-165",
       "abdulkarim-emesa-religious-transformation",
       "sharjah-emesa-two-epigrams-2024",
-      "gis-emesa-oval-temple-location"
+      "gis-emesa-oval-temple-location",
+      "ifpo-boissiere-homs-jundi-khudar-markets",
+      "boissiere-gardens"
     ],
     "questions": [
       "nuri-camera-sites",
-      "emesa-sun-temple-site-archaeological-debate-evidence"
+      "emesa-sun-temple-site-archaeological-debate-evidence",
+      "homs-garden-produce-jundi-and-khudar-markets-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -939,7 +984,13 @@
       "homs-hama-main-irrigation-canal",
       "qattina-dam-awm-two-plates-1918",
       "homs-irrigation-works-ten-years-gibert",
-      "upper-orontes-field-walls-qattina"
+      "upper-orontes-field-walls-qattina",
+      "qattina-seasonal-lake-shore-measurements",
+      "qattina-water-quality-sampling-history",
+      "qattina-early-irrigation-release-2023",
+      "qattina-weekend-shore-life-2026",
+      "upper-orontes-quaternary-terrace-staircase",
+      "upper-orontes-shared-water-accounting-1994-1997"
     ],
     "sources": [
       "qattina-dam-ads",
@@ -951,7 +1002,15 @@
       "awm-qattina-dam-right-b00374",
       "awm-qattina-dam-composite-b00373p",
       "persee-gibert-homs-irrigation-1949",
-      "philip-bradbury-orontes-field-walls"
+      "philip-bradbury-orontes-field-walls",
+      "kba-qattina-seasonal-reported-area",
+      "jjce-qattina-eutrophication-sampling-2009",
+      "inderscience-qattina-quality-series-2025",
+      "enab-baladi-qattina-water-release-report",
+      "sana-lake-qattina-weekend-visits-2026",
+      "bridgland-upper-orontes-terrace-survey-2003",
+      "escwa-bgr-orontes-shared-water-1994-annex",
+      "un-escwa-orontes-regional-cooperation-2021"
     ],
     "questions": [
       "qattina-dam-building-date",
@@ -960,7 +1019,13 @@
       "homs-hama-main-irrigation-canal-evidence",
       "qattina-dam-awm-two-plates-1918-evidence",
       "homs-irrigation-works-ten-years-gibert-evidence",
-      "upper-orontes-field-walls-qattina-evidence"
+      "upper-orontes-field-walls-qattina-evidence",
+      "qattina-seasonal-lake-shore-measurements-evidence",
+      "qattina-water-quality-sampling-history-evidence",
+      "qattina-early-irrigation-release-2023-evidence",
+      "qattina-weekend-shore-life-2026-evidence",
+      "upper-orontes-quaternary-terrace-staircase-evidence",
+      "upper-orontes-shared-water-accounting-1994-1997-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -1903,19 +1968,27 @@
     "articles": [
       "rastan-bridge-travellers-and-photo",
       "rastan-tekke-hospitality-evliya",
-      "rastan-river-mosaic-boat-and-bridge"
+      "rastan-river-mosaic-boat-and-bridge",
+      "rastan-hillside-aerial-1932-1934",
+      "rastan-walls-arches-and-gates-in-geography"
     ],
     "sources": [
       "alaraby-evliya-rastan-bridge-tekke",
       "miknasi-rastan-night-crossing",
       "awm-rastan-bridge-b03272",
       "alrastan-ayyub-book-river-mosaic",
-      "arnaud-rastan-boat-mosaic-2019"
+      "arnaud-rastan-boat-mosaic-2019",
+      "ifpo-rastan-aerial-21579-1932",
+      "ifpo-rastan-aerial-21580-1934",
+      "frmae-homs-rastan-levelling-1935",
+      "masaha-oudah-almasalik-rastan-masonry"
     ],
     "questions": [
       "rastan-bridge-travellers-and-photo-evidence",
       "rastan-tekke-hospitality-evliya-evidence",
-      "rastan-river-mosaic-boat-and-bridge-evidence"
+      "rastan-river-mosaic-boat-and-bridge-evidence",
+      "rastan-hillside-aerial-1932-1934-evidence",
+      "rastan-walls-arches-and-gates-in-geography-evidence"
     ],
     "lat": null,
     "lon": null
@@ -2008,6 +2081,89 @@
     "questions": [
       "rastan-roman-mosaic-disclosure-2022-evidence",
       "rastan-river-mosaic-boat-and-bridge-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-orchards-planning-area",
+    "name": "منطقة البساتين في مخططات حمص",
+    "aliases": [
+      "منطقة البساتين",
+      "بساتين غربي حمص"
+    ],
+    "kind": "نطاق عمراني وزراعي",
+    "description": "يضعها وصف التخطيط بين حد الدوير وزور الباشا فيما يجمع مسح البستانيين أوصافًا لمواضع العمل ومسالك السقاية.",
+    "precision": "نطاق وصفي بحسب مخططات وردت في الدراسة؛ يُطلب رسم رسمي يضبط حدود كل نسخة.",
+    "area": "near",
+    "articles": [
+      "homs-orchards-defined-planning-area-1946-1966",
+      "homs-waer-orchard-crossing-zor-al-kharab",
+      "homs-garden-dress-and-irrigated-work"
+    ],
+    "sources": [
+      "ifpo-boissiere-homs-garden-urban-plans",
+      "kassouha-homs-expansion-maps",
+      "ifpo-boissiere-homs-waer-road-and-gardens",
+      "boissiere-gardens",
+      "ifpo-boissiere-gardener-dress-and-water-work"
+    ],
+    "questions": [
+      "homs-orchards-defined-planning-area-1946-1966-evidence",
+      "homs-waer-orchard-crossing-zor-al-kharab-evidence",
+      "homs-garden-dress-and-irrigated-work-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-zor-al-kharab-crossing",
+    "name": "زور الخراب ومعبر الوعر",
+    "aliases": [
+      "زور الخراب",
+      "zūr al-Ḫarāb"
+    ],
+    "kind": "بساتين ومعبر عمراني",
+    "description": "يعيّن بواسيير زور الخراب في المقطع الأوسط من البساتين عند طريق يصل الوعر بضفة العاصي اليمنى.",
+    "precision": "تعيين باسم الزور في النص؛ تُطلب خريطة الأشغال لضبط حدود الطريق القديم والقنوات التي قطعها.",
+    "area": "near",
+    "articles": [
+      "homs-waer-orchard-crossing-zor-al-kharab",
+      "homs-orchards-defined-planning-area-1946-1966"
+    ],
+    "sources": [
+      "ifpo-boissiere-homs-waer-road-and-gardens",
+      "boissiere-gardens",
+      "ifpo-boissiere-homs-garden-urban-plans",
+      "kassouha-homs-expansion-maps"
+    ],
+    "questions": [
+      "homs-waer-orchard-crossing-zor-al-kharab-evidence",
+      "homs-orchards-defined-planning-area-1946-1966-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-jundi-khudar-markets",
+    "name": "سوق الجندي وسوق الخضار في حمص",
+    "aliases": [
+      "خان الجندي",
+      "سوق الحشيشة"
+    ],
+    "kind": "موضعا سوق تاريخيان",
+    "description": "تضع الخريطة سوق الجندي قرب الجامع النوري وسوق الخضار في نطاق سوق المدينة داخل السور.",
+    "precision": "موضعان تقريبيان في الشكل ١٧؛ يلزم دفتر أملاك للمطابقة على مستوى الخان والزقاق.",
+    "area": "city",
+    "articles": [
+      "homs-garden-produce-jundi-and-khudar-markets"
+    ],
+    "sources": [
+      "ifpo-boissiere-homs-jundi-khudar-markets",
+      "boissiere-gardens"
+    ],
+    "questions": [
+      "homs-garden-produce-jundi-and-khudar-markets-evidence"
     ],
     "lat": null,
     "lon": null

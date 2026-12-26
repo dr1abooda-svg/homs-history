@@ -526,5 +526,25 @@
       "homs-national-library-establishment-1947"
     ],
     "people": []
+  },
+  {
+    "id": "homs-dawhat-al-mimas-magazine",
+    "title": "مجلة دوحة الميماس",
+    "type": "صحافة وأدب",
+    "summary": "يقيد فهرس طرّازي صدورها في نيسان ١٩٢٨ باسم ماري عبده شقرا؛ وتُطلب أعدادها لتوثيق مراحل حياتها.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "mimas-magazine-mary-shaqra-homs-1928"
+    ],
+    "docs": [
+      "tarrazi-mimas-journal-homs-1928",
+      "syrianprints-mary-shaqra-douha-2013"
+    ],
+    "events": [
+      "homs-dawhat-mimas-first-issue-1928"
+    ],
+    "people": []
   }
 ]

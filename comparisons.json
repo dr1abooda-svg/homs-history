@@ -418,5 +418,20 @@
     },
     "synthesis": "تعين الوثيقة اللاحقة حدود الطول الذي تقيسه. ويلزم دفتر المقاطع والاستلام لتعيين منشأ الفرق في كل رقم.",
     "followup": "rastan-dam-plan-and-completion-evidence"
+  },
+  {
+    "id": "alaeddin-droubi-cabinet-date-sources",
+    "title": "التكليف ومدّة وزارة علاء الدين في ثلاثة شواهد",
+    "question": "أي وثيقتين مؤرختين تثبتان يوم التكليف ويوم بدء عمل حكومة علاء الدين الدروبي؟",
+    "left": {
+      "source": "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+      "finding": "يضع العيّاشي التكليف في سياق ٢٦ تموز ١٩٢٠، ويفرد قائمة بأسماء أصحاب الحقائب."
+    },
+    "right": {
+      "source": "alaeddin-droubi-biography",
+      "finding": "تقرأ الترجمة يوم ٢٧ تموز في تاريخ كتاب التكليف."
+    },
+    "synthesis": "تبدأ قائمة الحكومة المدة في ٢٥ تموز. يطلب البحث مرسوم التكليف والبلاغ المؤرخين لتعيين منشأ كل تاريخ.",
+    "followup": "alaeddin-droubi-cabinet-dates-july-1920-evidence"
   }
 ]

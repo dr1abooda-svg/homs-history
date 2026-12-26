@@ -284,6 +284,12 @@
         "place": "homs",
         "source": "rakhawy-droubi-dostoevsky-edition-file",
         "info": "تسجل بطاقة جامعة قسنطينة سامي الدروبي مترجمًا لجزء طُبع في القاهرة سنة ١٩٦٧، وتسند إليه صفحة بيانات نسخة لاحقة الترجمة عن الفرنسية."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+        "info": "يضع غالب العيّاشي تكليف علاء الدين الدروبي في سياق ٢٦ تموز ١٩٢٠، وتورد الترجمة والقائمة المنشورتان تاريخين آخرين في حقلَي التكليف وبدء المدة."
       }
     ],
     "articles": [
@@ -316,7 +322,8 @@
       "homs-five-roads-fountain-droubi",
       "abdulhamid-droubi-canal-maintenance-and-water-plan",
       "khalil-droubi-qafilah-preservation-2026",
-      "sami-droubi-dostoevsky-cairo-1967-edition"
+      "sami-droubi-dostoevsky-cairo-1967-edition",
+      "alaeddin-droubi-cabinet-dates-july-1920"
     ],
     "see": []
   },
@@ -474,6 +481,12 @@
         "place": "homs",
         "source": "aljasrah-ghayath-akhras-printmaking-teaching",
         "info": "يصف غياث الأخرس العمل مع الطلبة في الدروس والورش، ويسمّي تاريخ فن الحفر الكلية والمركز في سياق عمله التدريسي."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+        "info": "يسميه نقل خبر «ألف باء» رئيسًا للاقتصاد الوطني ضمن وفد زار المشتل الزراعي وبساتين في حمص في أيلول ١٩٤٧."
       }
     ],
     "articles": [
@@ -496,7 +509,8 @@
       "homs-waer-exhibition-city-2003-2017",
       "ghayath-akhras-village-one-london-1978",
       "fawaz-akhras-early-medical-publications",
-      "ghayath-akhras-printmaking-teaching"
+      "ghayath-akhras-printmaking-teaching",
+      "jamil-akhras-homs-agriculture-tour-1947"
     ],
     "see": []
   }
