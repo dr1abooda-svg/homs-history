@@ -238,5 +238,35 @@
     },
     "synthesis": "تحدد الترويسة الصفة وتاريخ ظهورها في العدد، ويظل أصل الترخيص مطلوبًا لبدء الامتياز.",
     "followup": "khalil-droubi-qafilah-license"
+  },
+  {
+    "id": "homs-loom-title-and-catalogue",
+    "title": "«النول» في نسخة برنستون وفهرس الإسكندرية",
+    "question": "كيف تثبت وظيفة سامي الدروبي وسنة طبعة «النول»؟",
+    "left": {
+      "source": "princeton-dib-loom-droubi",
+      "finding": "تثبت صفحة العنوان أدوار المؤلف والمترجم والمراجع واسم الناشر."
+    },
+    "right": {
+      "source": "bibalex-dib-loom-droubi",
+      "finding": "تسجل بطاقة مكتبة الإسكندرية الأدوار نفسها وسنة ١٩٦١ بين معقوفين."
+    },
+    "synthesis": "تتفق النسخة وقيد المكتبة على تعريف الطبعة وأصحاب العمل. تُطلب بيانات الطبعات التالية لتعيين تسلسل النشر.",
+    "followup": "sami-misbah-droubi-loom-translation-evidence"
+  },
+  {
+    "id": "emesa-mausoleum-demolition-attribution",
+    "title": "إزالة ضريح شمسيغرام في عرضين",
+    "question": "كيف يُسند قرار إزالة الضريح سنة ١٩١١؟",
+    "left": {
+      "source": "getty-old-homs-emesa-orontes",
+      "finding": "ينسب فصل غيتي الإزالة إلى البلدية."
+    },
+    "right": {
+      "source": "damascus-emesa-helmet-card",
+      "finding": "يذكر المتحف الافتراضي السلطات العثمانية."
+    },
+    "synthesis": "تتفق الروايتان على السنة. يحتاج تعيين الجهة صاحبة القرار إلى سجل معاصر.",
+    "followup": "emesa-sampsigeramus-mausoleum-evidence"
   }
 ]

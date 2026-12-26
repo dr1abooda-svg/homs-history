@@ -774,5 +774,61 @@
     ],
     "where": "حمص",
     "question": "bahiri-droubi-new-street-footprint"
+  },
+  {
+    "id": "homs-fajr-467-march-1954",
+    "sort": 1954.03,
+    "date": "آذار ١٩٥٤",
+    "precision": "month",
+    "period": "modern",
+    "axis": "services",
+    "topic": "الكهرباء",
+    "title": "نشر بيان شركة كهرباء حمص وحماة",
+    "description": "ينشر العدد ٤٦٧ من الفجر إعلان الشركة المتعلق بسنة ١٩٥٣.",
+    "source": "fajr-467-homs-advertisements",
+    "article": "homs-hama-electric-company-notice-1954",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "question": "homs-hama-electric-company-notice-1954-evidence"
+  },
+  {
+    "id": "droubi-translation-loom-1961",
+    "sort": 1961,
+    "date": "١٩٦١ بحسب بطاقتَي المكتبتين",
+    "precision": "year",
+    "period": "modern",
+    "axis": "people",
+    "topic": "الترجمة",
+    "title": "«النول» بترجمة سامي الدروبي",
+    "description": "تُسمي صفحة العنوان سامي الدروبي مترجمًا وبديع الكسم مراجعًا.",
+    "source": "princeton-dib-loom-droubi",
+    "article": "sami-misbah-droubi-loom-translation",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص، موطن المترجم",
+    "question": "sami-misbah-droubi-loom-translation-evidence"
+  },
+  {
+    "id": "umm-zunnar-altar-1953",
+    "sort": 1953.072,
+    "date": "٢٠ تموز ١٩٥٣",
+    "precision": "day",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "التوثيق الكنسي",
+    "title": "فتح مذبح أم الزنار بحسب تاريخ المطرانية",
+    "description": "يروي الموقع المؤسسي فتح المذبح بحضور ممثلين عن الكنيسة والآثار.",
+    "source": "homs-syriac-umm-zunnar-record",
+    "article": "homs-umm-zunnar-1852-1953-records",
+    "places": [
+      "homs",
+      "homs-umm-zunnar-cathedral"
+    ],
+    "where": "حمص",
+    "question": "homs-umm-zunnar-1852-1953-records-evidence",
+    "iso": "1953-07-20"
   }
 ]

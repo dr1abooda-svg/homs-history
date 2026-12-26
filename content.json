@@ -1,5 +1,5 @@
 {
-  "version": "9.0.0",
+  "version": "10.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -1459,6 +1459,206 @@
       "locator": "السنة ٣٦، الأعداد ١٠–١٩، المعرّف doclist_002345785",
       "url": "https://listview.lib.harvard.edu/lists/drs-437391289",
       "note": "يضم الوصف الفهرسي نطاق الأعداد الذي يقع فيه العدد ١٣. تعذرت معاينة صورة ص ١٤٧٠ في النسخة الرقمية من الفهرس."
+    },
+    {
+      "id": "fajr-467-homs-advertisements",
+      "title": "إعلانات وأخبار محلية في العدد ٤٦٧ من «الفجر»",
+      "by": "جريدة الفجر، حمص؛ الأرشيف السوري للصحافة",
+      "year": "آذار ١٩٥٤",
+      "type": "صحيفة مصوّرة",
+      "locator": "العدد ٤٦٧؛ الترويسة في ص ١ الرقمية، والإعلانات في ص ٤ المطبوعة والرقمية",
+      "url": "https://sahafa.sy/guest/issues/187/download#page=4",
+      "note": "تضم الصفحة إعلانات مساكن، وإعلانًا موقعًا من شركة كهرباء حمص وحماة، وبرنامج سينما الشرق. يحتوي ملف المنصة على أكثر من عدد."
+    },
+    {
+      "id": "princeton-dib-loom-droubi",
+      "title": "«النول» لمحمد ديب بترجمة سامي الدروبي",
+      "by": "مكتبة جامعة برنستون؛ المجموعات العربية على الإنترنت",
+      "year": "١٩٦١ بحسب بطاقة النسخة",
+      "type": "كتاب مصوّر",
+      "locator": "صفحة العنوان وأسماء المترجم والمراجع؛ طبعة برنستون PQ3989 .D52M412 1961",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco002866/princeton_aco002866_lo.pdf#page=7",
+      "note": "يظهر اسم سامي الدروبي مترجمًا واسم بديع الكسم مراجعًا. يربط هذا السند الاسم بترجمة محددة."
+    },
+    {
+      "id": "arab-encyclopedia-sami-droubi",
+      "title": "ترجمة سامي الدروبي في الموسوعة العربية",
+      "by": "هيئة الموسوعة العربية",
+      "year": "حديث",
+      "type": "ترجمة موسوعية",
+      "locator": "مدخل الدروبي (سامي)، الصدر وفقرة النقل إلى العربية",
+      "url": "https://arab-ency.com.sy/details/16110",
+      "note": "يذكر المدخل حمص في خبر مولده ويعيّن مراحل التكوين والعمل والترجمة."
+    },
+    {
+      "id": "atassi-najib-biography-references",
+      "title": "محمد نجيب الأتاسي في سجلات الإدارة والتعليم",
+      "by": "فارس الأتاسي، التاريخ السوري المعاصر",
+      "year": "٢٠٢٣",
+      "type": "دراسة ترجمة وإحالات أرشيفية",
+      "locator": "قسم المعارف وإحالتا «لسان الحال» في ٨ أيار ١٨٨٤ و٢٨ نيسان ١٨٩٠",
+      "url": "https://syrmh.com/2023/01/01/%D9%85%D8%AD%D9%85%D8%AF-%D9%86%D8%AC%D9%8A%D8%A8-%D8%A7%D9%84%D8%A3%D8%AA%D8%A7%D8%B3%D9%8A/",
+      "note": "تحيل الدراسة إلى أدلة عثمانية ومعاصرة، وتورد الاسم الأبوي وتفاصيل شعبة المعارف."
+    },
+    {
+      "id": "getty-old-homs-emesa-orontes",
+      "title": "شواهد العمارة والمياه والصور القديمة في حمص",
+      "by": "مروة الصابوني، معهد غيتي للحفظ",
+      "year": "٢٠٢٣",
+      "type": "فصل بحثي بصور مقارنة",
+      "locator": "الأشكال ١١٫٧ للضريح و١١٫٩ أ وب للمجاهدية و١١٫١٠ لسوق الناعورة",
+      "url": "https://www.getty.edu/publications/cultural-heritage-mass-atrocities/part-2/11-al-sabouni/",
+      "note": "تربط الدراسة صورًا تاريخية بأمكنة وزيارات ميدانية. يعيّن تعليق كل صورة موضوعها وزمنها المتاح."
+    },
+    {
+      "id": "damascus-emesa-helmet-card",
+      "title": "خوذة مقنّعة من المدفن الأول بإيميسا",
+      "by": "المتحف السوري الافتراضي؛ المتحف الوطني بدمشق",
+      "year": "القرن الأول للميلاد بحسب البطاقة",
+      "type": "بطاقة متحفية",
+      "locator": "بطاقة خوذة الحديد والفضة، المدفن رقم ١ من تل أبو صابون",
+      "url": "https://virtual-museum-syria.org/damascus/helmet-with-mask-silver-and-iron/",
+      "note": "تحدد البطاقة مادة الخوذة وموضع العثور. يتضمن سياقها أيضًا خبر ضريح شمسيغرام والنقش الذي دلّ على تاريخه."
+    },
+    {
+      "id": "seyrig-emesa-necropolis-1952",
+      "title": "تقرير هنري سيريغ عن جبانة إيميسا الملكية",
+      "by": "Henri Seyrig، مجلة Syria، بيرسيه",
+      "year": "١٩٥٢",
+      "type": "تقرير تنقيب مصوّر",
+      "locator": "المجلد ٢٩، ص ٢٠٥ وما يليها، بدء الكشف وترقيم المدافن",
+      "url": "https://www.persee.fr/doc/syria_0039-7946_1952_num_29_3_4788?pageId=T1_205",
+      "note": "يعرض التقرير ظروف الكشف ومحتويات المدافن. يتيح رقم المدفن مقابلة وصف الحفر ببطاقة القطعة."
+    },
+    {
+      "id": "immerzeel-elian-wall-paintings",
+      "title": "تصاوير كنيسة مار إليان الجدارية في حمص",
+      "by": "Mat Immerzeel، Eastern Christian Art، Peeters",
+      "year": "٢٠٠٥",
+      "type": "بحث محكّم",
+      "locator": "المجلد ٢، ص ١٤٩–١٦٥؛ DOI: 10.2143/ECA.2.0.2004557",
+      "url": "https://poj.peeters-leuven.be/content.php?id=2004557&journal_code=ECA&url=article",
+      "note": "يعرض ملخص الناشر كشف الرسوم في ١٩٧٠ وتسلسل أعمال الكنيسة وتعدّد طبقات الرسم."
+    },
+    {
+      "id": "saade-elian-icon-study",
+      "title": "دراسة أيقونة القديس إليان في حمص",
+      "by": "Gabriel Saadé، مجلة Syria، بيرسيه",
+      "year": "١٩٧٢",
+      "type": "بحث محكّم مصوّر",
+      "locator": "عنوان البحث وصور الأيقونة في الملف",
+      "url": "https://www.persee.fr/doc/syria_0039-7946_1972_num_49_1_6304",
+      "note": "يعرّف البحث قطعة مصوَّرة مستقلة عن اللوحات الجدارية. يُراجع رقم القطعة وموضعها عند إحالتها في سجل مقتنيات المكان."
+    },
+    {
+      "id": "ouruba-farkouh-aga-house",
+      "title": "دار الآغا ومعالم البيت الحمصي التقليدي",
+      "by": "جريدة العروبة، مادة عن دار الآغا مع خالد فرج",
+      "year": "حديث",
+      "type": "معاينة منشورة ومقابلة",
+      "locator": "بيت عبد الله فركوح في بستان الديوان، الفناء والبحرة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=156482",
+      "note": "يصف التقرير عناصر الدار وينقل تأريخًا تقريبيًا لمرحلة تكوّنها. تاريخ كل جناح يحتاج إلى شاهد معماري أو وثيقة مستقلة."
+    },
+    {
+      "id": "zaman-farkouh-aga-house",
+      "title": "زيارة إلى بيت الآغا في حمص",
+      "by": "زمان الوصل",
+      "year": "٢٠١٤",
+      "type": "تقرير وصفي",
+      "locator": "وصف القسم القبلي وقاعة الآغا والبناء الحجري",
+      "url": "https://www.zamanalwsl.net/news/article/44718",
+      "note": "يدل الوصف على توزع أقسام البيت وعلى ما ذكر التقرير عن استعماله وقت النشر."
+    },
+    {
+      "id": "sana-siraj-moufid-al-amin-house",
+      "title": "دار الأمين في حارة الورشة وجامع السراج",
+      "by": "سانا، تقرير ثقافي",
+      "year": "حديث",
+      "type": "تقرير عن موقع أثري",
+      "locator": "موقع الدار وتاريخها المنسوب ووظيفتها في الذاكرة المحلية",
+      "url": "https://sana.sy/culture-and-arts/2289297/",
+      "note": "ينقل التقرير وصف مديرية الآثار للدار، وتظهر في عرضه نسبة زمنية تحتاج إلى مقابلة بقراءة أخرى."
+    },
+    {
+      "id": "thawra-siraj-house-registration",
+      "title": "دار مفيد الأمين وبيان تسجيلها الأثري",
+      "by": "صحيفة الثورة السورية",
+      "year": "حديث",
+      "type": "تقرير عن موقع أثري",
+      "locator": "الفقرة التي تنقل بيان التسجيل المؤرخ ١٩ تشرين الأول ١٩٦٧",
+      "url": "https://archive.thawra.sy/?p=483664",
+      "note": "يذكر التقرير تاريخ التسجيل وقراءة زمنية للدار. أصل قرار التسجيل مطلوب لضبط رقم العقار وحدوده."
+    },
+    {
+      "id": "orontes-atlas-homs-irrigation",
+      "title": "قنوات بحيرة قطينة وري حمص في أطلس حوض العاصي",
+      "by": "Geo Expertise، أطلس أنهار حوض العاصي",
+      "year": "٢٠٢٢ بحسب مسار الناشر",
+      "type": "أطلس هيدرولوجي",
+      "locator": "فصل الري في سهل حمص وحماة، ص ٤٣ الرقمية وما جاورها",
+      "url": "https://geoexpertise.org/uploads/media/62ced6c01e614/atlas-orontes-basin-rivers.pdf#page=43",
+      "note": "يصف شبكات من أزمنة وأغراض مختلفة. تستخدم التسميات التاريخية مع قرائن الخرائط والصور."
+    },
+    {
+      "id": "syrian-heritage-rastan-noria-1930",
+      "title": "ناعورة الرستن وقنطرتها في صورة سنة ١٩٣٠",
+      "by": "أرشيف التراث السوري؛ الصورة منسوبة في البطاقة إلى Photo ARCHO",
+      "year": "١٩٣٠ بحسب البطاقة",
+      "type": "بطاقة صورة تاريخية",
+      "locator": "Noria water wheel with aqueduct in ar-Rastan in 1930 · رقم 49522",
+      "url": "https://syrian-heritage.org/noria-water-wheel-with-aqueduct-in-ar-rastan-in-1930/",
+      "note": "تعين البطاقة الرستن وتاريخ الصورة. وتظهر القناطر الحجرية بجوار العجلة. يتيح الرابط مشاهدة الصورة لدى الجهة الحافظة."
+    },
+    {
+      "id": "max-van-berchem-upper-orontes-watermills",
+      "title": "مسح طواحين أعالي العاصي",
+      "by": "Stephen MacPhillips، مؤسسة ماكس فان برشم",
+      "year": "٢٠١١، بطاقة المشروع",
+      "type": "تقرير مشروع مسح أثري",
+      "locator": "منهج التوثيق، إحدى عشرة طاحونة ومسح تفصيلي لطاحونتين في موسم ٢٠١٠",
+      "url": "https://maxvanberchem.org/en/11-archeologie/50-documenting-the-watermills-of-the-upper-orontes-valley",
+      "note": "يصف المسح عناصر الأبنية واستخدام تيار الماء للطحن. يخص العدد ما سجله الفريق في نطاق الدراسة."
+    },
+    {
+      "id": "ouruba-homs-watermills",
+      "title": "طواحين العاصي في ذاكرة العمل بأرياف حمص",
+      "by": "جريدة العروبة",
+      "year": "حديث",
+      "type": "مادة تاريخ محلي",
+      "locator": "وصف الاستعمال والأسماء المحلية للطواحين",
+      "url": "https://ouruba.alwehda.gov.sy/?p=158450",
+      "note": "يذكر التقرير صلة الطواحين بالزراعة والعمل المحلي. تراجع الأسماء مع المسح والصكوك عند مطابقة طاحونة بعينها."
+    },
+    {
+      "id": "homs-syriac-umm-zunnar-record",
+      "title": "الوصف الكنسي لتجديد أم الزنار وفتح مذبحها سنة ١٩٥٣",
+      "by": "مطرانية حمص وحماة وتوابعهما للسريان الأرثوذكس",
+      "year": "١٨٥٢ و١٩٥٣ في رواية المؤسسة",
+      "type": "تاريخ مؤسسي منشور",
+      "locator": "لوح التجديد، مراسلات الغرشوني، وبيان مديرية الآثار والمتاحف في ١٦ آب ١٩٥٣ وفق الموقع",
+      "url": "https://syriacorthodoxofhoms.org/cathedral-of-the-virgin-mary/",
+      "note": "يجمع الوصف رواية التقليد مع بيانات أعمال البناء وفتح المذبح. تُطلب صور الوثائق واللوح لتعيين قراءتها."
+    },
+    {
+      "id": "thawra-sami-misbah-droubi",
+      "title": "الاسم الكامل لسامي الدروبي في ترجمة «الثورة»",
+      "by": "صحيفة الثورة",
+      "year": "حديث",
+      "type": "ترجمة منشورة",
+      "locator": "صدر المادة؛ سامي مصباح الدروبي، حمص، ٢٧ نيسان ١٩٢١",
+      "url": "https://archive.thawra.sy/?p=452131",
+      "note": "تسمي المقالة الاسم الأبوي وتورد تاريخ الميلاد في حمص. تُراجَع بيانات أعماله على صفحات العنوان والفهارس."
+    },
+    {
+      "id": "bibalex-dib-loom-droubi",
+      "title": "فهرس مكتبة الإسكندرية لطبعة «النول» المترجمة",
+      "by": "مكتبة الإسكندرية",
+      "year": "[١٩٦١] بحسب الفهرس",
+      "type": "بطاقة فهرسية",
+      "locator": "القيد 222330، رقم التصنيف 843 D543",
+      "url": "https://balis.bibalex.org/AR/OPAC/RecordDetails/RecordDetails?bibid=222330",
+      "note": "تعيّن البطاقة المؤلف والمترجم والمراجع ومكتبة أطلس، وتسجل سنة النشر بين معقوفين."
     }
   ],
   "articles": [
@@ -1476,7 +1676,8 @@
       "batch": 1,
       "related": [
         "castle-view",
-        "husayni-house"
+        "husayni-house",
+        "rastan-noria-1930-aqueduct"
       ],
       "sections": [
         {
@@ -1711,7 +1912,9 @@
       "batch": 1,
       "related": [
         "orontes-in-yaqut",
-        "castle-view"
+        "castle-view",
+        "emesa-sampsigeramus-mausoleum",
+        "emesa-helmet-first-tomb"
       ],
       "sections": [
         {
@@ -1806,7 +2009,8 @@
       "batch": 1,
       "related": [
         "orontes-in-yaqut",
-        "castle-view"
+        "castle-view",
+        "homs-cinemas-al-sharq-farouq-newsprint"
       ],
       "sections": [
         {
@@ -2143,7 +2347,9 @@
       "batch": 1,
       "related": [
         "samman-school-and-qattina",
-        "boarding-school-association"
+        "boarding-school-association",
+        "mar-elian-frescoes-homs",
+        "homs-umm-zunnar-1852-1953-records"
       ],
       "sections": [
         {
@@ -2330,7 +2536,8 @@
       "batch": 1,
       "related": [
         "baba-amr-market",
-        "economy-in-customs-society"
+        "economy-in-customs-society",
+        "homs-hama-electric-company-notice-1954"
       ],
       "sections": [
         {
@@ -2469,7 +2676,10 @@
       "batch": 1,
       "related": [
         "orontes-in-yaqut",
-        "rural-schools-of-homs"
+        "rural-schools-of-homs",
+        "homs-mujahidiya-canal-photo-sequence",
+        "rastan-noria-1930-aqueduct",
+        "upper-orontes-watermills-field-survey"
       ],
       "sections": [
         {
@@ -2516,7 +2726,8 @@
       "batch": 1,
       "related": [
         "qattina-dam-phases",
-        "homs-citadel-basalt-and-limestone"
+        "homs-citadel-basalt-and-limestone",
+        "upper-orontes-watermills-field-survey"
       ],
       "sections": [
         {
@@ -2688,7 +2899,9 @@
         "droubi-and-homs-election",
         "homs-mukhtars-constitution-1877",
         "droubi-merchants-and-chamber",
-        "ahmad-akhras-merchants-1877"
+        "ahmad-akhras-merchants-1877",
+        "muhammad-najib-atassi-road-petition-house",
+        "hanna-mikhail-farkouh-1877-1901"
       ],
       "sections": [
         {
@@ -3272,7 +3485,8 @@
         "qattina-dam-phases",
         "orontes-in-yaqut",
         "bell-homs-stone-balconies",
-        "bahiri-mimas-and-homs-gardens"
+        "bahiri-mimas-and-homs-gardens",
+        "homs-mujahidiya-canal-photo-sequence"
       ],
       "sections": [
         {
@@ -3682,7 +3896,8 @@
         "droubi-pupils-rushdiye",
         "homs-scientific-school-land",
         "rural-schools-of-homs",
-        "bahiri-homs-schools-at-1902"
+        "bahiri-homs-schools-at-1902",
+        "homs-maarif-bab-al-suq-properties"
       ],
       "sections": [
         {
@@ -4367,7 +4582,8 @@
       "related": [
         "atallah-turkman-and-sbaa",
         "homs-sanjak-petition-1901",
-        "homs-hud-dreib-walks"
+        "homs-hud-dreib-walks",
+        "hanna-mikhail-farkouh-1877-1901"
       ],
       "edition": 7,
       "sections": [
@@ -4808,7 +5024,9 @@
       "related": [
         "husayni-house",
         "bell-homs-stone-balconies",
-        "homs-droubi-vaulted-lane"
+        "homs-droubi-vaulted-lane",
+        "homs-aga-farkouh-house-fabric",
+        "homs-workshop-al-amin-siraj-neighborhood"
       ],
       "sections": [
         {
@@ -4860,7 +5078,9 @@
       "related": [
         "homs-hud-dreib-walks",
         "homs-gates-drawn-and-walked",
-        "homs-market-palmyra-gates"
+        "homs-market-palmyra-gates",
+        "emesa-sampsigeramus-mausoleum",
+        "homs-workshop-al-amin-siraj-neighborhood"
       ],
       "sections": [
         {
@@ -4913,7 +5133,8 @@
       "related": [
         "mahatta-firdaws",
         "homs-tripoli-rail-1911",
-        "bell-homs-marj-and-canal"
+        "bell-homs-marj-and-canal",
+        "homs-1954-ghouta-damascus-road-addresses"
       ],
       "sections": [
         {
@@ -5043,11 +5264,12 @@
         {
           "id": "later-records",
           "title": "صلة الاسم بالسجل البلدي",
-          "text": "تقدّم تسمية العضو نقطة بحث في محاضر الاجتماعات وقرارات اللجان وحواشي التوقيع. تساعد هذه الوثائق في التفريق بين تاريخ التعيين وتاريخ المباشرة، وقد تحمل اسم الأب الذي يحتاجه تحقيق الصلات بشكري أخرس الوارد سنة ١٩٣٤ أو بغيره من أصحاب اللقب.",
+          "text": "تقدّم تسمية العضو نقطة بحث في محاضر الاجتماعات وقرارات اللجان وحواشي التوقيع. تساعد هذه الوثائق في التفريق بين تاريخ التعيين وتاريخ المباشرة، وقد تحمل اسم الأب الذي يحتاجه تحقيق الصلات بشكري أخرس الوارد سنة ١٩٣٤ أو بغيره من أصحاب اللقب. عوينت ترويسة العدد ٤٦٧ من «الفجر» وصفحته الرابعة ضمن ملف الأعداد المحفوظ. وتوثق الصفحة أخبارًا وإعلانات محلية، ولم يظهر فيها خبر يثبت هذا التعيين.",
           "refs": [
             "homs-municipal-decree-1954",
             "homs-municipal-decree-1934",
-            "harvard-syria-gazette-march-april-1954"
+            "harvard-syria-gazette-march-april-1954",
+            "fajr-467-homs-advertisements"
           ],
           "grade": "unresolved"
         }
@@ -5072,7 +5294,8 @@
       "related": [
         "droubi-palace-and-municipality",
         "droubi-and-homs-election",
-        "droubi-merchants-and-chamber"
+        "droubi-merchants-and-chamber",
+        "homs-hama-electric-company-notice-1954"
       ],
       "sections": [
         {
@@ -5179,7 +5402,8 @@
       "question": "droubi-national-roads-assembly",
       "related": [
         "droubi-merchants-and-chamber",
-        "homs-tripoli-rail-1911"
+        "homs-tripoli-rail-1911",
+        "muhammad-najib-atassi-road-petition-house"
       ],
       "sections": [
         {
@@ -5336,7 +5560,9 @@
       "related": [
         "bell-homs-marj-and-canal",
         "qattina-dam-phases",
-        "homs-beyond-wall-to-1946"
+        "homs-beyond-wall-to-1946",
+        "muhammad-najib-atassi-road-petition-house",
+        "homs-mujahidiya-canal-photo-sequence"
       ],
       "sections": [
         {
@@ -5389,7 +5615,8 @@
       "related": [
         "homs-rushdiye-classes-1895",
         "hanna-khabbaz-at-homs-1905",
-        "homs-girls-orphanage"
+        "homs-girls-orphanage",
+        "homs-maarif-bab-al-suq-properties"
       ],
       "sections": [
         {
@@ -5441,7 +5668,8 @@
       "question": "khalil-droubi-qafilah-license",
       "related": [
         "homs-paper-permits-and-first-issue",
-        "homs-sabri-shukri-municipal-1934"
+        "homs-sabri-shukri-municipal-1934",
+        "sami-misbah-droubi-loom-translation"
       ],
       "sections": [
         {
@@ -5494,7 +5722,9 @@
       "related": [
         "khalil-droubi-qafilah-1952",
         "homs-textile-improvement-company",
-        "homs-market-palmyra-gates"
+        "homs-market-palmyra-gates",
+        "homs-1954-ghouta-damascus-road-addresses",
+        "homs-cinemas-al-sharq-farouq-newsprint"
       ],
       "sections": [
         {
@@ -5597,7 +5827,8 @@
       "related": [
         "homs-amin-mhesh-courtyards",
         "husayni-house",
-        "homs-masdud-lintel"
+        "homs-masdud-lintel",
+        "homs-aga-farkouh-house-fabric"
       ],
       "sections": [
         {
@@ -5649,7 +5880,8 @@
       "related": [
         "anton-tripoli-chamber-and-shura",
         "homs-paper-permits-and-first-issue",
-        "homs-gates-drawn-and-walked"
+        "homs-gates-drawn-and-walked",
+        "sami-misbah-droubi-loom-translation"
       ],
       "sections": [
         {
@@ -5736,6 +5968,844 @@
         }
       ],
       "edition": 9
+    },
+    {
+      "id": "sami-misbah-droubi-loom-translation",
+      "title": "سامي مصباح الدروبي وترجمة «النول»",
+      "axis": "people",
+      "also": [
+        "memory",
+        "institutions"
+      ],
+      "period": "modern",
+      "topic": "الترجمة والطباعة",
+      "scope": "حمص وطبعة عربية محفوظة في برنستون",
+      "summary": "تحمل صفحة عنوان «النول» اسم سامي الدروبي مترجمًا. وتورد صحيفة الثورة اسمه الكامل وتعيّن الموسوعة العربية حمص مكان ولادته.",
+      "focus": "ما تسلسل طبعات «النول» العربية التي تحمل اسم سامي الدروبي؟",
+      "related": [
+        "khalil-droubi-qafilah-1952",
+        "issa-asad-homs-history-book"
+      ],
+      "batch": 2,
+      "question": "sami-misbah-droubi-loom-translation-evidence",
+      "sections": [
+        {
+          "id": "full-name",
+          "title": "الاسم الكامل في ترجمة الموسوعة",
+          "text": "تعين الموسوعة العربية حمص موطن مولد المترجم سنة ١٩٢١. وتورد صحيفة الثورة اسمه الكامل سامي مصباح الدروبي وتؤرخ ولادته في ٢٧ نيسان من تلك السنة. وتظهر الصيغة المهنية المختصرة سامي الدروبي على المطبوع.",
+          "refs": [
+            "arab-encyclopedia-sami-droubi",
+            "princeton-dib-loom-droubi",
+            "thawra-sami-misbah-droubi"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "title-page",
+          "title": "توزيع العمل في طبعة «النول»",
+          "text": "تفرّق صفحة العنوان بين المؤلف محمد ديب والمترجم سامي الدروبي والمراجع بديع الكسم. وتضع الكتاب في سلسلة الأدب الجزائري، وتسمي مكتبة أطلس في خانة الناشر. تورد بطاقة النسخة في برنستون سنة ١٩٦١. وتسجل بطاقة مكتبة الإسكندرية السنة نفسها بين معقوفين.",
+          "refs": [
+            "princeton-dib-loom-droubi",
+            "bibalex-dib-loom-droubi"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "branch",
+          "title": "قيد سامي في ملف أسرة الدروبي",
+          "text": "توثّق الطبعة عملًا بعينه للمترجم، ويضبط ترجمة صحيفة الثورة اسم الأب. تحديد صلته بخليل الدروبي صاحب الامتياز ونادر الدروبي صاحب المكتب يحتاج إلى وثائق أسرية أو تراجم تسمي طرفي الصلة.",
+          "refs": [
+            "princeton-dib-loom-droubi",
+            "arab-encyclopedia-sami-droubi",
+            "qafilah-april-1952-mastheads",
+            "qafilah-local-advertisements-1952",
+            "thawra-sami-misbah-droubi"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "muhammad-najib-atassi-road-petition-house",
+      "title": "محمد نجيب الأتاسي في مراسلة الطريق وعريضة حمص",
+      "axis": "people",
+      "also": [
+        "administration",
+        "institutions"
+      ],
+      "period": "ottoman",
+      "topic": "أعيان حمص والأعمال العامة",
+      "scope": "حمص وطرابلس، ١٨٨٣–١٩٠٢",
+      "summary": "تذكره مراسلة طريق الشوسة في وفد حمص، ويظهر اسمه الكامل في قراءة عريضة ١٩٠١. ويسمي البحيري داره في وصف وصوله إلى المدينة.",
+      "focus": "أي سجلات تحدد ابتداء دور نجيب الأتاسي في إدارة طريق الشوسة؟",
+      "related": [
+        "droubi-national-roads-1883",
+        "homs-sanjak-petition-1901",
+        "bahiri-mimas-and-homs-gardens",
+        "homs-maarif-bab-al-suq-properties"
+      ],
+      "batch": 2,
+      "question": "muhammad-najib-atassi-road-petition-house-evidence",
+      "sections": [
+        {
+          "id": "delegation",
+          "title": "نجيب أفندي في مراسلة سنة ١٨٨٣",
+          "text": "تسمي مراسلة حمص نجيب أفندي الأتاسي بين المتوجهين إلى طرابلس مع عبد الحميد الدروبي وحافظ الجندي. وتربط ترجمته الحديثة هذا الدور بالشركة وبالأعمال التي تلت مشروع الطريق في زمن مدحت باشا.",
+          "refs": [
+            "thamarat-411-homs-roads",
+            "atassi-najib-biography-references"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "petition",
+          "title": "صيغة الاسم في عريضة سنة ١٩٠١",
+          "text": "تثبت قراءة عريضة طلب السنجق صيغة محمد نجيب الأتاسي ضمن قائمة أسماء أصحابها. وتعيّن الترجمة الموسعة والده محمد أمين وتعرض مناصبه بالتتابع.",
+          "refs": [
+            "homs-petition-sanjak-1901",
+            "atassi-najib-biography-references"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "house",
+          "title": "دار نجيب أفندي في رحلة البحيري",
+          "text": "يذكر البحيري الدار باسم نجيب أفندي الأتاسي في مشاهد وصوله. يصل هذا الشاهد اسم الشخص بالعمران الحمصي سنة ١٩٠٢، ويبقى موضع العقار وحدوده في سجل المدينة مطلوبين.",
+          "refs": [
+            "bahiri-homs-arrival-1902"
+          ],
+          "grade": "original"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "hanna-mikhail-farkouh-1877-1901",
+      "title": "حنا ميخائيل فركوح في عريضتَي ١٨٧٧ و١٩٠١",
+      "axis": "people",
+      "also": [
+        "administration"
+      ],
+      "period": "ottoman",
+      "topic": "الأسماء في العرائض",
+      "scope": "حمص، أواخر القرن التاسع عشر",
+      "summary": "تتكرر صيغة حنا ميخائيل فركوح في قراءتَي وثيقتين حمصيتين تفصل بينهما أربع وعشرون سنة.",
+      "focus": "هل يثبت رسم الختم أن الاسمين في العريضتين يعودان إلى الشخص نفسه؟",
+      "related": [
+        "homs-mukhtars-constitution-1877",
+        "homs-sanjak-petition-1901",
+        "homs-aga-farkouh-house-fabric"
+      ],
+      "batch": 2,
+      "question": "hanna-mikhail-farkouh-1877-1901-evidence",
+      "sections": [
+        {
+          "id": "petition-1877",
+          "title": "اسم ضمن قراءة كتاب سنة ١٨٧٧",
+          "text": "تضع قراءة الورقة العربية حنا ميخائيل فركوح ضمن مجموعة أسماء أصحاب الأختام المسيحيين. يستند ترتيب الأسماء هنا إلى قراءة الناشر وإحالته إلى ملف Y.EE. 68/33.",
+          "refs": [
+            "homs-ottoman-petitions-1877"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "petition-1901",
+          "title": "الصيغة المطابقة في عريضة السنجق",
+          "text": "يعيد نشر عريضة سنة ١٩٠١ صيغة الاسم نفسها. وتظهر صفة عضو المجلس البلدي في تعليق محرر القراءة. يُطلب محضر المجلس لضبط مدة العضوية.",
+          "refs": [
+            "homs-petition-sanjak-1901",
+            "homs-ottoman-petitions-1877"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "identity",
+          "title": "اختبار الاسم والختم",
+          "text": "تصلح المطابقة في الاسم الثلاثي مدخلًا للمقابلة بين الأصلين. يُفتح حقل مستقل للبحث في الصلة بأصحاب اللقب الآخرين ومنهم عبد الله فركوح عند ظهور شاهد يعيّن طرفيها.",
+          "refs": [
+            "homs-ottoman-petitions-1877",
+            "homs-petition-sanjak-1901",
+            "ouruba-farkouh-aga-house"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "emesa-sampsigeramus-mausoleum",
+      "title": "ضريح شمسيغرام في الصورة والتوثيق الأثري",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "memory"
+      ],
+      "period": "ancient",
+      "topic": "العمارة الجنائزية",
+      "scope": "إيميسا، الضريح المفقود",
+      "summary": "تحفظ صورة كارل فاتسنغر هيئة الضريح ذي الطابقين. وترد سنة ١٩١١ زمنًا لزواله في عرضين يختلفان في وصف الجهة المسؤولة.",
+      "focus": "أين أصل قراءة نقش الضريح وأين قيد إزالته سنة ١٩١١؟",
+      "related": [
+        "emesa-coin-types",
+        "homs-old-city-scope-2014",
+        "emesa-helmet-first-tomb"
+      ],
+      "batch": 2,
+      "question": "emesa-sampsigeramus-mausoleum-evidence",
+      "sections": [
+        {
+          "id": "structure",
+          "title": "هيئة الضريح في الصورة",
+          "text": "يظهر في صورة كارل فاتسنغر مستويان يفصل بينهما إفريز، مع أعمدة ملتصقة في القسم العلوي. يعرض فصل غيتي الصورة التاريخية في الملك العام ويتيح معاينة عناصر المبنى قبل زواله.",
+          "refs": [
+            "getty-old-homs-emesa-orontes"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "inscription",
+          "title": "تاريخ النقش كما تورده البطاقة",
+          "text": "تحيل بطاقة المتحف الافتراضي إلى نقش في سياق تأريخ الضريح بنحو ٧٨ أو ٧٩ م. يظل ضبط الصيغة الأصلية وأثر طريقة حساب السنة مرتبطين بنشر النقش أو صورته.",
+          "refs": [
+            "damascus-emesa-helmet-card"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "demolition",
+          "title": "سنة الزوال وتعيين الجهة",
+          "text": "يتفق العرضان على سنة ١٩١١. تنسب دراسة غيتي الإزالة إلى البلدية، ويذكر عرض المتحف السلطات العثمانية. يحتاج ضبط صفة الجهة الآمرة والمباشرة إلى قرار مؤرخ.",
+          "refs": [
+            "getty-old-homs-emesa-orontes",
+            "damascus-emesa-helmet-card"
+          ],
+          "grade": "conflicting"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "emesa-helmet-first-tomb",
+      "title": "خوذة إيميسا المقنّعة والمدفن الأول",
+      "axis": "archaeology",
+      "also": [
+        "memory"
+      ],
+      "period": "ancient",
+      "topic": "قطع الجبانة وتوثيق الكشف",
+      "scope": "تل أبو صابون في حمص",
+      "summary": "يقابل رقم المدفن في بطاقة خوذة الحديد والفضة رواية بدء كشف جبانة إيميسا المنشورة في تقرير سيريغ.",
+      "focus": "ما بيان رقم الجرد وتواريخ نقل خوذة إيميسا بعد الكشف؟",
+      "related": [
+        "emesa-coin-types",
+        "emesa-sampsigeramus-mausoleum"
+      ],
+      "batch": 2,
+      "question": "emesa-helmet-first-tomb-evidence",
+      "sections": [
+        {
+          "id": "discovery",
+          "title": "من الكشف إلى رقم المدفن",
+          "text": "يسجل تقرير سيريغ ظروف بدء الكشف وترتيب تسمية المدافن. وتُحيل بطاقة الخوذة إلى المدفن رقم ١، ما يصل القطعة بموضعها في وصف الجبانة.",
+          "refs": [
+            "damascus-emesa-helmet-card",
+            "seyrig-emesa-necropolis-1952"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "material",
+          "title": "الحديد والفضة في القطعة",
+          "text": "تصف البطاقة خوذة من الحديد والفضة ذات قناع للوجه. يساعد ضبط نوع القطعة وموضعها ومادتها في مطابقة صورها بملف الجرد عند إتاحته.",
+          "refs": [
+            "damascus-emesa-helmet-card"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "custody",
+          "title": "اختلاف روايتي الحيازة",
+          "text": "تعرض بطاقة المتحف الافتراضي الخوذة ضمن مجموعة المتحف الوطني بدمشق. ويورد فصل غيتي رواية تفيد بأنها بقيت خارج سورية. يتطلب تأريخ الحيازة ومكان العرض في كل فترة رقم الجرد وسجل نقل مؤرخ.",
+          "refs": [
+            "damascus-emesa-helmet-card",
+            "seyrig-emesa-necropolis-1952",
+            "getty-old-homs-emesa-orontes"
+          ],
+          "grade": "conflicting"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "mar-elian-frescoes-homs",
+      "title": "طبقات التصاوير الجدارية في كنيسة مار إليان بحمص",
+      "axis": "archaeology",
+      "also": [
+        "institutions",
+        "memory"
+      ],
+      "period": "medieval",
+      "topic": "توثيق العمارة والتصوير الكنسي",
+      "scope": "كنيسة مار إليان في حمص",
+      "summary": "أظهر العمل على جدران كنيسة مار إليان رسومًا سنة ١٩٧٠. وتبحث دراسة إمرزيل تتابع الطبقات وتاريخ الأعمال اللاحقة.",
+      "focus": "أي مخطط يربط صور مراحل الكشف بالسطوح المرسومة في الكنيسة؟",
+      "related": [
+        "elian-society-bab-sbaa",
+        "homs-umm-zunnar-1852-1953-records"
+      ],
+      "batch": 2,
+      "question": "mar-elian-frescoes-homs-evidence",
+      "sections": [
+        {
+          "id": "reveal",
+          "title": "كشف الرسوم في أيار ١٩٧٠",
+          "text": "يسجل بحث إمرزيل ظهور الرسوم خلال إزالة طبقة كسوة في أيار ١٩٧٠، ويعين محيط الحنية الجنوبية في وصف الكشف. يفيد الموضع في مقابلة صور الجدران بمراحل العمل.",
+          "refs": [
+            "immerzeel-elian-wall-paintings"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "layers",
+          "title": "الطبقات والعمل في سبعينيات القرن العشرين",
+          "text": "يعالج المؤلف طبقات التصوير وتواريخها المرجحة، ويبين وجود رسوم مضافة في سياق العمل الذي انتهى بإعادة فتح الكنيسة سنة ١٩٧٤. توثّق كل لوحة بحسب موضعها ومادتها ومرحلتها.",
+          "refs": [
+            "immerzeel-elian-wall-paintings"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "icon",
+          "title": "دراسة الأيقونة",
+          "text": "يدرس سعادة الأيقونة، ويدرس إمرزيل تصوير الجدران. يُسند التاريخ الفني لكل منهما إلى الدراسة الخاصة به وتُراجع سجلات المقتنيات لتتبع تاريخ انتقال الأيقونة.",
+          "refs": [
+            "immerzeel-elian-wall-paintings",
+            "saade-elian-icon-study"
+          ],
+          "grade": "corroborated"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-aga-farkouh-house-fabric",
+      "title": "دار الآغا وبيت عبد الله فركوح في بستان الديوان",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "memory"
+      ],
+      "period": "ottoman",
+      "topic": "العمارة السكنية التقليدية",
+      "scope": "بستان الديوان في حمص",
+      "summary": "تصف معاينتان تنظيم الفناء والقسم القبلي في دار الآغا. وتشير رواية إلى نحو ١٨٨٠ في تأريخ مرحلة من تكوّنها.",
+      "focus": "أين مخطط الدار وبيان التسجيل الذي يحددان مراحل إضافاتها؟",
+      "related": [
+        "homs-amin-mhesh-courtyards",
+        "homs-zahrawi-palace-study",
+        "hanna-mikhail-farkouh-1877-1901"
+      ],
+      "batch": 2,
+      "question": "homs-aga-farkouh-house-fabric-evidence",
+      "sections": [
+        {
+          "id": "court",
+          "title": "الفناء والبحرة",
+          "text": "يضع تقرير العروبة الدار في بستان الديوان ويصف بحرة مثمنة تتوسط فناءها. يعطي وصف الفناء وأجزائه عناصر يمكن تعيينها بمخطط الدار عند العثور عليه.",
+          "refs": [
+            "ouruba-farkouh-aga-house"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "rooms",
+          "title": "القسم القبلي وقاعة الآغا",
+          "text": "يقدم التقرير المنشور سنة ٢٠١٤ وصفًا للقسم القبلي وقاعة الآغا وحضور البازلت في المبنى. وتؤيد المعاينة الثانية وصف دار ذات أجزاء متعددة حول الفناء.",
+          "refs": [
+            "zaman-farkouh-aga-house",
+            "ouruba-farkouh-aga-house"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "dating",
+          "title": "نحو ١٨٨٠ في الرواية المعمارية",
+          "text": "يربط تقرير العروبة تاريخًا تقريبيًا بتكوّن الدار. يتطلب تعيين سنة كل جناح أو اسم مالكه آنذاك مقابلة سجل العقار وأدلة الترميم.",
+          "refs": [
+            "ouruba-farkouh-aga-house",
+            "zaman-farkouh-aga-house"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-1954-ghouta-damascus-road-addresses",
+      "title": "شارع الغوطة وطريق الشام في إعلانات مساكن سنة ١٩٥٤",
+      "axis": "urban",
+      "also": [
+        "daily",
+        "trade"
+      ],
+      "period": "modern",
+      "topic": "العناوين والعقار في الصحافة",
+      "scope": "العدد ٤٦٧ من الفجر، حمص",
+      "summary": "تستعمل إعلانات البيع في العدد ٤٦٧ شارع الغوطة وطريق الشام علامات يهتدي بها قارئ الإعلان.",
+      "focus": "أين تقع كتل المساكن التي تصفها إعلانات العدد ٤٦٧؟",
+      "related": [
+        "homs-beyond-wall-to-1946",
+        "homs-qafilah-commercial-advertisements"
+      ],
+      "batch": 2,
+      "question": "homs-1954-ghouta-damascus-road-addresses-evidence",
+      "sections": [
+        {
+          "id": "ghouta",
+          "title": "عنوان على شارع الغوطة",
+          "text": "يصف إعلان دار للبيع موضعها على شارع الغوطة ويذكر معالم داخل الدار، منها فسحة سماوية وبئر. يتجاور في الإعلان اسم الشارع مع أوصاف البيت المفيدة للتعرف إلى العقار.",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "damascus-road",
+          "title": "طريق الشام وعنوان المراجعة",
+          "text": "يعرض إعلان آخر دارًا على طريق الشام. ويسمي موضعًا مستقلًا لمراجعة صاحب الدار قرب جامع في العيدان، ما يفيد في تعيين وظيفة كل عنوان في الإعلان.",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "mapping",
+          "title": "من عنوان البيع إلى خريطة المدينة",
+          "text": "تتطلب مطابقة هذه العناوين مخططًا قريب التاريخ أو رقمًا عقاريًا يُسند به موضع كل دار. وتساعد خرائط النمو العمراني في اختيار النطاق الذي يبدأ به البحث.",
+          "refs": [
+            "fajr-467-homs-advertisements",
+            "unhabitat-old-homs-map-2014"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-workshop-al-amin-siraj-neighborhood",
+      "title": "حارة الورشة ودار الأمين في جوار جامع السراج",
+      "axis": "urban",
+      "also": [
+        "archaeology",
+        "administration"
+      ],
+      "period": "medieval",
+      "topic": "جوار الدار والجامع وتسجيل العقار",
+      "scope": "حارة الورشة ضمن حمص القديمة",
+      "summary": "يعين تقريران جوار دار الأمين وجامع السراج، وينقل أحدهما تاريخ تسجيل الدار في ١٩ تشرين الأول ١٩٦٧. وتختلف روايتاهما في تأريخ المبنى.",
+      "focus": "ما حدود دار الأمين المسجلة وما سند تأريخ المرحلة الأولى من المبنى؟",
+      "related": [
+        "homs-amin-mhesh-courtyards",
+        "homs-old-city-scope-2014"
+      ],
+      "batch": 2,
+      "question": "homs-workshop-al-amin-siraj-neighborhood-evidence",
+      "sections": [
+        {
+          "id": "nearby",
+          "title": "حارة الورشة في وصف موضع الدار",
+          "text": "يضع وصف الآثار الدار في حارة الورشة ويصلها بجامع السراج. يثبت النص علاقة جوار يمكن اختبارها على مخطط الأزقة ومداخل العقار.",
+          "refs": [
+            "sana-siraj-moufid-al-amin-house",
+            "thawra-siraj-house-registration"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "register",
+          "title": "قيد ١٩ تشرين الأول ١٩٦٧",
+          "text": "ينقل تقرير الثورة عن مختص في الآثار تاريخ تسجيل الدار. يظل رقم القرار ورقم العقار بحاجة إلى صورة القيد لتعيين الحدود التي شملها التسجيل.",
+          "refs": [
+            "thawra-siraj-house-registration"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "phases",
+          "title": "قراءتان لتاريخ الدار",
+          "text": "ينسب أحد الوصفين الدار إلى القرن السابع الهجري ويورد الآخر تأريخًا في منتصف القرن الرابع عشر الميلادي. يساعد توثيق النقش والمراحل المعمارية في تحديد العنصر الذي تصفه كل قراءة.",
+          "refs": [
+            "sana-siraj-moufid-al-amin-house",
+            "thawra-siraj-house-registration"
+          ],
+          "grade": "conflicting"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-mujahidiya-canal-photo-sequence",
+      "title": "قناة المجاهدية في صور العاصي وتاريخ الري",
+      "axis": "water",
+      "also": [
+        "urban",
+        "archaeology"
+      ],
+      "period": "medieval",
+      "topic": "القنوات ومآخذ المياه",
+      "scope": "نهر العاصي وقنوات حمص",
+      "summary": "تجمع دراسة غيتي صورتين للمجاهدية في مرحلتين، ويصف أطلس حوض العاصي شبكات الري والتزويد التي خدمت حمص ومحيطها.",
+      "focus": "أين يظهر مسار المجاهدية في الخرائط المساحية المؤرخة؟",
+      "related": [
+        "bahiri-mimas-and-homs-gardens",
+        "bell-homs-marj-and-canal",
+        "qattina-dam-phases",
+        "rastan-noria-1930-aqueduct"
+      ],
+      "batch": 2,
+      "question": "homs-mujahidiya-canal-photo-sequence-evidence",
+      "sections": [
+        {
+          "id": "name",
+          "title": "المجاهدية والقناة المنسوبة إلى شيركوه",
+          "text": "ينسب العرض المنشور المجاهدية إلى شيركوه ويضعها في سياق جرّ المياه إلى المدينة. يحتاج ضبط زمن المرحلة الأولى وموضع مأخذها إلى أصل تاريخي وخريطة هندسية.",
+          "refs": [
+            "getty-old-homs-emesa-orontes"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "images",
+          "title": "صورتان وموضعان للمعاينة",
+          "text": "يقابل فصل غيتي صورة تاريخية لمنظر القناة بصورة حديثة التُقطت سنة ٢٠٢١. يتيح تعيين كل صورة بحسب وصفها مقارنة شكل المجرى والسطح المحيط به مع اختلاف زاوية الرؤية.",
+          "refs": [
+            "getty-old-homs-emesa-orontes"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "atlas",
+          "title": "شبكات ري حمص وحماة في الأطلس",
+          "text": "يصف الأطلس قنوات متصلة ببحيرة قطينة ويذكر تطوير قنوات أخرى في مراحل لاحقة. يحتاج وصل اسم المجاهدية بأحد مسارات الأطلس إلى مطابقة رقم المأخذ والاتجاه والتاريخ.",
+          "refs": [
+            "getty-old-homs-emesa-orontes",
+            "orontes-atlas-homs-irrigation"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "rastan-noria-1930-aqueduct",
+      "title": "ناعورة الرستن وقنطرتها في صورة سنة ١٩٣٠",
+      "axis": "water",
+      "also": [
+        "archaeology",
+        "memory"
+      ],
+      "period": "mandate",
+      "topic": "صور رفع المياه",
+      "scope": "الرستن على العاصي",
+      "summary": "تعين بطاقة أرشيف التراث السوري صورة تبدو فيها عجلة رفع الماء وقناطر حجرية في الرستن سنة ١٩٣٠.",
+      "focus": "إلى أي حقل أو قناة كان يصل الماء من قنطرة ناعورة الرستن؟",
+      "related": [
+        "orontes-in-yaqut",
+        "qattina-dam-phases",
+        "homs-mujahidiya-canal-photo-sequence",
+        "upper-orontes-watermills-field-survey"
+      ],
+      "batch": 2,
+      "question": "rastan-noria-1930-aqueduct-evidence",
+      "sections": [
+        {
+          "id": "image",
+          "title": "العجلة والقناطر في لقطة واحدة",
+          "text": "تظهر عجلة كبيرة بجوار سلسلة من القناطر الحجرية. تسمي بطاقة الأرشيف الرستن وتؤرخ الصورة بسنة ١٩٣٠. وتورد نسبة Photo ARCHO في بيان المصدر.",
+          "refs": [
+            "syrian-heritage-rastan-noria-1930"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "system",
+          "title": "علاقة الرفع بإيصال الماء",
+          "text": "تدل مجاورة العجلة للقنطرة على نظام يجمع رفع الماء وإيصاله نحو اليابسة كما في وصف البطاقة. تحديد القناة التي تتلقى الماء ومسارها يحتاج إلى سلسلة صور أو مخطط بمناسيب.",
+          "refs": [
+            "syrian-heritage-rastan-noria-1930",
+            "orontes-atlas-homs-irrigation"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "basin",
+          "title": "موضع الرستن ضمن حوض أوسع",
+          "text": "يحفظ أطلس الحوض أسماء الشبكات والمجاري الكبرى، ويضيف الأرشيف هنا شهادة بصرية إلى نظام محلي في الرستن. تتيح الشهادة ربط التاريخ المدون بمشهد واحد محدد.",
+          "refs": [
+            "syrian-heritage-rastan-noria-1930",
+            "orontes-atlas-homs-irrigation"
+          ],
+          "grade": "corroborated"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "upper-orontes-watermills-field-survey",
+      "title": "مسح طواحين أعالي العاصي وأطوار مبانيها",
+      "axis": "water",
+      "also": [
+        "archaeology",
+        "trade"
+      ],
+      "period": "ottoman",
+      "topic": "قوة الماء والعمل الزراعي",
+      "scope": "أعالي العاصي، الطواحين التي شملها المسح",
+      "summary": "يوثق مشروع ماكس فان برشم إحدى عشرة طاحونة، ويفصّل مسح طاحونتين في موسم ٢٠١٠. ويضع المقارنة المعمارية إلى جانب إشارات السجلات العثمانية.",
+      "focus": "ما الطواحين التي يمكن وصل أسمائها في المسح بقيود الضريبة أو الوقف؟",
+      "related": [
+        "qattina-dam-phases",
+        "rastan-noria-1930-aqueduct",
+        "upper-orontes-tells-and-offsite"
+      ],
+      "batch": 2,
+      "question": "upper-orontes-watermills-field-survey-evidence",
+      "sections": [
+        {
+          "id": "field",
+          "title": "مسح تفصيلي لطاحونتين",
+          "text": "يفصل تقرير المشروع بين التوثيق التفصيلي لطاحونتين والمسح الأولي لتسع طواحين أخرى في نطاقه. وشمل العمل قياس الأبنية وتسجيل عناصرها الهيدروليكية وتصوير واجهاتها.",
+          "refs": [
+            "max-van-berchem-upper-orontes-watermills"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "fabric",
+          "title": "أطوار المبنى من قراءة الحجر",
+          "text": "يرجح البحث أطوارًا مبكرة في بعض الأجزاء، ويقترح أن جانبًا واسعًا من أبنية المجموعة يعود إلى إعادة بناء في العهد العثماني المتأخر. تتغير النتيجة بحسب فواصل البناء وموقع كل جزء.",
+          "refs": [
+            "max-van-berchem-upper-orontes-watermills"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "work",
+          "title": "الطحن وأسماء المواضع",
+          "text": "يصل البحث بين الممرات المائية ومكونات الطحن وذاكرة العمل. وتبيّن مادة العروبة حضور الطاحونة في الحياة الزراعية المحلية. ويتطلب تثبيت اسم كل طاحونة مقارنة مبناها بسجل تاريخي.",
+          "refs": [
+            "max-van-berchem-upper-orontes-watermills",
+            "ouruba-homs-watermills"
+          ],
+          "grade": "corroborated"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-umm-zunnar-1852-1953-records",
+      "title": "أم الزنار بين لوح التجديد وفتح المذبح",
+      "axis": "institutions",
+      "also": [
+        "archaeology",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "تاريخ مؤسسة دينية وموادها المكتوبة",
+      "scope": "كاتدرائية أم الزنار في حمص، ١٨٥٢ و١٩٥٣",
+      "summary": "تربط رواية المطرانية تجديد الكنيسة سنة ١٨٥٢ بمراسلات غرشونية، وتؤرخ فتح المذبح بحضور لجنة إلى ٢٠ تموز ١٩٥٣.",
+      "focus": "أين صور لوح التجديد والرسالة ومحضر الكشف التي تتيح مقابلة التواريخ؟",
+      "related": [
+        "elian-society-bab-sbaa",
+        "mar-elian-frescoes-homs"
+      ],
+      "batch": 2,
+      "question": "homs-umm-zunnar-1852-1953-records-evidence",
+      "sections": [
+        {
+          "id": "renovation",
+          "title": "التجديد في سنة ١٨٥٢",
+          "text": "يصف موقع المطرانية تجديد البناء في عهد يوليوس بطرس ويذكر لوحًا يتضمن تاريخ التجديد وأسماء متبرعين. ويَرِد تاريخ التأسيس في سياق ما تنقله المؤسسة عن اللوح والتقليد الكنسي.",
+          "refs": [
+            "homs-syriac-umm-zunnar-record"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "letters",
+          "title": "مراسلات من تجليد مخطوط",
+          "text": "تورد الرواية العثور في نيسان ١٩٥٣ على ست وأربعين رسالة بالغرشونية والعربية في تجليد مخطوط. وتربط إحدى الرسائل المؤرخة سنة ١٨٥٢ بأعمال التوسعة.",
+          "refs": [
+            "homs-syriac-umm-zunnar-record"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "commission",
+          "title": "فتح المذبح في تموز وبيان الآثار في آب",
+          "text": "تؤرخ المطرانية فتح المذبح إلى ٢٠ تموز ١٩٥٣ وتنقل خبر بيان مديرية الآثار والمتاحف الصادر في ١٦ آب بتوقيع الدكتور جوزيف سبع ورائف الحافظ. تُطلب صورة البيان لضبط الصيغة الرسمية للأسماء والوظائف.",
+          "refs": [
+            "homs-syriac-umm-zunnar-record"
+          ],
+          "grade": "single"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-maarif-bab-al-suq-properties",
+      "title": "شعبة المعارف وعقارات باب السوق في حمص",
+      "axis": "institutions",
+      "also": [
+        "administration",
+        "urban"
+      ],
+      "period": "ottoman",
+      "topic": "تمويل التعليم وإدارته",
+      "scope": "باب السوق وشعبة المعارف، ثمانينيات القرن التاسع عشر وتسعينياته",
+      "summary": "تورد ترجمة نجيب الأتاسي خبر عقارات ومداخيل مدرسية في باب السوق، وتشير إلى مدرسة للإناث سنة ١٨٩٠. ويصف البحيري التعليم في زيارة لاحقة.",
+      "focus": "أين سجلات باب السوق التي تُثبت وارد العقارات والجهة التعليمية المنتفعة؟",
+      "related": [
+        "homs-rushdiye-classes-1895",
+        "bahiri-homs-schools-at-1902",
+        "muhammad-najib-atassi-road-petition-house"
+      ],
+      "batch": 2,
+      "question": "homs-maarif-bab-al-suq-properties-evidence",
+      "sections": [
+        {
+          "id": "rent",
+          "title": "عقارات باب السوق ومورد المعارف",
+          "text": "تنقل ترجمة نجيب الأتاسي خبر ترميم أبنية موقوفة على التعليم في باب السوق سنة ١٨٨٤، وتضع تغير إيرادها السنوي من ٦٠٠ إلى ٣٠٠٠ قرش ضمن تاريخ شعبة المعارف. وتحيل إلى لسان الحال في ٨ أيار ١٨٨٤.",
+          "refs": [
+            "atassi-najib-biography-references"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "girls",
+          "title": "ذكر مدرسة الإناث سنة ١٨٩٠",
+          "text": "تورد الترجمة افتتاح مدرسة إناث سنة ١٨٩٠، وتنسب الخبر إلى أعمال مفتش المعارف يحيى الأتاسي وعناية قائمقام حمص. وتذكر لسان الحال في ٢٨ نيسان ١٨٩٠ ضمن إحالاتها.",
+          "refs": [
+            "atassi-najib-biography-references"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "visit",
+          "title": "مشهد التعليم في رحلة سنة ١٩٠٢",
+          "text": "يشهد البحيري لوجود مدارس وأطر تعليمية متعددة في حمص. ويتطلب وصل مؤسسة يذكرها أحد النصين بما رآه الآخر قرينة اسمية أو قيدًا إداريًا يصل تاريخي الشاهدين.",
+          "refs": [
+            "atassi-najib-biography-references",
+            "bahiri-homs-schools-1902"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-cinemas-al-sharq-farouq-newsprint",
+      "title": "سينما الشرق وفاروق في صحافة حمص",
+      "axis": "daily",
+      "also": [
+        "urban",
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "السينما في الحياة اليومية",
+      "scope": "القافلة سنة ١٩٥٢ والفجر سنة ١٩٥٤",
+      "summary": "تعلن سينما الشرق عن عرض في «الفجر»، وترد سينما فاروق في «القافلة» محددًا لموقع مكتب نادر الدروبي.",
+      "focus": "ما عنوانا سينما الشرق وفاروق في أدلة دور العرض المعاصرة للإعلانات؟",
+      "related": [
+        "homs-qafilah-commercial-advertisements",
+        "mahatta-firdaws"
+      ],
+      "batch": 2,
+      "question": "homs-cinemas-al-sharq-farouq-newsprint-evidence",
+      "sections": [
+        {
+          "id": "show",
+          "title": "عرض سينما الشرق في الفجر",
+          "text": "تضع الصفحة الرابعة من «الفجر» إعلانًا يحمل اسم سينما الشرق في خانة العروض المسائية. ويظهر في متن الإعلان عرض لذلك المساء وآخر مرتقب، ما يجعل التاريخ جزءًا من قراءة برنامج الإعلان.",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "landmark",
+          "title": "فاروق نقطة استدلال إلى مكتب",
+          "text": "تستعمل القافلة اسم سينما فاروق في إعلان مكتب نادر الدروبي بوصفه معلمًا قريبًا. يعطي الإعلان علاقة جوار بين المكتب والسينما مع إحالة إلى صورة الصفحة.",
+          "refs": [
+            "qafilah-local-advertisements-1952"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "locations",
+          "title": "أدلة الدور وتغير أسمائها",
+          "text": "تدل الصفحتان على استعمال اسمَي الشرق وفاروق بين ١٩٥٢ و١٩٥٤. يحتاج ترتيب العناوين وتغير أسماء الصالات إلى رخص أو دلائل مؤرخة وصور تحمل أسماء الأماكن.",
+          "refs": [
+            "fajr-467-homs-advertisements",
+            "qafilah-local-advertisements-1952"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
+    },
+    {
+      "id": "homs-hama-electric-company-notice-1954",
+      "title": "شركة كهرباء حمص وحماة في إعلان سنة ١٩٥٤",
+      "axis": "services",
+      "also": [
+        "administration",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "الكهرباء ومراسلات الشركة",
+      "scope": "مدينة حمص، العدد ٤٦٧ من الفجر",
+      "summary": "يثبت إعلان «الفجر» اسم شركة كهرباء حمص وحماة، ويُسند إليها مخاطبة المساهمين عن أرباح سنة ١٩٥٣.",
+      "focus": "أي وثيقة تؤرّخ بدء خدمة شركة الكهرباء وأحياء التوصيل الأولى؟",
+      "related": [
+        "muhyiddin-droubi-municipal-service",
+        "homs-textile-improvement-company"
+      ],
+      "batch": 2,
+      "question": "homs-hama-electric-company-notice-1954-evidence",
+      "sections": [
+        {
+          "id": "signature",
+          "title": "اسم الشركة في رأس الإعلان وتوقيعه",
+          "text": "تظهر تسمية شركة كهرباء حمص وحماة في رأس الإعلان وفي توقيعه. تفيد هذه المطابقة في ضبط الاسم الذي خاطبت به الشركة قارئ الصحيفة في آذار ١٩٥٤.",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "counting",
+          "title": "العام المحاسبي وتاريخ الإعلان",
+          "text": "يخص الإعلان أرباح سنة ١٩٥٣ ويذكر آذار ١٩٥٤ في بيان موعد الدفع. يُؤرخ هذا الاستعمال العلني لاسم الشركة ووجود مخاطبة لمساهميها في ذلك التاريخ.",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "sequence",
+          "title": "من فكرة الجرّ إلى سجل الخدمة",
+          "text": "تحتفظ دراسة محيي الدين الدروبي بشاهد يسبق هذا الإعلان عن الاشتغال على مشروع الكهرباء. تُطلب مراسيم الامتياز ومحاضر التشغيل لمقابلة اسم الشركة بحلقات التأسيس والتوصيل.",
+          "refs": [
+            "fajr-467-homs-advertisements",
+            "muhyiddin-droubi-biography"
+          ],
+          "grade": "unresolved"
+        }
+      ],
+      "edition": 10
     }
   ],
   "questions": [
@@ -6578,13 +7648,14 @@
       "title": "أين القيد الكامل لعبد الباسط الأخرس في محاضر البلدية؟",
       "period": "modern",
       "summary": "اتفق ملخص المرسوم ومدخل البلدية على الاسم واختلفا في نقل أسماء أخرى.",
-      "next": "يحدد فهرس هارفارد مجلد الأعداد ١٠–١٩ من سنة ١٩٥٤. تُقابل ص ١٤٧٠ من العدد ١٣ في النسخة المصورة عند إتاحتها، ثم يُراجع قيد مباشرة اللجنة لتعيين الاسم الكامل.",
+      "next": "تُقابل ص ١٤٧٠ من العدد ١٣، الذي يقع ضمن مجلد الأعداد ١٠–١٩ في فهرس هارفارد. عوينت ترويسة العدد ٤٦٧ من «الفجر» وصفحته الرابعة، وفيها أخبار وإعلانات محلية، ولم يظهر فيها خبر يثبت اسم عبد الباسط. يُطلب أيضًا محضر مباشرة اللجنة.",
       "status": "قيد التحقيق",
       "refs": [
         "homs-municipal-decree-1954",
         "homs-municipality-chronology",
         "homs-municipal-decree-1934",
-        "harvard-syria-gazette-march-april-1954"
+        "harvard-syria-gazette-march-april-1954",
+        "fajr-467-homs-advertisements"
       ]
     },
     {
@@ -6751,6 +7822,205 @@
         "homs-ihsan-support-1889",
         "sha-nuri-entry"
       ]
+    },
+    {
+      "id": "sami-misbah-droubi-loom-translation-evidence",
+      "title": "ما تسلسل طبعات «النول» العربية التي تحمل اسم سامي الدروبي؟",
+      "period": "modern",
+      "summary": "تحمل صفحة عنوان «النول» اسم سامي الدروبي مترجمًا. وتورد صحيفة الثورة اسمه الكامل وتعيّن الموسوعة العربية حمص مكان ولادته.",
+      "next": "تُقابل صفحة عنوان نسخة برنستون ببطاقات المكتبات وطبعات الترجمة. تُطلب وثيقة تُسمّي طرفَي كل صلة أسرية تضاف إلى دليل الأشخاص.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "arab-encyclopedia-sami-droubi",
+        "princeton-dib-loom-droubi",
+        "thawra-sami-misbah-droubi",
+        "bibalex-dib-loom-droubi",
+        "qafilah-april-1952-mastheads",
+        "qafilah-local-advertisements-1952"
+      ]
+    },
+    {
+      "id": "muhammad-najib-atassi-road-petition-house-evidence",
+      "title": "أي سجلات تحدد ابتداء دور نجيب الأتاسي في إدارة طريق الشوسة؟",
+      "period": "ottoman",
+      "summary": "تذكره مراسلة طريق الشوسة في وفد حمص، ويظهر اسمه الكامل في قراءة عريضة ١٩٠١. ويسمي البحيري داره في وصف وصوله إلى المدينة.",
+      "next": "يُقابل خبر الوفد بعقد شركة الطرق ومحاضرها. وتُطلب وثائق العقار قبل تثبيت عنوان الدار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "thamarat-411-homs-roads",
+        "atassi-najib-biography-references",
+        "homs-petition-sanjak-1901",
+        "bahiri-homs-arrival-1902"
+      ]
+    },
+    {
+      "id": "hanna-mikhail-farkouh-1877-1901-evidence",
+      "title": "هل يثبت رسم الختم أن الاسمين في العريضتين يعودان إلى الشخص نفسه؟",
+      "period": "ottoman",
+      "summary": "تتكرر صيغة حنا ميخائيل فركوح في قراءتَي وثيقتين حمصيتين تفصل بينهما أربع وعشرون سنة.",
+      "next": "تُقابل مواضع الاسمين والختمين في الأصلين، وتُراجع قوائم البلدية لمعرفة تاريخ العضوية الواردة في تعليق الناشر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-ottoman-petitions-1877",
+        "homs-petition-sanjak-1901",
+        "ouruba-farkouh-aga-house"
+      ]
+    },
+    {
+      "id": "emesa-sampsigeramus-mausoleum-evidence",
+      "title": "أين أصل قراءة نقش الضريح وأين قيد إزالته سنة ١٩١١؟",
+      "period": "ancient",
+      "summary": "تحفظ صورة كارل فاتسنغر هيئة الضريح ذي الطابقين. وترد سنة ١٩١١ زمنًا لزواله في عرضين يختلفان في وصف الجهة المسؤولة.",
+      "next": "تُطلب طبعة للنقش ومخطط تاريخي يحدد موضع الضريح، يليهما بحث قرار الإزالة أو سجل الأشغال سنة ١٩١١.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "getty-old-homs-emesa-orontes",
+        "damascus-emesa-helmet-card"
+      ]
+    },
+    {
+      "id": "emesa-helmet-first-tomb-evidence",
+      "title": "ما بيان رقم الجرد وتواريخ نقل خوذة إيميسا بعد الكشف؟",
+      "period": "ancient",
+      "summary": "يقابل رقم المدفن في بطاقة خوذة الحديد والفضة رواية بدء كشف جبانة إيميسا المنشورة في تقرير سيريغ.",
+      "next": "تُراجع قائمة لقى المدفن الأول وتُطلب بطاقة الجرد التي تسمي رقم القيد والمؤسسة وتاريخ الانتقال.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "damascus-emesa-helmet-card",
+        "seyrig-emesa-necropolis-1952",
+        "getty-old-homs-emesa-orontes"
+      ]
+    },
+    {
+      "id": "mar-elian-frescoes-homs-evidence",
+      "title": "أي مخطط يربط صور مراحل الكشف بالسطوح المرسومة في الكنيسة؟",
+      "period": "late-antique",
+      "summary": "أظهر العمل على جدران كنيسة مار إليان رسومًا سنة ١٩٧٠. وتبحث دراسة إمرزيل تتابع الطبقات وتاريخ الأعمال اللاحقة.",
+      "next": "تُطلب لوحة مواقع الرسوم وصور ما قبل التدخل من ملف الترميم، وتُقابل بتتابع الرسوم وتأريخها في البحث المحكّم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "immerzeel-elian-wall-paintings",
+        "saade-elian-icon-study"
+      ]
+    },
+    {
+      "id": "homs-aga-farkouh-house-fabric-evidence",
+      "title": "أين مخطط الدار وبيان التسجيل الذي يحددان مراحل إضافاتها؟",
+      "period": "ottoman",
+      "summary": "تصف معاينتان تنظيم الفناء والقسم القبلي في دار الآغا. وتشير رواية إلى نحو ١٨٨٠ في تأريخ مرحلة من تكوّنها.",
+      "next": "تُطلب وثيقة قيد العقار ومخطط الدار وتقابل الأخبار المؤرخة عن إنشائها وتوسعتها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-farkouh-aga-house",
+        "zaman-farkouh-aga-house"
+      ]
+    },
+    {
+      "id": "homs-1954-ghouta-damascus-road-addresses-evidence",
+      "title": "أين تقع كتل المساكن التي تصفها إعلانات العدد ٤٦٧؟",
+      "period": "modern",
+      "summary": "تستعمل إعلانات البيع في العدد ٤٦٧ شارع الغوطة وطريق الشام علامات يهتدي بها قارئ الإعلان.",
+      "next": "تُراجع خرائط منتصف القرن العشرين وفهارس القطع في شارع الغوطة وطريق الشام وتُقابل بمعالم الإعلانات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fajr-467-homs-advertisements",
+        "unhabitat-old-homs-map-2014"
+      ]
+    },
+    {
+      "id": "homs-workshop-al-amin-siraj-neighborhood-evidence",
+      "title": "ما حدود دار الأمين المسجلة وما سند تأريخ المرحلة الأولى من المبنى؟",
+      "period": "medieval",
+      "summary": "يعين تقريران جوار دار الأمين وجامع السراج، وينقل أحدهما تاريخ تسجيل الدار في ١٩ تشرين الأول ١٩٦٧. وتختلف روايتاهما في تأريخ المبنى.",
+      "next": "يُطلب أصل قرار التسجيل ومخطط الحارة. وتقابل قراءة الشعار الحجري ووصف مداخل الدار بملف الآثار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-siraj-moufid-al-amin-house",
+        "thawra-siraj-house-registration"
+      ]
+    },
+    {
+      "id": "homs-mujahidiya-canal-photo-sequence-evidence",
+      "title": "أين يظهر مسار المجاهدية في الخرائط المساحية المؤرخة؟",
+      "period": "medieval",
+      "summary": "تجمع دراسة غيتي صورتين للمجاهدية في مرحلتين، ويصف أطلس حوض العاصي شبكات الري والتزويد التي خدمت حمص ومحيطها.",
+      "next": "تُطلب خرائط السواقي المؤرخة. تقابل اتجاهات الجريان والأسماء المحلية ببطاقات الصور، وتعيّن تغييرات المسار بدليل زمني.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "getty-old-homs-emesa-orontes",
+        "orontes-atlas-homs-irrigation"
+      ]
+    },
+    {
+      "id": "rastan-noria-1930-aqueduct-evidence",
+      "title": "إلى أي حقل أو قناة كان يصل الماء من قنطرة ناعورة الرستن؟",
+      "period": "mandate",
+      "summary": "تعين بطاقة أرشيف التراث السوري صورة تبدو فيها عجلة رفع الماء وقناطر حجرية في الرستن سنة ١٩٣٠.",
+      "next": "يُطلب مخطط مجرى القنطرة وتُقابل النقاط المعروفة بصور من ضفتي العاصي. ويُراجع مرجع نشر الصورة لتحديد صاحب الالتقاط إن ورد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrian-heritage-rastan-noria-1930",
+        "orontes-atlas-homs-irrigation"
+      ]
+    },
+    {
+      "id": "upper-orontes-watermills-field-survey-evidence",
+      "title": "ما الطواحين التي يمكن وصل أسمائها في المسح بقيود الضريبة أو الوقف؟",
+      "period": "ottoman",
+      "summary": "يوثق مشروع ماكس فان برشم إحدى عشرة طاحونة، ويفصّل مسح طاحونتين في موسم ٢٠١٠. ويضع المقارنة المعمارية إلى جانب إشارات السجلات العثمانية.",
+      "next": "تُقابل الأسماء والأوصاف المكانية بإحالات السجلات الضريبية والوقفية التي يوردها المسح، ويُحفظ تأريخ كل طور في ملفه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "max-van-berchem-upper-orontes-watermills",
+        "ouruba-homs-watermills"
+      ]
+    },
+    {
+      "id": "homs-umm-zunnar-1852-1953-records-evidence",
+      "title": "أين صور لوح التجديد والرسالة ومحضر الكشف التي تتيح مقابلة التواريخ؟",
+      "period": "modern",
+      "summary": "تربط رواية المطرانية تجديد الكنيسة سنة ١٨٥٢ بمراسلات غرشونية، وتؤرخ فتح المذبح بحضور لجنة إلى ٢٠ تموز ١٩٥٣.",
+      "next": "تُطلب من أدلة المكتبات الكنسية أرقام حفظ الرسالة ومحضر اللجنة وصورة لوح التجديد لعمل مقابلة مستقلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-syriac-umm-zunnar-record"
+      ]
+    },
+    {
+      "id": "homs-maarif-bab-al-suq-properties-evidence",
+      "title": "أين سجلات باب السوق التي تُثبت وارد العقارات والجهة التعليمية المنتفعة؟",
+      "period": "ottoman",
+      "summary": "تورد ترجمة نجيب الأتاسي خبر عقارات ومداخيل مدرسية في باب السوق، وتشير إلى مدرسة للإناث سنة ١٨٩٠. ويصف البحيري التعليم في زيارة لاحقة.",
+      "next": "تُراجع إحالات الترجمة إلى الصحيفة والسجلات العثمانية، وتُقابل بدفتر الإجارة أو قيود مدارس حمص عند إتاحتها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-najib-biography-references",
+        "bahiri-homs-schools-1902"
+      ]
+    },
+    {
+      "id": "homs-cinemas-al-sharq-farouq-newsprint-evidence",
+      "title": "ما عنوانا سينما الشرق وفاروق في أدلة دور العرض المعاصرة للإعلانات؟",
+      "period": "modern",
+      "summary": "تعلن سينما الشرق عن عرض في «الفجر»، وترد سينما فاروق في «القافلة» محددًا لموقع مكتب نادر الدروبي.",
+      "next": "تُراجع برامج الصحف وأدلة الإعلان وأسماء دور العرض في الرخص البلدية لتعيين العناوين وسنوات استعمال الأسماء.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fajr-467-homs-advertisements",
+        "qafilah-local-advertisements-1952"
+      ]
+    },
+    {
+      "id": "homs-hama-electric-company-notice-1954-evidence",
+      "title": "أي وثيقة تؤرّخ بدء خدمة شركة الكهرباء وأحياء التوصيل الأولى؟",
+      "period": "modern",
+      "summary": "يثبت إعلان «الفجر» اسم شركة كهرباء حمص وحماة، ويُسند إليها مخاطبة المساهمين عن أرباح سنة ١٩٥٣.",
+      "next": "يُطلب عقد الامتياز وبلاغ بدء الخدمة أو سجل أقدم الاشتراكات لتعيين الموعد وأحياء التوصيل، مع تحديد كل مؤسسة وردت في الفترة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fajr-467-homs-advertisements",
+        "muhyiddin-droubi-biography"
+      ]
     }
   ],
   "releases": [
@@ -6798,6 +8068,11 @@
       "edition": 9,
       "count": 11,
       "notes": "توسّعت الدفعة الثانية من الرحلة والوثيقة والصحافة المصوّرة. أضيفت شواهد الدروبي في طريق الشوسة وشارع سنة ١٩٠٢ وجريدة القافلة وإعلاناتها، ودراسات عن التعليم والأسواق والمهاجرين وتاريخ حمص وعمارتها. وعُيّن نطاق مجلّد الجريدة الرسمية المطلوب للتحقق من قيد عبد الباسط الأخرس."
+    },
+    {
+      "edition": 10,
+      "count": 16,
+      "notes": "أضيفت طبعة «النول» بترجمة سامي مصباح الدروبي، ومعاينات من «الفجر» سنة ١٩٥٤. وتوسّعت دراسات الأشخاص والعمران وآثار إيميسا والمياه والمؤسسات والحياة اليومية. سُجلت حدود ما أمكن معاينته عند تتبّع قيد عبد الباسط الأخرس."
     }
   ]
 }

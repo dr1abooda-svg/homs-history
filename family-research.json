@@ -711,6 +711,39 @@
         "gap": "يُطلب ترخيص المكتب لتعيين عنوانه واسم صاحبه الكامل.",
         "question": "homs-qafilah-advertised-addresses"
       }
+    },
+    {
+      "id": "sami-misbah-loom-title-page",
+      "section": "people",
+      "text": "تحمل صفحة عنوان «النول» اسم سامي الدروبي مترجمًا. وتعيّن ترجمة الثورة اسمه الكامل سامي مصباح الدروبي.",
+      "refs": [
+        "princeton-dib-loom-droubi",
+        "thawra-sami-misbah-droubi",
+        "bibalex-dib-loom-droubi"
+      ],
+      "profile": "sami-misbah-droubi",
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يُطلب شاهد يصل اسمه بأسماء الفروع الأخرى، وتُقابل بيانات الطبعة بإصدارات الترجمة التالية.",
+        "question": "sami-misbah-droubi-loom-translation-evidence",
+        "witnesses": [
+          {
+            "source": "princeton-dib-loom-droubi",
+            "type": "original",
+            "locator": "صفحة العنوان وأسماء المترجم والمراجع؛ طبعة برنستون PQ3989 .D52M412 1961"
+          },
+          {
+            "source": "thawra-sami-misbah-droubi",
+            "type": "text",
+            "locator": "صدر المادة؛ سامي مصباح الدروبي، حمص، ٢٧ نيسان ١٩٢١"
+          },
+          {
+            "source": "bibalex-dib-loom-droubi",
+            "type": "catalogue",
+            "locator": "القيد 222330، رقم التصنيف 843 D543"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1111,6 +1144,33 @@
         ],
         "gap": "مقابلة الجريدة الرسمية ومحضر المباشرة لتعيين الاسم الكامل والصلات.",
         "question": "abdulbasit-akhras-municipal-register"
+      }
+    },
+    {
+      "id": "abdulbasit-fajr-scan-scope",
+      "section": "history",
+      "text": "تمت معاينة ترويسة العدد ٤٦٧ من «الفجر» وصفحته الرابعة من آذار ١٩٥٤. توثّق الصفحة أخبارًا وإعلانات من حمص، ولم يظهر فيها خبر يثبت تعيين عبد الباسط الأخرس.",
+      "refs": [
+        "fajr-467-homs-advertisements",
+        "harvard-syria-gazette-march-april-1954"
+      ],
+      "profile": "abdulbasit-akhras-1954",
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُطلب صورة الجريدة الرسمية، العدد ١٣، ص ١٤٧٠، ثم محضر مباشرة اللجنة.",
+        "question": "abdulbasit-akhras-municipal-register",
+        "witnesses": [
+          {
+            "source": "fajr-467-homs-advertisements",
+            "type": "contextual",
+            "locator": "العدد ٤٦٧؛ الترويسة في ص ١ الرقمية، والإعلانات في ص ٤ المطبوعة والرقمية"
+          },
+          {
+            "source": "harvard-syria-gazette-march-april-1954",
+            "type": "catalogue",
+            "locator": "السنة ٣٦، الأعداد ١٠–١٩، المعرّف doclist_002345785"
+          }
+        ]
       }
     }
   ]

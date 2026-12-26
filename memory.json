@@ -155,6 +155,28 @@
       "date": "٢١ شباط ١٩٥٣، تاريخ النشر الصحفي",
       "note": "ظهرت الصورة فوق خبر النادي الحمصي في الأرجنتين. تاريخ التقاط الصورة غير معيّن في الصفحة.",
       "article": "nadim-aboud-homs-club-argentina"
+    },
+    {
+      "id": "emesa-sampsigeramus-watzinger-photo",
+      "title": "صورة كارل فاتسنغر لضريح شمسيغرام",
+      "source": "getty-old-homs-emesa-orontes",
+      "place": "homs",
+      "kind": "صورة فوتوغرافية",
+      "period": "ottoman",
+      "date": "قبل ١٩١١",
+      "note": "تظهر الصورة في الشكل ١١٫٧ مع بيان الملك العام. تؤرخ السنة الأخيرة الواردة في الدراسة زوال المبنى.",
+      "article": "emesa-sampsigeramus-mausoleum"
+    },
+    {
+      "id": "rastan-waterwheel-archive-photo",
+      "title": "صورة ناعورة الرستن والقناطر",
+      "source": "syrian-heritage-rastan-noria-1930",
+      "place": "rastan-noria-aqueduct",
+      "kind": "صورة فوتوغرافية",
+      "period": "mandate",
+      "date": "١٩٣٠ بحسب بطاقة الأرشيف",
+      "note": "تُشاهد الصورة من رابط الأرشيف. تجمع اللقطة عجلة الناعورة والقناطر المجاورة.",
+      "article": "rastan-noria-1930-aqueduct"
     }
   ],
   "testimonies": [

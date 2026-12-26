@@ -778,7 +778,8 @@
     "relation": "بقيت محاضر المباشرة واسم الأب والصلات بأصحاب اللقب في القيود السابقة ضمن مسائل التحقيق.",
     "refs": [
       "homs-municipal-decree-1954",
-      "homs-municipality-chronology"
+      "homs-municipality-chronology",
+      "fajr-467-homs-advertisements"
     ],
     "articles": [
       "abdulbasit-akhras-municipal-1954"
@@ -928,6 +929,81 @@
     ],
     "articles": [
       "issa-asad-homs-history-book"
+    ],
+    "events": [],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "sami-misbah-droubi",
+    "type": "شخص",
+    "name": "سامي مصباح الدروبي",
+    "aliases": [
+      "سامي الدروبي"
+    ],
+    "period": "modern",
+    "summary": "مترجم وُلد في حمص سنة ١٩٢١. تسميه صفحة عنوان «النول» مترجمًا في الطبعة المحفوظة في برنستون.",
+    "relation": "تسمي ترجمة الثورة والده مصباحًا. وتحتاج القرابة بأصحاب لقب الدروبي الواردين في صحيفة القافلة إلى شاهد مستقل.",
+    "articles": [
+      "sami-misbah-droubi-loom-translation"
+    ],
+    "refs": [
+      "princeton-dib-loom-droubi",
+      "bibalex-dib-loom-droubi",
+      "thawra-sami-misbah-droubi",
+      "arab-encyclopedia-sami-droubi"
+    ],
+    "events": [
+      "droubi-translation-loom-1961"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "muhammad-najib-atassi",
+    "type": "شخص",
+    "name": "محمد نجيب بن محمد أمين الأتاسي",
+    "aliases": [
+      "محمد نجيب الأتاسي",
+      "نجيب أفندي الأتاسي"
+    ],
+    "period": "ottoman",
+    "summary": "تشهد له مراسلة طريق الشوسة وعريضة طلب السنجق ووصف دار في زيارة البحيري.",
+    "relation": "تعيّن الترجمة اسمه الأبوي وتعرض شغله في مجال الطريق وشعبة المعارف.",
+    "articles": [
+      "muhammad-najib-atassi-road-petition-house",
+      "homs-maarif-bab-al-suq-properties"
+    ],
+    "refs": [
+      "atassi-najib-biography-references",
+      "thamarat-411-homs-roads",
+      "bahiri-homs-arrival-1902",
+      "homs-petition-sanjak-1901"
+    ],
+    "events": [],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "hanna-mikhail-farkouh",
+    "type": "شخص",
+    "name": "حنا ميخائيل فركوح",
+    "aliases": [],
+    "period": "ottoman",
+    "summary": "تتكرر صيغة الاسم في قراءتَي عريضتَي حمص لسنتي ١٨٧٧ و١٩٠١.",
+    "relation": "تتطلب مطابقة الشخص بين القيدين مقابلة الختمين والأسماء في الأصلين.",
+    "articles": [
+      "hanna-mikhail-farkouh-1877-1901"
+    ],
+    "refs": [
+      "homs-ottoman-petitions-1877",
+      "homs-petition-sanjak-1901"
     ],
     "events": [],
     "places": [

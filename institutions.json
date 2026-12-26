@@ -315,5 +315,85 @@
     ],
     "events": [],
     "people": []
+  },
+  {
+    "id": "homs-fajr-newspaper",
+    "title": "جريدة الفجر في حمص",
+    "type": "صحافة محلية",
+    "summary": "تظهر في ترويسة العدد ٤٦٧ وتضم صفحتها الرابعة أخبارًا وإعلانات محلية.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-1954-ghouta-damascus-road-addresses",
+      "homs-cinemas-al-sharq-farouq-newsprint",
+      "homs-hama-electric-company-notice-1954"
+    ],
+    "docs": [
+      "fajr-467-homs-advertisements"
+    ],
+    "people": [],
+    "events": []
+  },
+  {
+    "id": "homs-hama-electric-company",
+    "title": "شركة كهرباء حمص وحماة",
+    "type": "مرفق كهرباء",
+    "summary": "يسمي إعلان آذار ١٩٥٤ الشركة في موضعين من الصفحة، وتستكمل دراسة الامتياز ووثائق التشغيل.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-hama-electric-company-notice-1954"
+    ],
+    "docs": [
+      "fajr-467-homs-advertisements",
+      "muhyiddin-droubi-biography"
+    ],
+    "people": [],
+    "events": [
+      "homs-fajr-467-march-1954"
+    ]
+  },
+  {
+    "id": "homs-umm-zunnar-institution",
+    "title": "كنيسة أم الزنار",
+    "type": "كنيسة وكاتدرائية",
+    "summary": "يسجل تاريخ المطرانية أخبار لوح التجديد والمراسلات وفتح المذبح.",
+    "places": [
+      "homs",
+      "homs-umm-zunnar-cathedral"
+    ],
+    "articles": [
+      "homs-umm-zunnar-1852-1953-records"
+    ],
+    "docs": [
+      "homs-syriac-umm-zunnar-record"
+    ],
+    "people": [],
+    "events": [
+      "umm-zunnar-altar-1953"
+    ]
+  },
+  {
+    "id": "homs-maarif-branch",
+    "title": "شعبة المعارف في حمص",
+    "type": "إدارة تعليمية",
+    "summary": "تورد ترجمة نجيب الأتاسي خبر بعض موارد الشعبة ومدرسة الإناث.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-maarif-bab-al-suq-properties",
+      "muhammad-najib-atassi-road-petition-house"
+    ],
+    "docs": [
+      "atassi-najib-biography-references",
+      "bahiri-homs-schools-1902"
+    ],
+    "people": [
+      "muhammad-najib-atassi"
+    ],
+    "events": []
   }
 ]

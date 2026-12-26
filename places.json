@@ -91,7 +91,23 @@
       "nadim-aboud-homs-club-argentina",
       "homs-zahrawi-palace-study",
       "issa-asad-homs-history-book",
-      "homs-bazarbashi-market-neighbors"
+      "homs-bazarbashi-market-neighbors",
+      "sami-misbah-droubi-loom-translation",
+      "muhammad-najib-atassi-road-petition-house",
+      "hanna-mikhail-farkouh-1877-1901",
+      "emesa-sampsigeramus-mausoleum",
+      "emesa-helmet-first-tomb",
+      "mar-elian-frescoes-homs",
+      "homs-aga-farkouh-house-fabric",
+      "homs-1954-ghouta-damascus-road-addresses",
+      "homs-workshop-al-amin-siraj-neighborhood",
+      "homs-mujahidiya-canal-photo-sequence",
+      "rastan-noria-1930-aqueduct",
+      "upper-orontes-watermills-field-survey",
+      "homs-umm-zunnar-1852-1953-records",
+      "homs-maarif-bab-al-suq-properties",
+      "homs-cinemas-al-sharq-farouq-newsprint",
+      "homs-hama-electric-company-notice-1954"
     ],
     "sources": [
       "yaqut-homs",
@@ -211,7 +227,27 @@
       "zahrawi-palace-museum-study",
       "issa-asad-1939-academy-review",
       "issa-asad-writings-biography",
-      "bazarbashi-souks-encyclopedia"
+      "bazarbashi-souks-encyclopedia",
+      "fajr-467-homs-advertisements",
+      "princeton-dib-loom-droubi",
+      "arab-encyclopedia-sami-droubi",
+      "atassi-najib-biography-references",
+      "getty-old-homs-emesa-orontes",
+      "damascus-emesa-helmet-card",
+      "seyrig-emesa-necropolis-1952",
+      "immerzeel-elian-wall-paintings",
+      "saade-elian-icon-study",
+      "ouruba-farkouh-aga-house",
+      "zaman-farkouh-aga-house",
+      "sana-siraj-moufid-al-amin-house",
+      "thawra-siraj-house-registration",
+      "orontes-atlas-homs-irrigation",
+      "syrian-heritage-rastan-noria-1930",
+      "max-van-berchem-upper-orontes-watermills",
+      "ouruba-homs-watermills",
+      "homs-syriac-umm-zunnar-record",
+      "thawra-sami-misbah-droubi",
+      "bibalex-dib-loom-droubi"
     ],
     "questions": [
       "aboud-prints",
@@ -281,7 +317,23 @@
       "nadim-aboud-argentina-club-register",
       "zahrawi-palace-building-register",
       "issa-minir-asad-history-editions",
-      "homs-bazarbashi-shops-map"
+      "homs-bazarbashi-shops-map",
+      "sami-misbah-droubi-loom-translation-evidence",
+      "muhammad-najib-atassi-road-petition-house-evidence",
+      "hanna-mikhail-farkouh-1877-1901-evidence",
+      "emesa-sampsigeramus-mausoleum-evidence",
+      "emesa-helmet-first-tomb-evidence",
+      "mar-elian-frescoes-homs-evidence",
+      "homs-aga-farkouh-house-fabric-evidence",
+      "homs-1954-ghouta-damascus-road-addresses-evidence",
+      "homs-workshop-al-amin-siraj-neighborhood-evidence",
+      "homs-mujahidiya-canal-photo-sequence-evidence",
+      "rastan-noria-1930-aqueduct-evidence",
+      "upper-orontes-watermills-field-survey-evidence",
+      "homs-umm-zunnar-1852-1953-records-evidence",
+      "homs-maarif-bab-al-suq-properties-evidence",
+      "homs-cinemas-al-sharq-farouq-newsprint-evidence",
+      "homs-hama-electric-company-notice-1954-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -381,7 +433,10 @@
       "orontes-in-yaqut",
       "bell-homs-marj-and-canal",
       "nebi-mend-plant-samples",
-      "bahiri-mimas-and-homs-gardens"
+      "bahiri-mimas-and-homs-gardens",
+      "homs-mujahidiya-canal-photo-sequence",
+      "upper-orontes-watermills-field-survey",
+      "rastan-noria-1930-aqueduct"
     ],
     "sources": [
       "yaqut-homs",
@@ -949,6 +1004,100 @@
     ],
     "questions": [
       "homs-bazarbashi-shops-map"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "homs-farkouh-aga-house",
+    "name": "دار الآغا في بستان الديوان",
+    "aliases": [
+      "بيت عبد الله فركوح"
+    ],
+    "kind": "دار تاريخية",
+    "description": "فناء وبحرة وأقسام سكنية تصفها معاينتان منشورتان.",
+    "precision": "تعيين نصي داخل الحي. يُطلب رقم العقار لتثبيت موضعه وحدوده.",
+    "articles": [
+      "homs-aga-farkouh-house-fabric"
+    ],
+    "sources": [
+      "ouruba-farkouh-aga-house",
+      "zaman-farkouh-aga-house"
+    ],
+    "questions": [
+      "homs-aga-farkouh-house-fabric-evidence"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "homs-mujahidiya-canal",
+    "name": "قناة المجاهدية",
+    "aliases": [
+      "المجاهدية"
+    ],
+    "kind": "قناة تاريخية",
+    "description": "قناة في تاريخ تزويد حمص بالمياه، تحتفظ دراستها بمقابلة صورتين.",
+    "precision": "تعيين في صور ودراسة. بقي خط المجرى على المخطط مطلوبًا.",
+    "articles": [
+      "homs-mujahidiya-canal-photo-sequence"
+    ],
+    "sources": [
+      "getty-old-homs-emesa-orontes",
+      "orontes-atlas-homs-irrigation"
+    ],
+    "questions": [
+      "homs-mujahidiya-canal-photo-sequence-evidence"
+    ],
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "rastan-noria-aqueduct",
+    "name": "ناعورة الرستن وقنطرتها",
+    "aliases": [
+      "ناعورة الرستن"
+    ],
+    "kind": "منشأة مائية",
+    "description": "تحفظ بطاقة أرشيف التراث السوري صورة مؤرخة بسنة ١٩٣٠ للعجلة والقناطر.",
+    "precision": "تعيين نصي بالرستن؛ تُطلب خريطة لمسار الماء.",
+    "articles": [
+      "rastan-noria-1930-aqueduct"
+    ],
+    "sources": [
+      "syrian-heritage-rastan-noria-1930"
+    ],
+    "questions": [
+      "rastan-noria-1930-aqueduct-evidence"
+    ],
+    "area": "region",
+    "lat": null,
+    "lon": null,
+    "reference": null
+  },
+  {
+    "id": "homs-umm-zunnar-cathedral",
+    "name": "كاتدرائية أم الزنار",
+    "aliases": [
+      "كنيسة أم الزنار"
+    ],
+    "kind": "مؤسسة دينية",
+    "description": "يورد تاريخ المطرانية تجديد الكنيسة سنة ١٨٥٢ وفتح المذبح في ١٩٥٣.",
+    "precision": "تعيين نصي بالكاتدرائية؛ تبقى مراحل الأجزاء المعمارية قيد التحقيق.",
+    "articles": [
+      "homs-umm-zunnar-1852-1953-records"
+    ],
+    "sources": [
+      "homs-syriac-umm-zunnar-record"
+    ],
+    "questions": [
+      "homs-umm-zunnar-1852-1953-records-evidence"
     ],
     "area": "city",
     "lat": null,

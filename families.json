@@ -89,7 +89,9 @@
       "محيي الدين الدروبي",
       "سيباط الدروبي",
       "خليل الدروبي",
-      "نادر الدروبي"
+      "نادر الدروبي",
+      "سامي مصباح الدروبي",
+      "سامي الدروبي"
     ],
     "evidence": [
       {
@@ -169,6 +171,12 @@
         "source": "qafilah-local-advertisements-1952",
         "place": "homs",
         "info": "مكتب نادر الدروبي في صفحة الإعلانات."
+      },
+      {
+        "kind": "record",
+        "source": "princeton-dib-loom-droubi",
+        "place": "homs",
+        "info": "تسمي طبعة «النول» سامي الدروبي مترجمًا."
       }
     ],
     "articles": [
@@ -189,7 +197,8 @@
       "droubi-national-roads-1883",
       "bahiri-droubi-new-street",
       "khalil-droubi-qafilah-1952",
-      "homs-qafilah-commercial-advertisements"
+      "homs-qafilah-commercial-advertisements",
+      "sami-misbah-droubi-loom-translation"
     ],
     "see": []
   },
@@ -265,6 +274,12 @@
         "source": "harvard-syria-gazette-march-april-1954",
         "place": "homs",
         "info": "يضم الفهرس المجلد الذي يشمل العدد المتعلق بتعيين عبد الباسط الأخرس سنة ١٩٥٤."
+      },
+      {
+        "kind": "record",
+        "source": "fajr-467-homs-advertisements",
+        "place": "homs",
+        "info": "عوينت الترويسة والصفحة الرابعة من العدد ٤٦٧. لم يظهر فيهما خبر يثبت تعيين عبد الباسط."
       }
     ],
     "articles": [
