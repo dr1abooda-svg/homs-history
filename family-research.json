@@ -350,6 +350,132 @@
           }
         ]
       }
+    },
+    {
+      "id": "bell-name-in-1905",
+      "section": "history",
+      "text": "كتبت غيرترود بيل اسم عبد الحميد الدروبي بالعربية في يوميات ١٠ آذار ١٩٠٥ في سياق لقاء وزيارة. ويقرأ الفهرس اللاتيني Drury، بينما تقرّب معاينة الخطّ اللاتيني الاسم من Druby.",
+      "refs": [
+        "bell-droubi-autograph",
+        "bell-diary-homs-1905"
+      ],
+      "profile": "abdulhamid-droubi",
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "bell-droubi-autograph",
+            "type": "original",
+            "locator": "GB/2/9/3/10 · صورة IIIF ذات المعرّف p21051coll46:1229 · الأسطر الوسطى"
+          },
+          {
+            "source": "bell-diary-homs-1905",
+            "type": "text",
+            "locator": "GB/2/9/3/10 · قيد ١٠ آذار وبيانات الصفحات الرقمية ١٠٦–١١١"
+          }
+        ]
+      }
+    },
+    {
+      "id": "najm-najib-line",
+      "section": "branches",
+      "text": "تسمي الترجمة الوظيفية والد أحمد نجم الدين، نجيب بك الدروبي. ويأتي رفيق بن نجيب في جدول الرشدية، ويذكر المطران نجيب أفندي دروبي؛ وتبقى مطابقة الأسماء الأبوية غير محققة.",
+      "refs": [
+        "droubi-najm-profile",
+        "ottoman-homs-rushdiye-1895",
+        "atallah-droubi-najib-1890"
+      ],
+      "profile": "najm-najib-droubi",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "droubi-najm-profile",
+            "type": "text",
+            "locator": "من الفقرة الأولى حتى مراجع السجل العمومي 77/237 و180/151"
+          },
+          {
+            "source": "ottoman-homs-rushdiye-1895",
+            "type": "excerpt",
+            "locator": "قوائم الصفوف والمواد والأسماء · إحالة الناشر إلى سجل الدوام MF.İBT.41/4"
+          },
+          {
+            "source": "atallah-droubi-najib-1890",
+            "type": "text",
+            "locator": "ص ١٩٨ المطبوعة، القيد ٣٢٢، ص ١٩٠ الرقمية"
+          }
+        ],
+        "gap": "يُطلب قيد يعيّن أبوي رفيق ونجم الدين باسم الجد أو يجمع الابنين.",
+        "question": "najm-droubi-record-identity"
+      }
+    },
+    {
+      "id": "rafiq-rushdiye",
+      "section": "people",
+      "text": "يظهر رفيق بن نجيب الدروبي في السنة الثالثة من الرشدية في جدول ١٨٩٥ المنشور.",
+      "refs": [
+        "ottoman-homs-rushdiye-1895"
+      ],
+      "profile": "rafiq-najib-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ottoman-homs-rushdiye-1895",
+            "type": "excerpt",
+            "locator": "قوائم الصفوف والمواد والأسماء · إحالة الناشر إلى سجل الدوام MF.İBT.41/4"
+          }
+        ],
+        "gap": "يبقى سجل الدوام مطلوبًا لمقابلة ضبط الاسم.",
+        "question": "droubi-rushdiye-identities"
+      }
+    },
+    {
+      "id": "sabri-rushdiye",
+      "section": "people",
+      "text": "يظهر صبري بن عبد الحميد الدروبي في السنة الثانية، وتثبت القراءة في السنة الرابعة اسم طالب آخر هو صبري بن بكر بك.",
+      "refs": [
+        "ottoman-homs-rushdiye-1895"
+      ],
+      "profile": "sabri-abdulhamid-droubi",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ottoman-homs-rushdiye-1895",
+            "type": "excerpt",
+            "locator": "قوائم الصفوف والمواد والأسماء · إحالة الناشر إلى سجل الدوام MF.İBT.41/4"
+          }
+        ],
+        "gap": "يلزم سجل الدوام أو قيد عائلي مؤرخ لمطابقة الاسم في المصادر اللاحقة.",
+        "question": "droubi-rushdiye-identities"
+      }
+    },
+    {
+      "id": "bell-tell-mendel",
+      "section": "places",
+      "text": "يقرن قيد بيل عبد الحميد باسم Tell Mendel. ويرد تل النبي مندو بعد عقود في بند برهان في قائمة الإصلاح الزراعي.",
+      "refs": [
+        "bell-droubi-autograph",
+        "homs-land-reform-names"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "bell-droubi-autograph",
+            "type": "original",
+            "locator": "GB/2/9/3/10 · صورة IIIF ذات المعرّف p21051coll46:1229 · الأسطر الوسطى"
+          },
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ],
+        "gap": "تُطلب خريطة أسماء أو سجلات طابو لإثبات اتفاق الموضعين وتاريخ الملك.",
+        "question": "bell-droubi-place-spelling"
+      }
     }
   ],
   "family-akhras": [
@@ -600,6 +726,93 @@
         ],
         "gap": "تحتاج كل صلة إلى وثيقة تسمي طرفيها وتسند تسلسل الأجيال.",
         "question": "akhras-deed-1024"
+      }
+    },
+    {
+      "id": "hawarin-1904-1952",
+      "section": "places",
+      "text": "تثبت صورة إحصاء ١٩٠٤ حوارين قريةً في ناحية القريتين، ويسجل مطبوع سنة ١٩٥٢ أبا الفرج تابعًا لها. يقترن الموضعان بعبد الوهاب راغب الأخرس في قائمة الإصلاح المنشورة.",
+      "refs": [
+        "ottoman-homs-two-subdistricts-1904",
+        "homs-division-1952-hawarin",
+        "homs-land-reform-names"
+      ],
+      "profile": "abdulwahhab-raghib-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "ottoman-homs-two-subdistricts-1904",
+            "type": "original",
+            "locator": "ختم مجلس إدارة قضاء حمص · معرّف الصورة 0__DH___01437_000008_001_001 · علامة أسفل الصورة İ.DH.01437، وفي الهامش 1437/8"
+          },
+          {
+            "source": "homs-division-1952-hawarin",
+            "type": "text",
+            "locator": "ص ٥٥ المطبوعة، ص ٦١ الرقمية، محافظة حمص، ناحية القريتين، البند ٣"
+          },
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ],
+        "gap": "تعريف الموضعين مدعوم بسجلات مستقلة. الاسم والملكية الخاصة في شاهد القائمة، وتحتاج القطع إلى قرار تنفيذي.",
+        "question": "hawarin-affiliation-and-cadastral-record"
+      }
+    },
+    {
+      "id": "nashiwati-name-tests",
+      "section": "branches",
+      "text": "يظهر نظير النشواتي في دليل كتاب السفرجلاني، وتظهر صيغة نشيواتي في اسم مدرسة بالزهراء. تظلّ رواية وصل اللقب بالأخرس منسوبة إلى ناشرها.",
+      "refs": [
+        "nashiwati-safarjalani-guide",
+        "nashiwati-school-homs-2021",
+        "akhras-family-account"
+      ],
+      "profile": "nazir-nashiwati",
+      "assessment": {
+        "grade": "unresolved",
+        "witnesses": [
+          {
+            "source": "nashiwati-safarjalani-guide",
+            "type": "excerpt",
+            "locator": "عرض الفصل الذي يتناول القلمون وعكار، فقرتا ذكر نظير النشواتي"
+          },
+          {
+            "source": "nashiwati-school-homs-2021",
+            "type": "text",
+            "locator": "فقرة مجموعة مدارس حي الزهراء"
+          },
+          {
+            "source": "akhras-family-account",
+            "type": "text",
+            "locator": "متن بطاقة الأخرس في حمص، فقرتا النسب ووثيقة ١٠٢٤هـ"
+          }
+        ],
+        "gap": "بقي قيد القرابة المثبِت للصلة وقرار التسمية مطلوبين.",
+        "question": "nashiwati-akhras-connection"
+      }
+    },
+    {
+      "id": "modern-fawaz-catalogue",
+      "section": "people",
+      "text": "تقيد الذاكرة السورية مولد فواز الأخرس سنة ١٩٤٦ في مدينة حمص. أعطي هذا الاسم بطاقة مستقلة ضمن الشواهد الحديثة على الاسم.",
+      "refs": [
+        "fawaz-akhras-syrian-memory"
+      ],
+      "profile": "fawaz-akhras",
+      "assessment": {
+        "grade": "single",
+        "witnesses": [
+          {
+            "source": "fawaz-akhras-syrian-memory",
+            "type": "catalogue",
+            "locator": "SMI/A300/1873 · حقل الاسم وسنة ومكان الميلاد"
+          }
+        ],
+        "gap": "لا يسمّي الفهرس صلة مع أصحاب اللقب في القيود الأقدم.",
+        "question": "akhras-nineteenth-century-links"
       }
     }
   ]

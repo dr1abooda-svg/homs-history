@@ -9,11 +9,13 @@
     ],
     "articles": [
       "mosque-photographs",
-      "droubi-palace-and-municipality"
+      "droubi-palace-and-municipality",
+      "khalid-mosque-works-panel"
     ],
     "docs": [
       "matson-mosque",
-      "sha-mosque"
+      "sha-mosque",
+      "ottoman-khalid-works-panel-1903"
     ],
     "events": [
       "matson-mosque",
@@ -127,5 +129,67 @@
     "people": [
       "abdulhamid-droubi"
     ]
+  },
+  {
+    "id": "homs-rushdiye",
+    "title": "المدرسة الرشدية بحمص",
+    "type": "مدرسة تاريخية",
+    "summary": "تتيح مواد الامتحانات والأسماء ودليل المقر قراءة دور المدرسة في المدينة أواخر الحكم العثماني.",
+    "places": [
+      "homs",
+      "homs-rushdiye-site",
+      "nuri-mosque"
+    ],
+    "articles": [
+      "homs-rushdiye-classes-1895",
+      "droubi-pupils-rushdiye"
+    ],
+    "docs": [
+      "ottoman-homs-rushdiye-1895",
+      "homs-rushdiye-institution-report"
+    ],
+    "events": [
+      "homs-rushdiye-exams-1895"
+    ],
+    "people": [
+      "rafiq-najib-droubi",
+      "sabri-abdulhamid-droubi"
+    ]
+  },
+  {
+    "id": "homs-scientific-school",
+    "title": "المدرسة العلمية في حمص",
+    "type": "مدرسة تاريخية",
+    "summary": "تحمل مراسلة مديرها أخبار تخصيص أرض المدرسة وتوقف البناء ودخول المعارف والحربية في المعاملة.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-scientific-school-land"
+    ],
+    "docs": [
+      "ottoman-homs-scientific-school-1914"
+    ],
+    "events": [
+      "homs-school-letter-1914"
+    ],
+    "people": []
+  },
+  {
+    "id": "homs-sadiyya-takiyya",
+    "title": "التكية السعدية في حمص",
+    "type": "تكية تاريخية",
+    "summary": "تثبت مراسلة الخزينة نصًا معدًا لنقش على بابها. يبقى موضعها الدقيق ومصير اللوحة مطلوبين.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "sadiyya-takiyya-inscription-1908"
+    ],
+    "docs": [
+      "ottoman-sadiyya-takiyya-1908"
+    ],
+    "events": [],
+    "people": []
   }
 ]

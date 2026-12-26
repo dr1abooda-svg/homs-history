@@ -73,6 +73,66 @@
       "note": "صورة شتيفان فيبر من مجموعة متحف الفن الإسلامي في برلين. تُراجع البطاقة لدى ناشرها.",
       "article": "nuri-entrance-market",
       "period": "modern"
+    },
+    {
+      "id": "bell-homs-market-photo",
+      "title": "السوق في لقطة غيرترود بيل",
+      "source": "bell-b131-homs-market",
+      "place": "homs",
+      "kind": "صورة فوتوغرافية",
+      "period": "ottoman",
+      "date": "١٠ آذار ١٩٠٥",
+      "note": "أقمشة معلقة في السوق وقوس ومئذنة في العمق. قرأ الفهرس المئذنة بوصفها مئذنة الجامع النوري.",
+      "article": "bell-homs-market-lanes",
+      "image": {
+        "path": "assets/homs-bell-b131-market.jpg",
+        "width": 999,
+        "height": 761,
+        "alt": "سوق حجري تظهر فيه أقمشة معلقة وجمع من المارة وقوس ومئذنة مربعة في الخلفية.",
+        "credit": "غيرترود بيل، مجموعة المكتبات الخاصة والأرشيف في جامعة نيوكاسل، B_131. النسخة الرقمية كما أتاحها الأرشيف.",
+        "creditUrl": "https://gertrudebell.ncl.ac.uk/p/gb-3-1-2-1-131",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "bell-homs-street-photo",
+      "title": "زقاق حمصي في ألبوم غيرترود بيل",
+      "source": "bell-b130-homs-street",
+      "place": "homs",
+      "kind": "صورة فوتوغرافية",
+      "period": "ottoman",
+      "date": "١٠ آذار ١٩٠٥",
+      "note": "تظهر حجارة الرصف وبروز خشبي فوق الزقاق. بقي موضع التقاط الصورة غير معيّن في هذا الإصدار.",
+      "article": "bell-homs-stone-balconies",
+      "image": {
+        "path": "assets/homs-bell-b130-street.jpg",
+        "width": 726,
+        "height": 943,
+        "alt": "زقاق حجري في حمص، وبروز خشبي ذي دعامات على اليمين، وأشخاص في عمق الطريق.",
+        "credit": "غيرترود بيل، مجموعة المكتبات الخاصة والأرشيف في جامعة نيوكاسل، B_130. النسخة الرقمية كما أتاحها الأرشيف.",
+        "creditUrl": "https://gertrudebell.ncl.ac.uk/p/gb-3-1-2-1-130",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "gates-homs-2017-visual",
+      "title": "رسم تقريبي لأبواب حمص",
+      "source": "homs-gates-schematic-2017",
+      "place": "homs",
+      "kind": "خريطة أحياء",
+      "period": "recent",
+      "date": "٢٠١٧",
+      "note": "رسم توضيحي بترخيص المشاع الإبداعي. لا يحمل مقياسًا أو اتجاهًا للشمال.",
+      "article": "homs-gates-drawn-and-walked",
+      "image": {
+        "path": "assets/homs-gates-schematic-2017.jpg",
+        "width": 609,
+        "height": 455,
+        "alt": "رسم إيضاحي يضع أبواب حمص حول محيط المدينة ويرمز إلى القلعة والأسواق وبرج الأربعين.",
+        "credit": "Aemilius 04، ويكيميديا كومنز، رُفع الرسم سنة ٢٠١٧. الملف معروض دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Old_Homs_City_Map.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     }
   ],
   "testimonies": [
@@ -106,6 +166,24 @@
         }
       ],
       "conclusion": "يُذكر تاريخ كلّ لقطة بحسب مرجعها إلى أن يتيسّر سجلّ يضيّق المدى."
+    },
+    {
+      "id": "bell-market-and-street",
+      "type": "صور تاريخية",
+      "title": "سوق وزقاق من ألبوم بيل في اليوم نفسه",
+      "items": [
+        {
+          "source": "bell-b131-homs-market",
+          "article": "bell-homs-market-lanes",
+          "detail": "يظهر تجمع المارة وسلع معروضة وقوس مفتوح في عمق السوق."
+        },
+        {
+          "source": "bell-b130-homs-street",
+          "article": "bell-homs-market-lanes",
+          "detail": "يظهر زقاق أضيق وشرفة بارزة فوق الرصف."
+        }
+      ],
+      "conclusion": "تتيح الصورتان مقابلة استعمالين للفضاء المدني. ويحتاج رسم المسير بين اللقطتين إلى معلم مشترك أو موضع مصور مستقل."
     }
   ]
 }

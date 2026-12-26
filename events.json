@@ -420,5 +420,191 @@
     ],
     "where": "حمص في المصدر",
     "precision": "year"
+  },
+  {
+    "id": "homs-masdud-date",
+    "sort": 1243,
+    "date": "٦٤١هـ، بحسب قراءة الموسوعة",
+    "period": "medieval",
+    "axis": "archaeology",
+    "topic": "تأريخ ساكف",
+    "title": "التاريخ المنقول لساكف الباب المسدود",
+    "description": "تنسب موسوعة الآثار التاريخ إلى النقش. يبقى التاريخ الميلادي مثبتًا تقريبًا في نطاق السنة الهجرية.",
+    "source": "encyclopedia-medieval-homs",
+    "article": "homs-masdud-lintel",
+    "places": [
+      "homs",
+      "bab-masdud"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "approx"
+  },
+  {
+    "id": "homs-census-1904-date",
+    "sort": 1904.545,
+    "date": "١٨ تموز ١٩٠٤، الموافق ٥ تموز ١٣٢٠ في القيد",
+    "period": "ottoman",
+    "axis": "administration",
+    "topic": "إحصاء",
+    "title": "إحصاء حسياء والقريتين",
+    "description": "تضم الورقة جدولين فيهما ثمانية مواضع. عوين الختم وتاريخ القيد.",
+    "source": "ottoman-homs-two-subdistricts-1904",
+    "article": "homs-subdistricts-1904",
+    "places": [
+      "homs",
+      "hawarin"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "day",
+    "iso": "1904-07-18"
+  },
+  {
+    "id": "bell-homs-photographs-1905",
+    "sort": 1905.188,
+    "date": "١٠ آذار ١٩٠٥ بحسب فهرس المجموعة",
+    "period": "ottoman",
+    "axis": "memory",
+    "topic": "تصوير",
+    "title": "غيرترود بيل تصوّر سوقًا وزقاقًا في حمص",
+    "description": "لقطتان متتاليتان في ألبوم B من مجموعة جامعة نيوكاسل.",
+    "source": "bell-b131-homs-market",
+    "article": "bell-homs-market-lanes",
+    "places": [
+      "homs",
+      "nuri-mosque"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "day",
+    "iso": "1905-03-10"
+  },
+  {
+    "id": "bell-droubi-meeting-1905",
+    "sort": 1905.189,
+    "date": "١٠ آذار ١٩٠٥ في قيد اليوميات",
+    "period": "ottoman",
+    "axis": "people",
+    "topic": "لقاء وزيارة",
+    "title": "لقاء غيرترود بيل بعبد الحميد الدروبي",
+    "description": "تضم الصفحة اسم عبد الحميد الدروبي بالعربية وتذكر زيارة البيت.",
+    "source": "bell-droubi-autograph",
+    "article": "bell-droubi-encounter",
+    "places": [
+      "homs",
+      "droubi-palace"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "day",
+    "iso": "1905-03-10"
+  },
+  {
+    "id": "homs-rushdiye-exams-1895",
+    "sort": 1895,
+    "date": "١٨٩٥ بحسب وصف الوثيقة المنشور",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "امتحانات",
+    "title": "الجدول المنشور لامتحانات الرشدية",
+    "description": "يورد السنوات والمواد وأسماء من طلاب الرشدية.",
+    "source": "ottoman-homs-rushdiye-1895",
+    "article": "homs-rushdiye-classes-1895",
+    "places": [
+      "homs",
+      "homs-rushdiye-site"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "year"
+  },
+  {
+    "id": "khalid-panel-1903",
+    "sort": 1903,
+    "date": "١٩٠٣ بحسب نشر المراسلة",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "هيئة إنشاءات",
+    "title": "كتاب في تكريم أعضاء هيئة إعمار جامع خالد",
+    "description": "يسمّي النشر عددًا ممن تناولهم التكريم.",
+    "source": "ottoman-khalid-works-panel-1903",
+    "article": "khalid-mosque-works-panel",
+    "places": [
+      "homs",
+      "khalid-mosque"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "year"
+  },
+  {
+    "id": "homs-school-letter-1914",
+    "sort": 1914,
+    "date": "١٩١٤ بحسب نشر الوثيقة",
+    "period": "ottoman",
+    "axis": "services",
+    "topic": "مراسلة عن أرض",
+    "title": "مراسلة المدرسة العلمية بشأن أرض البناء",
+    "description": "يسرد المدير مطالعات نظارات المعارف والحربية والمالية بشأن الأرض والإنشاء.",
+    "source": "ottoman-homs-scientific-school-1914",
+    "article": "homs-scientific-school-land",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "year"
+  },
+  {
+    "id": "hawarin-admin-print-1952",
+    "sort": 1952,
+    "date": "١٩٥٢، سنة طبع الدليل",
+    "period": "modern",
+    "axis": "administration",
+    "topic": "تقسيم إداري",
+    "title": "حوارين وأبو الفرج في مطبوع مديرية الإحصاء",
+    "description": "يورد أبو الفرج تابعًا لحوارين في ناحية القريتين.",
+    "source": "homs-division-1952-hawarin",
+    "article": "hawarin-through-three-registers",
+    "places": [
+      "hawarin",
+      "abu-al-faraj-hawarin"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "year"
+  },
+  {
+    "id": "homs-gates-walk-2025",
+    "sort": 2025.832,
+    "date": "٣٠ تشرين الأول ٢٠٢٥، تاريخ نشر الخبر",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "مسير تراثي",
+    "title": "طلبة العمارة يقرؤون سور حمص من مسارين",
+    "description": "يتتبع الخبر جهتين من القلعة تلتقيان عند باب تدمر.",
+    "source": "sana-architecture-walls-walk",
+    "article": "homs-gates-drawn-and-walked",
+    "places": [
+      "homs",
+      "bab-masdud",
+      "bab-hud-neighborhood",
+      "bab-dreib-neighborhood"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "day",
+    "iso": "2025-10-30"
+  },
+  {
+    "id": "homs-dreib-walk-2026",
+    "sort": 2026.492,
+    "date": "٢٩ حزيران ٢٠٢٦",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "مسار في الحي",
+    "title": "جولة تعريفية في حي باب الدريب",
+    "description": "يَرِد فيها ذكر جامع الأبرار وسيباط القاضي ومصلى جندلي الرفاعي.",
+    "source": "sana-bab-dreib-walk",
+    "article": "homs-hud-dreib-walks",
+    "places": [
+      "homs",
+      "bab-dreib-neighborhood"
+    ],
+    "where": "حمص أو نواحيها في المصدر",
+    "precision": "day",
+    "iso": "2026-06-29"
   }
 ]

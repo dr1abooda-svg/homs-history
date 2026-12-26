@@ -43,7 +43,24 @@
       "droubi-ihsan-1889",
       "droubi-palace-and-municipality",
       "droubi-and-homs-election",
-      "droubi-credit-and-kin"
+      "droubi-credit-and-kin",
+      "bell-homs-market-lanes",
+      "bell-homs-stone-balconies",
+      "bell-homs-marj-and-canal",
+      "homs-gates-drawn-and-walked",
+      "homs-masdud-lintel",
+      "homs-hud-dreib-walks",
+      "homs-saraya-plans-and-city",
+      "homs-subdistricts-1904",
+      "hawarin-through-three-registers",
+      "homs-rushdiye-classes-1895",
+      "droubi-pupils-rushdiye",
+      "najm-droubi-school-service",
+      "bell-droubi-encounter",
+      "homs-scientific-school-land",
+      "khalid-mosque-works-panel",
+      "sadiyya-takiyya-inscription-1908",
+      "akhras-nashiwati-name-evidence"
     ],
     "sources": [
       "yaqut-homs",
@@ -92,7 +109,33 @@
       "droubi-court-credit",
       "atallah-droubi-endowment",
       "atallah-droubi-visit",
-      "droubi-family-account"
+      "droubi-family-account",
+      "bell-b131-homs-market",
+      "bell-b130-homs-street",
+      "bell-diary-homs-1905",
+      "bell-letter-homs-1905",
+      "homs-gates-schematic-2017",
+      "sana-walls-heritage-2025",
+      "sana-architecture-walls-walk",
+      "sana-bab-hud-walk",
+      "sana-bab-dreib-walk",
+      "encyclopedia-medieval-homs",
+      "awm-homs-sheet-1941",
+      "ottoman-homs-saraya-plans",
+      "ottoman-homs-two-subdistricts-1904",
+      "ottoman-homs-rushdiye-1895",
+      "homs-rushdiye-institution-report",
+      "droubi-najm-profile",
+      "ottoman-homs-scientific-school-1914",
+      "ottoman-khalid-works-panel-1903",
+      "ottoman-sadiyya-takiyya-1908",
+      "hawarin-contemporary-index",
+      "bell-droubi-autograph",
+      "atallah-droubi-najib-1890",
+      "nashiwati-safarjalani-guide",
+      "nashiwati-school-homs-2021",
+      "nashiwati-school-map",
+      "fawaz-akhras-syrian-memory"
     ],
     "questions": [
       "aboud-prints",
@@ -114,7 +157,24 @@
       "droubi-1889-petitions",
       "droubi-palace-records",
       "droubi-election-file",
-      "droubi-credit-identities"
+      "droubi-credit-identities",
+      "bell-market-camera-position",
+      "bell-homs-stone-samples",
+      "bell-marj-water-structures",
+      "homs-gates-map-control",
+      "homs-masdud-surviving-lintel",
+      "homs-hud-dreib-place-names",
+      "homs-saraya-plan-built-match",
+      "homs-census-1904-coverage",
+      "hawarin-affiliation-and-cadastral-record",
+      "homs-rushdiye-table-and-premises",
+      "droubi-rushdiye-identities",
+      "najm-droubi-record-identity",
+      "bell-droubi-place-spelling",
+      "homs-school-title-and-barracks",
+      "khalid-mosque-works-ledgers",
+      "sadiyya-takiyya-stone-and-file",
+      "nashiwati-akhras-connection"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -211,14 +271,17 @@
     "reference": null,
     "description": "يمتد العاصي عبر أقاليم عدّة. يخصّ هذا المدخل المجرى والبساتين المتصلة بحمص.",
     "articles": [
-      "orontes-in-yaqut"
+      "orontes-in-yaqut",
+      "bell-homs-marj-and-canal"
     ],
     "sources": [
       "yaqut-homs",
-      "boissiere-gardens"
+      "boissiere-gardens",
+      "bell-diary-homs-1905"
     ],
     "questions": [
-      "orontes-channels"
+      "orontes-channels",
+      "bell-marj-water-structures"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -261,11 +324,15 @@
     "reference": "https://mapcarta.com/W476690422",
     "description": "تعيين الجامع على الخريطة الحديثة. تُراجع صورة المدخل الغربي ومحلّ السوق كلٌّ في مصدره.",
     "articles": [
-      "nuri-entrance-market"
+      "nuri-entrance-market",
+      "bell-homs-market-lanes",
+      "homs-rushdiye-classes-1895"
     ],
     "sources": [
       "sha-nuri-entry",
-      "sha-nuri-suq"
+      "sha-nuri-suq",
+      "bell-b131-homs-market",
+      "homs-rushdiye-institution-report"
     ],
     "questions": [
       "nuri-camera-sites"
@@ -367,14 +434,18 @@
     "description": "ينسب الوصف المعماري البيت إلى عبد الحميد الدروبي. وتصف الرحلة الشامية الوصول إليه من محطة حمص في زيارة سنة ١٩١٠. وتذكر فاطمة السليطي إزالة أجزاء مهمة منه وإقامة مجمع البلازا في موضعها.",
     "precision": "تعيين نسبي بالقصر القديم والمجمع اللاحق. تُطلب خريطة عقارية لتثبيت حدود موقع البناء.",
     "articles": [
-      "droubi-palace-and-municipality"
+      "droubi-palace-and-municipality",
+      "bell-droubi-encounter"
     ],
     "sources": [
       "droubi-palace-visit",
-      "droubi-palace-architecture"
+      "droubi-palace-architecture",
+      "bell-droubi-autograph",
+      "bell-diary-homs-1905"
     ],
     "questions": [
-      "droubi-palace-records"
+      "droubi-palace-records",
+      "bell-droubi-place-spelling"
     ]
   },
   {
@@ -386,21 +457,26 @@
       "Huwwarin"
     ],
     "kind": "قرية",
-    "lat": null,
-    "lon": null,
-    "reference": null,
+    "lat": 34.26922,
+    "lon": 37.07794,
+    "reference": "https://mapcarta.com/12685202",
     "area": "near",
     "description": "يسجل المطبوع الإداري لسنة ١٩٥٢ حوارين في ناحية القريتين، وتظهر في قيد عبد الوهاب راغب الأخرس في قائمة الإصلاح الزراعي.",
-    "precision": "تعيين إداري في المطبوع التاريخي. القطع المشمولة في قائمة الإصلاح غير ممثلة.",
+    "precision": "علامة على القرية المعاصرة في مرجع الإحداثيات. لا تمثل حدود القرية التاريخية أو أي قطعة في قيد الإصلاح.",
     "articles": [
-      "homs-land-reform-two-names"
+      "homs-land-reform-two-names",
+      "hawarin-through-three-registers",
+      "homs-subdistricts-1904"
     ],
     "sources": [
       "homs-division-1952-hawarin",
-      "homs-land-reform-names"
+      "homs-land-reform-names",
+      "ottoman-homs-two-subdistricts-1904",
+      "hawarin-contemporary-index"
     ],
     "questions": [
-      "homs-land-reform-originals"
+      "homs-land-reform-originals",
+      "hawarin-affiliation-and-cadastral-record"
     ]
   },
   {
@@ -419,14 +495,149 @@
     "description": "يسجل مطبوع ١٩٥٢ أبو الفرج في تبعية حوارين. ويقرن البند ٤٩ من القائمة المنشورة الموضعين في اسم واحد.",
     "precision": "تعيين بالتبعية الإدارية في المطبوع. بقي ضبط موقعه على الخريطة قيد البحث.",
     "articles": [
-      "homs-land-reform-two-names"
+      "homs-land-reform-two-names",
+      "hawarin-through-three-registers"
     ],
     "sources": [
       "homs-division-1952-hawarin",
       "homs-land-reform-names"
     ],
     "questions": [
-      "homs-land-reform-originals"
+      "homs-land-reform-originals",
+      "hawarin-affiliation-and-cadastral-record"
+    ]
+  },
+  {
+    "id": "bab-masdud",
+    "name": "الباب المسدود",
+    "aliases": [
+      "باب المسدود",
+      "Bab al-Masdoud"
+    ],
+    "kind": "باب قديم",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "city",
+    "description": "تنسب موسوعة الآثار تاريخ نقش الساكف إلى ٦٤١هـ. ويظهر الموضع في تقارير جولات سور حمص.",
+    "precision": "موضع منسوب في الرسم والوصف. تُطلب خريطة أثرية لتعيين نقطة الساكف.",
+    "articles": [
+      "homs-masdud-lintel",
+      "homs-gates-drawn-and-walked"
+    ],
+    "sources": [
+      "encyclopedia-medieval-homs",
+      "sana-architecture-walls-walk",
+      "homs-gates-schematic-2017"
+    ],
+    "questions": [
+      "homs-masdud-surviving-lintel"
+    ]
+  },
+  {
+    "id": "bab-hud-neighborhood",
+    "name": "حي باب هود",
+    "aliases": [
+      "باب هود",
+      "Bab Hud"
+    ],
+    "kind": "حيّ قديم",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "city",
+    "description": "يذكر تقرير المسير سيباط الزنكوان وجامع الزاوية في محطات الحي.",
+    "precision": "دلالة وصفية للحي. حدود الحي التاريخي ونقطة الباب خارج التمثيل الرقمي الحالي.",
+    "articles": [
+      "homs-hud-dreib-walks",
+      "homs-gates-drawn-and-walked"
+    ],
+    "sources": [
+      "sana-bab-hud-walk",
+      "homs-gates-schematic-2017"
+    ],
+    "questions": [
+      "homs-hud-dreib-place-names"
+    ]
+  },
+  {
+    "id": "bab-dreib-neighborhood",
+    "name": "حي باب الدريب",
+    "aliases": [
+      "باب الدريب",
+      "Bab al-Dreib",
+      "Bab al-Draybl"
+    ],
+    "kind": "حيّ قديم",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "city",
+    "description": "يذكر المسير المعاصر جامع الأبرار وسيباط القاضي ومصلى جندلي الرفاعي.",
+    "precision": "دلالة وصفية لمحطات معاصرة. بقي تحديد حدود المحلة في كل عصر مطلوبًا.",
+    "articles": [
+      "homs-hud-dreib-walks",
+      "homs-gates-drawn-and-walked"
+    ],
+    "sources": [
+      "sana-bab-dreib-walk",
+      "encyclopedia-medieval-homs"
+    ],
+    "questions": [
+      "homs-hud-dreib-place-names"
+    ]
+  },
+  {
+    "id": "homs-rushdiye-site",
+    "name": "موضع المدرسة الرشدية",
+    "aliases": [
+      "رشدية حمص",
+      "المدرسة الرشدية"
+    ],
+    "kind": "مدرسة تاريخية",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "city",
+    "description": "يضع المدخل المؤسسي مقر الرشدية في إحدى قاعات الجامع النوري الكبير في حمص.",
+    "precision": "تعيين بالمجمّع في وصف المؤسسة. لم تُضبط القاعة أو مدخلها.",
+    "articles": [
+      "homs-rushdiye-classes-1895",
+      "droubi-pupils-rushdiye"
+    ],
+    "sources": [
+      "homs-rushdiye-institution-report",
+      "ottoman-homs-rushdiye-1895"
+    ],
+    "questions": [
+      "homs-rushdiye-table-and-premises"
+    ]
+  },
+  {
+    "id": "homs-ottoman-saraya",
+    "name": "دار الحكومة العثمانية في حمص",
+    "aliases": [
+      "سرايا حمص",
+      "السرايا الجديدة",
+      "السرايا العثمانية"
+    ],
+    "kind": "دار حكومة تاريخية",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "area": "city",
+    "description": "نُشرت مخططات من ١٨٨٦ وتعريف بمبنى دار الحكومة. تذكر بيل السراي في يوميات ١٩٠٥.",
+    "precision": "تعيين اسمي من المخططات والرواية. يبقى تحديد العقار القديم مطلوبًا.",
+    "articles": [
+      "homs-saraya-plans-and-city",
+      "bell-droubi-encounter"
+    ],
+    "sources": [
+      "ottoman-homs-saraya-plans",
+      "bell-diary-homs-1905"
+    ],
+    "questions": [
+      "homs-saraya-plan-built-match"
     ]
   }
 ]

@@ -65,7 +65,13 @@
       "حبيب أفندي دروبي",
       "عمر أفندي دروبي",
       "برهان عبد الحميد الدروبي",
-      "محمد صفوح الدروبي"
+      "محمد صفوح الدروبي",
+      "عبد الحميد باشا Druby",
+      "Abdul Hamid Pasha Drury",
+      "أحمد نجم الدين الدروبي",
+      "نجيب أفندي دروبي",
+      "رفيق بن نجيب الدروبي",
+      "صبري بن عبد الحميد الدروبي"
     ],
     "evidence": [
       {
@@ -79,6 +85,12 @@
         "source": "homs-petition-sanjak-1901",
         "place": "homs",
         "info": "تقرأ قائمة الأختام اسم عبد الخالق الدروبي في عريضة سنة ١٩٠١."
+      },
+      {
+        "kind": "record",
+        "source": "bell-droubi-autograph",
+        "place": "homs",
+        "info": "تسمّي بيل عبد الحميد الدروبي بالعربية في قيد لقاء سنة ١٩٠٥."
       }
     ],
     "articles": [
@@ -87,7 +99,10 @@
       "droubi-and-homs-election",
       "droubi-credit-and-kin",
       "homs-sanjak-petition-1901",
-      "homs-land-reform-two-names"
+      "homs-land-reform-two-names",
+      "bell-droubi-encounter",
+      "droubi-pupils-rushdiye",
+      "najm-droubi-school-service"
     ],
     "see": []
   },
@@ -110,7 +125,11 @@
       "قبلان أخرس",
       "شكر الله ميخائيل أخرس",
       "عبد الوهاب الأخرس",
-      "عبد الوهاب راغب الأخرس"
+      "عبد الوهاب راغب الأخرس",
+      "نظير النشيواتي",
+      "نظير النشواتي",
+      "فواز الأخرس",
+      "Fawaz Akhras"
     ],
     "evidence": [
       {
@@ -124,13 +143,21 @@
         "source": "homs-petition-sanjak-1901",
         "place": "homs",
         "info": "تقرأ قائمة الأختام اسم شكر الله ميخائيل أخرس في عريضة سنة ١٩٠١."
+      },
+      {
+        "kind": "record",
+        "source": "fawaz-akhras-syrian-memory",
+        "place": "homs",
+        "info": "تحدد الذاكرة السورية مدينة حمص مولدًا لفواز الأخرس سنة ١٩٤٦."
       }
     ],
     "articles": [
       "akhras-atallah-registers",
       "homs-sanjak-petition-1901",
       "akhras-1024-deed",
-      "homs-land-reform-two-names"
+      "homs-land-reform-two-names",
+      "hawarin-through-three-registers",
+      "akhras-nashiwati-name-evidence"
     ],
     "see": []
   }
