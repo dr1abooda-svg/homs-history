@@ -1155,18 +1155,24 @@
       "atassi-ghayath-akhras-1993-docket",
       "atassi-gallery-history-archive",
       "masa-ghayath-akhras-brochure-783",
-      "masa-ghayath-akhras-invitation-784"
+      "masa-ghayath-akhras-invitation-784",
+      "aljasrah-ghayath-akhras-homs-studios",
+      "discover-syria-homs-group-akhras-2009"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
-      "ghayath-akhras-atassi-exhibition-1993"
+      "ghayath-akhras-atassi-exhibition-1993",
+      "ghayath-akhras-homs-early-studios",
+      "ghayath-akhras-homs-group-kamel-2009"
     ],
     "places": [
-      "homs"
+      "homs",
+      "homs-baghtasiyya"
     ],
     "events": [
       "ghayath-akhras-print-pair-1965",
-      "atassi-akhras-exhibition-1993"
+      "atassi-akhras-exhibition-1993",
+      "homs-group-tribute-akhras-2009"
     ],
     "links": []
   },
@@ -1298,6 +1304,30 @@
     "events": [
       "homs-anas-akhras-appeal-2013"
     ],
+    "links": []
+  },
+  {
+    "id": "husni-droubi",
+    "name": "حسني دروبي",
+    "aliases": [
+      "حسني الدروبي"
+    ],
+    "period": "mandate",
+    "type": "شخص",
+    "summary": "يورد نشر عن غرف التجارة اسم حسني دروبي منسوبًا إلى حمص في قائمة مرتبطة بمرسوم سنة ١٩٣٥.",
+    "relation": "يبقى تعيين الغرفة والصفة المهنية وصلة صاحب القيد بالأفراد الآخرين من الأسرة بحاجة إلى أصل المرسوم وسجل مستقل.",
+    "refs": [
+      "syrmh-husni-droubi-chamber-1935",
+      "federation-homs-commerce-chamber-directory",
+      "homs-chamber-trade-lists"
+    ],
+    "articles": [
+      "husni-droubi-chamber-1935"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
     "links": []
   }
 ]

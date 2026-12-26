@@ -976,6 +976,27 @@
           }
         ]
       }
+    },
+    {
+      "id": "husni-droubi-1935-list",
+      "section": "people",
+      "text": "يسجل النشر حسني دروبي مقرونًا بحمص في قائمة مرتبطة بمرسوم سنة ١٩٣٥، ويسمي غرفة دمشق في رأس الفقرة.",
+      "refs": [
+        "syrmh-husni-droubi-chamber-1935"
+      ],
+      "profile": "husni-droubi",
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب رقم المرسوم وصفحة تسمية الأعضاء، ويحتاج تعيين فرع الشخص إلى وثيقة تسميه تسمية تامة.",
+        "question": "husni-droubi-chamber-1935-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-husni-droubi-chamber-1935",
+            "type": "text",
+            "locator": "فقرة المرسوم لسنة ١٩٣٥، صيغة «حسني دروبي (حمص)»"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -1568,6 +1589,68 @@
             "source": "zaman-homs-ramadan-qanaqat",
             "type": "text",
             "locator": "فقرة القناقات وإحالتها إلى السباعي والزهراوي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-two-homs-studios",
+      "section": "places",
+      "text": "تسمي المقابلة البغطاسية في خبر مرسم غياث الأول، ويصف الأخرس انتقاله إلى مرسم ثانٍ قرب البساتين والميماس.",
+      "refs": [
+        "aljasrah-ghayath-akhras-homs-studios"
+      ],
+      "profile": "ghayath-akhras",
+      "assessment": {
+        "grade": "original",
+        "gap": "يُطلب قيد أو وصف يعيّن عنوان كل مرسم، وتُسند مهنة الوالد إلى الخبر المنشور حتى يتاح سجل يسميه.",
+        "question": "ghayath-akhras-homs-early-studios-evidence",
+        "witnesses": [
+          {
+            "source": "aljasrah-ghayath-akhras-homs-studios",
+            "type": "original",
+            "locator": "فقرة «حمص»، خبر البغطاسية وشهادة الانتقال إلى جوار الميماس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-2009-homs-group",
+      "section": "people",
+      "text": "تذكر تغطية سنة ٢٠٠٩ خمسة فنانين في معرض تحية لغياث الأخرس، وينسب مشاركون المعرض إلى مجموعة حمص.",
+      "refs": [
+        "discover-syria-homs-group-akhras-2009"
+      ],
+      "profile": "ghayath-akhras",
+      "assessment": {
+        "grade": "original",
+        "gap": "تُطلب قائمة الأعمال وبرامج العروض السابقة، ويُؤرخ كل معرض بشاهده.",
+        "question": "ghayath-akhras-homs-group-kamel-2009-evidence",
+        "witnesses": [
+          {
+            "source": "discover-syria-homs-group-akhras-2009",
+            "type": "original",
+            "locator": "فقرة الدعوة، أسماء المشاركين، تصريحات الأخرس والنعنع وشهدا"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-abu-khater-exhibition-contract-name",
+      "section": "history",
+      "text": "تسمي غرفة التجارة الجهة المنفذة لمبنى المعارض «أخرس وأبو خاطر»، وتؤرخ تسليمها المبنى إلى نهاية ٢٠١١.",
+      "refs": [
+        "homschamber-exhibition-city-waer"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب وثيقة العقد لتعيين اسم الشركة وأصحابها، وتبقى قرابة أي منهم بالأخرس في الشواهد الأخرى سؤالًا مفتوحًا.",
+        "question": "homs-waer-exhibition-city-2003-2017-evidence",
+        "witnesses": [
+          {
+            "source": "homschamber-exhibition-city-waer",
+            "type": "text",
+            "locator": "فقرة تأسيس الشركة والعقار ٥٠٢ ثم مراحل ٢٠١١–٢٠١٧"
           }
         ]
       }

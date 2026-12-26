@@ -213,11 +213,16 @@
     "articles": [
       "droubi-merchants-and-chamber",
       "homs-samman-aboud-petitions",
-      "anton-tripoli-chamber-and-shura"
+      "anton-tripoli-chamber-and-shura",
+      "husni-droubi-chamber-1935",
+      "homs-waer-exhibition-city-2003-2017"
     ],
     "docs": [
       "homs-chamber-trade-lists",
-      "anton-tripoli-biography"
+      "anton-tripoli-biography",
+      "syrmh-husni-droubi-chamber-1935",
+      "federation-homs-commerce-chamber-directory",
+      "homschamber-exhibition-city-waer"
     ],
     "events": [],
     "people": [
@@ -442,5 +447,44 @@
     "events": [
       "homs-club-sao-paulo-opening-1920"
     ]
+  },
+  {
+    "id": "homs-douha-mimas-club",
+    "title": "نادي دوحة الميماس",
+    "type": "نادي فنون",
+    "summary": "تعود نشأته بحسب شهادة مراد السباعي ومقابلة رئيس النادي إلى سنة ١٩٣٣.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-douha-mimas-license-1933"
+    ],
+    "docs": [
+      "awu-murad-sibai-douha-mimas-interview",
+      "thawra-douha-mimas-chair-account"
+    ],
+    "people": [],
+    "events": [
+      "homs-douha-mimas-license-november-1933"
+    ]
+  },
+  {
+    "id": "homs-ittihad-national-and-scientific-schools",
+    "title": "المدرسة العلمية والاتحاد الوطني",
+    "type": "مدرستان",
+    "summary": "تأسستا تباعًا في ١٩٠٦ و١٩٠٨، ثم اندمجتا زمن الحرب وأصبحت المدرسة الناتجة تجهيزًا حكوميًا.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-ittihad-scientific-school-merger-1915-1916",
+      "homs-scientific-school-land"
+    ],
+    "docs": [
+      "nasser-homs-school-merger-pages-157-158",
+      "syrmh-homs-preparatory-school-directors"
+    ],
+    "people": [],
+    "events": []
   }
 ]

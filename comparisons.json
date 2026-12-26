@@ -358,5 +358,35 @@
     },
     "synthesis": "تحفظ البطاقتان رقمَي جرد مستقلين. ويحتاج وصل اللقيتين في سياق واحد إلى معطيات عن مكان الكشف والطبقة.",
     "followup": "emesa-louvre-isis-and-horus-catalogues-evidence"
+  },
+  {
+    "id": "homs-school-merger-two-years",
+    "title": "الاندماج المدرسي في رواية ناصر والحراكي",
+    "question": "كيف يؤرخ كل شاهد ضمّ العلمية والاتحاد الوطني؟",
+    "left": {
+      "source": "nasser-homs-school-merger-pages-157-158",
+      "finding": "تورد ص ١٥٨ من طبعة ١٩٢٨ سنة ١٩١٦."
+    },
+    "right": {
+      "source": "homs-municipal-haraki-medal-1937",
+      "finding": "يذكر حديث الحراكي المنقول سنة ١٩١٥."
+    },
+    "synthesis": "تتفق الروايتان على اتحاد المدرستين في زمن الحرب، وتحتاج سنة بدء التنفيذ إلى قيد مؤرخ.",
+    "followup": "homs-ittihad-scientific-school-merger-1915-1916-evidence"
+  },
+  {
+    "id": "homs-topographic-survey-editions-1941-1942",
+    "title": "نسختان من لوحة حمص بالمقياس نفسه",
+    "question": "كيف تتعين كل خريطة في الفهرس؟",
+    "left": {
+      "source": "awm-homs-sheet-1934-1941",
+      "finding": "قيد LIB100042434 يحمل تاريخي ١٩٣٤ و١٩٤١."
+    },
+    "right": {
+      "source": "awm-homs-sheet-1942",
+      "finding": "قيد LIB100042435 يؤرخ رسم وطباعة نسخة إلى ١٩٤٢."
+    },
+    "synthesis": "يحدد الفهرس نسختين من اللوحة NI-37-xiii-4a. ويلزم فحص صورة كل نسخة لتمييز علاماتها ومنشآتها.",
+    "followup": "homs-topographic-maps-1934-1942-evidence"
   }
 ]

@@ -100,7 +100,9 @@
       "سلمى صبري الدروبي",
       "دعد صبري الدروبي",
       "عفاف صبري الدروبي",
-      "هند صبري الدروبي"
+      "هند صبري الدروبي",
+      "حسني دروبي",
+      "حسني الدروبي"
     ],
     "evidence": [
       {
@@ -246,6 +248,12 @@
         "place": "homs",
         "source": "gueno-homs-urban-gardens-court-records",
         "info": "تذكر دراسة فانيسا غينو خانًا باسم عبد الحميد الدروبي خارج باب هود نقلًا عن وصف محلي."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-husni-droubi-chamber-1935",
+        "info": "يسجل النشر حسني دروبي مقرونًا بحمص في قائمة مرتبطة بمرسوم سنة ١٩٣٥، ويسمي غرفة دمشق في رأس الفقرة."
       }
     ],
     "articles": [
@@ -272,7 +280,8 @@
       "abdulhalim-droubi-imperial-estates-promotion",
       "salma-dad-afaf-hind-droubi-land-reform",
       "homs-ramadan-qanaqat-droubi-akhras",
-      "homs-khan-abdulhamid-droubi-bab-houd"
+      "homs-khan-abdulhamid-droubi-bab-houd",
+      "husni-droubi-chamber-1935"
     ],
     "see": []
   },
@@ -394,6 +403,24 @@
         "place": "homs",
         "source": "zaman-homs-ramadan-qanaqat",
         "info": "تذكر رواية خالد عواد الأحمد اسم الأخرس ضمن أمثلة قناقات الأسر في حمص."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "aljasrah-ghayath-akhras-homs-studios",
+        "info": "تسمي المقابلة البغطاسية في خبر مرسم غياث الأول، ويصف الأخرس انتقاله إلى مرسم ثانٍ قرب البساتين والميماس."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "discover-syria-homs-group-akhras-2009",
+        "info": "تذكر تغطية سنة ٢٠٠٩ خمسة فنانين في معرض تحية لغياث الأخرس، وينسب مشاركون المعرض إلى مجموعة حمص."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "homschamber-exhibition-city-waer",
+        "info": "تسمي غرفة التجارة الجهة المنفذة لمبنى المعارض «أخرس وأبو خاطر»، وتؤرخ تسليمها المبنى إلى نهاية ٢٠١١."
       }
     ],
     "articles": [
@@ -410,7 +437,10 @@
       "ghayath-akhras-printmaking-1965",
       "anas-akhras-homs-september-2013",
       "ghayath-akhras-atassi-exhibition-1993",
-      "homs-ramadan-qanaqat-droubi-akhras"
+      "homs-ramadan-qanaqat-droubi-akhras",
+      "ghayath-akhras-homs-early-studios",
+      "ghayath-akhras-homs-group-kamel-2009",
+      "homs-waer-exhibition-city-2003-2017"
     ],
     "see": []
   }

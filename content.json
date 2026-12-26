@@ -1,5 +1,5 @@
 {
-  "version": "13.0.1",
+  "version": "14.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -2276,9 +2276,9 @@
       "by": "موسى رفول ناصر؛ مكتبات الجامعة الأميركية في بيروت والمجموعات العربية على الإنترنت",
       "year": "١٩٢٨",
       "type": "كتاب تاريخ تعليمي مصوّر",
-      "locator": "تاريخ كلية حمص الوطنية الأميركية، ص ١٨٣–١٨٤ الرقمية، فقرة التعليم الأرثوذكسي",
+      "locator": "ص ١٥٧–١٥٨ المطبوعة، ص ١٨٣–١٨٤ الرقمية؛ فقرة التعليم الأرثوذكسي",
       "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_hi.pdf#page=184",
-      "note": "يذكر النص سنة ١٩١٠ للتأسيس، وطلب المساعدة من جمعية فلسطين الروسية سنة ١٩١٢، والإغلاق في ١٩١٤ وإعادة الافتتاح بعد الحرب."
+      "note": "يذكر النص سنة ١٩١٠ للتأسيس، وطلب المساعدة من جمعية فلسطين الروسية سنة ١٩١٢، والإغلاق في ١٩١٤ وإعادة الافتتاح بعد الحرب. قوبل العدد ٤٠ والسنوات ١٩١٠ و١٩١٢ و١٩١٤ بالمصوّر، وظهر اسم جرجس همام في ص ١٥٧."
     },
     {
       "id": "zaman-homs-ramadan-qanaqat",
@@ -2319,6 +2319,256 @@
       "locator": "المواد ١–٣ والملحق رقم ١، صف محافظة حمص",
       "url": "https://syrmh.com/2023/12/29/قرار-توزيع-وإدارة-المحافظات-السورية-ع/",
       "note": "ينقل التفريغ تاريخ القرار وتعيين المراكز والملحق. يحتاج ضبط تهجئة النواحي إلى صورة الجدول المطبوع."
+    },
+    {
+      "id": "gueno-hamidiyya-six-shops",
+      "title": "قيد الدكاكين الستة في دراسة حي الحميدية",
+      "by": "فانيسا غينو، مستودع HAL",
+      "year": "٢٠٠٨، سنة الأطروحة",
+      "type": "دراسة لسجلات قضائية",
+      "locator": "ص ١٧٩–١٨٠، الحاشيتان ١٦٤ و١٦٥",
+      "url": "https://shs.hal.science/tel-01531186",
+      "note": "تذكر الفقرة سنة ١٨٩٨ لرهن الدكاكين وتحيل حاشيتها إلى وثيقة مؤرخة في ١٥ تشرين الثاني ١٩٠٠. تُراجع الوثيقة لتحديد العلاقة بين تاريخ السند وتاريخ القيد."
+    },
+    {
+      "id": "gueno-homs-silk-qaysariyya",
+      "title": "قيسارية الحرير وحرف الأقمشة في دراسة فانيسا غينو",
+      "by": "فانيسا غينو، مستودع HAL",
+      "year": "٢٠٠٨، سنة الأطروحة",
+      "type": "دراسة لتاريخ التجارة",
+      "locator": "ص ١٦٦–١٦٨، الحواشي ٩٧–١٠٥",
+      "url": "https://shs.hal.science/tel-01531186",
+      "note": "يقابل النص وصف ن. س. الزهراوي لسوق الحَبّ وورشة المقصّب بقراءات عن دور الوسطاء في تجارة الحرير."
+    },
+    {
+      "id": "gueno-homs-bidaya-court-yearbooks",
+      "title": "محكمة بداية حمص في السالنامات العثمانية",
+      "by": "فانيسا غينو، مستودع HAL",
+      "year": "٢٠٠٨، سنة الأطروحة",
+      "type": "قراءة مقارنة لحوليات رسمية",
+      "locator": "ص ١٢٥–١٢٧، الحواشي ١٦٥–١٦٧؛ جداول دفعات ١٢ و١٥ و١٦",
+      "url": "https://shs.hal.science/tel-01531186",
+      "note": "تبحث الأطروحة صيغة الرئيس النائب وترتيب أعضاء المحكمة في دفعات السالنامة، وتنبّه إلى حدود استخلاص تغييرات مؤسسية من صفوف الجداول."
+    },
+    {
+      "id": "syrmh-husni-droubi-chamber-1935",
+      "title": "حسني دروبي بين أسماء تجار حمص في نقل سنة ١٩٣٥",
+      "by": "التاريخ السوري المعاصر",
+      "year": "١٩٣٥، سنة المرسوم المذكور",
+      "type": "نقل تاريخي لقائمة أسماء",
+      "locator": "فقرة المرسوم لسنة ١٩٣٥، صيغة «حسني دروبي (حمص)»",
+      "url": "https://syrmh.com/2018/10/25/غرفة-تجارة-حمص-2/",
+      "note": "يظهر الاسم منسوبًا إلى حمص في فقرة تسمي غرفة دمشق. يُطلب رأس المرسوم ونصه لضبط نطاق التعيين."
+    },
+    {
+      "id": "federation-homs-commerce-chamber-directory",
+      "title": "غرفة تجارة حمص في دليل اتحاد الغرف",
+      "by": "اتحاد غرف التجارة السورية",
+      "year": "١٩٢٨ كما يسجل الدليل للغرفة",
+      "type": "دليل مؤسسي",
+      "locator": "صف غرفة تجارة حمص ضمن الغرف المسجلة في الدليل",
+      "url": "https://fedcommsyr.sy/chambers",
+      "note": "تعرض الصفحة سنة ١٩٢٨ في مدخل غرفة حمص. ويفيد هذا في تمييز تسمية المؤسسة عن أسماء الأشخاص في الوثائق التاريخية."
+    },
+    {
+      "id": "aljasrah-ghayath-akhras-homs-studios",
+      "title": "رواية غياث الأخرس عن بداياته ومرسميه في حمص",
+      "by": "سامر محمد إسماعيل، موقع الجسرة الثقافي",
+      "year": "٢٠١٦، آخر تحديث مبين في الصفحة",
+      "type": "مقابلة وشهادة منشورة",
+      "locator": "فقرة «حمص»، خبر البغطاسية وشهادة الانتقال إلى جوار الميماس",
+      "url": "https://aljasrah.net/غياث-الأخرس-ملحمة-العِنب-والفولاذ/",
+      "note": "يورد الصحفي اسم الحي ومهنة الوالد التي تفسر كفالة المرسم الأول. ويصف الفنان الانتقال في كلام معزو إليه مباشرة."
+    },
+    {
+      "id": "discover-syria-homs-group-akhras-2009",
+      "title": "تحية مجموعة حمص لغياث الأخرس في صالة كامل",
+      "by": "اكتشف سورية، تغطية معرض ومقابلات",
+      "year": "٢٠٠٩",
+      "type": "خَبَر معرض وشهادات المشاركين",
+      "locator": "فقرة الدعوة، أسماء المشاركين، تصريحات الأخرس والنعنع وشهدا",
+      "url": "https://www.discover-syria.com/news/3413",
+      "note": "تسجّل التغطية فترة المعرض المعلن عنها واسم مجموعة حمص كما استخدمه المشاركون. وتصف إفاداتهم تاريخ التعارف والعرض المشترك."
+    },
+    {
+      "id": "sana-homs-maqbi-market-structure",
+      "title": "السوق المقبّي ومحاله المتفرعة في وصف منشور",
+      "by": "سانا عن الباحث غازي حسين آغا",
+      "year": "٢٠٢٥، تاريخ التقرير",
+      "type": "تقرير تراثي عن السوق",
+      "locator": "وصف السوق المسقوف وسقفه وأرضيته وعدد مخازنه",
+      "url": "https://sana.sy/governorates/homs/2268667/",
+      "note": "ينقل التقرير تأريخًا إلى ١٨٩٥ وذكر سقف خشبي ورصف أسود و٣٩ مخزنًا. يحتاج تثبيت أرقام المحال وتاريخها إلى وثائق السوق."
+    },
+    {
+      "id": "sana-homs-maqbi-market-chronology",
+      "title": "المقبّي في وصف تاريخ الأسواق القديمة",
+      "by": "سانا",
+      "year": "٢٠٢٦، تاريخ التقرير",
+      "type": "تقرير عن أسواق حمص وحلب",
+      "locator": "الجزء المتعلق بالسوق المسقوف في حمص",
+      "url": "https://sana.sy/culture-and-arts/2413293/",
+      "note": "يورد التقرير تأريخًا عامًا للسوق المسقوف إلى أواخر القرن التاسع عشر ويتناول مراحل أقدم في نسيج الأسواق."
+    },
+    {
+      "id": "awm-homs-sheet-1934-1941",
+      "title": "لوحة حمص الطبوغرافية، رسم ١٩٣٤ وإعادة إنتاج ١٩٤١",
+      "by": "النصب التذكاري الحربي الأسترالي، فهرس الخرائط",
+      "year": "١٩٣٤ / ١٩٤١",
+      "type": "قيد خريطة",
+      "locator": "LIB100042434 · اللوحة NI-37-xiii-4a · 1:50,000 · سلسلة D.R. 444",
+      "url": "https://www.awm.gov.au/collection/LIB100042434",
+      "note": "يميز الوصف بين تاريخ عمل الأصل وتاريخ إعادة الإنتاج. ويحدد موضوع الخريطة الإقليمي حول المدينة."
+    },
+    {
+      "id": "awm-homs-sheet-1942",
+      "title": "لوحة حمص التي طبعتها مصلحة جغرافيا فرنسا الحرة",
+      "by": "النصب التذكاري الحربي الأسترالي، فهرس الخرائط",
+      "year": "١٩٤٢",
+      "type": "قيد خريطة",
+      "locator": "LIB100042435 · سلسلة خرائط المشرق · 1:50,000",
+      "url": "https://www.awm.gov.au/collection/LIB100042435",
+      "note": "يعيّن القيد اللوحة NI-37-xiii-4a في سلسلة P.D.R./1510/3707. ويسمي الطرق والسكك والمحطات والبحيرة ضمن ما يظهر فيها."
+    },
+    {
+      "id": "frmae-homs-cadastral-levelling-345",
+      "title": "التسوية المساحية في بلدية حمص في جرد أرشيف المساحة",
+      "by": "الأرشيف الدبلوماسي الفرنسي، مجموعة كاميل دورافور",
+      "year": "١٩٣٠–١٩٣١ للبند ٣٤٥، و١٩٣٥ للبند ٣٤٦",
+      "type": "جرد أرشيف رسمي",
+      "locator": "FR MAE 1AE/118، بندا ٣٤٥ و٣٤٦ في قسم أعمال التسوية",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/908e0803-e2c2-4964-b723-0eef15001707.pdf#page=30",
+      "note": "يصف الجرد كراس تسوية في بلدية حمص من ١٧ صفحة ورسمًا وخرائط، ويفرد كراسة لمنطقة حمص إلى الرستن في بند مجاور."
+    },
+    {
+      "id": "zmo-homs-headscarf-belt-weavers-1989",
+      "title": "شهادة زكي النذاف وإبراهيم دعبول عن الحطّة والزنار",
+      "by": "غزوان خزام، لقاء جمعه عبد الله حنّا؛ مركز الشرق الحديث",
+      "year": "٢١–٢٢ نيسان ١٩٨٩، تاريخ اللقاء",
+      "type": "شهادة شفوية مفرغة",
+      "locator": "المادة ٢٤، ص ٢١٩ وما بعدها؛ وصف مكان العمل والأدوات",
+      "url": "https://www.zmo.de/fileadmin/Inhalte/Publikationen/PDFs/open_access/abdallah_hanna_7_11_2017.pdf",
+      "note": "تعيّن المادة الراويين ومكان اللقاء في الحميدية. وتشرح عمل بعض أجزاء النول وعلاقة الأنوال بالغرف السكنية."
+    },
+    {
+      "id": "kassioun-homs-weaving-unions-retrospective",
+      "title": "نقابة الحطّة والزنار في قراءة للحركة العمالية بحمص",
+      "by": "قاسيون، من تاريخ الحركة العمالية في حمص",
+      "year": "٢٠٢٠",
+      "type": "نشر صحفي عن ذكريات نقابية",
+      "locator": "فقرات نقابة الحطّة والزنار وإضراب عمال النسيج اليدوي",
+      "url": "https://kassioun.org/unions-and-workers/item/64836%3A2020-06-01-08-45-12",
+      "note": "ينقل المقال أخبارًا عن بعض النقابيين القدامى. ويحفظ تاريخًا منسوبًا لإعادة تشكيل النقابة وإضراب سنة ١٩٥٢."
+    },
+    {
+      "id": "homschamber-exhibition-city-waer",
+      "title": "مدينة المعارض في الوعر بحسب غرفة تجارة حمص",
+      "by": "غرفة تجارة حمص",
+      "year": "٢٠٠٣–٢٠١٧، سنوات تذكرها الصفحة",
+      "type": "توثيق المؤسسة لأعمالها",
+      "locator": "فقرة تأسيس الشركة والعقار ٥٠٢ ثم مراحل ٢٠١١–٢٠١٧",
+      "url": "https://homschamber.com/hec/about-hec/",
+      "note": "تصف الغرفة الشراكة واستلام المبنى وأسماء المنفذين كما توردها، واستعمال القاعات للامتحانات ثم كسوق مؤقت."
+    },
+    {
+      "id": "nasser-homs-school-merger-pages-157-158",
+      "title": "اندماج العلمية والاتحاد الوطني في كتاب موسى رفول ناصر",
+      "by": "موسى رفول ناصر؛ مكتبات الجامعة الأميركية في بيروت",
+      "year": "١٩٢٨، طبعة حمص",
+      "type": "كتاب تاريخ تعليمي مصوّر",
+      "locator": "ص ١٥٧–١٥٨ المطبوعة، ص ١٨٣–١٨٤ الرقمية",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_lo.pdf#page=184",
+      "note": "يظهر في ص ١٥٧ تأسيس العلمية سنة ١٩٠٦ والاتحاد سنة ١٩٠٨، وفي ص ١٥٨ الاندماج سنة ١٩١٦ والتحول إلى التعليم الحكومي سنة ١٩١٨."
+    },
+    {
+      "id": "syrmh-homs-preparatory-school-directors",
+      "title": "مدراء التجهيز والزهراوي في حمص",
+      "by": "التاريخ السوري المعاصر",
+      "year": "٢٠٢٣، نشر القائمة",
+      "type": "نشر تاريخي لقائمة مديرين",
+      "locator": "المقدمة وتسلسل إدارة الحراكي والمدرسة الحسينية السلطانية",
+      "url": "https://syrmh.com/2023/10/15/مدراء-مدرسة-التجهيز-ثانوية-الزهراوي-ف/",
+      "note": "يذكر الناشر الاندماج سنة ١٩١٦ وارتباط الصفة الرسمية بزيارة الأمير فيصل سنة ١٩١٩. وتثبت الأسماء في قائمة المديرين وفق الفترات التي يوردها."
+    },
+    {
+      "id": "awu-murad-sibai-douha-mimas-interview",
+      "title": "مراد السباعي عن ترخيص نادي دوحة الميماس",
+      "by": "محمد بري العواني، «عصفور الرمان»، منشورات اتحاد الكتاب العرب",
+      "year": "٢٠١٢، طبعة الكتاب",
+      "type": "مقابلة منشورة في كتاب",
+      "locator": "المحاورة المسرحية، ص ١٢٤–١٢٥ المطبوعة؛ ص ١٢٦ الرقمية",
+      "url": "https://www.awu.sy/PublicFiles/pdf/books/studies/osfourrouman.pdf#page=126",
+      "note": "يسرد السباعي تأسيس الفرقة وتوسيعها وانتقالها إلى طلب ترخيص النادي في تشرين الثاني ١٩٣٣."
+    },
+    {
+      "id": "thawra-douha-mimas-chair-account",
+      "title": "رئيس دوحة الميماس يستعيد تأسيس النادي",
+      "by": "صحيفة الثورة السورية، حديث مع وجيه الحافظ",
+      "year": "٢٠٢٦، سنة النشر",
+      "type": "شهادة صحفية منشورة",
+      "locator": "تصريح رئيس النادي عن النشأة وسنة ١٩٣٣",
+      "url": "https://thawra.sy/local/دوحة-الميماس-تصدح-بأغاني-الزمن-الجمي/",
+      "note": "يؤرخ رئيس النادي التأسيس إلى ١٩٣٣. ويحمل حديث السباعي تفاصيل إضافية عن مقدم الطلب والموافقة."
+    },
+    {
+      "id": "jbhsc-tulaymat-homs-kuttab",
+      "title": "التعلّم والختمة في كتاتيب حمص",
+      "by": "غازي مختار طليمات، مركز جمال بن حويرب للدراسات",
+      "year": "٢٠١٩ في نسخة المجلة المتاحة",
+      "type": "مقال في تاريخ التعليم",
+      "locator": "ص ٤٠–٤١ الرقمية، وصف الكُتّاب وختم القراءة",
+      "url": "https://jbhsc.ae/wp-content/uploads/2020/09/magazinepdf-13.pdf#page=40",
+      "note": "يصف المقال مجلس القراءة والجلوس وأجزاء المصحف، ويسمي احتفال نهاية القراءة الختمة."
+    },
+    {
+      "id": "ouruba-homs-childhood-games",
+      "title": "ألعاب الحارة وأدواتها في الذاكرة الحمصية",
+      "by": "صحيفة العروبة",
+      "year": "٢٠٢٦، سنة التقرير",
+      "type": "مقال عن الذاكرة الاجتماعية",
+      "locator": "فقرات العروس والخمس حصوات والأحجار السبعة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=153028",
+      "note": "يصف التقرير طرق إعداد أدوات اللعب داخل البيوت وفي الحارات. ويعرض اختلاف أدوات اللعب الفردي عن ألعاب الفرق."
+    },
+    {
+      "id": "syrmh-baliqa-bus-photo-1965",
+      "title": "حافلة حمص وصافيتا والدريكيش في صورة كراج باليقا",
+      "by": "التاريخ السوري المعاصر، عن متحف الصور القديمة لمدينة حمص",
+      "year": "١٩٦٥ بحسب التعليق",
+      "type": "صورة منشورة مع تعريف",
+      "locator": "تعليق صورة الحافلة وذكر خط حمص وصافيتا والدريكيش",
+      "url": "https://syrmh.com/2017/10/02/حمص-عام-1965-حافلة-ركاب-داخل-كراج-باليقا-وس/",
+      "note": "يعرف التعليق المكان والخط والتاريخ، ولا يعيّن مطلع الخدمة أو مواعيدها. تُعرض الصورة في صفحة الناشر."
+    },
+    {
+      "id": "moogagate-homs-winter-1964-baliqa",
+      "title": "مشاهد حمص في كانون الأول ١٩٦٤ وذكر كراج باليقا",
+      "by": "تفاصيل، مادة معاد نشرها على موجه",
+      "year": "١٩٦٤، تأريخ الصور في المقال",
+      "type": "نشر صور وتعليقات توثيقية",
+      "locator": "المقدمة وتعليق ساحة الساعة القديمة ومشاهد كراج باليقا",
+      "url": "https://moogagate.blogspot.com/2019/05/4-1964.html",
+      "note": "تصف المادة مجموعة مشاهد من السوق ومحيط الكراج، وتحيل إلى إشارات الاتجاه في ساحة الساعة القديمة."
+    },
+    {
+      "id": "syriahome-sana-homs-national-hospital-2023",
+      "title": "تأهيل مبنى المخبر المركزي السابق لمشفى حمص الوطني",
+      "by": "سانا، نقل موقع أخبار سورية الوطن",
+      "year": "أيار ٢٠٢٣",
+      "type": "تقرير معاصر ينقل تصريح الإدارة",
+      "locator": "تصريح إيلي عازار عن المرسوم ٣٤٠ لسنة ٢٠١٨ والتشغيل في ١٠ أيار",
+      "url": "https://syriahomenews.com/مشفى-حمص-الوطني-خدمات-طبية-نوعية-على-م/",
+      "note": "تسند المادة تأريخ المرسوم للمدير وتذكر التشغيل التجريبي ثم الفعلي في كتلة المخبر المركزي السابق."
+    },
+    {
+      "id": "feneks-homs-hospital-opening-2023",
+      "title": "افتتاح كتلة في مشفى حمص الوطني ومراكز صحية",
+      "by": "فينيق، تغطية خبر الافتتاح",
+      "year": "١٠ أيار ٢٠٢٣",
+      "type": "تغطية افتتاح مؤسسية",
+      "locator": "المقطع الخاص بإعادة تأهيل كتلة واحدة وذكر باقي المراكز",
+      "url": "https://www.feneks.net/news/gove/65799-2023-05-10-14-37-43",
+      "note": "يؤرخ التقرير الافتتاح في ١٠ أيار ويذكر إعادة تأهيل كتلة في المشفى. ويفصل عنها افتتاح مراكز صحية في مواضع أخرى."
     }
   ],
   "articles": [
@@ -2527,7 +2777,8 @@
       "batch": 1,
       "related": [
         "orontes-in-yaqut",
-        "castle-view"
+        "castle-view",
+        "homs-waer-exhibition-city-2003-2017"
       ],
       "sections": [
         {
@@ -3208,7 +3459,9 @@
       "related": [
         "baba-amr-market",
         "economy-in-customs-society",
-        "homs-hama-electric-company-notice-1954"
+        "homs-hama-electric-company-notice-1954",
+        "homs-silk-qaysariyya-weaving",
+        "homs-headscarf-belt-weavers-oral-history"
       ],
       "sections": [
         {
@@ -3992,7 +4245,8 @@
       "related": [
         "droubi-ihsan-1889",
         "homs-land-reform-two-names",
-        "abdulhalim-droubi-imperial-estates-promotion"
+        "abdulhalim-droubi-imperial-estates-promotion",
+        "homs-bidaya-court-yearbook-layout"
       ],
       "sections": [
         {
@@ -4055,7 +4309,8 @@
         "nuri-entrance-market",
         "homs-textile-improvement-company",
         "bell-homs-stone-balconies",
-        "oxford-homs-citadel-market-serail-postcards"
+        "oxford-homs-citadel-market-serail-postcards",
+        "homs-maqbi-roof-stone-shops"
       ],
       "sections": [
         {
@@ -4592,7 +4847,8 @@
         "homs-scientific-school-land",
         "rural-schools-of-homs",
         "bahiri-homs-schools-at-1902",
-        "homs-maarif-bab-al-suq-properties"
+        "homs-maarif-bab-al-suq-properties",
+        "homs-kuttab-recitation-khatma"
       ],
       "sections": [
         {
@@ -4811,7 +5067,8 @@
         "homs-rushdiye-classes-1895",
         "homs-saraya-plans-and-city",
         "boarding-school-association",
-        "homs-orthodox-scientific-school-1910-1914"
+        "homs-orthodox-scientific-school-1910-1914",
+        "homs-ittihad-scientific-school-merger-1915-1916"
       ],
       "sections": [
         {
@@ -5280,7 +5537,8 @@
         "atallah-turkman-and-sbaa",
         "homs-sanjak-petition-1901",
         "homs-hud-dreib-walks",
-        "hanna-mikhail-farkouh-1877-1901"
+        "hanna-mikhail-farkouh-1877-1901",
+        "homs-bidaya-court-yearbook-layout"
       ],
       "edition": 7,
       "sections": [
@@ -5500,7 +5758,9 @@
         "mahatta-firdaws",
         "bahiri-homs-baalbek-rail-1902",
         "droubi-national-roads-1883",
-        "homs-khalid-sports-club-origins"
+        "homs-khalid-sports-club-origins",
+        "homs-topographic-maps-1934-1942",
+        "homs-baliqa-bus-station-1964-1965"
       ],
       "edition": 7,
       "sections": [
@@ -5554,7 +5814,8 @@
       "related": [
         "homs-sanjak-petition-1901",
         "bell-droubi-encounter",
-        "anton-tripoli-chamber-and-shura"
+        "anton-tripoli-chamber-and-shura",
+        "husni-droubi-chamber-1935"
       ],
       "edition": 7,
       "sections": [
@@ -5834,7 +6095,9 @@
         "mahatta-firdaws",
         "homs-tripoli-rail-1911",
         "bell-homs-marj-and-canal",
-        "homs-1954-ghouta-damascus-road-addresses"
+        "homs-1954-ghouta-damascus-road-addresses",
+        "homs-hamidiyya-six-mortgaged-shops",
+        "homs-topographic-maps-1934-1942"
       ],
       "sections": [
         {
@@ -5887,7 +6150,8 @@
         "droubi-pupils-rushdiye",
         "akhras-atallah-registers",
         "homs-sanjak-petition-1901",
-        "homs-municipal-medal-haraki-1937"
+        "homs-municipal-medal-haraki-1937",
+        "husni-droubi-chamber-1935"
       ],
       "sections": [
         {
@@ -6266,7 +6530,8 @@
         "qattina-dam-phases",
         "homs-beyond-wall-to-1946",
         "muhammad-najib-atassi-road-petition-house",
-        "homs-mujahidiya-canal-photo-sequence"
+        "homs-mujahidiya-canal-photo-sequence",
+        "ghayath-akhras-homs-early-studios"
       ],
       "sections": [
         {
@@ -6321,7 +6586,8 @@
         "hanna-khabbaz-at-homs-1905",
         "homs-girls-orphanage",
         "homs-maarif-bab-al-suq-properties",
-        "homs-municipal-medal-haraki-1937"
+        "homs-municipal-medal-haraki-1937",
+        "homs-kuttab-recitation-khatma"
       ],
       "sections": [
         {
@@ -6645,7 +6911,9 @@
         "homs-market-palmyra-gates",
         "droubi-ihsan-1889",
         "homs-naoura-market-built-transition",
-        "homs-bathhouse-daily-routines"
+        "homs-bathhouse-daily-routines",
+        "homs-maqbi-roof-stone-shops",
+        "homs-silk-qaysariyya-weaving"
       ],
       "sections": [
         {
@@ -7669,7 +7937,8 @@
         "clock-square-memory",
         "homs-saraya-plans-and-city",
         "bahiri-droubi-new-street",
-        "oxford-homs-citadel-market-serail-postcards"
+        "oxford-homs-citadel-market-serail-postcards",
+        "homs-baliqa-bus-station-1964-1965"
       ],
       "question": "homs-quwatli-street-1959-urban-axis-evidence",
       "sections": [
@@ -7830,7 +8099,8 @@
       "related": [
         "homs-tripoli-rail-1911",
         "homs-maarif-bab-al-suq-properties",
-        "droubi-names-khalid-sports-club"
+        "droubi-names-khalid-sports-club",
+        "homs-douha-mimas-license-1933"
       ],
       "question": "homs-khalid-sports-club-origins-evidence",
       "sections": [
@@ -7884,7 +8154,8 @@
         "homs-sabri-shukri-municipal-1934",
         "bahiri-homs-schools-at-1902",
         "homs-maarif-bab-al-suq-properties",
-        "droubi-names-khalid-sports-club"
+        "droubi-names-khalid-sports-club",
+        "homs-ittihad-scientific-school-merger-1915-1916"
       ],
       "question": "homs-municipal-medal-haraki-1937-evidence",
       "sections": [
@@ -8799,7 +9070,8 @@
         "badri-muti-akhras-sadad-1946",
         "sami-misbah-droubi-loom-translation",
         "homs-cinemas-al-sharq-farouq-newsprint",
-        "ghayath-akhras-atassi-exhibition-1993"
+        "ghayath-akhras-atassi-exhibition-1993",
+        "ghayath-akhras-homs-early-studios"
       ],
       "question": "ghayath-akhras-printmaking-1965-evidence",
       "sections": [
@@ -9000,7 +9272,9 @@
       "related": [
         "ghayath-akhras-printmaking-1965",
         "akhras-atallah-registers",
-        "anas-akhras-homs-september-2013"
+        "anas-akhras-homs-september-2013",
+        "ghayath-akhras-homs-early-studios",
+        "ghayath-akhras-homs-group-kamel-2009"
       ],
       "batch": 3,
       "edition": 13,
@@ -9055,7 +9329,8 @@
       "focus": "هل يوجد سجل مهني أو كنسي مستقل يوثق عمل أنس الأخرس في حمص وتاريخ تأبينه؟",
       "related": [
         "akhras-atallah-registers",
-        "ghayath-akhras-atassi-exhibition-1993"
+        "ghayath-akhras-atassi-exhibition-1993",
+        "homs-national-hospital-reopening-2018-2023"
       ],
       "batch": 3,
       "edition": 13,
@@ -9156,7 +9431,8 @@
       "summary": "وثّق قيد قضائي بستانًا يحده العاصي شمالًا. وتربط دراستا السجلات والبساتين اسم الزور بشريط زراعي غربي المدينة.",
       "focus": "أين تقع حدود البستان الموصوف في الوثيقة ٥٣ بالنسبة إلى مجرى العاصي التاريخي؟",
       "related": [
-        "homs-mujahidiya-canal-photo-sequence"
+        "homs-mujahidiya-canal-photo-sequence",
+        "homs-gardeners-irrigation-professional-organization"
       ],
       "batch": 3,
       "edition": 13,
@@ -9208,7 +9484,8 @@
       "related": [
         "qattina-dam-phases",
         "qattina-dam-fatio-visit-1895",
-        "homs-mujahidiya-canal-photo-sequence"
+        "homs-mujahidiya-canal-photo-sequence",
+        "homs-gardeners-irrigation-professional-organization"
       ],
       "batch": 3,
       "edition": 13,
@@ -9308,7 +9585,8 @@
       "related": [
         "homs-scientific-school-land",
         "aboud-and-atallah",
-        "homs-mandate-post-homs-alexandrette"
+        "homs-mandate-post-homs-alexandrette",
+        "homs-ittihad-scientific-school-merger-1915-1916"
       ],
       "batch": 3,
       "edition": 13,
@@ -9356,7 +9634,8 @@
       "summary": "حفظت السجلات تسمية قرية سيدنا خالد في زمن امتد فيه السكن شمالًا. يساعد اختلاف الوصف بين السجل والرحلة على دراسة نمو المنطقة اتصالًا بمدينة حمص.",
       "focus": "أي خريطة أو قيد يبيّن الحد العمراني والإداري بين حمص وقرية سيدنا خالد؟",
       "related": [
-        "khalid-mosque-works-panel"
+        "khalid-mosque-works-panel",
+        "homs-hamidiyya-six-mortgaged-shops"
       ],
       "batch": 3,
       "edition": 13,
@@ -9408,7 +9687,8 @@
       "focus": "ما أقدم إعلان أو صورة مؤرخة تعيّن قناق الدروبي أو الأخرس؟",
       "related": [
         "droubi-palace-and-municipality",
-        "akhras-atallah-registers"
+        "akhras-atallah-registers",
+        "homs-street-games-found-materials"
       ],
       "batch": 3,
       "edition": 13,
@@ -9505,7 +9785,9 @@
       "focus": "أين الصفحة الرسمية للملحق، ومتى ثُبتت تبعية القرى المذكورة في مطبوع ١٩٥٢؟",
       "related": [
         "homs-subdistricts-1904",
-        "homs-land-reform-two-names"
+        "homs-land-reform-two-names",
+        "homs-cadastre-levelling-register-345",
+        "homs-national-hospital-reopening-2018-2023"
       ],
       "batch": 3,
       "edition": 13,
@@ -9555,7 +9837,9 @@
       "summary": "يظهر اسم خان عبد الحميد الدروبي خارج باب هود في مصادر محلية قابلتها فانيسا غينو. وتترك السالنامة سؤالًا عن معيار عدّ الخانات داخل المدينة وخارجها.",
       "focus": "أين يظهر خان عبد الحميد الدروبي في خريطة أو قيد مبايعة أو وقف؟",
       "related": [
-        "droubi-palace-and-municipality"
+        "droubi-palace-and-municipality",
+        "homs-silk-qaysariyya-weaving",
+        "homs-waer-exhibition-city-2003-2017"
       ],
       "batch": 3,
       "edition": 13,
@@ -9587,6 +9871,924 @@
             "gueno-homs-urban-gardens-court-records",
             "droubi-palace-architecture",
             "droubi-palace-visit"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "husni-droubi-chamber-1935",
+      "title": "حسني دروبي في أسماء التجار المنسوبين إلى حمص سنة ١٩٣٥",
+      "axis": "people",
+      "also": [
+        "trade"
+      ],
+      "period": "mandate",
+      "topic": "الأسماء في تشكيلات الغرف",
+      "scope": "حمص ودمشق في نقل المرسوم",
+      "summary": "يرد حسني دروبي ضمن قائمة تجار يقرن ناقلها عددًا منهم بمدينة حمص. وتحتاج صفة التعيين واسم الغرفة إلى مقابلة رأس المرسوم الأصلي.",
+      "related": [
+        "droubi-merchants-and-chamber",
+        "homs-sabri-shukri-municipal-1934"
+      ],
+      "focus": "ما رقم المرسوم الذي سمّى حسني دروبي وأي غرفة يعيّنها رأسه؟",
+      "question": "husni-droubi-chamber-1935-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "entry",
+          "title": "الاسم كما ورد في القائمة",
+          "text": "تورد الفقرة اسم حسني دروبي مقرونًا بحمص، بعد عبد الحسيب رسلان وقبل حوري شمسي باشا. يثبت هذا موضع الاسم في النقل ويسهّل طلب الوثيقة ولو تغيّر رسم اللقب في الفهرس.",
+          "refs": [
+            "syrmh-husni-droubi-chamber-1935"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "chamber",
+          "title": "الغرفة في رأس الفقرة",
+          "text": "يصف الناشر التشكيل بأنه لغرفة تجارة دمشق، بينما يتناول مقاله غرفة حمص ويعزو عدة أسماء إلى حمص. ويخصص دليل الاتحاد مدخلًا لغرفة حمص تظهر فيه سنة ١٩٢٨. يحتاج تفسير اجتماع المدينتين إلى نص المرسوم وبيان اختصاص الغرفة المسماة فيه.",
+          "refs": [
+            "syrmh-husni-droubi-chamber-1935",
+            "federation-homs-commerce-chamber-directory"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "identity",
+          "title": "الاسم في سجل الدروبي",
+          "text": "يُفهرس حسني باسمه الظاهر، وتظل مطابقة اسمه بأية قائمة عائلية أو تجارية متوقفة على شاهد يذكر الاسم الأبوي أو الوظيفة. وقيود سليم وسعيد وعبد الحميد عند مطلع القرن تخص أشخاصًا ووقائع محددة في شواهد أخرى.",
+          "refs": [
+            "syrmh-husni-droubi-chamber-1935",
+            "homs-chamber-trade-lists"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-hamidiyya-six-mortgaged-shops",
+      "title": "ستة دكاكين في الحميدية بين متن الأطروحة وحاشية السجل",
+      "axis": "urban",
+      "also": [
+        "trade"
+      ],
+      "period": "ottoman",
+      "topic": "العمران التجاري خارج السور",
+      "scope": "حي الحميدية شمال حمص القديمة",
+      "summary": "توثّق الإحالة القضائية ستة دكاكين في الحميدية. وتفتح قراءة تاريخين في المتن والحاشية سؤال زمن السند وتدوينه.",
+      "related": [
+        "homs-khalid-northern-suburb-ottoman",
+        "homs-beyond-wall-to-1946",
+        "homs-bidaya-court-yearbook-layout"
+      ],
+      "focus": "أين تقع الدكاكين الستة وما تاريخ السند في الوثيقة ١٢؟",
+      "question": "homs-hamidiyya-six-mortgaged-shops-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "place",
+          "title": "الدكاكين في المحلة الشمالية",
+          "text": "تضع فانيسا غينو الدكاكين الستة في الحميدية خارج السور الشمالي. وتصف المدين بأنه من باب تدمر والطرف الآخر بأنه من باب الدريب، بما يوضح انتشار التعامل العقاري بين محلات مختلفة في المدينة.",
+          "refs": [
+            "gueno-hamidiyya-six-shops"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "date",
+          "title": "١٨٩٨ في المتن و١٩٠٠ في الحاشية",
+          "text": "تذكر الفقرة سنة ١٨٩٨ مع تحرير سند الدَّين ورهن الدكاكين، وتوجّه الحاشية ١٦٥ إلى الوثيقة ١٢ من السجل الرابع بتاريخ ١٥ تشرين الثاني ١٩٠٠. قد يسبق السند القيد، وتتعين العلاقة عند قراءة الصفحات ٢٥–٢٧ من السجل.",
+          "refs": [
+            "gueno-hamidiyya-six-shops",
+            "gueno-homs-urban-gardens-court-records"
+          ],
+          "grade": "conflicting"
+        },
+        {
+          "id": "growth",
+          "title": "التجارة في حيّ يتسع",
+          "text": "تقترح الأطروحة أن الدكاكين قد تدل على سوق يخدم المحلة أو امتداد للأسواق الرئيسة عبر السور. ويقوّي حسم الفرضيتين تعيين الدكاكين في مخطط تاريخي وقراءة المهن واللقب العقاري في قيود الجوار.",
+          "refs": [
+            "gueno-hamidiyya-six-shops",
+            "unhabitat-old-homs-map-2014"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-homs-early-studios",
+      "title": "من البغطاسية إلى جوار الميماس في ذاكرة غياث الأخرس",
+      "axis": "urban",
+      "also": [
+        "people",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "المرسم والحي في ذاكرة الفنان",
+      "scope": "البغطاسية وبساتين حمص",
+      "summary": "تربط مقابلة الفنان تعلّمه المبكر بالتجهيز الأولى وتقرأ المدينة من خلال مرسمين ورفاق كانوا يزورونه في بساتينها.",
+      "related": [
+        "ghayath-akhras-printmaking-1965",
+        "ghayath-akhras-atassi-exhibition-1993",
+        "bahiri-mimas-and-homs-gardens",
+        "ghayath-akhras-homs-group-kamel-2009",
+        "homs-douha-mimas-license-1933"
+      ],
+      "focus": "أين كان المرسمان، ومتى يظهر معلّما الرسم في سجلات التجهيز الأولى؟",
+      "question": "ghayath-akhras-homs-early-studios-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "school",
+          "title": "التجهيز الأولى ومعلما الرسم",
+          "text": "يذكر نص المقابلة تشجيع عبد الظاهر مراد وصبحي شعيب للفنان في التجهيز الأولى. ويقرّب هذا الخبر تاريخ تدريس الرسم من سيرة فنان حمصي، ويفتح طريقًا للبحث في كشوف المعلمين خلال زمن دراسته.",
+          "refs": [
+            "aljasrah-ghayath-akhras-homs-studios"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "studio",
+          "title": "مرسم مستأجر في البغطاسية",
+          "text": "يصف سامر محمد إسماعيل الوالد بتاجر أقمشة ويقول إنه استأجر لابنه مرسمًا في البغطاسية. وتفيد صيغة الاستئجار في فهم رعاية الأسرة لعمله. وتبقى هوية الوالد المفصلة وعنوان المرسم من أسئلة الوثائق.",
+          "refs": [
+            "aljasrah-ghayath-akhras-homs-studios"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "landscape",
+          "title": "مرسم ثانٍ عند البساتين",
+          "text": "يروي الأخرس انتقاله إلى مرسم قرب البساتين ودوحة الميماس، وزيارات غسان السباعي وأحمد دراق، ورسم المناظر بالزيت. تُقرأ الميماس هنا معلمًا في ذاكرة المشهد، ويُطلب تحديد الموضع من شاهد موازٍ.",
+          "refs": [
+            "aljasrah-ghayath-akhras-homs-studios"
+          ],
+          "grade": "original"
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-homs-group-kamel-2009",
+      "title": "مجموعة حمص وتحيّتها لغياث الأخرس سنة ٢٠٠٩",
+      "axis": "memory",
+      "also": [
+        "people",
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "ذاكرة الجماعات التشكيلية",
+      "scope": "دمشق في معرض لفنانين عرفوا باسم مجموعة حمص",
+      "summary": "تكشف تغطية المعرض ما قاله فنانو مجموعة حمص عن صداقتهم بالأخرس وتجربتهم في العرض المشترك، وتحفظ رد الأخرس في المناسبة.",
+      "related": [
+        "ghayath-akhras-homs-early-studios",
+        "ghayath-akhras-atassi-exhibition-1993"
+      ],
+      "focus": "أين قائمة أعمال معرض ٢٠٠٩ وبرامج العروض المشتركة الأولى لمجموعة حمص؟",
+      "question": "ghayath-akhras-homs-group-kamel-2009-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "dates",
+          "title": "موعد صالة كامل",
+          "text": "تورد التغطية دعوة إلى افتتاح المعرض يوم السبت ٢٨ آذار واستمراره حتى الأحد ١٢ نيسان ٢٠٠٩. ويميز عنوان الدعوة الحدث عن معرض أتاسي الذي قدم أعمال الأخرس سنة ١٩٩٣.",
+          "refs": [
+            "discover-syria-homs-group-akhras-2009",
+            "atassi-ghayath-akhras-1993-docket"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "group",
+          "title": "خمسة فنانين وذاكرة العرض المشترك",
+          "text": "يصف غسان النعنع اجتماع المشاركين باسم مجموعة حمص، ويذكر إدوار شهدا مشاركته بأربع لوحات وعودة المعارض المشتركة بعد انقطاع. تصل شهادته بداية عروضهم بالتسعينيات، وهي إحالة إلى نشاط أقدم يُبحث عن برامجه.",
+          "refs": [
+            "discover-syria-homs-group-akhras-2009"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "response",
+          "title": "الأخرس في حديث الافتتاح",
+          "text": "في حديثه مع الموقع وصف الأخرس المعرض بمبادرة عرف بها مع الجمهور. ووضع العلاقة مع المجموعة في سياق سنوات من النقاش في الفن. تُفهرس هذه الإجابة كشهادة للمكرّم ضمن تغطية صحفية للمعرض.",
+          "refs": [
+            "discover-syria-homs-group-akhras-2009"
+          ],
+          "grade": "original"
+        }
+      ]
+    },
+    {
+      "id": "homs-maqbi-roof-stone-shops",
+      "title": "السقف الخشبي والرصف الأسود في سوق حمص المقبّي",
+      "axis": "urban",
+      "also": [
+        "trade"
+      ],
+      "period": "mandate",
+      "topic": "عناصر عمارة السوق",
+      "scope": "السوق المسقوف في حمص القديمة",
+      "summary": "يتيح وصف حديث للسوق المقبّي قراءة مكوناته وممرات المشاة. وتساعد لقطات السوق الحمصي المبكرة في صياغة أسئلة التعيين والتأريخ.",
+      "related": [
+        "bell-homs-market-lanes",
+        "homs-bazarbashi-market-neighbors"
+      ],
+      "focus": "أي جزء سُقّف في أواخر القرن التاسع عشر وأين يقع في مخطط السوق؟",
+      "question": "homs-maqbi-roof-stone-shops-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "walkway",
+          "title": "الممر والمخازن والفروع",
+          "text": "يصف تقرير سانا سوقًا بسقف خشبي وأرضية من رصف أسود، ويورد تسعة وثلاثين مخزنًا ويذكر مرور المشاة. ويتفرع عنه في الوصف عدد من الأسواق المتخصصة، ومنها أسواق العطارين والخياطين والصاغة.",
+          "refs": [
+            "sana-homs-maqbi-market-structure"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "chronology",
+          "title": "تأريخ السقف والسوق",
+          "text": "يعيّن التقرير الأول ١٨٩٥ للبناء، ويورد تقرير لاحق أواخر القرن التاسع عشر للسوق المسقوف مع ذكر أطوار أقدم. قد يخص التاريخ عمل التسقيف أو عمارة جزء من السوق، ويحتاج تعيينه إلى وثيقة إنشاء أو إصلاح.",
+          "refs": [
+            "sana-homs-maqbi-market-structure",
+            "sana-homs-maqbi-market-chronology"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "photograph",
+          "title": "قراءة الصورة على ضوء الجوار",
+          "text": "تثبت بطاقة غيرترود بيل تصوير سوق مسقوف في حمص وتصف مئذنة الجامع النوري في المشهد. ويمكن اختبار صلة اللقطة بالسوق الموصوف من موقع المئذنة واتجاه الممر وأشكال الدكاكين.",
+          "refs": [
+            "sana-homs-maqbi-market-structure",
+            "bell-b131-homs-market"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-topographic-maps-1934-1942",
+      "title": "حمص في بطاقات الخرائط الطبوغرافية بين ١٩٣٤ و١٩٤٢",
+      "axis": "urban",
+      "also": [
+        "services"
+      ],
+      "period": "mandate",
+      "topic": "الخرائط وقراءة الحواف العمرانية",
+      "scope": "المدينة وجوارها الغربي في سلسلة المشرق",
+      "summary": "توثق بطاقتان طبوغرافيتان لحمص تاريخ النسخ ومقياس الرسم. ويتيح ضبط الإصدار طلب الخريطة المناسبة لمقابلة حدود المباني والطرق.",
+      "related": [
+        "homs-beyond-wall-to-1946",
+        "homs-tripoli-rail-1911",
+        "homs-cadastre-levelling-register-345"
+      ],
+      "focus": "أي معالم يمكن تعيينها في نسختَي اللوحة من ١٩٤١ و١٩٤٢؟",
+      "question": "homs-topographic-maps-1934-1942-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "sheet",
+          "title": "اللوحة المؤرخة أصلًا إلى ١٩٣٤",
+          "text": "تعيّن بطاقة المكتبة الأسترالية اللوحة NI-37-xiii-4a ضمن سلسلة D.R. 444 بمقياس واحد إلى خمسين ألفًا. وتفصل الرسم الأصلي في ١٩٣٤ عن إعادة الإنتاج في حزيران ١٩٤١.",
+          "refs": [
+            "awm-homs-sheet-1934-1941"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "second",
+          "title": "نسخة سنة ١٩٤٢",
+          "text": "تقيد المكتبة تحت معرّف مستقل اللوحة نفسها من حيث الرقم والمقياس، وتعزو الرسم والطباعة إلى المصلحة الجغرافية لقوات فرنسا الحرة. يذكر وصفها الطرق والسكك والمحطات وبحيرة حمص، ويمكن طلب كل نسخة لمقابلة توزيع هذه المعالم.",
+          "refs": [
+            "awm-homs-sheet-1942"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "scale",
+          "title": "كيف تُقابل بمخططات المدينة؟",
+          "text": "يشمل وصف البطاقتين المدينة ومحيطها، بينما تسمح رسوم نمو حمص بتناول أحياء محددة. يلزم عرض مفتاح خريطة المشرق وقراءة رموز البنية والطرق، ثم مقارنة هذه العلامات بمخطط مديني قريب العهد.",
+          "refs": [
+            "awm-homs-sheet-1934-1941",
+            "awm-homs-sheet-1942",
+            "kassouha-homs-expansion-maps"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-cadastre-levelling-register-345",
+      "title": "التسوية المساحية في بلدية حمص في الملف ٣٤٥",
+      "axis": "administration",
+      "also": [
+        "urban"
+      ],
+      "period": "mandate",
+      "topic": "أرشيف المساحة والبلدية",
+      "scope": "بلدية حمص وقضاؤها",
+      "summary": "يصف الجرد الفرنسي ملف تسوية مباشرة لمدينة حمص، ويحدد محتوياته وإحالة طلبه. وتظل أسماء نقاط القياس وحالة الخرائط مسائل معاينة.",
+      "related": [
+        "homs-governorate-decree-1936",
+        "homs-topographic-maps-1934-1942"
+      ],
+      "focus": "ما نقاط التسوية الظاهرة في الخرائط وما تاريخ كل لوحة؟",
+      "question": "homs-cadastre-levelling-register-345-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "inventory",
+          "title": "ملف من سبع عشرة صفحة ورسم",
+          "text": "يسجل بند ٣٤٥ كراسة من سبع عشرة صفحة ورسمًا في باب أعمال التسوية مرتبة بحسب الموضع، ويؤرخها إلى ١٩٣٠–١٩٣١. ويفرد البند ٣٤٦ ملفًا لمسح منطقة حمص إلى الرستن مؤرخًا في ١٥ حزيران ١٩٣٥.",
+          "refs": [
+            "frmae-homs-cadastral-levelling-345"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "sheets",
+          "title": "خرائط للدائرة البلدية والقضاء",
+          "text": "يعرض الجرد خريطتين لمدينة حمص بمقياس واحد إلى خمسين ألفًا، وخريطة لقضاء حمص بمقياس واحد إلى عشرين ألفًا. تُحفظ تسميات النطاقات ومقاييسها كما في الجرد إلى أن تتيسر صور الخرائط.",
+          "refs": [
+            "frmae-homs-cadastral-levelling-345"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "administration",
+          "title": "المساحة والتقسيم الإداري",
+          "text": "يُقرأ ذكر البلدية في وصف عمل مساحي بجوار تسمية مركز المحافظة والناحية في قرار ١٩٣٦. يعين كل مصدر وظيفة إدارية مختلفة، وتحتاج مطابقة الحدود بينهما إلى قراءة خطوط المسح ومفتاح الخريطة.",
+          "refs": [
+            "frmae-homs-cadastral-levelling-345",
+            "homs-governorate-decree-5-lr-1936"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-bidaya-court-yearbook-layout",
+      "title": "محكمة بداية حمص بين عمودين وعمود واحد في السالنامة",
+      "axis": "administration",
+      "also": [
+        "trade"
+      ],
+      "period": "ottoman",
+      "topic": "تدوين الوظائف القضائية",
+      "scope": "قضاء حمص في سالنامة ولاية سورية",
+      "summary": "تبيّن قراءة دفعات السالنامة تبدل عرض هيئة المحكمة. وتُبقي الدراسة وجود شعبتين أو استمرار العمل بهما مرتبطًا بنصوص الوظائف ومحاضر الدعاوى.",
+      "related": [
+        "homs-mukhtars-constitution-1877",
+        "homs-hamidiyya-six-mortgaged-shops",
+        "droubi-credit-and-kin"
+      ],
+      "focus": "هل بقيت الشعبتان في محكمة حمص حين انتقلت السالنامة إلى عمود واحد؟",
+      "question": "homs-bidaya-court-yearbook-layout-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "columns",
+          "title": "الرئيس النائب والأعضاء",
+          "text": "تقرأ غينو دفعة ١٨٧٩–١٨٨٠ وفيها رئيس نائب وأربعة أعضاء في عمودين، اثنان في كل عمود. وتعرض احتمال اتصالهما بالوظائف المدنية والجزائية في ضوء المقارنة بمحكمة حماة.",
+          "refs": [
+            "gueno-homs-bidaya-court-yearbooks"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "single-column",
+          "title": "عمود واحد في دفعتين",
+          "text": "تذكر الدراسة أن دفعتَي ١٨٨٢–١٨٨٣ و١٨٨٣–١٨٨٤ تجعلان هيئة حمص في عمود واحد يضم الرئيس النائب وسبعة موظفين آخرين. وفي دفعات لاحقة تعود طريقة العمودين. هذا التسلسل يحدد مواضع المقابلة قبل تفسير التغير.",
+          "refs": [
+            "gueno-homs-bidaya-court-yearbooks"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "mandates",
+          "title": "ما الذي يثبت توزيع الاختصاص؟",
+          "text": "تصف الدعاوى الحمصية قضايا حدود الأرض والدين والإيجار أمام المحكمة. ويبيّن عنوان العمل أو المحضر الخاص بكل شعبة كيف وُزعت الوظائف وقت تغير الجداول.",
+          "refs": [
+            "gueno-homs-bidaya-court-yearbooks",
+            "gueno-hamidiyya-six-shops"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-silk-qaysariyya-weaving",
+      "title": "قيسارية الحرير وورشة المقصّب في أسواق حمص",
+      "axis": "trade",
+      "also": [
+        "urban"
+      ],
+      "period": "ottoman",
+      "topic": "تجارة الحرير والنسيج اليدوي",
+      "scope": "جوار سوق الحَبّ والجامع النوري",
+      "summary": "ترد قيسارية الحرير في وصف موضع عمل نافذ إلى أسواق حمص. وتوضح دراسة النسيج صلة المتجر بالوساطة والمواد القادمة من الريف.",
+      "related": [
+        "homs-bazarbashi-market-neighbors",
+        "homs-khan-abdulhamid-droubi-bab-houd",
+        "homs-textile-improvement-company",
+        "homs-headscarf-belt-weavers-oral-history"
+      ],
+      "focus": "أي رسم أو سجل يسمي باب قيسارية الحرير ويحدد الورشة المقابلة؟",
+      "question": "homs-silk-qaysariyya-weaving-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "site",
+          "title": "القيسارية في جوار سوق الحَبّ",
+          "text": "تنقل غينو عن ن. س. الزهراوي تعيين قيسارية الحرير في سوق الحَبّ شمال الجامع النوري وقرب باب السوق. ويعتمد تحديد موضع بوابتها على مقابلة رسم السوق القديم وحدود الأملاك.",
+          "refs": [
+            "gueno-homs-silk-qaysariyya"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "workshop",
+          "title": "ورشة المقصّب قبالة القيسارية",
+          "text": "تشير مادة الزهراوي إلى ورشة قبالة القيسارية تعمل في المقصّب. وتشرح غينو الاسم من تركيب السدى واللحمة، حيث تُذكر خيوط الحرير والذهب. يساعد عنوان الورشة في وصل معجم النسيج بأمكنة صناعته وبيعه.",
+          "refs": [
+            "gueno-homs-silk-qaysariyya"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "brokers",
+          "title": "الوسطاء ووصول الحرير",
+          "text": "تستعين الدراسة بوصف دومينيك شوفالييه لوصول منتجين إلى حمص وتعاملهم مع الوسطاء. ويعود تعيين رؤوس الأموال وأسماء الوسطاء إلى دفاتر البيع أو عقود الشراكة من الخان نفسه.",
+          "refs": [
+            "gueno-homs-silk-qaysariyya"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-headscarf-belt-weavers-oral-history",
+      "title": "نسيج الحطّة والزنار في شهادة عمّال الحميدية",
+      "axis": "trade",
+      "also": [
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "الأنوال المنزلية وتاريخ العمل",
+      "scope": "محلة الحميدية ونسّاجو حمص",
+      "summary": "يجمع لقاء ١٩٨٩ تعريفًا بمكان العمل والآلات من واقع خبرة نسّاجين. وتضيف التغطية اللاحقة مسارًا للبحث في تاريخ النقابة.",
+      "related": [
+        "homs-textile-improvement-company",
+        "homs-silk-qaysariyya-weaving"
+      ],
+      "focus": "أين محضر إعادة تشكيل النقابة وما الذي تحدده سجلات الأجور سنة ١٩٥٢؟",
+      "question": "homs-headscarf-belt-weavers-oral-history-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "witness",
+          "title": "اللقاء وأسماء الراويين",
+          "text": "يسمي سجل اللقاء زكي النذاف وإبراهيم دعبول، ويؤرخه في ٢١ و٢٢ نيسان ١٩٨٩. وعقده غزوان خزام في محلة الحميدية، في بيت عامل من المهنة. يثبت المكان والتاريخ سياق استعادة ظروف العمل في عقود سابقة.",
+          "refs": [
+            "zmo-homs-headscarf-belt-weavers-1989"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "loom",
+          "title": "النول في الدار",
+          "text": "يفيد التفريغ أن بعض الحرفيين وضعوا أنوالهم في إحدى حجرات البيت، وأن مواضع أخرى كانت مملوكة أو مستأجرة. ويشرح الرواة دور الدوس في حركة الخيوط ووظيفة الدفة والدولاب، مما يساعد على قراءة الصور أو الأنوال الباقية.",
+          "refs": [
+            "zmo-homs-headscarf-belt-weavers-1989"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "union",
+          "title": "خبر إعادة تشكيل النقابة",
+          "text": "ينقل المقال النقابي المتأخر أن النقابة أعيد تشكيلها سنة ١٩٥٢، ويذكر مؤازرة عمال الحطّة لإضراب عمال النسيج اليدوي. تفتح هذه الأخبار مسارًا إلى بيانات الأجور ومحاضر النقابات في تلك السنة.",
+          "refs": [
+            "kassioun-homs-weaving-unions-retrospective",
+            "zmo-homs-headscarf-belt-weavers-1989"
+          ],
+          "grade": "single"
+        }
+      ]
+    },
+    {
+      "id": "homs-waer-exhibition-city-2003-2017",
+      "title": "صالات مدينة المعارض في الوعر من الشراكة إلى السوق المؤقت",
+      "axis": "trade",
+      "also": [
+        "urban",
+        "people"
+      ],
+      "period": "recent",
+      "topic": "نشأة مكان للتجارة وتبدل استعماله",
+      "scope": "العقار ٥٠٢ في حمص الجديدة، الوعر",
+      "summary": "يروي سجل غرفة تجارة حمص انتقال مبنى المعارض من الإنشاء إلى استعمال تعليمي ثم سوق مؤقت. ويحفظ اسم المقاول كما ورد في الرواية المؤسسية.",
+      "related": [
+        "baba-amr-market",
+        "homs-khan-abdulhamid-droubi-bab-houd"
+      ],
+      "focus": "أين عقد العقار ومحضر التسليم الذي يعيّن شركة «أخرس وأبو خاطر»؟",
+      "question": "homs-waer-exhibition-city-2003-2017-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "contract",
+          "title": "شراكة سنة ٢٠٠٣",
+          "text": "تسمي الغرفة مجلس مدينة حمص شريكًا لها في تأسيس شركة المعارض، وتعين العقار ٥٠٢ في الوعر. وتؤرخ بداية الفكرة إلى ٢٠٠٣، فيما يحسم العقد تاريخ نفاذ الشراكة والتزامات الطرفين.",
+          "refs": [
+            "homschamber-exhibition-city-waer"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "builder",
+          "title": "استلام المبنى واسم الجهة المنفذة",
+          "text": "تؤرخ صفحة الغرفة استلام المبنى بنهاية ٢٠١١ وتسمي الجهة المنفذة «أخرس وأبو خاطر». يدل هذا القيد على اسم تجاري منشور. ويحتاج تعيين أصحاب الشركة أو وصل الاسم بقيد أسري إلى عقد أو سجل شركة.",
+          "refs": [
+            "homschamber-exhibition-city-waer"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "reuse",
+          "title": "من الامتحانات إلى محال البيع",
+          "text": "بحسب الغرفة، استُعمل المبنى مركزًا امتحانيًا في ٢٠١٢، ثم قُسّمت صالاته لتستوعب تجارًا بعد إغلاق السوق التجاري. وتؤرخ الغرفة انتهاء استعماله كسوق إلى نهاية ٢٠١٤ وبدء الصيانة في ٢٠١٧.",
+          "refs": [
+            "homschamber-exhibition-city-waer"
+          ],
+          "grade": "single"
+        }
+      ]
+    },
+    {
+      "id": "homs-gardeners-irrigation-professional-organization",
+      "title": "تنظيم السقاية لدى بستانيي حمص في دراسة تييري بواسيير",
+      "axis": "water",
+      "also": [
+        "trade"
+      ],
+      "period": "modern",
+      "topic": "توزيع مياه الري وعمل البستانيين",
+      "scope": "بساتين العاصي غرب حمص",
+      "summary": "يعيّن تييري بواسيير دور تنظيم البستانيين في إدارة شبكة الري، وتتيح دراسة السجلات مقاربة حدود الاستمرار بين عصرين.",
+      "related": [
+        "homs-zor-al-mufti-garden-boundaries-1889",
+        "homs-hama-main-irrigation-canal"
+      ],
+      "focus": "أين يثبت دفتر أو سجل أسماء نوبات السقاية في أحد أزوار حمص؟",
+      "question": "homs-gardeners-irrigation-professional-organization-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "sharing",
+          "title": "تنظيم العمل بين ملاك وبستانيين",
+          "text": "يصف بواسيير وسيطًا من وجهاء حمص على رأس تنظيم مهني للبستانيين، ويتناول وظيفة التنظيم في التسوية بينهم وإدارة الشبكة والعلاقة مع الملاك. وتتعلق القراءة بالعلاقات التي سجلها الباحث عن البساتين.",
+          "refs": [
+            "boissiere-gardens"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "channels",
+          "title": "شبكة من فروع وصغار مجارٍ",
+          "text": "يربط وصف بواسيير بين تفرع قنوات الري وانتظام تقطيع الأحواض وخطوط الزراعة. وتعين دراسة غينو العاصي وفروعه حدودًا في بعض قيود البساتين الأقدم، مما يتيح سؤال استمرار أسماء المواضع وشكل التقسيم.",
+          "refs": [
+            "boissiere-gardens",
+            "gueno-homs-urban-gardens-court-records"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "rules",
+          "title": "البحث عن أدوات القسمة وزمنها",
+          "text": "تُدرس القناة الإقليمية في أطلس العاصي بمقاييس الشبكة الكبرى. أما وقت السقاية ونوبة كل بستان وأسماء المشرفين فتحتاج إلى دفتر محلي أو عقد وقراءة موضع البستان على شبكة الفروع.",
+          "refs": [
+            "boissiere-gardens",
+            "orontes-atlas-homs-hama-irrigation"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-ittihad-scientific-school-merger-1915-1916",
+      "title": "اندماج العلمية والاتحاد الوطني بين ١٩١٥ و١٩١٦",
+      "axis": "institutions",
+      "also": [
+        "administration"
+      ],
+      "period": "mandate",
+      "topic": "تحولات المدارس زمن الحرب",
+      "scope": "مدارس حمص الأهلية ومدرسة التجهيز",
+      "summary": "يذكر عبد الحميد الحراكي سنة ١٩١٥ للاندماج فيما تذكر طبعة موسى ناصر سنة ١٩١٦، ويستمر اختلاف التواريخ عند وصف التحول إلى مدرسة رسمية.",
+      "related": [
+        "homs-municipal-medal-haraki-1937",
+        "homs-scientific-school-land",
+        "homs-orthodox-scientific-school-1910-1914"
+      ],
+      "focus": "ما تاريخ محضر الاندماج وقرار تحويل المدرسة إلى تجهيز حكومي؟",
+      "question": "homs-ittihad-scientific-school-merger-1915-1916-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "founding",
+          "title": "مدرستان قبل الاندماج",
+          "text": "تذكر ص ١٥٧ تأسيس المدرسة العلمية الإسلامية الوطنية سنة ١٩٠٦ وإدارة مصباح النحاس، وتأسيس الاتحاد الوطني سنة ١٩٠٨ وإدارة الحراكي. ويصف ناصر لجنة الاتحاد بأنها جمعت مسلمين ومسيحيين بعد التأسيس بثلاث سنوات.",
+          "refs": [
+            "nasser-homs-school-merger-pages-157-158"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "date",
+          "title": "تاريخان لضم المدرستين",
+          "text": "يسجل ناصر في ص ١٥٨ اندماج المدرستين سنة ١٩١٦ تحت إدارة الحراكي. وفي حديث الحراكي المنقول عن «الوقت» سنة ١٩٣٧ يُذكر عام ١٩١٥. يحفظ الأرشيف التاريخين حتى تتضح مراحل الاتفاق والتنفيذ في محاضر المدرسة.",
+          "refs": [
+            "nasser-homs-school-merger-pages-157-158",
+            "homs-municipal-haraki-medal-1937",
+            "syrmh-homs-preparatory-school-directors"
+          ],
+          "grade": "conflicting"
+        },
+        {
+          "id": "official",
+          "title": "الانتقال إلى المدرسة الرسمية",
+          "text": "يؤرخ ناصر التحول إلى التجهيز الحكومي بانتهاء الحرب سنة ١٩١٨. ويذكر نشر قائمة المديرين زيارة فيصل سنة ١٩١٩ وتسمية المدرسة الحسينية السلطانية. يحتاج تمييز بدء التعليم الحكومي من اعتماد الاسم إلى قرار المعارف.",
+          "refs": [
+            "nasser-homs-school-merger-pages-157-158",
+            "syrmh-homs-preparatory-school-directors"
+          ],
+          "grade": "conflicting"
+        }
+      ]
+    },
+    {
+      "id": "homs-douha-mimas-license-1933",
+      "title": "دوحة الميماس من فرقة أهلية إلى نادي سنة ١٩٣٣",
+      "axis": "institutions",
+      "also": [
+        "daily",
+        "memory"
+      ],
+      "period": "mandate",
+      "topic": "تأسيس الجمعيات الفنية",
+      "scope": "حمص في رواية مراد السباعي ورئاسة النادي",
+      "summary": "يروي مراد السباعي توسع فرقة دوحة الميماس وتقديم طلب للترخيص باسم مظهر طلبيات. ويذكر رئيس النادي وجيه الحافظ سنة التأسيس في حديث صحفي لاحق.",
+      "related": [
+        "homs-khalid-sports-club-origins",
+        "ghayath-akhras-homs-early-studios"
+      ],
+      "focus": "أين موافقة الترخيص، ومتى حملت الفرقة اسم النادي على أول برنامج؟",
+      "question": "homs-douha-mimas-license-1933-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "troupe",
+          "title": "الفرقة الصغيرة قبل الطلب",
+          "text": "يتذكر السباعي فرقة جمعت أفرادًا من مهن مختلفة، ثم انضم إليها أعضاء من فرقة سابقة، منهم عبد الرحمن الملّوحي وناظم عبارة. تبيّن التفاصيل مسار الانتقال من عمل جماعة فنية إلى تأسيس مؤسسة.",
+          "refs": [
+            "awu-murad-sibai-douha-mimas-interview"
+          ],
+          "grade": "original"
+        },
+        {
+          "id": "licence",
+          "title": "الطلب باسم مظهر طلبيات",
+          "text": "يذكر السباعي تقديم الطلب باسم مظهر طلبيات وموافقة وزير الداخلية في تشرين الثاني ١٩٣٣. ويذكر رئيس النادي وجيه الحافظ سنة التأسيس نفسها. وتبقى صيغة الموافقة ورقمها مطلوبين من سجل الجمعيات.",
+          "refs": [
+            "awu-murad-sibai-douha-mimas-interview",
+            "thawra-douha-mimas-chair-account"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "same-name",
+          "title": "اسم استُعمل أيضًا في الصحافة",
+          "text": "سأل محمد بري العواني مراد السباعي عن مجلة نسائية تحمل الاسم نفسه، وقال إنه عاين أعدادًا منها. وذكر أنها صدرت في نيسان ١٩٢٨ وأن مؤسستها ماري عبدو شقرا. تُتبع المجلة في فهارس الصحافة برسم الاسم وتاريخ الإصدار قبل وصلها بأي نشاط للنادي.",
+          "refs": [
+            "awu-murad-sibai-douha-mimas-interview"
+          ],
+          "grade": "single"
+        }
+      ]
+    },
+    {
+      "id": "homs-kuttab-recitation-khatma",
+      "title": "مجلس القراءة والختمة في كتاتيب حمص",
+      "axis": "daily",
+      "also": [
+        "institutions"
+      ],
+      "period": "ottoman",
+      "topic": "طرائق التعلّم واحتفال الحي",
+      "scope": "كتاتيب أحياء حمص",
+      "summary": "يصف غازي مختار طليمات هيئة غرفة الكتّاب ومجلس القراءة، ثم احتفال الختمة الذي يجمع الأطفال وأهلهم والشيخ.",
+      "related": [
+        "bahiri-homs-schools-at-1902",
+        "homs-rushdiye-classes-1895",
+        "homs-street-games-found-materials"
+      ],
+      "focus": "أي صورة أو رواية مؤرخة تسمّي كتّابًا حمصيًا أقام الختمة؟",
+      "question": "homs-kuttab-recitation-khatma-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "room",
+          "title": "غرفة إلى جوار مسجد الحي",
+          "text": "يضع المقال الكتّاب في غرفة ملحقة بالمسجد، ويذكر الحصر أو الدكة الخشبية للأطفال ومقعد الشيخ. يظهر الموضع في النص جزءًا من الحي الذي يأتي منه المتعلمون.",
+          "refs": [
+            "jbhsc-tulaymat-homs-kuttab"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "reading",
+          "title": "ترتيب القراءة في المجلس",
+          "text": "يذكر طليمات البدء بأجزاء قصيرة مثل عمّ ثم تبارك، ويصف طريقة ترديد الآيات بعد الشيخ. ويعرض المثال هيئة تعليم تقوم على القراءة بصوت مسموع والتدرج في الحفظ والتجويد.",
+          "refs": [
+            "jbhsc-tulaymat-homs-kuttab"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "occasion",
+          "title": "الختمة وخروج المتعلمين",
+          "text": "يسمي المقال احتفال إتمام القراءة الختمة، ويذكر حضور الأهل والأطفال ولبس الثياب الجديدة. وتبقى خط سير الختمة والحي وزمن الاحتفال رهينة شاهد يعيّن مجلسًا بعينه.",
+          "refs": [
+            "jbhsc-tulaymat-homs-kuttab"
+          ],
+          "grade": "single"
+        }
+      ]
+    },
+    {
+      "id": "homs-street-games-found-materials",
+      "title": "الحصوات والبلاط والقماش في ألعاب الحارة بحمص",
+      "axis": "daily",
+      "also": [
+        "memory"
+      ],
+      "period": "modern",
+      "topic": "ألعاب الأطفال وصناعة أدواتها",
+      "scope": "حارات حمص وساحاتها",
+      "summary": "تحفظ رواية محلية أسماء ألعاب الحارة وأوصاف المواد التي كانت تُستعمل فيها، وتكشف صلة اللعب بالدار والساحة.",
+      "related": [
+        "homs-ramadan-qanaqat-droubi-akhras",
+        "homs-kuttab-recitation-khatma"
+      ],
+      "focus": "كيف تغيرت أسماء الألعاب وطرقها بين أحياء حمص وأجيالها؟",
+      "question": "homs-street-games-found-materials-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "small",
+          "title": "الحصوات ولعب اليد",
+          "text": "تذكر صحيفة العروبة لعبة الخمس حصوات ضمن ألعاب حمص التي تصنع أدواتها من مواد قريبة. يتيح تعيين اسم اللعبة مقابلة طرق اللعب التي قد تتغير من حي إلى آخر أو بين جيلين.",
+          "refs": [
+            "ouruba-homs-childhood-games"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "household",
+          "title": "عروس من بقايا الدار",
+          "text": "ينقل التقرير عن صنع عروس لعب من أغطية عبوات وقصاصات قماش وبلاستيك ملون. ويمثّل صنع اللعبة طبقة من العمل اليومي داخل البيت تسبق اللعب بها في البيئة الأسرية.",
+          "refs": [
+            "ouruba-homs-childhood-games"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "team",
+          "title": "ساحة الأحجار السبعة",
+          "text": "يصف النص رصّ قطع البلاط وتناوب فريقين على إسقاطها بالكرة وإعادة رصّها. يتطلب الدوران والتحرك ساحة تتسع للمنافسة، وهو مدخل للبحث عن علاقة اللعب بأفنية البيوت والساحات المفتوحة في أحياء المدينة.",
+          "refs": [
+            "ouruba-homs-childhood-games"
+          ],
+          "grade": "single"
+        }
+      ]
+    },
+    {
+      "id": "homs-baliqa-bus-station-1964-1965",
+      "title": "كراج باليقا وخط صافيتا في لقطات الستينيات",
+      "axis": "services",
+      "also": [
+        "urban"
+      ],
+      "period": "modern",
+      "topic": "مواقف الحافلات بين المدينة والريف",
+      "scope": "وسط حمص وكراج باليقا",
+      "summary": "تجمع الدراسة وصف صور شتاء ١٩٦٤ مع بطاقة حافلة من ١٩٦٥ لقراءة موضع الكراج واتجاه خدماته.",
+      "related": [
+        "homs-quwatli-street-1959-urban-axis",
+        "homs-tripoli-rail-1911"
+      ],
+      "focus": "أين إعلان خط حمص وصافيتا والدريكيش، ومتى ظهر عنوان كراج باليقا في الصحف؟",
+      "question": "homs-baliqa-bus-station-1964-1965-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "context",
+          "title": "السوق والساعة القديمة والكراج",
+          "text": "تصف مادة صور كانون الأول ١٩٦٤ الكراج قريبًا من السوق في مجموعة تتناول شارعَي القوتلي والحميدية. وتصف في ساحة الساعة القديمة لافتات تشير إلى جهات السير نحو لبنان ودمشق وحلب.",
+          "refs": [
+            "moogagate-homs-winter-1964-baliqa"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "vehicle",
+          "title": "حافلة في كراج وسط المدينة",
+          "text": "تحمل بطاقة صورة سنة ١٩٦٥ تعريف الحافلة على خط حمص وصافيتا والدريكيش. وتعين الكراج مكانًا للتصوير، وهو ما يفيد في ربط محطة داخل المدينة بخط نقل بين أكثر من بلدة.",
+          "refs": [
+            "syrmh-baliqa-bus-photo-1965"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "timetable",
+          "title": "الخط وتاريخ تشغيله",
+          "text": "يؤرخ الناشرون الصور بأزمان التقاطها أو التعريف بها. وتحتاج أوقات الرحلات وعدد الحافلات ومدة عمل الخط إلى إعلان انطلاق أو جدول من الشركة المشغلة.",
+          "refs": [
+            "moogagate-homs-winter-1964-baliqa",
+            "syrmh-baliqa-bus-photo-1965"
+          ],
+          "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-national-hospital-reopening-2018-2023",
+      "title": "عودة كتلة من مشفى حمص الوطني إلى الخدمة سنة ٢٠٢٣",
+      "axis": "services",
+      "also": [
+        "administration"
+      ],
+      "period": "recent",
+      "topic": "تاريخ مؤسسات الصحة في حمص",
+      "scope": "مشفى حمص الوطني ومبنى المخبر المركزي السابق",
+      "summary": "تتعقب الدراسة قيام الهيئة العامة وإعادة تأهيل كتلة في المشفى، وتفصل بين بداية التجربة وافتتاح الخدمة.",
+      "related": [
+        "anas-akhras-homs-september-2013",
+        "homs-governorate-decree-1936"
+      ],
+      "focus": "أين نص المرسوم ٣٤٠ ومحضر استلام كتلة المشفى؟",
+      "question": "homs-national-hospital-reopening-2018-2023-evidence",
+      "batch": 3,
+      "edition": 14,
+      "sections": [
+        {
+          "id": "decree",
+          "title": "هيئة عامة في رواية إدارة المشفى",
+          "text": "تربط إدارة المشفى صفة الهيئة العامة بالمرسوم ٣٤٠ لسنة ٢٠١٨ في حديثها الصحفي. ويتيح رقم المرسوم البحث عن الجريدة الرسمية وتعيين نطاقه ومدى اتصاله بالمبنى المعاد تأهيله.",
+          "refs": [
+            "syriahome-sana-homs-national-hospital-2023",
+            "feneks-homs-hospital-opening-2023"
+          ],
+          "grade": "single"
+        },
+        {
+          "id": "restart",
+          "title": "مبنى المخبر المركزي السابق",
+          "text": "يصف مدير الهيئة اختيار كتلة المخبر المركزي السابق لإعادة التأهيل، ووضعها في الخدمة التجريبية خلال نيسان ٢٠٢٣ وبدء العمل في العاشر من أيار. ويصف التقرير افتتاح الكتلة في إطار مؤسسي.",
+          "refs": [
+            "syriahome-sana-homs-national-hospital-2023",
+            "feneks-homs-hospital-opening-2023"
+          ],
+          "grade": "corroborated"
+        },
+        {
+          "id": "units",
+          "title": "حدود الكتلة عند افتتاحها",
+          "text": "يوثق التقرير وجود أقسام للإسعاف والتصوير والمخبر إلى جانب العيادات في الكتلة الافتتاحية. وتذكر تغطية أخرى مراكز صحية أعيد تأهيلها في الأحياء. يُطلب جدول استلام الأطوار التالية لفصل توقيت عمل كل مبنى.",
+          "refs": [
+            "syriahome-sana-homs-national-hospital-2023",
+            "feneks-homs-hospital-opening-2023"
           ],
           "grade": "unresolved"
         }
@@ -11301,6 +12503,223 @@
         "droubi-palace-architecture",
         "droubi-palace-visit"
       ]
+    },
+    {
+      "id": "husni-droubi-chamber-1935-evidence",
+      "title": "ما رقم المرسوم الذي سمّى حسني دروبي وأي غرفة يعيّنها رأسه؟",
+      "period": "mandate",
+      "summary": "يرد حسني دروبي ضمن قائمة تجار يقرن ناقلها عددًا منهم بمدينة حمص. وتحتاج صفة التعيين واسم الغرفة إلى مقابلة رأس المرسوم الأصلي.",
+      "next": "يُطلب فهرس مراسيم ١٩٣٥، ثم تُعاين صفحة التعيين وخانة الاسم. وتُفحص قوائم الغرف والجرائد بطريقتَي الرسم «دروبي» و«الدروبي».",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-husni-droubi-chamber-1935",
+        "federation-homs-commerce-chamber-directory",
+        "homs-chamber-trade-lists"
+      ]
+    },
+    {
+      "id": "homs-hamidiyya-six-mortgaged-shops-evidence",
+      "title": "أين تقع الدكاكين الستة وما تاريخ السند في الوثيقة ١٢؟",
+      "period": "ottoman",
+      "summary": "توثّق الإحالة القضائية ستة دكاكين في الحميدية. وتفتح قراءة تاريخين في المتن والحاشية سؤال زمن السند وتدوينه.",
+      "next": "تُطلب الصفحات ٢٥–٢٧ من السجل الرابع، وتُستخرج ألفاظ تاريخ السند وتاريخ الجلسة وحدود الدكاكين، ثم تُقابل بخرائط الأطروحة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-hamidiyya-six-shops",
+        "gueno-homs-urban-gardens-court-records",
+        "unhabitat-old-homs-map-2014"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-homs-early-studios-evidence",
+      "title": "أين كان المرسمان، ومتى يظهر معلّما الرسم في سجلات التجهيز الأولى؟",
+      "period": "modern",
+      "summary": "تربط مقابلة الفنان تعلّمه المبكر بالتجهيز الأولى وتقرأ المدينة من خلال مرسمين ورفاق كانوا يزورونه في بساتينها.",
+      "next": "تُراجع قوائم موظفي المدرسة وخرائط الأحياء وعناوين المحال. وتُبحث إفادات الفنان وأصدقائه المنشورة بحثًا عن شارع أو معلم يفصل المرسمين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aljasrah-ghayath-akhras-homs-studios"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-homs-group-kamel-2009-evidence",
+      "title": "أين قائمة أعمال معرض ٢٠٠٩ وبرامج العروض المشتركة الأولى لمجموعة حمص؟",
+      "period": "modern",
+      "summary": "تكشف تغطية المعرض ما قاله فنانو مجموعة حمص عن صداقتهم بالأخرس وتجربتهم في العرض المشترك، وتحفظ رد الأخرس في المناسبة.",
+      "next": "تُبحث دعوة صالة كامل ودليل الأعمال، وتُقابل تواريخ العروض المبكرة عند أكثر من عضو من المجموعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "discover-syria-homs-group-akhras-2009",
+        "atassi-ghayath-akhras-1993-docket"
+      ]
+    },
+    {
+      "id": "homs-maqbi-roof-stone-shops-evidence",
+      "title": "أي جزء سُقّف في أواخر القرن التاسع عشر وأين يقع في مخطط السوق؟",
+      "period": "mandate",
+      "summary": "يتيح وصف حديث للسوق المقبّي قراءة مكوناته وممرات المشاة. وتساعد لقطات السوق الحمصي المبكرة في صياغة أسئلة التعيين والتأريخ.",
+      "next": "يُطلب مخطط يرقم المخازن وملف إنشاء أو إصلاح، ثم يقابل اتجاه الصورة التاريخية بموضع المئذنة ومداخل الممر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-maqbi-market-structure",
+        "sana-homs-maqbi-market-chronology",
+        "bell-b131-homs-market"
+      ]
+    },
+    {
+      "id": "homs-topographic-maps-1934-1942-evidence",
+      "title": "أي معالم يمكن تعيينها في نسختَي اللوحة من ١٩٤١ و١٩٤٢؟",
+      "period": "mandate",
+      "summary": "توثق بطاقتان طبوغرافيتان لحمص تاريخ النسخ ومقياس الرسم. ويتيح ضبط الإصدار طلب الخريطة المناسبة لمقابلة حدود المباني والطرق.",
+      "next": "تُطلب صورتا اللوحتين وفق رقمَي الفهرس، وتُقابل حواشي الرسم ومفاتيحه قبل مقارنة العمران والسكك ومداخل المدينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awm-homs-sheet-1934-1941",
+        "awm-homs-sheet-1942",
+        "kassouha-homs-expansion-maps"
+      ]
+    },
+    {
+      "id": "homs-cadastre-levelling-register-345-evidence",
+      "title": "ما نقاط التسوية الظاهرة في الخرائط وما تاريخ كل لوحة؟",
+      "period": "mandate",
+      "summary": "يصف الجرد الفرنسي ملف تسوية مباشرة لمدينة حمص، ويحدد محتوياته وإحالة طلبه. وتظل أسماء نقاط القياس وحالة الخرائط مسائل معاينة.",
+      "next": "يُطلب البند ٣٤٥ من رصيد FR MAE 1AE/118 وتُسجل عناوين الخرائط وأرقامها والتواريخ المطبوعة عليها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "frmae-homs-cadastral-levelling-345",
+        "homs-governorate-decree-5-lr-1936"
+      ]
+    },
+    {
+      "id": "homs-bidaya-court-yearbook-layout-evidence",
+      "title": "هل بقيت الشعبتان في محكمة حمص حين انتقلت السالنامة إلى عمود واحد؟",
+      "period": "ottoman",
+      "summary": "تبيّن قراءة دفعات السالنامة تبدل عرض هيئة المحكمة. وتُبقي الدراسة وجود شعبتين أو استمرار العمل بهما مرتبطًا بنصوص الوظائف ومحاضر الدعاوى.",
+      "next": "تُقابل دفعات السالنامة ١٢ و١٥ و١٦ بالصفحات المشار إليها، وتُطلب ترويسات الدعاوى المدنية والجزائية في السنوات نفسها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-bidaya-court-yearbooks",
+        "gueno-hamidiyya-six-shops"
+      ]
+    },
+    {
+      "id": "homs-silk-qaysariyya-weaving-evidence",
+      "title": "أي رسم أو سجل يسمي باب قيسارية الحرير ويحدد الورشة المقابلة؟",
+      "period": "ottoman",
+      "summary": "ترد قيسارية الحرير في وصف موضع عمل نافذ إلى أسواق حمص. وتوضح دراسة النسيج صلة المتجر بالوساطة والمواد القادمة من الريف.",
+      "next": "تُعاين ص ١٨٨ عند الزهراوي وتُطلب وثائق المحال في سوق الحَبّ وتراجم المتعاملين مع القيسارية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-silk-qaysariyya"
+      ]
+    },
+    {
+      "id": "homs-headscarf-belt-weavers-oral-history-evidence",
+      "title": "أين محضر إعادة تشكيل النقابة وما الذي تحدده سجلات الأجور سنة ١٩٥٢؟",
+      "period": "modern",
+      "summary": "يجمع لقاء ١٩٨٩ تعريفًا بمكان العمل والآلات من واقع خبرة نسّاجين. وتضيف التغطية اللاحقة مسارًا للبحث في تاريخ النقابة.",
+      "next": "تُفحص وثائق اتحاد عمّال حمص والصحافة المحلية زمن الإضراب، وتُربط ألفاظ النول بمخطط أو نموذج محفوظ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-homs-headscarf-belt-weavers-1989",
+        "kassioun-homs-weaving-unions-retrospective"
+      ]
+    },
+    {
+      "id": "homs-waer-exhibition-city-2003-2017-evidence",
+      "title": "أين عقد العقار ومحضر التسليم الذي يعيّن شركة «أخرس وأبو خاطر»؟",
+      "period": "recent",
+      "summary": "يروي سجل غرفة تجارة حمص انتقال مبنى المعارض من الإنشاء إلى استعمال تعليمي ثم سوق مؤقت. ويحفظ اسم المقاول كما ورد في الرواية المؤسسية.",
+      "next": "تُقابل رواية الغرفة بنشرة تأسيس الشركة وعقد المقاولة إن أتيحا، وبأسماء المحال في الصور والإعلانات المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homschamber-exhibition-city-waer"
+      ]
+    },
+    {
+      "id": "homs-gardeners-irrigation-professional-organization-evidence",
+      "title": "أين يثبت دفتر أو سجل أسماء نوبات السقاية في أحد أزوار حمص؟",
+      "period": "modern",
+      "summary": "يعيّن تييري بواسيير دور تنظيم البستانيين في إدارة شبكة الري، وتتيح دراسة السجلات مقاربة حدود الاستمرار بين عصرين.",
+      "next": "تُقابل فقرة التنظيم المهني بخريطة بواسيير للأزوار ويُبحث عن سجل مؤرخ لقسمة المياه أو صيانة ساقية بعينها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "boissiere-gardens",
+        "gueno-homs-urban-gardens-court-records",
+        "orontes-atlas-homs-hama-irrigation"
+      ]
+    },
+    {
+      "id": "homs-ittihad-scientific-school-merger-1915-1916-evidence",
+      "title": "ما تاريخ محضر الاندماج وقرار تحويل المدرسة إلى تجهيز حكومي؟",
+      "period": "mandate",
+      "summary": "يذكر عبد الحميد الحراكي سنة ١٩١٥ للاندماج فيما تذكر طبعة موسى ناصر سنة ١٩١٦، ويستمر اختلاف التواريخ عند وصف التحول إلى مدرسة رسمية.",
+      "next": "تُطلب إعلانات التسجيل ومحاضر المدرستين بين ١٩١٥ و١٩١٩ وتُقابل التحولات في الإدارة والبرنامج والتسمية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nasser-homs-school-merger-pages-157-158",
+        "homs-municipal-haraki-medal-1937",
+        "syrmh-homs-preparatory-school-directors"
+      ]
+    },
+    {
+      "id": "homs-douha-mimas-license-1933-evidence",
+      "title": "أين موافقة الترخيص، ومتى حملت الفرقة اسم النادي على أول برنامج؟",
+      "period": "mandate",
+      "summary": "يروي مراد السباعي توسع فرقة دوحة الميماس وتقديم طلب للترخيص باسم مظهر طلبيات. ويذكر رئيس النادي وجيه الحافظ سنة التأسيس في حديث صحفي لاحق.",
+      "next": "تُبحث سجلات الداخلية وإعلانات العروض في صحافة حمص، وتُفهرس الدعوة أو البرنامج من التاريخ والجهة الناشرة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awu-murad-sibai-douha-mimas-interview",
+        "thawra-douha-mimas-chair-account"
+      ]
+    },
+    {
+      "id": "homs-kuttab-recitation-khatma-evidence",
+      "title": "أي صورة أو رواية مؤرخة تسمّي كتّابًا حمصيًا أقام الختمة؟",
+      "period": "ottoman",
+      "summary": "يصف غازي مختار طليمات هيئة غرفة الكتّاب ومجلس القراءة، ثم احتفال الختمة الذي يجمع الأطفال وأهلهم والشيخ.",
+      "next": "تُفحص يوميات الأهالي وصور الكتاتيب وتعليقاتها، وتُسجل علاقة كل صورة بالمناسبة والجيل الذي شهدها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jbhsc-tulaymat-homs-kuttab"
+      ]
+    },
+    {
+      "id": "homs-street-games-found-materials-evidence",
+      "title": "كيف تغيرت أسماء الألعاب وطرقها بين أحياء حمص وأجيالها؟",
+      "period": "modern",
+      "summary": "تحفظ رواية محلية أسماء ألعاب الحارة وأوصاف المواد التي كانت تُستعمل فيها، وتكشف صلة اللعب بالدار والساحة.",
+      "next": "تُقابل روايات مؤرخة من حيّين على الأقل، مع تسجيل اسم كل لعبة وأدواتها وحدود ما يتذكره الراوي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-childhood-games"
+      ]
+    },
+    {
+      "id": "homs-baliqa-bus-station-1964-1965-evidence",
+      "title": "أين إعلان خط حمص وصافيتا والدريكيش، ومتى ظهر عنوان كراج باليقا في الصحف؟",
+      "period": "modern",
+      "summary": "تجمع الدراسة وصف صور شتاء ١٩٦٤ مع بطاقة حافلة من ١٩٦٥ لقراءة موضع الكراج واتجاه خدماته.",
+      "next": "تُراجع إعلانات الحافلات المحفوظة ودفاتر محطات الركوب وظهر الصور، وتُقابل أسماء المحطات على خارطة المدينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "moogagate-homs-winter-1964-baliqa",
+        "syrmh-baliqa-bus-photo-1965"
+      ]
+    },
+    {
+      "id": "homs-national-hospital-reopening-2018-2023-evidence",
+      "title": "أين نص المرسوم ٣٤٠ ومحضر استلام كتلة المشفى؟",
+      "period": "recent",
+      "summary": "تتعقب الدراسة قيام الهيئة العامة وإعادة تأهيل كتلة في المشفى، وتفصل بين بداية التجربة وافتتاح الخدمة.",
+      "next": "يُطلب نص المرسوم في الجريدة الرسمية وملف استلام أعمال التأهيل حتى يتعيّن نطاق الهيئة وتاريخ فتح كل جزء.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syriahome-sana-homs-national-hospital-2023",
+        "feneks-homs-hospital-opening-2023"
+      ]
     }
   ],
   "releases": [
@@ -11368,6 +12787,11 @@
       "edition": 13,
       "count": 14,
       "notes": "قوبلت دعوتا معرض غياث الأخرس بقيد أتاسي، ودرس الأرشيف نداء أنس الأخرس وأربعة أسماء من الدروبي في قائمة الإصلاح الزراعي. واكتملت حصة الآثار في الدفعة الثالثة، مع دراسات في كل محور من محاورها العشرة. وقوبلت الواجهتان المصورتان، فتحققت صيغة «دمشق ١٩٩٣» المطبوعة على كلتيهما."
+    },
+    {
+      "edition": 14,
+      "count": 18,
+      "notes": "اكتملت الدفعة الثالثة بخمسين دراسة موزعة بحسب الحصص العشر. تناول الإصدار مرسمي غياث الأخرس ومعرض مجموعة حمص، واسم حسني دروبي في قائمة تجارية مؤرخة إلى ١٩٣٥، وأعمال المساحة والمحكمة والأسواق والمدارس والنقل."
     }
   ]
 }

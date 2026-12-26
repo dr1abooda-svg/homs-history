@@ -1036,5 +1036,77 @@
       "homs"
     ],
     "where": "جوار حمص"
+  },
+  {
+    "id": "homs-group-tribute-akhras-2009",
+    "title": "معرض مجموعة حمص تحيةً لغياث الأخرس",
+    "date": "٢٨ آذار–١٢ نيسان ٢٠٠٩ بحسب الدعوة",
+    "sort": 2009.24,
+    "precision": "range",
+    "period": "modern",
+    "axis": "memory",
+    "topic": "ذاكرة الجماعات التشكيلية",
+    "description": "تسجل تغطية المعرض المدة وأسماء خمسة فنانين مشاركين.",
+    "source": "discover-syria-homs-group-akhras-2009",
+    "where": "صالة كامل في دمشق",
+    "places": [],
+    "article": "ghayath-akhras-homs-group-kamel-2009",
+    "question": "ghayath-akhras-homs-group-kamel-2009-evidence",
+    "until": 2009
+  },
+  {
+    "id": "homs-douha-mimas-license-november-1933",
+    "title": "موافقة ترخيص نادي دوحة الميماس",
+    "date": "تشرين الثاني ١٩٣٣ في شهادة السباعي",
+    "sort": 1933.87,
+    "precision": "month",
+    "period": "mandate",
+    "axis": "institutions",
+    "topic": "تأسيس الجمعيات الفنية",
+    "description": "يذكر السباعي تقديم الطلب باسم مظهر طلبيات وموافقة وزير الداخلية.",
+    "source": "awu-murad-sibai-douha-mimas-interview",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-douha-mimas-license-1933",
+    "question": "homs-douha-mimas-license-1933-evidence"
+  },
+  {
+    "id": "homs-national-hospital-opening-may-2023",
+    "title": "فتح كتلة من المشفى الوطني",
+    "date": "١٠ أيار ٢٠٢٣ في تصريح إدارة المشفى",
+    "sort": 2023.35,
+    "precision": "day",
+    "period": "recent",
+    "axis": "services",
+    "topic": "تاريخ مؤسسات الصحة في حمص",
+    "description": "أعيد تجهيز مبنى المخبر المركزي السابق ثم بدأ التشغيل الفعلي في أيار.",
+    "source": "syriahome-sana-homs-national-hospital-2023",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-national-hospital-reopening-2018-2023",
+    "question": "homs-national-hospital-reopening-2018-2023-evidence",
+    "iso": "2023-05-10"
+  },
+  {
+    "id": "homs-waer-exhibition-building-received-2011",
+    "title": "استلام مبنى المعارض في الوعر",
+    "date": "نهاية ٢٠١١ بحسب غرفة التجارة",
+    "sort": 2011.99,
+    "precision": "approx",
+    "period": "recent",
+    "axis": "trade",
+    "topic": "نشأة مكان للتجارة وتبدل استعماله",
+    "description": "تفصل الغرفة الاستلام عن بدء العمل بوصفه مركز امتحان ثم سوقًا مؤقتًا.",
+    "source": "homschamber-exhibition-city-waer",
+    "where": "الوعر",
+    "places": [
+      "homs-waer-exhibition-ground"
+    ],
+    "article": "homs-waer-exhibition-city-2003-2017",
+    "question": "homs-waer-exhibition-city-2003-2017-evidence"
   }
 ]

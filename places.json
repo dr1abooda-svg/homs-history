@@ -146,7 +146,25 @@
       "homs-ramadan-qanaqat-droubi-akhras",
       "homs-mandate-post-homs-alexandrette",
       "homs-governorate-decree-1936",
-      "homs-khan-abdulhamid-droubi-bab-houd"
+      "homs-khan-abdulhamid-droubi-bab-houd",
+      "husni-droubi-chamber-1935",
+      "homs-hamidiyya-six-mortgaged-shops",
+      "ghayath-akhras-homs-early-studios",
+      "ghayath-akhras-homs-group-kamel-2009",
+      "homs-maqbi-roof-stone-shops",
+      "homs-topographic-maps-1934-1942",
+      "homs-cadastre-levelling-register-345",
+      "homs-bidaya-court-yearbook-layout",
+      "homs-silk-qaysariyya-weaving",
+      "homs-headscarf-belt-weavers-oral-history",
+      "homs-waer-exhibition-city-2003-2017",
+      "homs-gardeners-irrigation-professional-organization",
+      "homs-ittihad-scientific-school-merger-1915-1916",
+      "homs-douha-mimas-license-1933",
+      "homs-kuttab-recitation-khatma",
+      "homs-street-games-found-materials",
+      "homs-baliqa-bus-station-1964-1965",
+      "homs-national-hospital-reopening-2018-2023"
     ],
     "sources": [
       "yaqut-homs",
@@ -353,7 +371,32 @@
       "zaman-homs-ramadan-qanaqat",
       "parenti-homs-alexandrette-post-cover",
       "smithsonian-homs-cover-1920",
-      "homs-governorate-decree-5-lr-1936"
+      "homs-governorate-decree-5-lr-1936",
+      "syrmh-husni-droubi-chamber-1935",
+      "federation-homs-commerce-chamber-directory",
+      "gueno-hamidiyya-six-shops",
+      "aljasrah-ghayath-akhras-homs-studios",
+      "discover-syria-homs-group-akhras-2009",
+      "sana-homs-maqbi-market-structure",
+      "sana-homs-maqbi-market-chronology",
+      "awm-homs-sheet-1934-1941",
+      "awm-homs-sheet-1942",
+      "frmae-homs-cadastral-levelling-345",
+      "gueno-homs-bidaya-court-yearbooks",
+      "gueno-homs-silk-qaysariyya",
+      "zmo-homs-headscarf-belt-weavers-1989",
+      "kassioun-homs-weaving-unions-retrospective",
+      "homschamber-exhibition-city-waer",
+      "nasser-homs-school-merger-pages-157-158",
+      "syrmh-homs-preparatory-school-directors",
+      "awu-murad-sibai-douha-mimas-interview",
+      "thawra-douha-mimas-chair-account",
+      "jbhsc-tulaymat-homs-kuttab",
+      "ouruba-homs-childhood-games",
+      "moogagate-homs-winter-1964-baliqa",
+      "syrmh-baliqa-bus-photo-1965",
+      "syriahome-sana-homs-national-hospital-2023",
+      "feneks-homs-hospital-opening-2023"
     ],
     "questions": [
       "aboud-prints",
@@ -478,7 +521,25 @@
       "homs-ramadan-qanaqat-droubi-akhras-evidence",
       "homs-mandate-post-homs-alexandrette-evidence",
       "homs-governorate-decree-1936-evidence",
-      "homs-khan-abdulhamid-droubi-bab-houd-evidence"
+      "homs-khan-abdulhamid-droubi-bab-houd-evidence",
+      "husni-droubi-chamber-1935-evidence",
+      "homs-hamidiyya-six-mortgaged-shops-evidence",
+      "ghayath-akhras-homs-early-studios-evidence",
+      "ghayath-akhras-homs-group-kamel-2009-evidence",
+      "homs-maqbi-roof-stone-shops-evidence",
+      "homs-topographic-maps-1934-1942-evidence",
+      "homs-cadastre-levelling-register-345-evidence",
+      "homs-bidaya-court-yearbook-layout-evidence",
+      "homs-silk-qaysariyya-weaving-evidence",
+      "homs-headscarf-belt-weavers-oral-history-evidence",
+      "homs-waer-exhibition-city-2003-2017-evidence",
+      "homs-gardeners-irrigation-professional-organization-evidence",
+      "homs-ittihad-scientific-school-merger-1915-1916-evidence",
+      "homs-douha-mimas-license-1933-evidence",
+      "homs-kuttab-recitation-khatma-evidence",
+      "homs-street-games-found-materials-evidence",
+      "homs-baliqa-bus-station-1964-1965-evidence",
+      "homs-national-hospital-reopening-2018-2023-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1482,5 +1543,130 @@
     "lat": null,
     "lon": null,
     "reference": null
+  },
+  {
+    "id": "homs-baghtasiyya",
+    "name": "البغطاسية",
+    "aliases": [
+      "حي البغطاسية"
+    ],
+    "kind": "حي",
+    "description": "تسمي مقابلة غياث الأخرس البغطاسية موضع مرسمه الأول، قبل انتقاله إلى مكان قريب من البساتين.",
+    "precision": "تعيين نصي بالحي. بقي عنوان المرسم وحدوده قيد التحقيق.",
+    "area": "city",
+    "articles": [
+      "ghayath-akhras-homs-early-studios"
+    ],
+    "sources": [
+      "aljasrah-ghayath-akhras-homs-studios"
+    ],
+    "questions": [
+      "ghayath-akhras-homs-early-studios-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-hamidiyya-shops",
+    "name": "الحميدية ودكاكينها على طرف السور الشمالي",
+    "aliases": [
+      "الحميدية",
+      "محلة الحميدية"
+    ],
+    "kind": "محلة",
+    "description": "يضع نشر سجلات محكمة حمص الدكاكين الستة في المحلة، وتعيّن شهادة النذاف ودعبول الحميدية في سياق أنوال النسيج.",
+    "precision": "تعيين على مستوى المحلة في روايتين من زمنين مختلفين.",
+    "area": "city",
+    "articles": [
+      "homs-hamidiyya-six-mortgaged-shops",
+      "homs-headscarf-belt-weavers-oral-history"
+    ],
+    "sources": [
+      "gueno-hamidiyya-six-shops",
+      "gueno-homs-urban-gardens-court-records",
+      "unhabitat-old-homs-map-2014",
+      "zmo-homs-headscarf-belt-weavers-1989",
+      "kassioun-homs-weaving-unions-retrospective"
+    ],
+    "questions": [
+      "homs-hamidiyya-six-mortgaged-shops-evidence",
+      "homs-headscarf-belt-weavers-oral-history-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-waer-exhibition-ground",
+    "name": "مدينة المعارض في الوعر",
+    "aliases": [
+      "أرض المعارض",
+      "العقار ٥٠٢ حمص الجديدة"
+    ],
+    "kind": "مرفق تجاري",
+    "description": "تحدد غرفة التجارة العقار ٥٠٢ في حمص الجديدة وتعرض أطوار استعمال الصالات.",
+    "precision": "تعيين بالعقار بحسب سجل الغرفة. يُطلب مخطط العقار.",
+    "area": "city",
+    "articles": [
+      "homs-waer-exhibition-city-2003-2017"
+    ],
+    "sources": [
+      "homschamber-exhibition-city-waer"
+    ],
+    "questions": [
+      "homs-waer-exhibition-city-2003-2017-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-baliqa-station",
+    "name": "كراج باليقا",
+    "aliases": [
+      "كراج باليقا وسط حمص"
+    ],
+    "kind": "محطة حافلات",
+    "description": "تذكر تعليقات الصور الكراج في وسط حمص، وترتبط إحدى الصور بخط حمص وصافيتا والدريكيش.",
+    "precision": "تعيين بالنص المصاحب للصور. بقي تحديد حدود الكراج في المخطط.",
+    "area": "city",
+    "articles": [
+      "homs-baliqa-bus-station-1964-1965"
+    ],
+    "sources": [
+      "moogagate-homs-winter-1964-baliqa",
+      "syrmh-baliqa-bus-photo-1965"
+    ],
+    "questions": [
+      "homs-baliqa-bus-station-1964-1965-evidence"
+    ],
+    "lat": null,
+    "lon": null
+  },
+  {
+    "id": "homs-maqbi-market",
+    "name": "السوق المقبّي",
+    "aliases": [
+      "السوق المسقوف",
+      "سوق المقبّي"
+    ],
+    "kind": "سوق",
+    "description": "تذكر أوصاف السوق سقفًا خشبيًا وممرًا مرصوفًا بالحجر الأسود واتصالًا بأسواق متخصصة.",
+    "precision": "تعيين في أوصاف الأسواق القديمة. يُطلب مخطط يعيّن المداخل والمخازن.",
+    "area": "city",
+    "articles": [
+      "homs-maqbi-roof-stone-shops",
+      "homs-silk-qaysariyya-weaving"
+    ],
+    "sources": [
+      "sana-homs-maqbi-market-structure",
+      "sana-homs-maqbi-market-chronology",
+      "bell-b131-homs-market",
+      "gueno-homs-silk-qaysariyya"
+    ],
+    "questions": [
+      "homs-maqbi-roof-stone-shops-evidence",
+      "homs-silk-qaysariyya-weaving-evidence"
+    ],
+    "lat": null,
+    "lon": null
   }
 ]
