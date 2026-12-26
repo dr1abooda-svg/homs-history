@@ -3,9 +3,10 @@
     {
       "section": "history",
       "id": "aboud-atallah-edition",
-      "text": "عرّف نهاد منير سمعان برزق الله نعمة الله عبود ونسبه إلى أسرة عبود الحمصية. وأحال إلى تذكار أثناسيوس عطالله المطبوع في مطبعة جريدة حمص سنة ١٩١١.",
+      "text": "ينسب نهاد منير سمعان رزق الله نعمة الله عبود إلى أسرة عبود الحمصية. وقوبلت إحالة الحاشية إلى اسم المؤلف وسنة الطبع بصفحة العنوان التي تحمل اسمه واسم مطبعة حمص وسنة ١٩١١.",
       "refs": [
-        "atallah-diaries-aboud"
+        "atallah-diaries-aboud",
+        "jubilee-title"
       ],
       "assessment": {
         "grade": "single",
@@ -14,9 +15,14 @@
             "source": "atallah-diaries-aboud",
             "type": "text",
             "locator": "ص ٤٩، المتن والحاشية ٢"
+          },
+          {
+            "source": "jubilee-title",
+            "type": "original",
+            "locator": "صفحة العنوان، ص ٧ الرقمية"
           }
         ],
-        "gap": "تُطلب صورة طبعة ١٩١١ من التذكار، والمدخل الحديث شاهد على النسبة.",
+        "gap": "تثبت الطبعة اسم المؤلف والطبع. وتظلّ حاشية المحقق شاهد النسبة العائلية في هذه القراءة.",
         "question": "aboud-prints"
       }
     },
@@ -38,6 +44,24 @@
         ],
         "gap": "تحتاج صيغة الخبر وتاريخه إلى العدد المذكور.",
         "question": "aboud-prints"
+      }
+    },
+    {
+      "id": "aboud-title-page",
+      "section": "history",
+      "text": "تثبت صفحة العنوان تأليف رزق الله نعمة الله عبود لكتاب «تذكار اليوبيل»، والطبع بمطبعة حمص سنة ١٩١١.",
+      "refs": [
+        "jubilee-title"
+      ],
+      "assessment": {
+        "grade": "original",
+        "witnesses": [
+          {
+            "source": "jubilee-title",
+            "type": "original",
+            "locator": "صفحة العنوان، ص ٧ الرقمية"
+          }
+        ]
       }
     }
   ],

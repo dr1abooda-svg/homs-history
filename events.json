@@ -210,5 +210,90 @@
     "source": "atallah-diaries-samman",
     "article": "samman-school-and-qattina",
     "precision": "month"
+  },
+  {
+    "id": "printing-gift-letter",
+    "sort": 1908,
+    "date": "أيلول ١٩٠٨ بحسب تذكار اليوبيل",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "رسالة هبة",
+    "title": "رسالة بشارة عيسى محرداوي بشأن المطبعة",
+    "description": "ينقل عبود خبر الرسالة ووجه صرف الريع الذي رجاه الواهب.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "source": "jubilee-press-donation",
+    "article": "diaspora-printing-gift",
+    "precision": "month"
+  },
+  {
+    "id": "printing-permits-arrival",
+    "sort": 1909,
+    "date": "١٩ أيار ١٩٠٩ في رواية عبود",
+    "period": "mandate",
+    "axis": "daily",
+    "topic": "رخصة طباعة",
+    "title": "وصول رخصتَي جريدة حمص والمطبعة",
+    "description": "يفصل تاريخ الوصول عن خبر بداية تداول الأعداد.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "source": "jubilee-press-opening",
+    "article": "homs-paper-permits-and-first-issue",
+    "precision": "year"
+  },
+  {
+    "id": "boarding-school-society",
+    "sort": 1908,
+    "date": "١٩٠٨ بحسب تذكار اليوبيل",
+    "period": "mandate",
+    "axis": "urban",
+    "topic": "جمعية تعليمية",
+    "title": "تأسيس جمعية المدرسة العالية",
+    "description": "يؤخذ التاريخ من فقرة قيام الجمعية، وتبقى دراسة تأريخ البناء مسألة مستقلة.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "source": "jubilee-boarding-society",
+    "article": "boarding-school-association",
+    "precision": "year"
+  },
+  {
+    "id": "homs-orphanage-admissions",
+    "sort": 1906,
+    "date": "١٥ أيلول ١٩٠٦ في خبر عبود",
+    "period": "ottoman",
+    "axis": "services",
+    "topic": "توسعة ميتم",
+    "title": "دفعة قبول إضافية في ميتم البنات",
+    "description": "يَعدّ عبود عشر مقبولات إضافيات، ويذكر التعليم مع الإيواء.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "source": "jubilee-orphans",
+    "article": "homs-girls-orphanage",
+    "precision": "year"
+  },
+  {
+    "id": "econ-customs-society",
+    "sort": 1896,
+    "date": "١٨٩٦ بحسب الكتاب",
+    "period": "ottoman",
+    "axis": "daily",
+    "topic": "جمعية محلية",
+    "title": "قيام جمعية الاقتصاد في العوائد",
+    "description": "يربط عبود قيامها بمحاولة مراجعة الإنفاق في الأفراح والمآتم.",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص في المصدر",
+    "source": "jubilee-customs-society",
+    "article": "economy-in-customs-society",
+    "precision": "year"
   }
 ]

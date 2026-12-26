@@ -25,7 +25,17 @@
       "makki-coffee",
       "clock-square-memory",
       "aboud-and-atallah",
-      "samman-school-and-qattina"
+      "samman-school-and-qattina",
+      "homs-paper-permits-and-first-issue",
+      "diaspora-printing-gift",
+      "elian-society-bab-sbaa",
+      "homs-girls-orphanage",
+      "boarding-school-association",
+      "rural-schools-of-homs",
+      "homs-textile-improvement-company",
+      "economy-in-customs-society",
+      "homs-citadel-basalt-and-limestone",
+      "hims-pre-reform-copper"
     ],
     "sources": [
       "yaqut-homs",
@@ -37,11 +47,34 @@
       "atallah-diaries-aboud",
       "atallah-diaries-samman",
       "atallah-diaries-ibrahim",
-      "atallah-diaries-welcome"
+      "atallah-diaries-welcome",
+      "ottoman-homs-press-permits",
+      "jubilee-press-opening",
+      "homs-press-talk",
+      "jubilee-press-donation",
+      "jubilee-boarding-society",
+      "jubilee-charity-elian",
+      "jubilee-orphans",
+      "jubilee-rural-education",
+      "jubilee-textile-society",
+      "jubilee-customs-society",
+      "homs-citadel-fieldwork",
+      "hims-coin-uvic",
+      "hims-fals-fitzwilliam"
     ],
     "questions": [
       "aboud-prints",
-      "samman-branches"
+      "samman-branches",
+      "homs-first-issue-original",
+      "press-donation-document",
+      "elian-society-register",
+      "homs-orphanage-register",
+      "boarding-school-inscription",
+      "rural-schools-source-ledgers",
+      "homs-textile-company-ledgers",
+      "economy-in-customs-statutes",
+      "homs-citadel-limestone-provenance",
+      "hims-copper-mint-and-findspot"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -59,13 +92,16 @@
     "reference": "https://mapcarta.com/N10050419913",
     "description": "موضع القلعة كما يرد في الدليل المعاصر، مع بقاء موضع المصوّر الدقيق في التحقيق.",
     "articles": [
-      "castle-view"
+      "castle-view",
+      "homs-citadel-basalt-and-limestone"
     ],
     "sources": [
-      "matson-castle"
+      "matson-castle",
+      "homs-citadel-fieldwork"
     ],
     "questions": [
-      "castle-direction"
+      "castle-direction",
+      "homs-citadel-limestone-provenance"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -243,5 +279,34 @@
     ],
     "area": "city",
     "precision": "موضع المعلم في الدليل المعاصر."
+  },
+  {
+    "id": "lake-qattina",
+    "name": "بحيرة قطّينة",
+    "aliases": [
+      "بحيرة حمص",
+      "بحيرة قطينة",
+      "Lake Homs",
+      "Lake Qattinah"
+    ],
+    "kind": "بحيرة",
+    "lat": 34.63996,
+    "lon": 36.56724,
+    "reference": "https://mapcarta.com/12677486",
+    "description": "نقطة للبحيرة جنوب غربي حمص في دليل الأماكن. وهي ليست إحداثية موضع السدّ؛ تتناول دراسة السدّ أطوار المنشأة عند البحيرة.",
+    "articles": [
+      "qattina-dam-phases",
+      "upper-orontes-tells-and-offsite"
+    ],
+    "sources": [
+      "qattina-dam-ads",
+      "homs-archaeology-lev-2005"
+    ],
+    "questions": [
+      "qattina-dam-building-date",
+      "upper-orontes-survey-coverage"
+    ],
+    "area": "near",
+    "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
   }
 ]

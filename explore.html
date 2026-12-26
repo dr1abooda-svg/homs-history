@@ -49,14 +49,14 @@
       data-kind="مدينة" data-area="city" data-lat="34.7333" data-lon="36.7167" data-radius="0" data-search="حِمْص Homs Hims Ḥimṣ Emesa إيميسا">
         <a href="place-homs.html">حمص</a>
         <span>مدينة · نقطة تمثيلية</span>
-        <span>الملفات · ١٠</span>
+        <span>الملفات · ٢٠</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="homs" hidden>أحداث حمص</button>
       </div><div class="place-chip" data-place="citadel"
       data-kind="معلم" data-area="city" data-lat="34.72344" data-lon="36.71441" data-radius="0" data-search="قلعة حمص Homs Citadel">
         <a href="place-citadel.html">قلعة حمص</a>
         <span>معلم · نقطة تمثيلية</span>
-        <span>الملفات · ١</span>
+        <span>الملفات · ٢</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="citadel" hidden>أحداث قلعة حمص</button>
       </div><div class="place-chip" data-place="khalid-mosque"
@@ -108,6 +108,13 @@
         <span>الملفات · ١</span>
         <button type="button" class="locate" hidden>حدّد على الخريطة</button>
         <button type="button" data-select-place="new-clock" hidden>أحداث الساعة الجديدة</button>
+      </div><div class="place-chip" data-place="lake-qattina"
+      data-kind="بحيرة" data-area="near" data-lat="34.63996" data-lon="36.56724" data-radius="0" data-search="بحيرة حمص بحيرة قطينة Lake Homs Lake Qattinah">
+        <a href="place-lake-qattina.html">بحيرة قطّينة</a>
+        <span>بحيرة · نقطة تمثيلية</span>
+        <span>الملفات · ٢</span>
+        <button type="button" class="locate" hidden>حدّد على الخريطة</button>
+        <button type="button" data-select-place="lake-qattina" hidden>أحداث بحيرة قطّينة</button>
       </div></div>
   </section>
   <section class="timeline" aria-labelledby="timeline-heading">
@@ -115,13 +122,13 @@
     <p>تُرتّب الفترات بحسب بدايتها والتقديرات في موضعها التقريبي. راجع تاريخ الشاهد أسفل كل واقعة. اختر مرشّحًا أو اجمع بين أكثر من واحد.</p>
     <button type="button" id="reset-timeline" class="map-event" hidden>أظهر كل الأحداث</button>
     <div id="timeline-filters" class="timeline-filters" hidden>
-      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="nuri-mosque">الجامع النوري</option><option value="mahatta">المحطّة</option><option value="new-clock">الساعة الجديدة</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
+      <label>المكان<select id="event-place"><option value="">جميع المواضع</option><option value="homs">حمص</option><option value="citadel">قلعة حمص</option><option value="khalid-mosque">جامع خالد بن الوليد</option><option value="baba-amr">بابا عمرو</option><option value="orontes">العاصي</option><option value="husayni-house">بيت مصطفى باشا الحسيني</option><option value="nuri-mosque">الجامع النوري</option><option value="mahatta">المحطّة</option><option value="new-clock">الساعة الجديدة</option><option value="lake-qattina">بحيرة قطّينة</option><option value="regional">نطاقات أوسع أو غير معيّنة</option></select></label>
       <label>الفترة<select id="event-period"><option value="">كل الفترات</option><option value="ancient">العصور القديمة</option><option value="late-antique">العصر الكلاسيكي المتأخّر</option><option value="early-islamic">الفتح والجند</option><option value="medieval">العصور الوسطى</option><option value="ottoman">العهد العثماني</option><option value="mandate">أواخر العهد العثماني والانتداب</option><option value="modern">من الاستقلال إلى ٢٠١٠</option><option value="recent">منذ ٢٠١١</option></select></label>
-      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="people">الأسر والأعلام</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option><option value="memory">السكان والهجرة والذاكرة</option></select></label>
+      <label>المحور<select id="event-axis"><option value="">كل المحاور</option><option value="urban">الأحياء والعمران</option><option value="people">الأسر والأعلام</option><option value="archaeology">الآثار والعمارة</option><option value="water">العاصي والبساتين والريف</option><option value="trade">الحرف والأسواق والتجارة</option><option value="institutions">العلم ودور العبادة والأوقاف</option><option value="daily">الفنون والحياة اليومية</option><option value="services">النقل والمرافق والصحة</option><option value="memory">السكان والهجرة والذاكرة</option></select></label>
       <label>من سنة ميلادية<input type="number" id="event-from" inputmode="numeric"></label>
       <label>إلى سنة ميلادية<input type="number" id="event-to" inputmode="numeric"></label>
       <label>دقّة التاريخ<select id="event-precision"><option value="">كل التواريخ</option><option value="day">يوم محدد</option><option value="month">شهر</option><option value="year">سنة</option><option value="range">فترة</option><option value="approx">تقدير</option><option value="disputed">تاريخ مختلف عليه</option></select></label>
-      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option><option>سكّ النقد</option><option>شهادة شفويّة</option><option>طباعة</option><option>قرار مدرسة</option></select></label>
+      <label>الموضوع<select id="event-topic"><option value="">كل الموضوعات</option><option>لحظة تصوير</option><option>صورة</option><option>نشر</option><option>سكّ النقد</option><option>شهادة شفويّة</option><option>طباعة</option><option>قرار مدرسة</option><option>رسالة هبة</option><option>رخصة طباعة</option><option>جمعية تعليمية</option><option>توسعة ميتم</option><option>جمعية محلية</option></select></label>
     </div>
     <p id="timeline-status" role="status" hidden></p>
     <div class="event-stream"><article class="event" id="event-emesa-types" data-places="homs"
@@ -148,6 +155,18 @@
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-econ-customs-society" data-places="homs"
+    data-start="1896" data-end="1896" data-periods="ottoman" data-axis="daily" data-precision="year" data-period="ottoman" data-topic="جمعية محلية">
+    <p class="event-date">١٨٩٦ بحسب الكتاب · سنة</p>
+    <span>الفنون والحياة اليومية</span>
+    <h3>قيام جمعية الاقتصاد في العوائد</h3><p>يربط عبود قيامها بمحاولة مراجعة الإنفاق في الأفراح والمآتم.</p>
+    <p class="record-meta">حمص في المصدر · جمعية محلية</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩١١، تاريخ طبع الكتاب<br><a href="source-jubilee-customs-society.html">جمعية الاقتصاد في العوائد واجتماعاتها</a></li>
+      <li><a href="article-economy-in-customs-society.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
   </article><article class="event" id="event-castle-image" data-places="citadel"
     data-start="1900" data-end="1920" data-periods="mandate" data-axis="urban" data-precision="range" data-period="mandate" data-topic="لحظة تصوير">
     <p class="event-date">نحو ١٩٠٠–١٩٢٠ · فترة</p>
@@ -169,6 +188,54 @@
     <ul class="citations">
       <li>تاريخ الشاهد · نحو ١٩٠٠–١٩٢٠<br><a href="source-matson-mosque.html">صورة جامع خالد بن الوليد في مجموعة ماتسون</a></li>
       <li><a href="article-mosque-photographs.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-homs-orphanage-admissions" data-places="homs"
+    data-start="1906" data-end="1906" data-periods="ottoman" data-axis="services" data-precision="year" data-period="ottoman" data-topic="توسعة ميتم">
+    <p class="event-date">١٥ أيلول ١٩٠٦ في خبر عبود · سنة</p>
+    <span>النقل والمرافق والصحة</span>
+    <h3>دفعة قبول إضافية في ميتم البنات</h3><p>يَعدّ عبود عشر مقبولات إضافيات، ويذكر التعليم مع الإيواء.</p>
+    <p class="record-meta">حمص في المصدر · توسعة ميتم</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩١١، تاريخ طبع الكتاب<br><a href="source-jubilee-orphans.html">المأوى والتعليم للبنات اليتيمات في حمص</a></li>
+      <li><a href="article-homs-girls-orphanage.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-boarding-school-society" data-places="homs"
+    data-start="1908" data-end="1908" data-periods="mandate" data-axis="urban" data-precision="year" data-period="mandate" data-topic="جمعية تعليمية">
+    <p class="event-date">١٩٠٨ بحسب تذكار اليوبيل · سنة</p>
+    <span>الأحياء والعمران</span>
+    <h3>تأسيس جمعية المدرسة العالية</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-homs-boarding-school.html">المدرسة العالية الداخلية</a></nav><p>يؤخذ التاريخ من فقرة قيام الجمعية، وتبقى دراسة تأريخ البناء مسألة مستقلة.</p>
+    <p class="record-meta">حمص في المصدر · جمعية تعليمية</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩١١، تاريخ طبع الكتاب<br><a href="source-jubilee-boarding-society.html">جمعية المدرسة العالية ونقش الباب الشمالي</a></li>
+      <li><a href="article-boarding-school-association.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-printing-gift-letter" data-places="homs"
+    data-start="1908" data-end="1908" data-periods="mandate" data-axis="memory" data-precision="month" data-period="mandate" data-topic="رسالة هبة">
+    <p class="event-date">أيلول ١٩٠٨ بحسب تذكار اليوبيل · شهر</p>
+    <span>السكان والهجرة والذاكرة</span>
+    <h3>رسالة بشارة عيسى محرداوي بشأن المطبعة</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-homs-press.html">جريدة حمص والمطبعة الحمصية</a></nav><p>ينقل عبود خبر الرسالة ووجه صرف الريع الذي رجاه الواهب.</p>
+    <p class="record-meta">حمص في المصدر · رسالة هبة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩١١، تاريخ طبع الكتاب<br><a href="source-jubilee-press-donation.html">رسالة بشارة محموداوي ترزي عن المطبعة</a></li>
+      <li><a href="article-diaspora-printing-gift.html">اقرأ المقال</a></li>
+
+    </ul>
+    <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>
+  </article><article class="event" id="event-printing-permits-arrival" data-places="homs"
+    data-start="1909" data-end="1909" data-periods="mandate" data-axis="daily" data-precision="year" data-period="mandate" data-topic="رخصة طباعة">
+    <p class="event-date">١٩ أيار ١٩٠٩ في رواية عبود · سنة</p>
+    <span>الفنون والحياة اليومية</span>
+    <h3>وصول رخصتَي جريدة حمص والمطبعة</h3><nav class="org-links" aria-label="مسارات المؤسسات"><strong>مسارات المؤسسات</strong> <a href="institution-homs-press.html">جريدة حمص والمطبعة الحمصية</a></nav><p>يفصل تاريخ الوصول عن خبر بداية تداول الأعداد.</p>
+    <p class="record-meta">حمص في المصدر · رخصة طباعة</p>
+    <ul class="citations">
+      <li>تاريخ الشاهد · ١٩١١، تاريخ طبع الكتاب<br><a href="source-jubilee-press-opening.html">وصول المطبعة والرخصتان وبدء جريدة حمص</a></li>
+      <li><a href="article-homs-paper-permits-and-first-issue.html">اقرأ المقال</a></li>
 
     </ul>
     <button class="map-event" type="button" hidden>اعرض المواضع على الخريطة</button>

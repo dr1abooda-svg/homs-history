@@ -39,5 +39,71 @@
       "nuri-door-image"
     ],
     "people": []
+  },
+  {
+    "id": "homs-press",
+    "title": "جريدة حمص والمطبعة الحمصية",
+    "type": "صحافة وطباعة",
+    "summary": "رخصتان، وإدارة محلية للمطبعة، وأخبار متعاقبة عن الصدور.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-paper-permits-and-first-issue",
+      "diaspora-printing-gift",
+      "aboud-and-atallah"
+    ],
+    "docs": [
+      "jubilee-press-donation",
+      "jubilee-press-opening",
+      "ottoman-homs-press-permits",
+      "jubilee-title"
+    ],
+    "events": [
+      "printing-gift-letter",
+      "printing-permits-arrival"
+    ],
+    "people": [
+      "rizqallah-aboud",
+      "bishara-mahrdawi"
+    ]
+  },
+  {
+    "id": "homs-boarding-school",
+    "title": "المدرسة العالية الداخلية",
+    "type": "مدرسة",
+    "summary": "يؤرّخ التذكار جمعية البناء ويورد تأريخًا منسوبًا إلى نقش بابها الشمالي.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "boarding-school-association",
+      "diaspora-printing-gift"
+    ],
+    "docs": [
+      "jubilee-boarding-society",
+      "jubilee-press-donation"
+    ],
+    "events": [
+      "boarding-school-society"
+    ],
+    "people": []
+  },
+  {
+    "id": "elian-burial-society",
+    "title": "جمعية القديس إليان لدفن الموتى",
+    "type": "جمعية أهلية",
+    "summary": "من دفن الفقراء إلى أعمال تتعلّق بمرافق الحميدية ومدرسة باب السباع بحسب عبود.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "elian-society-bab-sbaa"
+    ],
+    "docs": [
+      "jubilee-charity-elian"
+    ],
+    "events": [],
+    "people": []
   }
 ]

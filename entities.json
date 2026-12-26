@@ -35,13 +35,15 @@
     "relation": "ينسبه محقّق اليوميّات إلى أسرة عبود الحمصية.",
     "refs": [
       "atallah-diaries-aboud",
-      "atallah-diaries-welcome"
+      "atallah-diaries-welcome",
+      "jubilee-title"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "aboud-and-atallah"
+      "aboud-and-atallah",
+      "homs-paper-permits-and-first-issue"
     ],
     "events": [
       "jubilee-print"
@@ -69,6 +71,31 @@
     ],
     "events": [
       "samman-school-decision"
+    ],
+    "links": []
+  },
+  {
+    "id": "bishara-mahrdawi",
+    "type": "شخص",
+    "name": "بشارة عيسى محرداوي",
+    "aliases": [
+      "بشارة محرداوي"
+    ],
+    "period": "mandate",
+    "summary": "تاجر حمصي يصف عبود إقامته في البرازيل، وينسب إليه إهداء آلة الطبع إلى حمص.",
+    "relation": "تسمّيه طبعة ١٩١١ في خبر الكتاب الوارد إلى المطران.",
+    "refs": [
+      "jubilee-press-donation",
+      "jubilee-press-opening"
+    ],
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "diaspora-printing-gift"
+    ],
+    "events": [
+      "printing-gift-letter"
     ],
     "links": []
   }
