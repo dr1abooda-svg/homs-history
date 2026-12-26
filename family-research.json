@@ -1252,6 +1252,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulkhalik-1901-droubi-zade-form",
+      "section": "people",
+      "profile": "abdulkhalik-droubi",
+      "text": "تقرأ صورة عريضة ١٩٠١ «دروبي زاده» و«عبد الخالق» فوق بصمة الختم. وتسند القراءة إلى أصل الورقة مع إحالة إلى نشر الأسماء.",
+      "refs": [
+        "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+        "homs-petition-sanjak-1901"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "نسبة عبد الخالق إلى سليم آغا وقرابته بعبد الحميد وردتا في تعريف الناشر. يلزم أصل آخر يذكر القرابة.",
+        "question": "droubi-three-name-block-sanjak-petition-1901-evidence",
+        "witnesses": [
+          {
+            "source": "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+            "type": "original",
+            "locator": "الحفظ DH.MKT.02540.00117.001؛ الجزء السفلي من الورقة ١"
+          },
+          {
+            "source": "homs-petition-sanjak-1901",
+            "type": "text",
+            "locator": "صورة العريضة والترجمة وقائمة الأسماء المطابقة في النسخة المنشورة"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2122,6 +2149,33 @@
             "source": "homs-ottoman-petitions-1877",
             "type": "text",
             "locator": "Y.EE. 68/33 · الورقتان ١ و٢ · فقرتا التجار والمخاتير في قراءة الكتاب العربي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shukrallah-1901-handwritten-name-and-neighbour",
+      "section": "people",
+      "profile": "shukrallah-akhras",
+      "text": "قُرئ شكر الله ميخائيل أخرس في صورة عريضة ١٩٠١ عند الطرف الأيمن من الصف قبل الأخير. ويطابق اسم حنا الكفروني المجاور ترتيب التفريغ.",
+      "refs": [
+        "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+        "homs-petition-sanjak-1901"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "الاسم بخط اليد فوق الختم، ويُطلب ضبط حروف الختم. وتبقى صلات القرابة بأصحاب الاسم في وثائق حمص مفتوحة.",
+        "question": "shukrallah-akhras-1901-autograph-location-evidence",
+        "witnesses": [
+          {
+            "source": "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+            "type": "original",
+            "locator": "الحفظ DH.MKT.02540.00117.001؛ الجزء السفلي من الورقة ١"
+          },
+          {
+            "source": "homs-petition-sanjak-1901",
+            "type": "text",
+            "locator": "صورة العريضة والترجمة وقائمة الأسماء المطابقة في النسخة المنشورة"
           }
         ]
       }

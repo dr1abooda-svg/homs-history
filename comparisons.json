@@ -493,5 +493,35 @@
     },
     "synthesis": "تشابه الهيئة يدعم طلب مراجعة وسم الصورة الجوية. ونحتاج إلى مقارنة موضع المئذنتين والطرق على مخطط مؤرخ.",
     "followup": "homs-aerial-1933-ifpo-21535-evidence"
+  },
+  {
+    "id": "said-1318-commerce-and-orphan-school",
+    "title": "شيخ سعيد أفندي في جدولي الغرفة والأيتام",
+    "question": "هل تميّز مراسلات المعارف شيخ سعيد معلم الأيتام من عضو غرفة التجارة والزراعة؟",
+    "left": {
+      "source": "isam-homs-commerce-industry-municipality-1318",
+      "finding": "تظهر صيغة شيخ سعيد أفندي في عضوية غرفة التجارة والزراعة."
+    },
+    "right": {
+      "source": "isam-homs-primary-orphan-girls-salname-1318",
+      "finding": "تتكرر صيغة شيخ سعيد أفندي في خانة المعلم الثاني للأيتام."
+    },
+    "synthesis": "تتطلب مطابقة الاسمين تعيين اسم الأب أو اللقب في شاهد لكل منصب.",
+    "followup": "homs-orphan-school-shaykh-said-1318-evidence"
+  },
+  {
+    "id": "shukrallah-1901-source-and-transcription",
+    "title": "اسم شكر الله ميخائيل في الصورة والتفريغ",
+    "question": "هل تحمل بصمة الختم اسمًا أو تاريخًا يوسّع التعريف بشكر الله ميخائيل أخرس؟",
+    "left": {
+      "source": "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+      "finding": "يرد الاسم في أقصى يمين الصف قبل الأخير من الكتلة اليمنى."
+    },
+    "right": {
+      "source": "homs-petition-sanjak-1901",
+      "finding": "يفرّغ الناشر الاسم بعد حنا الكفروني ضمن أسماء الأعيان."
+    },
+    "synthesis": "ثبت موضع الاسم بالكتابة أعلى الختم وبالاسم المجاور. وتبقى قراءة متن الختم وتعيين القرابة موضوعين مفتوحين.",
+    "followup": "shukrallah-akhras-1901-autograph-location-evidence"
   }
 ]

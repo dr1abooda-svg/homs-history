@@ -379,6 +379,26 @@
         "licenseUrl": "https://en.wikisource.org/wiki/fr:Licence_Ouverte,_version_1.0"
       },
       "note": "حُفظ هامش الصورة الأصلي. ومراجعة الفهرس حول اسم الجامع موثقة في الدراسة المرافقة."
+    },
+    {
+      "id": "homs-nuri-courtyard-dosseman-2010-photograph",
+      "article": "homs-nuri-courtyard-dosseman-2010-photograph",
+      "title": "صحن الجامع النوري في ٤ تشرين الأول ٢٠١٠",
+      "source": "commons-homs-nuri-courtyard-dosseman-2010",
+      "place": "nuri-mosque",
+      "kind": "صورة فوتوغرافية",
+      "period": "recent",
+      "date": "٤ تشرين الأول ٢٠١٠",
+      "image": {
+        "path": "assets/homs-nuri-courtyard-dosseman-2010.jpg",
+        "width": 1280,
+        "height": 852,
+        "alt": "صحن الجامع النوري بحمص بصف من الأقواس الحجرية على اليسار وأرضية مبلطة، وتظهر أبنية في الجوار خلف السور.",
+        "credit": "Dick Osseman (Dosseman) · ويكيميديا كومنز · CC BY-SA 4.0 · نسخة عرض مصغّرة",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Homs_Great_Mosque_al-Nuri_1329.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "note": "صورة عمل المصوّر التي تحفظ هيئة الصحن قبل تغيّرات السنوات اللاحقة، أعيد تحجيمها للعرض."
     }
   ],
   "testimonies": [

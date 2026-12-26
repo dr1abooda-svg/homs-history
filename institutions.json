@@ -623,5 +623,39 @@
     "people": [
       "ghayath-akhras"
     ]
+  },
+  {
+    "id": "homs-ottoman-girls-school",
+    "title": "مكتب الإناث في حولية ١٣١٨هـ",
+    "type": "مدرسة مذكورة في حولية",
+    "summary": "ترد المدرسة في خانة مستقلة من سالنامة ولاية سورية بين مدارس حمص، ويُذكر فيها اسم معلمتين.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-girls-school-two-teachers-1318"
+    ],
+    "docs": [
+      "isam-homs-primary-orphan-girls-salname-1318"
+    ],
+    "events": [],
+    "people": []
+  },
+  {
+    "id": "homs-orphan-school-1318",
+    "title": "مكتب الأيتام في حولية ١٣١٨هـ",
+    "type": "مكتب تعليم في حولية",
+    "summary": "يورد قيد مكتب الأيتام أسماء معلّمين وبواب في الصفحة التي تشمل مدارس قضاء حمص.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-orphan-school-shaykh-said-1318"
+    ],
+    "docs": [
+      "isam-homs-primary-orphan-girls-salname-1318"
+    ],
+    "events": [],
+    "people": []
   }
 ]

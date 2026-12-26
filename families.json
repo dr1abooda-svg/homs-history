@@ -308,6 +308,12 @@
         "place": "homs",
         "source": "isam-homs-commerce-industry-municipality-1318",
         "info": "تحمل حولية ١٣١٨هـ اسم «شيخ سعيد أفندي» ضمن أعضاء غرفة التجارة والزراعة. ويعينه نشر الغرفة باسم سعيد الدروبي، وتؤيد المقابلة أسماء الرئيس والأعضاء الآخرين."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+        "info": "تقرأ صورة عريضة ١٩٠١ «دروبي زاده» و«عبد الخالق» فوق بصمة الختم. وتسند القراءة إلى أصل الورقة مع إحالة إلى نشر الأسماء."
       }
     ],
     "articles": [
@@ -343,7 +349,8 @@
       "sami-droubi-dostoevsky-cairo-1967-edition",
       "alaeddin-droubi-cabinet-dates-july-1920",
       "droubi-homs-trade-court-salname-1294-1296",
-      "said-droubi-commerce-agriculture-salname-1318"
+      "said-droubi-commerce-agriculture-salname-1318",
+      "droubi-three-name-block-sanjak-petition-1901"
     ],
     "see": []
   },
@@ -531,6 +538,12 @@
         "place": "homs",
         "source": "boa-homs-thanks-1877-yee-68-33-first-leaf",
         "info": "تظهر صفوف أختام التجار في أصل الورقة العربية Y.EE. 68/33. واسم أحمد الأخرس في قراءة الناشر، ويُطلب تعيين خاتمه في الأصل."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+        "info": "قُرئ شكر الله ميخائيل أخرس في صورة عريضة ١٩٠١ عند الطرف الأيمن من الصف قبل الأخير. ويطابق اسم حنا الكفروني المجاور ترتيب التفريغ."
       }
     ],
     "articles": [
@@ -557,7 +570,8 @@
       "jamil-akhras-homs-agriculture-tour-1947",
       "ghayath-akhras-group-of-ten-dates",
       "ghayath-akhras-mouna-ostiwani-siwann-gallery",
-      "ghayath-akhras-national-visual-arts-center"
+      "ghayath-akhras-national-visual-arts-center",
+      "shukrallah-akhras-1901-autograph-location"
     ],
     "see": []
   }

@@ -205,7 +205,14 @@
       "homs-municipal-council-salname-1318",
       "homs-aerial-1933-ifpo-21535",
       "emesa-jundi-bath-drains-and-rescue-1991",
-      "homs-coppersmith-engraving-hand-tools"
+      "homs-coppersmith-engraving-hand-tools",
+      "droubi-three-name-block-sanjak-petition-1901",
+      "shukrallah-akhras-1901-autograph-location",
+      "homs-rushdiye-teaching-posts-salname-1318",
+      "homs-zawiya-and-dhu-kalaa-primary-schools-1318",
+      "homs-orphan-school-shaykh-said-1318",
+      "homs-girls-school-two-teachers-1318",
+      "homs-old-clock-nuri-khalid-public-axis-2026"
     ],
     "sources": [
       "yaqut-homs",
@@ -494,7 +501,12 @@
       "matson-mosque",
       "arabency-emesa-jundi-bath-rescue-1991",
       "alkhabar-homs-coppersmith-engraver-2026",
-      "aleqt-homs-traditional-crafts-2009"
+      "aleqt-homs-traditional-crafts-2009",
+      "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+      "boa-homs-thanks-1877-yee-68-33-first-leaf",
+      "isam-homs-rushdiye-zawiya-salname-1318",
+      "isam-homs-primary-orphan-girls-salname-1318",
+      "sana-homs-old-clock-public-space-and-waste-plan"
     ],
     "questions": [
       "aboud-prints",
@@ -678,7 +690,14 @@
       "homs-municipal-council-salname-1318-evidence",
       "homs-aerial-1933-ifpo-21535-evidence",
       "emesa-jundi-bath-drains-and-rescue-1991-evidence",
-      "homs-coppersmith-engraving-hand-tools-evidence"
+      "homs-coppersmith-engraving-hand-tools-evidence",
+      "droubi-three-name-block-sanjak-petition-1901-evidence",
+      "shukrallah-akhras-1901-autograph-location-evidence",
+      "homs-rushdiye-teaching-posts-salname-1318-evidence",
+      "homs-zawiya-and-dhu-kalaa-primary-schools-1318-evidence",
+      "homs-orphan-school-shaykh-said-1318-evidence",
+      "homs-girls-school-two-teachers-1318-evidence",
+      "homs-old-clock-nuri-khalid-public-axis-2026-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -741,7 +760,8 @@
       "mosque-photographs",
       "droubi-palace-and-municipality",
       "homs-khalid-northern-suburb-ottoman",
-      "homs-aerial-1933-ifpo-21535"
+      "homs-aerial-1933-ifpo-21535",
+      "homs-old-clock-nuri-khalid-public-axis-2026"
     ],
     "sources": [
       "matson-mosque",
@@ -750,12 +770,14 @@
       "gueno-homs-urban-gardens-court-records",
       "berchem-fatio-qattina-1895-route",
       "commons-ifpo-homs-aerial-21535-1933",
-      "kassouha-homs-expansion-maps"
+      "kassouha-homs-expansion-maps",
+      "sana-homs-old-clock-public-space-and-waste-plan"
     ],
     "questions": [
       "mosque-dating",
       "homs-khalid-northern-suburb-ottoman-evidence",
-      "homs-aerial-1933-ifpo-21535-evidence"
+      "homs-aerial-1933-ifpo-21535-evidence",
+      "homs-old-clock-nuri-khalid-public-axis-2026-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -937,7 +959,11 @@
       "homs-arab-souk-hisba-gate",
       "homs-silk-souk-vaults-and-ventilation",
       "homs-asara-market-olive-press-name",
-      "homs-tailors-fibriya-khan-name"
+      "homs-tailors-fibriya-khan-name",
+      "homs-old-clock-nuri-khalid-public-axis-2026",
+      "homs-bab-suq-noria-water-route",
+      "homs-public-water-fountains-market-types",
+      "homs-nuri-courtyard-dosseman-2010-photograph"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -956,7 +982,14 @@
       "albayan-homs-gold-tailors-and-silk-2001",
       "bazarbashi-souks-encyclopedia",
       "albayan-homs-arab-market-hisba-2001",
-      "enab-baladi-homs-market-shop-occupancy-2020"
+      "enab-baladi-homs-market-shop-occupancy-2020",
+      "sana-homs-old-clock-public-space-and-waste-plan",
+      "kassouha-homs-expansion-maps",
+      "ouruba-homs-noria-route-bab-suq",
+      "getty-old-homs-emesa-orontes",
+      "arabency-homs-islamic-public-water-fountains",
+      "ksu-jabajki-medieval-homs-water-passages",
+      "commons-homs-nuri-courtyard-dosseman-2010"
     ],
     "questions": [
       "nuri-camera-sites",
@@ -968,7 +1001,11 @@
       "homs-arab-souk-hisba-gate-evidence",
       "homs-silk-souk-vaults-and-ventilation-evidence",
       "homs-asara-market-olive-press-name-evidence",
-      "homs-tailors-fibriya-khan-name-evidence"
+      "homs-tailors-fibriya-khan-name-evidence",
+      "homs-old-clock-nuri-khalid-public-axis-2026-evidence",
+      "homs-bab-suq-noria-water-route-evidence",
+      "homs-public-water-fountains-market-types-evidence",
+      "homs-nuri-courtyard-dosseman-2010-photograph-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -1266,15 +1303,19 @@
       "homs-gates-drawn-and-walked",
       "homs-mukhtars-constitution-1877",
       "homs-old-city-scope-2014",
-      "homs-droubi-vaulted-lane"
+      "homs-droubi-vaulted-lane",
+      "homs-asiyati-bath-and-household-pipes"
     ],
     "sources": [
       "sana-bab-dreib-walk",
       "encyclopedia-medieval-homs",
-      "homs-ottoman-petitions-1877"
+      "homs-ottoman-petitions-1877",
+      "ouruba-homs-asiyati-bath-and-home-water",
+      "zaman-rabahiya-homs-hammam-al-othmani-2007"
     ],
     "questions": [
-      "homs-hud-dreib-place-names"
+      "homs-hud-dreib-place-names",
+      "homs-asiyati-bath-and-household-pipes-evidence"
     ]
   },
   {
@@ -1951,7 +1992,14 @@
       "homs-market-bath-furnace-and-water-path",
       "homs-childrens-heritage-walk-2026",
       "homs-covered-market-stall-locations-2026",
-      "homs-zayn-abidin-sibat-market-crossing"
+      "homs-zayn-abidin-sibat-market-crossing",
+      "homs-old-souks-traffic-signs-and-parking-2025",
+      "homs-market-electrical-and-phone-services-2026",
+      "homs-fur-garment-making-in-hisba",
+      "homs-attarin-trade-goods-and-crossings",
+      "homs-qaysariyya-retail-after-restoration-2023",
+      "homs-holiday-market-shopping-dablan-and-maqbi",
+      "homs-mobile-bazaar-decisions-and-deadlines"
     ],
     "sources": [
       "sana-homs-maqbi-market-structure",
@@ -1972,7 +2020,18 @@
       "sana-homs-old-souks-trade-specialties",
       "ouruba-homs-covered-market-stalls-2026",
       "ouruba-zayn-abidin-sibat-bab-hud-2026",
-      "syrmh-zayn-abidin-sibat-photo-1950s"
+      "syrmh-zayn-abidin-sibat-photo-1950s",
+      "sana-homs-market-access-april-2025",
+      "alwatan-homs-souk-service-gaps-and-shops-2022",
+      "ouruba-homs-market-lighting-phone-may-2026",
+      "ouruba-homs-fur-garment-craft",
+      "alkhabar-homs-fur-maker-hisba-shop",
+      "raseef-homs-attarin-street-and-goods",
+      "sana-homs-ramadan-souks-2026",
+      "snacksyrian-homs-qaysariyya-trade-revival-2023",
+      "sana-homs-dablan-eid-clothing-2025",
+      "sana-homs-mobile-market-sites-2025",
+      "homsmd-homs-stall-transition-procedure-2026"
     ],
     "questions": [
       "homs-maqbi-roof-stone-shops-evidence",
@@ -1987,7 +2046,14 @@
       "homs-market-bath-furnace-and-water-path-evidence",
       "homs-childrens-heritage-walk-2026-evidence",
       "homs-covered-market-stall-locations-2026-evidence",
-      "homs-zayn-abidin-sibat-market-crossing-evidence"
+      "homs-zayn-abidin-sibat-market-crossing-evidence",
+      "homs-old-souks-traffic-signs-and-parking-2025-evidence",
+      "homs-market-electrical-and-phone-services-2026-evidence",
+      "homs-fur-garment-making-in-hisba-evidence",
+      "homs-attarin-trade-goods-and-crossings-evidence",
+      "homs-qaysariyya-retail-after-restoration-2023-evidence",
+      "homs-holiday-market-shopping-dablan-and-maqbi-evidence",
+      "homs-mobile-bazaar-decisions-and-deadlines-evidence"
     ],
     "lat": null,
     "lon": null
@@ -2339,18 +2405,22 @@
     "articles": [
       "homs-tailors-fibriya-khan-name",
       "homs-silk-souk-vaults-and-ventilation",
-      "homs-fur-market-roof-material-2025"
+      "homs-fur-market-roof-material-2025",
+      "homs-abaya-wool-loom-and-tailoring"
     ],
     "sources": [
       "albayan-homs-gold-tailors-and-silk-2001",
       "sana-homs-old-souks-trade-specialties",
       "ouruba-homs-market-drains-arches-2025",
-      "rebuilding-syria-homs-market-committee-2026"
+      "rebuilding-syria-homs-market-committee-2026",
+      "syria360-homs-abaya-cloth-and-market-2025",
+      "aleqt-homs-traditional-crafts-2009"
     ],
     "questions": [
       "homs-tailors-fibriya-khan-name-evidence",
       "homs-silk-souk-vaults-and-ventilation-evidence",
-      "homs-fur-market-roof-material-2025-evidence"
+      "homs-fur-market-roof-material-2025-evidence",
+      "homs-abaya-wool-loom-and-tailoring-evidence"
     ],
     "lat": null,
     "lon": null
@@ -2406,6 +2476,111 @@
     ],
     "questions": [
       "homs-zayn-abidin-sibat-market-crossing-evidence"
+    ]
+  },
+  {
+    "id": "homs-attarin-souk",
+    "name": "سوق العطارين في حمص",
+    "aliases": [
+      "سوق العطّارين"
+    ],
+    "kind": "سوق تاريخي",
+    "description": "تمتد تسمية السوق من طلعة النحاسين باتجاه الشرق في وصف الجولة، ويورد الوصف تقاطعات مع القيصرية والخياطين.",
+    "precision": "وصف مكاني، يُطلب تعيين الحدود على مخطط موثّق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-attarin-trade-goods-and-crossings"
+    ],
+    "sources": [
+      "raseef-homs-attarin-street-and-goods",
+      "sana-homs-ramadan-souks-2026"
+    ],
+    "questions": [
+      "homs-attarin-trade-goods-and-crossings-evidence"
+    ]
+  },
+  {
+    "id": "homs-qaysariyya-souk-khan",
+    "name": "سوق القيصرية وخانها في حمص",
+    "aliases": [
+      "القيصرية",
+      "القيسارية"
+    ],
+    "kind": "سوق وخان تاريخي",
+    "description": "يصف التقرير الميداني ممراً تجاريًا في جوار خان القيصرية ذي الباحة الداخلية، وتظهر فيه صلة السوق بفروع المنسوجات.",
+    "precision": "وصف مكاني، يُطلب تعيين الحدود على مخطط موثّق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-qaysariyya-retail-after-restoration-2023",
+      "homs-attarin-trade-goods-and-crossings",
+      "homs-silk-qaysariyya-weaving"
+    ],
+    "sources": [
+      "snacksyrian-homs-qaysariyya-trade-revival-2023",
+      "gueno-homs-silk-qaysariyya",
+      "raseef-homs-attarin-street-and-goods",
+      "sana-homs-ramadan-souks-2026"
+    ],
+    "questions": [
+      "homs-qaysariyya-retail-after-restoration-2023-evidence",
+      "homs-attarin-trade-goods-and-crossings-evidence",
+      "homs-silk-qaysariyya-weaving-evidence"
+    ]
+  },
+  {
+    "id": "homs-basha-bath",
+    "name": "حمام الباشا",
+    "aliases": [
+      "حمام الباشا في حمص"
+    ],
+    "kind": "حمام تاريخي",
+    "description": "تصف الإحالات قبة الحمام وأقواسه بالقرب من أسواق حمص القديمة. ويذكر وصف الناعورة الحمام ضمن مسار الماء المرفوع بعد النوري.",
+    "precision": "وصف مكاني، يُطلب تعيين الحدود على مخطط موثّق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-basha-bath-dome-and-name",
+      "homs-bab-suq-noria-water-route"
+    ],
+    "sources": [
+      "echo-homs-basha-bath-architecture",
+      "zaman-rabahiya-homs-hammam-al-othmani-2007",
+      "arabency-homs-islamic-public-water-fountains",
+      "ouruba-homs-noria-route-bab-suq",
+      "getty-old-homs-emesa-orontes"
+    ],
+    "questions": [
+      "homs-basha-bath-dome-and-name-evidence",
+      "homs-bab-suq-noria-water-route-evidence"
+    ]
+  },
+  {
+    "id": "homs-asiyati-bath-bab-dreib",
+    "name": "حمام صليبة العصياتي",
+    "aliases": [
+      "حمام العصياتي",
+      "المسيّط"
+    ],
+    "kind": "حمام تاريخي",
+    "description": "تضع الشهادة المنشورة الحمام في باب الدريب وتصف تعدد مداخله، وتربط تغير استعماله بامتداد مرافق البيت.",
+    "precision": "وصف مكاني، يُطلب تعيين الحدود على مخطط موثّق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-asiyati-bath-and-household-pipes"
+    ],
+    "sources": [
+      "ouruba-homs-asiyati-bath-and-home-water",
+      "zaman-rabahiya-homs-hammam-al-othmani-2007"
+    ],
+    "questions": [
+      "homs-asiyati-bath-and-household-pipes-evidence"
     ]
   }
 ]

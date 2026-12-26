@@ -212,13 +212,15 @@
     "summary": "صاحب اسم في قائمة أختام عريضة رفع مرتبة حمص سنة ١٩٠١.",
     "relation": "يعرّفه ناشر العريضة بأنه ابن سليم آغا وأخو عبد الحميد. تُطلب صورة الختم وقيد مستقل للقرابة.",
     "refs": [
-      "homs-petition-sanjak-1901"
+      "homs-petition-sanjak-1901",
+      "boa-homs-sanjak-petition-dh-mkt-2540-117-1"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "homs-sanjak-petition-1901"
+      "homs-sanjak-petition-1901",
+      "droubi-three-name-block-sanjak-petition-1901"
     ],
     "events": [
       "homs-sanjak-petition-date"
@@ -406,13 +408,15 @@
     "summary": "يظهر اسمه في قائمة الأختام المنشورة لعريضة رفع حمص إلى سنجق في ١٩٠١.",
     "relation": "تسند البطاقة اسمه إلى قراءة ناشر العريضة. بقيت معاينة الختم مستقلاً.",
     "refs": [
-      "homs-petition-sanjak-1901"
+      "homs-petition-sanjak-1901",
+      "boa-homs-sanjak-petition-dh-mkt-2540-117-1"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "homs-sanjak-petition-1901"
+      "homs-sanjak-petition-1901",
+      "shukrallah-akhras-1901-autograph-location"
     ],
     "events": [
       "homs-sanjak-petition-date"
@@ -636,17 +640,19 @@
     "aliases": [],
     "period": "ottoman",
     "summary": "يظهر اسمه في قائمة أعضاء غرفة الزراعة والتجارة في ١٨٩٩–١٩٠٠.",
-    "relation": "يُطلب محضر الغرفة لتعيين اسم الأب وصلته بفروع الأسرة.",
+    "relation": "يُطلب محضر الغرفة لتعيين اسم الأب وفرعه. وتتكرر صيغة شيخ سعيد أفندي في جدول معلمي الأيتام سنة ١٣١٨هـ، ويحتاج وصل الاسمين إلى شاهد مستقل.",
     "refs": [
       "homs-chamber-trade-lists",
-      "isam-homs-commerce-industry-municipality-1318"
+      "isam-homs-commerce-industry-municipality-1318",
+      "isam-homs-primary-orphan-girls-salname-1318"
     ],
     "places": [
       "homs"
     ],
     "articles": [
       "droubi-merchants-and-chamber",
-      "said-droubi-commerce-agriculture-salname-1318"
+      "said-droubi-commerce-agriculture-salname-1318",
+      "homs-orphan-school-shaykh-said-1318"
     ],
     "events": [],
     "links": []
@@ -662,13 +668,15 @@
     "summary": "يرد بهذه الصيغة في القراءة المنشورة لعريضة ١٩٠١.",
     "relation": "تعيين الختم واسم الأب والصلة بفرع الأسرة قيد التحقيق.",
     "refs": [
-      "homs-petition-sanjak-1901"
+      "homs-petition-sanjak-1901",
+      "boa-homs-sanjak-petition-dh-mkt-2540-117-1"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "droubi-merchants-and-chamber"
+      "droubi-merchants-and-chamber",
+      "droubi-three-name-block-sanjak-petition-1901"
     ],
     "events": [],
     "links": []
@@ -682,13 +690,15 @@
     "summary": "يرد بهذه الصيغة في القراءة المنشورة لعريضة ١٩٠١.",
     "relation": "تعيين الختم واسم الأب والصلة بفرع الأسرة قيد التحقيق.",
     "refs": [
-      "homs-petition-sanjak-1901"
+      "homs-petition-sanjak-1901",
+      "boa-homs-sanjak-petition-dh-mkt-2540-117-1"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "droubi-merchants-and-chamber"
+      "droubi-merchants-and-chamber",
+      "droubi-three-name-block-sanjak-petition-1901"
     ],
     "events": [],
     "links": []

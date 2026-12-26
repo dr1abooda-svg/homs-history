@@ -394,7 +394,7 @@
     "period": "ottoman",
     "topic": "قيد مؤرخ",
     "title": "عريضة تطلب رفع حمص إلى سنجق",
-    "description": "تورد قراءة الأختام عبد الخالق الدروبي وشكر الله ميخائيل أخرس.",
+    "description": "تُقرأ في صورة الورقة العثمانية صيغتا عبد الخالق الدروبي وشكر الله ميخائيل أخرس في موضعين مختلفين من كتلة الأسماء.",
     "source": "homs-petition-sanjak-1901",
     "article": "homs-sanjak-petition-1901",
     "places": [
@@ -1451,5 +1451,24 @@
     "places": [],
     "article": "ghayath-akhras-national-visual-arts-center",
     "question": "ghayath-akhras-national-visual-arts-center-evidence"
+  },
+  {
+    "id": "homs-nuri-courtyard-photo-2010",
+    "title": "تصوير صحن الجامع النوري الكبير",
+    "date": "٤ تشرين الأول ٢٠١٠",
+    "sort": 2010.76,
+    "iso": "2010-10-04",
+    "precision": "day",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "حدود المشهد من داخل الصحن إلى عمارة الجوار",
+    "description": "تؤرخ بيانات اللقطة صحن الجامع وعمارة الجوار.",
+    "source": "commons-homs-nuri-courtyard-dosseman-2010",
+    "where": "جامع النوري الكبير",
+    "places": [
+      "nuri-mosque"
+    ],
+    "article": "homs-nuri-courtyard-dosseman-2010-photograph",
+    "question": "homs-nuri-courtyard-dosseman-2010-photograph-evidence"
   }
 ]
