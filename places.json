@@ -230,7 +230,30 @@
       "homs-school-summer-clubs-in-theatre-halls",
       "homs-manbaa-irfan-school-1913-and-muadh",
       "homs-ibn-abi-asrun-schools-waqf-and-city",
-      "homs-inclusive-school-resource-rooms-2025"
+      "homs-inclusive-school-resource-rooms-2025",
+      "homs-jund-northern-entry-tal-mannas",
+      "homs-jund-southern-entry-jusiya-qara",
+      "homs-jund-four-coastal-towns-and-antartus",
+      "homs-kharaj-yaqubi-ibn-faqih",
+      "homs-city-stone-paving-istakhri",
+      "homs-irrigated-gardens-and-rainfed-rustaqs",
+      "homs-journey-days-istakhri-yaqubi",
+      "homs-administrative-council-salname-1308",
+      "homs-abdulhamid-1891-council-name-reading",
+      "homs-education-branch-officers-1891",
+      "homs-raghib-municipal-name-1891-and-1900",
+      "homs-salamiya-parallel-qadas-1308",
+      "homs-qusayr-subdistrict-1308-to-1950",
+      "homs-election-district-count-1914",
+      "homs-muhyiddin-suburbs-proclamation-1918",
+      "homs-rural-census-1950-village-total",
+      "homs-census-1950-rastan-jubb-jarrah-roads",
+      "homs-census-1950-occupied-homes-ratios",
+      "homs-mayoral-office-march-april-1954",
+      "homs-abdulwahhab-droubi-chamber-1938",
+      "homs-said-tahir-droubi-teachers-union",
+      "homs-halim-akhras-import-licensing",
+      "homs-agriculture-office-and-bank-1891"
     ],
     "sources": [
       "yaqut-homs",
@@ -551,7 +574,31 @@
       "masaha-khutats-sham-asruniya-cities",
       "masaha-khutats-sham-asruniya-bab-hims-hama",
       "ouruba-homs-education-historical-timeline",
-      "sana-homs-inclusive-classroom-teachers-training"
+      "sana-homs-inclusive-classroom-teachers-training",
+      "yaqubi-hims-jund-north-leiden",
+      "yaqubi-hims-districts-reading",
+      "yaqubi-hims-south-road-and-shore-leiden",
+      "istakhri-hims-jund-city-leiden-1870",
+      "istakhri-hims-reading-and-variants",
+      "ibn-faqih-hims-kharaj-and-districts",
+      "abulfida-hims-orontes-gardens-city",
+      "istakhri-hims-aleppo-damascus-days",
+      "isam-homs-council-salname-1308",
+      "isam-homs-council-salname-1312",
+      "isam-homs-municipal-and-education-salname-1308",
+      "isam-homs-municipal-education-salname-1312",
+      "isam-homs-agriculture-post-and-subdistricts-1308",
+      "isam-homs-land-and-qusayr-register-salname-1312",
+      "isam-salamiya-qada-council-1308",
+      "syrmh-homs-villages-1950-census-tables",
+      "syrmh-hama-homs-election-protocol-1914",
+      "syrmh-homs-temporary-government-proclamation-1918",
+      "syrmh-homs-qasim-mayor-decree-304-1954",
+      "syrmh-homs-commerce-industry-committee-76-1938",
+      "syrmh-said-tahir-droubi-union-school",
+      "scppb-said-droubi-teachers-union-terms",
+      "economy2day-homs-halim-akhras-import-2016",
+      "ouruba-homs-halim-akhras-imports-and-sectors"
     ],
     "questions": [
       "aboud-prints",
@@ -760,7 +807,30 @@
       "homs-school-summer-clubs-in-theatre-halls-evidence",
       "homs-manbaa-irfan-school-1913-and-muadh-evidence",
       "homs-ibn-abi-asrun-schools-waqf-and-city-evidence",
-      "homs-inclusive-school-resource-rooms-2025-evidence"
+      "homs-inclusive-school-resource-rooms-2025-evidence",
+      "homs-jund-northern-entry-tal-mannas-evidence",
+      "homs-jund-southern-entry-jusiya-qara-evidence",
+      "homs-jund-four-coastal-towns-and-antartus-evidence",
+      "homs-kharaj-yaqubi-ibn-faqih-evidence",
+      "homs-city-stone-paving-istakhri-evidence",
+      "homs-irrigated-gardens-and-rainfed-rustaqs-evidence",
+      "homs-journey-days-istakhri-yaqubi-evidence",
+      "homs-administrative-council-salname-1308-evidence",
+      "homs-abdulhamid-1891-council-name-reading-evidence",
+      "homs-education-branch-officers-1891-evidence",
+      "homs-raghib-municipal-name-1891-and-1900-evidence",
+      "homs-salamiya-parallel-qadas-1308-evidence",
+      "homs-qusayr-subdistrict-1308-to-1950-evidence",
+      "homs-election-district-count-1914-evidence",
+      "homs-muhyiddin-suburbs-proclamation-1918-evidence",
+      "homs-rural-census-1950-village-total-evidence",
+      "homs-census-1950-rastan-jubb-jarrah-roads-evidence",
+      "homs-census-1950-occupied-homes-ratios-evidence",
+      "homs-mayoral-office-march-april-1954-evidence",
+      "homs-abdulwahhab-droubi-chamber-1938-evidence",
+      "homs-said-tahir-droubi-teachers-union-evidence",
+      "homs-halim-akhras-import-licensing-evidence",
+      "homs-agriculture-office-and-bank-1891-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -2227,7 +2297,9 @@
       "rastan-tekke-hospitality-evliya",
       "rastan-river-mosaic-boat-and-bridge",
       "rastan-hillside-aerial-1932-1934",
-      "rastan-walls-arches-and-gates-in-geography"
+      "rastan-walls-arches-and-gates-in-geography",
+      "rastan-medieval-ruins-abulfida",
+      "homs-census-1950-rastan-jubb-jarrah-roads"
     ],
     "sources": [
       "alaraby-evliya-rastan-bridge-tekke",
@@ -2238,14 +2310,18 @@
       "ifpo-rastan-aerial-21579-1932",
       "ifpo-rastan-aerial-21580-1934",
       "frmae-homs-rastan-levelling-1935",
-      "masaha-oudah-almasalik-rastan-masonry"
+      "masaha-oudah-almasalik-rastan-masonry",
+      "abulfida-rastan-walls-arches-and-canal",
+      "syrmh-homs-villages-1950-census-tables"
     ],
     "questions": [
       "rastan-bridge-travellers-and-photo-evidence",
       "rastan-tekke-hospitality-evliya-evidence",
       "rastan-river-mosaic-boat-and-bridge-evidence",
       "rastan-hillside-aerial-1932-1934-evidence",
-      "rastan-walls-arches-and-gates-in-geography-evidence"
+      "rastan-walls-arches-and-gates-in-geography-evidence",
+      "rastan-medieval-ruins-abulfida-evidence",
+      "homs-census-1950-rastan-jubb-jarrah-roads-evidence"
     ],
     "lat": null,
     "lon": null
@@ -2913,6 +2989,96 @@
     ],
     "questions": [
       "homs-inshaat-well-neighborhood-water-service-2025-evidence"
+    ]
+  },
+  {
+    "id": "homs-qusayr-district",
+    "name": "القصير وناحيتها",
+    "aliases": [
+      "القصير",
+      "ناحية القصير"
+    ],
+    "kind": "ناحية موثقة في سجلّين",
+    "description": "يثبت قيد ١٣٠٨هـ صفة الناحية، ويورد إحصاء ١٩٥٠ عددًا للقرى الداخلة فيها.",
+    "precision": "تعيين بالاسم ونطاق موصوف في النصوص، وتحتاج الحدود التاريخية إلى خرائط مؤرخة.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-qusayr-subdistrict-1308-to-1950",
+      "homs-rural-census-1950-village-total"
+    ],
+    "sources": [
+      "isam-homs-agriculture-post-and-subdistricts-1308",
+      "isam-homs-land-and-qusayr-register-salname-1312",
+      "syrmh-homs-villages-1950-census-tables"
+    ],
+    "questions": [
+      "homs-qusayr-subdistrict-1308-to-1950-evidence",
+      "homs-rural-census-1950-village-total-evidence"
+    ]
+  },
+  {
+    "id": "homs-al-qaryatayn-district",
+    "name": "القريتين وقضاؤها",
+    "aliases": [
+      "القريتين",
+      "ناحية القريتين"
+    ],
+    "kind": "بلدة ووحدة إدارية متعاقبة",
+    "description": "ترد القريتين في قرارات قائمقامية الانتداب، وتظهر في عداد النواحي في إحصاء ١٩٥٠.",
+    "precision": "تعيين بالاسم ونطاق موصوف في النصوص، وتحتاج الحدود التاريخية إلى خرائط مؤرخة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "qaryatayn-district-office-swap-1925-1926",
+      "homs-census-1950-occupied-homes-ratios",
+      "homs-subdistricts-1904"
+    ],
+    "sources": [
+      "syrmh-qaryatayn-jisr-governor-swap-correction-1925",
+      "syrmh-qaryatayn-appointment-141-1926",
+      "syrmh-homs-villages-1950-census-tables",
+      "ottoman-homs-two-subdistricts-1904"
+    ],
+    "questions": [
+      "qaryatayn-district-office-swap-1925-1926-evidence",
+      "homs-census-1950-occupied-homes-ratios-evidence",
+      "homs-census-1904-coverage"
+    ]
+  },
+  {
+    "id": "salamiyah-jund-and-qada",
+    "name": "سلمية في جند حمص وقضاء سلمية",
+    "aliases": [
+      "سلمية",
+      "قضاء سلمية"
+    ],
+    "kind": "مدينة تتبدّل تبعيتها في السجلات",
+    "description": "ترد سلمية في خبر جند حمص عند البلدانيين، وتدرجها سالنامة ١٨٩١ قضاءً قائمًا في لواء حماة.",
+    "precision": "تعيين بالاسم ونطاق موصوف في النصوص، وتحتاج الحدود التاريخية إلى خرائط مؤرخة.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-salamiya-parallel-qadas-1308",
+      "salamiya-yaqubi-canal-and-saffron",
+      "homs-election-district-count-1914"
+    ],
+    "sources": [
+      "isam-homs-council-salname-1308",
+      "isam-salamiya-qada-council-1308",
+      "yaqubi-hims-districts-reading",
+      "ibn-faqih-hims-kharaj-and-districts",
+      "yaqubi-hims-jund-north-leiden",
+      "istakhri-hims-jund-city-leiden-1870",
+      "syrmh-hama-homs-election-protocol-1914"
+    ],
+    "questions": [
+      "homs-salamiya-parallel-qadas-1308-evidence",
+      "salamiya-yaqubi-canal-and-saffron-evidence",
+      "homs-election-district-count-1914-evidence"
     ]
   }
 ]

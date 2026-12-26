@@ -1,5 +1,5 @@
 {
-  "version": "22.0.0",
+  "version": "23.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -4309,6 +4309,276 @@
       "locator": "الفقرات عن قاعة الصلاة والأقواس وطبقات البناء الموصوفة",
       "url": "https://www.zamanalwsl.net/news/article/43727",
       "note": "يفرد المقال وصف العمارة والمواد عن الآراء المتعددة في منشأ الموقع. تُراجع قياساته بمخطط المكان."
+    },
+    {
+      "id": "yaqubi-hims-jund-north-leiden",
+      "title": "جند حمص والطريق من قنّسرين في كتاب البلدان",
+      "by": "أحمد بن أبي يعقوب اليعقوبي، طبعة ليدن",
+      "year": "أواخر القرن الثالث الهجري، زمن التأليف",
+      "type": "نص جغرافي في طبعة مصوّرة",
+      "locator": "ص ١١٠، السطر السابق لعنوان جند حمص، وتتمة المسار في ص ١١١",
+      "url": "https://upload.wikimedia.org/wikisource/ar/f/f9/البلدان.pdf#page=110",
+      "note": "يعيّن تل منس عند دخول عمل الجند من جهة قنسرين، ويصف الطريق عبر حماة والرستن إلى حمص."
+    },
+    {
+      "id": "yaqubi-hims-districts-reading",
+      "title": "أقاليم حمص وسلمية وتدمر في نص كتاب البلدان",
+      "by": "اليعقوبي، قراءة مكتبة كتاب أونلاين",
+      "year": "أواخر القرن الثالث الهجري، زمن التأليف",
+      "type": "نص جغرافي محقّق",
+      "locator": "ص ١٥٩ بحسب ترقيم النسخة الإلكترونية، الربع الثالث",
+      "url": "https://ketabonline.com/ar/books/570/read?page=157&part=1",
+      "note": "تسرد الصفحة أقاليم ومدنًا، وتربط عمران سلمية في الخبر بإجراء الماء والزراعة."
+    },
+    {
+      "id": "yaqubi-hims-south-road-and-shore-leiden",
+      "title": "نهاية فصل جند حمص وطريق جند دمشق",
+      "by": "اليعقوبي، طبعة ليدن",
+      "year": "أواخر القرن الثالث الهجري، زمن التأليف",
+      "type": "نص جغرافي في طبعة مصوّرة",
+      "locator": "آخر أخبار جند حمص وأول فصل جند دمشق، مع ذكر الساحل والخراج",
+      "url": "https://upload.wikimedia.org/wikisource/ar/f/f9/البلدان.pdf#page=112",
+      "note": "يذكر اللاذقية وجبلة وبَلَنْياس وأنطرطوس، ثم جوسية وقارا في الطريق إلى دمشق."
+    },
+    {
+      "id": "istakhri-hims-jund-city-leiden-1870",
+      "title": "حمص والرساتيق والثغر في مسالك الممالك",
+      "by": "الإصطخري، طبعة دي خويه، بريل",
+      "year": "القرن الرابع الهجري للنص، ١٨٧٠ للطبعة",
+      "type": "نص جغرافي في طبعة قديمة مصوّرة",
+      "locator": "باب الشام، ص ٦١ المطبوعة والرقمية",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/مسالك_الممالك_(بريل،_1870).pdf#page=61",
+      "note": "يعرّف حمص بأنها مدينة الجند ويعرض عمرانها وزراعة رساتيقها وثغر أنطرطوس."
+    },
+    {
+      "id": "istakhri-hims-reading-and-variants",
+      "title": "قراءة وصف حمص وحواشيها في المسالك والممالك",
+      "by": "الإصطخري، مكتبة صحراء النجف",
+      "year": "القرن الرابع الهجري للنص",
+      "type": "قراءة لنص جغرافي وحواشيه",
+      "locator": "ص ٧٠، أرض الشام",
+      "url": "https://najafdesertlibrary.com/book/المسالك-والممالك-2/v/1/p/70",
+      "note": "تتضمن القراءة لفظ «أعذاء» في وصف الزرع ومواضع للرصف وللمبنى الجامع وللاسم القديم لطرطوس."
+    },
+    {
+      "id": "istakhri-hims-aleppo-damascus-days",
+      "title": "مدد السير في طريق الشام عند الإصطخري",
+      "by": "الإصطخري، نسخة المسالك والممالك النصية لدى الخزانة",
+      "year": "القرن الرابع الهجري للنص",
+      "type": "نص جغرافي رقمي",
+      "locator": "باب المسافات بالشام من ملطية إلى رفح",
+      "url": "https://khzanah.com/books/10791",
+      "note": "يقدّر المدة من حلب إلى حمص ومن حمص إلى دمشق بخمسة أيام لكلّ منهما ضمن طريق أطول."
+    },
+    {
+      "id": "abulfida-hims-orontes-gardens-city",
+      "title": "حمص وبساتينها في تقويم البلدان",
+      "by": "أبو الفداء، تقويم البلدان",
+      "year": "القرن الثامن الهجري، زمن التأليف",
+      "type": "نص جغرافي مفهرس",
+      "locator": "الأوصاف والأخبار العامة، قيد حمص",
+      "url": "https://www.masaha.org/book/view/3961/page/298",
+      "note": "يذكر بساتين حمص وشربها من العاصي، ويعزو تفصيلين عن الرساتيق والأرنط إلى ابن حوقل والعزيزي."
+    },
+    {
+      "id": "abulfida-rastan-walls-arches-and-canal",
+      "title": "أبواب الرستن وعقودها وآثار قنيّها عند أبي الفداء",
+      "by": "أبو الفداء، تقويم البلدان",
+      "year": "القرن الثامن الهجري، زمن التأليف",
+      "type": "نص جغرافي مفهرس",
+      "locator": "الأماكن القديمة المشهورة، قيد الرستن",
+      "url": "https://www.masaha.org/book/view/3961/page/402",
+      "note": "يضع النص الرستن جنوبي العاصي بين حمص وحماة ويسجّل بيوتًا وآثار أسوار وأبواب وعقود وقنيّ."
+    },
+    {
+      "id": "ibn-faqih-hims-kharaj-and-districts",
+      "title": "خراج حمص وإقليما سلمية وتدمر في مختصر البلدان",
+      "by": "ابن الفقيه الهمذاني، نص كتاب البلدان لدى أصول",
+      "year": "أواخر القرن الثالث الهجري وبدايات الرابع، زمن المؤلف",
+      "type": "نص جغرافي ومالي",
+      "locator": "خبر جند حمص والخراج قبل أخبار تدمر",
+      "url": "https://usul.ai/ar/t/buldan-1/148",
+      "note": "يورد مقدارًا لخراج حمص ويسمي سلمية وتدمر في جملة أقاليمها."
+    },
+    {
+      "id": "isam-homs-council-salname-1308",
+      "title": "قضاء حمص ومجلس إدارته في سالنامة ١٣٠٨هـ",
+      "by": "سالنامة ولاية سورية، إسام",
+      "year": "١٣٠٧–١٣٠٨، إصدار سنة ١٨٩١ بحسب فهرس إسام",
+      "type": "أصل مطبوع مصوّر",
+      "locator": "ص ١١٨ المطبوعة، ص ١١٩ الرقمية، أسفل الصفحة",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452130700000023#page=119",
+      "note": "يضع محمود بك في القائمقامية ويقسم المجلس إلى أعضاء بحكم الوظيفة ومنتخبين، وبين المنتخبين عبد الحميد أفندي."
+    },
+    {
+      "id": "isam-homs-municipal-and-education-salname-1308",
+      "title": "المعارف والبلدية في صفحة حمص من سالنامة ١٣٠٨هـ",
+      "by": "سالنامة ولاية سورية، إسام",
+      "year": "١٣٠٧–١٣٠٨، إصدار سنة ١٨٩١ بحسب فهرس إسام",
+      "type": "أصل مطبوع مصوّر",
+      "locator": "ص ١١٩ المطبوعة، ص ١٢٠ الرقمية، شعبة المعارف ومجلس البلدية",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452130700000023#page=120",
+      "note": "يقرأ في المعارف اسما محيي الدين وعلاء الدين مختصرين، ويقرأ راغب أفندي في مجلس البلدية برئاسة مصطفى أفندي."
+    },
+    {
+      "id": "isam-homs-agriculture-post-and-subdistricts-1308",
+      "title": "أوضة الزراعة والبريد والنواحي في جدول قضاء حمص",
+      "by": "سالنامة ولاية سورية، إسام",
+      "year": "١٣٠٧–١٣٠٨، إصدار سنة ١٨٩١ بحسب فهرس إسام",
+      "type": "أصل مطبوع مصوّر",
+      "locator": "ص ١٢٠ المطبوعة، ص ١٢١ الرقمية، من أوضة الزراعة إلى سطر القصير",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452130700000023#page=121",
+      "note": "يفصل المطبوع بين أوضة الزراعة ومصرف الزراعة، ويسمي مدير البريد والبرق، ويورد القصير في جدول ناحية بمدير وكاتب."
+    },
+    {
+      "id": "isam-salamiya-qada-council-1308",
+      "title": "قضاء سلمية في سالنامة ولاية سورية",
+      "by": "سالنامة ولاية سورية، إسام",
+      "year": "١٣٠٧–١٣٠٨، إصدار سنة ١٨٩١ بحسب فهرس إسام",
+      "type": "أصل مطبوع مصوّر",
+      "locator": "ص ١٢١ المطبوعة، ص ١٢٢ الرقمية، أول عنوان قضاء سلمية",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452130700000023#page=122",
+      "note": "يورد قضاء سلمية بعنوان مستقل في لواء حماة، ويضع شوكت بك في قائمقاميته ومجلس إدارته."
+    },
+    {
+      "id": "isam-homs-council-salname-1312",
+      "title": "مجلس إدارة قضاء حمص في سالنامة ١٣١١–١٣١٢هـ",
+      "by": "سالنامة ولاية سورية، إسام",
+      "year": "١٣١١–١٣١٢، إصدار سنة ١٨٩٤ بحسب فهرس إسام",
+      "type": "أصل مطبوع مصوّر",
+      "locator": "ص ١٩٦ المطبوعة، ص ١٩٧ الرقمية، مجلس الإدارة وسط الصفحة",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452131100000027#page=197",
+      "note": "يسمي القائمقام إحسان بك، ويكرر عبد الحميد أفندي وثانيه في السطر الثاني من المنتخبين. يرد محيي الدين أفندي مختصرًا في جدول المحكمة أسفل الصفحة."
+    },
+    {
+      "id": "isam-homs-municipal-education-salname-1312",
+      "title": "البلدية والمعارف ووظائف مجاورة في سالنامة ١٣١١–١٣١٢هـ",
+      "by": "سالنامة ولاية سورية، إسام",
+      "year": "١٣١١–١٣١٢، إصدار سنة ١٨٩٤ بحسب فهرس إسام",
+      "type": "أصل مطبوع مصوّر",
+      "locator": "ص ١٩٧ المطبوعة، ص ١٩٨ الرقمية، البلدية واللجان",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452131100000027#page=198",
+      "note": "يسمي محمد سعيد السباعي لرئاسة البلدية وراغب أفندي في عمود الأعضاء. وترد صيغة محيي الدين أفندي شمس الدين في قيد منفصل أسفل الصفحة."
+    },
+    {
+      "id": "isam-homs-land-and-qusayr-register-salname-1312",
+      "title": "كاتب الطابو وناحية القصير في سالنامة ١٣١١–١٣١٢هـ",
+      "by": "سالنامة ولاية سورية، إسام",
+      "year": "١٣١١–١٣١٢، إصدار سنة ١٨٩٤ بحسب فهرس إسام",
+      "type": "أصل مطبوع مصوّر",
+      "locator": "ص ١٩٨ المطبوعة، ص ١٩٩ الرقمية، المأمورون المتفرقون والنواحي",
+      "url": "https://isamveri.org/pdfsal/indir.php?kodno=D02452131100000027#page=199",
+      "note": "تكرر الصفحة صيغة راغب أفندي في وظيفة كاتب الطابو وتسمي مصطفى جمال أفندي مديرًا لناحية القصير."
+    },
+    {
+      "id": "syrmh-homs-temporary-government-proclamation-1918",
+      "title": "بيان الحكومة المحلية المؤقتة بحمص في تشرين الأول ١٩١٨",
+      "by": "التاريخ السوري المعاصر، نص البيان المحلي",
+      "year": "١١ تشرين الأول ١٩١٨",
+      "type": "نص منشور لوثيقة إدارية",
+      "locator": "فقرة توزيع إدارة المدينة والضواحي، وخاتمة التأريخ",
+      "url": "https://syrmh.com/2023/10/04/بيان-الحكومة-المحلية-المؤقتة-في-حمص-عا/",
+      "note": "يفصل البيان تكليف حسن الزهراوي وأبي الخير الجندلي داخل المدينة عن تكليف محيي الدين الدروبي ومظهر الأتاسي للضواحي."
+    },
+    {
+      "id": "syrmh-hama-homs-election-protocol-1914",
+      "title": "أصوات قضاء حمص في مضبطة انتخابات مجلس المبعوثان",
+      "by": "التاريخ السوري المعاصر، قراءة فارس الأتاسي",
+      "year": "٣٠ نيسان ١٩١٤",
+      "type": "تفريغ منشور لمضبطة عثمانية",
+      "locator": "جدول أصوات الكيلاني والأتاسي والبرازي والحوراني والجندي",
+      "url": "https://syrmh.com/2023/04/26/من-الأرشيف-العثماني-1914-محضر-نتائج-الإنت/",
+      "note": "يفصل أصوات حمص وحماة وسلمية والعمرانية، ويذكر ترتيب صاحبي الأكثرية بعد جمع المضابط."
+    },
+    {
+      "id": "syrmh-qaryatayn-jisr-governor-swap-correction-1925",
+      "title": "تصحيح قرار مبادلة قائمقام القريتين وقائمقام الجسر",
+      "by": "التاريخ السوري المعاصر، عن العاصمة، الجريدة الرسمية",
+      "year": "١٩٢٥",
+      "type": "نص منشور لقرار إداري",
+      "locator": "التصحيح المتعلق بالفقرة الثانية من المادة الأولى من القرار ١٠٤",
+      "url": "https://syrmh.com/2019/08/12/تعديل-قرار-المبادلة-بين-قائمقام-القري/",
+      "note": "يعيد النص إثبات راتبي نسيب النابلسي وخضر بك قبل المبادلة بسبب سهو مطبعي في أصل النشر."
+    },
+    {
+      "id": "syrmh-qaryatayn-appointment-141-1926",
+      "title": "تعيين قائمقام القريتين في القرار ١٤١",
+      "by": "التاريخ السوري المعاصر، عن العاصمة، الجريدة الرسمية",
+      "year": "٢٩ آذار ١٩٢٦",
+      "type": "نص منشور لقرار إداري",
+      "locator": "المادة الأولى، تعيين النابلسي، نشر نيسان ص ٢٦–٢٧",
+      "url": "https://syrmh.com/2026/03/07/قرار-تعيين-قائمقامين-في-سورية-عام-1926/",
+      "note": "يعيّن نسيب النابلسي في القريتين بعد خدمته في جسر الشغور ويذكر خضر لطفي والراتب وتاريخ مباشرة الوظيفة أساسًا للاستحقاق."
+    },
+    {
+      "id": "syrmh-homs-villages-1950-census-tables",
+      "title": "قرى محافظة حمص ومساحاتها وطرقها في خبر إحصاء ١٩٥٠",
+      "by": "التاريخ السوري المعاصر، عن صحيفة الأخبار في دمشق",
+      "year": "٢٢ شباط ١٩٥٠، تاريخ نشر الصحيفة",
+      "type": "تفريغ لخبر ينقل إحصاء المحافظة",
+      "locator": "بنود النواحي والقرى التابعة للمركز والسطر الإجمالي، العدد ٧٥–٢٧٩٦",
+      "url": "https://syrmh.com/2023/01/06/إحصاء-قرى-وسكان-محافظة-حمص-عام-1950م/",
+      "note": "يسرد ثماني نواحٍ والقرى التابعة للمركز، ويجمع أعداد القرى والمساحة والسكان والبيوت في خاتمة منفصلة."
+    },
+    {
+      "id": "syrmh-homs-qasim-mayor-decree-304-1954",
+      "title": "إنهاء تكليف المحافظ برئاسة بلدية حمص وتعيين قاسم الأتاسي",
+      "by": "التاريخ السوري المعاصر، عن الجريدة الرسمية",
+      "year": "١١ نيسان ١٩٥٤",
+      "type": "ملخص مرسوم منشور",
+      "locator": "المرسوم ٣٠٤، العدد ١٩، ٢٩ نيسان ١٩٥٤، ص ٢٠٢٤",
+      "url": "https://syrmh.com/2025/07/09/مرسوم-تكليف-قاسم-الأتاسي-برئاسة-بلدية/",
+      "note": "يفصل المرسوم بين المحافظة ورئاسة البلدية في هذا التكليف، ويسمي المحامي قاسم الأتاسي للرئاسة."
+    },
+    {
+      "id": "syrmh-homs-commerce-industry-committee-76-1938",
+      "title": "أعضاء غرفة تجارة وصناعة حمص في قرار ٧٦",
+      "by": "التاريخ السوري المعاصر، عن الجريدة الرسمية",
+      "year": "٥ تشرين الثاني ١٩٣٨",
+      "type": "نقل لقائمة منشورة في قرار وزاري",
+      "locator": "قائمة الأسماء الستة، العدد ٤٢ الصادر في ١٧ تشرين الثاني ١٩٣٨",
+      "url": "https://syrmh.com/2018/10/25/غرفة-تجارة-حمص-2/",
+      "note": "تذكر القائمة عبد الوهاب الدروبي وبديع الطرابلسي بين الأعضاء الستة، تحت عنوان غرفة تجارة وصناعة حمص في القرار ٧٦."
+    },
+    {
+      "id": "syrmh-said-tahir-droubi-union-school",
+      "title": "اسم سعيد بن طاهر الدروبي ومدرسة الاتحاد الوطني",
+      "by": "التاريخ السوري المعاصر، بطاقة سعيد الدروبي",
+      "year": "١٩٣٢–١٩٥٩، المدة المذكورة في الترجمة",
+      "type": "ترجمة تاريخية منشورة",
+      "locator": "الفقرتان عن الميلاد ومهنة التدريس في حمص",
+      "url": "https://syrmh.com/2019/02/10/لؤي-سكاف-ذكرى-مقتل-أول-مواطن-سوري-تحت-ا/",
+      "note": "تورد الترجمة اسم الأب وتسمّي مدرسة الاتحاد الوطني موقعًا لعمل سعيد طاهر الدروبي."
+    },
+    {
+      "id": "scppb-said-droubi-teachers-union-terms",
+      "title": "دورتا سعيد الدروبي في نقابة معلمي حمص",
+      "by": "الحزب الشيوعي السوري، المكتب السياسي، ترجمة لسعيد الدروبي",
+      "year": "١٩٥٤ و١٩٥٨ كما تسميهما الترجمة",
+      "type": "رواية مؤسسية لاحقة",
+      "locator": "الفقرتان عن الميلاد وعضوية النقابة والنادي",
+      "url": "https://scppb.org/2018/08/16/شهداء-الحركة-الشيوعية-العربية-سعيد-ال/",
+      "note": "تذكر الرواية انتخاب سعيد الدروبي في قيادة نقابة المعلمين سنة ١٩٥٤ وسنة ١٩٥٨ وفي هيئة إدارة نادي المعلمين."
+    },
+    {
+      "id": "economy2day-homs-halim-akhras-import-2016",
+      "title": "تصريح حليم الأخرس عن موافقات الاستيراد في حمص سنة ٢٠١٦",
+      "by": "الاقتصاد اليوم، عن صحيفة الثورة",
+      "year": "٩ أيلول ٢٠١٦، تاريخ النشر",
+      "type": "تقرير صحفي عن مديرية الاقتصاد والتجارة الخارجية",
+      "locator": "الفقرة المنسوبة إلى حليم الأخرس عن الأشهر الستة الأولى",
+      "url": "https://www.economy2day.com/new/حمص-تُصدر-منتجات-بقيمة-22-مليار-ليرة-خلال-6-أشهر",
+      "note": "يسميه التقرير مدير الاقتصاد والتجارة الخارجية في المحافظة وينقل عنه تعداد موافقات إجازات الاستيراد."
+    },
+    {
+      "id": "ouruba-homs-halim-akhras-imports-and-sectors",
+      "title": "حليم الأخرس وإجازات الاستيراد لقطاعات حمص",
+      "by": "العروبة، عن مدير الاقتصاد والتجارة الخارجية بحمص",
+      "year": "٢٢ تشرين الثاني ٢٠١٨، تاريخ النشر",
+      "type": "تقرير صحفي عن جهة إدارية",
+      "locator": "الفقرة التي تعيّن المتحدث والجهة وتفرق بين المستوردين",
+      "url": "https://ouruba.alwehda.gov.sy/?p=2174",
+      "note": "تسمي الصحيفة حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية بحمص، وتورد عدد الموافقات موزعة بحسب قطاعات."
     }
   ],
   "articles": [
@@ -4328,7 +4598,8 @@
         "castle-view",
         "husayni-house",
         "rastan-noria-1930-aqueduct",
-        "homs-medieval-water-journey-and-geography"
+        "homs-medieval-water-journey-and-geography",
+        "homs-irrigated-gardens-and-rainfed-rustaqs"
       ],
       "sections": [
         {
@@ -5604,7 +5875,9 @@
         "hanna-mikhail-farkouh-1877-1901",
         "shukrallah-akhras-1901-autograph-location",
         "droubi-three-name-block-sanjak-petition-1901",
-        "omar-akhras-scientific-school-petition-1912"
+        "omar-akhras-scientific-school-petition-1912",
+        "homs-administrative-council-salname-1308",
+        "homs-election-district-count-1914"
       ],
       "sections": [
         {
@@ -5818,7 +6091,8 @@
         "droubi-palace-and-municipality",
         "homs-sanjak-petition-1901",
         "droubi-and-homs-election",
-        "abdulhalim-droubi-imperial-estates-promotion"
+        "abdulhalim-droubi-imperial-estates-promotion",
+        "homs-abdulhamid-1891-council-name-reading"
       ],
       "sections": [
         {
@@ -5960,7 +6234,8 @@
       "related": [
         "droubi-ihsan-1889",
         "homs-sanjak-petition-1901",
-        "alaeddin-droubi-cabinet-dates-july-1920"
+        "alaeddin-droubi-cabinet-dates-july-1920",
+        "homs-election-district-count-1914"
       ],
       "sections": [
         {
@@ -6453,7 +6728,8 @@
         "bell-droubi-encounter",
         "homs-quwatli-street-1959-urban-axis",
         "oxford-homs-citadel-market-serail-postcards",
-        "emesa-epitaph-2336-basalt-damascius"
+        "emesa-epitaph-2336-basalt-damascius",
+        "homs-city-stone-paving-istakhri"
       ],
       "sections": [
         {
@@ -6514,7 +6790,9 @@
       "related": [
         "hawarin-through-three-registers",
         "homs-sanjak-petition-1901",
-        "homs-governorate-decree-1936"
+        "homs-governorate-decree-1936",
+        "homs-qusayr-subdistrict-1308-to-1950",
+        "qaryatayn-district-office-swap-1925-1926"
       ],
       "sections": [
         {
@@ -7973,7 +8251,8 @@
         "akhras-atallah-registers",
         "homs-sanjak-petition-1901",
         "homs-municipal-medal-haraki-1937",
-        "husni-droubi-chamber-1935"
+        "husni-droubi-chamber-1935",
+        "homs-mayoral-office-march-april-1954"
       ],
       "sections": [
         {
@@ -8029,7 +8308,9 @@
         "badri-muti-akhras-sadad-1946",
         "fawaz-akhras-early-medical-publications",
         "jamil-akhras-homs-agriculture-tour-1947",
-        "homs-municipal-council-salname-1318"
+        "homs-municipal-council-salname-1318",
+        "homs-mayoral-office-march-april-1954",
+        "homs-halim-akhras-import-licensing"
       ],
       "sections": [
         {
@@ -8063,6 +8344,16 @@
             "fajr-467-homs-advertisements"
           ],
           "grade": "unresolved"
+        },
+        {
+          "id": "presidency-304",
+          "title": "مرسوم مستقل عن رئاسة البلدية",
+          "text": "تعيّن قراءة مرسوم ٣٠٤ في ١١ نيسان انتقال الرئاسة إلى قاسم الأتاسي بعد إنهاء تكليف محافظ حمص. ويحدد نشر القرار العدد ١٩ وص ٢٠٢٤. وتظل مباشرة عبد الباسط الأخرس جلسات اللجنة بحاجة إلى محضر يذكر الحضور.",
+          "refs": [
+            "homs-municipal-decree-1954",
+            "syrmh-homs-qasim-mayor-decree-304-1954"
+          ],
+          "grade": "single"
         }
       ],
       "edition": 8
@@ -8090,7 +8381,8 @@
         "abdulhalim-droubi-imperial-estates-promotion",
         "abdulhamid-droubi-canal-maintenance-and-water-plan",
         "homs-commercial-court-and-municipal-register-headings",
-        "homs-municipal-council-salname-1318"
+        "homs-municipal-council-salname-1318",
+        "homs-muhyiddin-suburbs-proclamation-1918"
       ],
       "sections": [
         {
@@ -8145,7 +8437,8 @@
         "droubi-merchants-and-chamber",
         "homs-sanjak-petition-1901",
         "homs-paper-permits-and-first-issue",
-        "said-droubi-commerce-agriculture-salname-1318"
+        "said-droubi-commerce-agriculture-salname-1318",
+        "homs-muhyiddin-suburbs-proclamation-1918"
       ],
       "sections": [
         {
@@ -11666,7 +11959,8 @@
         "homs-subdistricts-1904",
         "homs-land-reform-two-names",
         "homs-cadastre-levelling-register-345",
-        "homs-national-hospital-reopening-2018-2023"
+        "homs-national-hospital-reopening-2018-2023",
+        "homs-rural-census-1950-village-total"
       ],
       "batch": 3,
       "edition": 13,
@@ -11770,7 +12064,8 @@
         "droubi-merchants-and-chamber",
         "homs-sabri-shukri-municipal-1934",
         "abdallah-droubi-sindyaneh-1998",
-        "droubi-homs-trade-court-salname-1294-1296"
+        "droubi-homs-trade-court-salname-1294-1296",
+        "homs-abdulwahhab-droubi-chamber-1938"
       ],
       "focus": "ما رقم المرسوم الذي سمّى حسني دروبي وأي غرفة يعيّنها رأسه؟",
       "question": "husni-droubi-chamber-1935-evidence",
@@ -13572,7 +13867,8 @@
         "homs-hama-main-irrigation-canal",
         "rastan-bridge-travellers-and-photo",
         "rastan-railway-relocation-records",
-        "rastan-hillside-aerial-1932-1934"
+        "rastan-hillside-aerial-1932-1934",
+        "rastan-medieval-ruins-abulfida"
       ],
       "focus": "هل تُظهر الخريطة المرفقة نقاطًا اعتمدتها تصاميم قناة حمص–الرستن؟",
       "question": "homs-rastan-cadastre-levelling-1935-evidence",
@@ -16421,7 +16717,10 @@
         "droubi-homs-trade-court-salname-1294-1296",
         "homs-arts-and-industry-chamber-salname-1318",
         "droubi-three-name-block-sanjak-petition-1901",
-        "homs-orphan-school-shaykh-said-1318"
+        "homs-orphan-school-shaykh-said-1318",
+        "homs-abdulwahhab-droubi-chamber-1938",
+        "homs-said-tahir-droubi-teachers-union",
+        "homs-agriculture-office-and-bank-1891"
       ],
       "focus": "أي محضر أو ختم يورد الاسم الكامل للشيخ سعيد عضو غرفة التجارة والزراعة؟",
       "question": "said-droubi-commerce-agriculture-salname-1318-evidence",
@@ -16523,7 +16822,10 @@
       "related": [
         "homs-commercial-court-and-municipal-register-headings",
         "muhyiddin-droubi-municipal-service",
-        "abdulbasit-akhras-municipal-1954"
+        "abdulbasit-akhras-municipal-1954",
+        "homs-administrative-council-salname-1308",
+        "homs-education-branch-officers-1891",
+        "homs-raghib-municipal-name-1891-and-1900"
       ],
       "focus": "هل بقي محضر بلدي يكمل أسماء أعضاء مجلس حمص في سنة ١٣١٨هـ؟",
       "question": "homs-municipal-council-salname-1318-evidence",
@@ -20031,7 +20333,8 @@
       "related": [
         "homs-hashimiya-school-staff-1925",
         "homs-dhu-kalaa-examination-signoffs-1913",
-        "homs-scientific-school-bab-hud-petition-site-1912"
+        "homs-scientific-school-bab-hud-petition-site-1912",
+        "homs-said-tahir-droubi-teachers-union"
       ],
       "focus": "أي دفتر مدرسة يحدد المقرين واسم مدير منبع العرفان في كل سنة؟",
       "question": "homs-manbaa-irfan-school-1913-and-muadh-evidence",
@@ -20587,6 +20890,1315 @@
             "enab-homs-textbook-distribution-and-copies"
           ],
           "grade": "unresolved"
+        }
+      ]
+    },
+    {
+      "id": "homs-jund-northern-entry-tal-mannas",
+      "title": "تل منس في مدخل جند حمص عند اليعقوبي",
+      "axis": "administration",
+      "also": [],
+      "period": "early-islamic",
+      "topic": "أول عمل الجند في الطريق الشمالي",
+      "scope": "من قنّسرين إلى حماة والرستن",
+      "summary": "يعين اليعقوبي تل منس أول عمل جند حمص في مسار واحد مدوَّن من جهة قنّسرين.",
+      "related": [
+        "homs-jund-southern-entry-jusiya-qara",
+        "homs-jund-four-coastal-towns-and-antartus"
+      ],
+      "focus": "أي مواضع أخرى عيّنها البلدانيون للدخول إلى جند حمص من جهة الشمال؟",
+      "question": "homs-jund-northern-entry-tal-mannas-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "entry",
+          "title": "علامة الدخول في الطريق",
+          "text": "يذكر اليعقوبي قنّسرين أول موضع بعد حلب في هذا المسار، ثم تل منس. ومنها يتجه وصفه إلى حماة والرستن وصولًا إلى حمص.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-jund-north-leiden",
+            "yaqubi-hims-districts-reading"
+          ]
+        },
+        {
+          "id": "extent",
+          "title": "دلالة أول العمل",
+          "text": "تحدد العبارة نقطة يلتقي عندها الطريق بحيز الجند من جهة الشمال. يحتاج رسم كامل الحدود إلى شواهد من الطرق الأخرى وإلى تمييز أزمنة التصنيف.",
+          "grade": "corroborated",
+          "refs": [
+            "yaqubi-hims-jund-north-leiden",
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        },
+        {
+          "id": "variants",
+          "title": "اسم الموضع في متن ليدن وحاشيته",
+          "text": "يفصل متن ليدن رسم «تل منس» في سطر دخول عمل الجند. وتورد حاشية الصفحة الرسم الموصول في المخطوط. يفيد اختلاف الرسم في تتبع الموضع نفسه في الفهارس.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-jund-north-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-jund-southern-entry-jusiya-qara",
+      "title": "جوسية وقارا على الحدّ بين عملي حمص ودمشق",
+      "axis": "administration",
+      "also": [
+        "services"
+      ],
+      "period": "early-islamic",
+      "topic": "مراحل الطريق وحدود الجند",
+      "scope": "من حمص إلى دمشق بحسب اليعقوبي",
+      "summary": "يميز وصف اليعقوبي بين جوسية من حمص وقارا التي يبدأ عندها عمل جند دمشق.",
+      "related": [
+        "homs-jund-northern-entry-tal-mannas",
+        "homs-journey-days-istakhri-yaqubi"
+      ],
+      "focus": "أين كانت مواضع النزول في جوسية وقارا عند انتقال المسافر بين العملين؟",
+      "question": "homs-jund-southern-entry-jusiya-qara-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "stages",
+          "title": "أربع مراحل في وصف اليعقوبي",
+          "text": "يرتب اليعقوبي جوسية وقارا والقطيفة ثم دمشق. وينص على أن جوسية من حمص، وأن عمل دمشق يبدأ من قارا في هذا الطريق.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        },
+        {
+          "id": "post",
+          "title": "مفرق طريق البريد",
+          "text": "يعرض النص خيارًا آخر ينطلق من جوسية في اتجاه البقاع وبعلبك، فيفيد التفريق بين مسار البريد ومسار مراحل دمشق في قراءة أسماء المواضع.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "قارا في متن الطبعة",
+          "text": "تثبت طبعة ليدن في المتن رسم قارا، ويشير هامش المحقق إلى صورة قارة المتداولة. يرتبط الاسمان بقيد المرحلة الثانية من الطريق.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-jund-four-coastal-towns-and-antartus",
+      "title": "مدن الساحل الأربع في وصف جند حمص",
+      "axis": "administration",
+      "also": [
+        "trade"
+      ],
+      "period": "early-islamic",
+      "topic": "حدود الجند والساحل",
+      "scope": "اللاذقية وجبلة وبَلَنْياس وأنطرطوس في نص اليعقوبي",
+      "summary": "تتسع قائمة الجند عند اليعقوبي إلى أربع مدن ساحلية، ويذكر الإصطخري وظيفة أنطرطوس ثغرًا لحمص.",
+      "related": [
+        "homs-jund-northern-entry-tal-mannas",
+        "homs-kharaj-yaqubi-ibn-faqih"
+      ],
+      "focus": "متى تغيّر إدراج المدن الساحلية الأربع ضمن عمل حمص في المصادر التالية؟",
+      "question": "homs-jund-four-coastal-towns-and-antartus-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "list",
+          "title": "المدن بحسب نص اليعقوبي",
+          "text": "ترد اللاذقية وجبلة وبَلَنْياس وأنطرطوس في قائمة واحدة على ساحل البحر من جند حمص. يحدد النص انتماء المدن في الوصف الذي ألّفه اليعقوبي.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        },
+        {
+          "id": "anchor",
+          "title": "ثغر أنطرطوس",
+          "text": "يصف الإصطخري أنطرطوس بأنها حصن ساحلي وثغر لأهل حمص. تضيف وظيفته في النص إلى التعداد الإداري عند اليعقوبي شاهدًا على صلة المدينة الداخلية بالساحل.",
+          "grade": "original",
+          "refs": [
+            "istakhri-hims-jund-city-leiden-1870",
+            "istakhri-hims-reading-and-variants"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "صيغة بَلَنْياس الساحلية",
+          "text": "يضع المتن بَلَنْياس بين جبلة وأنطرطوس ويذكرها في عداد مدن الساحل. وموضعها في القائمة جزء من قرينة التعيين عند مقابلة المواضع التي تحمل اسمًا مشابهًا.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-kharaj-yaqubi-ibn-faqih",
+      "title": "خراج حمص بين رقمَي اليعقوبي وابن الفقيه",
+      "axis": "administration",
+      "also": [
+        "trade"
+      ],
+      "period": "early-islamic",
+      "topic": "الجغرافيا المالية وشروط الإحصاء",
+      "scope": "جند حمص في نصين جغرافيين",
+      "summary": "يقرأ الأرشيف مقدارَي الخراج في سياق كل نص، ويثبت استثناء الضياع حيث ذكره اليعقوبي.",
+      "related": [
+        "homs-jund-four-coastal-towns-and-antartus"
+      ],
+      "focus": "هل يعود الرقمان إلى نطاقين مختلفين من الإيراد أو إلى فترتين مختلفتين؟",
+      "question": "homs-kharaj-yaqubi-ibn-faqih-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "yaqubi",
+          "title": "مبلغ اليعقوبي واستثناء الضياع",
+          "text": "يبلغ الخراج في قيد اليعقوبي ٢٢٠ ألف دينار سوى الضياع. دخول هذا الاستثناء في صياغة المبلغ يؤثر في أي مقارنة مع رقم كلي من مصدر آخر.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        },
+        {
+          "id": "ibn-faqih",
+          "title": "مبلغ ابن الفقيه",
+          "text": "يرد عند ابن الفقيه ٣٤٠ ألف دينار، ويذكر في هذا الموضع سلمية وتدمر. تظل سنة الجباية وحدود المبلغ ونوعه محتاجة إلى قرينة من سياق الرواية أو سجلات المال.",
+          "grade": "unresolved",
+          "refs": [
+            "ibn-faqih-hims-kharaj-and-districts",
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        },
+        {
+          "id": "wording",
+          "title": "لفظ القانون في قيد اليعقوبي",
+          "text": "يقترن مبلغ اليعقوبي بلفظ القانون في المتن. وتذكر حاشية ليدن تفسيرًا هامشيًا من المخطوط يتعلق بالتحصيل. يظل الفرق بين المقرر والمحصّل سؤالًا يتعلق بنوع القيد.",
+          "grade": "unresolved",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-city-stone-paving-istakhri",
+      "title": "رصف طرق حمص في وصف الإصطخري",
+      "axis": "urban",
+      "also": [
+        "archaeology"
+      ],
+      "period": "early-islamic",
+      "topic": "مادة الطرق في الرواية الجغرافية",
+      "scope": "حمص في القرن الرابع الهجري",
+      "summary": "يورد الإصطخري الرصف الحجري ضمن وصف عمران حمص، ويبقى تعيين الشوارع المشمولة مفتوحًا.",
+      "related": [
+        "homs-saraya-plans-and-city"
+      ],
+      "focus": "ما أقدم أثر مؤرخ يمكن ربطه بموضع رصف موصوف في حمص؟",
+      "question": "homs-city-stone-paving-istakhri-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "paving",
+          "title": "الرصف في فقرة المدينة",
+          "text": "تأتي الإشارة إلى حجارة الطرق في وصف حمص بعد ذكر المبنى الذي يضم موضع صلاة وكنيسة، وقبل انتقال السياق إلى أنطرطوس على الساحل.",
+          "grade": "original",
+          "refs": [
+            "istakhri-hims-jund-city-leiden-1870",
+            "istakhri-hims-reading-and-variants"
+          ]
+        },
+        {
+          "id": "survey",
+          "title": "حدود القراءة العمرانية",
+          "text": "تفيد صيغة العموم في الوصف انتشار الرصف كما أورده البلداني. يحتاج تحديد مسار أو سوق بعينه إلى طبقة أثرية مؤرخة أو وصف يذكر اسم الشارع.",
+          "grade": "unresolved",
+          "refs": [
+            "istakhri-hims-jund-city-leiden-1870"
+          ]
+        },
+        {
+          "id": "materials",
+          "title": "العمران في السياق الإقليمي",
+          "text": "يذكر المؤلف الحجارة أيضًا عند حديثه عن عمائر بعلبك في الفقرة السابقة. يختلف موضع الحجر في الوصفين، فالشاهد الخاص بحمص يتحدث عن الطرق، وقيد بعلبك يخص المباني.",
+          "grade": "original",
+          "refs": [
+            "istakhri-hims-jund-city-leiden-1870"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rastan-medieval-ruins-abulfida",
+      "title": "العقود والأبواب وبقايا القنيّ في الرستن عند أبي الفداء",
+      "axis": "archaeology",
+      "also": [
+        "urban",
+        "water"
+      ],
+      "period": "medieval",
+      "topic": "معالم أثرية مذكورة في وصف جغرافي",
+      "scope": "الرستن بين حمص وحماة",
+      "summary": "يسجل أبو الفداء وجود بيوت وآثار عمارة متفرقة على الجانب الجنوبي لنهر العاصي في الرستن.",
+      "related": [
+        "homs-rastan-cadastre-levelling-1935"
+      ],
+      "focus": "أي العقود أو أجزاء السور التي وصفها أبو الفداء يمكن تعيينها من المسح الأثري؟",
+      "question": "rastan-medieval-ruins-abulfida-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "inventory",
+          "title": "ما عُدّ ظاهرًا من الآثار",
+          "text": "يعدد الوصف بعض العقود والأبواب والأسوار والقنيّ، ويصف البيوت الموجودة في موضع كان أوسع عمرانًا في روايته عن ماضي الرستن.",
+          "grade": "original",
+          "refs": [
+            "abulfida-rastan-walls-arches-and-canal"
+          ]
+        },
+        {
+          "id": "site",
+          "title": "الموضع جنوبي النهر",
+          "text": "يضع النص الرستن على مرتفع جنوبي العاصي بين حمص وحماة. ويتيح هذا الوصف تحديد نطاق للمقارنة مع سجلات المساحة من عصور لاحقة.",
+          "grade": "original",
+          "refs": [
+            "abulfida-rastan-walls-arches-and-canal",
+            "frmae-homs-rastan-levelling-1935"
+          ]
+        },
+        {
+          "id": "habitation",
+          "title": "السكن داخل المجال القديم",
+          "text": "يذكر النص بيوتًا في موضع الرستن بعد وصف تراجع حال العمارة. لذلك تُقرأ البيوت المأهولة والآثار الباقية في السياق نفسه عند تقدير امتداد البلدة في زمنه.",
+          "grade": "original",
+          "refs": [
+            "abulfida-rastan-walls-arches-and-canal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-irrigated-gardens-and-rainfed-rustaqs",
+      "title": "ماء بساتين حمص وزرع الرساتيق في كتب البلدان",
+      "axis": "water",
+      "also": [
+        "daily"
+      ],
+      "period": "medieval",
+      "topic": "الري النهري والزراعة البعلية",
+      "scope": "حمص ورساتيقها في أوصاف متعاقبة",
+      "summary": "يتحدث قيد العاصي عن بساتين حمص، ويتناول وصف الزرع البعلي نطاقًا أوسع هو الرساتيق.",
+      "related": [
+        "orontes-in-yaqut",
+        "salamiya-yaqubi-canal-and-saffron"
+      ],
+      "focus": "أين كانت حدود البساتين المروية والقرى ذات الزرع البعلي في أوصاف حمص؟",
+      "question": "homs-irrigated-gardens-and-rainfed-rustaqs-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "gardens",
+          "title": "العاصي وماء البساتين",
+          "text": "يذكر أبو الفداء أن بساتين مدينة حمص تشرب من العاصي. ويسوق قول العزيزي عن الأجنّة والكروم على النهر خارج العمران.",
+          "grade": "original",
+          "refs": [
+            "abulfida-hims-orontes-gardens-city",
+            "yaqut-homs"
+          ]
+        },
+        {
+          "id": "rainfed",
+          "title": "الأعذاء في الرساتيق",
+          "text": "يورد الإصطخري أن أكثر زروع الرساتيق أعذاء، وهو وصف للزرع البعلي. ويعيد أبو الفداء هذا المعنى في النقل عن ابن حوقل، حيث يتعلق الحكم بنطاق الريف.",
+          "grade": "corroborated",
+          "refs": [
+            "istakhri-hims-jund-city-leiden-1870",
+            "istakhri-hims-reading-and-variants",
+            "abulfida-hims-orontes-gardens-city"
+          ]
+        },
+        {
+          "id": "attribution",
+          "title": "نسبة الأخبار في قيد أبي الفداء",
+          "text": "يصرح أبو الفداء بنسبة خبر الرساتيق إلى ابن حوقل، وينسب تسمية الأرنط والنهر المقلوب إلى العزيزي. تؤثر هذه الإحالات في تأريخ المشاهدة وفي عدّ الشواهد المستقلة.",
+          "grade": "original",
+          "refs": [
+            "abulfida-hims-orontes-gardens-city"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salamiya-yaqubi-canal-and-saffron",
+      "title": "إجراء الماء في سلمية وذكر الزعفران عند اليعقوبي",
+      "axis": "water",
+      "also": [
+        "trade"
+      ],
+      "period": "early-islamic",
+      "topic": "الماء وعمران طرف البادية",
+      "scope": "سلمية في فصل جند حمص",
+      "summary": "يربط خبر اليعقوبي بين عمران سلمية وإجراء الماء واستنباط الأرض وزراعة الزعفران.",
+      "related": [
+        "homs-irrigated-gardens-and-rainfed-rustaqs",
+        "homs-salamiya-parallel-qadas-1308"
+      ],
+      "focus": "أي آثار منشآت المياه في سلمية يمكن ربطها بمرحلة العمران التي يذكرها اليعقوبي؟",
+      "question": "salamiya-yaqubi-canal-and-saffron-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "canal",
+          "title": "رواية الإنشاء والإرواء",
+          "text": "ينسب النص إلى عبد الله بن صالح الهاشمي ابتناء سلمية وإجراء نهر إليها وتطوير أرضها حتى زُرع فيها الزعفران.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-districts-reading",
+            "yaqubi-hims-jund-north-leiden"
+          ]
+        },
+        {
+          "id": "settlement",
+          "title": "موضع المدينة كما وصفه بلداني آخر",
+          "text": "يصف الإصطخري سلمية بأنها مدينة خصبة على طرف البادية. ويظل تأريخ المنشأة المائية وتعيين مسارها مرتبطين بقرائن مستقلة.",
+          "grade": "unresolved",
+          "refs": [
+            "istakhri-hims-jund-city-leiden-1870",
+            "yaqubi-hims-districts-reading"
+          ]
+        },
+        {
+          "id": "occupations",
+          "title": "التجار والزراع في خبر سلمية",
+          "text": "يذكر اليعقوبي في وصف سكان سلمية تجارًا وزُرّاعًا مع الجماعات التي يسميها في الرواية. يضيف هذا الوصف وجهًا اقتصاديًا إلى ذكر النهر والمحصول.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-districts-reading"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-journey-days-istakhri-yaqubi",
+      "title": "من حمص إلى دمشق بين اليوم والمرحلة",
+      "axis": "services",
+      "also": [
+        "trade"
+      ],
+      "period": "early-islamic",
+      "topic": "لغة مسافات الطريق",
+      "scope": "طريق الشام عند الإصطخري واليعقوبي",
+      "summary": "يختلف تقدير مسار حمص ودمشق بين خمسة أيام عند الإصطخري وأربع مراحل مسماة عند اليعقوبي.",
+      "related": [
+        "homs-jund-southern-entry-jusiya-qara"
+      ],
+      "focus": "أي اختلاف في المسلك أو طريقة العد يمكن أن يفسر الفرق بين الروايتين؟",
+      "question": "homs-journey-days-istakhri-yaqubi-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "days",
+          "title": "الأيام في الطريق الطويل",
+          "text": "يضع الإصطخري حمص بين حلب ودمشق في مسلك أوسع يمتد إلى رفح، ويذكر خمسة أيام من حلب إليها وخمسة أيام منها إلى دمشق.",
+          "grade": "original",
+          "refs": [
+            "istakhri-hims-aleppo-damascus-days"
+          ]
+        },
+        {
+          "id": "stages",
+          "title": "المراحل ومسار البريد",
+          "text": "يقسم اليعقوبي الطريق إلى دمشق إلى أربع مراحل، ويذكر مفرقًا آخر للبريد بعد جوسية. لذلك يُستفاد من النصين في معرفة ترتيب السير وتقديره بحسب كل مؤلف.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden",
+            "istakhri-hims-aleppo-damascus-days"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "موضع حمص في حساب المسافة",
+          "text": "يضم الإصطخري مدد السير شمال حمص وجنوبها في حساب طول الشام. ويسرد اليعقوبي محطات يمكن تتبعها على طريق محدد؛ ومن اختلاف الغرض يبدأ فحص الروايتين.",
+          "grade": "corroborated",
+          "refs": [
+            "istakhri-hims-aleppo-damascus-days",
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-administrative-council-salname-1308",
+      "title": "أعضاء مجلس إدارة قضاء حمص في سالنامة ١٣٠٨هـ",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "العضوية بحكم الوظيفة والعضوية المنتخبة",
+      "scope": "قضاء حمص في لواء حماة",
+      "summary": "يفصل قيد مجلس الإدارة بين أعضاء المناصب والمنتخبين، ويضع القائمقام رئيسًا.",
+      "related": [
+        "homs-municipal-council-salname-1318",
+        "homs-sanjak-petition-1901",
+        "homs-abdulhamid-1891-council-name-reading",
+        "homs-education-branch-officers-1891",
+        "homs-salamiya-parallel-qadas-1308",
+        "homs-agriculture-office-and-bank-1891"
+      ],
+      "focus": "من تحمل أسماؤهم الكاملة صيغ المنتخبين المختصرة في مجلس إدارة قضاء حمص؟",
+      "question": "homs-administrative-council-salname-1308-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "officials",
+          "title": "القائمقام والأعضاء بحكم وظائفهم",
+          "text": "تسمي صفحة القضاء محمود بك قائمقامًا، وتضع القائمقام على رأس المجلس. ويظهر النائب والمفتي ومدير المال وكاتب التحريرات في خانة الأعضاء الطبيعيين.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-council-salname-1308"
+          ]
+        },
+        {
+          "id": "elected",
+          "title": "أسماء المنتخبين",
+          "text": "تورد الخانة المقابلة مصطفى أفندي وعبد الحميد أفندي وعيسى أفندي وميخائيل أفندي. تُحفظ صيغة كل اسم في هذا القيد، ويُطلب شاهد مكمّل لتعيين الألقاب العائلية.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-council-salname-1308",
+            "abdulhamid-droubi-lexicon"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "بنية المجلس في الجدول التالي",
+          "text": "تعيد حولية ١٨٩٤ وضع القائمقام على رأس المجلس وتكرر الفصل بين الأعضاء الطبيعيين والمنتخبين. ويأتي اسم إحسان بك في قيد القائمقام بدل محمود بك.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-council-salname-1308",
+            "isam-homs-council-salname-1312"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-abdulhamid-1891-council-name-reading",
+      "title": "عبد الحميد أفندي في مجلس إدارة حمص عامَي ١٨٩١ و١٨٩٤",
+      "axis": "people",
+      "also": [
+        "administration"
+      ],
+      "period": "ottoman",
+      "topic": "قرينة عضوية عبد الحميد الدروبي",
+      "scope": "جدولا المنتخبين في حوليتين عثمانيتين",
+      "summary": "يتكرر اسم عبد الحميد أفندي ووصف «ثانيه» في الموضع نفسه من عمود المنتخبين، وتربط ترجمة الدروبي عضويته بالسنتين.",
+      "related": [
+        "homs-administrative-council-salname-1308",
+        "droubi-ihsan-1889"
+      ],
+      "focus": "هل يصرّح محضر باسم عبد الحميد الدروبي كاملًا في عداد المنتخبين؟",
+      "question": "homs-abdulhamid-1891-council-name-reading-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "record",
+          "title": "ثبات موضع الاسم في الأصلين",
+          "text": "يظهر عبد الحميد أفندي في السطر الثاني من عمود المنتخبين في الصفحة المطبوعة ١١٨ من حولية ١٨٩١، ويعود في الموضع نفسه في ص ١٩٦ من حولية ١٨٩٤. ويلازم الاسم وصف «ثانيه» في الجدولين.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-council-salname-1308",
+            "isam-homs-council-salname-1312"
+          ]
+        },
+        {
+          "id": "identification",
+          "title": "المقابلة بالترجمة",
+          "text": "تذكر ترجمة عبد الحميد الدروبي عضويته في مجلس إدارة قضاء حمص عامَي ١٨٩١ و١٨٩٤. يقوي اتفاق الصفة والتاريخين احتمال التعريف، ويظل لقب الدروبي مطلوبًا في قيد معاصر يربط الاسم المختصر بالمترجَم له.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-homs-council-salname-1308",
+            "isam-homs-council-salname-1312",
+            "syrmh-abdulhamid-and-abdulhalim-profile",
+            "abdulhamid-droubi-lexicon"
+          ]
+        },
+        {
+          "id": "peers",
+          "title": "الاسمان التاليان في عمود المنتخبين",
+          "text": "يلي عبد الحميدَ في ١٨٩١ عيسى أفندي وميخائيل أفندي. وفي قيد ١٨٩٤ يأتي بعده حبيب مرهج ويعقوب سرياني. يساعد ضبط تسلسل الأسماء على تعيين الصف عند مقابلة النسختين.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-council-salname-1308",
+            "isam-homs-council-salname-1312"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-education-branch-officers-1891",
+      "title": "شعبة معارف حمص في صفحة السالنامة لسنة ١٨٩١",
+      "axis": "institutions",
+      "also": [
+        "administration"
+      ],
+      "period": "ottoman",
+      "topic": "هيئة المعارف المحلية وصيغ الأسماء",
+      "scope": "صفحة قضاء حمص في حولية ولاية سورية",
+      "summary": "يظهر جدول شعبة المعارف بين جدول محكمة البداية وجدول البلدية، ويضم صيغًا مختصرة لأسماء الأعضاء.",
+      "related": [
+        "homs-administrative-council-salname-1308",
+        "homs-municipal-council-salname-1318"
+      ],
+      "focus": "هل تحمل محاضر شعبة المعارف أسماء الأعضاء وألقابهم الكاملة في هذه السنة؟",
+      "question": "homs-education-branch-officers-1891-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "offices",
+          "title": "موضع الشعبة واختصاص قيدها",
+          "text": "يفرد المطبوع لشعبة المعارف عنوانًا مستقلًا وخانتين للرئاسة، ويضع في آخرها المفتش والكاتب. يساعد هذا الفصل في قراءة صلاحية كل هيئة ضمن صفحة القضاء.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-municipal-and-education-salname-1308"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "محيي الدين وعلاء الدين في خانة الأعضاء",
+          "text": "تظهر صيغتا محيي الدين أفندي وعلاء الدين أفندي في عمودي الشعبة. وتورد حولية ١٨٩٤ محيي الدين أفندي في المحكمة، وتذكر محيي الدين أفندي شمس الدين في لجنة أخرى. تبقى نسبة اسم ١٨٩١ مرتبطة بمحضر يعيّنه كاملًا.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-homs-municipal-and-education-salname-1308",
+            "isam-homs-council-salname-1312",
+            "isam-homs-municipal-education-salname-1312",
+            "muhyiddin-droubi-biography"
+          ]
+        },
+        {
+          "id": "next-book",
+          "title": "شعبة المعارف في حولية ١٨٩٤",
+          "text": "يتابع جدول ١٨٩٤ استعمال عنوان شعبة المعارف، ويسمي الشيخ رضا أفندي وحسن أفندي في الجهة اليمنى من قيد العضوية. هذا تبدل في الأسماء المطبوعة يستدعي تتبع مدد التكليف في السجل.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-municipal-education-salname-1312"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-raghib-municipal-name-1891-and-1900",
+      "title": "راغب أفندي في سجلات بلدية حمص والطابو",
+      "axis": "people",
+      "also": [
+        "administration"
+      ],
+      "period": "ottoman",
+      "topic": "تكرار اسم مختصر في قيدين وظيفيين",
+      "scope": "حمص في حوليات ١٨٩١ و١٨٩٤ و١٩٠٠",
+      "summary": "تتكرر صيغة راغب أفندي في مجلس البلدية في ثلاث حوليات، وتظهر أيضًا في وظيفة كاتب الطابو في حوليتين.",
+      "related": [
+        "homs-municipal-council-salname-1318"
+      ],
+      "focus": "هل سمّت محاضر البلدية أو الطابو صاحب اسم راغب باسم أبيه أو لقبه؟",
+      "question": "homs-raghib-municipal-name-1891-and-1900-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "council",
+          "title": "موضع الاسم في جداول البلدية",
+          "text": "يدرج جدول ١٨٩١ راغب أفندي مع مصطفى أفندي رئيسًا. ويتكرر الاسم في ١٨٩٤ برئاسة محمد سعيد السباعي، ثم يظهر في جدول ١٣١٨هـ أيضًا.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-municipal-and-education-salname-1308",
+            "isam-homs-municipal-education-salname-1312",
+            "isam-homs-commerce-industry-municipality-1318"
+          ]
+        },
+        {
+          "id": "title",
+          "title": "اسم راغب في قيد الطابو",
+          "text": "يظهر راغب أفندي بوظيفة كاتب الطابو في حولية ١٨٩١، وتكرر حولية ١٨٩٤ الاسم والوظيفة. تحتاج مقابلة صاحب الوظيفة بأحد أعضاء المجلس، أو نسبته إلى الأخرس، إلى شاهد يجمع اللقب والوظيفة.",
+          "grade": "unresolved",
+          "refs": [
+            "isam-homs-agriculture-post-and-subdistricts-1308",
+            "isam-homs-land-and-qusayr-register-salname-1312",
+            "isam-homs-municipal-and-education-salname-1308",
+            "isam-homs-municipal-education-salname-1312"
+          ]
+        },
+        {
+          "id": "layout",
+          "title": "العمود والوظيفة في الصفحة المطبوعة",
+          "text": "يظهر اسم العضو تحت عنوان مجلس البلدية، واسم الكاتب تحت عنوان المأمورين المتفرقين. ويتيح تسجيل الصفحتين لكل سنة تتبّع الوظيفتين من غير إلحاق إحداهما بالأخرى قبل العثور على توقيع.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-municipal-and-education-salname-1308",
+            "isam-homs-agriculture-post-and-subdistricts-1308",
+            "isam-homs-municipal-education-salname-1312",
+            "isam-homs-land-and-qusayr-register-salname-1312"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-salamiya-parallel-qadas-1308",
+      "title": "قضاءا حمص وسلمية في لواء حماة سنة ١٨٩١",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ترتيب الأقضية في السالنامة",
+      "scope": "لواء حماة في ولاية سورية",
+      "summary": "يفرد المطبوع لكل من حمص وسلمية قضاءً بقائمقام ومجلس، بعد قرون من إدراج سلمية ضمن نطاق جند حمص في كتب البلدان.",
+      "related": [
+        "salamiya-yaqubi-canal-and-saffron",
+        "homs-administrative-council-salname-1308"
+      ],
+      "focus": "أي القرارات والحوليات تؤرخ انتقال سلمية بين الوحدات الإدارية قبل ١٨٩١؟",
+      "question": "homs-salamiya-parallel-qadas-1308-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "ottoman",
+          "title": "قائمتان في لواء واحد",
+          "text": "يرد قضاء حمص برئاسة القائمقام محمود بك، وتبدأ بعد صفحاته صفحة قضاء سلمية التي تسمي شوكت بك قائمقامًا وتورد مجلسًا خاصًا للقضاء.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-council-salname-1308",
+            "isam-salamiya-qada-council-1308"
+          ]
+        },
+        {
+          "id": "earlier",
+          "title": "الفرق في وحدة الوصف",
+          "text": "تأتي سلمية في فصل جند حمص عند اليعقوبي وفي عداد أقاليم حمص عند ابن الفقيه. يتغير نوع الوحدة الإدارية بين تلك النصوص وبين سالنامة ولاية سورية.",
+          "grade": "corroborated",
+          "refs": [
+            "yaqubi-hims-districts-reading",
+            "ibn-faqih-hims-kharaj-and-districts",
+            "isam-salamiya-qada-council-1308"
+          ]
+        },
+        {
+          "id": "courts",
+          "title": "قيد محكمة سلمية",
+          "text": "تلي مجلس إدارة سلمية محكمةٌ ابتدائية ثم مجلسٌ بلدي في الصفحة نفسها. يؤكد انتظام هذه العناوين أن وصف السالنامة يتناول جهازًا إداريًا محليًا قائمًا في ذلك التاريخ.",
+          "grade": "original",
+          "refs": [
+            "isam-salamiya-qada-council-1308"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-qusayr-subdistrict-1308-to-1950",
+      "title": "القصير من جدول الناحية العثماني إلى إحصاء ١٩٥٠",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "إثبات صفة الناحية وحدود تغيرها",
+      "scope": "القصير في قضاء حمص ثم المحافظة",
+      "summary": "تعطي السالنامة صفة ناحية للقصير، ويقدم خبر ١٩٥٠ رقم القرى الداخلة في الناحية عند الإحصاء.",
+      "related": [
+        "homs-subdistricts-1904",
+        "homs-rural-census-1950-village-total"
+      ],
+      "focus": "كيف تغيرت قائمة القرى التابعة لناحية القصير بين السالنامة وإحصاء المحافظة؟",
+      "question": "homs-qusayr-subdistrict-1308-to-1950-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "ottoman",
+          "title": "قيد المدير والكاتب",
+          "text": "ترد القصير في أسفل الصفحة المطبوعة ١٢٠ من حولية ١٨٩١ بعنوان ناحية مع مدير وكاتب. وتتكرر الصفة في حولية ١٨٩٤ التي تسمّي مصطفى جمال أفندي مديرًا.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-agriculture-post-and-subdistricts-1308",
+            "isam-homs-land-and-qusayr-register-salname-1312"
+          ]
+        },
+        {
+          "id": "census",
+          "title": "حجم الناحية وفق خبر ١٩٥٠",
+          "text": "ينقل الخبر عن إحصاء المحافظة أن قرى ناحية القصير بلغت ٥٣ قرية، ويذكر ١٥٥٠٨ نسمة في تعدادها المنشور. تحتاج أسماء القرى وحدودها إلى جدول تفصيلي.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "ما يتغيّر بين الكشفين",
+          "text": "تركز الحولية على المناصب وأسماء شاغليها، بينما يسجل الإحصاء مساحة الناحية وعدد القرى والبيوت والسكان. لذلك تتكامل الوثيقتان في تتبع الإدارة والاستيطان.",
+          "grade": "corroborated",
+          "refs": [
+            "isam-homs-agriculture-post-and-subdistricts-1308",
+            "isam-homs-land-and-qusayr-register-salname-1312",
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-election-district-count-1914",
+      "title": "حصّة حمص في مضبطة انتخابات لواء حماة سنة ١٩١٤",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "جمع أصوات مركز اللواء والأقضية",
+      "scope": "حمص وحماة وسلمية والعمرانية في المضبطة",
+      "summary": "تفصل المضبطة أصوات قضاء حمص عن حاصل المرشحين على نطاق الدائرة في وثيقة واحدة.",
+      "related": [
+        "droubi-and-homs-election",
+        "homs-sanjak-petition-1901"
+      ],
+      "focus": "كيف عبّرت المضبطة الأصلية عن صفة المصوّتين وعن حدود الدائرة؟",
+      "question": "homs-election-district-count-1914-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "homs",
+          "title": "العد في عمود حمص",
+          "text": "تنسب القراءة المنشورة إلى قضاء حمص خمسين صوتًا لوصفي الأتاسي وثمانية وأربعين لعبد القادر الكيلاني وصوتين لراشد البرازي. تعرض المضبطة حصيلة القضاء ضمن جدول يضم أربعة مواضع.",
+          "grade": "original",
+          "refs": [
+            "syrmh-hama-homs-election-protocol-1914"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "الحاصل على مستوى الدائرة",
+          "text": "يبلغ الكيلاني في الجمع ٧٦ صوتًا، ويبلغ الأتاسي ٧٣. ويفسّر الفرق بين حاصل حمص وحدها وحاصل الدائرة ترتيب الاسمين عند جمع المضابط.",
+          "grade": "original",
+          "refs": [
+            "syrmh-hama-homs-election-protocol-1914"
+          ]
+        },
+        {
+          "id": "certification",
+          "title": "التدقيق وتاريخ المضبطة",
+          "text": "يشير التفريغ إلى المادة الثانية والخمسين من لائحة الانتخاب وإلى التدقيق بحضور مفتي حماة والرؤساء الروحيين والهيئة التفتيشية. ويقابل ناشر الوثيقة ١٧ نيسان ١٣٣٠ بتاريخ ٣٠ نيسان ١٩١٤.",
+          "grade": "single",
+          "refs": [
+            "syrmh-hama-homs-election-protocol-1914"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-muhyiddin-suburbs-proclamation-1918",
+      "title": "محيي الدين الدروبي وتكليف الضواحي في بيان حمص سنة ١٩١٨",
+      "axis": "people",
+      "also": [
+        "administration"
+      ],
+      "period": "mandate",
+      "topic": "نطاق التكليف المحلي",
+      "scope": "المدينة والضواحي في بيان الحكومة المؤقتة",
+      "summary": "يسمي البيان محيي الدين الدروبي ومظهر الأتاسي في تكليف الضواحي، ويضع تكليف داخل المدينة في فقرة مميزة.",
+      "related": [
+        "muhyiddin-droubi-municipal-service",
+        "anton-tripoli-chamber-and-shura"
+      ],
+      "focus": "ما القرى أو المحلات التي تناولها تكليف الضواحي في التطبيق؟",
+      "question": "homs-muhyiddin-suburbs-proclamation-1918-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "pair",
+          "title": "اسمان في تكليف الضواحي",
+          "text": "يورد بيان ١١ تشرين الأول محيي الدين بك دروبي ومظهر أفندي أتاسي في تكليف إدارة الأمن العام في الضواحي. تساعد صيغة الاسمين والصفة على تمييز هذا التكليف عن الأسماء المختصرة في الحوليات.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-temporary-government-proclamation-1918"
+          ]
+        },
+        {
+          "id": "inside",
+          "title": "داخل حمص في البيان نفسه",
+          "text": "يعهد البيان بالمدينة إلى حسن الزهراوي وأبي الخير الجندلي. ويجعل هذا التقسيم نص البيان شاهدًا على ما أُعلن عن توزيع العمل في ذلك التاريخ.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-temporary-government-proclamation-1918",
+            "muhyiddin-droubi-biography"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تاريخ الإعلان ومرحلة العمل",
+          "text": "يؤرخ ختام البيان الإعلان في ٦ محرّم ١٣٣٧، الموافق ١١ تشرين الأول ١٩١٨ بحسب التفريغ، ويذكر أن تنظيم سائر الدوائر ما زال قيد السعي وقت الإعلان.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-temporary-government-proclamation-1918"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qaryatayn-district-office-swap-1925-1926",
+      "title": "قائمقامية القريتين بين تصحيح ١٩٢٥ وتعيين ١٩٢٦",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "تداول القائمقامية وتصحيح الطباعة الرسمية",
+      "scope": "القريتين وجسر الشغور في قرارين متعاقبين",
+      "summary": "يعطي تصحيح ١٩٢٥ موضع القريتين في قرار مبادلة، ويحدد قرار ١٩٢٦ عودة نسيب النابلسي إلى قائمقاميتها.",
+      "related": [
+        "homs-subdistricts-1904"
+      ],
+      "focus": "متى باشر كل قائمقام وظيفته في القريتين بموجب القرارين؟",
+      "question": "qaryatayn-district-office-swap-1925-1926-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "correction",
+          "title": "ما صححته الجريدة الرسمية",
+          "text": "يبيّن نشر سنة ١٩٢٥ أن السهو المطبعي مسّ مقدار راتبَي القائمقامين في قرار المبادلة. ويثبت التصحيح ٣٥٠٠ قرش للنابلسي و٣٠٠٠ لخضر بك بحسب راتب كل واحد قبل النقل.",
+          "grade": "original",
+          "refs": [
+            "syrmh-qaryatayn-jisr-governor-swap-correction-1925"
+          ]
+        },
+        {
+          "id": "return",
+          "title": "القرار ١٤١ وعودة النابلسي",
+          "text": "يعيّن قرار ٢٩ آذار ١٩٢٦ نسيب النابلسي في القريتين بعد قائمقامية الجسر، ويذكر خضر لطفي في سياق إنهاء خدمته الفعلية هناك بالإحالة على الاستيداع.",
+          "grade": "original",
+          "refs": [
+            "syrmh-qaryatayn-appointment-141-1926"
+          ]
+        },
+        {
+          "id": "salary",
+          "title": "بدء الاستحقاق بحسب القرار",
+          "text": "يحدد القرار التالي مباشرة الوظيفة بدايةً لاستحقاق الراتب والبدلات. لذلك يكون تاريخ القرار شاهدًا على التعيين، وتُطلب واقعة التسليم لإثبات بدء الخدمة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-qaryatayn-jisr-governor-swap-correction-1925",
+            "syrmh-qaryatayn-appointment-141-1926"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rural-census-1950-village-total",
+      "title": "عدد قرى حمص في إحصاء ١٩٥٠ بين البنود والمجموع",
+      "axis": "administration",
+      "also": [],
+      "period": "modern",
+      "topic": "مراجعة مجموع القرى المنقول في الصحيفة",
+      "scope": "ثماني نواحٍ والقرى التابعة مباشرة للمركز",
+      "summary": "تجتمع الأعداد التسعة في القراءة المنشورة إلى ٣٥٠ قرية، ويذكر السطر الإجمالي ٣٥١ قرية.",
+      "related": [
+        "homs-governorate-decree-1936",
+        "homs-qusayr-subdistrict-1308-to-1950",
+        "homs-census-1950-rastan-jubb-jarrah-roads",
+        "homs-census-1950-occupied-homes-ratios"
+      ],
+      "focus": "في أي بند يقع الفرق بين مجموع القرى والعدد الإجمالي المنشور؟",
+      "question": "homs-rural-census-1950-village-total-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "rows",
+          "title": "تسعة بنود جغرافية",
+          "text": "يسرد الخبر عين ظاط وحسياء وتدمر والقريتين والقرى التابعة للمركز، ثم تارين والرستن وجب الجراح والقصير. تحمل كل وحدة في النص عدد القرى المكافئ لها.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "sum",
+          "title": "فارق قرية واحدة",
+          "text": "تعطي الأعداد المنقولة في البنود ٣٨ و٣٧ و٥ و٨ و٣٦ و٦٠ و١٨ و٩٥ و٥٣. مجموعها الحسابي ٣٥٠، في حين يعلن سطر الإجمال ٣٥١. يُعرض الرقمان وفق موضعهما في الشاهد.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "unit",
+          "title": "القرى التابعة للمركز",
+          "text": "ينص الخبر على أن ٣٦ قرية تابعة لحمص رأسًا، ولذلك أُدخلت في الجمع كبند مستقل عن النواحي الثماني. يحمل بندها التباسًا في وصف الرقم المرافق للسكان والبيوت، فيُترك لفظه للتحقق من الأصل.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-census-1950-rastan-jubb-jarrah-roads",
+      "title": "طرق الرستن وجب الجراح في إحصاء حمص سنة ١٩٥٠",
+      "axis": "services",
+      "also": [
+        "urban"
+      ],
+      "period": "modern",
+      "topic": "وصف الطرق وصلاحيتها الموسمية",
+      "scope": "وصول النواحي إلى مدينة حمص سنة ١٩٥٠",
+      "summary": "يميّز خبر الإحصاء بين طرق صالحة للسيارات في معظم ناحية الرستن وطرق ترابية تتعطل شتاءً في جب الجراح.",
+      "related": [
+        "homs-rural-census-1950-village-total"
+      ],
+      "focus": "أي الطرق كانت في برنامج التعبيد الذي تلا وصف سنة ١٩٥٠؟",
+      "question": "homs-census-1950-rastan-jubb-jarrah-roads-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "rastan",
+          "title": "صلاحية السير في وصف الرستن",
+          "text": "يذكر الخبر أن الرستن على بعد ٢٣ كيلومترًا من حمص، ويصف معظم طرق ناحيتها بأنها صالحة لسير السيارات.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "jubb",
+          "title": "وصف موسم الشتاء في جب الجراح",
+          "text": "يضع الخبر مركز جب الجراح على بعد ٦٠ كيلومترًا، ويصف طرق الناحية بالترابية وبأنها لا تصلح للسير شتاءً. يخص الوصف حالة الطرق وقت الإحصاء.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "عين ظاط بين المركز والقرى",
+          "text": "يميّز بند عين ظاط طريق مركز الناحية السالك والمعبّد تعبيدًا أوليًا عن الطرق غير المعبدة التي تخدم القرى التابعة. يوضح المثال أن وصف طريق المركز وحده لا يعم جميع القرى.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-census-1950-occupied-homes-ratios",
+      "title": "البيوت والسكان في خبر إحصاء قرى حمص سنة ١٩٥٠",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "نسب السكان إلى البيوت في النواحي",
+      "scope": "تدمر والقريتين في خبر إحصاء واحد",
+      "summary": "تتباين دقة عبارات النسب في الخبر، وتُقابل كل نسبة بعددي السكان والبيوت في سطرها.",
+      "related": [
+        "homs-rural-census-1950-village-total"
+      ],
+      "focus": "هل يوضح أصل الإحصاء معنى البيت وعلاقة المجاميع بالنسب الواردة؟",
+      "question": "homs-census-1950-occupied-homes-ratios-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "qaryatayn",
+          "title": "القريتين ونحو تسعة سكان لكل بيت",
+          "text": "تسجل ناحية القريتين ٨٠٨٦ من السكان و٨٨٥ بيتًا. يلائم حاصل القسمة تقريب الخبر إلى تسعة أشخاص للبيت.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "palmyra",
+          "title": "تدمر وفارق عن النسبة المطبوعة",
+          "text": "يسجل بند تدمر ٩٠٠٠ من السكان و١٩٢٥ بيتًا، أي نحو ٤٫٧ أشخاص لكل بيت بالحساب. أما النسبة في القراءة المنشورة فبيت لكل ثلاثة، ويُطلب أصل الخبر لضبط الأرقام.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "rastan",
+          "title": "النسبة في بند الرستن",
+          "text": "يعطي بند الرستن ٢٠٦٠٩ من السكان و٣٨١٨ بيتًا، أي نحو ٥٫٤ أشخاص للبيت بالحساب. ويورد الخبر صيغة بيت لكل ستة، وهي نسبة تقريبية ضمن وصف الناحية.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mayoral-office-march-april-1954",
+      "title": "لجنة بلدية حمص ورئاستها بين مرسومين سنة ١٩٥٤",
+      "axis": "administration",
+      "also": [
+        "people"
+      ],
+      "period": "modern",
+      "topic": "اختلاف مضمون مرسوم العضوية ومرسوم الرئاسة",
+      "scope": "حمص في آذار ونيسان ١٩٥٤",
+      "summary": "يعيد مرسوم آذار تشكيل اللجنة التي ورد فيها عبد الباسط الأخرس، ويعيّن مرسوم نيسان قاسم الأتاسي رئيسًا للبلدية.",
+      "related": [
+        "abdulbasit-akhras-municipal-1954",
+        "homs-sabri-shukri-municipal-1934"
+      ],
+      "focus": "هل تثبت صفحة الجريدة الرسمية قراءة الاسمين المختلف فيهما وكيف وُثّقت مباشرة رئاسة البلدية؟",
+      "question": "homs-mayoral-office-march-april-1954-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "march",
+          "title": "قائمة الأعضاء في آذار",
+          "text": "تورد روايتا مرسوم ٢٨ اسم عبد الباسط الأخرس في تشكيل اللجنة. تختلف القراءتان في كتابة نهاد رسلان أو رسان وفي اسم العضو التالي للأخرس، لذلك تظل القائمة الكاملة مرتبطة بمقابلة الصفحة الرسمية.",
+          "grade": "unresolved",
+          "refs": [
+            "homs-municipal-decree-1954",
+            "homs-municipality-chronology"
+          ]
+        },
+        {
+          "id": "april",
+          "title": "رئاسة البلدية في نيسان",
+          "text": "ينهي مرسوم ٣٠٤ تكليف محافظ حمص برئاسة البلدية ويعيّن المحامي قاسم الأتاسي رئيسًا. ويتعلق نصه بالرئاسة، في حين يتعلق مرسوم آذار بإعادة تشكيل اللجنة.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-qasim-mayor-decree-304-1954",
+            "homs-municipal-decree-1954"
+          ]
+        },
+        {
+          "id": "publication",
+          "title": "العددان ١٣ و١٩",
+          "text": "يحيل نشر مرسوم اللجنة إلى العدد ١٣ الصادر في ٢٥ آذار، وتحيل قراءة مرسوم الرئاسة إلى العدد ١٩ الصادر في ٢٩ نيسان. يتيح فصل الإحالتين تعيين موضع كل نص في الجريدة.",
+          "grade": "single",
+          "refs": [
+            "homs-municipal-decree-1954",
+            "homs-municipality-chronology",
+            "syrmh-homs-qasim-mayor-decree-304-1954"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-abdulwahhab-droubi-chamber-1938",
+      "title": "عبد الوهاب الدروبي في غرفة تجارة وصناعة حمص سنة ١٩٣٨",
+      "axis": "trade",
+      "also": [
+        "people",
+        "administration"
+      ],
+      "period": "mandate",
+      "topic": "قرار تعيين أعضاء الغرفة",
+      "scope": "قائمة القرار الوزاري ٧٦ في حمص",
+      "summary": "يورد نشر القرار اسم عبد الوهاب الدروبي بين ستة أعضاء، مع إحالة إلى عدد الجريدة الرسمية.",
+      "related": [
+        "husni-droubi-chamber-1935",
+        "said-droubi-commerce-agriculture-salname-1318"
+      ],
+      "focus": "هل تذكر صفحة القرار أو محاضر جلسات غرفة حمص اسم والد عبد الوهاب الدروبي وصفته التجارية؟",
+      "question": "homs-abdulwahhab-droubi-chamber-1938-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "list",
+          "title": "عضوية حددها القرار",
+          "text": "يأتي عبد الوهاب الدروبي في القائمة التي يسميها نشر القرار ٧٦ لغرفة تجارة وصناعة حمص. وفيها بديع الطرابلسي وعبد الهادي المعصراني وشريف خالد الأتاسي وكامل النقاش وهاشم السباعي.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-commerce-industry-committee-76-1938"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "الاسم في سياق قرار الغرفة",
+          "text": "تحدد القائمة صفة العضوية وسنتها. يبقى اسم الأب ومجال التجارة ومدة العضوية موضوعات لتحقيق مستقل في دفاتر الغرفة والسجل التجاري.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-commerce-industry-committee-76-1938"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "غرفة حمص في قرار ١٩٣٨",
+          "text": "ينسب النشر قرار ٧٦ إلى وزارة الاقتصاد العام ويضع الأسماء تحت غرفة تجارة وصناعة حمص. يختلف نطاق عنوانها عن قائمة سنة ١٩٣٥ التي ضمت أسماء من حمص وحماة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-commerce-industry-committee-76-1938",
+            "syrmh-husni-droubi-chamber-1935"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-said-tahir-droubi-teachers-union",
+      "title": "سعيد طاهر الدروبي في التدريس ونقابة معلمي حمص",
+      "axis": "people",
+      "also": [
+        "institutions"
+      ],
+      "period": "modern",
+      "topic": "تعيين صاحب الاسم من الأب والمؤسستين",
+      "scope": "مدرسة الاتحاد الوطني ونقابة المعلمين",
+      "summary": "تعين ترجمة سعيد الدروبي اسم والده وتسمّي مدرسته، وتذكر رواية ثانية دورتين له في نقابة المعلمين.",
+      "related": [
+        "homs-manbaa-irfan-school-1913-and-muadh",
+        "said-droubi-commerce-agriculture-salname-1318"
+      ],
+      "focus": "أي محاضر انتخاب أو سجلات مدرسة تثبت رتبة سعيد طاهر الدروبي وتواريخ خدمته؟",
+      "question": "homs-said-tahir-droubi-teachers-union-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "school",
+          "title": "مدرسة الاتحاد الوطني",
+          "text": "تسمي البطاقة سعيد بن طاهر الدروبي مولودًا في حمص سنة ١٩٣٢، وتذكر عمله مدرسًا في مدرسة الاتحاد الوطني في المدينة.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-said-tahir-droubi-union-school",
+            "scppb-said-droubi-teachers-union-terms"
+          ]
+        },
+        {
+          "id": "union",
+          "title": "دورتا سنة ١٩٥٤ وسنة ١٩٥٨",
+          "text": "تنسب رواية الحزب إلى سعيد الدروبي انتخابه في قيادة نقابة معلمي حمص في الدورتين، وتذكر دوره في هيئة إدارة نادي المعلمين. تبقى صفة المقعد وتاريخ بدء كل دورة بحاجة إلى محاضر النقابة.",
+          "grade": "unresolved",
+          "refs": [
+            "scppb-said-droubi-teachers-union-terms",
+            "syrmh-said-tahir-droubi-union-school"
+          ]
+        },
+        {
+          "id": "same-name",
+          "title": "اسم الأب وتاريخ المولد",
+          "text": "يتيح اسم الأب طاهر وسنة المولد في حمص تمييز هذا المدرس من سعيد الدروبي الوارد في غرفة التجارة والزراعة قبل مولده. وتبقى الصلات العائلية بين أصحاب اللقب بحاجة إلى سجل مستقل.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-said-tahir-droubi-union-school",
+            "isam-homs-commerce-industry-municipality-1318"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-halim-akhras-import-licensing",
+      "title": "حليم الأخرس ومديرية الاقتصاد والتجارة الخارجية في حمص",
+      "axis": "people",
+      "also": [
+        "trade",
+        "administration"
+      ],
+      "period": "recent",
+      "topic": "التعريف بالمسؤول من عمل المديرية المنشور",
+      "scope": "إجازات الاستيراد في محافظة حمص",
+      "summary": "تثبت تغطيتان صفة حليم الأخرس في مديرية الاقتصاد، وتوضحان نوع البيانات التي كان يعرضها عن نشاطها.",
+      "related": [
+        "abdulbasit-akhras-municipal-1954"
+      ],
+      "focus": "متى باشر حليم الأخرس منصبه في حمص وما القرار الذي يعيّن صفته كاملة؟",
+      "question": "homs-halim-akhras-import-licensing-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "office",
+          "title": "الصفة الواردة في خبر سنة ٢٠١٦",
+          "text": "يسمي الخبر حليم الأخرس مدير الاقتصاد والتجارة الخارجية في المحافظة، وينقل عنه ٤٩٣ موافقة في النصف الأول من ٢٠١٦. ويعرض في فقرات أخرى بيانات جهات مختلفة عن شهادات المنشأ.",
+          "grade": "corroborated",
+          "refs": [
+            "economy2day-homs-halim-akhras-import-2016",
+            "ouruba-homs-halim-akhras-imports-and-sectors"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "الجهة والفترة والقطاع",
+          "text": "يضع خبر العروبة عدد الإجازات والموافقات في مدة تنتهي بأيلول، ويذكر قطاعات عامة وخاصة وصناعية. تُقرأ الصفة الوظيفية في الخبرين، ويُرجع إلى سجلات المديرية لتعيين بداية الخدمة ونهايتها.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-homs-halim-akhras-imports-and-sectors",
+            "economy2day-homs-halim-akhras-import-2016"
+          ]
+        },
+        {
+          "id": "distinction",
+          "title": "شهادات المنشأ وموافقات الإجازة",
+          "text": "ينسب خبر ٢٠١٦ بيانات شهادات المنشأ إلى الغرف التجارية والصناعية والزراعية، ويعزو موافقات الاستيراد إلى مديرية الاقتصاد. يحدد هذا التقسيم وظيفة المديرية في سياق الجهة التي نشرت الرقم.",
+          "grade": "single",
+          "refs": [
+            "economy2day-homs-halim-akhras-import-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-agriculture-office-and-bank-1891",
+      "title": "أوضة الزراعة ومصرف الزراعة في حمص سنة ١٨٩١",
+      "axis": "institutions",
+      "also": [
+        "trade"
+      ],
+      "period": "ottoman",
+      "topic": "هيئتان زراعيتان في سالنامة ولاية سورية",
+      "scope": "الصفحة المطبوعة ١٢٠ من قضاء حمص",
+      "summary": "يُفرد جدول حمص عنوانين ورئاستين لأوضة الزراعة ولمصرف الزراعة، قبل ظهور الغرفة المشتركة في حولية ١٣١٨هـ.",
+      "related": [
+        "said-droubi-commerce-agriculture-salname-1318",
+        "homs-administrative-council-salname-1308"
+      ],
+      "focus": "كيف تغيرت اختصاصات أوضة الزراعة بعد تنظيم الغرفة المشتركة للتجارة والزراعة؟",
+      "question": "homs-agriculture-office-and-bank-1891-evidence",
+      "batch": 7,
+      "edition": 23,
+      "sections": [
+        {
+          "id": "office",
+          "title": "أوضة الزراعة في القسم الأول",
+          "text": "تذكر السالنامة عنوان أوضة الزراعة، وتسمّي مصطفى أفندي رئيسًا وتثبت إلى جواره هيئة من أعضاء. ينتهي قيدها بخطّ يفصلها عن الجهة التالية.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-agriculture-post-and-subdistricts-1308"
+          ]
+        },
+        {
+          "id": "bank",
+          "title": "مصرف الزراعة في القسم المجاور",
+          "text": "يظهر مصرف الزراعة بعنوان قائم، وتظهر في جدوله رئاسة خاصة وموضع كاتب المحاسبة. تُقابل هذه البنية بأسماء غرفة التجارة والزراعة في الحولية الأحدث لمعرفة مسار كل هيئة.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-agriculture-post-and-subdistricts-1308",
+            "isam-homs-commerce-industry-municipality-1318"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "استمرار العنوانين عام ١٨٩٤",
+          "text": "يتكرر عنوان أوضة الزراعة في ص ١٩٧ من حولية ١٨٩٤، ويأتي مصرف الزراعة على صفحة ١٩٨. يثبت توالي القيدين أن الفصل بين الهيئتين يظهر في الحوليتين.",
+          "grade": "original",
+          "refs": [
+            "isam-homs-municipal-education-salname-1312",
+            "isam-homs-land-and-qusayr-register-salname-1312"
+          ]
         }
       ]
     }
@@ -21440,7 +23052,8 @@
         "homs-municipality-chronology",
         "homs-municipal-decree-1934",
         "harvard-syria-gazette-march-april-1954",
-        "fajr-467-homs-advertisements"
+        "fajr-467-homs-advertisements",
+        "syrmh-homs-qasim-mayor-decree-304-1954"
       ]
     },
     {
@@ -24322,6 +25935,333 @@
       "refs": [
         "enab-homs-textbook-distribution-and-copies"
       ]
+    },
+    {
+      "id": "homs-jund-northern-entry-tal-mannas-evidence",
+      "title": "أي مواضع أخرى عيّنها البلدانيون للدخول إلى جند حمص من جهة الشمال؟",
+      "period": "early-islamic",
+      "summary": "يعين اليعقوبي تل منس أول عمل جند حمص في مسار واحد مدوَّن من جهة قنّسرين.",
+      "next": "تُقابل عبارة أول العمل بقوائم قرى الجند ومراحل المسارات الموازية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "yaqubi-hims-jund-north-leiden",
+        "yaqubi-hims-districts-reading",
+        "yaqubi-hims-south-road-and-shore-leiden"
+      ]
+    },
+    {
+      "id": "homs-jund-southern-entry-jusiya-qara-evidence",
+      "title": "أين كانت مواضع النزول في جوسية وقارا عند انتقال المسافر بين العملين؟",
+      "period": "early-islamic",
+      "summary": "يميز وصف اليعقوبي بين جوسية من حمص وقارا التي يبدأ عندها عمل جند دمشق.",
+      "next": "تُقابل صيغ الأسماء والمراحل بخرائط المسالك وشواهد المواقع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "yaqubi-hims-south-road-and-shore-leiden"
+      ]
+    },
+    {
+      "id": "homs-jund-four-coastal-towns-and-antartus-evidence",
+      "title": "متى تغيّر إدراج المدن الساحلية الأربع ضمن عمل حمص في المصادر التالية؟",
+      "period": "early-islamic",
+      "summary": "تتسع قائمة الجند عند اليعقوبي إلى أربع مدن ساحلية، ويذكر الإصطخري وظيفة أنطرطوس ثغرًا لحمص.",
+      "next": "تُقابل قوائم الكور في تسلسلها الزمني مع وصف الثغور قبل محاولة رسم الحدود.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "yaqubi-hims-south-road-and-shore-leiden",
+        "istakhri-hims-jund-city-leiden-1870",
+        "istakhri-hims-reading-and-variants"
+      ]
+    },
+    {
+      "id": "homs-kharaj-yaqubi-ibn-faqih-evidence",
+      "title": "هل يعود الرقمان إلى نطاقين مختلفين من الإيراد أو إلى فترتين مختلفتين؟",
+      "period": "early-islamic",
+      "summary": "يقرأ الأرشيف مقدارَي الخراج في سياق كل نص، ويثبت استثناء الضياع حيث ذكره اليعقوبي.",
+      "next": "تُطلب المقابلة مع كتب الخراج ونُسخ النصين وتعليقات المحققين على ألفاظ التحصيل والضياع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "yaqubi-hims-south-road-and-shore-leiden",
+        "ibn-faqih-hims-kharaj-and-districts"
+      ]
+    },
+    {
+      "id": "homs-city-stone-paving-istakhri-evidence",
+      "title": "ما أقدم أثر مؤرخ يمكن ربطه بموضع رصف موصوف في حمص؟",
+      "period": "early-islamic",
+      "summary": "يورد الإصطخري الرصف الحجري ضمن وصف عمران حمص، ويبقى تعيين الشوارع المشمولة مفتوحًا.",
+      "next": "تُقابل تقارير الكشف الأثري وخرائط الطرق القديمة بنص الإصطخري.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "istakhri-hims-jund-city-leiden-1870",
+        "istakhri-hims-reading-and-variants"
+      ]
+    },
+    {
+      "id": "rastan-medieval-ruins-abulfida-evidence",
+      "title": "أي العقود أو أجزاء السور التي وصفها أبو الفداء يمكن تعيينها من المسح الأثري؟",
+      "period": "medieval",
+      "summary": "يسجل أبو الفداء وجود بيوت وآثار عمارة متفرقة على الجانب الجنوبي لنهر العاصي في الرستن.",
+      "next": "تُقابل ألفاظه بتقارير الحفر وبخرائط مؤرخة لكل معلم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "abulfida-rastan-walls-arches-and-canal",
+        "frmae-homs-rastan-levelling-1935"
+      ]
+    },
+    {
+      "id": "homs-irrigated-gardens-and-rainfed-rustaqs-evidence",
+      "title": "أين كانت حدود البساتين المروية والقرى ذات الزرع البعلي في أوصاف حمص؟",
+      "period": "medieval",
+      "summary": "يتحدث قيد العاصي عن بساتين حمص، ويتناول وصف الزرع البعلي نطاقًا أوسع هو الرساتيق.",
+      "next": "تُقابل ألفاظ الجغرافيين بسجلات مياه وأوقاف وخرائط تقابل كل حقبة معروفة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "abulfida-hims-orontes-gardens-city",
+        "yaqut-homs",
+        "istakhri-hims-jund-city-leiden-1870",
+        "istakhri-hims-reading-and-variants"
+      ]
+    },
+    {
+      "id": "salamiya-yaqubi-canal-and-saffron-evidence",
+      "title": "أي آثار منشآت المياه في سلمية يمكن ربطها بمرحلة العمران التي يذكرها اليعقوبي؟",
+      "period": "early-islamic",
+      "summary": "يربط خبر اليعقوبي بين عمران سلمية وإجراء الماء واستنباط الأرض وزراعة الزعفران.",
+      "next": "تُطلب خريطة آثار الأقنية وآبارها، مع مقارنة الروايات عن إنشاء المدينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "yaqubi-hims-districts-reading",
+        "yaqubi-hims-jund-north-leiden",
+        "istakhri-hims-jund-city-leiden-1870"
+      ]
+    },
+    {
+      "id": "homs-journey-days-istakhri-yaqubi-evidence",
+      "title": "أي اختلاف في المسلك أو طريقة العد يمكن أن يفسر الفرق بين الروايتين؟",
+      "period": "early-islamic",
+      "summary": "يختلف تقدير مسار حمص ودمشق بين خمسة أيام عند الإصطخري وأربع مراحل مسماة عند اليعقوبي.",
+      "next": "تُقابل نقاط النزول وألفاظ يوم ومرحلة مع مسافات بلدانيين آخرين، مع إبقاء الأرقام على وحداتها الأصلية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "istakhri-hims-aleppo-damascus-days",
+        "yaqubi-hims-south-road-and-shore-leiden"
+      ]
+    },
+    {
+      "id": "homs-administrative-council-salname-1308-evidence",
+      "title": "من تحمل أسماؤهم الكاملة صيغ المنتخبين المختصرة في مجلس إدارة قضاء حمص؟",
+      "period": "ottoman",
+      "summary": "يفصل قيد مجلس الإدارة بين أعضاء المناصب والمنتخبين، ويضع القائمقام رئيسًا.",
+      "next": "تُقابل أسماء المنتخبين بحوليات مجاورة وترجمة عبد الحميد الدروبي ومحاضر تحمل أختامًا مقروءة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-council-salname-1308",
+        "abdulhamid-droubi-lexicon",
+        "isam-homs-council-salname-1312"
+      ]
+    },
+    {
+      "id": "homs-abdulhamid-1891-council-name-reading-evidence",
+      "title": "هل يصرّح محضر باسم عبد الحميد الدروبي كاملًا في عداد المنتخبين؟",
+      "period": "ottoman",
+      "summary": "يتكرر اسم عبد الحميد أفندي ووصف «ثانيه» في الموضع نفسه من عمود المنتخبين، وتربط ترجمة الدروبي عضويته بالسنتين.",
+      "next": "تُطلب قرارات العضوية ومحاضر المجلس الموقعة لتعيين اللقب والرتبة المقترنة به.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-council-salname-1308",
+        "isam-homs-council-salname-1312",
+        "syrmh-abdulhamid-and-abdulhalim-profile",
+        "abdulhamid-droubi-lexicon"
+      ]
+    },
+    {
+      "id": "homs-education-branch-officers-1891-evidence",
+      "title": "هل تحمل محاضر شعبة المعارف أسماء الأعضاء وألقابهم الكاملة في هذه السنة؟",
+      "period": "ottoman",
+      "summary": "يظهر جدول شعبة المعارف بين جدول محكمة البداية وجدول البلدية، ويضم صيغًا مختصرة لأسماء الأعضاء.",
+      "next": "تُقابل خانة الأعضاء بقرارات التعيين وكشوف المدارس وأختام الشعبة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-municipal-and-education-salname-1308",
+        "isam-homs-council-salname-1312",
+        "isam-homs-municipal-education-salname-1312",
+        "muhyiddin-droubi-biography"
+      ]
+    },
+    {
+      "id": "homs-raghib-municipal-name-1891-and-1900-evidence",
+      "title": "هل سمّت محاضر البلدية أو الطابو صاحب اسم راغب باسم أبيه أو لقبه؟",
+      "period": "ottoman",
+      "summary": "تتكرر صيغة راغب أفندي في مجلس البلدية في ثلاث حوليات، وتظهر أيضًا في وظيفة كاتب الطابو في حوليتين.",
+      "next": "تُقابل الحوليات بكشوف متصلة ومحاضر موقعة، مع إبقاء قيد الطابو مستقلًا حتى تتضح الهوية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-municipal-and-education-salname-1308",
+        "isam-homs-municipal-education-salname-1312",
+        "isam-homs-commerce-industry-municipality-1318",
+        "isam-homs-agriculture-post-and-subdistricts-1308",
+        "isam-homs-land-and-qusayr-register-salname-1312"
+      ]
+    },
+    {
+      "id": "homs-salamiya-parallel-qadas-1308-evidence",
+      "title": "أي القرارات والحوليات تؤرخ انتقال سلمية بين الوحدات الإدارية قبل ١٨٩١؟",
+      "period": "ottoman",
+      "summary": "يفرد المطبوع لكل من حمص وسلمية قضاءً بقائمقام ومجلس، بعد قرون من إدراج سلمية ضمن نطاق جند حمص في كتب البلدان.",
+      "next": "تُجمع حلقات زمنية متصلة من قرارات التبعية وقوائم القائمقامين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-council-salname-1308",
+        "isam-salamiya-qada-council-1308",
+        "yaqubi-hims-districts-reading",
+        "ibn-faqih-hims-kharaj-and-districts"
+      ]
+    },
+    {
+      "id": "homs-qusayr-subdistrict-1308-to-1950-evidence",
+      "title": "كيف تغيرت قائمة القرى التابعة لناحية القصير بين السالنامة وإحصاء المحافظة؟",
+      "period": "ottoman",
+      "summary": "تعطي السالنامة صفة ناحية للقصير، ويقدم خبر ١٩٥٠ رقم القرى الداخلة في الناحية عند الإحصاء.",
+      "next": "تُطلب سجلات قرى الناحية وقوائم تبدّل التبعية بدل استنتاج الحدود من تعداد إجمالي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-agriculture-post-and-subdistricts-1308",
+        "isam-homs-land-and-qusayr-register-salname-1312",
+        "syrmh-homs-villages-1950-census-tables"
+      ]
+    },
+    {
+      "id": "homs-election-district-count-1914-evidence",
+      "title": "كيف عبّرت المضبطة الأصلية عن صفة المصوّتين وعن حدود الدائرة؟",
+      "period": "ottoman",
+      "summary": "تفصل المضبطة أصوات قضاء حمص عن حاصل المرشحين على نطاق الدائرة في وثيقة واحدة.",
+      "next": "تُقرأ رؤوس الأعمدة ووثائق انتخاب الدرجة الثانية في الملف قبل تقدير عدد الناخبين أو نسبة المشاركة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-hama-homs-election-protocol-1914"
+      ]
+    },
+    {
+      "id": "homs-muhyiddin-suburbs-proclamation-1918-evidence",
+      "title": "ما القرى أو المحلات التي تناولها تكليف الضواحي في التطبيق؟",
+      "period": "mandate",
+      "summary": "يسمي البيان محيي الدين الدروبي ومظهر الأتاسي في تكليف الضواحي، ويضع تكليف داخل المدينة في فقرة مميزة.",
+      "next": "تُطلب مراسلات الفترة اللاحقة ومحاضر التكليف لتحديد المدة والمجال الجغرافي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-temporary-government-proclamation-1918",
+        "muhyiddin-droubi-biography"
+      ]
+    },
+    {
+      "id": "qaryatayn-district-office-swap-1925-1926-evidence",
+      "title": "متى باشر كل قائمقام وظيفته في القريتين بموجب القرارين؟",
+      "period": "mandate",
+      "summary": "يعطي تصحيح ١٩٢٥ موضع القريتين في قرار مبادلة، ويحدد قرار ١٩٢٦ عودة نسيب النابلسي إلى قائمقاميتها.",
+      "next": "تُقابل تواريخ المراسيم بمحاضر المباشرة وتسليم إدارة القضاء.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-qaryatayn-jisr-governor-swap-correction-1925",
+        "syrmh-qaryatayn-appointment-141-1926"
+      ]
+    },
+    {
+      "id": "homs-rural-census-1950-village-total-evidence",
+      "title": "في أي بند يقع الفرق بين مجموع القرى والعدد الإجمالي المنشور؟",
+      "period": "modern",
+      "summary": "تجتمع الأعداد التسعة في القراءة المنشورة إلى ٣٥٠ قرية، ويذكر السطر الإجمالي ٣٥١ قرية.",
+      "next": "تُطلب صورة عدد صحيفة الأخبار المؤرخ في ٢٢ شباط ١٩٥٠، ثم جدول المحافظة الذي أُخذ عنه الخبر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-villages-1950-census-tables"
+      ]
+    },
+    {
+      "id": "homs-census-1950-rastan-jubb-jarrah-roads-evidence",
+      "title": "أي الطرق كانت في برنامج التعبيد الذي تلا وصف سنة ١٩٥٠؟",
+      "period": "modern",
+      "summary": "يميّز خبر الإحصاء بين طرق صالحة للسيارات في معظم ناحية الرستن وطرق ترابية تتعطل شتاءً في جب الجراح.",
+      "next": "تُقابل العبارات بخطط الأشغال وخرائط الطرق المؤرخة ذاتها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-villages-1950-census-tables"
+      ]
+    },
+    {
+      "id": "homs-census-1950-occupied-homes-ratios-evidence",
+      "title": "هل يوضح أصل الإحصاء معنى البيت وعلاقة المجاميع بالنسب الواردة؟",
+      "period": "modern",
+      "summary": "تتباين دقة عبارات النسب في الخبر، وتُقابل كل نسبة بعددي السكان والبيوت في سطرها.",
+      "next": "تُقابل الأرقام مع صورة الصحيفة وأي جدول بلدي يوضح عدد المساكن والسكان.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-villages-1950-census-tables"
+      ]
+    },
+    {
+      "id": "homs-mayoral-office-march-april-1954-evidence",
+      "title": "هل تثبت صفحة الجريدة الرسمية قراءة الاسمين المختلف فيهما وكيف وُثّقت مباشرة رئاسة البلدية؟",
+      "period": "modern",
+      "summary": "يعيد مرسوم آذار تشكيل اللجنة التي ورد فيها عبد الباسط الأخرس، ويعيّن مرسوم نيسان قاسم الأتاسي رئيسًا للبلدية.",
+      "next": "تُطلب ص ١٤٧٠ من العدد ١٣ وص ٢٠٢٤ من العدد ١٩ ومحضر افتتاح الجلسة الأولى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-municipal-decree-1954",
+        "homs-municipality-chronology",
+        "syrmh-homs-qasim-mayor-decree-304-1954"
+      ]
+    },
+    {
+      "id": "homs-abdulwahhab-droubi-chamber-1938-evidence",
+      "title": "هل تذكر صفحة القرار أو محاضر جلسات غرفة حمص اسم والد عبد الوهاب الدروبي وصفته التجارية؟",
+      "period": "mandate",
+      "summary": "يورد نشر القرار اسم عبد الوهاب الدروبي بين ستة أعضاء، مع إحالة إلى عدد الجريدة الرسمية.",
+      "next": "تُقابل قائمة العدد ٤٢ بمحاضر الاجتماعات ودفاتر التجار في الفترة نفسها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-commerce-industry-committee-76-1938",
+        "syrmh-husni-droubi-chamber-1935"
+      ]
+    },
+    {
+      "id": "homs-said-tahir-droubi-teachers-union-evidence",
+      "title": "أي محاضر انتخاب أو سجلات مدرسة تثبت رتبة سعيد طاهر الدروبي وتواريخ خدمته؟",
+      "period": "modern",
+      "summary": "تعين ترجمة سعيد الدروبي اسم والده وتسمّي مدرسته، وتذكر رواية ثانية دورتين له في نقابة المعلمين.",
+      "next": "تُطلب محاضر نقابة المعلمين وكشوف مدرسة الاتحاد الوطني في الخمسينيات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-said-tahir-droubi-union-school",
+        "scppb-said-droubi-teachers-union-terms",
+        "isam-homs-commerce-industry-municipality-1318"
+      ]
+    },
+    {
+      "id": "homs-halim-akhras-import-licensing-evidence",
+      "title": "متى باشر حليم الأخرس منصبه في حمص وما القرار الذي يعيّن صفته كاملة؟",
+      "period": "recent",
+      "summary": "تثبت تغطيتان صفة حليم الأخرس في مديرية الاقتصاد، وتوضحان نوع البيانات التي كان يعرضها عن نشاطها.",
+      "next": "تُطلب قرارات التكليف والتسليم الرسمية مع حفظ كل تعداد في نطاقه وفترته.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "economy2day-homs-halim-akhras-import-2016",
+        "ouruba-homs-halim-akhras-imports-and-sectors"
+      ]
+    },
+    {
+      "id": "homs-agriculture-office-and-bank-1891-evidence",
+      "title": "كيف تغيرت اختصاصات أوضة الزراعة بعد تنظيم الغرفة المشتركة للتجارة والزراعة؟",
+      "period": "ottoman",
+      "summary": "يُفرد جدول حمص عنوانين ورئاستين لأوضة الزراعة ولمصرف الزراعة، قبل ظهور الغرفة المشتركة في حولية ١٣١٨هـ.",
+      "next": "تُقابل قرارات الغرف والمصرف ولوائحهما وأسماء ممثليهما في الحوليات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "isam-homs-agriculture-post-and-subdistricts-1308",
+        "isam-homs-commerce-industry-municipality-1318",
+        "isam-homs-municipal-education-salname-1312",
+        "isam-homs-land-and-qusayr-register-salname-1312"
+      ]
     }
   ],
   "releases": [
@@ -24434,6 +26374,11 @@
       "edition": 22,
       "count": 23,
       "notes": "اكتملت دفعة التعليم في الجوامع والكنائس والمدارس بخمسين دراسة، وبلغ الأرشيف ثلاثمئة دراسة. قوبلت مرافق الهاشمية والغسانية والزهراوي واليسوعيين، وأُضيفت قرائن إلى شواهد محمد علي الدروبي وعمر الأخرس."
+    },
+    {
+      "edition": 23,
+      "count": 26,
+      "notes": "بدأت دفعة كتب البلدان وسجلات الإدارة بمقابلة حدود جند حمص وصفحات سالنامة ١٣٠٨هـ. أضيفت دراسات في الأقضية ومضبطة الانتخابات وإحصاء القرى، ووُثّقت شواهد جديدة للدروبي والأخرس."
     }
   ]
 }

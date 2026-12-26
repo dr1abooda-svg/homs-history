@@ -1447,6 +1447,114 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-1891-elected-council-name",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "تكرر اسم عبد الحميد أفندي ووصف «ثانيه» في عمود المنتخبين عامَي ١٨٩١ و١٨٩٤. وتذكر ترجمة الدروبي عضويته في المجلس في السنتين.",
+      "refs": [
+        "isam-homs-council-salname-1308",
+        "isam-homs-council-salname-1312",
+        "syrmh-abdulhamid-and-abdulhalim-profile"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب شاهد يذكر لقب الدروبي داخل قيد معاصر لهذا المجلس.",
+        "question": "homs-abdulhamid-1891-council-name-reading-evidence",
+        "witnesses": [
+          {
+            "source": "isam-homs-council-salname-1308",
+            "type": "original",
+            "locator": "ص ١١٨ المطبوعة، ص ١١٩ الرقمية، أسفل الصفحة"
+          },
+          {
+            "source": "isam-homs-council-salname-1312",
+            "type": "original",
+            "locator": "ص ١٩٦ المطبوعة، ص ١٩٧ الرقمية، مجلس الإدارة وسط الصفحة"
+          },
+          {
+            "source": "syrmh-abdulhamid-and-abdulhalim-profile",
+            "type": "text",
+            "locator": "فقرة الأبناء، البند الثالث؛ العمل في الأراضي السلطانية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "muhyiddin-suburbs-1918-proclamation",
+      "section": "people",
+      "profile": "muhyiddin-droubi",
+      "text": "يسمي تفريغ بيان ١١ تشرين الأول ١٩١٨ محيي الدين بك دروبي ومظهر أفندي أتاسي في تكليف الضواحي.",
+      "refs": [
+        "syrmh-homs-temporary-government-proclamation-1918",
+        "muhyiddin-droubi-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب محاضر المباشرة وأصل البيان لضبط حدود التكليف ومدته.",
+        "question": "homs-muhyiddin-suburbs-proclamation-1918-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-homs-temporary-government-proclamation-1918",
+            "type": "text",
+            "locator": "فقرة توزيع إدارة المدينة والضواحي، وخاتمة التأريخ"
+          },
+          {
+            "source": "muhyiddin-droubi-biography",
+            "type": "text",
+            "locator": "النسب إلى عبد الحميد وقيود ١٩٠٨ و١٩١٨ و١٩٢٧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdulwahhab-1938-chamber-membership",
+      "section": "people",
+      "profile": "abdulwahhab-droubi-1938",
+      "text": "يظهر اسم عبد الوهاب الدروبي في قائمة قرار ٧٦ لغرفة تجارة وصناعة حمص سنة ١٩٣٨.",
+      "refs": [
+        "syrmh-homs-commerce-industry-committee-76-1938"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب اسم الأب والسجل التجاري ومدة العضوية.",
+        "question": "homs-abdulwahhab-droubi-chamber-1938-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-homs-commerce-industry-committee-76-1938",
+            "type": "text",
+            "locator": "قائمة الأسماء الستة، العدد ٤٢ الصادر في ١٧ تشرين الثاني ١٩٣٨"
+          }
+        ]
+      }
+    },
+    {
+      "id": "said-tahir-teachers-union-records",
+      "section": "people",
+      "profile": "said-tahir-droubi",
+      "text": "تعين بطاقة المدرس اسم سعيد بن طاهر الدروبي، وتضيف الرواية المؤسسية عضويته في قيادة نقابة معلمي حمص.",
+      "refs": [
+        "syrmh-said-tahir-droubi-union-school",
+        "scppb-said-droubi-teachers-union-terms"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب محاضر الانتخاب وكشوف التدريس للتحقق من صفة المقعد والتواريخ.",
+        "question": "homs-said-tahir-droubi-teachers-union-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-said-tahir-droubi-union-school",
+            "type": "text",
+            "locator": "الفقرتان عن الميلاد ومهنة التدريس في حمص"
+          },
+          {
+            "source": "scppb-said-droubi-teachers-union-terms",
+            "type": "text",
+            "locator": "الفقرتان عن الميلاد وعضوية النقابة والنادي"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2425,6 +2533,110 @@
             "source": "syrmh-scientific-school-1912-printed-seals-image",
             "type": "original",
             "locator": "الجزء الذي يظهر فيه متن الصفحة وأول صفوف بصمات الأختام"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raghib-name-municipal-and-land-office",
+      "section": "people",
+      "text": "ترد صيغة راغب أفندي في البلدية والطابو في حوليتَي ١٨٩١ و١٨٩٤، وفي قائمة أعضاء البلدية في ١٣١٨هـ.",
+      "refs": [
+        "isam-homs-municipal-and-education-salname-1308",
+        "isam-homs-agriculture-post-and-subdistricts-1308",
+        "isam-homs-municipal-education-salname-1312",
+        "isam-homs-land-and-qusayr-register-salname-1312",
+        "isam-homs-commerce-industry-municipality-1318"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يلزم شاهد يسمّي اللقب أو الأب قبل وصل القيود بشخص بعينه أو بأسرة الأخرس.",
+        "question": "homs-raghib-municipal-name-1891-and-1900-evidence",
+        "witnesses": [
+          {
+            "source": "isam-homs-municipal-and-education-salname-1308",
+            "type": "original",
+            "locator": "ص ١١٩ المطبوعة، ص ١٢٠ الرقمية، شعبة المعارف ومجلس البلدية"
+          },
+          {
+            "source": "isam-homs-agriculture-post-and-subdistricts-1308",
+            "type": "original",
+            "locator": "ص ١٢٠ المطبوعة، ص ١٢١ الرقمية، من أوضة الزراعة إلى سطر القصير"
+          },
+          {
+            "source": "isam-homs-municipal-education-salname-1312",
+            "type": "original",
+            "locator": "ص ١٩٧ المطبوعة، ص ١٩٨ الرقمية، البلدية واللجان"
+          },
+          {
+            "source": "isam-homs-land-and-qusayr-register-salname-1312",
+            "type": "original",
+            "locator": "ص ١٩٨ المطبوعة، ص ١٩٩ الرقمية، المأمورون المتفرقون والنواحي"
+          },
+          {
+            "source": "isam-homs-commerce-industry-municipality-1318",
+            "type": "original",
+            "locator": "الدفعة ٣٢، ص ١٩٩ مطبوعة وص ١٩٧ رقمية، ثلاثة جداول متتالية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdulbasit-1954-member-and-presidency-records",
+      "section": "people",
+      "profile": "abdulbasit-akhras-1954",
+      "text": "يسمي نشر مرسوم آذار عبد الباسط الأخرس في اللجنة، ويعين مرسوم نيسان قاسم الأتاسي لرئاسة البلدية.",
+      "refs": [
+        "homs-municipal-decree-1954",
+        "homs-municipality-chronology",
+        "syrmh-homs-qasim-mayor-decree-304-1954"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تظل مباشرة العضو وأسماء المختلف في نقلها من مرسوم آذار بحاجة إلى أصل الجريدة الرسمية ومحضر الجلسة.",
+        "question": "homs-mayoral-office-march-april-1954-evidence",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1954",
+            "type": "text",
+            "locator": "الجريدة الرسمية، العدد ١٣، ٢٥ آذار ١٩٥٤؛ ص ١٤٧٠ وفق مدخل البلدية"
+          },
+          {
+            "source": "homs-municipality-chronology",
+            "type": "text",
+            "locator": "فقرة سنة ١٩٥٤ والحاشية ٢"
+          },
+          {
+            "source": "syrmh-homs-qasim-mayor-decree-304-1954",
+            "type": "text",
+            "locator": "المرسوم ٣٠٤، العدد ١٩، ٢٩ نيسان ١٩٥٤، ص ٢٠٢٤"
+          }
+        ]
+      }
+    },
+    {
+      "id": "halim-homs-economic-director-press-reports",
+      "section": "people",
+      "profile": "halim-akhras-homs-economy",
+      "text": "تثبت تغطيتان صفة حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية في حمص في سياق بيانات الاستيراد.",
+      "refs": [
+        "economy2day-homs-halim-akhras-import-2016",
+        "ouruba-homs-halim-akhras-imports-and-sectors"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب قرارات التكليف وتحديد مدة الخدمة من سجل المديرية.",
+        "question": "homs-halim-akhras-import-licensing-evidence",
+        "witnesses": [
+          {
+            "source": "economy2day-homs-halim-akhras-import-2016",
+            "type": "text",
+            "locator": "الفقرة المنسوبة إلى حليم الأخرس عن الأشهر الستة الأولى"
+          },
+          {
+            "source": "ouruba-homs-halim-akhras-imports-and-sectors",
+            "type": "text",
+            "locator": "الفقرة التي تعيّن المتحدث والجهة وتفرق بين المستوردين"
           }
         ]
       }

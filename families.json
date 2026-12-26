@@ -350,6 +350,30 @@
         "place": "homs",
         "source": "boa-homs-dhu-kalaa-roll-mf-ibt-445-6-1-2",
         "info": "يظهر رقم ١١ بمحاذاة قيد الطالب محمد علي الدروبي في الأصل. وتذكر ترجمة آل الدروبي اسم محمد علي بن محمد العمر وسنة ١٩٠٤ لمولده."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "isam-homs-council-salname-1308",
+        "info": "تكرر اسم عبد الحميد أفندي ووصف «ثانيه» في عمود المنتخبين عامَي ١٨٩١ و١٨٩٤. وتذكر ترجمة الدروبي عضويته في المجلس في السنتين."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-homs-temporary-government-proclamation-1918",
+        "info": "يسمي تفريغ بيان ١١ تشرين الأول ١٩١٨ محيي الدين بك دروبي ومظهر أفندي أتاسي في تكليف الضواحي."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-homs-commerce-industry-committee-76-1938",
+        "info": "يظهر اسم عبد الوهاب الدروبي في قائمة قرار ٧٦ لغرفة تجارة وصناعة حمص سنة ١٩٣٨."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-said-tahir-droubi-union-school",
+        "info": "تعين بطاقة المدرس اسم سعيد بن طاهر الدروبي، وتضيف الرواية المؤسسية عضويته في قيادة نقابة معلمي حمص."
       }
     ],
     "articles": [
@@ -388,7 +412,11 @@
       "said-droubi-commerce-agriculture-salname-1318",
       "droubi-three-name-block-sanjak-petition-1901",
       "droubi-pupils-dhu-kalaa-register-1913",
-      "sami-droubi-teachers-college-and-homs-classrooms"
+      "sami-droubi-teachers-college-and-homs-classrooms",
+      "homs-abdulhamid-1891-council-name-reading",
+      "homs-muhyiddin-suburbs-proclamation-1918",
+      "homs-abdulwahhab-droubi-chamber-1938",
+      "homs-said-tahir-droubi-teachers-union"
     ],
     "see": []
   },
@@ -600,6 +628,24 @@
         "place": "homs",
         "source": "syrmh-homs-scientific-school-elders-1912",
         "info": "تحتفظ صورة نشر عريضة المدرسة العلمية بجزء من صفوف الأختام. ويبقى اسم عمر الأخرس منسوبًا إلى تفريغ أسماء التجار."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "isam-homs-municipal-and-education-salname-1308",
+        "info": "ترد صيغة راغب أفندي في البلدية والطابو في حوليتَي ١٨٩١ و١٨٩٤، وفي قائمة أعضاء البلدية في ١٣١٨هـ."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "homs-municipal-decree-1954",
+        "info": "يسمي نشر مرسوم آذار عبد الباسط الأخرس في اللجنة، ويعين مرسوم نيسان قاسم الأتاسي لرئاسة البلدية."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "economy2day-homs-halim-akhras-import-2016",
+        "info": "تثبت تغطيتان صفة حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية في حمص في سياق بيانات الاستيراد."
       }
     ],
     "articles": [
@@ -629,7 +675,10 @@
       "ghayath-akhras-national-visual-arts-center",
       "shukrallah-akhras-1901-autograph-location",
       "omar-akhras-scientific-school-petition-1912",
-      "ghayath-akhras-cairo-and-return-to-art-faculty"
+      "ghayath-akhras-cairo-and-return-to-art-faculty",
+      "homs-raghib-municipal-name-1891-and-1900",
+      "homs-mayoral-office-march-april-1954",
+      "homs-halim-akhras-import-licensing"
     ],
     "see": []
   }

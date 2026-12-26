@@ -128,7 +128,9 @@
       "ottoman-national-roads-company-account",
       "alraafed-homs-five-roads-basin",
       "isam-homs-commerce-court-1295-100",
-      "isam-homs-commerce-court-1296-101"
+      "isam-homs-commerce-court-1296-101",
+      "isam-homs-council-salname-1308",
+      "isam-homs-council-salname-1312"
     ],
     "places": [
       "homs",
@@ -146,13 +148,15 @@
       "droubi-national-roads-1883",
       "homs-five-roads-fountain-droubi",
       "abdulhamid-droubi-canal-maintenance-and-water-plan",
-      "droubi-homs-trade-court-salname-1294-1296"
+      "droubi-homs-trade-court-salname-1294-1296",
+      "homs-abdulhamid-1891-council-name-reading"
     ],
     "events": [
       "droubi-istanbul-1889",
       "droubi-palace-visit-1910",
       "bell-droubi-meeting-1905",
-      "homs-commerce-court-1295-yearbook"
+      "homs-commerce-court-1295-yearbook",
+      "homs-council-yearbook-1891"
     ],
     "links": [
       {
@@ -813,10 +817,12 @@
     "refs": [
       "homs-municipal-decree-1954",
       "homs-municipality-chronology",
-      "fajr-467-homs-advertisements"
+      "fajr-467-homs-advertisements",
+      "syrmh-homs-qasim-mayor-decree-304-1954"
     ],
     "articles": [
-      "abdulbasit-akhras-municipal-1954"
+      "abdulbasit-akhras-municipal-1954",
+      "homs-mayoral-office-march-april-1954"
     ],
     "events": [
       "homs-municipal-committee-1954"
@@ -839,13 +845,16 @@
     "relation": "تنسبه الترجمة إلى عبد الحميد الدروبي، ويفيد بيان سنة ١٩١٨ في تعيين نطاق تكليفه في الضواحي.",
     "refs": [
       "muhyiddin-droubi-biography",
-      "anton-tripoli-biography"
+      "anton-tripoli-biography",
+      "syrmh-homs-temporary-government-proclamation-1918"
     ],
     "articles": [
-      "muhyiddin-droubi-municipal-service"
+      "muhyiddin-droubi-municipal-service",
+      "homs-muhyiddin-suburbs-proclamation-1918"
     ],
     "events": [
-      "homs-municipal-utilities-1927"
+      "homs-municipal-utilities-1927",
+      "homs-provisional-proclamation-1918"
     ],
     "places": [
       "homs"
@@ -1555,6 +1564,77 @@
     ],
     "events": [
       "homs-scientific-school-petition-november-1912"
+    ],
+    "links": []
+  },
+  {
+    "id": "abdulwahhab-droubi-1938",
+    "type": "شخص",
+    "name": "عبد الوهاب الدروبي",
+    "aliases": [
+      "عبدالوهاب الدروبي",
+      "عبد الوهاب دروبي"
+    ],
+    "period": "mandate",
+    "summary": "يرد عضوًا في غرفة تجارة وصناعة حمص في نشر القرار الوزاري رقم ٧٦ لسنة ١٩٣٨.",
+    "relation": "يبقى اسم الأب ومجال التجارة في سجل الغرفة قيد التحقيق.",
+    "refs": [
+      "syrmh-homs-commerce-industry-committee-76-1938",
+      "syrmh-husni-droubi-chamber-1935"
+    ],
+    "articles": [
+      "homs-abdulwahhab-droubi-chamber-1938"
+    ],
+    "events": [
+      "homs-commerce-industry-1938-members"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "said-tahir-droubi",
+    "type": "شخص",
+    "name": "سعيد طاهر الدروبي",
+    "aliases": [
+      "سعيد بن طاهر الدروبي"
+    ],
+    "period": "modern",
+    "summary": "مدرس في حمص، وتذكر رواية مؤسسية دورتين له في قيادة نقابة المعلمين سنة ١٩٥٤ وسنة ١٩٥٨.",
+    "relation": "يثبت اسم الأب من الترجمة المنشورة. يُبحث عن محاضر النقابة لتحديد صفة المقعد وتواريخ خدمته.",
+    "refs": [
+      "syrmh-said-tahir-droubi-union-school",
+      "scppb-said-droubi-teachers-union-terms",
+      "isam-homs-commerce-industry-municipality-1318"
+    ],
+    "articles": [
+      "homs-said-tahir-droubi-teachers-union"
+    ],
+    "events": [],
+    "places": [
+      "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "halim-akhras-homs-economy",
+    "type": "شخص",
+    "name": "حليم الأخرس",
+    "aliases": [],
+    "period": "recent",
+    "summary": "تسميه تغطيات حمص مديرًا للاقتصاد والتجارة الخارجية في سياق نشر إحصاءات إجازات الاستيراد.",
+    "relation": "تثبت التغطية الصفة الوظيفية وقت التصريح. تُطلب قرارات التكليف لتثبيت مدته.",
+    "refs": [
+      "economy2day-homs-halim-akhras-import-2016",
+      "ouruba-homs-halim-akhras-imports-and-sectors"
+    ],
+    "articles": [
+      "homs-halim-akhras-import-licensing"
+    ],
+    "events": [],
+    "places": [
+      "homs"
     ],
     "links": []
   }

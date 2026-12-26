@@ -583,5 +583,50 @@
     },
     "synthesis": "لا ينقل نقش دار القرآن في حماة إلى مدرسة حمص. يُطلب سند يعيّن الوقف في الموضع الذي تذكره كل رواية.",
     "followup": "homs-ibn-abi-asrun-schools-waqf-and-city-evidence"
+  },
+  {
+    "id": "homs-kharaj-two-number-scopes",
+    "title": "رقما خراج حمص في كتابَي البلدان",
+    "question": "هل يعود الرقمان إلى نطاقين مختلفين من الإيراد أو إلى فترتين مختلفتين؟",
+    "left": {
+      "source": "yaqubi-hims-south-road-and-shore-leiden",
+      "finding": "٢٢٠ ألف دينار سوى الضياع بحسب اليعقوبي."
+    },
+    "right": {
+      "source": "ibn-faqih-hims-kharaj-and-districts",
+      "finding": "٣٤٠ ألف دينار في نص ابن الفقيه."
+    },
+    "synthesis": "المقارنة تحتاج إلى ضبط سنة الجباية وحدود المبلغ ونطاق الضياع في كل قيد.",
+    "followup": "homs-kharaj-yaqubi-ibn-faqih-evidence"
+  },
+  {
+    "id": "homs-1950-villages-rows-and-total",
+    "title": "مجموع بنود القرى وخاتمة خبر إحصاء حمص",
+    "question": "في أي بند يقع الفرق بين مجموع القرى والعدد الإجمالي المنشور؟",
+    "left": {
+      "source": "syrmh-homs-villages-1950-census-tables",
+      "finding": "٣٥٠ قرية عند جمع أعداد البنود التسعة."
+    },
+    "right": {
+      "source": "syrmh-homs-villages-1950-census-tables",
+      "finding": "٣٥١ قرية في سطر الإجمال كما نُقل."
+    },
+    "synthesis": "تُراجع صفحة الصحيفة وجدول المحافظة لمعرفة موضع فرق قرية واحدة.",
+    "followup": "homs-rural-census-1950-village-total-evidence"
+  },
+  {
+    "id": "homs-1954-municipal-membership-vs-mayor",
+    "title": "تشكيل اللجنة البلدية وتعيين رئيس البلدية سنة ١٩٥٤",
+    "question": "هل تثبت صفحة الجريدة الرسمية قراءة الاسمين المختلف فيهما وكيف وُثّقت مباشرة رئاسة البلدية؟",
+    "left": {
+      "source": "homs-municipal-decree-1954",
+      "finding": "مرسوم آذار يعيد تشكيل اللجنة، ويورد عبد الباسط الأخرس."
+    },
+    "right": {
+      "source": "syrmh-homs-qasim-mayor-decree-304-1954",
+      "finding": "مرسوم نيسان يعيّن قاسم الأتاسي رئيسًا."
+    },
+    "synthesis": "تعين المقابلة وظيفة كل مرسوم، وتوجّه إلى محاضر البلدية لتوثيق مباشرة الأعضاء.",
+    "followup": "homs-mayoral-office-march-april-1954-evidence"
   }
 ]

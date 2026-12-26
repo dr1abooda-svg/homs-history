@@ -1507,5 +1507,137 @@
     ],
     "article": "homs-hashimiya-1920-photo-and-attribution",
     "question": "homs-hashimiya-1920-photo-and-attribution-evidence"
+  },
+  {
+    "id": "homs-council-yearbook-1891",
+    "title": "قيد مجلس إدارة قضاء حمص",
+    "date": "١٨٩١ بحسب فهرس الحولية",
+    "sort": 1891,
+    "precision": "year",
+    "period": "ottoman",
+    "axis": "administration",
+    "topic": "العضوية بحكم الوظيفة والعضوية المنتخبة",
+    "description": "يفصل قيد مجلس الإدارة بين أعضاء المناصب والمنتخبين، ويضع القائمقام رئيسًا.",
+    "source": "isam-homs-council-salname-1308",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-administrative-council-salname-1308",
+    "question": "homs-administrative-council-salname-1308-evidence"
+  },
+  {
+    "id": "homs-vote-return-1914",
+    "title": "تأريخ مضبطة انتخابات لواء حماة وحمص",
+    "date": "٣٠ نيسان ١٩١٤",
+    "sort": 1914,
+    "precision": "day",
+    "iso": "1914-04-30",
+    "period": "ottoman",
+    "axis": "administration",
+    "topic": "جمع أصوات مركز اللواء والأقضية",
+    "description": "تفصل المضبطة أصوات قضاء حمص عن حاصل المرشحين على نطاق الدائرة في وثيقة واحدة.",
+    "source": "syrmh-hama-homs-election-protocol-1914",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-election-district-count-1914",
+    "question": "homs-election-district-count-1914-evidence"
+  },
+  {
+    "id": "homs-provisional-proclamation-1918",
+    "title": "بيان الحكومة المحلية المؤقتة",
+    "date": "١١ تشرين الأول ١٩١٨",
+    "sort": 1918,
+    "precision": "day",
+    "iso": "1918-10-11",
+    "period": "mandate",
+    "axis": "people",
+    "topic": "نطاق التكليف المحلي",
+    "description": "يسمي البيان محيي الدين الدروبي ومظهر الأتاسي في تكليف الضواحي، ويضع تكليف داخل المدينة في فقرة مميزة.",
+    "source": "syrmh-homs-temporary-government-proclamation-1918",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-muhyiddin-suburbs-proclamation-1918",
+    "question": "homs-muhyiddin-suburbs-proclamation-1918-evidence"
+  },
+  {
+    "id": "qaryatayn-nabulsi-appointed-1926",
+    "title": "تعيين نسيب النابلسي في القريتين",
+    "date": "٢٩ آذار ١٩٢٦",
+    "sort": 1926,
+    "precision": "day",
+    "iso": "1926-03-29",
+    "period": "mandate",
+    "axis": "administration",
+    "topic": "تداول القائمقامية وتصحيح الطباعة الرسمية",
+    "description": "يعطي تصحيح ١٩٢٥ موضع القريتين في قرار مبادلة، ويحدد قرار ١٩٢٦ عودة نسيب النابلسي إلى قائمقاميتها.",
+    "source": "syrmh-qaryatayn-appointment-141-1926",
+    "where": "القريتين",
+    "places": [
+      "homs-al-qaryatayn-district"
+    ],
+    "article": "qaryatayn-district-office-swap-1925-1926",
+    "question": "qaryatayn-district-office-swap-1925-1926-evidence"
+  },
+  {
+    "id": "homs-commerce-industry-1938-members",
+    "title": "تعيين أعضاء غرفة تجارة وصناعة حمص",
+    "date": "٥ تشرين الثاني ١٩٣٨",
+    "sort": 1938,
+    "precision": "day",
+    "iso": "1938-11-05",
+    "period": "mandate",
+    "axis": "trade",
+    "topic": "قرار تعيين أعضاء الغرفة",
+    "description": "يورد نشر القرار اسم عبد الوهاب الدروبي بين ستة أعضاء، مع إحالة إلى عدد الجريدة الرسمية.",
+    "source": "syrmh-homs-commerce-industry-committee-76-1938",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-abdulwahhab-droubi-chamber-1938",
+    "question": "homs-abdulwahhab-droubi-chamber-1938-evidence"
+  },
+  {
+    "id": "homs-census-news-1950",
+    "title": "نشر إحصاء قرى محافظة حمص",
+    "date": "٢٢ شباط ١٩٥٠",
+    "sort": 1950,
+    "precision": "day",
+    "iso": "1950-02-22",
+    "period": "modern",
+    "axis": "administration",
+    "topic": "مراجعة مجموع القرى المنقول في الصحيفة",
+    "description": "تجتمع الأعداد التسعة في القراءة المنشورة إلى ٣٥٠ قرية، ويذكر السطر الإجمالي ٣٥١ قرية.",
+    "source": "syrmh-homs-villages-1950-census-tables",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-rural-census-1950-village-total",
+    "question": "homs-rural-census-1950-village-total-evidence"
+  },
+  {
+    "id": "homs-mayoral-decree-304-1954",
+    "title": "تعيين قاسم الأتاسي رئيسًا لبلدية حمص",
+    "date": "١١ نيسان ١٩٥٤",
+    "sort": 1954,
+    "precision": "day",
+    "iso": "1954-04-11",
+    "period": "modern",
+    "axis": "administration",
+    "topic": "اختلاف مضمون مرسوم العضوية ومرسوم الرئاسة",
+    "description": "يعيد مرسوم آذار تشكيل اللجنة التي ورد فيها عبد الباسط الأخرس، ويعيّن مرسوم نيسان قاسم الأتاسي رئيسًا للبلدية.",
+    "source": "syrmh-homs-qasim-mayor-decree-304-1954",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-mayoral-office-march-april-1954",
+    "question": "homs-mayoral-office-march-april-1954-evidence"
   }
 ]

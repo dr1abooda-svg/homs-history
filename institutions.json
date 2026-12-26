@@ -126,11 +126,14 @@
     "articles": [
       "droubi-palace-and-municipality",
       "droubi-and-homs-election",
-      "muhyiddin-droubi-municipal-service"
+      "muhyiddin-droubi-municipal-service",
+      "homs-raghib-municipal-name-1891-and-1900"
     ],
     "docs": [
       "homs-petition-election-1912",
-      "droubi-palace-visit"
+      "droubi-palace-visit",
+      "isam-homs-municipal-and-education-salname-1308",
+      "isam-homs-municipal-education-salname-1312"
     ],
     "events": [],
     "people": [
@@ -215,19 +218,24 @@
       "homs-samman-aboud-petitions",
       "anton-tripoli-chamber-and-shura",
       "husni-droubi-chamber-1935",
-      "homs-waer-exhibition-city-2003-2017"
+      "homs-waer-exhibition-city-2003-2017",
+      "homs-abdulwahhab-droubi-chamber-1938"
     ],
     "docs": [
       "homs-chamber-trade-lists",
       "anton-tripoli-biography",
       "syrmh-husni-droubi-chamber-1935",
       "federation-homs-commerce-chamber-directory",
-      "homschamber-exhibition-city-waer"
+      "homschamber-exhibition-city-waer",
+      "syrmh-homs-commerce-industry-committee-76-1938"
     ],
-    "events": [],
+    "events": [
+      "homs-commerce-industry-1938-members"
+    ],
     "people": [
       "said-droubi-chamber",
-      "anton-jarji-tripoli"
+      "anton-jarji-tripoli",
+      "abdulwahhab-droubi-1938"
     ]
   },
   {
@@ -261,16 +269,19 @@
     ],
     "articles": [
       "homs-sabri-shukri-municipal-1934",
-      "abdulbasit-akhras-municipal-1954"
+      "abdulbasit-akhras-municipal-1954",
+      "homs-mayoral-office-march-april-1954"
     ],
     "docs": [
       "homs-municipal-decree-1934",
       "homs-municipal-decree-1954",
-      "homs-municipality-chronology"
+      "homs-municipality-chronology",
+      "syrmh-homs-qasim-mayor-decree-304-1954"
     ],
     "events": [
       "homs-municipal-committee-1934",
-      "homs-municipal-committee-1954"
+      "homs-municipal-committee-1954",
+      "homs-mayoral-decree-304-1954"
     ],
     "people": [
       "shukri-akhras-1934",
