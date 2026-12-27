@@ -3733,14 +3733,14 @@
       "id": "sami-shafiq-akhras-family-notice",
       "section": "branches",
       "profile": "sami-akhras-family-notice-finance-directory",
-      "text": "يذكر نعي الأسرة سامي الأخرس بين أبناء شفيق. ويظهر رسم Sami Akhras في القيد المهني للمؤسسة، وتظل مطابقة الشخص المهني لصاحب النعي قيد التحقيق.",
+      "text": "يذكر نعي الأسرة سامي الأخرس بين أبناء شفيق. ويظهر رسم Sami Akhras في قيد مؤسسة التمويل العربية المنشور في كانون الثاني ٢٠١١. وتظل مطابقة الشخص المهني لصاحب النعي قيد التحقيق.",
       "refs": [
         "figaro-chafic-akhras-homs-birth-notice-2012",
         "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
       ],
       "assessment": {
         "grade": "original",
-        "gap": "تُراجع تقارير مجلس الإدارة وصفحة بيانات طبعة الدليل، ثم ينسب كل اسم إلى قيده قبل تحديث ملف الأسرة.",
+        "gap": "تُراجع تقارير مجلس إدارة مؤسسة التمويل العربية المحيطة بكانون الثاني ٢٠١١ بحثًا عن الاسم الكامل لسامي وصفته المهنية.",
         "question": "sami-akhras-in-shafiq-family-notice-and-directory-evidence",
         "witnesses": [
           {
@@ -3751,7 +3751,7 @@
           {
             "source": "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
             "type": "text",
-            "locator": "ص ١٠ الرقمية من دليل المصارف، صف مؤسسة التمويل العربية في لبنان"
+            "locator": "ص ٩٥١ المطبوعة، ص ٥٨٥ من ملف العدد ٤٧٠، خانة مؤسسة التمويل العربية وترويسة أسفل الصفحة"
           }
         ]
       }
