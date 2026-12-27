@@ -148,5 +148,35 @@
     "example": "يُذكر المخباط بين نقع الثياب في الشنان ونشرها في باحة الدار.",
     "path": "article-homs-river-laundry-mikhbat-and-shannan.html#section-tool",
     "keywords": "مخباط شنان غسيل نهر"
+  },
+  {
+    "id": "homs-hanina",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "الحنينة",
+    "display": "الحَنينة",
+    "definition": "أكلة يعرّفها عدنان السلقيني بالتمر والسمن مع السمسم أو حبة البركة.",
+    "example": "ترد الحنينة في شهادته عن أطعمة رمضان.",
+    "path": "article-homs-hanina-hariri-and-mokh-alqadi-food-names.html#section-dates",
+    "keywords": "حنينة تمر سمن حلوى رمضان حمص"
+  },
+  {
+    "id": "homs-hariri-food",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "الحريري",
+    "display": "الحَريريّ",
+    "definition": "طعام من الطحين المحمّص مع السمن والسكر كما ورد في وصف أطعمة رمضان.",
+    "example": "يذكر السلقيني الحريري في سياق الحنينة ومخ القاضي.",
+    "path": "article-homs-hanina-hariri-and-mokh-alqadi-food-names.html#section-flour",
+    "keywords": "حريري طحين سمن مائدة"
+  },
+  {
+    "id": "homs-zanbuaa",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "الزنبوعة",
+    "display": "الزَّنْبوعة",
+    "definition": "فوهة صبّ الدلة في وصف الحرفي تركي أبو ردان.",
+    "example": "ترد الزنبوعة في وصف تركيب فوهة الدلة بعد تشكيل جسمها.",
+    "path": "article-homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba.html#section-word",
+    "keywords": "زنبوعة مصب دلّة نحاس قهوة"
   }
 ]

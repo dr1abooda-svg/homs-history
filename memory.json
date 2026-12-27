@@ -1,6 +1,66 @@
 {
   "visuals": [
     {
+      "id": "awm-b01072a-homs-panorama",
+      "title": "منظر حمص في اللوح B01072A",
+      "date": "نحو ١٩١٨",
+      "period": "mandate",
+      "source": "awm-homs-citadel-panorama-left-b01072a",
+      "place": "homs",
+      "article": "homs-awm-panorama-1918-three-plates-and-roofed-facade",
+      "kind": "صورة أرشيفية",
+      "note": "اللوح الأيسر: مآذن وسط السطوح وتفاوت ارتفاع الأبنية",
+      "image": {
+        "path": "assets/awm-b01072a.jpg",
+        "width": 640,
+        "height": 499,
+        "alt": "اللوح الأيسر: مآذن وسط السطوح وتفاوت ارتفاع الأبنية",
+        "credit": "النصب التذكاري الحربي الأسترالي، B01072A. الملك العام.",
+        "creditUrl": "https://collection.awm.gov.au/C956193",
+        "licenseUrl": "https://collection.awm.gov.au/C956193"
+      }
+    },
+    {
+      "id": "awm-b01072b-homs-panorama",
+      "title": "منظر حمص في اللوح B01072B",
+      "date": "نحو ١٩١٨",
+      "period": "mandate",
+      "source": "awm-homs-citadel-panorama-middle-c956194",
+      "place": "homs",
+      "article": "homs-awm-panorama-1918-three-plates-and-roofed-facade",
+      "kind": "صورة أرشيفية",
+      "note": "اللوح الأوسط: أفق منبسط وقبة بين مئذنتين وراء البيوت",
+      "image": {
+        "path": "assets/awm-b01072b.jpg",
+        "width": 640,
+        "height": 493,
+        "alt": "اللوح الأوسط: أفق منبسط وقبة بين مئذنتين وراء البيوت",
+        "credit": "النصب التذكاري الحربي الأسترالي، B01072B. الملك العام.",
+        "creditUrl": "https://www.awm.gov.au/collection/C956194",
+        "licenseUrl": "https://www.awm.gov.au/collection/C956194"
+      }
+    },
+    {
+      "id": "awm-b01072c-homs-panorama",
+      "title": "منظر حمص في اللوح B01072C",
+      "date": "نحو ١٩١٨",
+      "period": "mandate",
+      "source": "awm-homs-citadel-panorama-right-b01072c",
+      "place": "homs",
+      "article": "homs-awm-panorama-1918-three-plates-and-roofed-facade",
+      "kind": "صورة أرشيفية",
+      "note": "اللوح الأيمن: واجهة داكنة ذات نوافذ مقوّسة وسقف مائل",
+      "image": {
+        "path": "assets/awm-b01072c.jpg",
+        "width": 640,
+        "height": 506,
+        "alt": "اللوح الأيمن: واجهة داكنة ذات نوافذ مقوّسة وسقف مائل",
+        "credit": "النصب التذكاري الحربي الأسترالي، B01072C. الملك العام.",
+        "creditUrl": "https://www.awm.gov.au/collection/C956195",
+        "licenseUrl": "https://www.awm.gov.au/collection/C956195"
+      }
+    },
+    {
       "id": "awm-h10684-homs-rooftops",
       "title": "سطوح حمص نحو ١٩١٨ في صورة H10684",
       "date": "نحو ١٩١٨",

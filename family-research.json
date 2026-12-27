@@ -3221,6 +3221,60 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-aoun-2026-towards-freedom-calendar-and-opening",
+      "section": "people",
+      "profile": "aoun-droubi-painter",
+      "text": "تذكر الروزنامة المعرض بين ١٤ و١٧ كانون الأول ٢٠٢٦. ويسجل خبر الافتتاح صالة مديرية ثقافة حمص و٣٤ عملًا بالزيت والأكريليك.",
+      "refs": [
+        "visit-syria-aoun-droubi-december-14-17-homs-cultural-calendar",
+        "sana-aoun-droubi-culture-directorate-2026"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "فحص روزنامة الصالة وأدلة المعرض المنشورة ومقابلة أوصاف الأعمال بتصريح الفنان.",
+        "question": "aoun-droubi-towards-freedom-exhibition-homs-december-2026-evidence",
+        "witnesses": [
+          {
+            "source": "visit-syria-aoun-droubi-december-14-17-homs-cultural-calendar",
+            "type": "text",
+            "locator": "اسم صاحب المعرض، الصالة، ومدى التواريخ في رأس البطاقة"
+          },
+          {
+            "source": "sana-aoun-droubi-culture-directorate-2026",
+            "type": "text",
+            "locator": "فقرتا افتتاح المعرض وتصريح عون الدروبي عن سنوات إنجاز الأعمال"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-sami-hall-name-2009-and-2025",
+      "section": "people",
+      "profile": "sami-misbah-droubi",
+      "text": "يضع ملحق مجلة السنونو الندوة البيئية المؤرخة في ١٧ كانون الثاني ٢٠٠٩ في قاعة سامي الدروبي، ويظهر اسم القاعة في خبر أمسية أيار ٢٠٢٥. تاريخ إطلاق الاسم قيد التحقيق.",
+      "refs": [
+        "alsununu-11-homs-sami-droubi-hall-environment-forum-2009",
+        "sana-homs-2226225-sami-droubi-hall-eid-memory"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "فحص فهارس إعلانات المركز الثقافي وسجلات برامجه مع ضبط تاريخ المناسبة وتاريخ نسخ الخبر.",
+        "question": "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025-evidence",
+        "witnesses": [
+          {
+            "source": "alsununu-11-homs-sami-droubi-hall-environment-forum-2009",
+            "type": "text",
+            "locator": "البند الثاني من أخبار من هنا، عنوان من أجل حمص أجمل بيئيًا"
+          },
+          {
+            "source": "sana-homs-2226225-sami-droubi-hall-eid-memory",
+            "type": "text",
+            "locator": "فقرة المكان والجهة المشاركة والعرض الحواري والإنشاد"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -5622,6 +5676,74 @@
             "source": "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
             "type": "text",
             "locator": "فقرة أقوال التجار عند بحث العودة إلى السوق المقبّي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-ghayath-mamar-asfar-2020-centre-chair",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "تصف جريدة البناء غياث الأخرس برئيس مجلس إدارة المركز الوطني للفنون البصرية في خبر معرض سمر الحلو «ممر أصفر» سنة ٢٠٢٠.",
+      "refs": [
+        "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مقابلة بطاقة العرض بتحقيق البناء، وتسجيل الجهة التي أصدرتها وتاريخها وأسماء الأعمال وتقنيات الإنتاج إذا ثبتت.",
+        "question": "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020-evidence",
+        "witnesses": [
+          {
+            "source": "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020",
+            "type": "text",
+            "locator": "الصفحة العاشرة من الملف الرقمي، خبر معرض ممر أصفر وتصريح غياث الأخرس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-antoine-zaki-goldsmith-directory-entry",
+      "section": "people",
+      "text": "يسجل دليل الأعمال اسم أنطوان بن زكي الأخرس ويربطه بمنشأة للمجوهرات في سوق الصاغة بحمص. ولا يظهر في البطاقة تاريخ إنشاء القيد.",
+      "refs": [
+        "ebla-antoine-zaki-akhras-homs-goldsmith-souk"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مقابلة اسم المنشأة في إيبلا بإعلان مؤرخ عن المتجر أو قيد مهني منشور يظهر الاسم ورقم السجل.",
+        "question": "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait-evidence",
+        "witnesses": [
+          {
+            "source": "ebla-antoine-zaki-akhras-homs-goldsmith-souk",
+            "type": "text",
+            "locator": "اسم المنشأة وسطر العنوان التجاري بحي سوق الصاغة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-antoine-zaki-directory-and-2019-identification-open",
+      "section": "people",
+      "profile": "antoine-akhras-homs-jeweler",
+      "text": "تتفق بطاقة إيبلا وشهادة سنة ٢٠١٩ في اسم أنطوان الأخرس والمجال المهني والمدينة. وتحتاج مطابقة صاحب الشهادة بصاحب القيد إلى اسم محل أو رقم سجل مشترك.",
+      "refs": [
+        "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
+        "ebla-antoine-zaki-akhras-homs-goldsmith-souk"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "مقابلة اسم المنشأة في إيبلا بإعلان مؤرخ عن المتجر أو قيد مهني منشور يظهر الاسم ورقم السجل.",
+        "question": "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait-evidence",
+        "witnesses": [
+          {
+            "source": "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
+            "type": "text",
+            "locator": "فقرة أقوال التجار عند بحث العودة إلى السوق المقبّي"
+          },
+          {
+            "source": "ebla-antoine-zaki-akhras-homs-goldsmith-souk",
+            "type": "text",
+            "locator": "اسم المنشأة وسطر العنوان التجاري بحي سوق الصاغة"
           }
         ]
       }

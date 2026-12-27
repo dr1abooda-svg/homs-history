@@ -672,6 +672,16 @@
         "kind": "record",
         "source": "sana-homs-2226225-sami-droubi-hall-eid-memory",
         "info": "تحمل القاعة التي استضافت أمسية ذاكرة العيد في أيار ٢٠٢٥ اسم سامي الدروبي في خبر مديرية الثقافة. يُطلب بيان رسمي لتاريخ إطلاق الاسم على القاعة."
+      },
+      {
+        "kind": "record",
+        "source": "visit-syria-aoun-droubi-december-14-17-homs-cultural-calendar",
+        "info": "تذكر الروزنامة المعرض بين ١٤ و١٧ كانون الأول ٢٠٢٦. ويسجل خبر الافتتاح صالة مديرية ثقافة حمص و٣٤ عملًا بالزيت والأكريليك."
+      },
+      {
+        "kind": "record",
+        "source": "alsununu-11-homs-sami-droubi-hall-environment-forum-2009",
+        "info": "يضع ملحق مجلة السنونو الندوة البيئية المؤرخة في ١٧ كانون الثاني ٢٠٠٩ في قاعة سامي الدروبي، ويظهر اسم القاعة في خبر أمسية أيار ٢٠٢٥. تاريخ إطلاق الاسم قيد التحقيق."
       }
     ],
     "articles": [
@@ -772,7 +782,9 @@
       "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
       "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
       "abdulhamid-droubi-homs-noon-meal-and-visit-routine-1910",
-      "homs-sami-droubi-hall-eid-memory-evening-programme"
+      "homs-sami-droubi-hall-eid-memory-evening-programme",
+      "aoun-droubi-towards-freedom-exhibition-homs-december-2026",
+      "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025"
     ],
     "see": []
   },
@@ -1219,6 +1231,16 @@
         "kind": "record",
         "source": "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
         "info": "يسمي تحقيق هيام كرم أنطوان الأخرس صائغًا في سياق شهادة عن تعافي حركة سوق حمص القديم. يُطلب دليل مهني يعيّن الاسم الكامل وموضع المحل."
+      },
+      {
+        "kind": "record",
+        "source": "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020",
+        "info": "تصف جريدة البناء غياث الأخرس برئيس مجلس إدارة المركز الوطني للفنون البصرية في خبر معرض سمر الحلو «ممر أصفر» سنة ٢٠٢٠."
+      },
+      {
+        "kind": "record",
+        "source": "ebla-antoine-zaki-akhras-homs-goldsmith-souk",
+        "info": "يسجل دليل الأعمال اسم أنطوان بن زكي الأخرس ويربطه بمنشأة للمجوهرات في سوق الصاغة بحمص. ولا يظهر في البطاقة تاريخ إنشاء القيد."
       }
     ],
     "articles": [
@@ -1292,7 +1314,9 @@
       "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
       "ghayath-akhras-open-house-visitors-and-printmaking-talk",
       "ghayath-akhras-iraq-graphics-exhibition-march-1973",
-      "homs-antoine-akhras-jeweler-roofed-souk-2019"
+      "homs-antoine-akhras-jeweler-roofed-souk-2019",
+      "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020",
+      "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait"
     ],
     "see": []
   },

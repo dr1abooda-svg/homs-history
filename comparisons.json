@@ -1813,5 +1813,65 @@
     },
     "synthesis": "تدل المادتان على الطين في إعداد السطح. ينتظر تحديد هيئة الأداة في العمل شاهدًا بصريًا أو وصفًا معاصرًا مستقلًا.",
     "followup": "homs-mearjalani-roof-roller-and-awm-rooftops-1918-evidence"
+  },
+  {
+    "id": "homs-halawa-thursday-april-calendar-variants-2026",
+    "title": "موعد خميس الحلاوة كما وصفه صانع ومراسل",
+    "question": "أي برنامج مؤرخ يوضح اختيار الخميس في أعوام أخرى؟",
+    "left": {
+      "source": "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026",
+      "finding": "يذكر بدر الصفوة ثاني خميس أو ثالثه من نيسان."
+    },
+    "right": {
+      "source": "damasradio-homs-halawa-thursday-april-2026-calendar-report",
+      "finding": "يذكر المراسل أول خميس أو ثانيه، ويربط اختيار الثالث سنة ٢٠٢٦ بالمهرجان."
+    },
+    "synthesis": "يثبت ثالث خميس بسياق سنة المهرجان، وتبقى قاعدة اختيار اليوم في الأعوام الأخرى قيد التحقيق.",
+    "followup": "homs-halawa-thursday-april-calendar-and-2026-festival-opening-evidence"
+  },
+  {
+    "id": "homs-antoine-akhras-trade-directory-and-interview",
+    "title": "اسم أنطوان الأخرس بين تحقيق السوق ودليل المجوهرات",
+    "question": "هل يربط دليل صاغة مؤرخ اسم أنطوان بن زكي بمتجر سنة ٢٠١٩؟",
+    "left": {
+      "source": "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
+      "finding": "يذكر تحقيق سنة ٢٠١٩ اسم أنطوان الأخرس بصفة صائغ."
+    },
+    "right": {
+      "source": "ebla-antoine-zaki-akhras-homs-goldsmith-souk",
+      "finding": "تسمي بطاقة أعمال أنطوان بن زكي الأخرس وتذكر منشأة للمجوهرات في سوق الصاغة."
+    },
+    "synthesis": "يُطلب اسم متجر مؤرخ أو رقم قيد مشترك لإثبات المطابقة.",
+    "followup": "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait-evidence"
+  },
+  {
+    "id": "ghayath-akhras-yellow-passage-two-exhibition-witnesses",
+    "title": "عدد أعمال معرض ممر أصفر في تغطيتين",
+    "question": "هل تحفظ الجهة المنظمة كتالوغ المعرض الأول بما يعيّن الأعمال وتقنية كل منها؟",
+    "left": {
+      "source": "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020",
+      "finding": "يذكر خبر ٢٠٢٠ ستًا وعشرين لوحة ويعين صفة غياث الأخرس في المركز."
+    },
+    "right": {
+      "source": "sana-2442155-samar-helou-first-printmaking-exhibition-2020-retrospective",
+      "finding": "تؤيد مقابلة لاحقة عدد اللوحات وتصف المعرض بالأول للفنانة في المركز."
+    },
+    "synthesis": "تظل قائمة الأعمال وتأريخ كل لوحة مرتبطة بدليل المعرض عند العثور عليه.",
+    "followup": "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020-evidence"
+  },
+  {
+    "id": "homs-folklore-al-sufi-name-and-pagination-readings",
+    "title": "مؤلف كتاب التراث الشعبي الحمصي وعدد صفحاته في عرضين",
+    "question": "كيف يُكتب اسم المؤلف في صفحة العنوان وأين ينتهي ترقيم الكتاب والملاحق؟",
+    "left": {
+      "source": "folk-culture-32-613-homs-household-tools-book-review",
+      "finding": "تختلف بيانات الاسم وعدد الصفحات بين العنوان والمتن والخاتمة."
+    },
+    "right": {
+      "source": "folk-culture-9-115-homs-folklore-book-series-entry-18",
+      "finding": "يكتب عرض السلسلة محمد الصوفي ويعطي الكتاب ٤٧٠ صفحة."
+    },
+    "synthesis": "تُطلب صفحة العنوان وآخر صفحة مرقمة لقراءة بيانات النسخة مباشرة.",
+    "followup": "homs-folklore-al-sufi-book-author-and-pagination-2008-evidence"
   }
 ]

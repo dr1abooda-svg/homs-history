@@ -1,5 +1,5 @@
 {
-  "version": "45.0.0",
+  "version": "46.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -10871,6 +10871,346 @@
       "locator": "تصريح المشرفة عن التدريب وفقرة نماذج الأشغال والخط العربي",
       "url": "https://sana.sy/governorates/homs/2495143/",
       "note": "يسمي التقرير برنامجًا للتأهيل ويعرض أمثلة لإنتاج حرفيات مشاركات في السوق."
+    },
+    {
+      "id": "ebla-antoine-zaki-akhras-homs-goldsmith-souk",
+      "title": "مجوهرات أنطوان زكي الأخرس في دليل سوق الصاغة بحمص",
+      "by": "دليل إيبلا للأعمال",
+      "year": "دون تاريخ قيد ظاهر",
+      "type": "بطاقة أعمال معلنة",
+      "locator": "اسم المنشأة وسطر العنوان التجاري بحي سوق الصاغة",
+      "url": "https://ebla.sy/company/انطوان-بن-زكي-الاخرس",
+      "note": "تورد البطاقة اسم أنطوان بن زكي الأخرس وتربطه باسم منشأة للمجوهرات في حمص."
+    },
+    {
+      "id": "alsununu-11-homs-sami-droubi-hall-environment-forum-2009",
+      "title": "قاعة سامي الدروبي في ندوة بيئية بحمص سنة ٢٠٠٩",
+      "by": "مجلة السنونو، العدد الحادي عشر، ملحق الأخبار",
+      "year": "١٧ كانون الثاني ٢٠٠٩، تاريخ المناسبة؛ ٢٠١٦، النشر الإلكتروني الظاهر",
+      "type": "خبر منشور في ملحق مجلة",
+      "locator": "البند الثاني من أخبار من هنا، عنوان من أجل حمص أجمل بيئيًا",
+      "url": "https://alsununu.blogspot.com/2016/03/1.html",
+      "note": "يذكر الخبر اسم القاعة في سياق تعاون جمعية أصدقاء حمص للبيئة مع المركز الثقافي في ندوة مؤرخة."
+    },
+    {
+      "id": "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026",
+      "title": "موعد خميس الحلاوة وطرق التبادل في حديث بدر الصفوة",
+      "by": "سانا · مقابلات مع صانعي الحلوى ورواد السوق",
+      "year": "٢٠ نيسان ٢٠٢٦",
+      "type": "تقرير ميداني عن الموسم",
+      "locator": "حديث بدر الصفوة عن الموعد، وشهادة وسيم الجندي عن تبادل الحلوى",
+      "url": "https://sana.sy/governorates/2455412/",
+      "note": "يورد التقرير موعدًا متغيرًا في نيسان ويصف انتقال الحلوى من عمل الصانع إلى الهدية والزيارة."
+    },
+    {
+      "id": "ouruba-145658-homs-april-fourty-mosque-square-opening-2026",
+      "title": "توقيت افتتاح مهرجان نيسان في ساحة جامع الأربعين",
+      "by": "العروبة · تغطية المهرجان",
+      "year": "١٦ نيسان ٢٠٢٦",
+      "type": "خبر افتتاح مؤرخ",
+      "locator": "المطلع عن مساء الأربعاء، وتصريح عن ثالث خميس نيسان",
+      "url": "https://ouruba.alwehda.gov.sy/?p=145658",
+      "note": "تؤرخ التغطية افتتاح المهرجان عشية الخميس، وتربط إحدى الشهادات في متنها المناسبة بثالث خميس من نيسان."
+    },
+    {
+      "id": "damasradio-homs-halawa-thursday-april-2026-calendar-report",
+      "title": "موعد عيد الحلاوة في وصف مراسل إذاعة دمشق",
+      "by": "إذاعة دمشق · جولة مراسل حمص",
+      "year": "نيسان ٢٠٢٦",
+      "type": "نص تقرير ميداني منشور",
+      "locator": "خاتمة التقرير عن تأخير الموعد في سنة المهرجان والأيام التي أُقيم فيها",
+      "url": "https://damasradio.fm/خميس-الحلاوة-عيد-شعبي-متوارث-في-مدينة/",
+      "note": "يضع التقرير الموعد المعتاد في أول خميس أو ثانيه، ويربط ثالث خميس سنة ٢٠٢٦ بتوقيت مهرجان نيسان."
+    },
+    {
+      "id": "sana-2458769-khamis-mashayekh-homs-chanting-programme-2026",
+      "title": "وصف برنامج أمسية خميس المشايخ في ساحة الأربعين",
+      "by": "سانا · شهادات منظمي المهرجان والمشاركين",
+      "year": "٢٤ نيسان ٢٠٢٦، تاريخ النشر",
+      "type": "خبر ثقافي عن برنامج أداء",
+      "locator": "المطلع عن مساء الخميس وفقرة ألوان الطرب والإنشاد التراثي",
+      "url": "https://sana.sy/culture-and-arts/2458769/",
+      "note": "يعين الخبر فرقة تراث حمص ويسمي أيمن الحلبي وياسر العساف ويصف الموشحات والقدود التي قدّمتها الفرقة."
+    },
+    {
+      "id": "sana-2321047-homs-straw-plates-fatima-tohmeh-training-2025",
+      "title": "تعليم صناعة أطباق القش في قسم التراث في حمص",
+      "by": "سانا · مقابلة فاطمة طعمة وآية سليم",
+      "year": "٣ تشرين الثاني ٢٠٢٥",
+      "type": "خبر افتتاح دورة يذكر المدربة والقسم",
+      "locator": "المطلع والفقرتان المنسوبتان لمسؤولة القسم والمدربة",
+      "url": "https://sana.sy/culture-and-arts/2321047/",
+      "note": "يؤرخ التقرير انطلاق الدورة ويسمي من تشرف على التدريب ويذكر الفئة المستهدفة وغرض الورشة."
+    },
+    {
+      "id": "sana-2321753-straw-plates-homs-culture-palace-caption",
+      "title": "بطاقة تعريف مصورة لدورة القش في قصر الثقافة",
+      "by": "سانا · وصف مادة مصورة",
+      "year": "٤ تشرين الثاني ٢٠٢٥",
+      "type": "عنوان ووسوم لمادة صحفية مرئية",
+      "locator": "عنوان المادة ووسما حمص وقصر الثقافة",
+      "url": "https://sana.sy/video/2321753/",
+      "note": "تسمي البطاقة قصر الثقافة بحمص وتؤرخ نشر المادة بعد خبر انطلاق الدورة بيوم."
+    },
+    {
+      "id": "folk-culture-9-115-homs-folklore-book-series-entry-18",
+      "title": "قيد كتاب التراث الشعبي الحمصي في عرض مشروع جمع التراث",
+      "by": "مجلة الثقافة الشعبية، العدد ٩",
+      "year": "٢٠٠٨، سنة إصدار الكتاب بحسب القيد",
+      "type": "عرض ببليوغرافي لسلسلة مؤلفات",
+      "locator": "فقرة كتاب التراث الشعبي الحمصي، رقم ١٨ في سلسلة جمع وحفظ التراث",
+      "url": "https://mail.folkculturebh.org/ar/index.php?id=115&issue=9&page=article",
+      "note": "يسجل العرض الكتاب باسم محمد الصوفي وفي ٤٧٠ صفحة."
+    },
+    {
+      "id": "folk-culture-20-homs-folklore-muhammad-sufi-series-bibliography",
+      "title": "محمد الصوفي في جدول ببليوغرافي لكتب التراث الشعبي العربي",
+      "by": "مجلة الثقافة الشعبية، العدد ٢٠",
+      "year": "٢٠٠٨، سنة نشر الكتاب في القيد",
+      "type": "جدول ببليوغرافي مصور",
+      "locator": "الصفحة ١٥٨ الرقمية، المجموعة التاسعة، السطر الخاص بكتاب التراث الشعبي الحمصي",
+      "url": "https://pub-a0fe29ed512a454eb858af73b205c8eb.r2.dev/storage/issues/issue20.pdf#page=158",
+      "note": "يسمي الجدول محمد الصوفي والهيئة العامة السورية للكتاب ومديرية التراث الشعبي والسلسلة رقم ١٨."
+    },
+    {
+      "id": "sana-2513254-homs-construction-vocational-centre-training-2026",
+      "title": "دورات مركز التدريب المهني في حمص لشؤون التشييد والبناء",
+      "by": "سانا · مقابلة سمير سلهب ومدرب ومشاركين",
+      "year": "٢٨ حزيران ٢٠٢٦",
+      "type": "خبر ميداني مؤرخ",
+      "locator": "تصريح مدير التدريب عن بدء المركز وتكرار الدورات ومدة الدراسة",
+      "url": "https://sana.sy/governorates/2513254/",
+      "note": "تذكر المقابلة سنة ١٩٧٤ للإحداث ودورتين في العام ودراسة عملية تنتهي بشهادة من الوزارة."
+    },
+    {
+      "id": "sana-2479763-ministry-2026-free-construction-training-opening",
+      "title": "إعلان وزارة الأشغال والإسكان عن التدريب المجاني سنة ٢٠٢٦",
+      "by": "سانا · إعلان وزارة الأشغال العامة والإسكان",
+      "year": "٢٠٢٦",
+      "type": "خبر عن إعلان فتح التدريب في عدة محافظات",
+      "locator": "فقرتا الجهة المنظمة وقائمة اختصاصات التدريب",
+      "url": "https://sana.sy/locals/2479763/",
+      "note": "يعرض الإعلان أسماء عدد من مهن التشييد والصيانة التي يفتح فيها التدريب."
+    },
+    {
+      "id": "sana-2452219-homs-craft-union-registration-meeting-2026",
+      "title": "جلسة اتحاد حرفيي حمص عن إثبات الخبرة وتسجيل المهن التراثية",
+      "by": "سانا · مقابلة أمير عبّارة وليندا حاتزوق دبجن",
+      "year": "نيسان ٢٠٢٦",
+      "type": "تقرير جلسة حوارية مؤرخة",
+      "locator": "حديث رئيس الاتحاد عن التسجيل، وفقرة رأي إحدى المشاركات في الجلسة",
+      "url": "https://sana.sy/culture-and-arts/2452219/",
+      "note": "ينقل التقرير استعداد الاتحاد لتسجيل الحرفيين في المهن التراثية مجانًا عند إثبات الخبرة والعمل، ويصف أسئلة التسويق والتعاون."
+    },
+    {
+      "id": "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020",
+      "title": "غياث الأخرس ومعرض سمر الحلو في المركز الوطني للفنون البصرية",
+      "by": "البناء، العدد ٣٣٨٩",
+      "year": "٢٦ تشرين الثاني ٢٠٢٠، تاريخ العدد",
+      "type": "تغطية فنية مطبوعة ومقابلة عند المعرض",
+      "locator": "الصفحة العاشرة من الملف الرقمي، خبر معرض ممر أصفر وتصريح غياث الأخرس",
+      "url": "https://www.al-binaa.com/wp-content/uploads/2020/11/Full-38.pdf#page=10",
+      "note": "يسمي الخبر غياث الأخرس رئيس مجلس إدارة المركز ويعطي ٢٦ لوحة لعرض سمر الحلو."
+    },
+    {
+      "id": "sana-2442155-samar-helou-first-printmaking-exhibition-2020-retrospective",
+      "title": "استعادة معرض ممر أصفر الأول في شهادة سمر الحلو",
+      "by": "سانا · مقابلة الفنانة سمر الحلو",
+      "year": "٢٠٢٦، تاريخ التقرير",
+      "type": "مقابلة وقراءة لاحقة للمعرض الأول",
+      "locator": "الفقرة التعريفية بتخرج الفنانة وبالعرض الفردي الأول في ٢٠٢٠",
+      "url": "https://sana.sy/culture-and-arts/2442155/",
+      "note": "تربط المقابلة العرض الأول بالمركز الوطني للفنون البصرية في ٢٠٢٠، وتعيد ذكر عدد اللوحات."
+    },
+    {
+      "id": "aco-003539-mazraa-orontes-old-and-new-bridge-1944-1946",
+      "title": "جسر المزرعة القديم وورشة الركائز على العاصي في تقرير الأشغال",
+      "by": "وزارة الأشغال العامة والمواصلات السورية · المجموعات العربية على الإنترنت",
+      "year": "١٩٤٧، نشر تقرير السنوات ١٩٤٤–١٩٤٦",
+      "type": "تقرير أعمال رسمي بصورتين وتعليقيهما",
+      "locator": "لوح جسر المزرعة على العاصي بجوار حمص، الصفحة ١٩٣ الرقمية",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003539/aub_aco003539_hi.pdf#page=193",
+      "note": "يصف لوح الجسر في «العهد الوطني في ثلاث سنوات» طريقًا قديمًا وطاحونة وفتحات صغيرة، ويحدد ثلاث فتحات في الجسر قيد البناء."
+    },
+    {
+      "id": "visit-syria-aoun-droubi-december-14-17-homs-cultural-calendar",
+      "title": "معرض عون الدروبي في روزنامة وزارة الثقافة",
+      "by": "روزنامة وزارة الثقافة كما نشرها موقع اكتشف سوريا السياحي",
+      "year": "١٤–١٧ كانون الأول ٢٠٢٦",
+      "type": "بطاقة فعالية منشورة",
+      "locator": "اسم صاحب المعرض، الصالة، ومدى التواريخ في رأس البطاقة",
+      "url": "https://govisitsyria.com/events/نحو-الحرية/",
+      "note": "تضع البطاقة الافتتاح في مساء الاثنين ١٤ كانون الأول وتعين مدة المعرض في عنوانها."
+    },
+    {
+      "id": "eqtsad-15384-abdel-fattah-tarbardar-bab-hood-tarboosh-2016",
+      "title": "عبد الفتاح تربدار وصنع الطرابيش في باب هود",
+      "by": "اقتصاد مال وأعمال السوريين · سيرة صانع طرابيش",
+      "year": "٢٠١٦، تاريخ النشر",
+      "type": "تقرير تراثي عن الحرفة",
+      "locator": "المطلع عن اسم الصانع وعمله ومحله في أحد أزقة باب هود",
+      "url": "https://www.eqtsad.net/news/article/15384",
+      "note": "يسمي التقرير عبد الفتاح تربدار ويذكر أكثر من ستين عامًا من عمله، ويصف بعض فئات من كانوا يشترون منه."
+    },
+    {
+      "id": "heidelberg-qatna-excavations-2002-room-n-gypsum-debris",
+      "title": "العثور على شظايا ملاط مصبوغ عند الجدار الجنوبي للغرفة N في قطنا",
+      "by": "تقرير تنقيب القصر الملكي في قطنا · مستودع جامعة هايدلبرغ",
+      "year": "٢٠٠٢، موسم التنقيب",
+      "type": "تقرير طبقات وتنقيب معماري",
+      "locator": "الصفحة ٢٨ الرقمية، الغرفة N والجدار الجنوبي",
+      "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/5576/1/Pfaelzner_Excavations_2002.pdf#page=28",
+      "note": "يعين التقرير موضع كثير من قطع الزخرفة الجدارية في الردم قرب الجدار الجنوبي ويذكر ملاط الجبس."
+    },
+    {
+      "id": "heidelberg-pfaelzner-2013-qatna-plaster-painting-technique",
+      "title": "فحص سطح الملاط وأثر تسوية الطلاء في زخارف قطنا",
+      "by": "بيتر بفلتسنر · متحف المتروبوليتان، نسخة هايدلبرغ",
+      "year": "٢٠١٣",
+      "type": "دراسة تقنية لقطع الزخرفة الجصية",
+      "locator": "الصفحة الرابعة الرقمية، مناقشة السطح وتقنيات الطلاء",
+      "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/6435/1/Pfaelzner_The_Qatna_wall_paintings_2013.pdf#page=4",
+      "note": "تقرأ الدراسة أثر أدوات العمل في عينة من الملاط وتناقش قرائن الطلاء قبل جفاف السطح."
+    },
+    {
+      "id": "antiquity-2008-qatna-amber-lion-msh02g-i0759",
+      "title": "إناء قطنا الكهرماني برأس أسد في سجل القطعة MSH02G-i0759",
+      "by": "آنا مخرجي وزملاؤها · Antiquity، نسخة جامعة هايدلبرغ",
+      "year": "٢٠٠٨، نشر الدراسة",
+      "type": "دراسة أثرية وتحليل مادة القطعة",
+      "locator": "الشكل ٢ وشرح موضع الإناء عند اللوح الحجري، ص ٥٢ المطبوعة",
+      "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/892/1/Pfaelzner_Qatna_lion_2008.pdf#page=4",
+      "note": "يعين الشكل رقم القطعة ومكان العثور عليها مع الغطاء ويورد قياسين في التعليق."
+    },
+    {
+      "id": "antiquity-2008-qatna-amber-lion-material-and-carving",
+      "title": "مصدر كهرمان إناء قطنا وقرائن نحت شكل الأسد",
+      "by": "آنا مخرجي وزملاؤها · Antiquity، نسخة جامعة هايدلبرغ",
+      "year": "٢٠٠٨",
+      "type": "نتائج تحليل ومقارنة أسلوبية",
+      "locator": "ص ٥٧ المطبوعة، الخلاصة ومقارنة الأواني من أوغاريت وحاصور",
+      "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/892/1/Pfaelzner_Qatna_lion_2008.pdf#page=9",
+      "note": "تنسب الدراسة المادة إلى كهرمان البلطيق وترجح عمل ورشة سورية بالنظر إلى هيئة النحت والمقارنات."
+    },
+    {
+      "id": "aco-003539-homs-hama-irrigation-area-and-works-1944-1946",
+      "title": "حصة حمص وحماة ومسار أعمال الشبكة في تقرير الأشغال",
+      "by": "وزارة الأشغال العامة والمواصلات · العهد الوطني في ثلاث سنوات",
+      "year": "١٩٤٧، نشر تقرير السنوات ١٩٤٤–١٩٤٦",
+      "type": "تقرير رسمي عن برنامج الأشغال",
+      "locator": "فصل أعمال الري، مشروع ري حمص وحماة، ص ١٩٣ المطبوعة، ص ١٩٧ الرقمية",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003539/aub_aco003539_hi.pdf#page=197",
+      "note": "يفصل التقرير بين مساحة المشروع في حمص وحماة وبين ما أنجز في أعمال القناة وما اقتُرح من اعتماد للقسم الناقل."
+    },
+    {
+      "id": "aco-003981-decree-152-trade-and-crafts-unions-1935",
+      "title": "النقابة الواحدة في نظام نقابات المهن والحرف سنة ١٩٣٥",
+      "by": "الجمهورية السورية · مرسوم اشتراعي ١٥٢، المجموعات العربية على الإنترنت",
+      "year": "١٩٣٥، تاريخ المرسوم",
+      "type": "نص تشريعي مطبوع",
+      "locator": "النظام، الصفحة الرقمية ١٣، صدر المرسوم والمادة الأولى",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003981/aub_aco003981_hi.pdf#page=13",
+      "note": "يورد النص الأساس التشريعي ويعين شروط تشكيل النقابات بحسب المهنة وآلية تنظيمها."
+    },
+    {
+      "id": "feneks-66400-jamil-shaykh-uthman-homs-shaykh-al-kar",
+      "title": "شيخ الكار في شهادة جميل الشيخ عثمان عن العمل بحمص",
+      "by": "فينكس · نشر حوار عن جميل الشيخ عثمان",
+      "year": "٣١ أيار ٢٠٢٣، تاريخ نشر الشهادة",
+      "type": "شهادة نقابي منشورة عن مراحل سابقة",
+      "locator": "جواب الحركة العمالية، فقرتا شيخ الكار ونسيج حمص اليدوي",
+      "url": "https://www.feneks.net/study/eco/66400-2023-05-31-20-33-54",
+      "note": "يذكر المتحدث ورش النسيج اليدوي في حمص ويصف الدور الذي يتذكره لشيخ الكار في تسوية الخلافات بين العامل ورب العمل."
+    },
+    {
+      "id": "awm-homs-citadel-panorama-left-b01072a",
+      "title": "اللوح الأيسر لمنظر سطوح حمص من القلعة",
+      "by": "النصب التذكاري الحربي الأسترالي",
+      "year": "نحو ١٩١٨",
+      "type": "سالب زجاجي أرشيفي في الملك العام",
+      "locator": "القيد C956193، رقم اللوح B01072A، النسخة السوداء والبيضاء العامة",
+      "url": "https://collection.awm.gov.au/C956193",
+      "note": "يصف القيد اللوح بالجزء الأيسر من المشهد الثلاثي، ويعين حمص موضعًا للتصوير."
+    },
+    {
+      "id": "ouruba-148956-bab-hood-ablaq-and-concealed-floors",
+      "title": "الدار الداخلية والحجر الأبلق في وصف بيوت باب هود",
+      "by": "العروبة · مقابلة عن آثار حي باب هود",
+      "year": "٢٠٢٦",
+      "type": "تقرير معماري عن الحي",
+      "locator": "فقرة الدار العربية والأبلق والطوابق المخفية",
+      "url": "https://ouruba.alwehda.gov.sy/?p=148956",
+      "note": "يصف التقرير عددًا من السمات المعمارية التي يربطها ببيوت باب هود، ويدعو إلى دراسة الأبنية المتأثرة بالضرر."
+    },
+    {
+      "id": "alsununu-homs-maasara-stair-and-tailor-upper-floor",
+      "title": "درج سوق المعصرة وطابق الخياطين في وصف منشور",
+      "by": "مجلة السنونو · مادة أسواق حمص القديمة",
+      "year": "٢٩ تشرين الأول ٢٠١٥، تاريخ نشر الصفحة",
+      "type": "وصف معماري وتاريخ استعمال السوق",
+      "locator": "قسم البازرباشي والمعصرة، فقرتا السقف والدرج وطبقتَي المحال",
+      "url": "https://alsununu.blogspot.com/2015_10_29_archive.html?m=0",
+      "note": "يذكر النص سقف الطابق العلوي والدرج الحلزوني وأعداد الأبواب والنوافذ ومحال الطابق الأرضي."
+    },
+    {
+      "id": "echo-32586-homs-souk-maasara-upper-floor-tailors",
+      "title": "عمل الخياطين في الطابق العلوي من سوق المعصرة",
+      "by": "الصدى · وصف السوق المسقوف",
+      "year": "٢٠٢٦، تاريخ نشر المادة",
+      "type": "تقرير عن استعمال طبقتَي السوق",
+      "locator": "فقرة المعصرة والخياطين وتعداد محال الطابق الأرضي",
+      "url": "https://echo-sy.com/archives/32586",
+      "note": "يذكر التقرير استعمال الطابق العلوي من السوق للخياطة حتى سنة ١٩٥٩ ويورد عدد المحال في الأرضي."
+    },
+    {
+      "id": "al-mashaher-homs-turki-abu-raddan-copper-coffee-pot",
+      "title": "مصب القهوة في شهادة النحاس تركي أبو ردان",
+      "by": "منصة المشاهير · تنقل عن صحيفة الثورة",
+      "year": "٢٨ كانون الثاني ٢٠٢٥",
+      "type": "شهادة منشورة عن انتقال ورشة وحرفة",
+      "locator": "فقرتا محل الأب في سوق حمص وانتقال المعدات إلى عقربا",
+      "url": "https://al-mashaher.com/%D9%85%D8%B5%D8%A8%D9%8E%D9%91-%D8%A7%D9%84%D9%82%D9%87%D9%88%D8%A9-%D8%A7%D9%84%D9%85%D9%8F%D8%B1%D9%8E%D9%91%D8%A9-%D8%B9%D8%A8%D9%82-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB-%D9%88%D8%A3/",
+      "note": "يحدد الحرفي محل والده في سوق النحاسين في حمص، ويذكر استمرار العمل في عقربا بعد نقل معدات الصنعة."
+    },
+    {
+      "id": "ouruba-101140-homs-market-women-secondhand-and-bazaar-labels",
+      "title": "سوق النسوان في تصنيف أسواق حمص المعاد تأهيلها",
+      "by": "العروبة · تقرير عن أسواق حمص",
+      "year": "١٩ تشرين الأول ٢٠٢٤",
+      "type": "وصف لأسماء الأسواق ونشاطها السابق",
+      "locator": "خاتمة التقرير، صنف الأسواق التي عرفت باسم من يعمل فيها",
+      "url": "https://ouruba.alwehda.gov.sy/?p=101140",
+      "note": "يصف التقرير بيع الأشياء المستعملة في سوق النسوان، ويورد أسواقًا أخرى مسماة بالسلع أو المالكين."
+    },
+    {
+      "id": "ouruba-145596-rami-dwairi-khubziyya-conical-display",
+      "title": "عرض الحلاوة الخبزية في شهادة رامي دويري",
+      "by": "العروبة · مقابلة رامي دويري",
+      "year": "١٦ نيسان ٢٠٢٦",
+      "type": "شهادة عن عرض الحلوى وتبادلها",
+      "locator": "قسم الحلاوة الخبزية وسوق البهجة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=145596",
+      "note": "تصف الشهادة لونَي الحلاوة الخبزية وترتيبها عند الباعة في هيئة مخروطية وتذكر سلعًا أخرى للموسم."
+    },
+    {
+      "id": "british-museum-arab-world-tamma-distaff-and-spindle",
+      "title": "المغزل وعود الألياف في دليل نصب تمّا التدمري",
+      "by": "المتحف البريطاني · دليل Discover the Arab World",
+      "year": "نحو ١٠٠–١٥٠ م، تأريخ النصب بحسب الدليل",
+      "type": "بطاقة تعليمية لمقتنى أثري",
+      "locator": "الصفحة ٤٣ الرقمية، نصب تمّا الحجري وأدوات الغزل",
+      "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=43",
+      "note": "يصف الدليل نحت أداتين للغزل في يد المرأة ويفسر حضورهما ضمن عناصر الصورة الجنائزية."
+    },
+    {
+      "id": "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata",
+      "title": "قيد تمّا على المنصة المفتوحة ورقم المقتنى 125204",
+      "by": "Scan-the-World · Zenodo · وصف المقتنى في فهرس المتحف البريطاني",
+      "year": "نحو ١٠٠–١٥٠ م، بحسب الفهرس المنقول",
+      "type": "بيانات فهرسية مرافقة لنموذج رقمي",
+      "locator": "وصف اليدين ومواضع الحلي، وقيد ANE 125204",
+      "url": "https://zenodo.org/records/21162139",
+      "note": "تعيّن البطاقة يد النصب اليسرى لمغزل وعود يحمل الألياف، وتورد نسب تمّا بحسب نص النقش."
     }
   ],
   "articles": [
@@ -16667,7 +17007,8 @@
         "makki-coffee",
         "homs-cinemas-al-sharq-farouq-newsprint",
         "homs-naoura-market-built-transition",
-        "homs-sami-droubi-hall-eid-memory-evening-programme"
+        "homs-sami-droubi-hall-eid-memory-evening-programme",
+        "homs-halawa-thursday-april-calendar-and-2026-festival-opening"
       ],
       "question": "homs-halawa-thursday-market-memories-evidence",
       "sections": [
@@ -21024,7 +21365,8 @@
       "related": [
         "rastan-roman-mosaic-disclosure-2022",
         "rastan-bridge-travellers-and-photo",
-        "rastan-walls-arches-and-gates-in-geography"
+        "rastan-walls-arches-and-gates-in-geography",
+        "homs-mazraa-orontes-bridge-old-mill-and-three-openings"
       ],
       "focus": "ما رقم جرد قطعة المركب والجسر، ومتى نُقلت من موضع العثور؟",
       "question": "rastan-river-mosaic-boat-and-bridge-evidence",
@@ -22521,7 +22863,8 @@
         "homs-trade-committees-restoration-2025-2026",
         "homs-souk-goldsmith-bath-and-passages-2026",
         "homs-coppersmith-engraving-hand-tools",
-        "homs-akhras-textile-directory-commercial-address-bazarbashi"
+        "homs-akhras-textile-directory-commercial-address-bazarbashi",
+        "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait"
       ],
       "focus": "أين تنتهي محال الصاغة عند البازرباشي في السجلات التجارية المؤرخة؟",
       "question": "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
@@ -23520,7 +23863,8 @@
         "ghayath-akhras-mouna-ostiwani-siwann-gallery",
         "ghayath-akhras-printmaking-teaching",
         "ghayath-akhras-homs-early-studios",
-        "ghayath-akhras-cairo-and-return-to-art-faculty"
+        "ghayath-akhras-cairo-and-return-to-art-faculty",
+        "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020"
       ],
       "focus": "أين تُحفظ برامج الورش السنوية وقرار تكليف غياث الأخرس في المركز؟",
       "question": "ghayath-akhras-national-visual-arts-center-evidence",
@@ -31637,7 +31981,8 @@
         "sami-droubi-jamal-atassi-fanon-1963",
         "homs-art-cafe-union-garden-2009",
         "aoun-droubi-2024-homs-art-days-and-november-painting",
-        "homs-zahrawi-school-1971-droubi-akhras-photo-caption"
+        "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
+        "aoun-droubi-towards-freedom-exhibition-homs-december-2026"
       ],
       "focus": "ما الأعمال المؤرخة التي ترد في قائمة كل معرض؟",
       "question": "aoun-droubi-homs-exhibitions-2022-2026-evidence",
@@ -39340,7 +39685,8 @@
       "summary": "تثبت تغطية تشرين الأول مشاركة عون الدروبي في أيام الفن التشكيلي بحمص. وفي تشرين الثاني وصف عملًا زيتيًا شارك به في معرض آخر.",
       "related": [
         "aoun-droubi-homs-exhibitions-2022-2026",
-        "homs-sobhi-shuayb-art-institute-workshops"
+        "homs-sobhi-shuayb-art-institute-workshops",
+        "aoun-droubi-towards-freedom-exhibition-homs-december-2026"
       ],
       "focus": "ما عنوان اللوحة التي عُرضت في حمص في تشرين الأول، وهل تظهر في فهرس المعرض مع أبعادها؟",
       "question": "aoun-droubi-2024-homs-art-days-and-november-painting-evidence",
@@ -40142,7 +40488,8 @@
       "summary": "يضع قيد اللوح الأيمن المشهد في حمص السورية، ويضم عنوان الجزء الأوسط إشارة إلى البحر. وتربط بطاقة التركيب الأجزاء بالمعرّف B01072P.",
       "related": [
         "homs-castle-matson-two-plates-one-stereograph",
-        "homs-gallica-1945-two-views-different-maps"
+        "homs-gallica-1945-two-views-different-maps",
+        "homs-awm-panorama-1918-three-plates-and-roofed-facade"
       ],
       "focus": "ما موضع المنظر الثلاثي، وأي قرينة تثبت المدينة في الجزء الأوسط؟",
       "question": "homs-awm-triptych-panorama-catalogue-location-conflict-evidence",
@@ -48923,7 +49270,9 @@
         "homs-headscarf-belt-weavers-oral-history",
         "homs-ibrahim-daboul-mattanas-handloom-apprenticeship",
         "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career",
-        "homs-craft-association-eligibility-decision294-1934"
+        "homs-craft-association-eligibility-decision294-1934",
+        "homs-heritage-craft-union-registration-proof-april-2026",
+        "homs-shaykh-al-kar-testimony-and-1935-crafts-union-decree"
       ],
       "focus": "أي محضر يؤرخ لانتخاب المكتب وأي قرار يثبت إعادة تشكيل نقابة الحطّة والزنّار بعد حلها؟",
       "question": "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952-evidence",
@@ -49122,7 +49471,8 @@
       "related": [
         "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen",
         "qatna-royal-tomb-purple-dye-archaeochemical-record",
-        "palmyra-cashmere-wool-yarn-local-weaving-stauffer"
+        "palmyra-cashmere-wool-yarn-local-weaving-stauffer",
+        "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief"
       ],
       "focus": "ما رقم حفظ القطعة الصوفية من مدفن كيتوت، وهل فُحص تركيبها وصبغتها في بطاقة مستقلة؟",
       "question": "palmyra-kitot-tower-tomb-floral-wool-25-by-33-evidence",
@@ -51890,7 +52240,8 @@
         "homs-national-library-first-decade",
         "homs-cultural-centre-reading-club-and-lending-hours-2026",
         "homs-al-qafila-1951-and-homs-paper-1961-public-issues",
-        "homs-culture-directorate-audiovisual-inventory-intent-2026"
+        "homs-culture-directorate-audiovisual-inventory-intent-2026",
+        "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025"
       ],
       "focus": "أي أجزاء الجرد الورقي تظهر في الفهرس الرقمي على مستوى العدد؟",
       "question": "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026-evidence",
@@ -54272,7 +54623,8 @@
       "related": [
         "homs-hama-irrigation-and-rail-on-regional-map",
         "homs-garden-canal-use-disputes-1892-1895",
-        "talbiseh-marsh-drainage-in-orontes-works-index-1933-1940"
+        "talbiseh-marsh-drainage-in-orontes-works-index-1933-1940",
+        "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage"
       ],
       "focus": "أين تبدأ الأقنية الثانوية وأي أراضٍ تظهر في لوحات المستوى الثالث؟",
       "question": "homs-lake-hama-irrigation-three-network-levels-french-index-evidence",
@@ -55051,7 +55403,8 @@
       "related": [
         "homs-attarin-trade-goods-and-crossings",
         "homs-abu-ammun-kibbeh-mnaymne-market-and-home-names",
-        "homs-khalidiya-bab-sebaa-stuffed-carrot-and-skaba"
+        "homs-khalidiya-bab-sebaa-stuffed-carrot-and-skaba",
+        "homs-hanina-hariri-and-mokh-alqadi-food-names"
       ],
       "focus": "ما أقدم شاهد مكتوب باسم الطبق في دفتر وصفات حمصي أو مادة صحفية؟",
       "question": "homs-taqet-matet-kitchen-speech-and-ramadan-report-evidence",
@@ -55242,7 +55595,8 @@
       "scope": "حمص · الباب · إدلب",
       "summary": "تتابع مادّتان انتقال صنع المغطوطة مع مهاجري حمص، وتضع إحداهما الأيما والقيمر في معجم المحل.",
       "related": [
-        "homs-abu-ammun-kibbeh-mnaymne-market-and-home-names"
+        "homs-abu-ammun-kibbeh-mnaymne-market-and-home-names",
+        "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba"
       ],
       "focus": "أي عنوان مؤرخ يعيّن موقع المحل في حمص ومتى بدأ العمل في الباب؟",
       "question": "homs-maghtouta-ayma-and-jalabji-relocation-reports-evidence",
@@ -55293,7 +55647,10 @@
         "homs-halawa-thursday-market-memories",
         "homs-droubi-mimas-family-and-troupe-captions-1934-1952",
         "homs-zayyat-and-shawish-recording-discovery-catalogue",
-        "homs-culture-directorate-audiovisual-inventory-intent-2026"
+        "homs-culture-directorate-audiovisual-inventory-intent-2026",
+        "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025",
+        "homs-halawa-thursday-april-calendar-and-2026-festival-opening",
+        "homs-khamis-mashayekh-and-halawa-april-2026-programme-catalogue"
       ],
       "focus": "هل يعيّن برنامج الأمسية من وثّق الحكايات وأي أعوام تناولتها الشهادات؟",
       "question": "homs-sami-droubi-hall-eid-memory-evening-programme-evidence",
@@ -55341,7 +55698,8 @@
       "related": [
         "ghayath-akhras-burhan-karkutli-seven-postcards-1960",
         "ghayath-akhras-national-museum-student-exhibition-1973",
-        "ghayath-akhras-iraq-graphics-exhibition-march-1973"
+        "ghayath-akhras-iraq-graphics-exhibition-march-1973",
+        "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020"
       ],
       "focus": "هل تحمل بطاقة دعوة أو مراسلة من تلك السنوات اسم «البيت المفتوح» وتاريخ زيارته؟",
       "question": "ghayath-akhras-open-house-visitors-and-printmaking-talk-evidence",
@@ -55435,7 +55793,8 @@
       "summary": "يربط وصف فارس التركاوي اسمَي القمباز والكمر بموقع كل قطعة على الجسد وبمواد تفصيلها كما يوردها في المقابلة.",
       "related": [
         "homs-headscarf-belt-weavers-oral-history",
-        "homs-trousseau-bundles-and-wedding-venue-text24"
+        "homs-trousseau-bundles-and-wedding-venue-text24",
+        "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys"
       ],
       "focus": "هل تحمل مجموعة أزياء حمصية قديمة تسمية الكمر أو القمباز في بطاقة قطعة محفوظة؟",
       "question": "homs-qambaz-kamar-and-lined-garment-terminology-evidence",
@@ -55578,7 +55937,9 @@
       "scope": "العرض التراثي · ريف حمص",
       "summary": "يميز عرض الكتاب بين جرّ الدلو بالحبل، ورفعه بالبكرة، وضخ الماء بالمضخة اليدوية.",
       "related": [
-        "homs-rural-khabiya-jar-and-stone-trough"
+        "homs-rural-khabiya-jar-and-stone-trough",
+        "homs-folklore-al-sufi-book-author-and-pagination-2008",
+        "homs-mazraa-orontes-bridge-old-mill-and-three-openings"
       ],
       "focus": "أي صورة مؤرخة من ريف حمص تُظهر السربس أو الطرمبة في موضع الاستعمال؟",
       "question": "homs-rural-water-draw-bucket-sarbass-pump-evidence",
@@ -55673,7 +56034,8 @@
       "scope": "ريف حمص · النهر وباحة البيت",
       "summary": "يفصل عرض تراثي بين نقع القماش والطرق بالمخباط ثم نشره في الدار، ويذكر أداتين تساعدان في البحث عن شواهد موضعية.",
       "related": [
-        "homs-rural-khabiya-jar-and-stone-trough"
+        "homs-rural-khabiya-jar-and-stone-trough",
+        "homs-folklore-al-sufi-book-author-and-pagination-2008"
       ],
       "focus": "أي رواية مؤرخة تسمي موضع غسل الثياب على نهر بجوار قرية حمصية؟",
       "question": "homs-river-laundry-mikhbat-and-shannan-evidence",
@@ -55720,7 +56082,8 @@
       "summary": "ينقل التحقيق تصورًا لاستعمال طابقَي القصر في عرض الحرف والأزياء وتجهيز المضافة، ويميّز في وصفه مراحل الترميم والتخطيط.",
       "related": [
         "homs-zahrawi-palace-study",
-        "homs-museum-arjun-figurine-and-funerary-pot-display-sequence"
+        "homs-museum-arjun-figurine-and-funerary-pot-display-sequence",
+        "homs-archaeological-museum-cultural-centre-to-former-municipality"
       ],
       "focus": "أين يُحفظ أول مخطط عرض موقّع يوزع القاعات على الطابقين؟",
       "question": "homs-zahrawi-palace-folk-museum-rooms-plan-evidence",
@@ -55766,7 +56129,9 @@
       "scope": "قرار المفوضية · حمص في شاهد نقابي لاحق",
       "summary": "تعين الوثيقة شروط الجمع بين ممارسي الحرف في جمعية خلال الانتداب. ويتيح ملف الحطّة والزنار مثالًا حمصيًا لاحقًا للبحث في وثائق التأسيس.",
       "related": [
-        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952"
+        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952",
+        "homs-heritage-craft-union-registration-proof-april-2026",
+        "homs-shaykh-al-kar-testimony-and-1935-crafts-union-decree"
       ],
       "focus": "هل يذكر نظام جمعية نسيج حمصية من مدة الانتداب قاعدة جمع الحرف المتصلة؟",
       "question": "homs-craft-association-eligibility-decision294-1934-evidence",
@@ -55863,7 +56228,9 @@
       "summary": "يتتبع وصف السوق باب القيصرية والدهليز والدرج، ويسجل عددًا للدكاكين في الأعلى وفق قراءة صحفية.",
       "related": [
         "homs-qaysariyya-retail-after-restoration-2023",
-        "homs-antoine-akhras-jeweler-roofed-souk-2019"
+        "homs-antoine-akhras-jeweler-roofed-souk-2019",
+        "homs-maasara-spiral-stair-upper-tailors-and-roof-1956",
+        "homs-women-market-household-sales-and-separated-bala-descriptions"
       ],
       "focus": "أي مخطط مرقّم يطابق عدد الدكاكين العلوية ومسار الدرج في القيصرية؟",
       "question": "homs-qaysariyya-vestibule-stair-upper-shops-2019-evidence",
@@ -55910,7 +56277,8 @@
       "summary": "يسمي تحقيق هيام كرم أنطوان الأخرس صائغًا أثناء تناول سبل إعادة الحركة التجارية إلى السوق القديم.",
       "related": [
         "homs-qaysariyya-vestibule-stair-upper-shops-2019",
-        "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign"
+        "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign",
+        "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait"
       ],
       "focus": "هل يرد اسم الصائغ أنطوان الأخرس وعنوانه في دليل مهني مؤرخ لحمص؟",
       "question": "homs-antoine-akhras-jeweler-roofed-souk-2019-evidence",
@@ -55960,7 +56328,8 @@
       "related": [
         "homs-zayyat-and-shawish-recording-discovery-catalogue",
         "homs-sami-droubi-hall-eid-memory-evening-programme",
-        "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026"
+        "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026",
+        "homs-straw-plate-craft-workshop-fatima-tohmeh-2025"
       ],
       "focus": "هل نشرت المديرية فهرسًا يعين أرقام مواد الفعاليات وحقوق إتاحتها؟",
       "question": "homs-culture-directorate-audiovisual-inventory-intent-2026-evidence",
@@ -56008,7 +56377,9 @@
       "scope": "حمص · سطوح البيوت كما وصفها الفهرس الحربي",
       "summary": "يصف تقرير عن الحرف أسطوانة تسوية الطين، وتسجل بطاقة صورة من نحو ١٩١٨ وجود الطين والقش في سطوح بيوت حمص.",
       "related": [
-        "homs-rooflines-courtyard-openings-matson-castle-view"
+        "homs-rooflines-courtyard-openings-matson-castle-view",
+        "homs-awm-panorama-1918-three-plates-and-roofed-facade",
+        "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout"
       ],
       "focus": "هل تُظهر صورة مؤرخة أسطوانة التسوية على سطح بيت في حمص؟",
       "question": "homs-mearjalani-roof-roller-and-awm-rooftops-1918-evidence",
@@ -56055,7 +56426,8 @@
       "scope": "حمص · كرم الزيتون · دوّار الفاخورة",
       "summary": "يحدد تقرير سنة ٢٠٠٩ موضع فاخورة في كرم الزيتون. ويربط صانع الفخار محمد سالم فاخوري اسم دوّار الفاخورة بالمشتغلين في الحرفة كما يتذكرهم.",
       "related": [
-        "homs-rural-khabiya-jar-and-stone-trough"
+        "homs-rural-khabiya-jar-and-stone-trough",
+        "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba"
       ],
       "focus": "أي سجل للحرف أو مخطط بلدي يعيّن الفاخورة والدوّار في تاريخ واحد؟",
       "question": "homs-karam-al-zaytun-pottery-kiln-and-roundabout-recollections-evidence",
@@ -56102,7 +56474,8 @@
       "scope": "متحف حمص · تل عرجون",
       "summary": "يقدم وصف صالة حمص دمية من تل عرجون ثم قدرًا جنائزيًا مزخرفًا، ويترك رقمَي حفظهما وسياقيهما الميدانيين للتحقيق.",
       "related": [
-        "homs-zahrawi-palace-folk-museum-rooms-plan"
+        "homs-zahrawi-palace-folk-museum-rooms-plan",
+        "homs-archaeological-museum-cultural-centre-to-former-municipality"
       ],
       "focus": "ما رقما حفظ الدمية والقدر وأين يثبت سجل المتحف موضع العثور على كل منهما؟",
       "question": "homs-museum-arjun-figurine-and-funerary-pot-display-sequence-evidence",
@@ -56149,7 +56522,10 @@
       "scope": "تل المشرفة · المدفن الملكي في قطنا",
       "summary": "يعطي تقرير التنقيب سياق العثور على بقايا نسيج قرب طاولة الدفن، وتطرح بطاقة مشروع توبنغن كيفية تمعدن الألياف الضئيلة على مر الزمن.",
       "related": [
-        "qatna-royal-tomb-seven-weave-structures-stauffer"
+        "qatna-royal-tomb-seven-weave-structures-stauffer",
+        "qatna-room-n-plaster-findspot-and-paint-surface-marks",
+        "qatna-amber-lion-vessel-findspot-and-workshop-evidence",
+        "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief"
       ],
       "focus": "ما رقم عينة القماش على طاولة الدفن في السجل الميداني ومجموعة الفحص؟",
       "question": "qatna-royal-tomb-cloth-burial-table-and-gypsum-fragments-evidence",
@@ -56196,7 +56572,9 @@
       "scope": "حمص · سوق المنتجات الريفية",
       "summary": "تذكر مشرفة السوق برنامج «مشوار وحرفة» وتقدم المادة أمثلة من معروضات الحرفيات. ويظل تسجيل المشاركات ونتائج التدريب موضوعًا لدفتر مستقل.",
       "related": [
-        "homs-farm-products-central-and-rural-wholesale-markets"
+        "homs-farm-products-central-and-rural-wholesale-markets",
+        "homs-straw-plate-craft-workshop-fatima-tohmeh-2025",
+        "homs-women-market-household-sales-and-separated-bala-descriptions"
       ],
       "focus": "هل نشر البرنامج جدولًا يؤرخ التدريب ويذكر المهارة ومكان الورشة؟",
       "question": "homs-rural-market-mishwar-hirfa-training-and-exhibitors-evidence",
@@ -56228,6 +56606,1222 @@
           "grade": "unresolved",
           "refs": [
             "sana-2495143-homs-rural-products-market-mishwar-hirfa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait",
+      "title": "اسم أنطوان بن زكي الأخرس في دليل المجوهرات ومقابلته بشهادة السوق",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين الاسم الأبوي والسوق من دليل أعمال ومقابلته بشهادة منشورة",
+      "scope": "حمص · سوق الصاغة · السوق المقبّي",
+      "summary": "يسمي دليل إيبلا أنطوان بن زكي الأخرس في قيد للمجوهرات بحمص. وتقابل الدراسة الاسم المهني مع شهادة صائغ في تحقيق يعود إلى ٢٠١٩.",
+      "related": [
+        "homs-antoine-akhras-jeweler-roofed-souk-2019",
+        "homs-goldsmith-souk-textile-bazarbashi-axis"
+      ],
+      "focus": "هل يربط دليل صاغة مؤرخ اسم أنطوان بن زكي بمتجر سنة ٢٠١٩؟",
+      "question": "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "directory",
+          "title": "النسب في عنوان بطاقة العمل",
+          "text": "يثبت دليل الأعمال صيغة أنطوان بن زكي الأخرس في رأس القيد، ويصوغ الاسم التجاري للمجوهرات باسم أنطوان زكي الأخرس. ويذكر سوق الصاغة بوصفه عنوان المنشأة.",
+          "grade": "single",
+          "refs": [
+            "ebla-antoine-zaki-akhras-homs-goldsmith-souk"
+          ]
+        },
+        {
+          "id": "convergence",
+          "title": "الاسم والمهنة في تقرير ٢٠١٩",
+          "text": "يفيد التقارب في الاسم والمهنة والمدينة في البحث عن ملف واحد. ويظل وصل الصائغ الذي قابلته هيام كرم سنة ٢٠١٩ بصاحب القيد الكامل بحاجة إلى علامة مشتركة مثل اسم المتجر أو رقم قيده.",
+          "grade": "unresolved",
+          "refs": [
+            "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
+            "ebla-antoine-zaki-akhras-homs-goldsmith-souk"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تأريخ المتجر ووثيقة المطابقة",
+          "text": "تظهر الدلالة التجارية في الدليل من اسم المنشأة. ويحتاج تأريخ فتح المحل أو انتقاله وتعيين صفته في سنة ٢٠١٩ إلى دليل معاصر أو إعلان مؤرخ.",
+          "grade": "unresolved",
+          "refs": [
+            "ebla-antoine-zaki-akhras-homs-goldsmith-souk"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025",
+      "title": "اسم قاعة سامي الدروبي بين الندوة البيئية سنة ٢٠٠٩ وأمسية العيد سنة ٢٠٢٥",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "تأريخ استعمال اسم القاعة ومقابلة برنامجيها",
+      "scope": "المركز الثقافي بحمص · قاعة سامي الدروبي",
+      "summary": "تذكر مادة من ملحق مجلة السنونو الندوة البيئية في قاعة سامي الدروبي سنة ٢٠٠٩. وتظهر التسمية نفسها في خبر أمسية ثقافية سنة ٢٠٢٥.",
+      "related": [
+        "homs-sami-droubi-hall-eid-memory-evening-programme",
+        "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026"
+      ],
+      "focus": "هل يوجد إعلان أو برنامج أقدم من سنة ٢٠٠٩ يحمل اسم قاعة سامي الدروبي؟",
+      "question": "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "previous",
+          "title": "تاريخ الندوة وتاريخ الخبر الإلكتروني",
+          "text": "يسمي تقرير مجلة السنونو قاعة سامي الدروبي مكانًا لندوة أقامتها جمعية أصدقاء حمص للبيئة بالتعاون مع المركز الثقافي في ١٧ كانون الثاني ٢٠٠٩. وتحمل صفحة النشر الرقمي تاريخًا لاحقًا.",
+          "grade": "single",
+          "refs": [
+            "alsununu-11-homs-sami-droubi-hall-environment-forum-2009"
+          ]
+        },
+        {
+          "id": "programmes",
+          "title": "برنامج البيئة وبرنامج العيد",
+          "text": "تذكر المادة الأولى الأبنية الخضراء والبساتين والنباتات المحلية. ويظهر اسم القاعة ثانية في خبر أمسية العيد سنة ٢٠٢٥ في سياق آخر يتصل بعادات المدينة وتوثيقها.",
+          "grade": "corroborated",
+          "refs": [
+            "alsununu-11-homs-sami-droubi-hall-environment-forum-2009",
+            "sana-homs-2226225-sami-droubi-hall-eid-memory"
+          ]
+        },
+        {
+          "id": "naming",
+          "title": "أقدم وثيقة عن إطلاق اسم القاعة",
+          "text": "تتيح الشهادتان تحديد زمنين تستعمل فيهما التسمية. ويبقى تعيين عام إطلاق الاسم والجهة التي اتخذت القرار بحاجة إلى برنامج افتتاح أو محضر أو قرار مؤرخ.",
+          "grade": "unresolved",
+          "refs": [
+            "alsununu-11-homs-sami-droubi-hall-environment-forum-2009",
+            "sana-homs-2226225-sami-droubi-hall-eid-memory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-halawa-thursday-april-calendar-and-2026-festival-opening",
+      "title": "خميس الحلاوة بين تقويم نيسان وافتتاح مهرجان حمص سنة ٢٠٢٦",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "التفريق بين يوم الافتتاح واليوم الذي تذكره شهادة العادة",
+      "scope": "حمص · ساحة جامع الأربعين · موائد البيوت",
+      "summary": "تتفق تقارير ٢٠٢٦ على المناسبة في ثالث خميس من نيسان ذلك العام، وتختلف في وصف الموعد المعتاد في غيره.",
+      "related": [
+        "homs-halawa-thursday-market-memories",
+        "homs-sami-droubi-hall-eid-memory-evening-programme",
+        "homs-khamis-mashayekh-and-halawa-april-2026-programme-catalogue",
+        "homs-hanina-hariri-and-mokh-alqadi-food-names",
+        "homs-khubziyya-halawa-display-and-packing-witnesses-2026"
+      ],
+      "focus": "أي برنامج مؤرخ يوضح اختيار الخميس في أعوام أخرى؟",
+      "question": "homs-halawa-thursday-april-calendar-and-2026-festival-opening-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "range",
+          "title": "صيغتان لتوقيت الخميس المعتاد",
+          "text": "يقول بدر الصفوة إن المناسبة تقام في ثاني خميس أو ثالث خميس من نيسان. ويذكر مراسل إذاعة دمشق أول خميس أو ثانيه في تقريره عن الموسم نفسه.",
+          "grade": "conflicting",
+          "refs": [
+            "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026",
+            "damasradio-homs-halawa-thursday-april-2026-calendar-report"
+          ]
+        },
+        {
+          "id": "fixeddate",
+          "title": "الأربعاء والخميس في خبر الافتتاح",
+          "text": "نُشر خبر الافتتاح في ١٦ نيسان ٢٠٢٦ ويؤرخ افتتاح المهرجان إلى مساء الأربعاء السابق. وتسمي شهادة شادية العجلوني الخميس الثالث، ويعزو مراسل إذاعة دمشق ذلك الموعد في سنة ٢٠٢٦ إلى تزامن المناسبة مع المهرجان.",
+          "grade": "corroborated",
+          "refs": [
+            "ouruba-145658-homs-april-fourty-mosque-square-opening-2026",
+            "damasradio-homs-halawa-thursday-april-2026-calendar-report"
+          ]
+        },
+        {
+          "id": "when",
+          "title": "تاريخ الاحتفال وتاريخ نشر الخبر",
+          "text": "يفيد الفرق بين ١٦ نيسان، تاريخ خبر الافتتاح، و٢٠ نيسان، تاريخ نشر شهادة الصانع، في تعيين ما يدل عليه كل قيد. ويمكن لإعلانات دورات أخرى أن تبيّن كيف اختير الخميس في كل سنة.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-145658-homs-april-fourty-mosque-square-opening-2026",
+            "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026",
+            "damasradio-homs-halawa-thursday-april-2026-calendar-report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-khamis-mashayekh-and-halawa-april-2026-programme-catalogue",
+      "title": "خميس المشايخ وأمسية الإنشاد في برامج نيسان حمص سنة ٢٠٢٦",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "فهرسة يوم الأداء والفرقة وتسميات المناسبة",
+      "scope": "حمص · ساحة الأربعين · مهرجان نيسان",
+      "summary": "يؤرخ خبر المهرجان أمسية خميس المشايخ إلى الخميس ٢٣ نيسان، ويسمي الفرقة وقادة الأداء. وتظهر تسميات أخرى للمناسبة في رواية الجمعية التاريخية.",
+      "related": [
+        "homs-halawa-thursday-april-calendar-and-2026-festival-opening",
+        "homs-sami-droubi-hall-eid-memory-evening-programme"
+      ],
+      "focus": "هل تحفظ الجهة المنظمة برنامج أمسية ٢٣ نيسان بأسماء الفقرات والمؤدين؟",
+      "question": "homs-khamis-mashayekh-and-halawa-april-2026-programme-catalogue-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "calendar",
+          "title": "أسبوع بين المناسبتين في برنامج الموسم",
+          "text": "تذكر التغطية أمسية خميس المشايخ مساء اليوم السابق للنشر، أي ٢٣ نيسان ٢٠٢٦. ويذكر خبر الأسبوع السابق افتتاح المهرجان عشية خميس الحلاوة في الساحة نفسها.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-2458769-khamis-mashayekh-homs-chanting-programme-2026",
+            "ouruba-145658-homs-april-fourty-mosque-square-opening-2026"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "تسمية المناسبة وصيغة اسم الفرقة",
+          "text": "يروي محمد غازي حسين آغا صيغ خميس المشايخ وخميس القدس وخميس التحرير. ويسمي الخبر فرقة تراث حمص، والوشاح أيمن الحلبي، والمنشد ياسر العساف ضمن وصف البرنامج.",
+          "grade": "single",
+          "refs": [
+            "sana-2458769-khamis-mashayekh-homs-chanting-programme-2026"
+          ]
+        },
+        {
+          "id": "catalogue",
+          "title": "بيانات الأداء وجهة الحفظ",
+          "text": "يصف الخبر موشحات وقدودًا وألوانًا من الطرب والإنشاد. وتحتاج معرفة ترتيب الفقرات وتسميات موادها في الأرشيف إلى نسخة برنامج تُعين بياناته وموضع حفظه.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2458769-khamis-mashayekh-homs-chanting-programme-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-straw-plate-craft-workshop-fatima-tohmeh-2025",
+      "title": "ورشة أطباق القش في قصر الثقافة بإشراف فاطمة طعمة سنة ٢٠٢٥",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "توثيق التعليم العملي لحرفة من الحرف المنزلية",
+      "scope": "حمص · قصر الثقافة · قسم التراث",
+      "summary": "يؤرخ خبر اليوم الأول دورة أطباق القش، وتسمي بطاقة منشورة في اليوم التالي قصر الثقافة في حمص مكانًا لها.",
+      "related": [
+        "homs-rural-market-mishwar-hirfa-training-and-exhibitors",
+        "homs-culture-directorate-audiovisual-inventory-intent-2026",
+        "homs-construction-vocational-training-2026-ministry-and-centre"
+      ],
+      "focus": "هل نشر قسم التراث جدول الجلسات أو بطاقة تعرض نماذج أطباق هذه الدورة؟",
+      "question": "homs-straw-plate-craft-workshop-fatima-tohmeh-2025-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "start",
+          "title": "جهة التنظيم وإشراف المدربة",
+          "text": "تنسب سانا الدورة إلى قسم التراث في مديرية الثقافة، وتعين فاطمة طعمة مشرفة على تدريب المشاركات. ويحدد التقرير سن الفئة المستهدفة بثمانية عشر عامًا فأكثر.",
+          "grade": "single",
+          "refs": [
+            "sana-2321047-homs-straw-plates-fatima-tohmeh-training-2025"
+          ]
+        },
+        {
+          "id": "venue",
+          "title": "الخبر وبطاقة مادة اليوم التالي",
+          "text": "تحمل بطاقة ٤ تشرين الثاني عنوان دورة صناعة أطباق القش في قصر الثقافة بحمص. ويظل خبر انطلاق الدورة في ٣ تشرين الثاني مصدر أسماء المدربة والقسم.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-2321047-homs-straw-plates-fatima-tohmeh-training-2025",
+            "sana-2321753-straw-plates-homs-culture-palace-caption"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "تتابع التدريب وأعمال المشاركات",
+          "text": "يصرح التقرير بأن التدريب يقصد نقل الحرفة وإتاحة التعبير في تصميم القطعة. وتحتاج حصيلة الدورة وعدد الجلسات وأسماء أنماط الأطباق إلى سجل تدريب أو بطاقة معرض لاحق.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2321047-homs-straw-plates-fatima-tohmeh-training-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-folklore-al-sufi-book-author-and-pagination-2008",
+      "title": "اسم مؤلف «التراث الشعبي الحمصي» وعدد صفحاته في ثلاثة قيود",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط التعريف بكتاب الأدوات والمكنيات والأمثال",
+      "scope": "حمص · سلسلة جمع وحفظ التراث الشعبي",
+      "summary": "يتفق قيدان ببليوغرافيان على محمد الصوفي و٤٧٠ صفحة. وتجمع مراجعة الكتاب في العدد ٣٢ قراءتين للاسم وعددين للصفحات في مواضع مختلفة.",
+      "related": [
+        "homs-rural-water-draw-bucket-sarbass-pump",
+        "homs-river-laundry-mikhbat-and-shannan"
+      ],
+      "focus": "كيف يُكتب اسم المؤلف في صفحة العنوان وأين ينتهي ترقيم الكتاب والملاحق؟",
+      "question": "homs-folklore-al-sufi-book-author-and-pagination-2008-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "entries",
+          "title": "محمد الصوفي في عرض السلسلة والجدول",
+          "text": "يضع العرض والجدول الكتاب في العدد ١٨ من سلسلة جمع وحفظ التراث الشعبي، ويذكران سنة ٢٠٠٨ واسم محمد الصوفي و٤٧٠ صفحة. وترد مع العنوان الإشارة إلى الأدوات والأمثال والمكنيات القولية.",
+          "grade": "corroborated",
+          "refs": [
+            "folk-culture-9-115-homs-folklore-book-series-entry-18",
+            "folk-culture-20-homs-folklore-muhammad-sufi-series-bibliography"
+          ]
+        },
+        {
+          "id": "variations",
+          "title": "اختلاف اسم المؤلف والصفحات في مراجعة الكتاب",
+          "text": "تطبع بشرى منصور اسم مصطفى الصوفي في عنوان المراجعة ومطلعها، وتكتب محمد الصوفي في خاتمتها. ويقول المطلع ٤٥٧ صفحة، ويذكر عنوانها ٤٧٠ صفحة.",
+          "grade": "conflicting",
+          "refs": [
+            "folk-culture-32-613-homs-household-tools-book-review",
+            "folk-culture-9-115-homs-folklore-book-series-entry-18",
+            "folk-culture-20-homs-folklore-muhammad-sufi-series-bibliography"
+          ]
+        },
+        {
+          "id": "titlepage",
+          "title": "صفحة العنوان والملاحق",
+          "text": "توجه القراءتان إلى صفحة العنوان وبيانات الطبع والفهرس الأخير. ويمكن عند مقابلة النسخة تحديد رسم الاسم فيها وكيف عُدّت صفحات الملاحق والصور.",
+          "grade": "unresolved",
+          "refs": [
+            "folk-culture-32-613-homs-household-tools-book-review",
+            "folk-culture-20-homs-folklore-muhammad-sufi-series-bibliography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-construction-vocational-training-2026-ministry-and-centre",
+      "title": "برنامج تدريب مهن البناء في حمص بين إعلان الوزارة ووصف الورش سنة ٢٠٢٦",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "ربط قائمة المهن المعلن عنها بأمثلة الورش الفعلية في حمص",
+      "scope": "حمص · مركز التدريب المهني التابع لوزارة الأشغال العامة والإسكان",
+      "summary": "يصف مدير التدريب في حمص مدة الدورات المجانية وإسهام الورش في تأهيل الشباب، ويتيح إعلان الوزارة مقارنة قائمة المهن بخدمة المركز المحلية.",
+      "related": [
+        "homs-straw-plate-craft-workshop-fatima-tohmeh-2025"
+      ],
+      "focus": "متى تُذكر ورشة من ورش المركز الحمصي في أول إعلان تدريب بعد سنة ١٩٧٤؟",
+      "question": "homs-construction-vocational-training-2026-ministry-and-centre-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "ministry",
+          "title": "الأعمال التي يشملها إعلان التدريب",
+          "text": "يسمي الإعلان مجموعة مهن تتصل بالتمديدات والنجارة والحدادة والطاقة الشمسية وسواها. ويؤرخ التدريب المعلن بسنة ٢٠٢٦ على مستوى المحافظات المشمولة.",
+          "grade": "single",
+          "refs": [
+            "sana-2479763-ministry-2026-free-construction-training-opening"
+          ]
+        },
+        {
+          "id": "local",
+          "title": "المدة والتمرين التطبيقي في حمص",
+          "text": "يذكر مدير المركز في حمص دورتين مجانيتين سنويًا، وأربعة أشهر للدورة وفق التقرير. ويصف مدرب من ورشة التمديدات الصحية الجمع بين الشرح والعمل التطبيقي.",
+          "grade": "single",
+          "refs": [
+            "sana-2513254-homs-construction-vocational-centre-training-2026"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "بدء المركز وسلسلة دوراته",
+          "text": "ينسب سلهب إحداث المركز إلى عام ١٩٧٤. ويرد في إعلان الوزارة وصف الجهة المنظمة للدورات سنة ٢٠٢٦. ويحتاج ضبط المهن في الدورات الأولى إلى قيد افتتاح أو دليل برامج من زمن الإحداث.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2513254-homs-construction-vocational-centre-training-2026",
+            "sana-2479763-ministry-2026-free-construction-training-opening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-heritage-craft-union-registration-proof-april-2026",
+      "title": "إثبات الخبرة وقيد الحرف التراثية في جلسة اتحاد حرفيي حمص",
+      "axis": "administration",
+      "also": [],
+      "period": "recent",
+      "topic": "صيغة التسجيل كما نُقلت في لقاء عن الحرف التراثية",
+      "scope": "حمص · اتحاد الحرفيين · أسبوع التراث المادي",
+      "summary": "ينقل تقرير الجلسة استعداد الاتحاد لتسجيل ممارسي المهن التراثية عند إثبات الخبرة والعمل. وتوضح الشهادات صلة القيد بالتشاور بين الحرفيين.",
+      "related": [
+        "homs-craft-association-eligibility-decision294-1934",
+        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952"
+      ],
+      "focus": "ما الوثائق التي كانت تقبلها الجمعية لإثبات الخبرة وفق تعميم مؤرخ سنة ٢٠٢٦؟",
+      "question": "homs-heritage-craft-union-registration-proof-april-2026-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "criterion",
+          "title": "قول رئيس الاتحاد عن إثبات الخبرة",
+          "text": "يذكر أمير عبّارة إمكانية التسجيل المجاني عند إثبات الخبرة والعمل في مجال المهن التراثية. يُقرأ القول في سياق الجلسة التي عرّفت بدور الاتحاد وآلية تنظيمه.",
+          "grade": "single",
+          "refs": [
+            "sana-2452219-homs-craft-union-registration-meeting-2026"
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "أسئلة ممارسات الحرفة في الجلسة",
+          "text": "تصف ليندا حاتزوق دبجن الجلسة فرصة لمناقشة صعوبات العمل والتسويق والتعاون مع الاتحاد. يساعد تقرير اللقاء في تعيين الموضوعات التي ناقشها المشاركون وقتها.",
+          "grade": "single",
+          "refs": [
+            "sana-2452219-homs-craft-union-registration-meeting-2026"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "صيغة الطلب والوثائق اللازمة",
+          "text": "يبقى طلب التسجيل وأدلة إثبات الخبرة ونطاق المهن التي يشملها القيد قيد المراجعة في تعميم لجمعية حرفية أو وثيقة إجرائية مؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2452219-homs-craft-union-registration-meeting-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020",
+      "title": "غياث الأخرس وتقديم أعمال سمر الحلو في معرض «ممر أصفر»",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة صفة الأخرس ودعمه لعرض الحفر في شهادة معاصرة",
+      "scope": "غياث الأخرس · المركز الوطني للفنون البصرية · معرض سمر الحلو",
+      "summary": "تعرف تغطية سنة ٢٠٢٠ غياث الأخرس رئيسًا لمجلس إدارة المركز الوطني أثناء عرض سمر الحلو الأول، وتؤيد مقابلة لاحقة عدد أعمال المعرض.",
+      "related": [
+        "ghayath-akhras-open-house-visitors-and-printmaking-talk",
+        "ghayath-akhras-national-visual-arts-center",
+        "aoun-droubi-towards-freedom-exhibition-homs-december-2026"
+      ],
+      "focus": "هل تحفظ الجهة المنظمة كتالوغ المعرض الأول بما يعيّن الأعمال وتقنية كل منها؟",
+      "question": "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "role",
+          "title": "صفة الأخرس في عدد الجريدة",
+          "text": "تقدّم البناء غياث الأخرس رئيسًا لمجلس إدارة المركز في الخبر عن المعرض. وينقل التقرير رأيه في مهارة الفنانة في الحفر واستقلال تجربتها واختياره عرض هذه الأعمال في سياق تشجيع الفنانين الشباب.",
+          "grade": "single",
+          "refs": [
+            "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020"
+          ]
+        },
+        {
+          "id": "count",
+          "title": "عدد اللوحات في روايتين",
+          "text": "يذكر خبر سنة ٢٠٢٠ ستًا وعشرين لوحة ضمن «ممر أصفر». وتورد مقابلة لاحقة العدد نفسه وتصفه بالمعرض الفردي الأول لسمر الحلو في المركز سنة ٢٠٢٠.",
+          "grade": "corroborated",
+          "refs": [
+            "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020",
+            "sana-2442155-samar-helou-first-printmaking-exhibition-2020-retrospective"
+          ]
+        },
+        {
+          "id": "invitation",
+          "title": "بطاقة الدعوة وأسماء تقنيات الأعمال",
+          "text": "يسرد الخبر تقنيات طباعة عدة ويستعيد سياق عمل الفنانة. وتحتاج أعمال كل تقنية وتسلسل عرضها إلى دليل أو دعوة مؤرخة يمكن مقابلتها بتغطية الجريدة.",
+          "grade": "unresolved",
+          "refs": [
+            "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020",
+            "sana-2442155-samar-helou-first-printmaking-exhibition-2020-retrospective"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mazraa-orontes-bridge-old-mill-and-three-openings",
+      "title": "جسر المزرعة على العاصي بين عبور الركب وأعمال توسعة الفتحات",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "علاقة فتحات الجسر والمطحنة بمرور الماء في التقرير الهندسي",
+      "scope": "العاصي عند المزرعة · جوار حمص",
+      "summary": "يذكر نص استقبال المطران جسر المزرعة موضعًا على الطريق. وتعطي لوحتا تقرير الأشغال وصفًا لاحقًا للجسر القديم والطاحونة والعمل على الركائز الجديدة.",
+      "related": [
+        "homs-rural-water-draw-bucket-sarbass-pump",
+        "rastan-river-mosaic-boat-and-bridge",
+        "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage"
+      ],
+      "focus": "هل تحفظ سجلات الأشغال خريطة تضع الطريق والجسر القديم والطاحونة بالنسبة إلى الركائز الجديدة؟",
+      "question": "homs-mazraa-orontes-bridge-old-mill-and-three-openings-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "old",
+          "title": "فتحات الجسر القديم والطاحونة",
+          "text": "يعرّف التعليق أسفل الصورة الجسر القديم مع الطاحونة، ويربط ضيق فتحاته بتجمع المياه المعروف باسم مستنقع المزرعة. ترد العلاقة بوصفها قراءة مهندسي الأشغال وقت التقرير.",
+          "grade": "original",
+          "refs": [
+            "aco-003539-mazraa-orontes-old-and-new-bridge-1944-1946"
+          ]
+        },
+        {
+          "id": "new",
+          "title": "ورشة الركائز وعدد الفتحات",
+          "text": "تظهر الصورة الأخرى الطريق القديم وراء ورشة الركائز. ويسجل الشرح ثلاث فتحات للجسر، عرض كل منها ثمانية أمتار. يمكن لدفتر الاستلام تأريخ افتتاح الجسر ومقابلة أبعاده الفعلية.",
+          "grade": "original",
+          "refs": [
+            "aco-003539-mazraa-orontes-old-and-new-bridge-1944-1946"
+          ]
+        },
+        {
+          "id": "place",
+          "title": "اسم الموضع في رواية وصول إلى حمص",
+          "text": "ينقل تقديم يوميات أثناسيوس عطالله اسم جسر المزرعة في استقبال سنة ١٨٨٦. ويعين تقرير الأشغال الموضع نفسه بالاسم على العاصي. تتطلب مطابقة منشأة ١٨٨٦ بالجسر المصور خريطة تصل الطريق والركائز بالطاحونة.",
+          "grade": "unresolved",
+          "refs": [
+            "atallah-diaries-welcome",
+            "aco-003539-mazraa-orontes-old-and-new-bridge-1944-1946"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aoun-droubi-towards-freedom-exhibition-homs-december-2026",
+      "title": "معرض عون الدروبي «نحو الحرية» في روزنامة حمص وخبر افتتاحه",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "توثيق معرض فردي وعدد أعماله ووسائطها",
+      "scope": "حمص · صالة المعارض بمديرية الثقافة",
+      "summary": "تضع الروزنامة المعرض بين ١٤ و١٧ كانون الأول ٢٠٢٦. ويثبت خبر الافتتاح صفة عون الدروبي وعدد الأعمال وتقنيتَي الزيت والأكريليك.",
+      "related": [
+        "aoun-droubi-homs-exhibitions-2022-2026",
+        "aoun-droubi-2024-homs-art-days-and-november-painting",
+        "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020"
+      ],
+      "focus": "أين يُحفظ كتالوغ المعرض الذي يعين عناوين الأعمال الأربعة والثلاثين وتواريخها ووسائطها؟",
+      "question": "aoun-droubi-towards-freedom-exhibition-homs-december-2026-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "opening",
+          "title": "صالة المعارض وموعد الافتتاح",
+          "text": "تسمي بطاقة البرنامج عون الدروبي وصالة المعارض وتعين ١٤ كانون الأول للافتتاح. ويؤيد خبر سانا اليوم والمكان ويسجل افتتاح العرض في المديرية.",
+          "grade": "corroborated",
+          "refs": [
+            "visit-syria-aoun-droubi-december-14-17-homs-cultural-calendar",
+            "sana-aoun-droubi-culture-directorate-2026"
+          ]
+        },
+        {
+          "id": "medium",
+          "title": "عدد الأعمال وطريقة إعدادها",
+          "text": "يذكر التحقيق ٣٤ عملًا بالزيت والأكريليك. ويقول الفنان إن بعض الأعمال أنجز عبر سنوات ووصل في موضوعه بين ما شاهده من معاناة السوريين وتطلعهم إلى الحرية.",
+          "grade": "single",
+          "refs": [
+            "sana-aoun-droubi-culture-directorate-2026"
+          ]
+        },
+        {
+          "id": "catalogue",
+          "title": "التواريخ الفردية للأعمال",
+          "text": "تعطي بطاقة البرنامج تاريخ العرض، ويعين الخبر بعض المواد المستعملة. وتحتاج عناوين اللوحات وتأريخ كل منها إلى فهرس معرض يميز زمن العمل من زمن تقديمه للجمهور.",
+          "grade": "unresolved",
+          "refs": [
+            "visit-syria-aoun-droubi-december-14-17-homs-cultural-calendar",
+            "sana-aoun-droubi-culture-directorate-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys",
+      "title": "محل الطرابيشي في باب هود بين وصف الحرفة وترجمة عبد الفتاح تربدار",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "موضع الصنعة والزبائن في شهادتين منشورتين",
+      "scope": "حمص · حي باب هود",
+      "summary": "يذكر تقرير ٢٠٠٩ محلًا لصناعة الطرابيش في باب هود. وتسمي مادة لاحقة عبد الفتاح تربدار وتصف عمله وزبائنه في الحي.",
+      "related": [
+        "homs-qambaz-kamar-and-lined-garment-terminology",
+        "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout"
+      ],
+      "focus": "هل يذكر دليل تجاري أو صورة لافتة عنوان محل عبد الفتاح تربدار في باب هود؟",
+      "question": "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "survey",
+          "title": "محل الطرابيش في تقرير الحرف",
+          "text": "يذكر جرد ٢٠٠٩ بقاء محل في باب هود لصناعة الطرابيش، ضمن وصف عدد من الحرف التي تقلص انتشارها. ويؤرخ حصر المحل بتاريخ الجرد الصحفي.",
+          "grade": "single",
+          "refs": [
+            "aleqt-homs-traditional-crafts-2009"
+          ]
+        },
+        {
+          "id": "maker",
+          "title": "صانع الطرابيش في سيرة منشورة",
+          "text": "يذكر التقرير اللاحق أن عبد الفتاح تربدار عمل أكثر من ستين عامًا في الحرفة ويضع متجره في زاروب من باب هود. ويسمي من الزبائن بعض كبار السن والممثلين وباعة العصير الجوالين.",
+          "grade": "single",
+          "refs": [
+            "eqtsad-15384-abdel-fattah-tarbardar-bab-hood-tarboosh-2016"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "العنوان ورقم المحل",
+          "text": "يتوافق المصدران في الحرفة والحي. ويلزم دليل محال مؤرخ أو صورة لافتة لتعيين المحل الذي ورد في تقرير ٢٠٠٩ بالاسم ومقابلة عنوانه بقيد تربدار.",
+          "grade": "unresolved",
+          "refs": [
+            "aleqt-homs-traditional-crafts-2009",
+            "eqtsad-15384-abdel-fattah-tarbardar-bab-hood-tarboosh-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hanina-hariri-and-mokh-alqadi-food-names",
+      "title": "الحنينة والحريري ومخ القاضي في وصف مائدة رمضان بحمص",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "ضبط أسماء ثلاثة أطعمة وما يميز مكوناتها في شهادة منشورة",
+      "scope": "حمص · مائدة رمضان",
+      "summary": "يميز عدنان السلقيني في حديث عن الطعام الحمصي بين تمر الحنينة، وطحين الحريري، ودبس العنب مع الطحينة في مخ القاضي.",
+      "related": [
+        "homs-taqet-matet-kitchen-speech-and-ramadan-report",
+        "homs-halawa-thursday-april-calendar-and-2026-festival-opening",
+        "homs-khubziyya-halawa-display-and-packing-witnesses-2026"
+      ],
+      "focus": "أي دفتر وصفات حمصي مؤرخ يستعمل أحد هذه الأسماء ويربطه بموعد تقديمه؟",
+      "question": "homs-hanina-hariri-and-mokh-alqadi-food-names-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "dates",
+          "title": "الحنينة باسمها في المقابلة",
+          "text": "يضع السلقيني التمر والسمن في وصف الحنينة، ويورد السمسم أو حبة البركة. تُحفظ تسمية الطبق ومكوناته في سياق روايته لرمضان في حمص.",
+          "grade": "single",
+          "refs": [
+            "sana-homs-ramadan-2195773-bab-sebaa-food-words-2025"
+          ]
+        },
+        {
+          "id": "flour",
+          "title": "طحين الحريري ودبس مخ القاضي",
+          "text": "يعرّف المتحدث الحريري باسم طبق يقوم على الطحين المحمّص في السمن مع السكر. ويذكر مخ القاضي في المجموعة نفسها ويصفه بدبس العنب والطحينة.",
+          "grade": "single",
+          "refs": [
+            "sana-homs-ramadan-2195773-bab-sebaa-food-words-2025"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "قراءة الأسماء في دفاتر البيوت",
+          "text": "تميز الشهادة الأسماء بالمكوّن الذي يبدأ به الوصف. وتحتاج معرفة اختلاف اللفظ بين الأحياء وتاريخ ظهوره في القوائم المنزلية إلى دفاتر أو شهادات أخرى مؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-homs-ramadan-2195773-bab-sebaa-food-words-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-archaeological-museum-cultural-centre-to-former-municipality",
+      "title": "من المركز الثقافي إلى مبنى البلدية القديم في تاريخ متحف حمص",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "تأريخ المقار وتوزيع مجموعات العرض على الطوابق",
+      "scope": "متحف حمص الأثري · مبنى البلدية القديم في شارع القوتلي",
+      "summary": "تروي أمينة المتحف انتقاله من المركز الثقافي إلى مبنى البلدية القديم سنة ١٩٩٤، وتصف شهادتان توزيع المقتنيات وإعداد العرض في المبنى.",
+      "related": [
+        "homs-museum-arjun-figurine-and-funerary-pot-display-sequence",
+        "homs-zahrawi-palace-folk-museum-rooms-plan"
+      ],
+      "focus": "هل تحفظ مديرية الآثار محضر نقل متحف حمص إلى مبنى البلدية عام ١٩٩٤؟",
+      "question": "homs-archaeological-museum-cultural-centre-to-former-municipality-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "sites",
+          "title": "المقر الأول وسنة الانتقال",
+          "text": "يعيد تقرير ٢٠٢٥ تاريخ الإحداث إلى سنة ١٩٧٤ ويضع المقر الأول في المركز الثقافي. ثم يؤرخ الانتقال إلى مبنى البلدية القديم في سنة ١٩٩٤ ويذكر بنيته البازلتية.",
+          "grade": "single",
+          "refs": [
+            "sana-2271699-homs-museum-retrieval-and-display-order"
+          ]
+        },
+        {
+          "id": "floors",
+          "title": "تقسيم المقتنيات بحسب حجمها وتسلسلها",
+          "text": "يصف تقرير ٢٠٢١ وضع المنحوتات الكبيرة والفسيفساء في الطابق الأرضي، والخزائن المتسلسلة زمنيا في قسم آخر. ويذكر تقرير ٢٠٢٥ التمييز نفسه في تهيئة عرض القطع.",
+          "grade": "corroborated",
+          "refs": [
+            "ouruba-30204-homs-museum-arjun-figurine-and-funerary-pot",
+            "sana-2271699-homs-museum-retrieval-and-display-order"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "محضر التسليم وقائمة أول عرض",
+          "text": "يحتاج تثبيت تاريخ تسليم المبنى وقائمة افتتاح القاعات إلى محضر انتقال أو جدول جرد. ويُقرأ كل وصف للطوابق في سياق الفترة التي يتحدث عنها التقرير.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-30204-homs-museum-arjun-figurine-and-funerary-pot",
+            "sana-2271699-homs-museum-retrieval-and-display-order"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qatna-room-n-plaster-findspot-and-paint-surface-marks",
+      "title": "شظايا ملاط الغرفة N في قطنا من موضع العثور إلى قراءة سطح الطلاء",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "مقابلة سجل موضع العثور بالفحص التقني لسطح الملاط",
+      "scope": "قطنا · القصر الملكي · الغرفة N",
+      "summary": "يعين تقرير التنقيب قطع ملاط مصبوغ قرب جدار الغرفة N. وتناقش دراسة لاحقة أثر التسوية واللون في قطع الزخرفة الجدارية بالقصـر.",
+      "related": [
+        "qatna-royal-tomb-cloth-burial-table-and-gypsum-fragments",
+        "qatna-amber-lion-vessel-findspot-and-workshop-evidence"
+      ],
+      "focus": "ما أرقام القطع التي يمكن ردها من دراسة الطلاء إلى مربعات تنقيب الغرفة N؟",
+      "question": "qatna-room-n-plaster-findspot-and-paint-surface-marks-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "location",
+          "title": "موضع الشظايا في الردم",
+          "text": "يحدد تقرير الحفر جانب الغرفة الجنوبي وطبقة من بقايا الأرضية ضمن الردم موضعًا لعدد من القطع. ويسمي مادة سطح الزخرفة ملاطًا جبسيًا في الوصف.",
+          "grade": "original",
+          "refs": [
+            "heidelberg-qatna-excavations-2002-room-n-gypsum-debris"
+          ]
+        },
+        {
+          "id": "technique",
+          "title": "ما يوضحه أثر التسوية",
+          "text": "تصف قراءة فنية مواضع ظلت فيها علامات تسوية وآثار لون على الملاط. ويستعمل الباحث هذه الشواهد لمناقشة إدخال اللون في السطح وهو حديث التجهيز في بعض القطع.",
+          "grade": "single",
+          "refs": [
+            "heidelberg-pfaelzner-2013-qatna-plaster-painting-technique"
+          ]
+        },
+        {
+          "id": "join",
+          "title": "تعيين عينة الفحص في مخطط الغرفة",
+          "text": "يبين التقرير موضع العثور، وتضيف الدراسة قراءة لسطح الطلاء. وتحتاج نسبة كل نتيجة إلى جزء من جدار الغرفة إلى رقم قطعة ومخطط يربط موضع العثور بوجهها الأصلي.",
+          "grade": "unresolved",
+          "refs": [
+            "heidelberg-qatna-excavations-2002-room-n-gypsum-debris",
+            "heidelberg-pfaelzner-2013-qatna-plaster-painting-technique"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qatna-amber-lion-vessel-findspot-and-workshop-evidence",
+      "title": "إناء رأس الأسد في قطنا وقرائن منشأ الكهرمان وحرفة النحت",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "فصل موضع العثور ومصدر المادة عن تعيين ورشة الصنع",
+      "scope": "قطنا · المدفن الملكي",
+      "summary": "تعين الدراسة إناء رأس الأسد برقم حفري وتربطه بلوح حجري في المدفن، وترجح أن نحت الكهرمان الآتي من البلطيق جرى في ورشة سورية.",
+      "related": [
+        "qatna-royal-tomb-cloth-burial-table-and-gypsum-fragments",
+        "qatna-room-n-plaster-findspot-and-paint-surface-marks"
+      ],
+      "focus": "هل تظهر آثار أدوات النحت نفسها في قطعة أخرى معروفة الصنع أو الموضع في قطنا؟",
+      "question": "qatna-amber-lion-vessel-findspot-and-workshop-evidence-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "findspot",
+          "title": "الرقم والموضع والقياس",
+          "text": "يسجل الشكل ٢ الإناء برقم MSH02G-i0759، ويظهر الإناء والغطاء قرب اللوح الحجري في المدفن. ويعطي الشرح طولًا وعرضًا تقريبيين يبلغ كل منهما ٦٫٦ و٥٫٩ سنتيمتر على الترتيب.",
+          "grade": "original",
+          "refs": [
+            "antiquity-2008-qatna-amber-lion-msh02g-i0759"
+          ]
+        },
+        {
+          "id": "material",
+          "title": "مادة بلطيقية وترجيح نحت محلي",
+          "text": "تنتهي الدراسة إلى تحديد مصدر المادة في البلطيق. وترجح ورشة سورية في تفسير شكل النحت مستفيدة من مقارنات بأمثلة أوغاريت وحاصور وبين مواد مختلفة.",
+          "grade": "single",
+          "refs": [
+            "antiquity-2008-qatna-amber-lion-material-and-carving"
+          ]
+        },
+        {
+          "id": "workshop",
+          "title": "دليل الورشة ومسار النقل",
+          "text": "يفيد تحليل المادة في تعيين منشئها، وتفتح المقارنة الأسلوبية بحثًا في الحرفة. ويحتاج تعيين موضع الورشة ومسار نقل المادة إلى شواهد من ورش أو قيود معاصرة تربط المواضع.",
+          "grade": "unresolved",
+          "refs": [
+            "antiquity-2008-qatna-amber-lion-msh02g-i0759",
+            "antiquity-2008-qatna-amber-lion-material-and-carving"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage",
+      "title": "الهكتارات وأعمال التوزيع في تقرير ري حمص وحماة سنة ١٩٤٧",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "تحديد مساحة الخدمة المقررة والمرحلة التي بلغها التنفيذ",
+      "scope": "حمص · حماة · شبكة ري العاصي",
+      "summary": "يعطي التقرير ١٤ ألف هكتار لحمص وثمانية آلاف لحماة، ويصف الأعمال المنجزة بعد تسلم المشروع سنة ١٩٤٤ والعمل المطلوب لعبور الوادي.",
+      "related": [
+        "homs-lake-hama-irrigation-three-network-levels-french-index",
+        "homs-mazraa-orontes-bridge-old-mill-and-three-openings"
+      ],
+      "focus": "متى دخل السيفون العابر لوادي العاصي الخدمة، وكم بلغت المساحة المروية في عام التشغيل الأول؟",
+      "question": "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "area",
+          "title": "مساحة المشروع في كل قسم",
+          "text": "يقسم التقرير ٢٢ ألف هكتار بين ١٤ ألفًا في حمص وثمانية آلاف في حماة. ويعين منتصف ١٩٤٤ لانتقال أعمال المشروع إلى الحكومة السورية، ويصف حالة مختلفة للشبكة في كل قسم آنذاك.",
+          "grade": "original",
+          "refs": [
+            "aco-003539-homs-hama-irrigation-area-and-works-1944-1946"
+          ]
+        },
+        {
+          "id": "distribution",
+          "title": "تقدم الأعمال في شبكة التوزيع",
+          "text": "يذكر التقرير أعمالًا على القناة الرئيسة وعلى أقنية حماة الثانوية. ويسجل عشرة كيلومترات من العمل في أقنية التوزيع خلال سنة ١٩٤٦، ويذكر أعمالًا أخرى قيد الإتمام.",
+          "grade": "original",
+          "refs": [
+            "aco-003539-homs-hama-irrigation-area-and-works-1944-1946"
+          ]
+        },
+        {
+          "id": "siphon",
+          "title": "موازنة عبور الوادي وموعد الري المتوقع",
+          "text": "يورد المصدر طلب اعتماد لإنشاء سيفون عبر وادي العاصي في موازنة ١٩٤٧ ويربط التوقع بإنهاء شبكة حماة. يُطلب سجل وضع القسم الناقل في الخدمة لإثبات السنة الفعلية.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-003539-homs-hama-irrigation-area-and-works-1944-1946"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-shaykh-al-kar-testimony-and-1935-crafts-union-decree",
+      "title": "شيخ الكار في شهادة حمصية والنقابة المهنية في مرسوم سنة ١٩٣٥",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "مقارنة قواعد التنظيم بوصف العامل لتسوية خلافات الورش",
+      "scope": "حمص · النسيج اليدوي · التنظيم المهني",
+      "summary": "تصف شهادة جميل الشيخ عثمان دور شيخ الكار في ورش حمص، وتتيح مقابلة ذلك بنص نظام النقابات سنة ١٩٣٥.",
+      "related": [
+        "homs-craft-association-eligibility-decision294-1934",
+        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952"
+      ],
+      "focus": "ما أول محضر حمصي يعيّن أعضاء نقابة نسيج بعد مرسوم ١٥٢ ويذكر اختصاصها في الخلافات؟",
+      "question": "homs-shaykh-al-kar-testimony-and-1935-crafts-union-decree-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "role",
+          "title": "الجهة التي كانت تتلقى خلافات العمل",
+          "text": "يصف جميل الشيخ عثمان رفع الخلافات إلى شيخ الكار في أوائل الثلاثينيات كما يتذكر. ويضع النسيج اليدوي بين الأعمال الغالبة في المشاغل الحمصية التي تناولها في المقابلة.",
+          "grade": "single",
+          "refs": [
+            "feneks-66400-jamil-shaykh-uthman-homs-shaykh-al-kar"
+          ]
+        },
+        {
+          "id": "rule",
+          "title": "النقابة في المرسوم ١٥٢",
+          "text": "يعرض صدر المرسوم لسنة ١٩٣٥ النصوص التي قام عليها. وتتناول المادة الأولى النقابات التي يؤلفها أصحاب المهنة، فتفيد في تعيين الإطار النظامي عند البحث في وثائق نقابة حمصية.",
+          "grade": "original",
+          "refs": [
+            "aco-003981-decree-152-trade-and-crafts-unions-1935"
+          ]
+        },
+        {
+          "id": "practice",
+          "title": "تسجيل نقابة في حمص بعد صدور النظام",
+          "text": "تدل الوثيقة على النص النافذ في زمنه، وتشهد المقابلة على خبرة الراوي. ويحتاج تأريخ انتقال اختصاص محدد من شيخ الحرفة إلى النقابة إلى محضر تشكيل أو ملف نزاع في حمص.",
+          "grade": "unresolved",
+          "refs": [
+            "feneks-66400-jamil-shaykh-uthman-homs-shaykh-al-kar",
+            "aco-003981-decree-152-trade-and-crafts-unions-1935"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-awm-panorama-1918-three-plates-and-roofed-facade",
+      "title": "مشهد سطوح حمص في الألواح الأسترالية الثلاثة وصورة H10684",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "مضاهاة الواجهات وأفق المدينة بين طبعات أرشيفية منشورة",
+      "scope": "حمص · منظر القلعة · سطوح البيوت",
+      "summary": "يتيح نشر الألواح الثلاثة مقابلة معالم منظر حمص. وتظهر في اللوح الأيمن وفي H10684 واجهتان سوداوان متشابهتان بنوافذ مقوسة متجاورة.",
+      "related": [
+        "homs-awm-triptych-panorama-catalogue-location-conflict",
+        "homs-mearjalani-roof-roller-and-awm-rooftops-1918"
+      ],
+      "focus": "أي خريطة أو صورة أرضية تسمي المبنى الداكن ذي النوافذ المقوسة في اللوح الأيمن وتضبط اتجاه الأفق؟",
+      "question": "homs-awm-panorama-1918-three-plates-and-roofed-facade-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "left",
+          "title": "السطوح والمآذن في اللوح الأيسر",
+          "text": "تبدو السطوح المستوية والأبنية ذات الأسقف المائلة متجاورة في اللوح الأيسر. ويتقدم الأفق أكثر من برج ومئذنة، وتظهر منطقة مفتوحة خلف حافة العمران.",
+          "grade": "original",
+          "refs": [
+            "awm-homs-citadel-panorama-left-b01072a"
+          ]
+        },
+        {
+          "id": "middle",
+          "title": "قرائن اللوح الأوسط ولفظ البحر في التعليق",
+          "text": "يظهر في اللوح الأوسط أفق منبسط وراء البيوت ومبنى بقبة بين مئذنتين بعيدتين. يحمل الوصف المفهرس إشارة إلى البحر، ويحتاج تعيين هذه الإشارة إلى وثيقة أصلية تربط اسم المدينة بتعليق المصور واتجاه عدسته.",
+          "grade": "unresolved",
+          "refs": [
+            "awm-homs-citadel-panorama-middle-c956194",
+            "awm-homs-citadel-panorama-left-b01072a"
+          ]
+        },
+        {
+          "id": "facade",
+          "title": "واجهة ذات نوافذ مقوسة في اللوح الأيمن",
+          "text": "تبرز واجهة داكنة ذات نوافذ مقوسة وسقف مائل في أسفل يمين اللوح الأيمن. وتبدو واجهة مماثلة عند طرف الصورة H10684. تُطلب صورة شارع أو مخطط يعيّن المبنى لإثبات المطابقة واسم موضعه.",
+          "grade": "unresolved",
+          "refs": [
+            "awm-homs-citadel-panorama-right-b01072c",
+            "awm-h10684-homs-mud-and-straw-roofs-c1918"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout",
+      "title": "أفنية بيوت باب هود والأبلق في وصف عمارة الحي",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "علاقة واجهة الدار بأجزائها الداخلية في شهادة معمارية",
+      "scope": "حمص · باب هود · الدور التقليدية",
+      "summary": "يعرض تقرير عن باب هود السمات التي يربطها المعاين بعمارة الحي، ومنها الفناء الداخلي والأبلق وما يسميه الطوابق المخفية.",
+      "related": [
+        "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys",
+        "homs-mearjalani-roof-roller-and-awm-rooftops-1918"
+      ],
+      "focus": "ما اسم دار في باب هود تُظهر وثيقة رفعها الفناء والأبلق وتقسيم الطوابق؟",
+      "question": "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "court",
+          "title": "اتجاه الدار إلى الفناء",
+          "text": "يذكر التقرير تكوين الدار نحو الداخل ويصل توزيعها بحماية خصوصية البيت. ويورد هذه السمة ضمن وصف هيئة بيوت الحي التقليدية.",
+          "grade": "single",
+          "refs": [
+            "ouruba-148956-bab-hood-ablaq-and-concealed-floors"
+          ]
+        },
+        {
+          "id": "material",
+          "title": "الحجر وقراءة الطوابق",
+          "text": "يسمي الوصف الحجر الأبلق الحمصي ويذكر نظامًا سماه الطوابق المخفية. تحتاج معرفة امتداد كل مستوى عن واجهة الشارع أو عن باحة الدار إلى مقطع موثق لبيت بعينه.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-148956-bab-hood-ablaq-and-concealed-floors"
+          ]
+        },
+        {
+          "id": "block",
+          "title": "الدار ضمن كتلة الأبنية",
+          "text": "يشير التقرير إلى أثر التوسع أوائل القرن العشرين وتضرر أبنية وأسواق. ويساعد رفع مجموعة دور متجاورة على تحديد الأبنية التي بقيت فيها السمات المذكورة وتأريخ التعديل.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-148956-bab-hood-ablaq-and-concealed-floors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-maasara-spiral-stair-upper-tailors-and-roof-1956",
+      "title": "درج المعصرة وطابق الخياطين في أوصاف سوق حمص",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "تمييز ارتفاع السوق عن تأريخ استعمال طبقاته",
+      "scope": "سوق المعصرة · مجموعة أسواق النوري",
+      "summary": "تذكر مجلة السنونو درجًا لولبيًا وسقفًا عُلويًا جُدد سنة ١٩٥٦. وتذكر روايتان عمل الخياطين في الطابق العلوي حتى سنة ١٩٥٩.",
+      "related": [
+        "homs-qaysariyya-vestibule-stair-upper-shops-2019"
+      ],
+      "focus": "أي رفع معماري يثبت موضع الدرج وعدد أبواب الطبقة العليا وتاريخ تجديد سقفها؟",
+      "question": "homs-maasara-spiral-stair-upper-tailors-and-roof-1956-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "stair",
+          "title": "الدرج والدهليز والفتحات",
+          "text": "يصف المصدر درجًا لولبيًا إلى دهليز علوي يحده درابزين من حديد. ويعدّ في الأعلى اثني عشر بابًا وعشر نوافذ، ويذكر للمحال الأرضية عددًا مستقلًا يبلغ ثلاثة عشر محلًا.",
+          "grade": "single",
+          "refs": [
+            "alsununu-homs-maasara-stair-and-tailor-upper-floor"
+          ]
+        },
+        {
+          "id": "tailors",
+          "title": "سقف السوق واستعمال الطبقة العليا",
+          "text": "يؤرخ وصف السنونو تجديد السقف إلى سنة ١٩٥٦ ويذكر الخياطة في الطابق العلوي حتى ١٩٥٩. ويكرر تقرير الصدى تاريخ الخياطة وعدد المحال الأرضية في وصف انتقال الاستعمال.",
+          "grade": "single",
+          "refs": [
+            "alsununu-homs-maasara-stair-and-tailor-upper-floor",
+            "echo-32586-homs-souk-maasara-upper-floor-tailors"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "تمييز الدرج عن معاصر السوق",
+          "text": "تتيح الأعداد اختبار رفع معماري للدكاكين والدهليز. ويمكن لسجل البلدية أن يحدد فرق تواريخ أعمال السقف والأشغال الأخرى، وموضع ما ورد في الشهادات عن المعاصر.",
+          "grade": "unresolved",
+          "refs": [
+            "alsununu-homs-maasara-stair-and-tailor-upper-floor",
+            "echo-32586-homs-souk-maasara-upper-floor-tailors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba",
+      "title": "مصب القهوة وحرفة أبي ردان من سوق نحاسي حمص إلى عقربا",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "تتبع ورشة العائلة ومصطلح محلي لوعاء الضيافة",
+      "scope": "حمص · سوق النحاسين · عقربا في ريف دمشق",
+      "summary": "يذكر تركي أبو ردان محل والده في سوق النحاسين، ويربط انتقال معداته إلى عقربا باستمرار العمل في صناعة أواني القهوة.",
+      "related": [
+        "homs-karam-al-zaytun-pottery-kiln-and-roundabout-recollections",
+        "homs-maghtouta-ayma-and-jalabji-relocation-reports"
+      ],
+      "focus": "هل يحمل مصب منشور اسم صانعه وعنوان دكانه قبل انتقال الورشة؟",
+      "question": "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "route",
+          "title": "دكان الأب ومكان متابعة العمل",
+          "text": "يروي الحرفي تعلمه المهنة داخل الأسرة ويربط عمل والده بمتجر في سوق النحاسين بحمص. ويذكر نقل المعدات إلى عقربا ومتابعة حرفة النحاس هناك.",
+          "grade": "single",
+          "refs": [
+            "al-mashaher-homs-turki-abu-raddan-copper-coffee-pot"
+          ]
+        },
+        {
+          "id": "word",
+          "title": "مصب القهوة والزنبوعة",
+          "text": "يستعمل التقرير لفظ المصب والدلة لأواني تقديم القهوة. ويسمي الحرفي فوهة الصب الزنبوعة ويذكر وصلها بجسم الدلة ضمن مراحل قص النحاس وتشكيله.",
+          "grade": "single",
+          "refs": [
+            "al-mashaher-homs-turki-abu-raddan-copper-coffee-pot"
+          ]
+        },
+        {
+          "id": "shop",
+          "title": "عنوان الورشة وتاريخ انتقالها",
+          "text": "تسجل الشهادة جهتي الانتقال واسم الأسرة. وتحتاج تفاصيل عنوان المحل الأول وتاريخ شروع الحرفي في ورشة عقربا إلى قرينة من دليل محال أو بطاقة عرض مؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "al-mashaher-homs-turki-abu-raddan-copper-coffee-pot",
+            "aleqt-homs-traditional-crafts-2009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-women-market-household-sales-and-separated-bala-descriptions",
+      "title": "طعام البيوت والحياكات والملابس المستعملة في شهادتَي سوق النسوان",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "ضبط مجالات البيع وحدود تسمية السوق",
+      "scope": "حمص · سوق النسوان · سوق البالة",
+      "summary": "يذكر محمد صبّاغ بيع النساء الطعام والملابس والحياكات. وتذكر شهادة أخرى بيع المستعمل عند شرح اسم سوق النسوان.",
+      "related": [
+        "homs-qaysariyya-vestibule-stair-upper-shops-2019",
+        "homs-rural-market-mishwar-hirfa-training-and-exhibitors"
+      ],
+      "focus": "ما أقدم إعلان أو قائمة بائعات يذكر مواضع البيع في سوق النسوان والبالة؟",
+      "question": "homs-women-market-household-sales-and-separated-bala-descriptions-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "produce",
+          "title": "بيع ما أُعدّ في البيت",
+          "text": "يعزو صبّاغ اسم السوق إلى نساء بعن أطعمة وثيابًا وحياكات مما أعددنه في منازلهن. ويصف النشاط في جوار السوق المسقوف.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-homs-nuri-sulhafah-textile-trader-interview"
+          ]
+        },
+        {
+          "id": "secondhand",
+          "title": "المستعمل بين سوق النسوان وسوق البالة",
+          "text": "يذكر تقرير العروبة بيع الأشياء القديمة في سوق النسوان. ويورد صبّاغ في تحقيق آخر سوق البالة في الجوار ويخصّها بوصف تجارة الألبسة والأقمشة المستعملة.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-homs-nuri-sulhafah-textile-trader-interview",
+            "ouruba-101140-homs-market-women-secondhand-and-bazaar-labels"
+          ]
+        },
+        {
+          "id": "boundaries",
+          "title": "حدود السوق بحسب زمن الشهادة",
+          "text": "تحدد الروايتان أنواعًا من التجارة وتختلفان في سعة وصفها. ويُطلب دليل أو صورة مؤرخة تعيّن مجال البيع وأسماء الممرات خلال عام محدد.",
+          "grade": "unresolved",
+          "refs": [
+            "alkhabar-homs-nuri-sulhafah-textile-trader-interview",
+            "ouruba-101140-homs-market-women-secondhand-and-bazaar-labels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-khubziyya-halawa-display-and-packing-witnesses-2026",
+      "title": "الحلاوة الخبزية بين هيئة العرض في السوق وطريقة تعبئتها",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "وصف الرقائق والألوان والانتقال من البسطة إلى الهدية",
+      "scope": "حمص · بسطات خميس الحلاوة وموائد البيوت",
+      "summary": "يصف رامي دويري ترتيب الحلاوة الخبزية في أبراج ملونة، ويشرح الصانع بدر الصفوة جانبًا من تحضيرها وتعبئتها.",
+      "related": [
+        "homs-halawa-thursday-april-calendar-and-2026-festival-opening",
+        "homs-hanina-hariri-and-mokh-alqadi-food-names"
+      ],
+      "focus": "أي صورة أو بطاقة محل مؤرخة تسمي الحلاوة الخبزية وتظهر طريقة عرضها؟",
+      "question": "homs-khubziyya-halawa-display-and-packing-witnesses-2026-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "stand",
+          "title": "اللون وترتيب المعروض",
+          "text": "يصف دويري الحلاوة الخبزية بلونَيها الأحمر والأبيض، ويذكر ترتيبها في هيئة مخروط عند العرض بين أصناف مختلفة من حلوى الموسم.",
+          "grade": "single",
+          "refs": [
+            "ouruba-145596-rami-dwairi-khubziyya-conical-display"
+          ]
+        },
+        {
+          "id": "packing",
+          "title": "الرقائق والعبوة في وصف الصانع",
+          "text": "يذكر بدر الصفوة الرقائق والقطر في وصف تحضير الخبزية. ويشرح وضع الحلوى في أكياس أو علب عند تداولها، ويضع تبادلها في سياق الزيارات والصلات العائلية.",
+          "grade": "single",
+          "refs": [
+            "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026"
+          ]
+        },
+        {
+          "id": "caption",
+          "title": "قراءة اسم الصنف في صورة مؤرخة",
+          "text": "يفيد الوصفان في ربط هيئة البسطة باسم الحلوى المكتوب أو المنطوق. ويحتاج تأريخ شكل العرض وتوزيع الألوان في سنوات أقدم إلى بطاقة صورة أو قائمة صانع.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-145596-rami-dwairi-khubziyya-conical-display",
+            "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief",
+      "title": "أداتا الغزل في النصب التدمري لتمّا رقم 125204",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "تمييز الأدوات المنحوتة عن الحلي في بطاقة النصب",
+      "scope": "تدمر · نصب من الحجر الكلسي في المتحف البريطاني",
+      "summary": "يسجل دليل المتحف المغزل وعود الألياف ضمن تمثيل تمّا التدمري. وتعين بطاقة النموذج اليد اليسرى موضعًا للأداتين.",
+      "related": [
+        "palmyra-kitot-tower-tomb-floral-wool-25-by-33",
+        "qatna-royal-tomb-cloth-burial-table-and-gypsum-fragments"
+      ],
+      "focus": "أي نصب تدمري مؤرخ يُظهر أداتَي الغزل في الموضع نفسه ويعين صاحبة الصورة بالنقش؟",
+      "question": "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief-evidence",
+      "batch": 18,
+      "edition": 46,
+      "sections": [
+        {
+          "id": "identification",
+          "title": "اسم تمّا والموضع في الفهرس",
+          "text": "يقرأ دليل المتحف اسم المرأة تمّا بنت شمسي قرام بحسب النقش الآرامي. ويسجل زمن النصب بين نحو ١٠٠ و١٥٠ ميلادية ويصف الحجر الكلسي.",
+          "grade": "single",
+          "refs": [
+            "british-museum-arab-world-tamma-distaff-and-spindle"
+          ]
+        },
+        {
+          "id": "hands",
+          "title": "ما تحمله اليد اليسرى",
+          "text": "تعين بطاقة النموذج المغزل وعود حمل الألياف في اليسرى. وتصف اليد الأخرى مع الثوب والحجاب، فيساعد فصل عناصر اليدين على قراءة ما يخص الغزل في التمثيل.",
+          "grade": "corroborated",
+          "refs": [
+            "british-museum-arab-world-tamma-distaff-and-spindle",
+            "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata"
+          ]
+        },
+        {
+          "id": "craft",
+          "title": "دلالة الأداة في الصورة الجنائزية",
+          "text": "يطرح الدليل إمكان أن تعبر أداتا الغزل عن مكانة المرأة في البيت. ويمكن مقارنة نصب أخرى مؤرخة تحمل الأدوات نفسها لمعرفة تغير موضعها ودلالتها في النحت التدمري.",
+          "grade": "unresolved",
+          "refs": [
+            "british-museum-arab-world-tamma-distaff-and-spindle",
+            "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata"
           ]
         }
       ]
@@ -66944,6 +68538,306 @@
       "refs": [
         "sana-2495143-homs-rural-products-market-mishwar-hirfa"
       ]
+    },
+    {
+      "id": "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait-evidence",
+      "title": "هل يربط دليل صاغة مؤرخ اسم أنطوان بن زكي بمتجر سنة ٢٠١٩؟",
+      "period": "recent",
+      "summary": "يسمي دليل إيبلا أنطوان بن زكي الأخرس في قيد للمجوهرات بحمص. وتقابل الدراسة الاسم المهني مع شهادة صائغ في تحقيق يعود إلى ٢٠١٩.",
+      "next": "مقابلة اسم المنشأة في إيبلا بإعلان مؤرخ عن المتجر أو قيد مهني منشور يظهر الاسم ورقم السجل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ebla-antoine-zaki-akhras-homs-goldsmith-souk",
+        "salon-syria-hiam-karm-antoine-akhras-jeweler-2019"
+      ]
+    },
+    {
+      "id": "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025-evidence",
+      "title": "هل يوجد إعلان أو برنامج أقدم من سنة ٢٠٠٩ يحمل اسم قاعة سامي الدروبي؟",
+      "period": "recent",
+      "summary": "تذكر مادة من ملحق مجلة السنونو الندوة البيئية في قاعة سامي الدروبي سنة ٢٠٠٩. وتظهر التسمية نفسها في خبر أمسية ثقافية سنة ٢٠٢٥.",
+      "next": "فحص فهارس إعلانات المركز الثقافي وسجلات برامجه مع ضبط تاريخ المناسبة وتاريخ نسخ الخبر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alsununu-11-homs-sami-droubi-hall-environment-forum-2009",
+        "sana-homs-2226225-sami-droubi-hall-eid-memory"
+      ]
+    },
+    {
+      "id": "homs-halawa-thursday-april-calendar-and-2026-festival-opening-evidence",
+      "title": "أي برنامج مؤرخ يوضح اختيار الخميس في أعوام أخرى؟",
+      "period": "recent",
+      "summary": "تتفق تقارير ٢٠٢٦ على المناسبة في ثالث خميس من نيسان ذلك العام، وتختلف في وصف الموعد المعتاد في غيره.",
+      "next": "مقابلة إعلانات المهرجان بقصاصات الموسم في العام نفسه، وتسجيل يوم الحدث وتاريخ النشر كلًّا في موضعه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026",
+        "damasradio-homs-halawa-thursday-april-2026-calendar-report",
+        "ouruba-145658-homs-april-fourty-mosque-square-opening-2026"
+      ]
+    },
+    {
+      "id": "homs-khamis-mashayekh-and-halawa-april-2026-programme-catalogue-evidence",
+      "title": "هل تحفظ الجهة المنظمة برنامج أمسية ٢٣ نيسان بأسماء الفقرات والمؤدين؟",
+      "period": "recent",
+      "summary": "يؤرخ خبر المهرجان أمسية خميس المشايخ إلى الخميس ٢٣ نيسان، ويسمي الفرقة وقادة الأداء. وتظهر تسميات أخرى للمناسبة في رواية الجمعية التاريخية.",
+      "next": "مطابقة الخبر ببرنامج معلن، وتوثيق أسماء الفقرات والمؤدين والجهة الحافظة في بطاقة نصية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2458769-khamis-mashayekh-homs-chanting-programme-2026",
+        "ouruba-145658-homs-april-fourty-mosque-square-opening-2026"
+      ]
+    },
+    {
+      "id": "homs-straw-plate-craft-workshop-fatima-tohmeh-2025-evidence",
+      "title": "هل نشر قسم التراث جدول الجلسات أو بطاقة تعرض نماذج أطباق هذه الدورة؟",
+      "period": "recent",
+      "summary": "يؤرخ خبر اليوم الأول دورة أطباق القش، وتسمي بطاقة منشورة في اليوم التالي قصر الثقافة في حمص مكانًا لها.",
+      "next": "مراجعة أخبار القسم اللاحقة وأدلة العرض لتعيين عمل مرتبط بالدورة ومصطلحاته بحسب الجهة المنفذة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2321047-homs-straw-plates-fatima-tohmeh-training-2025",
+        "sana-2321753-straw-plates-homs-culture-palace-caption"
+      ]
+    },
+    {
+      "id": "homs-folklore-al-sufi-book-author-and-pagination-2008-evidence",
+      "title": "كيف يُكتب اسم المؤلف في صفحة العنوان وأين ينتهي ترقيم الكتاب والملاحق؟",
+      "period": "modern",
+      "summary": "يتفق قيدان ببليوغرافيان على محمد الصوفي و٤٧٠ صفحة. وتجمع مراجعة الكتاب في العدد ٣٢ قراءتين للاسم وعددين للصفحات في مواضع مختلفة.",
+      "next": "معاينة صفحة العنوان وظهرها وأرقام آخر المتن والملاحق من نسخة متاحة قانونيًا، وتسجيل بيانات الطبعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "folk-culture-9-115-homs-folklore-book-series-entry-18",
+        "folk-culture-20-homs-folklore-muhammad-sufi-series-bibliography",
+        "folk-culture-32-613-homs-household-tools-book-review"
+      ]
+    },
+    {
+      "id": "homs-construction-vocational-training-2026-ministry-and-centre-evidence",
+      "title": "متى تُذكر ورشة من ورش المركز الحمصي في أول إعلان تدريب بعد سنة ١٩٧٤؟",
+      "period": "recent",
+      "summary": "يصف مدير التدريب في حمص مدة الدورات المجانية وإسهام الورش في تأهيل الشباب، ويتيح إعلان الوزارة مقارنة قائمة المهن بخدمة المركز المحلية.",
+      "next": "مقابلة قرار إحداث المركز بإعلانات أو جداول مؤرخة تذكر المهن التي دُرست والعناوين التي استعملها المركز.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2479763-ministry-2026-free-construction-training-opening",
+        "sana-2513254-homs-construction-vocational-centre-training-2026"
+      ]
+    },
+    {
+      "id": "homs-heritage-craft-union-registration-proof-april-2026-evidence",
+      "title": "ما الوثائق التي كانت تقبلها الجمعية لإثبات الخبرة وفق تعميم مؤرخ سنة ٢٠٢٦؟",
+      "period": "recent",
+      "summary": "ينقل تقرير الجلسة استعداد الاتحاد لتسجيل ممارسي المهن التراثية عند إثبات الخبرة والعمل. وتوضح الشهادات صلة القيد بالتشاور بين الحرفيين.",
+      "next": "قراءة أسماء الوثائق في بيان رسمي معلن ومقارنة تاريخ نفاذه بتاريخ الجلسة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2452219-homs-craft-union-registration-meeting-2026"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020-evidence",
+      "title": "هل تحفظ الجهة المنظمة كتالوغ المعرض الأول بما يعيّن الأعمال وتقنية كل منها؟",
+      "period": "recent",
+      "summary": "تعرف تغطية سنة ٢٠٢٠ غياث الأخرس رئيسًا لمجلس إدارة المركز الوطني أثناء عرض سمر الحلو الأول، وتؤيد مقابلة لاحقة عدد أعمال المعرض.",
+      "next": "مقابلة بطاقة العرض بتحقيق البناء، وتسجيل الجهة التي أصدرتها وتاريخها وأسماء الأعمال وتقنيات الإنتاج إذا ثبتت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "al-binaa-3389-samar-helou-ghayath-akhras-yellow-passage-2020",
+        "sana-2442155-samar-helou-first-printmaking-exhibition-2020-retrospective"
+      ]
+    },
+    {
+      "id": "homs-mazraa-orontes-bridge-old-mill-and-three-openings-evidence",
+      "title": "هل تحفظ سجلات الأشغال خريطة تضع الطريق والجسر القديم والطاحونة بالنسبة إلى الركائز الجديدة؟",
+      "period": "modern",
+      "summary": "يذكر نص استقبال المطران جسر المزرعة موضعًا على الطريق. وتعطي لوحتا تقرير الأشغال وصفًا لاحقًا للجسر القديم والطاحونة والعمل على الركائز الجديدة.",
+      "next": "فحص مخطط التشييد أو سجل استلام الجسر وإثبات سنة المسح والأبعاد والمواضع التي يذكرها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-003539-mazraa-orontes-old-and-new-bridge-1944-1946",
+        "atallah-diaries-welcome"
+      ]
+    },
+    {
+      "id": "aoun-droubi-towards-freedom-exhibition-homs-december-2026-evidence",
+      "title": "أين يُحفظ كتالوغ المعرض الذي يعين عناوين الأعمال الأربعة والثلاثين وتواريخها ووسائطها؟",
+      "period": "recent",
+      "summary": "تضع الروزنامة المعرض بين ١٤ و١٧ كانون الأول ٢٠٢٦. ويثبت خبر الافتتاح صفة عون الدروبي وعدد الأعمال وتقنيتَي الزيت والأكريليك.",
+      "next": "فحص روزنامة الصالة وأدلة المعرض المنشورة ومقابلة أوصاف الأعمال بتصريح الفنان.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "visit-syria-aoun-droubi-december-14-17-homs-cultural-calendar",
+        "sana-aoun-droubi-culture-directorate-2026"
+      ]
+    },
+    {
+      "id": "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys-evidence",
+      "title": "هل يذكر دليل تجاري أو صورة لافتة عنوان محل عبد الفتاح تربدار في باب هود؟",
+      "period": "recent",
+      "summary": "يذكر تقرير ٢٠٠٩ محلًا لصناعة الطرابيش في باب هود. وتسمي مادة لاحقة عبد الفتاح تربدار وتصف عمله وزبائنه في الحي.",
+      "next": "مطابقة اسم المحل بقيد المهنة قبل سنة ٢٠١١ وتثبيت تاريخ الصورة أو الإعلان إذا ظهر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aleqt-homs-traditional-crafts-2009",
+        "eqtsad-15384-abdel-fattah-tarbardar-bab-hood-tarboosh-2016"
+      ]
+    },
+    {
+      "id": "homs-hanina-hariri-and-mokh-alqadi-food-names-evidence",
+      "title": "أي دفتر وصفات حمصي مؤرخ يستعمل أحد هذه الأسماء ويربطه بموعد تقديمه؟",
+      "period": "recent",
+      "summary": "يميز عدنان السلقيني في حديث عن الطعام الحمصي بين تمر الحنينة، وطحين الحريري، ودبس العنب مع الطحينة في مخ القاضي.",
+      "next": "مقارنة كتابة الاسم ووصف الأكلة في الدفتر بشهادة رمضان، وتسجيل زمن التدوين والحي إذا ظهر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-ramadan-2195773-bab-sebaa-food-words-2025"
+      ]
+    },
+    {
+      "id": "homs-archaeological-museum-cultural-centre-to-former-municipality-evidence",
+      "title": "هل تحفظ مديرية الآثار محضر نقل متحف حمص إلى مبنى البلدية عام ١٩٩٤؟",
+      "period": "modern",
+      "summary": "تروي أمينة المتحف انتقاله من المركز الثقافي إلى مبنى البلدية القديم سنة ١٩٩٤، وتصف شهادتان توزيع المقتنيات وإعداد العرض في المبنى.",
+      "next": "مقابلة تاريخ تسليم المبنى بتاريخ انتقال المقتنيات وأول إعلان زيارة بعد النقل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2271699-homs-museum-retrieval-and-display-order",
+        "ouruba-30204-homs-museum-arjun-figurine-and-funerary-pot"
+      ]
+    },
+    {
+      "id": "qatna-room-n-plaster-findspot-and-paint-surface-marks-evidence",
+      "title": "ما أرقام القطع التي يمكن ردها من دراسة الطلاء إلى مربعات تنقيب الغرفة N؟",
+      "period": "ancient",
+      "summary": "يعين تقرير التنقيب قطع ملاط مصبوغ قرب جدار الغرفة N. وتناقش دراسة لاحقة أثر التسوية واللون في قطع الزخرفة الجدارية بالقصـر.",
+      "next": "مقابلة أرقام العينات في سجل التنقيب بصورة الشظايا وطبقة الملاط وموضع العثور.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "heidelberg-qatna-excavations-2002-room-n-gypsum-debris",
+        "heidelberg-pfaelzner-2013-qatna-plaster-painting-technique"
+      ]
+    },
+    {
+      "id": "qatna-amber-lion-vessel-findspot-and-workshop-evidence-evidence",
+      "title": "هل تظهر آثار أدوات النحت نفسها في قطعة أخرى معروفة الصنع أو الموضع في قطنا؟",
+      "period": "ancient",
+      "summary": "تعين الدراسة إناء رأس الأسد برقم حفري وتربطه بلوح حجري في المدفن، وترجح أن نحت الكهرمان الآتي من البلطيق جرى في ورشة سورية.",
+      "next": "مقابلة مواصفات القطعة باللقى ذات الأثر الحرفي الموثق وربط كل مقارنة بسجل الحفر أو المختبر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "antiquity-2008-qatna-amber-lion-msh02g-i0759",
+        "antiquity-2008-qatna-amber-lion-material-and-carving"
+      ]
+    },
+    {
+      "id": "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage-evidence",
+      "title": "متى دخل السيفون العابر لوادي العاصي الخدمة، وكم بلغت المساحة المروية في عام التشغيل الأول؟",
+      "period": "modern",
+      "summary": "يعطي التقرير ١٤ ألف هكتار لحمص وثمانية آلاف لحماة، ويصف الأعمال المنجزة بعد تسلم المشروع سنة ١٩٤٤ والعمل المطلوب لعبور الوادي.",
+      "next": "مقابلة اعتماد الموازنة بسجل الاستلام ودفاتر التوزيع المائي وحصر المساحات المخدومة في كل قسم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-003539-homs-hama-irrigation-area-and-works-1944-1946"
+      ]
+    },
+    {
+      "id": "homs-shaykh-al-kar-testimony-and-1935-crafts-union-decree-evidence",
+      "title": "ما أول محضر حمصي يعيّن أعضاء نقابة نسيج بعد مرسوم ١٥٢ ويذكر اختصاصها في الخلافات؟",
+      "period": "mandate",
+      "summary": "تصف شهادة جميل الشيخ عثمان دور شيخ الكار في ورش حمص، وتتيح مقابلة ذلك بنص نظام النقابات سنة ١٩٣٥.",
+      "next": "مقابلة النظام بأولى وثائق الانتخاب أو التصديق على جمعية محلية، وتدوين تاريخها وصلتها بكل حرفة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "feneks-66400-jamil-shaykh-uthman-homs-shaykh-al-kar",
+        "aco-003981-decree-152-trade-and-crafts-unions-1935"
+      ]
+    },
+    {
+      "id": "homs-awm-panorama-1918-three-plates-and-roofed-facade-evidence",
+      "title": "أي خريطة أو صورة أرضية تسمي المبنى الداكن ذي النوافذ المقوسة في اللوح الأيمن وتضبط اتجاه الأفق؟",
+      "period": "mandate",
+      "summary": "يتيح نشر الألواح الثلاثة مقابلة معالم منظر حمص. وتظهر في اللوح الأيمن وفي H10684 واجهتان سوداوان متشابهتان بنوافذ مقوسة متجاورة.",
+      "next": "مضاهاة فتحات الواجهة وموضع القبة والمآذن مع خريطة حمص المؤرخة وإرجاع كل علامة إلى رقم اللوح.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awm-homs-citadel-panorama-left-b01072a",
+        "awm-homs-citadel-panorama-middle-c956194",
+        "awm-homs-citadel-panorama-right-b01072c",
+        "awm-h10684-homs-mud-and-straw-roofs-c1918"
+      ]
+    },
+    {
+      "id": "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout-evidence",
+      "title": "ما اسم دار في باب هود تُظهر وثيقة رفعها الفناء والأبلق وتقسيم الطوابق؟",
+      "period": "recent",
+      "summary": "يعرض تقرير عن باب هود السمات التي يربطها المعاين بعمارة الحي، ومنها الفناء الداخلي والأبلق وما يسميه الطوابق المخفية.",
+      "next": "مراجعة بطاقات تسجيل الأبنية ومقابلة وصف الحي بمقطع معماري مؤرخ وواجهتَي الدار الخارجية والداخلية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-148956-bab-hood-ablaq-and-concealed-floors"
+      ]
+    },
+    {
+      "id": "homs-maasara-spiral-stair-upper-tailors-and-roof-1956-evidence",
+      "title": "أي رفع معماري يثبت موضع الدرج وعدد أبواب الطبقة العليا وتاريخ تجديد سقفها؟",
+      "period": "modern",
+      "summary": "تذكر مجلة السنونو درجًا لولبيًا وسقفًا عُلويًا جُدد سنة ١٩٥٦. وتذكر روايتان عمل الخياطين في الطابق العلوي حتى سنة ١٩٥٩.",
+      "next": "مقابلة ملف ترميم السوق بإشارات الخياطة ووثائق الإشغال والتأكد من حدود المبنى في كل وصف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alsununu-homs-maasara-stair-and-tailor-upper-floor",
+        "echo-32586-homs-souk-maasara-upper-floor-tailors"
+      ]
+    },
+    {
+      "id": "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba-evidence",
+      "title": "هل يحمل مصب منشور اسم صانعه وعنوان دكانه قبل انتقال الورشة؟",
+      "period": "recent",
+      "summary": "يذكر تركي أبو ردان محل والده في سوق النحاسين، ويربط انتقال معداته إلى عقربا باستمرار العمل في صناعة أواني القهوة.",
+      "next": "مقابلة العلامة على الوعاء بدليل محال الصناع وإثبات المكان والسنة من كل شاهد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "al-mashaher-homs-turki-abu-raddan-copper-coffee-pot",
+        "aleqt-homs-traditional-crafts-2009"
+      ]
+    },
+    {
+      "id": "homs-women-market-household-sales-and-separated-bala-descriptions-evidence",
+      "title": "ما أقدم إعلان أو قائمة بائعات يذكر مواضع البيع في سوق النسوان والبالة؟",
+      "period": "recent",
+      "summary": "يذكر محمد صبّاغ بيع النساء الطعام والملابس والحياكات. وتذكر شهادة أخرى بيع المستعمل عند شرح اسم سوق النسوان.",
+      "next": "مقابلة وصف الجوار بخرائط الأسواق وتدوين نوع السلعة واسم الموضع وتاريخ كل شاهد تجاري.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alkhabar-homs-nuri-sulhafah-textile-trader-interview",
+        "ouruba-101140-homs-market-women-secondhand-and-bazaar-labels"
+      ]
+    },
+    {
+      "id": "homs-khubziyya-halawa-display-and-packing-witnesses-2026-evidence",
+      "title": "أي صورة أو بطاقة محل مؤرخة تسمي الحلاوة الخبزية وتظهر طريقة عرضها؟",
+      "period": "recent",
+      "summary": "يصف رامي دويري ترتيب الحلاوة الخبزية في أبراج ملونة، ويشرح الصانع بدر الصفوة جانبًا من تحضيرها وتعبئتها.",
+      "next": "البحث عن بطاقة تجارية منشورة أو صورة مؤرخة تتيح مطابقة شكل العرض مع اسم الصنف عند البائع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-145596-rami-dwairi-khubziyya-conical-display",
+        "sana-2455412-badr-safwa-homs-halawa-thursday-april-2026"
+      ]
+    },
+    {
+      "id": "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief-evidence",
+      "title": "أي نصب تدمري مؤرخ يُظهر أداتَي الغزل في الموضع نفسه ويعين صاحبة الصورة بالنقش؟",
+      "period": "ancient",
+      "summary": "يسجل دليل المتحف المغزل وعود الألياف ضمن تمثيل تمّا التدمري. وتعين بطاقة النموذج اليد اليسرى موضعًا للأداتين.",
+      "next": "مضاهاة وصف الأيدي والنقوش في بطاقات مقتنيات مستقلة وتسجيل حدود كل وصف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "british-museum-arab-world-tamma-distaff-and-spindle",
+        "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata"
+      ]
     }
   ],
   "releases": [
@@ -67171,6 +69065,11 @@
       "edition": 45,
       "count": 25,
       "notes": "بدأت دفعة «ألفاظ الحرفة ومائدة البيت وأغاني المناسبات» بخمس وعشرين دراسة. تتتبع الشواهد مائدة عبد الحميد الدروبي وقاعة سامي الدروبي ومعرض غياث الأخرس في العراق وشهادة الصائغ أنطوان الأخرس. وتضيف الدفعة ألفاظًا من البيت والورشة وبطاقات عن تاريخ عرض المقتنيات وحفظ أوصاف المواد السمعية."
+    },
+    {
+      "edition": 46,
+      "count": 25,
+      "notes": "اكتملت دفعة «ألفاظ الحرفة ومائدة البيت وأغاني المناسبات» بخمسين دراسة. أضيفت وثائق لمعارض عون الدروبي وغياث الأخرس وشاهد مبكر لتسمية قاعة سامي الدروبي وتحقيق اسم الصائغ أنطوان بن زكي الأخرس. وتشمل الدفعة ألواح حمص الثلاثة من المتحف الأسترالي وقيود ري العاصي وألفاظ المطبخ والورش."
     }
   ]
 }
