@@ -315,7 +315,11 @@
       "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati",
       "homs-najah-saati-pharmacy-and-red-crescent-dispensary",
       "homs-dervishiyya-waterwheel-herzfeld-5125-5126",
-      "homs-herzfeld-general-views-3067-3811-3812"
+      "homs-herzfeld-general-views-3067-3811-3812",
+      "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
+      "alifba-september-1947-jamil-akhras-issue-holdings",
+      "homs-sewerage-municipal-divisions-and-general-company-1984-1990",
+      "homs-george-and-soubhi-mazloum-gibert-irrigation-1948"
     ],
     "sources": [
       "yaqut-homs",
@@ -720,7 +724,14 @@
       "homsonline-sarc-homs-1946-branch-1949-dispensary",
       "smithsonian-herzfeld-hims-waterwheels-darvishiyya-prints-30",
       "smithsonian-herzfeld-hims-general-views-neg3067-3811-3812",
-      "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+      "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building",
+      "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+      "dayan-syrian-press-scans-alif-ba-september-1947",
+      "dayan-microfilm-syrian-alif-ba-1944-1949",
+      "worldbank-homs-hama-1984-sewerage-companies-organization",
+      "arabfund-1990-homs-hama-sewerage-beneficiary-241-90",
+      "persee-gibert-homs-george-soubhi-mazloum-1948-interviews",
+      "persee-soubhi-mazloum-hydrologist-authority-afrin-1939"
     ],
     "questions": [
       "aboud-prints",
@@ -1014,7 +1025,11 @@
       "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati-evidence",
       "homs-najah-saati-pharmacy-and-red-crescent-dispensary-evidence",
       "homs-dervishiyya-waterwheel-herzfeld-5125-5126-evidence",
-      "homs-herzfeld-general-views-3067-3811-3812-evidence"
+      "homs-herzfeld-general-views-3067-3811-3812-evidence",
+      "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900-evidence",
+      "alifba-september-1947-jamil-akhras-issue-holdings-evidence",
+      "homs-sewerage-municipal-divisions-and-general-company-1984-1990-evidence",
+      "homs-george-and-soubhi-mazloum-gibert-irrigation-1948-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1300,7 +1315,13 @@
       "homs-mimas-riverside-recreation-from-travel-to-2001-map",
       "homs-mimas-two-level-norias-and-mill-tenure",
       "homs-orontes-river-mills-and-district-mill-counts",
-      "homs-family-mill-waqf-and-collection-records"
+      "homs-family-mill-waqf-and-collection-records",
+      "homs-droubi-zahrawi-orontes-irrigated-parcel-1890",
+      "homs-orontes-left-bank-wariyya-ghamayya-maaddas",
+      "orontes-norias-rastan-asharinah-count-and-functions",
+      "homs-orontes-irrigated-perimeters-sewage-plan-1984",
+      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013",
+      "homs-groundwater-series-2003-and-2007-2008-model-inputs"
     ],
     "sources": [
       "yaqut-homs",
@@ -1351,7 +1372,16 @@
       "jica-homs-treatment-plant-1998-capacity-table43",
       "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911",
       "gueno-homs-water-mills-river-and-district-counts",
-      "gueno-homs-family-mills-private-waqf-makki-folios"
+      "gueno-homs-family-mills-private-waqf-makki-folios",
+      "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+      "ifpo-boissiere-left-bank-three-intakes-figure15",
+      "atlas-orontes-ancient-canals-qusayr-and-rural-norias",
+      "worldbank-1984-homs-hama-sewerage-project-presentation-orontes-irrigation",
+      "worldbank-homs-hama-sewage-press-note-1984-05-24",
+      "ird-hydromed-acsad-abdallah-droubi-team-list",
+      "geoexpertise-orontes-atlas-droubi-shamali-2013-two-citations",
+      "wateralternatives-droubi-shamali-beirut-orontes-water-2013",
+      "wateralternatives-orontes-ghcs-water-levels-2003-2008"
     ],
     "questions": [
       "orontes-channels",
@@ -1393,7 +1423,13 @@
       "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence",
       "homs-mimas-two-level-norias-and-mill-tenure-evidence",
       "homs-orontes-river-mills-and-district-mill-counts-evidence",
-      "homs-family-mill-waqf-and-collection-records-evidence"
+      "homs-family-mill-waqf-and-collection-records-evidence",
+      "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence",
+      "homs-orontes-left-bank-wariyya-ghamayya-maaddas-evidence",
+      "orontes-norias-rastan-asharinah-count-and-functions-evidence",
+      "homs-orontes-irrigated-perimeters-sewage-plan-1984-evidence",
+      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013-evidence",
+      "homs-groundwater-series-2003-and-2007-2008-model-inputs-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1673,7 +1709,12 @@
       "upper-orontes-quaternary-terrace-staircase",
       "upper-orontes-shared-water-accounting-1994-1997",
       "qattina-lake-dimensions-baedeker-rail-view-1906",
-      "homs-qattina-dam-road-survey-1923"
+      "homs-qattina-dam-road-survey-1923",
+      "qattina-1932-shore-aerial-survey-ifpo-21546-21554",
+      "qattina-ifpo-21570-aerial-1939-project-records",
+      "qattina-najib-droubi-nasrallah-atallah-route-april-1890",
+      "qattina-three-canal-records-domestic-and-garden-area",
+      "qattina-tower-benchmark-brosse-van-berchem-1923"
     ],
     "sources": [
       "qattina-dam-ads",
@@ -1695,7 +1736,13 @@
       "escwa-bgr-orontes-shared-water-1994-annex",
       "un-escwa-orontes-regional-cooperation-2021",
       "baedeker-1906-homs-station-kattineh-page366",
-      "persee-digue-lac-homs-survey-1923"
+      "persee-digue-lac-homs-survey-1923",
+      "ifpo-qattina-lake-21546-aerial-1932-05-18",
+      "ifpo-qattina-lake-21554-aerial-1932-05-18",
+      "ifpo-qattina-21570-aerial-1939-03-14",
+      "atallah-droubi-abdulhamid-mustafa-husayni-1890-april-29",
+      "persee-boissiere-homs-gardens-1000ha-path-orchards",
+      "persee-brosse-qattina-tower-and-lake-level-1923-p235"
     ],
     "questions": [
       "qattina-dam-building-date",
@@ -1712,7 +1759,12 @@
       "upper-orontes-quaternary-terrace-staircase-evidence",
       "upper-orontes-shared-water-accounting-1994-1997-evidence",
       "qattina-lake-dimensions-baedeker-rail-view-1906-evidence",
-      "homs-qattina-dam-road-survey-1923-evidence"
+      "homs-qattina-dam-road-survey-1923-evidence",
+      "qattina-1932-shore-aerial-survey-ifpo-21546-21554-evidence",
+      "qattina-ifpo-21570-aerial-1939-project-records-evidence",
+      "qattina-najib-droubi-nasrallah-atallah-route-april-1890-evidence",
+      "qattina-three-canal-records-domestic-and-garden-area-evidence",
+      "qattina-tower-benchmark-brosse-van-berchem-1923-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -1869,7 +1921,8 @@
       "homs-salam-bakery-bab-hud-frontage",
       "homs-salam-bakery-workshop-and-window",
       "homs-bab-hud-bread-ratl-memory",
-      "bab-hud-house-shams-al-din-memory-threshold"
+      "bab-hud-house-shams-al-din-memory-threshold",
+      "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi"
     ],
     "sources": [
       "sana-bab-hud-walk",
@@ -1877,7 +1930,8 @@
       "syrmh-homs-scientific-school-elders-1912",
       "ottoman-homs-scientific-school-1914",
       "syria-tv-sawah-bab-hud-salam-bakery",
-      "sana-bab-hud-shams-al-din-memory-threshold-exhibit"
+      "sana-bab-hud-shams-al-din-memory-threshold-exhibit",
+      "gueno-duraffourd-1926-bab-hud-section1-canal-street"
     ],
     "questions": [
       "homs-hud-dreib-place-names",
@@ -1885,7 +1939,8 @@
       "homs-salam-bakery-bab-hud-frontage-evidence",
       "homs-salam-bakery-workshop-and-window-evidence",
       "homs-bab-hud-bread-ratl-memory-evidence",
-      "bab-hud-house-shams-al-din-memory-threshold-evidence"
+      "bab-hud-house-shams-al-din-memory-threshold-evidence",
+      "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi-evidence"
     ]
   },
   {
@@ -2020,7 +2075,9 @@
       "qadesh-louvre-cylinder-seal",
       "nebi-mend-plant-samples",
       "homs-banjakiya-nabi-mend-river-setting",
-      "homs-banjakiya-holiday-river-outings"
+      "homs-banjakiya-holiday-river-outings",
+      "tell-nebi-mend-archaeobotanical-charred-sample-chronology",
+      "tell-nebi-mend-animal-bones-sheep-goats-cattle-2015"
     ],
     "sources": [
       "oxford-nebi-mend-project",
@@ -2028,7 +2085,10 @@
       "bell-qadesh-route-1905",
       "bell-droubi-autograph",
       "syrmh-banjakiya-nabi-mend-catalogued-photo",
-      "ouruba-nebi-mend-banjakiya-orontes"
+      "ouruba-nebi-mend-banjakiya-orontes",
+      "oxford-tnm-archaeobotanical-survey-charred-plant-sequence",
+      "oxford-tnm-plant-management-and-consumption-project-overview",
+      "levant-grigson-tell-nebi-mend-domestic-fauna-2015"
     ],
     "questions": [
       "nebi-mend-estate-boundaries",
@@ -2036,7 +2096,9 @@
       "qadesh-seal-finds-inventory",
       "nebi-mend-plant-context",
       "homs-banjakiya-nabi-mend-river-setting-evidence",
-      "homs-banjakiya-holiday-river-outings-evidence"
+      "homs-banjakiya-holiday-river-outings-evidence",
+      "tell-nebi-mend-archaeobotanical-charred-sample-chronology-evidence",
+      "tell-nebi-mend-animal-bones-sheep-goats-cattle-2015-evidence"
     ]
   },
   {
@@ -2139,20 +2201,31 @@
       "homs-mimas-kornesh-hama-road-connection-2001",
       "homs-mimas-riverside-recreation-from-travel-to-2001-map",
       "homs-mimas-two-level-norias-and-mill-tenure",
-      "homs-orontes-river-mills-and-district-mill-counts"
+      "homs-orontes-river-mills-and-district-mill-counts",
+      "homs-gardens-edge-tree-lines-paths-boissiere",
+      "homs-orontes-left-bank-wariyya-ghamayya-maaddas",
+      "homs-main-canal-spring-maintenance-municipal-permission",
+      "homs-secondary-canal-work-meals-seeds-boissiere"
     ],
     "sources": [
       "bahiri-homs-arrival-1902",
       "homsonline-homs-city-map-2001",
       "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911",
-      "gueno-homs-water-mills-river-and-district-counts"
+      "gueno-homs-water-mills-river-and-district-counts",
+      "persee-boissiere-homs-gardens-1000ha-path-orchards",
+      "ifpo-boissiere-left-bank-three-intakes-figure15",
+      "ifpo-boissiere-canal-annual-maintenance-and-workers"
     ],
     "questions": [
       "bahiri-mimas-bridge-location",
       "homs-mimas-kornesh-hama-road-connection-2001-evidence",
       "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence",
       "homs-mimas-two-level-norias-and-mill-tenure-evidence",
-      "homs-orontes-river-mills-and-district-mill-counts-evidence"
+      "homs-orontes-river-mills-and-district-mill-counts-evidence",
+      "homs-gardens-edge-tree-lines-paths-boissiere-evidence",
+      "homs-orontes-left-bank-wariyya-ghamayya-maaddas-evidence",
+      "homs-main-canal-spring-maintenance-municipal-permission-evidence",
+      "homs-secondary-canal-work-meals-seeds-boissiere-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -3582,7 +3655,10 @@
       "homs-qusayr-rastan-return-conditions-index-2026",
       "homs-atassi-qusayr-six-millstones-1934",
       "abel-atassi-brothers-land-court-1886",
-      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal"
+      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal",
+      "homs-ayn-tannour-water-service-diagnosis-2022",
+      "qusayr-orontes-three-structures-canal-records-metrals",
+      "homs-irrigated-wheat-1987-procurement-price-and-area"
     ],
     "sources": [
       "isam-homs-agriculture-post-and-subdistricts-1308",
@@ -3596,7 +3672,11 @@
       "iom-homs-districts-conditions-of-return-round5-2026",
       "gueno-atassi-six-millstones-qusayr-purchase-1934",
       "gueno-abel-two-atassi-brothers-land-1886",
-      "mcphillips-upper-orontes-mills-survey-and-ayn-sakhneh"
+      "mcphillips-upper-orontes-mills-survey-and-ayn-sakhneh",
+      "gauff-icrc-ayn-tannour-assessment-march-2022",
+      "esfoundation-icrc-wathab-tannour-2022-completion-2024-report",
+      "atlas-orontes-ancient-canals-qusayr-and-rural-norias",
+      "wateralternatives-homs-irrigated-wheat-1987-napc-figure2"
     ],
     "questions": [
       "homs-qusayr-subdistrict-1308-to-1950-evidence",
@@ -3609,7 +3689,10 @@
       "homs-qusayr-rastan-return-conditions-index-2026-evidence",
       "homs-atassi-qusayr-six-millstones-1934-evidence",
       "abel-atassi-brothers-land-court-1886-evidence",
-      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal-evidence"
+      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal-evidence",
+      "homs-ayn-tannour-water-service-diagnosis-2022-evidence",
+      "qusayr-orontes-three-structures-canal-records-metrals-evidence",
+      "homs-irrigated-wheat-1987-procurement-price-and-area-evidence"
     ]
   },
   {
@@ -4164,16 +4247,19 @@
     "articles": [
       "hassia-industrial-housing-statement-2026",
       "tarif-morhaf-akhras-hassia-enterprise-listing",
-      "tarif-akhras-hassia-sugar-refinery-2010"
+      "tarif-akhras-hassia-sugar-refinery-2010",
+      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008"
     ],
     "sources": [
       "homsmd-hassia-housing-and-technology-mou-2026",
-      "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+      "syriadirectory-tarif-morhaf-akhras-hassia-listing",
+      "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008"
     ],
     "questions": [
       "hassia-industrial-housing-statement-2026-evidence",
       "tarif-morhaf-akhras-hassia-enterprise-listing-evidence",
-      "tarif-akhras-hassia-sugar-refinery-2010-evidence"
+      "tarif-akhras-hassia-sugar-refinery-2010-evidence",
+      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008-evidence"
     ]
   },
   {

@@ -2518,6 +2518,180 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-najib-qattina-atallah-april-1890",
+      "section": "places",
+      "text": "تذكر يوميات عطالله وصول مسألة أهل قطّينة إلى نجيب أفندي دروبي ونصر الله عطالله في قيد ٢٧ نيسان ١٨٩٠. يتطلب تعيين موضوع المسألة أصل المراسلة.",
+      "refs": [
+        "atallah-droubi-najib-1890"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُطلب أوراق وارد القائمقامية في أواخر نيسان ويُقابل الاسم بما تصرّح به عريضة القرية أو إحالة الملف.",
+        "question": "qattina-najib-droubi-nasrallah-atallah-route-april-1890-evidence",
+        "witnesses": [
+          {
+            "source": "atallah-droubi-najib-1890",
+            "type": "original",
+            "locator": "ص ١٩٨ المطبوعة، القيد ٣٢٢، ص ١٩٠ الرقمية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-najib-west-boundary-smbh2-108",
+      "section": "places",
+      "text": "تحيل قراءة غينو إلى أرض نجيب أفندي الدروبي عند الحد الغربي لقطعة مروية من العاصي، وأرض عمر الزهراوي في الحد الشرقي.",
+      "refs": [
+        "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع الصفحات ١٢٧–١٢٩ من سجل ٢، ويُنسخ تعريف كل طرف ووصف الحد كما رُسم في القيد.",
+        "question": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+            "type": "text",
+            "locator": "ص ٢٩٠ من الأطروحة، الحاشية ٢١٤؛ سجل ٢، وثيقة ١٠٨، ص ١٢٧–١٢٩"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-abdulkhalik-salim-court-1890-and-petition-1901",
+      "section": "people",
+      "profile": "abdulkhalik-droubi",
+      "text": "تورد غينو اسم عبد الخالق أفندي بن سليم في وثيقة المحكمة. ويظهر اسم عبد الخالق في عريضة ١٩٠١ المنسوبة إلى ابن سليم في نشرها. تظل المطابقة بين الشخصين معتمدة على قراءة الأصلين.",
+      "refs": [
+        "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+        "homs-petition-sanjak-1901"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُراجع الصفحات ١٢٧–١٢٩ من سجل ٢، ويُنسخ تعريف كل طرف ووصف الحد كما رُسم في القيد.",
+        "question": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+            "type": "text",
+            "locator": "ص ٢٩٠ من الأطروحة، الحاشية ٢١٤؛ سجل ٢، وثيقة ١٠٨، ص ١٢٧–١٢٩"
+          },
+          {
+            "source": "homs-petition-sanjak-1901",
+            "type": "text",
+            "locator": "صورة العريضة والترجمة وقائمة الأسماء المطابقة في النسخة المنشورة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-abdallah-najib-village-iltizam-smbh4-1900",
+      "section": "history",
+      "profile": "abdallah-bin-najib-droubi-1900-iltizam",
+      "text": "تحفظ إحالة ٢٦ حزيران ١٩٠٠ الصيغة عبد الله أفندي بن نجيب الدروبي وتورد رام العنز وBayt Ḥamīd في سياق الالتزام.",
+      "refs": [
+        "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب سند كل إحالة وتُراجع صيغ الاسم والصفة والموضع قبل ربط الاسمين في سجل الأشخاص.",
+        "question": "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+            "type": "text",
+            "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣؛ SMBH 4 وثيقة ٢ ص ٥–٦، وSMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-najib-1890-court-1892-village-1900-matching",
+      "section": "people",
+      "text": "ترد صيغة نجيب أفندي في يوميات عطالله وفي إحالة أرض سنة ١٨٩٠ وإحالة قرية سنة ١٨٩٢. ويحتاج وصل ذلك بالأب المسمى نجيب في قيد ١٩٠٠ إلى نص يعرفه صراحة.",
+      "refs": [
+        "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+        "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+        "atallah-droubi-najib-1890"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "يُطلب سند كل إحالة وتُراجع صيغ الاسم والصفة والموضع قبل ربط الاسمين في سجل الأشخاص.",
+        "question": "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+            "type": "text",
+            "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣؛ SMBH 4 وثيقة ٢ ص ٥–٦، وSMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢"
+          },
+          {
+            "source": "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+            "type": "text",
+            "locator": "ص ٢٩٠ من الأطروحة، الحاشية ٢١٤؛ سجل ٢، وثيقة ١٠٨، ص ١٢٧–١٢٩"
+          },
+          {
+            "source": "atallah-droubi-najib-1890",
+            "type": "text",
+            "locator": "ص ١٩٨ المطبوعة، القيد ٣٢٢، ص ١٩٠ الرقمية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-abdulhamid-bab-hud-canal-street-duraffourd",
+      "section": "places",
+      "profile": "abdulhamid-droubi",
+      "text": "تضع غينو دار عبد الحميد الدروبي على شارع الساقية في باب هود وتصف في إحالة مخطط ١٩٢٦ رسم قناة العاصي تحت الطريق.",
+      "refs": [
+        "gueno-duraffourd-1926-bab-hud-section1-canal-street"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب مخطط الدائرة الأولى، القسم الأول، وتُفهرس أسماء الشوارع ومواضع الرسم.",
+        "question": "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-duraffourd-1926-bab-hud-section1-canal-street",
+            "type": "text",
+            "locator": "ص ١٨١–١٨٢، الحاشية ١٧٤، دائرة ١، باب هود، القسم ١"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-abdallah-hydromed-name-and-2013-references",
+      "section": "history",
+      "profile": "abdallah-droubi-water-researcher",
+      "text": "يكتب فريق هيدروميد الاسم Droubi Abdallah. وينسب مرجعان إلى A. Droubi وO. Shamali إحالتين عن مياه العاصي سنة ٢٠١٣. تُطلب صفحتا العنوان لتثبيت مطابقة الإحالتين والاسم الكامل.",
+      "refs": [
+        "ird-hydromed-acsad-abdallah-droubi-team-list",
+        "geoexpertise-orontes-atlas-droubi-shamali-2013-two-citations",
+        "wateralternatives-droubi-shamali-beirut-orontes-water-2013"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُراجع فهارس المؤتمر وسجل الأكاديمية المائية للعثور على صفحتي العنوان وانتماء المؤلفين.",
+        "question": "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013-evidence",
+        "witnesses": [
+          {
+            "source": "ird-hydromed-acsad-abdallah-droubi-team-list",
+            "type": "text",
+            "locator": "ص ٧ الرقمية، جدول فريق أكساد العلمي، صف Droubi Abdallah"
+          },
+          {
+            "source": "geoexpertise-orontes-atlas-droubi-shamali-2013-two-citations",
+            "type": "text",
+            "locator": "ص ٤٦ الرقمية تحت الجدول ١، وص ٤٩ الرقمية في المراجع"
+          },
+          {
+            "source": "wateralternatives-droubi-shamali-beirut-orontes-water-2013",
+            "type": "text",
+            "locator": "ص ١٨ الرقمية، قائمة المراجع، مدخل Droubi and Shamali"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -4316,6 +4490,60 @@
             "source": "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman",
             "type": "text",
             "locator": "الفقرة الأولى، صفتا الرئيس والمدير التنفيذي السابق"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-jamil-original-alifba-september-1947-holdings",
+      "section": "history",
+      "profile": "jamil-akhras-agriculture-tour-1947",
+      "text": "يعين النقل العدد ٧٦١٤ في ٢٤ أيلول ١٩٤٧. ويذكر فهرس المسح أيلول ١٩٤٧، بينما يغطي فهرس الميكروفيلم المدة ١٩٤٤–١٩٤٩. وتبقى صفحة الخبر قيد البحث.",
+      "refs": [
+        "dayan-syrian-press-scans-alif-ba-september-1947",
+        "dayan-microfilm-syrian-alif-ba-1944-1949",
+        "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "يُبحث عن العدد برقم ٧٦١٤ وتاريخ ٢٤ أيلول ١٩٤٧ في نسخ الصحيفة المتاحة للعامة.",
+        "question": "alifba-september-1947-jamil-akhras-issue-holdings-evidence",
+        "witnesses": [
+          {
+            "source": "dayan-syrian-press-scans-alif-ba-september-1947",
+            "type": "text",
+            "locator": "ص ١، صف Alif Ba، دورية يومية"
+          },
+          {
+            "source": "dayan-microfilm-syrian-alif-ba-1944-1949",
+            "type": "text",
+            "locator": "ص ١، أول صف في جدول الصحف"
+          },
+          {
+            "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+            "type": "text",
+            "locator": "العدد ٧٦١٤ من «ألف باء» بحسب الحاشية ٢؛ خبر مؤرخ في ٢٣ أيلول"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-tarif-brazil-2008-sugar-and-equipment",
+      "section": "history",
+      "profile": "tarif-akhras-sugar-refinery-2010",
+      "text": "يسمي خبر التجارة طريف الأخرس مستقبِلًا للبعثة لمصلحة شركته، ويذكر السكر وتجهيزات المصفاة من البرازيل. ويفرد الخبر زيارة مستقلة إلى المصفاة الوطنية.",
+      "refs": [
+        "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع النشرات العامة للغرفة التجارية العربية البرازيلية وملفات معرض الصناعة المؤرخة.",
+        "question": "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008-evidence",
+        "witnesses": [
+          {
+            "source": "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008",
+            "type": "text",
+            "locator": "الفقرات الأربع الأولى، اسما المنشأتين واستقبال طريف الأخرس للبعثة"
           }
         ]
       }

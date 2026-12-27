@@ -1363,5 +1363,65 @@
     },
     "synthesis": "يعيد الفهرس عرض بيانات مترابطة. ويُطلب أصل القيد لتحديد صاحب كل صيغة.",
     "followup": "shafiq-and-mohamad-akhras-french-company-register-name-forms-evidence"
+  },
+  {
+    "id": "qattina-21546-21554-two-vertical-aerial-records",
+    "title": "صورتان لشاطئ قطّينة في ١٨ أيار ١٩٣٢",
+    "question": "أين خريطة خط الرحلة الجوية في ١٨ أيار ١٩٣٢ التي تعين موضعي الصورتين 21546 و21554؟",
+    "left": {
+      "source": "ifpo-qattina-lake-21546-aerial-1932-05-18",
+      "finding": "تظهر حافة ممتدة إلى جانب الصورة الأيمن."
+    },
+    "right": {
+      "source": "ifpo-qattina-lake-21554-aerial-1932-05-18",
+      "finding": "تمتد حافة أخرى على جانب الصورة ويختلف شكلها العام."
+    },
+    "synthesis": "يحفظ مصدر كل لقطة رقمها وموضعها في الفهرس، ويُطلب تعيين السطح المشترك بمطابقة المعالم على الخريطة.",
+    "followup": "qattina-1932-shore-aerial-survey-ifpo-21546-21554-evidence"
+  },
+  {
+    "id": "najib-droubi-diary-and-court-1890-names",
+    "title": "نجيب الدروبي في يوميات عطالله وقراءة سجل المحكمة",
+    "question": "ما صيغة حدود القطعة في الوثيقة ١٠٨ وما منطوق الحكم فيها؟",
+    "left": {
+      "source": "atallah-droubi-najib-1890",
+      "finding": "يسمي قيد نيسان نجيب أفندي دروبي في مسألة أهل قطّينة."
+    },
+    "right": {
+      "source": "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+      "finding": "تسمي غينو نجيب أفندي الدروبي في حد قطعة مروية غربًا."
+    },
+    "synthesis": "تثبت كل إحالة سياقها الخاص بالاسم، ويحتاج إثبات الهوية المشتركة إلى سند يقرن الموضعين أو يورد اسم الأب أو الصفة.",
+    "followup": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence"
+  },
+  {
+    "id": "alifba-jamil-akhras-1947-catalogue-scan-and-microfilm",
+    "title": "فهرسا حفظ «ألف باء» في أيلول ١٩٤٧",
+    "question": "ما رقم صفحة خبر جولة جميل الأخرس في العدد ٧٦١٤ من «ألف باء»؟",
+    "left": {
+      "source": "dayan-syrian-press-scans-alif-ba-september-1947",
+      "finding": "يحدد فهرس المسح شهر أيلول ضمن الموجودات."
+    },
+    "right": {
+      "source": "dayan-microfilm-syrian-alif-ba-1944-1949",
+      "finding": "تعين القائمة مدى ميكروفيلم الصحيفة من ١٩٤٤ إلى ١٩٤٩."
+    },
+    "synthesis": "تعيّن الحاشية المطلوبة العدد ٧٦١٤، والرجوع إلى صور العدد لازم لرقم الصفحة وصيغة الصفة الوظيفية.",
+    "followup": "alifba-september-1947-jamil-akhras-issue-holdings-evidence"
+  },
+  {
+    "id": "tarif-akhras-sugar-2008-plans-and-2010-production",
+    "title": "تجهيز معمل الأخرس وإعلان تشغيله في خبرين",
+    "question": "أي كشف شحن أو عقد توريد يثبت تاريخ إدخال معدات المعمل إلى حمص؟",
+    "left": {
+      "source": "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008",
+      "finding": "يصف خبر ٢٠٠٨ زيارة تجهيزات المشروع وأهداف الإنتاج."
+    },
+    "right": {
+      "source": "reuters-akhras-hassia-sugar-output-sep2010",
+      "finding": "ينقل خبر ٢٠١٠ تصريح بدء إنتاج المعمل."
+    },
+    "synthesis": "يؤرخ كل خبر مرحلة من إقامة المعمل. وتحتاج كميات إنتاج المواسم الأولى إلى سجل المصنع أو الإحصاءات الصناعية.",
+    "followup": "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008-evidence"
   }
 ]

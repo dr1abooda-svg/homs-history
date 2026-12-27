@@ -562,6 +562,31 @@
         "kind": "record",
         "source": "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
         "info": "تنسب رواية السوق تبديل رصف ممر سوق القوافة في جوار النوري إلى زمن عبد الحميد الدروبي. وتحتاج النسبة إلى اسم المشروع في محضر البلدية."
+      },
+      {
+        "kind": "record",
+        "source": "atallah-droubi-najib-1890",
+        "info": "تذكر يوميات عطالله وصول مسألة أهل قطّينة إلى نجيب أفندي دروبي ونصر الله عطالله في قيد ٢٧ نيسان ١٨٩٠. يتطلب تعيين موضوع المسألة أصل المراسلة."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+        "info": "تحيل قراءة غينو إلى أرض نجيب أفندي الدروبي عند الحد الغربي لقطعة مروية من العاصي، وأرض عمر الزهراوي في الحد الشرقي."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+        "info": "تحفظ إحالة ٢٦ حزيران ١٩٠٠ الصيغة عبد الله أفندي بن نجيب الدروبي وتورد رام العنز وBayt Ḥamīd في سياق الالتزام."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-duraffourd-1926-bab-hud-section1-canal-street",
+        "info": "تضع غينو دار عبد الحميد الدروبي على شارع الساقية في باب هود وتصف في إحالة مخطط ١٩٢٦ رسم قناة العاصي تحت الطريق."
+      },
+      {
+        "kind": "record",
+        "source": "ird-hydromed-acsad-abdallah-droubi-team-list",
+        "info": "يكتب فريق هيدروميد الاسم Droubi Abdallah. وينسب مرجعان إلى A. Droubi وO. Shamali إحالتين عن مياه العاصي سنة ٢٠١٣. تُطلب صفحتا العنوان لتثبيت مطابقة الإحالتين والاسم الكامل."
       }
     ],
     "articles": [
@@ -639,7 +664,12 @@
       "khalid-mosque-building-funding-sulayman-and-foundation",
       "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
       "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
-      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods"
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
+      "qattina-najib-droubi-nasrallah-atallah-route-april-1890",
+      "homs-droubi-zahrawi-orontes-irrigated-parcel-1890",
+      "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
+      "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
+      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013"
     ],
     "see": []
   },
@@ -991,6 +1021,16 @@
         "kind": "record",
         "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
         "info": "تذكر اليوميات الدعوة إلى عيد مار إليان والانتقال إلى المشرفة وحمص، وتربط المناسبة بذاكرة شفيق قرية الأخرس."
+      },
+      {
+        "kind": "record",
+        "source": "dayan-syrian-press-scans-alif-ba-september-1947",
+        "info": "يعين النقل العدد ٧٦١٤ في ٢٤ أيلول ١٩٤٧. ويذكر فهرس المسح أيلول ١٩٤٧، بينما يغطي فهرس الميكروفيلم المدة ١٩٤٤–١٩٤٩. وتبقى صفحة الخبر قيد البحث."
+      },
+      {
+        "kind": "record",
+        "source": "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008",
+        "info": "يسمي خبر التجارة طريف الأخرس مستقبِلًا للبعثة لمصلحة شركته، ويذكر السكر وتجهيزات المصفاة من البرازيل. ويفرد الخبر زيارة مستقلة إلى المصفاة الوطنية."
       }
     ],
     "articles": [
@@ -1044,7 +1084,9 @@
       "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983",
       "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation",
       "shafiq-and-mohamad-akhras-french-company-register-name-forms",
-      "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair"
+      "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair",
+      "alifba-september-1947-jamil-akhras-issue-holdings",
+      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008"
     ],
     "see": []
   },

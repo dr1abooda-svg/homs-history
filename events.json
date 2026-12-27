@@ -2775,5 +2775,62 @@
     "article": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957",
     "question": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957-evidence",
     "description": "يضع المنشور التنصيب في الكاتدرائية بعد انتخاب المجمع."
+  },
+  {
+    "id": "qattina-survey-flight-1932-05-18",
+    "title": "التقاط صور جوية لبحيرة قطّينة",
+    "date": "١٨ أيار ١٩٣٢",
+    "iso": "1932-05-18",
+    "sort": 1932,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "تعيين لقطتين مستقلتين من رحلة التصوير الجوي قبل تعيين امتداد الشاطئ",
+    "source": "ifpo-qattina-lake-21546-aerial-1932-05-18",
+    "where": "بحيرة قطّينة",
+    "places": [
+      "lake-qattina"
+    ],
+    "article": "qattina-1932-shore-aerial-survey-ifpo-21546-21554",
+    "question": "qattina-1932-shore-aerial-survey-ifpo-21546-21554-evidence",
+    "description": "تتفق بطاقتا Ifpo 21546 وIfpo 21554 على تاريخ اللقطتين."
+  },
+  {
+    "id": "qattina-survey-flight-1939-03-14",
+    "title": "التقاط الصورة الجوية Ifpo 21570 لسد بحيرة حمص",
+    "date": "١٤ آذار ١٩٣٩",
+    "iso": "1939-03-14",
+    "sort": 1939,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "water",
+    "topic": "ربط تاريخ الالتقاط بسجل مشروع الري قبل تأريخ ما تُظهره الصورة",
+    "source": "ifpo-qattina-21570-aerial-1939-03-14",
+    "where": "بحيرة قطّينة",
+    "places": [
+      "lake-qattina"
+    ],
+    "article": "qattina-ifpo-21570-aerial-1939-project-records",
+    "question": "qattina-ifpo-21570-aerial-1939-project-records-evidence",
+    "description": "تحمل بطاقة الصورة الجوية العمودية تاريخ الالتقاط."
+  },
+  {
+    "id": "homs-court-droubi-zahrawi-irrigated-parcel-1890-08-19",
+    "title": "سجل الدعوى المتصلة بقطعة مروية من العاصي",
+    "date": "١٩ آب ١٨٩٠",
+    "iso": "1890-08-19",
+    "sort": 1890,
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "water",
+    "topic": "إعادة قراءة حدود الأرض والتمييز بين طرف القضية وصاحب الحد المجاور",
+    "source": "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
+    "where": "العاصي",
+    "places": [
+      "orontes"
+    ],
+    "article": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890",
+    "question": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence",
+    "description": "تربط غينو تاريخ الوثيقة ١٠٨ بحدود القطعة وأسماء الأطراف والجيران."
   }
 ]

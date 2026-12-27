@@ -140,7 +140,8 @@
       "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71",
       "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
       "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
-      "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving"
+      "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+      "gueno-duraffourd-1926-bab-hud-section1-canal-street"
     ],
     "places": [
       "homs",
@@ -169,7 +170,8 @@
       "khalid-mosque-building-funding-sulayman-and-foundation",
       "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
       "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
-      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods"
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
+      "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -246,14 +248,16 @@
     "relation": "يعرّفه ناشر العريضة بأنه ابن سليم آغا وأخو عبد الحميد. تُطلب صورة الختم وقيد مستقل للقرابة.",
     "refs": [
       "homs-petition-sanjak-1901",
-      "boa-homs-sanjak-petition-dh-mkt-2540-117-1"
+      "boa-homs-sanjak-petition-dh-mkt-2540-117-1",
+      "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890"
     ],
     "places": [
       "homs"
     ],
     "articles": [
       "homs-sanjak-petition-1901",
-      "droubi-three-name-block-sanjak-petition-1901"
+      "droubi-three-name-block-sanjak-petition-1901",
+      "homs-droubi-zahrawi-orontes-irrigated-parcel-1890"
     ],
     "events": [
       "homs-sanjak-petition-date"
@@ -1491,13 +1495,17 @@
     "refs": [
       "ird-droubi-sindyaneh-hydrology-1998",
       "ird-sindyaneh-reservoir-sheet",
-      "aub-abdallah-droubi-water-policy-study"
+      "aub-abdallah-droubi-water-policy-study",
+      "ird-hydromed-acsad-abdallah-droubi-team-list",
+      "geoexpertise-orontes-atlas-droubi-shamali-2013-two-citations",
+      "wateralternatives-droubi-shamali-beirut-orontes-water-2013"
     ],
     "places": [
       "assy-sindyaneh-reservoir"
     ],
     "articles": [
-      "abdallah-droubi-sindyaneh-1998"
+      "abdallah-droubi-sindyaneh-1998",
+      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013"
     ],
     "events": [
       "sindyaneh-lund-hydrology-1998"
@@ -1517,13 +1525,16 @@
     "refs": [
       "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
       "syrmh-alifba-syrian-american-experts-1947",
-      "syrmh-homs-food-and-fuel-minister-1947"
+      "syrmh-homs-food-and-fuel-minister-1947",
+      "dayan-syrian-press-scans-alif-ba-september-1947",
+      "dayan-microfilm-syrian-alif-ba-1944-1949"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "jamil-akhras-homs-agriculture-tour-1947"
+      "jamil-akhras-homs-agriculture-tour-1947",
+      "alifba-september-1947-jamil-akhras-issue-holdings"
     ],
     "events": [
       "homs-agriculture-delegation-1947"
@@ -1766,13 +1777,15 @@
     "relation": "يُوثّق نشاطه الصناعي المعلن في حسياء، وتُسند مسائل صلته بأصحاب الأسماء الأقدم إلى قيود مستقلة عند توفرها.",
     "articles": [
       "tarif-akhras-hassia-sugar-refinery-2010",
-      "tarif-morhaf-akhras-hassia-enterprise-listing"
+      "tarif-morhaf-akhras-hassia-enterprise-listing",
+      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008"
     ],
     "refs": [
       "alkhaleej-reuters-akhras-sugar-feb2010",
       "reuters-akhras-hassia-sugar-output-sep2010",
       "manhom-hassia-middle-east-sugar-register",
-      "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+      "syriadirectory-tarif-morhaf-akhras-hassia-listing",
+      "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008"
     ],
     "events": [
       "hassia-middle-east-sugar-output-sep-2010"
@@ -2515,6 +2528,28 @@
     "places": [
       "homs",
       "khalid-mosque"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "abdallah-bin-najib-droubi-1900-iltizam",
+    "name": "عبد الله أفندي بن نجيب الدروبي، قيد ١٩٠٠",
+    "aliases": [
+      "عبد الله بن نجيب الدروبي"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "تنقل غينو اسمه وصفة الالتزام عن وثيقة محكمة حمص ٢ من السجل ٤، المؤرخة في ٢٦ حزيران ١٩٠٠.",
+    "relation": "يقتصر ضبط اسم الأب على ما أورده نقل الوثيقة، ويحتاج تعيين هويته في قيود أخرى إلى سند يسمّيه بصفة صريحة.",
+    "refs": [
+      "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam"
+    ],
+    "articles": [
+      "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900"
+    ],
+    "places": [
+      "homs"
     ],
     "events": [],
     "links": []

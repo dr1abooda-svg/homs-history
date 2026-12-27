@@ -1,6 +1,66 @@
 {
   "visuals": [
     {
+      "id": "qattina-ifpo-21546",
+      "title": "بحيرة حمص في الصورة الجوية العمودية Ifpo 21546",
+      "date": "١٨ أيار ١٩٣٢",
+      "source": "ifpo-qattina-lake-21546-aerial-1932-05-18",
+      "place": "lake-qattina",
+      "article": "qattina-1932-shore-aerial-survey-ifpo-21546-21554",
+      "kind": "صورة جوية مرخّصة",
+      "period": "mandate",
+      "note": "لقطة عمودية ينعطف فيها الشاطئ من أعلى الصورة إلى جانبها الأيمن، وتظهر على الماء خطوط فاتحة.",
+      "image": {
+        "path": "assets/qattina-ifpo-21546.jpg",
+        "width": 2104,
+        "height": 1617,
+        "alt": "لقطة عمودية ينعطف فيها الشاطئ من أعلى الصورة إلى جانبها الأيمن، وتظهر على الماء خطوط فاتحة.",
+        "credit": "صور جيش المشرق، المعهد الفرنسي للشرق الأدنى Ifpo وتحالف ALIPH، الصورة Ifpo 21546. نُقلت من ويكيميديا كومنز من دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ifpo_21546_Syrie,_gouvernorat_de_Homs,_lac_de_Homs,_vue_a%C3%A9rienne_verticale.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+      }
+    },
+    {
+      "id": "qattina-ifpo-21554",
+      "title": "الصورة الجوية Ifpo 21554 للشاطئ في سلسلة بحيرة حمص",
+      "date": "١٨ أيار ١٩٣٢",
+      "source": "ifpo-qattina-lake-21554-aerial-1932-05-18",
+      "place": "lake-qattina",
+      "article": "qattina-1932-shore-aerial-survey-ifpo-21546-21554",
+      "kind": "صورة جوية مرخّصة",
+      "period": "mandate",
+      "note": "لقطة عمودية تُظهر حافة الشاطئ على الجانب الأيمن من الصورة، والماء في المساحة الأوسع إلى اليسار.",
+      "image": {
+        "path": "assets/qattina-ifpo-21554.jpg",
+        "width": 2128,
+        "height": 1600,
+        "alt": "لقطة عمودية تُظهر حافة الشاطئ على الجانب الأيمن من الصورة، والماء في المساحة الأوسع إلى اليسار.",
+        "credit": "صور جيش المشرق، المعهد الفرنسي للشرق الأدنى Ifpo وتحالف ALIPH، الصورة Ifpo 21554. نُقلت من ويكيميديا كومنز من دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ifpo_21554_Syrie,_gouvernorat_de_Homs,_lac_de_Homs,_vue_a%C3%A9rienne_verticale.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+      }
+    },
+    {
+      "id": "qattina-ifpo-21570",
+      "title": "الصورة الجوية Ifpo 21570 في سلسلة قطّينة المؤرخة في آذار ١٩٣٩",
+      "date": "١٤ آذار ١٩٣٩",
+      "source": "ifpo-qattina-21570-aerial-1939-03-14",
+      "place": "lake-qattina",
+      "article": "qattina-ifpo-21570-aerial-1939-project-records",
+      "kind": "صورة جوية مرخّصة",
+      "period": "mandate",
+      "note": "لقطة عمودية تُظهر طريقًا عريضًا عند حافة مسطح الماء ومجموعة مبانٍ عند منعطفه.",
+      "image": {
+        "path": "assets/qattina-ifpo-21570.jpg",
+        "width": 2116,
+        "height": 1596,
+        "alt": "لقطة عمودية تُظهر طريقًا عريضًا عند حافة مسطح الماء ومجموعة مبانٍ عند منعطفه.",
+        "credit": "صور جيش المشرق، المعهد الفرنسي للشرق الأدنى Ifpo وتحالف ALIPH، الصورة Ifpo 21570. نُقلت من ويكيميديا كومنز من دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ifpo_21570_Syrie,_gouvernorat_de_Homs,_barrage_de_Homs,_vue_a%C3%A9rienne_verticale.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+      }
+    },
+    {
       "id": "homs-umm-zunnar-plaque-dosseman-3154",
       "title": "لوحة تجديد أم الزنار سنة ١٩٦٦ في صورة دوسمان",
       "date": "١٤ أيلول ٢٠٠٨ لتاريخ الصورة بحسب قيد الملف",
