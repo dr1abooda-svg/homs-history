@@ -898,5 +898,50 @@
     },
     "synthesis": "يسند كل قيد تاريخ وثيقة أو مجموعة وثائق. تقابل المذكرة بأوراق التنفيذ لضبط التسلسل.",
     "followup": "homs-tripoli-retrocession-price-note-february-1922-evidence"
+  },
+  {
+    "id": "homs-city-count-and-governorate-map-2004",
+    "title": "رقم مدينة حمص ورقم المحافظة في تعداد ٢٠٠٤",
+    "question": "أي القرى والمحلات تُكوّن الفرق بين مدينة حمص وناحية المركز في جدول ٢٠٠٤؟",
+    "left": {
+      "source": "popstat-cbs-homs-census-hierarchy-2004",
+      "finding": "يورد الجدول ٦٥٢٬٦٠٩ لمدينة حمص، ويعين مستويات المركز والمحافظة."
+    },
+    "right": {
+      "source": "acaps-homs-2004-density-map-regional-analysis-2013",
+      "finding": "تعرض الخريطة الكثافة في النطاق الإقليمي وينقل التقرير ١٬٥٢٩٬٤٠٢ للمحافظة."
+    },
+    "synthesis": "يحفظ كل رقم مستوى في تعداد واحد. الرسوم التي تقارن السكان تحتاج إلى تسمية ذلك المستوى.",
+    "followup": "homs-census-2004-city-district-governorate-units-evidence"
+  },
+  {
+    "id": "tarin-1950-census-and-1952-administrative-table",
+    "title": "تارين في إحصاء ١٩٥٠ وجدول ١٩٥٢",
+    "question": "هل كانت خربة تين نور مركز ناحية تارين أيضًا عند إحصاء سنة ١٩٥٠؟",
+    "left": {
+      "source": "syrmh-homs-villages-1950-census-tables",
+      "finding": "يحصر الإحصاء تارين ضمن النواحي ويورد عدد قراها."
+    },
+    "right": {
+      "source": "aco-homs-tarin-hamlets-gazetteer-page49",
+      "finding": "يسجل الجدول خربة تين نور مركزًا إداريًا وقرية تارين في بند مستقل."
+    },
+    "synthesis": "تتيح مطابقة القوائم مراجعة عدد القرى وكيفية عد التوابع بحسب الوثيقتين.",
+    "followup": "tarin-subdistrict-gazetteer-and-1950-census-evidence"
+  },
+  {
+    "id": "musharrfa-droubi-testimony-and-land-reform-list",
+    "title": "ذكر الدروبي في شهادة المشرفة وقائمة الإصلاح الزراعي",
+    "question": "هل توجد حجة مؤرخة قرب منتصف القرن التاسع عشر تسمي صاحب الأرض المنسوبة إلى الدروبي؟",
+    "left": {
+      "source": "zmo-musharrfa-droubi-unnamed-oral-record",
+      "finding": "قصة مدونة سنة ١٩٨٥ تسمي الأسرة دون فرد بعينه في وصف الملكية الماضية."
+    },
+    "right": {
+      "source": "homs-land-reform-names",
+      "finding": "قائمة لاحقة تربط أسماء أشخاص بقرى تحت أحكام الإصلاح الزراعي."
+    },
+    "synthesis": "يطلب قيد من زمن الملكية المنسوبة لتعيين الشخص والقطعة في رواية المشرفة.",
+    "followup": "droubi-name-musharrfa-oral-land-account-evidence"
   }
 ]

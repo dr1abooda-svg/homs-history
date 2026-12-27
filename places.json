@@ -279,7 +279,11 @@
       "homs-seville-landscape-memory-ibn-jubayr",
       "homs-forklos-eastern-route-survey-1929-1930",
       "homs-akkari-western-rail-alignment-reconstruction",
-      "homs-rail-lengths-comparison-2000-2024"
+      "homs-rail-lengths-comparison-2000-2024",
+      "homs-census-2004-city-district-governorate-units",
+      "ayn-al-nasr-tall-omari-university-bus-2026",
+      "homs-2014-displacement-direction-escwa-estimates",
+      "homs-farm-products-central-and-rural-wholesale-markets"
     ],
     "sources": [
       "yaqut-homs",
@@ -651,7 +655,11 @@
       "sheikho-jubayr-hims-seville-comparison",
       "diplomatic-1sl500-homs-forklos-profiles-1929",
       "lengiprotrans-homs-akkari-reconstruction",
-      "insightsyria-homs-rail-length-series-2000-2024"
+      "insightsyria-homs-rail-length-series-2000-2024",
+      "popstat-cbs-homs-census-hierarchy-2004",
+      "ouruba-homs-ayn-al-nasr-university-transport-2026",
+      "escwa-homs-2014-displacement-origin-and-destination",
+      "escwa-homs-farm-marketing-wholesale-2019"
     ],
     "questions": [
       "aboud-prints",
@@ -909,7 +917,11 @@
       "homs-seville-landscape-memory-ibn-jubayr-evidence",
       "homs-forklos-eastern-route-survey-1929-1930-evidence",
       "homs-akkari-western-rail-alignment-reconstruction-evidence",
-      "homs-rail-lengths-comparison-2000-2024-evidence"
+      "homs-rail-lengths-comparison-2000-2024-evidence",
+      "homs-census-2004-city-district-governorate-units-evidence",
+      "ayn-al-nasr-tall-omari-university-bus-2026-evidence",
+      "homs-2014-displacement-direction-escwa-estimates-evidence",
+      "homs-farm-products-central-and-rural-wholesale-markets-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1022,15 +1034,18 @@
     "description": "علامة تمثيليّة للحيّ في الدليل المعاصر، وترد في التقرير حاراته وطرق سوقه.",
     "articles": [
       "baba-amr-market",
-      "homs-inshaat-well-neighborhood-water-service-2025"
+      "homs-inshaat-well-neighborhood-water-service-2025",
+      "homs-baalba-baba-amr-former-villages-city-growth"
     ],
     "sources": [
       "un-baba-amr",
-      "sana-homs-inshaat-well-reopened-2279211"
+      "sana-homs-inshaat-well-reopened-2279211",
+      "aita-homs-incorporated-villages-historical-social-2021"
     ],
     "questions": [
       "baba-amr-boundaries",
-      "homs-inshaat-well-neighborhood-water-service-2025-evidence"
+      "homs-inshaat-well-neighborhood-water-service-2025-evidence",
+      "homs-baalba-baba-amr-former-villages-city-growth-evidence"
     ],
     "area": "city",
     "precision": "نقطة تمثّل الحيّ بحسب الدليل المعاصر. لا ترسم حدوده."
@@ -3204,18 +3219,26 @@
     "articles": [
       "qaryatayn-district-office-swap-1925-1926",
       "homs-census-1950-occupied-homes-ratios",
-      "homs-subdistricts-1904"
+      "homs-subdistricts-1904",
+      "qaryatayn-mar-elian-excavations-2001-2003",
+      "qaryatayn-mar-elian-community-feast-2006",
+      "qaryatayn-palmyra-unpaved-roads-homs-1950"
     ],
     "sources": [
       "syrmh-qaryatayn-jisr-governor-swap-correction-1925",
       "syrmh-qaryatayn-appointment-141-1926",
       "syrmh-homs-villages-1950-census-tables",
-      "ottoman-homs-two-subdistricts-1904"
+      "ottoman-homs-two-subdistricts-1904",
+      "loosley-finneran-qaryatayn-excavation-2001-2003",
+      "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
     ],
     "questions": [
       "qaryatayn-district-office-swap-1925-1926-evidence",
       "homs-census-1950-occupied-homes-ratios-evidence",
-      "homs-census-1904-coverage"
+      "homs-census-1904-coverage",
+      "qaryatayn-mar-elian-excavations-2001-2003-evidence",
+      "qaryatayn-mar-elian-community-feast-2006-evidence",
+      "qaryatayn-palmyra-unpaved-roads-homs-1950-evidence"
     ]
   },
   {
@@ -3531,6 +3554,194 @@
       "tripoli-mina-homs-rail-and-port-urban-edge-evidence",
       "tripoli-rail-terminal-architecture-survey-2019-evidence",
       "tripoli-homs-matson-negative-02130-caption-evidence"
+    ]
+  },
+  {
+    "id": "deir-baalba-historic-village",
+    "name": "دير بعلبة",
+    "aliases": [
+      "دير بعلة"
+    ],
+    "kind": "قرية تاريخية وحيّ",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تصف شهادة ١٩٨٥ السكن والمدارس وبعض مسارات الذهاب إلى حمص، وترد دير بعلبة ضمن المجال الحضري في دراسة لاحقة.",
+    "precision": "تسمية موضع موثقة. تحديد حدود القرية السابقة والحي في كل تاريخ يحتاج إلى خريطة.",
+    "articles": [
+      "deir-baalba-homs-residence-kanaan-1985",
+      "deir-baalba-school-stages-kanaan-1985",
+      "deir-baalba-mud-houses-and-roof-repair-1985"
+    ],
+    "sources": [
+      "zmo-diab-kanaan-deir-baalba-interview-1985",
+      "aita-homs-incorporated-villages-historical-social-2021"
+    ],
+    "questions": [
+      "deir-baalba-homs-residence-kanaan-1985-evidence",
+      "deir-baalba-school-stages-kanaan-1985-evidence",
+      "deir-baalba-mud-houses-and-roof-repair-1985-evidence"
+    ]
+  },
+  {
+    "id": "eastern-damina-homs",
+    "name": "الدمينة الشرقية",
+    "aliases": [
+      "الدمنة الشرقية"
+    ],
+    "kind": "قرية وشبكة عمل",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تصف شهادة منشورة تنقل موظفين من القرية إلى حمص وتداول إنتاج السجاد عبر الوحدة الإرشادية ومديرية المدينة.",
+    "precision": "موضع مسمى في الشهادة. طريق النقل ومكان الوقوف قيد المقابلة.",
+    "articles": [
+      "eastern-damina-workday-commute-and-residence",
+      "eastern-damina-carpet-sales-through-homs-directorate"
+    ],
+    "sources": [
+      "zmo-eastern-damina-daily-commute-account",
+      "zmo-eastern-damina-carpet-workshop-homs-distribution"
+    ],
+    "questions": [
+      "eastern-damina-workday-commute-and-residence-evidence",
+      "eastern-damina-carpet-sales-through-homs-directorate-evidence"
+    ]
+  },
+  {
+    "id": "tall-shannan-homs",
+    "name": "تل شنان",
+    "aliases": [
+      "تلشنان"
+    ],
+    "kind": "قرية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يربط وصف منشور عن القرية بين حركة السكان وشروط العمل والزراعة خلال القرن العشرين.",
+    "precision": "موضع مسمى في شهادة. حدود التعداد وشبكة الطرق في زمنها تحتاجان إلى خريطة.",
+    "articles": [
+      "tall-shannan-urban-employment-and-village-residence"
+    ],
+    "sources": [
+      "zmo-tall-shannan-khaddour-employment-and-water"
+    ],
+    "questions": [
+      "tall-shannan-urban-employment-and-village-residence-evidence"
+    ]
+  },
+  {
+    "id": "ayn-al-nasr-homs",
+    "name": "عين النسر",
+    "aliases": [
+      "عين ظاط"
+    ],
+    "kind": "قرية ومركز ناحية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يربط نص نبيل سليمان التسميتين، ويصف تقرير حديث حافلة تربط القرية وتل عمري بمدينة حمص.",
+    "precision": "وحدة التعداد وموضع القرية موثقَان في الجدول. مسارات الحافلة ونقاط وقوفها تحتاج إلى خريطة تشغيل.",
+    "articles": [
+      "ayn-al-nasr-tall-omari-university-bus-2026",
+      "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood"
+    ],
+    "sources": [
+      "ouruba-homs-ayn-al-nasr-university-transport-2026",
+      "faisal-nabil-sulaiman-ayn-zat-early-homes",
+      "syrmh-homs-villages-1950-census-tables",
+      "popstat-cbs-homs-census-hierarchy-2004"
+    ],
+    "questions": [
+      "ayn-al-nasr-tall-omari-university-bus-2026-evidence",
+      "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood-evidence"
+    ]
+  },
+  {
+    "id": "qaryatayn-mar-elian-monastery",
+    "name": "دير مار إليان الشرقي في القريتين",
+    "aliases": [
+      "Dayr Mar Elian al-Sharqi"
+    ],
+    "kind": "موقع أثري ومؤسسة دينية",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تعيّن تقارير التنقيب الدير في القريتين وتسجل رسالة سنة ٢٠٠٦ نشاطًا مجتمعيًا في الجزء الشمالي.",
+    "precision": "اسم الموقع متحقق من تقارير الحفر. حدود مجال التنقيب والملحقات موضع مقارنة.",
+    "articles": [
+      "qaryatayn-mar-elian-excavations-2001-2003",
+      "qaryatayn-mar-elian-community-feast-2006",
+      "qaryatayn-wadi-al-ayn-canals-and-monastery-well"
+    ],
+    "sources": [
+      "loosley-finneran-qaryatayn-excavation-2001-2003",
+      "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
+      "cbrl-2003-mar-elian-survey-and-aerial-well",
+      "syrcathoms-qaryatayn-mar-elian-springs"
+    ],
+    "questions": [
+      "qaryatayn-mar-elian-excavations-2001-2003-evidence",
+      "qaryatayn-mar-elian-community-feast-2006-evidence",
+      "qaryatayn-wadi-al-ayn-canals-and-monastery-well-evidence"
+    ]
+  },
+  {
+    "id": "hassia-industrial-city",
+    "name": "مدينة حسياء الصناعية",
+    "aliases": [
+      "حسياء الصناعية"
+    ],
+    "kind": "مدينة صناعية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تقع على محور حمص–دمشق في التقارير. ترد فيها منشأة في دليل التجارة وتُذكر في مذكرة تطوير لاحقة.",
+    "precision": "موقع مسمى في خبر المديرية. حدود التوسع ومراحل إشغال القسم السكني تحتاج إلى مخططات.",
+    "articles": [
+      "hassia-industrial-housing-statement-2026",
+      "tarif-morhaf-akhras-hassia-enterprise-listing",
+      "tarif-akhras-hassia-sugar-refinery-2010"
+    ],
+    "sources": [
+      "homsmd-hassia-housing-and-technology-mou-2026",
+      "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+    ],
+    "questions": [
+      "hassia-industrial-housing-statement-2026-evidence",
+      "tarif-morhaf-akhras-hassia-enterprise-listing-evidence",
+      "tarif-akhras-hassia-sugar-refinery-2010-evidence"
+    ]
+  },
+  {
+    "id": "tarin-historical-subdistrict-homs",
+    "name": "ناحية تارين التاريخية",
+    "aliases": [
+      "تارين"
+    ],
+    "kind": "ناحية تاريخية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يرد عنوان ناحية تارين في «التقسيمات الإدارية» سنة ١٩٥٢ مع تعيين خربة تين نور مركزًا لها.",
+    "precision": "هذا الموضع يمثل نطاق الناحية التاريخي في النص. رسم الحدود يتطلب استكمال قائمة التوابع والخريطة الإدارية.",
+    "articles": [
+      "tarin-subdistrict-gazetteer-and-1950-census"
+    ],
+    "sources": [
+      "aco-homs-tarin-hamlets-gazetteer-page49",
+      "syrmh-homs-villages-1950-census-tables",
+      "ouruba-tarin-village-2021-description"
+    ],
+    "questions": [
+      "tarin-subdistrict-gazetteer-and-1950-census-evidence"
     ]
   }
 ]

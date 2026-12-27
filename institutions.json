@@ -1029,5 +1029,44 @@
       "latakia-aleppo-grain-train-via-homs-2026",
       "tartous-homs-electric-equipment-trains-reported-2016"
     ]
+  },
+  {
+    "id": "qaryatayn-mar-elian-religious-place",
+    "title": "دير مار إليان في القريتين",
+    "type": "دير وموقع أثري",
+    "summary": "تعين تقارير التنقيب مواسم الحفر وتصف رسالة الدير مناسبةً محلية مرتبطة بمنشآت مجاورة للموقع الأثري.",
+    "places": [
+      "qaryatayn-mar-elian-monastery"
+    ],
+    "articles": [
+      "qaryatayn-mar-elian-excavations-2001-2003",
+      "qaryatayn-mar-elian-community-feast-2006"
+    ],
+    "docs": [
+      "loosley-finneran-qaryatayn-excavation-2001-2003",
+      "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
+    ],
+    "people": [],
+    "events": [
+      "mar-elian-qaryatayn-first-dig-report-2005",
+      "deir-mar-elian-qaryatayn-community-2006"
+    ]
+  },
+  {
+    "id": "eastern-damina-hand-carpet-unit",
+    "title": "الوحدة الإرشادية في الدمينة الشرقية",
+    "type": "وحدة تدريب وإنتاج",
+    "summary": "تنسب شهادة منشورة إلى الوحدة صناعة السجاد اليدوي وتصف تصريفه عن طريقها ومديرية الشؤون الاجتماعية والعمل بحمص.",
+    "places": [
+      "eastern-damina-homs"
+    ],
+    "articles": [
+      "eastern-damina-carpet-sales-through-homs-directorate"
+    ],
+    "docs": [
+      "zmo-eastern-damina-carpet-workshop-homs-distribution"
+    ],
+    "people": [],
+    "events": []
   }
 ]

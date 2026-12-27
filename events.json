@@ -2005,5 +2005,120 @@
     "places": [],
     "article": "fawaz-akhras-coauthor-record-june-1985",
     "question": "fawaz-akhras-coauthor-record-june-1985-evidence"
+  },
+  {
+    "id": "homs-four-census-units-2004",
+    "title": "تعداد المحافظة والمنطقة والناحية والمدينة",
+    "date": "٢٠٠٤",
+    "iso": "2004",
+    "sort": 2004,
+    "precision": "year",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "مستويات عد السكان",
+    "description": "تسجل إعادة نشر التعداد أربعة أعداد سكانية بحسب نطاقاتها المتداخلة.",
+    "source": "popstat-cbs-homs-census-hierarchy-2004",
+    "where": "محافظة حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-census-2004-city-district-governorate-units",
+    "question": "homs-census-2004-city-district-governorate-units-evidence"
+  },
+  {
+    "id": "deir-baalba-kanaan-oral-history-recorded-1985",
+    "title": "تدوين شهادة دياب كنعان عن دير بعلبة",
+    "date": "١ أيار ١٩٨٥",
+    "iso": "1985-05-01",
+    "sort": 1985,
+    "precision": "day",
+    "period": "modern",
+    "axis": "memory",
+    "topic": "رواية انتقال بين مسكنين",
+    "description": "يسجل مرشد كنعان مقابلة عن الزراعة والبيوت والتعليم والانتقال إلى العمل في مدينة حمص.",
+    "source": "zmo-diab-kanaan-deir-baalba-interview-1985",
+    "where": "دير بعلبة",
+    "places": [
+      "deir-baalba-historic-village"
+    ],
+    "article": "deir-baalba-homs-residence-kanaan-1985",
+    "question": "deir-baalba-homs-residence-kanaan-1985-evidence"
+  },
+  {
+    "id": "musharrfa-droubi-oral-claim-recorded-1985",
+    "title": "تدوين روايتين عن المشرفة وفيهما اسم الدروبي",
+    "date": "١ أيار ١٩٨٥، تاريخ التدوين",
+    "iso": "1985-05-01",
+    "sort": 1985,
+    "precision": "day",
+    "period": "modern",
+    "axis": "memory",
+    "topic": "نسبة أرض إلى أسرة في رواية شفهية",
+    "description": "ترد نسبة أرض إلى فرد غير مسمى من الدروبي. يقف الحدث عند زمن التدوين وتظل الملكية قيد التحقيق.",
+    "source": "zmo-musharrfa-droubi-unnamed-oral-record",
+    "where": "المشرفة والجابرية",
+    "places": [
+      "homs"
+    ],
+    "article": "droubi-name-musharrfa-oral-land-account",
+    "question": "droubi-name-musharrfa-oral-land-account-evidence"
+  },
+  {
+    "id": "mar-elian-qaryatayn-first-dig-report-2005",
+    "title": "نشر التقرير الأولي لتنقيبات دير مار إليان",
+    "date": "٢٠٠٥، سنة النشر",
+    "iso": "2005",
+    "sort": 2005,
+    "precision": "year",
+    "period": "recent",
+    "axis": "archaeology",
+    "topic": "الموقع الأثري شرق حمص",
+    "description": "يسجل التقرير ثلاث حملات ميدانية من ٢٠٠١ إلى ٢٠٠٣.",
+    "source": "loosley-finneran-qaryatayn-excavation-2001-2003",
+    "where": "القريتين",
+    "places": [
+      "qaryatayn-mar-elian-monastery"
+    ],
+    "article": "qaryatayn-mar-elian-excavations-2001-2003",
+    "question": "qaryatayn-mar-elian-excavations-2001-2003-evidence"
+  },
+  {
+    "id": "deir-mar-elian-qaryatayn-community-2006",
+    "title": "خبر لقاء أهالي القريتين في رسالة الدير",
+    "date": "٢٠٠٦، تاريخ الرسالة",
+    "iso": "2006",
+    "sort": 2006,
+    "precision": "year",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "مشاركة أهالي البلدة في نشاط مؤسسة دينية",
+    "description": "يربط الدير اللقاء بإنجاز القسم الأول من مشروع البناء شمال الموقع الأثري.",
+    "source": "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
+    "where": "القريتين",
+    "places": [
+      "qaryatayn-mar-elian-monastery"
+    ],
+    "article": "qaryatayn-mar-elian-community-feast-2006",
+    "question": "qaryatayn-mar-elian-community-feast-2006-evidence"
+  },
+  {
+    "id": "ayn-al-nasr-bus-university-homs-news-2026-08-05",
+    "title": "خبر حافلة عين النسر إلى جامعة حمص",
+    "date": "٥ آب ٢٠٢٦، تاريخ النشر",
+    "iso": "2026-08-05",
+    "sort": 2026,
+    "precision": "day",
+    "period": "recent",
+    "axis": "services",
+    "topic": "اتصال قرى بالمرفق الجامعي",
+    "description": "يفرق التقرير بين حافلة إلى الجامعة وسرفيس إلى الكراج الشمالي.",
+    "source": "ouruba-homs-ayn-al-nasr-university-transport-2026",
+    "where": "عين النسر وتل عمري وحمص",
+    "places": [
+      "ayn-al-nasr-homs",
+      "homs"
+    ],
+    "article": "ayn-al-nasr-tall-omari-university-bus-2026",
+    "question": "ayn-al-nasr-tall-omari-university-bus-2026-evidence"
   }
 ]

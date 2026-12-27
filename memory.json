@@ -494,6 +494,50 @@
       "recalled": "عمل النسّاجين في الدكاكين والبيوت",
       "summary": "يربط تفريغ اللقاء أسماء أجزاء النول باستعمالها ومكان نصب الأنوال في الحميدية.",
       "access": "وصف للمادة ٢٤ في التفريغ المنشور؛ تُقرأ الشهادة في ص ٢١٩ وما بعدها."
+    },
+    {
+      "id": "tall-shannan-khaddour-village-city-interview",
+      "title": "تل شنان في شهادة التوظيف والإقامة",
+      "source": "zmo-tall-shannan-khaddour-employment-and-water",
+      "article": "tall-shannan-urban-employment-and-village-residence",
+      "place": "tall-shannan-homs",
+      "published": "شهادة منشورة في مجموعة عبد الله حنا",
+      "recalled": "السكن والعمل بعد منتصف القرن العشرين",
+      "summary": "يسجل محمد خضور وجهات عمل مختلفة ويذكر من واصل زراعة الأرض في القرية.",
+      "access": "وصف للمادة المنشورة في مصدرها. تُراجع صفحة الوثيقة للنص وبيانات الإتاحة."
+    },
+    {
+      "id": "deir-baalba-kanaan-interview-1985",
+      "title": "دياب كنعان عن دير بعلبة وحمص",
+      "source": "zmo-diab-kanaan-deir-baalba-interview-1985",
+      "article": "deir-baalba-homs-residence-kanaan-1985",
+      "place": "deir-baalba-historic-village",
+      "published": "تدوين ١ أيار ١٩٨٥",
+      "recalled": "السكن والزراعة والتجارة",
+      "summary": "يصف الراوي قرويين اتخذوا حمص مقامًا وعملوا في تجارتها ويذكر المدرسة ضمن تغير الحياة في دير بعلبة.",
+      "access": "وصف للمادة المنشورة في مصدرها. تُراجع صفحة الوثيقة للنص وبيانات الإتاحة."
+    },
+    {
+      "id": "eastern-damina-work-commute-memory",
+      "title": "الذهاب الصباحي إلى حمص من الدمينة الشرقية",
+      "source": "zmo-eastern-damina-daily-commute-account",
+      "article": "eastern-damina-workday-commute-and-residence",
+      "place": "eastern-damina-homs",
+      "published": "شهادة منشورة في مجموعة عبد الله حنا",
+      "recalled": "التنقل المتكرر للعمل",
+      "summary": "تميّز الشهادة الموظف المقيم في القرية من الشخص الذي انتقل عمله وإقامته معًا إلى المدينة.",
+      "access": "وصف للمادة المنشورة في مصدرها. تُراجع صفحة الوثيقة للنص وبيانات الإتاحة."
+    },
+    {
+      "id": "ayn-zat-sulaiman-first-houses-memory",
+      "title": "عين ظاط في البيوت الأولى",
+      "source": "faisal-nabil-sulaiman-ayn-zat-early-homes",
+      "article": "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood",
+      "place": "ayn-al-nasr-homs",
+      "published": "نص نبيل سليمان المنشور في الفيصل",
+      "recalled": "البيت والساحة ولغة الجوار",
+      "summary": "يضم النص وصفًا للبيت الأول ويربط اسم عين ظاط بالاسم الإداري اللاحق عين النسر.",
+      "access": "وصف للمادة المنشورة في مصدرها. تُراجع صفحة الوثيقة للنص وبيانات الإتاحة."
     }
   ],
   "pairs": [
@@ -658,6 +702,24 @@
         }
       ],
       "conclusion": "تقود الصورة الأولى إلى وصف فرع بعينه، وتوضح الثانية عناصر رصيف المدينة. يخضع تأريخ كل سالب لبطاقته."
+    },
+    {
+      "id": "tall-shannan-eastern-damina-commute-and-residence",
+      "type": "شهادتان منشورتان",
+      "title": "الإقامة والذهاب إلى العمل في شاهدين من ريف حمص",
+      "items": [
+        {
+          "source": "zmo-tall-shannan-khaddour-employment-and-water",
+          "article": "tall-shannan-urban-employment-and-village-residence",
+          "detail": "تذكر شهادة تل شنان أفرادًا ظلوا في القرية وآخرين انتقلوا إلى المدينة."
+        },
+        {
+          "source": "zmo-eastern-damina-daily-commute-account",
+          "article": "eastern-damina-workday-commute-and-residence",
+          "detail": "تصف شهادة الدمينة موظفين ظلوا مقيمين فيها وانتظروا سيارات العمل صباحًا."
+        }
+      ],
+      "conclusion": "يتيح الجمع بين الشهادتين دراسة انتقال المسكن والانتقال المتكرر إلى العمل في روايات متقاربة الزمن."
     }
   ]
 }

@@ -1714,12 +1714,14 @@
     "summary": "رئيس المجموعة التي نسبت إليها رويترز تشغيل معمل تكرير السكر في حسياء سنة ٢٠١٠. عُيّن دوره في خبرين يفصل بينهما أكثر من نصف سنة.",
     "relation": "يُوثّق نشاطه الصناعي المعلن في حسياء، وتُسند مسائل صلته بأصحاب الأسماء الأقدم إلى قيود مستقلة عند توفرها.",
     "articles": [
-      "tarif-akhras-hassia-sugar-refinery-2010"
+      "tarif-akhras-hassia-sugar-refinery-2010",
+      "tarif-morhaf-akhras-hassia-enterprise-listing"
     ],
     "refs": [
       "alkhaleej-reuters-akhras-sugar-feb2010",
       "reuters-akhras-hassia-sugar-output-sep2010",
-      "manhom-hassia-middle-east-sugar-register"
+      "manhom-hassia-middle-east-sugar-register",
+      "syriadirectory-tarif-morhaf-akhras-hassia-listing"
     ],
     "events": [
       "hassia-middle-east-sugar-output-sep-2010"
@@ -1751,6 +1753,62 @@
     "events": [
       "homs-aoun-droubi-subhi-shuaib-exhibition-2022"
     ],
+    "links": []
+  },
+  {
+    "id": "ziyad-sabri-droubi-land-register",
+    "type": "شخص",
+    "name": "زياد صبري الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "يرد اسمه في القيد ١٤٠ من قائمة أسماء المشمولين بالإصلاح الزراعي في حمص.",
+    "refs": [
+      "homs-land-reform-names"
+    ],
+    "places": [],
+    "relation": "يسند القيد صيغة الاسم وصلته بالقرى المسماة فيه. تتطلب أرقام القطع والأنصبة محضر تنفيذ.",
+    "articles": [
+      "ziyad-haydar-sabri-droubi-agrarian-reform-lists"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "haydar-sabri-droubi-land-register",
+    "type": "شخص",
+    "name": "حيدر صبري الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "يرد اسمه في القيد ١٤١، ويظهر أبو دلي والأعور بين القرى المسماة فيه.",
+    "refs": [
+      "homs-land-reform-names"
+    ],
+    "places": [],
+    "relation": "يُقرأ الاسم كما ورد في القائمة، وتُراجع المحاضر لتعيين طبيعة ملكه وتاريخ الإجراء.",
+    "articles": [
+      "ziyad-haydar-sabri-droubi-agrarian-reform-lists"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "behjat-akhras-first-aid-homs-1945",
+    "type": "شخص",
+    "name": "بهجت أخرس",
+    "aliases": [
+      "بهجت الأخرس"
+    ],
+    "period": "modern",
+    "summary": "تورد إعادة نشر القائمة «بهجت اخرس» في بند الإسعاف العام في حمص سنة ١٩٤٥.",
+    "refs": [
+      "ssnp-homs-1945-behjat-akhras-first-aid-list"
+    ],
+    "places": [],
+    "relation": "يثبت النقل صيغة الاسم في القيد. لم تُعيَّن صلة قرابة بأسماء أخرى في الملف.",
+    "articles": [
+      "behjat-akhras-first-aid-list-1945-homs"
+    ],
+    "events": [],
     "links": []
   }
 ]

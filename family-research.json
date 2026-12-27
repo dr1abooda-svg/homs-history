@@ -1816,6 +1816,68 @@
           }
         ]
       }
+    },
+    {
+      "id": "ziyad-sabri-droubi-register-row-140",
+      "section": "people",
+      "profile": "ziyad-sabri-droubi-land-register",
+      "text": "يظهر زياد صبري الدروبي في الصف ١٤٠ مع شتاي والأعور ودلبوز ووازعية وأبي دلي.",
+      "refs": [
+        "homs-land-reform-names"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب قرارات الاستيلاء الفردية وقيود العقارات بأسماء القرى، مع مراجعة هجاء وازعية في أصل القائمة.",
+        "question": "ziyad-haydar-sabri-droubi-agrarian-reform-lists-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ]
+      }
+    },
+    {
+      "id": "haydar-sabri-droubi-register-row-141",
+      "section": "people",
+      "profile": "haydar-sabri-droubi-land-register",
+      "text": "يظهر حيدر صبري الدروبي في القيد التالي. وترد فيه كمام وعيفير وأبو دلي والأعور ودمينة غربية، مع رسم اسم موضع يحتاج إلى مقابلة الأصل.",
+      "refs": [
+        "homs-land-reform-names"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب قرارات الاستيلاء الفردية وقيود العقارات بأسماء القرى، مع مراجعة هجاء وازعية في أصل القائمة.",
+        "question": "ziyad-haydar-sabri-droubi-agrarian-reform-lists-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-unnamed-land-musharrfa-interview",
+      "section": "people",
+      "text": "تذكر شهادتان مدونتان سنة ١٩٨٥ فردًا غير مسمى من الدروبي في رواية عن أراضي المشرفة. بقي الاسم الشخصي والسند العقاري قيد التحقيق.",
+      "refs": [
+        "zmo-musharrfa-droubi-unnamed-oral-record"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُراجع أسماء المشرفة والمشرقة والجابرية في سجلات المحكمة والملكية، مع فصل رواية انتقال الأرض عما تثبته الوثيقة.",
+        "question": "droubi-name-musharrfa-oral-land-account-evidence",
+        "witnesses": [
+          {
+            "source": "zmo-musharrfa-droubi-unnamed-oral-record",
+            "type": "original",
+            "locator": "المادة ٢٣، ص ٨٣–٨٤ المطبوعة والرقمية، تدوين مرشد كنعان لشهادتَي إبراهيم خليل وعبد الكريم كنعان"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3099,6 +3161,48 @@
             "source": "bmj-akhras-early-exercise-paper-1982",
             "type": "text",
             "locator": "المجلد ٢٨٤، ص ١٢٩٣، العنوان وقائمة المؤلفين"
+          }
+        ]
+      }
+    },
+    {
+      "id": "behjat-akhras-first-aid-named-list",
+      "section": "people",
+      "profile": "behjat-akhras-first-aid-homs-1945",
+      "text": "تقيد قائمة منشورة اسم بهجت أخرس في بند الإسعاف العام بحمص المنسوب إلى ١٩٤٥. يُطلب أصل القائمة وشاهد يحمل الاسم كاملًا.",
+      "refs": [
+        "ssnp-homs-1945-behjat-akhras-first-aid-list"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع سجلات اللجان والمدارس والهيئات الإسعافية في حمص بين ١٩٤٤ و١٩٤٧.",
+        "question": "behjat-akhras-first-aid-list-1945-homs-evidence",
+        "witnesses": [
+          {
+            "source": "ssnp-homs-1945-behjat-akhras-first-aid-list",
+            "type": "text",
+            "locator": "فقرة الإسعاف العام، الاسم الثاني في ترتيب الأعضاء كما يظهر في إعادة النشر"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tarif-morhaf-akhras-commercial-directory-hassia",
+      "section": "people",
+      "profile": "tarif-akhras-sugar-refinery-2010",
+      "text": "يظهر طريف ومرهف الأخرس معًا في اسم منشأة تجارة عامة في دليل يضعها في حسياء الصناعية. بقي رقم السجل وبنية الشراكة قيد التحقيق.",
+      "refs": [
+        "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل تسمية الدليل بسجل المؤسسة الصناعي والتجاري ودفتر إشغال المقاسم.",
+        "question": "tarif-morhaf-akhras-hassia-enterprise-listing-evidence",
+        "witnesses": [
+          {
+            "source": "syriadirectory-tarif-morhaf-akhras-hassia-listing",
+            "type": "text",
+            "locator": "اسم المنشأة، حقل النشاط وموقع حسياء الصناعية في حمص"
           }
         ]
       }

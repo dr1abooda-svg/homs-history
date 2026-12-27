@@ -1,5 +1,5 @@
 {
-  "version": "28.0.0",
+  "version": "29.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -5889,6 +5889,236 @@
       "locator": "مقال Fraternal help from the German Democratic Republic، فقرتا Homs II وBaba Amr",
       "url": "https://syrian-heritage.org/assistance-of-german-democratic-republic-with-the-modernisation-of-the-syrian-state-railway/",
       "note": "تميز الشهادة مركز حمص الثانية من مستودع المواد قرب بابا عمرو، وتتذكر خط خدمة إلى محطة البضائع."
+    },
+    {
+      "id": "zmo-tall-shannan-khaddour-employment-and-water",
+      "title": "رواية تل شنان عن الجفاف والعمل والهجرة إلى حمص",
+      "by": "مقابلات جمعها دارسو المعهد النقابي في دمشق، تحرير عبد الله حنا، مركز لايبنتس للشرق المعاصر",
+      "year": "ثمانينيات القرن العشرين، في المجموعة المنشورة رقميًا",
+      "type": "شهادة مدونة منشورة",
+      "locator": "المادة ١٧، ص ٦٥–٦٦ المطبوعة والرقمية، تدوين محمد خضور",
+      "url": "https://www.zmo.de/fileadmin/Inhalte/Publikationen/PDFs/open_access/abdallah_hanna_7_11_2017.pdf#page=65",
+      "note": "يميز النص أفرادًا بقوا في القرية من آخرين انتقلوا إلى المدينة، ويورد صلة الجفاف وفرص العمل بالحركة بحسب الرواية."
+    },
+    {
+      "id": "zmo-diab-kanaan-deir-baalba-interview-1985",
+      "title": "شهادة دياب كنعان عن دير بعلبة في ١ أيار ١٩٨٥",
+      "by": "مقابلات جمعها دارسو المعهد النقابي في دمشق، تحرير عبد الله حنا، مركز لايبنتس للشرق المعاصر",
+      "year": "١٩٨٥ تاريخ التدوين",
+      "type": "شهادة مدونة منشورة",
+      "locator": "المادة ٢٢، ص ٧٩–٨٢، مقابلة دياب كنعان التي دونها مرشد كنعان",
+      "url": "https://www.zmo.de/fileadmin/Inhalte/Publikationen/PDFs/open_access/abdallah_hanna_7_11_2017.pdf#page=79",
+      "note": "تصف الشهادة المساكن ودورة العمل الزراعي والانتقال إلى المدينة، وتذكر تواريخ تقريبية للطرق والمدارس والإنارة."
+    },
+    {
+      "id": "zmo-eastern-damina-daily-commute-account",
+      "title": "الانتقال إلى حمص والذهاب اليومي للعمل في شهادة الدمينة الشرقية",
+      "by": "مقابلات جمعها دارسو المعهد النقابي في دمشق، تحرير عبد الله حنا، مركز لايبنتس للشرق المعاصر",
+      "year": "ثمانينيات القرن العشرين، في المجموعة المنشورة رقميًا",
+      "type": "شهادة مدونة منشورة",
+      "locator": "المادة ٢٠، ص ٧٥–٧٦، فقرة السكان والحياة الاقتصادية",
+      "url": "https://www.zmo.de/fileadmin/Inhalte/Publikationen/PDFs/open_access/abdallah_hanna_7_11_2017.pdf#page=76",
+      "note": "يفصل النص بين من اتخذوا المدينة مقامًا للعمل ومن ظلوا في القرية ينتظرون سيارات النقل صباحًا للذهاب إلى أعمالهم."
+    },
+    {
+      "id": "zmo-eastern-damina-carpet-workshop-homs-distribution",
+      "title": "وحدة السجاد في الدمينة الشرقية وقنوات بيع إنتاجها في حمص",
+      "by": "مقابلات جمعها دارسو المعهد النقابي في دمشق، تحرير عبد الله حنا، مركز لايبنتس للشرق المعاصر",
+      "year": "١٩٧٨ سنة إنشاء الوحدة بحسب الشهادة",
+      "type": "شهادة مدونة منشورة",
+      "locator": "المادة ٢٠، ص ٧٧ قرب ختام شهادة الدمينة الشرقية، فقرة صناعة السجاد",
+      "url": "https://www.zmo.de/fileadmin/Inhalte/Publikationen/PDFs/open_access/abdallah_hanna_7_11_2017.pdf#page=77",
+      "note": "تعين الشهادة الوحدة الإرشادية ومديرية الشؤون الاجتماعية والعمل بحمص بوصفهما قناتي تصريف للإنتاج."
+    },
+    {
+      "id": "zmo-musharrfa-droubi-unnamed-oral-record",
+      "title": "ذكر اسم الدروبي في شهادة منشورة عن أراضي المشرفة",
+      "by": "مقابلات جمعها دارسو المعهد النقابي في دمشق، تحرير عبد الله حنا، مركز لايبنتس للشرق المعاصر",
+      "year": "١ أيار ١٩٨٥ تاريخ التدوين",
+      "type": "شهادة مدونة منشورة",
+      "locator": "المادة ٢٣، ص ٨٣–٨٤ المطبوعة والرقمية، تدوين مرشد كنعان لشهادتَي إبراهيم خليل وعبد الكريم كنعان",
+      "url": "https://www.zmo.de/fileadmin/Inhalte/Publikationen/PDFs/open_access/abdallah_hanna_7_11_2017.pdf#page=83",
+      "note": "تورد الشهادة اسم الدروبي دون اسم شخص أو رقم عقار، وتسرد انتقالًا منسوبًا إلى نحو ١٨٥٠ في رواية لاحقة للزمن المذكور."
+    },
+    {
+      "id": "habib-2010-homs-rural-urban-speech-sample",
+      "title": "أصول عينة دراسة الهجرة واللغة بين عيون الوادي وحمص",
+      "by": "رانيا حبيب، دورية SKY لعلم اللغة، المجلد ٢٣",
+      "year": "٢٠١٠",
+      "type": "بحث لغوي ميداني مصوّر",
+      "locator": "ص ٧٠–٧٢ المطبوعة، ١٠–١٢ الرقمية، الفقرة ٢٫٢ عن العينة ومقابلات السكن",
+      "url": "https://www.linguistics.fi/julkaisut/SKY2010/Habib_netti.pdf#page=11",
+      "note": "تضم العينة ٥٢ متحدثًا، منهم ٤٠ من عيون الوادي والباقون من قرى مجاورة، وكانت الإقامة في الحميدية أو عكرمة عند الدراسة."
+    },
+    {
+      "id": "popstat-cbs-homs-census-hierarchy-2004",
+      "title": "حمص في مستويات المحافظة والمنطقة والناحية والمدينة في تعداد ٢٠٠٤",
+      "by": "المكتب المركزي للإحصاء السوري بحسب إعادة نشر Pop-Stat",
+      "year": "٢٠٠٤",
+      "type": "إعادة نشر جدول تعداد",
+      "locator": "قسم حمص، أول أربعة أسطر من المحافظة إلى المدينة، ثم سطر عكرمة وعكرمة الثانية",
+      "url": "https://pop-stat.mashke.org/syria-census-2004.htm",
+      "note": "يعرض الجدول ١٬٥٢٩٬٤٠٢ للمحافظة و١٬٠٣٥٬٤٣٨ لمنطقة المركز و٧٥٠٬٥٠١ لناحية المركز و٦٥٢٬٦٠٩ لمدينة حمص."
+    },
+    {
+      "id": "acaps-homs-2004-density-map-regional-analysis-2013",
+      "title": "خريطة كثافة سكان حمص ومحيطها بحسب تعداد ٢٠٠٤",
+      "by": "المشروع التحليلي الإقليمي لسورية، نسخة MapAction، كانون الثاني ٢٠١٣",
+      "year": "٢٠٠٤ سنة التعداد و٢٠١٣ سنة التقرير",
+      "type": "خريطة تحليل سكاني",
+      "locator": "ص ١٩ الرقمية، خريطة كثافة حمص ومحيطها، وسطر 2004 census",
+      "url": "https://maps.mapaction.org/dataset/f690fdfb-ec10-4042-a82a-7e7791d8b71c/resource/4a723ae9-1d65-4594-a769-1925ba2f5db7/download/regionalanalysisforsyriapartisyriajan2013.pdf#page=19",
+      "note": "يعيد التقرير رقم سكان المحافظة ويرسم كثافة ٢٠٠٤. سنة التقرير تختلف عن سنة البيانات التي تحملها الخريطة."
+    },
+    {
+      "id": "aita-homs-incorporated-villages-historical-social-2021",
+      "title": "قرى التحمت بالعمران في قراءة سمير عيطة لتاريخ حمص",
+      "by": "سمير عيطة، دائرة الاقتصاديين العرب",
+      "year": "٢٠٢١",
+      "type": "دراسة تاريخ اجتماعي وخرائط",
+      "locator": "ص ١٧ الرقمية، وصف توسع المدينة وذكر بابا عمرو والخالدية ودير بعلبة",
+      "url": "https://www.economistes-arabes.org/fr/wp-content/uploads/2021/08/Homs-historical-social.pdf#page=17",
+      "note": "تصف الدراسة قرى سابقة أصبحت ضمن المجال الحضري في سياق اتساع حمص وتغير اقتصاداتها."
+    },
+    {
+      "id": "faisal-nabil-sulaiman-ayn-zat-early-homes",
+      "title": "عين ظاط في ذاكرة البيوت الأولى لنبيل سليمان",
+      "by": "نبيل سليمان، مجلة الفيصل",
+      "year": "١ أيلول ٢٠٢١",
+      "type": "نص سيرة ذاتية منشور",
+      "locator": "فقرتا اسم عين ظاط ومشهد الساحة المحاذية للبيت",
+      "url": "https://alfaisalmag.com/البيوت-الأولى/",
+      "note": "يربط الكاتب عين ظاط باسم عين النسر ويصف بعضًا من لغة الجوار وساحة البيت في زمن طفولته."
+    },
+    {
+      "id": "escwa-homs-farm-marketing-wholesale-2019",
+      "title": "شبكة بيع المنتجات الزراعية في حمص وريفها",
+      "by": "الإسكوا، تقرير استعادة سبل العيش الزراعية بعد النزاع في حمص",
+      "year": "٢٠١٩ سنة بيانات التسويق",
+      "type": "تقرير ميداني منشور",
+      "locator": "فصل التسويق الزراعي، ص ٧١–٧٣ الرقمية، قائمة منافذ البيع والشكل ١٤ لسوق الجملة",
+      "url": "https://nafs.unescwa.org/sites/default/files/2022-06/L2100019_Web_En.pdf#page=71",
+      "note": "يعين التقرير سوق الجملة المركزي في حمص وأسواق خربة تين نور والرستن والريان، ويذكر التخزين والتعبئة والتصنيع والتصدير."
+    },
+    {
+      "id": "escwa-homs-irrigation-sources-normal-season",
+      "title": "المحاصيل المروية بحسب مصدر الماء في دراسة حمص",
+      "by": "الإسكوا، تقرير استعادة سبل العيش الزراعية في حمص",
+      "year": "مسح أُعد بعد موسم ٢٠١٩",
+      "type": "جدول في تقرير ميداني",
+      "locator": "الجدول ١٠، ص ٢٧ المطبوعة، فقرة مياه الآبار والري السطحي في منطقة الدراسة",
+      "url": "https://nafs.unescwa.org/sites/default/files/2022-06/L2100019_Web_En.pdf#page=43",
+      "note": "يصنف الجدول محاصيل الموسم الاعتيادي بحسب مصدر مياه الري، ويشير النص إلى اختلاف الاعتماد على الآبار والمياه السطحية."
+    },
+    {
+      "id": "escwa-homs-2014-displacement-origin-and-destination",
+      "title": "أنماط النزوح داخل محافظة حمص وإليها في تقدير ٢٠١٤",
+      "by": "الإسكوا، تقرير استعادة سبل العيش الزراعية في حمص",
+      "year": "٢٠١٤ سنة التقدير",
+      "type": "تقدير سكاني في تقرير",
+      "locator": "قسم النزوح، ص ٢٤ الرقمية، الفقرة المحيلة إلى الشكل ١ عن العد داخل المحافظة والوافدين إليها",
+      "url": "https://nafs.unescwa.org/sites/default/files/2022-06/L2100019_Web_En.pdf#page=24",
+      "note": "يورد التقرير تقدير ١٥٠٬٢٠٠ نزحوا من مناطق أصلهم داخل المحافظة و٢٤٠٬٣٠٠ قدموا من محافظات أخرى."
+    },
+    {
+      "id": "ouruba-homs-ayn-al-nasr-university-transport-2026",
+      "title": "حافلة عين النسر وتل عمري إلى جامعة حمص في خبر ٥ آب",
+      "by": "صحيفة العروبة، مؤسسة الوحدة للصحافة والنشر",
+      "year": "٢٠٢٦",
+      "type": "تقرير نقل محلي مؤرخ",
+      "locator": "٥ آب، فقرة خط عين النسر–تل عمري–حمص–الجامعة وفقرة المرانة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=151370",
+      "note": "يميز التقرير حافلة البلدية إلى الجامعة من خط السرفيس إلى الكراج الشمالي، وينقل نفقات تنقل يومية من المرانة."
+    },
+    {
+      "id": "homsmd-hassia-housing-and-technology-mou-2026",
+      "title": "ضاحية للعاملين في مذكرة تطوير حسياء",
+      "by": "مديرية إعلام حمص",
+      "year": "٢٠٢٦",
+      "type": "خبر مذكرة تفاهم",
+      "locator": "خبر ١١ تشرين الأول، الفقرات عن منطقة التكنولوجيا والضاحية السكنية وطريق حمص–دمشق",
+      "url": "https://homsmd.sy/news/hsyaa-tstad-litlaq-mntqh-snaayh-wsknyh-mtkamlh-ala-msahh-15-mlywn-m",
+      "note": "يذكر الخبر أن المذكرة تشمل منطقة عمل متخصصة وضاحية سكنية للعاملين، وينقل تفاصيل منشورة عن مكونات المشروع."
+    },
+    {
+      "id": "syriadirectory-tarif-morhaf-akhras-hassia-listing",
+      "title": "قيد شركة طريف ومرهف الأخرس في حسياء الصناعية",
+      "by": "الدليل السوري، بطاقة منشأة تجارة عامة",
+      "year": "تاريخ القيد غير ظاهر في البطاقة",
+      "type": "دليل تجاري منشور",
+      "locator": "اسم المنشأة، حقل النشاط وموقع حسياء الصناعية في حمص",
+      "url": "https://syriadirectory.net/merchants/shrk-tryf-omrhf-alakhrs",
+      "note": "تورد البطاقة الاسمين في تسمية المنشأة التجارية وتضعها ضمن مدينة حسياء الصناعية، وتبقى صيغ التسجيل وتاريخه بحاجة إلى قيد رسمي."
+    },
+    {
+      "id": "ssnp-homs-1945-behjat-akhras-first-aid-list",
+      "title": "بهجت أخرس في قائمة الإسعاف العام بحمص المنسوبة إلى ١٩٤٥",
+      "by": "أرشيف منفذية حمص المنشور لدى الحزب السوري القومي الاجتماعي",
+      "year": "١٩٤٥ سنة القائمة بحسب عنوان النشر",
+      "type": "نقل لاحق لقائمة أسماء",
+      "locator": "فقرة الإسعاف العام، الاسم الثاني في ترتيب الأعضاء كما يظهر في إعادة النشر",
+      "url": "https://ssnp.info/?article=141349&print=true",
+      "note": "تورد القائمة صيغة «بهجت اخرس» تحت الإسعاف العام. الملف الوظيفي وتاريخ النشاط الميداني يحتاجان إلى وثائق أخرى."
+    },
+    {
+      "id": "loosley-finneran-qaryatayn-excavation-2001-2003",
+      "title": "المواسم الثلاثة الأولى لتنقيب دير مار إليان في القريتين",
+      "by": "إيما لوسلي ونيال فينيران، دورية Levant، المجلد ٣٧، ص ٤٣–٥٦",
+      "year": "٢٠٠٥، تقرير مواسم ٢٠٠١–٢٠٠٣",
+      "type": "ملخص تقرير تنقيب",
+      "locator": "ملخص البحث، اسم الدير وموقع القريتين وتواريخ حملات التنقيب الأولى",
+      "url": "https://www.tandfonline.com/doi/abs/10.1179/lev.2005.37.1.43",
+      "note": "يضبط عنوان التقرير مواسم ٢٠٠١ و٢٠٠٢ و٢٠٠٣، ويحدد ملخصه دير مار إليان الشرقي في القريتين."
+    },
+    {
+      "id": "cbrl-2003-mar-elian-survey-and-aerial-well",
+      "title": "مسح دير مار إليان وأثر البئر في مسح ٢٠٠٣",
+      "by": "مجلس الأبحاث البريطانية في بلاد الشام، نشرة ٢٠٠٣",
+      "year": "٢٠٠٣ وصورة جوية من ١٩٥٨",
+      "type": "تقرير مسح أثري مصوّر",
+      "locator": "ص ٢٩ الرقمية، نتيجة المسح المغناطيسي وموضع البئر المذكورة في الصورة الجوية",
+      "url": "https://www.cbrl.ac.uk/wp-content/uploads/2021/03/CBRL-Newsletter-2003.pdf#page=29",
+      "note": "يصف التقرير آثارًا محدودة في مجال المسح ويربط معلمًا ظاهرًا باحتمال وجود بئر موثقة بصور ١٩٥٨."
+    },
+    {
+      "id": "syrcathoms-qaryatayn-mar-elian-springs",
+      "title": "وادي العين وقنوات الري في الوصف الكنسي للقريتين",
+      "by": "أبرشية حمص وحماة والنبك للسريان الكاثوليك",
+      "year": "وصف منشور يذكر النصف الثاني من القرن العشرين",
+      "type": "وصف محلي كنسي",
+      "locator": "المقطع عن جفاف بعض الينابيع ووادي العين والقنوات التي ينظمها المزارعون",
+      "url": "https://syrcathoms.com/en/monastery-of-mar-elian",
+      "note": "يذكر النص بقايا الينابيع عند وادي العين واستعمال القنوات لري بساتين القريتين."
+    },
+    {
+      "id": "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
+      "title": "لقاء أهالي القريتين في رسالة دير مار موسى سنة ٢٠٠٦",
+      "by": "دير مار موسى الحبشي، رسالة إلى الأصدقاء",
+      "year": "٢٠٠٦ تاريخ الرسالة",
+      "type": "رسالة مؤسسة منشورة",
+      "locator": "الفقرة عن إنجاز القسم الأول شمال الموقع الأثري واللقاء مع مجلس الرعية وأهالي القريتين",
+      "url": "https://www.deirmarmusa.org/de/node/94",
+      "note": "يصف الدير لقاء محليًا رافق إنجاز بناء شمال الموقع الأثري، ويذكر أن الحضور المدعوين من أهالي البلدة."
+    },
+    {
+      "id": "aco-homs-tarin-hamlets-gazetteer-page49",
+      "title": "ناحية تارين في جدول محافظة حمص المصوّر",
+      "by": "مديرية الإحصاء بوزارة الاقتصاد الوطني، التقسيمات الإدارية في الجمهورية السورية، نسخة الجامعة الأميركية في بيروت",
+      "year": "١٩٥٢",
+      "type": "جدول جغرافي إداري مصوّر",
+      "locator": "ص ٤٩ المطبوعة، ص ٥٢ الرقمية، اسم الناحية وقائمة القرى وتوابعها",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004070/aub_aco004070_lo.pdf#page=52",
+      "note": "يعنون الجدول «ناحية تارين»، ويعين خربة تين نور مركزًا لها في السطر ١، فيما ترد قرية تارين في السطر ٩."
+    },
+    {
+      "id": "ouruba-tarin-village-2021-description",
+      "title": "تارين القرية في خبر من ريف حمص الغربي",
+      "by": "صحيفة العروبة",
+      "year": "٢٠٢١",
+      "type": "وصف صحفي محلي",
+      "locator": "١٢ تشرين الأول، موضع القرية غرب حمص والمسافة المذكورة في صدر الخبر",
+      "url": "https://ouruba.alwehda.gov.sy/?p=38444",
+      "note": "يسمي الخبر تارين قريةً ويذكر مسافة ٢٨ كم من حمص في سياق وصف لموقعها."
     }
   ],
   "articles": [
@@ -6771,7 +7001,9 @@
         "samman-school-and-qattina",
         "boarding-school-association",
         "homs-ghassania-bustan-diwan-building-stages",
-        "rastan-school-classrooms-and-administration-reopened"
+        "rastan-school-classrooms-and-administration-reopened",
+        "eastern-damina-carpet-sales-through-homs-directorate",
+        "deir-baalba-school-stages-kanaan-1985"
       ],
       "sections": [
         {
@@ -7343,7 +7575,9 @@
         "droubi-credit-and-kin",
         "salma-dad-afaf-hind-droubi-land-reform",
         "homs-governorate-decree-1936",
-        "homs-garden-land-tenancy-boissiere"
+        "homs-garden-land-tenancy-boissiere",
+        "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
+        "droubi-name-musharrfa-oral-land-account"
       ],
       "sections": [
         {
@@ -11361,7 +11595,8 @@
         "ahmad-akhras-merchants-1877",
         "abdulbasit-akhras-municipal-1954",
         "nadim-aboud-homs-club-argentina",
-        "ghayath-akhras-printmaking-1965"
+        "ghayath-akhras-printmaking-1965",
+        "behjat-akhras-first-aid-list-1945-homs"
       ],
       "question": "badri-muti-akhras-sadad-1946-evidence",
       "sections": [
@@ -12937,7 +13172,8 @@
       "focus": "أين قرارات الاستيلاء أو الحصر التي تعيّن الأسماء الأربعة وأرقام القطع؟",
       "related": [
         "homs-land-reform-two-names",
-        "droubi-palace-and-municipality"
+        "droubi-palace-and-municipality",
+        "ziyad-haydar-sabri-droubi-agrarian-reform-lists"
       ],
       "batch": 3,
       "edition": 13,
@@ -15493,7 +15729,8 @@
         "rastan-northern-irrigation-rehabilitation-2020",
         "homs-summer-irrigation-atlas-1985-2010",
         "north-homs-irrigation-land-leases-2020",
-        "homs-garden-produce-jundi-and-khudar-markets"
+        "homs-garden-produce-jundi-and-khudar-markets",
+        "homs-irrigated-crops-wells-surface-water-escwa"
       ],
       "focus": "كيف اختلف تعاقب المحاصيل والريّ بين القرى التي شملها التقييم؟",
       "question": "rastan-seasonal-crops-after-irrigation-evidence",
@@ -23241,7 +23478,11 @@
       "scope": "القريتين وجسر الشغور في قرارين متعاقبين",
       "summary": "يعطي تصحيح ١٩٢٥ موضع القريتين في قرار مبادلة، ويحدد قرار ١٩٢٦ عودة نسيب النابلسي إلى قائمقاميتها.",
       "related": [
-        "homs-subdistricts-1904"
+        "homs-subdistricts-1904",
+        "qaryatayn-mar-elian-excavations-2001-2003",
+        "qaryatayn-wadi-al-ayn-canals-and-monastery-well",
+        "qaryatayn-mar-elian-community-feast-2006",
+        "qaryatayn-palmyra-unpaved-roads-homs-1950"
       ],
       "focus": "متى باشر كل قائمقام وظيفته في القريتين بموجب القرارين؟",
       "question": "qaryatayn-district-office-swap-1925-1926-evidence",
@@ -23291,7 +23532,9 @@
         "homs-governorate-decree-1936",
         "homs-qusayr-subdistrict-1308-to-1950",
         "homs-census-1950-rastan-jubb-jarrah-roads",
-        "homs-census-1950-occupied-homes-ratios"
+        "homs-census-1950-occupied-homes-ratios",
+        "tarin-subdistrict-gazetteer-and-1950-census",
+        "homs-census-2004-city-district-governorate-units"
       ],
       "focus": "في أي بند يقع الفرق بين مجموع القرى والعدد الإجمالي المنشور؟",
       "question": "homs-rural-census-1950-village-total-evidence",
@@ -23339,7 +23582,9 @@
       "scope": "وصول النواحي إلى مدينة حمص سنة ١٩٥٠",
       "summary": "يميّز خبر الإحصاء بين طرق صالحة للسيارات في معظم ناحية الرستن وطرق ترابية تتعطل شتاءً في جب الجراح.",
       "related": [
-        "homs-rural-census-1950-village-total"
+        "homs-rural-census-1950-village-total",
+        "ayn-al-nasr-tall-omari-university-bus-2026",
+        "qaryatayn-palmyra-unpaved-roads-homs-1950"
       ],
       "focus": "أي الطرق كانت في برنامج التعبيد الذي تلا وصف سنة ١٩٥٠؟",
       "question": "homs-census-1950-rastan-jubb-jarrah-roads-evidence",
@@ -23595,7 +23840,8 @@
       "related": [
         "abdulbasit-akhras-municipal-1954",
         "homs-rice-and-fuel-supply-petition-1947",
-        "homs-halim-akhras-imports-october-2007"
+        "homs-halim-akhras-imports-october-2007",
+        "tarif-morhaf-akhras-hassia-enterprise-listing"
       ],
       "focus": "متى باشر حليم الأخرس منصبه في حمص وما القرار الذي يعيّن صفته كاملة؟",
       "question": "homs-halim-akhras-import-licensing-evidence",
@@ -26116,7 +26362,10 @@
       "related": [
         "jamil-akhras-homs-agriculture-tour-1947",
         "homs-bab-hud-bread-ratl-memory",
-        "homs-halim-akhras-imports-october-2007"
+        "homs-halim-akhras-imports-october-2007",
+        "hassia-industrial-housing-statement-2026",
+        "tarif-morhaf-akhras-hassia-enterprise-listing",
+        "homs-farm-products-central-and-rural-wholesale-markets"
       ],
       "focus": "ما التاريخ الذي يثبته محضر التشغيل الأول لمعمل حسياء؟",
       "question": "tarif-akhras-hassia-sugar-refinery-2010-evidence",
@@ -27391,7 +27640,8 @@
         "homs-hotel-and-train-arrival-baedeker-1906",
         "homs-forklos-eastern-route-survey-1929-1930",
         "tripoli-mina-homs-rail-and-port-urban-edge",
-        "homs-ii-diesel-workshop-design-and-yard"
+        "homs-ii-diesel-workshop-design-and-yard",
+        "homs-baalba-baba-amr-former-villages-city-growth"
       ],
       "focus": "من أي نقطة في عمران حمص كان يقاس الميل الذي يفصل المدينة عن المحطة؟",
       "question": "homs-railway-station-southwest-baedeker-1906-evidence",
@@ -28251,7 +28501,8 @@
         "homs-tripoli-carriage-road-1906-before-rail-link",
         "homs-fruit-vendors-railway-station",
         "homs-grain-freight-latakia-aleppo-january-2026",
-        "homs-tripoli-port-transfer-commerce-records"
+        "homs-tripoli-port-transfer-commerce-records",
+        "homs-farm-products-central-and-rural-wholesale-markets"
       ],
       "focus": "هل تسمي قوائم طرابلس التجارية منشأ البضائع المتجهة عبر حمص قبل ١٩١١ وبعدها؟",
       "question": "homs-tripoli-caravan-grain-nelson-1914-evidence",
@@ -29451,7 +29702,8 @@
       "summary": "تجمع خريطة تقرير عن المياه بين السدود والقنوات والسكة، ما يتيح قراءة جغرافية للممر الإقليمي.",
       "related": [
         "homs-hama-orontes-33-yard-rail-bridge-1906",
-        "qattina-lake-dimensions-baedeker-rail-view-1906"
+        "qattina-lake-dimensions-baedeker-rail-view-1906",
+        "homs-irrigated-crops-wells-surface-water-escwa"
       ],
       "focus": "أين تعبر السكة مجاري الري التاريخية في سهل حمص–حماة؟",
       "question": "homs-hama-irrigation-and-rail-on-regional-map-evidence",
@@ -29875,6 +30127,1223 @@
           "refs": [
             "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections",
             "syrian-heritage-homs-railway-depot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-baalba-baba-amr-former-villages-city-growth",
+      "title": "قرى سابقة في وصف اتساع عمران حمص",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "نشوء الأحياء من العمران المحيط",
+      "scope": "دير بعلبة وبابا عمرو وحمص",
+      "summary": "يعرض سمير عيطة أسماء قرى سابقة أصبحت ضمن عمران حمص، وتوضح شهادة دير بعلبة كيف تبقى تسمية القرية متداولة.",
+      "related": [
+        "deir-baalba-homs-residence-kanaan-1985",
+        "homs-railway-station-southwest-baedeker-1906",
+        "deir-baalba-mud-houses-and-roof-repair-1985"
+      ],
+      "focus": "متى دخلت دير بعلبة وبابا عمرو في الحدود الإدارية لمدينة حمص؟",
+      "question": "homs-baalba-baba-amr-former-villages-city-growth-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "urban",
+          "title": "أسماء القرى في وصف نمو المدينة",
+          "text": "يضع عيطة دير بعلبة وبابا عمرو والخالدية بين الأحياء التي كانت قرى مستقلة قبل اندماجها في النسيج الحضري. يرد الوصف في سياق تاريخ توسع المدينة.",
+          "grade": "single",
+          "refs": [
+            "aita-homs-incorporated-villages-historical-social-2021"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "القرية في لغة الشهادة",
+          "text": "تقدم مقابلة دياب كنعان سنة ١٩٨٥ دير بعلبة بصفة القرية وتصف مرافقها وموضعها على الطريق العام. تبيّن المقارنة استمرار هذه التسمية في خطاب يومي.",
+          "grade": "corroborated",
+          "refs": [
+            "aita-homs-incorporated-villages-historical-social-2021",
+            "zmo-diab-kanaan-deir-baalba-interview-1985"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "توقيت إدماج كل موضع",
+          "text": "يجري التوسع العمراني عبر مراحل تتغير معها الحدود الإدارية والعقارية. يحدد قرار الإلحاق مساحة ما أصبح داخل حدود المدينة وتاريخ سريانه.",
+          "grade": "unresolved",
+          "refs": [
+            "aita-homs-incorporated-villages-historical-social-2021",
+            "popstat-cbs-homs-census-hierarchy-2004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hassia-industrial-housing-statement-2026",
+      "title": "سكن العاملين ضمن مذكرة تطوير حسياء سنة ٢٠٢٦",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "صلة مكان العمل بموقع السكن المقترح",
+      "scope": "حسياء على طريق حمص–دمشق",
+      "summary": "يضع خبر مذكرة التفاهم ضاحية للعاملين إلى جانب المنطقة المتخصصة، ويوفر نقطة بدء لمتابعة تغير المساكن في المحور الصناعي.",
+      "related": [
+        "tarif-akhras-hassia-sugar-refinery-2010",
+        "tarif-morhaf-akhras-hassia-enterprise-listing"
+      ],
+      "focus": "ما أول قسم سكني سيُسلّم للعاملين في مشروع حسياء؟",
+      "question": "hassia-industrial-housing-statement-2026-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "site",
+          "title": "الموقع على محور الطريق",
+          "text": "يضع خبر المديرية مدينة حسياء الصناعية جنوب حمص على طريق دمشق. ويذكر مشروعًا يزاوج مرافق العمل مع قسم سكني للعاملين.",
+          "grade": "single",
+          "refs": [
+            "homsmd-hassia-housing-and-technology-mou-2026"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "نشاط قائم ومذكرة توسع",
+          "text": "يعطي الخبر الصناعي السابق سياق عمل منشآت في حسياء سنة ٢٠١٠، بينما يصف خبر ٢٠٢٦ مذكرة لتنظيم توسعه. تتم متابعة كل قيد في مرحلته المنشورة.",
+          "grade": "corroborated",
+          "refs": [
+            "homsmd-hassia-housing-and-technology-mou-2026",
+            "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+          ]
+        },
+        {
+          "id": "housing",
+          "title": "من المذكرة إلى السكن الفعلي",
+          "text": "توضح المذكرة مكونات مقترحة. وتُعرف الإقامة الفعلية لاحقًا من تسليم المساكن وبيانات الإشغال وخطوط النقل التي تخدمها.",
+          "grade": "unresolved",
+          "refs": [
+            "homsmd-hassia-housing-and-technology-mou-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
+      "title": "زياد وحيدر صبري الدروبي في قائمة الإصلاح الزراعي",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "اسمان في كشف القرى المشمولة",
+      "scope": "شتاي والأعور وأبو دلي وكمام وعيفير",
+      "summary": "تجمع القائمة زياد وحيدر في قيدين متجاورين، وتعين مواضع مشتركة وأخرى خاصة بكل قيد.",
+      "related": [
+        "salma-dad-afaf-hind-droubi-land-reform",
+        "homs-land-reform-two-names",
+        "droubi-name-musharrfa-oral-land-account"
+      ],
+      "focus": "ما أرقام القطع وحصص زياد وحيدر في موضعي أبي دلي والأعور؟",
+      "question": "ziyad-haydar-sabri-droubi-agrarian-reform-lists-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "ziyad",
+          "title": "القيد ١٤٠",
+          "text": "يظهر اسم زياد صبري الدروبي مع شتاي والأعور ودلبوز ووازعية وأبي دلي في النص المنشور. تُحفظ صيغ أسماء القرى بحسب السطر.",
+          "grade": "single",
+          "refs": [
+            "homs-land-reform-names"
+          ]
+        },
+        {
+          "id": "haydar",
+          "title": "القيد ١٤١",
+          "text": "يظهر اسم حيدر صبري الدروبي مع كمام وعيفير وأبي دلي والأعور ودمينة غربية. ويتضمن السطر أيضًا الرسم «وأزعية عيفير» الذي يتطلب مقابلة الطبعة المنقول عنها.",
+          "grade": "single",
+          "refs": [
+            "homs-land-reform-names"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "معنى القرية في الكشف",
+          "text": "يعين الكشف القرى المرتبطة بكل اسم على أساس قانون الإصلاح الزراعي. تحتاج نسبة كل قطعة أو تحديد مكان سكن صاحب القيد إلى محضر تنفيذ وسجل عقاري.",
+          "grade": "unresolved",
+          "refs": [
+            "homs-land-reform-names",
+            "syrian-land-reform-law-161-1958"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "behjat-akhras-first-aid-list-1945-homs",
+      "title": "بهجت أخرس في قائمة الإسعاف العام بحمص سنة ١٩٤٥",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "قراءة اسم في سجل مدني تطوعي",
+      "scope": "حمص في منتصف الأربعينيات",
+      "summary": "تضع إعادة نشر قائمة محلية اسم بهجت أخرس في بند الإسعاف العام، وتضيف صيغة اسم مستقلة إلى بحث الأخرس.",
+      "related": [
+        "badri-muti-akhras-sadad-1946"
+      ],
+      "focus": "هل تحفظ نشرة إسعاف حمص أو سجلها اسم بهجت أخرس كاملًا؟",
+      "question": "behjat-akhras-first-aid-list-1945-homs-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "name",
+          "title": "ثاني الأسماء في السطر",
+          "text": "يظهر «بهجت اخرس» بعد سري موصلي وقبل جميل سركيس في بند الإسعاف العام تحت قوائم حمص المؤرخة إلى سنة ١٩٤٥ بحسب عنوان إعادة النشر.",
+          "grade": "single",
+          "refs": [
+            "ssnp-homs-1945-behjat-akhras-first-aid-list"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "القائمة وخبر رحلة صدد",
+          "text": "يفيد خبر صدد سنة ١٩٤٦ في تأطير حضور أسماء أخرى تحمل اللقب في مواد متقاربة زمنيًا. تعالج الدراسة كل اسم في وثيقته.",
+          "grade": "corroborated",
+          "refs": [
+            "ssnp-homs-1945-behjat-akhras-first-aid-list",
+            "nahda-sadad-may-1946-transcript"
+          ]
+        },
+        {
+          "id": "person",
+          "title": "الاسم الكامل وما يثبت عمله",
+          "text": "تُحفظ صيغة القائمة ويُطلب الاسم الأبوي وسجل تدريب أو خبر إسعافي يذكر واقعة بعينها. تبقى الصلة بسائر حملة اللقب قيد التحقيق.",
+          "grade": "unresolved",
+          "refs": [
+            "ssnp-homs-1945-behjat-akhras-first-aid-list"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tarif-morhaf-akhras-hassia-enterprise-listing",
+      "title": "اسما طريف ومرهف الأخرس في قيد منشأة بحسياء",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "الاسم في سجل عمل تجاري",
+      "scope": "مدينة حسياء الصناعية بمحافظة حمص",
+      "summary": "تجمع بطاقة منشأة تجارية اسمي طريف ومرهف الأخرس وتعين موقعها في حسياء الصناعية.",
+      "related": [
+        "tarif-akhras-hassia-sugar-refinery-2010",
+        "homs-halim-akhras-import-licensing",
+        "hassia-industrial-housing-statement-2026"
+      ],
+      "focus": "ما رقم سجل منشأة طريف ومرهف الأخرس وتاريخ قيدها في حسياء؟",
+      "question": "tarif-morhaf-akhras-hassia-enterprise-listing-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "card",
+          "title": "الاسم والنشاط",
+          "text": "تورد البطاقة اسم شركة طريف ومرهف الأخرس وتسجل نشاطها ضمن التجارة العامة. ويظهر اسم حسياء الصناعية في حقل الموقع.",
+          "grade": "single",
+          "refs": [
+            "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+          ]
+        },
+        {
+          "id": "separate",
+          "title": "المنشأة في سياق المدينة الصناعية",
+          "text": "يدرس ملف طريف خبر إعلان تشغيل معمل السكر في حسياء سنة ٢٠١٠. ويُطلب السجل التجاري لمعرفة الصيغة القانونية والعلاقة المؤسسية بين الاسمين التجاريين.",
+          "grade": "unresolved",
+          "refs": [
+            "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "ما تثبته تسمية الشركة",
+          "text": "يستفاد من البطاقة في تثبيت صيغة اسم العمل ومكانه المعلن. يحتاج تعيين الاسم الشخصي الكامل أو صلة الأسرة أو تاريخ بدء النشاط إلى وثيقة مستقلة.",
+          "grade": "unresolved",
+          "refs": [
+            "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qaryatayn-mar-elian-excavations-2001-2003",
+      "title": "تنقيبات دير مار إليان في القريتين في ثلاثة مواسم",
+      "axis": "archaeology",
+      "also": [],
+      "period": "recent",
+      "topic": "الموقع الأثري شرق حمص",
+      "scope": "دير مار إليان الشرقي في القريتين",
+      "summary": "يعين تقرير Levant مواسم التنقيب الأولى وتحفظ نشرة المسح ملاحظات عن توزع الآثار والبئر في محيط الموقع.",
+      "related": [
+        "qaryatayn-district-office-swap-1925-1926",
+        "qaryatayn-mar-elian-community-feast-2006",
+        "qaryatayn-wadi-al-ayn-canals-and-monastery-well"
+      ],
+      "focus": "أين ترسم تقارير المواسم الثلاثة حد الموقع المبني مقارنة بمنشآت ٢٠٠٦؟",
+      "question": "qaryatayn-mar-elian-excavations-2001-2003-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "seasons",
+          "title": "سنوات العمل الميداني",
+          "text": "يسمي التقرير الدير في القريتين ويذكر المواسم ٢٠٠١ و٢٠٠٢ و٢٠٠٣. نُشرت حصيلتها الأولية في دورية Levant سنة ٢٠٠٥.",
+          "grade": "original",
+          "refs": [
+            "loosley-finneran-qaryatayn-excavation-2001-2003"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "محيط الدير في المسح",
+          "text": "تورد نشرة ٢٠٠٣ أن المسح المغناطيسي أظهر عددًا محدودًا من الآثار في المجال المفحوص. يخص هذا الاستنتاج مساحة المسح وأداته وتفسير الباحثين.",
+          "grade": "original",
+          "refs": [
+            "cbrl-2003-mar-elian-survey-and-aerial-well"
+          ]
+        },
+        {
+          "id": "bounds",
+          "title": "حدود المكتشف والمبني",
+          "text": "تذكر رسالة سنة ٢٠٠٦ أعمالًا شمال الموضع الأثري. يُقابل مخطط التنقيب برسم منشآت تلك المرحلة لتعيين موقع كل جزء بالنسبة إلى الدير القديم.",
+          "grade": "corroborated",
+          "refs": [
+            "loosley-finneran-qaryatayn-excavation-2001-2003",
+            "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deir-baalba-mud-houses-and-roof-repair-1985",
+      "title": "الطين والخشب وصيانة السطح في بيوت دير بعلبة",
+      "axis": "archaeology",
+      "also": [],
+      "period": "modern",
+      "topic": "تقنية البناء الريفي كما تصفها شهادة",
+      "scope": "دير بعلبة قرب حمص",
+      "summary": "يحفظ دياب كنعان وصف البيت الطيني المسقوف بالخشب وعمل تهيئة السطح قبل الشتاء.",
+      "related": [
+        "deir-baalba-homs-residence-kanaan-1985",
+        "homs-baalba-baba-amr-former-villages-city-growth"
+      ],
+      "focus": "أين بقي نموذج موثق لبيت دير بعلبة الطيني المسقوف بالخشب؟",
+      "question": "deir-baalba-mud-houses-and-roof-repair-1985-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "structure",
+          "title": "مادة الجدار والسقف",
+          "text": "تذكر الشهادة أن بيوت الفلاحين كانت تُبنى من الطين وتُسقف بالخشب. وتصف استعمال البيت لإقامة الأسرة وتخزين مؤونتها في بعض الحالات.",
+          "grade": "original",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985"
+          ]
+        },
+        {
+          "id": "roof",
+          "title": "صيانة السطح الموسمية",
+          "text": "يربط الراوي ترميم السطوح بالاستعداد للشتاء ويذكر إضافة الرمل ودحل سطحه الطيني. تبين الفقرة كيف يندرج إصلاح البيت في دورة العمل السنوية.",
+          "grade": "original",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985"
+          ]
+        },
+        {
+          "id": "survey",
+          "title": "البيت في مخطط عمراني",
+          "text": "تدل الشهادة على مادة وتقنية. وتحتاج مطابقة هذا الوصف ببناء بعينه إلى مخطط أو صورة مؤرخة لعقاره قبل تغير النسيج العام.",
+          "grade": "unresolved",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985",
+            "aita-homs-incorporated-villages-historical-social-2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-irrigated-crops-wells-surface-water-escwa",
+      "title": "الآبار والري السطحي في مسح محاصيل ريف حمص",
+      "axis": "water",
+      "also": [],
+      "period": "recent",
+      "topic": "مصدر الماء في دورة الإنتاج الريفي",
+      "scope": "مناطق الدراسة الزراعية بمحافظة حمص",
+      "summary": "يصنف تقرير الإسكوا المحاصيل المروية في موسم اعتيادي بحسب مصدر المياه، ويشرح اختلاف الكلفة والتوزع.",
+      "related": [
+        "rastan-seasonal-crops-after-irrigation",
+        "homs-hama-irrigation-and-rail-on-regional-map"
+      ],
+      "focus": "أي المحاصيل في كل ناحية تغيّر مصدر ريها بين موسم اعتيادي وموسم المسح؟",
+      "question": "homs-irrigated-crops-wells-surface-water-escwa-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "table",
+          "title": "مفتاح جدول المحاصيل",
+          "text": "يعرض الجدول ١٠ محاصيل مروية بحسب مصدر الإمداد في موسم اعتيادي. يخص الجدول تركيب الإنتاج في المناطق التي عينها التقرير.",
+          "grade": "original",
+          "refs": [
+            "escwa-homs-irrigation-sources-normal-season"
+          ]
+        },
+        {
+          "id": "source",
+          "title": "الآبار في مقابل مسار الشبكة",
+          "text": "يفصل التقرير بين مياه الآبار ومصادر الري السطحي. وتتيح الخريطة الإقليمية الأقدم متابعة القنوات والممر العام قبل سؤال التغطية عند كل قرية.",
+          "grade": "corroborated",
+          "refs": [
+            "escwa-homs-irrigation-sources-normal-season",
+            "world-bank-homs-hama-irrigation-and-rail-map"
+          ]
+        },
+        {
+          "id": "travel",
+          "title": "من ري الحقل إلى توصيل المنتج",
+          "text": "يرتبط مصدر الري بالكلفة بحسب التقرير. ويحتاج ربطه برحلات العمال أو تغيير السكن إلى سجل مستقل عن بيانات المحاصيل.",
+          "grade": "unresolved",
+          "refs": [
+            "escwa-homs-irrigation-sources-normal-season",
+            "escwa-homs-farm-marketing-wholesale-2019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qaryatayn-wadi-al-ayn-canals-and-monastery-well",
+      "title": "وادي العين وقنوات بساتين القريتين في شاهدين",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "مسارات الماء حول البلدة والدير",
+      "scope": "القريتين ووادي العين ودير مار إليان",
+      "summary": "تصف الأبرشية الينابيع وقنوات البساتين، وتسجل نشرة المسح شاهدًا مستقلًا يتعلق ببئر قرب الدير.",
+      "related": [
+        "qaryatayn-mar-elian-excavations-2001-2003",
+        "qaryatayn-district-office-swap-1925-1926"
+      ],
+      "focus": "ما موضع البئر التي تظهر في مسح الدير بالنسبة إلى وادي العين وقنوات البساتين؟",
+      "question": "qaryatayn-wadi-al-ayn-canals-and-monastery-well-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "wadi",
+          "title": "الوادي في الوصف المحلي",
+          "text": "تذكر الأبرشية بقايا ينابيع القريتين عند وادي العين وتشير إلى قنوات رتبها المزارعون لري البساتين التابعة للبلدة.",
+          "grade": "single",
+          "refs": [
+            "syrcathoms-qaryatayn-mar-elian-springs"
+          ]
+        },
+        {
+          "id": "well",
+          "title": "بئر في رواية المسح الأثري",
+          "text": "يشير تقرير المسح إلى معلم احتمل كونه بئرًا عاملة في الخمسينيات وربطه بصورة جوية مؤرخة سنة ١٩٥٨.",
+          "grade": "original",
+          "refs": [
+            "cbrl-2003-mar-elian-survey-and-aerial-well"
+          ]
+        },
+        {
+          "id": "paths",
+          "title": "تعيين شبكة الماء في الخريطة",
+          "text": "يتعلق الوصف الأول بالينابيع والقنوات، والثاني بمعلم منفرد قرب الدير. تُرسم المواضع بعد مقابلة الصورة الجوية بمخطط الري والتسميات المحلية.",
+          "grade": "unresolved",
+          "refs": [
+            "syrcathoms-qaryatayn-mar-elian-springs",
+            "cbrl-2003-mar-elian-survey-and-aerial-well"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-farm-products-central-and-rural-wholesale-markets",
+      "title": "سوق جملة حمص وأسواق خربة تين نور والرستن والريان",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "نقاط بيع تربط المنتج الريفي بالمدينة",
+      "scope": "محافظة حمص وأسواقها",
+      "summary": "يفهرس مسح سبل العيش أسواقًا محددة ونقاط تخزين وتصنيع، ويتيح بدء تتبع رحلة السلعة من الحقل إلى المستهلك.",
+      "related": [
+        "homs-tripoli-caravan-grain-nelson-1914",
+        "tarif-akhras-hassia-sugar-refinery-2010"
+      ],
+      "focus": "ما المحاصيل التي كانت تصل من خربة تين نور أو الريان إلى سوق حمص المركزي في موسم ٢٠١٩؟",
+      "question": "homs-farm-products-central-and-rural-wholesale-markets-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "markets",
+          "title": "سوق مركزي وأسواق ناشئة",
+          "text": "يسمي التقرير سوق الجملة المركزي في حمص وأسواق خربة تين نور والرستن والريان. ويضعها بين قنوات بيع الإنتاج الزراعي في المحافظة.",
+          "grade": "original",
+          "refs": [
+            "escwa-homs-farm-marketing-wholesale-2019"
+          ]
+        },
+        {
+          "id": "storage",
+          "title": "الأسواق بين التوقف والاستئناف",
+          "text": "يفيد التقرير أن سوق الجملة في حمص توقف بين ٢٠١١ و٢٠١٥، فاستُعملت أسواق محلية في مناطق الإنتاج، ثم عاد السوق المركزي إلى العمل بعدد قليل من المحلات في أواخر ٢٠١٥.",
+          "grade": "original",
+          "refs": [
+            "escwa-homs-farm-marketing-wholesale-2019"
+          ]
+        },
+        {
+          "id": "transactions",
+          "title": "من الخريطة إلى أرقام الشحن",
+          "text": "تحدد القائمة منافذ مختلفة للمنتج. وتحتاج معرفة حصة كل سوق من إنتاج قرية أو محصول إلى سجلات وصول وربط الكمية باليوم والوجهة.",
+          "grade": "unresolved",
+          "refs": [
+            "escwa-homs-farm-marketing-wholesale-2019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eastern-damina-carpet-sales-through-homs-directorate",
+      "title": "سجاد الدمينة الشرقية في قنوات بيع حمص",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "تسويق إنتاج ريفي عبر مؤسسة مدينية",
+      "scope": "الدمينة الشرقية وحمص",
+      "summary": "تصف شهادة الدمينة وحدة سجاد محلية وتعين مديرية في حمص ضمن مسار تصريف إنتاجها.",
+      "related": [
+        "eastern-damina-workday-commute-and-residence",
+        "rural-schools-of-homs"
+      ],
+      "focus": "أين كانت تُسلّم سجادات الدمينة الشرقية في حمص وبأي بطاقة بيع؟",
+      "question": "eastern-damina-carpet-sales-through-homs-directorate-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "work",
+          "title": "تاريخ الوحدة والصنعة",
+          "text": "تنسب الشهادة بناء الوحدة الإرشادية إلى سنة ١٩٧٨، وتربط بها صناعة السجاد اليدوي في القرية. تحمل تقديرات التشغيل والإنتاج صفة الشهادة المنشورة.",
+          "grade": "original",
+          "refs": [
+            "zmo-eastern-damina-carpet-workshop-homs-distribution"
+          ]
+        },
+        {
+          "id": "selling",
+          "title": "البيع عبر القرية والمدينة",
+          "text": "تسمي الشهادة الوحدة الإرشادية ومديرية الشؤون الاجتماعية والعمل بحمص في تصريف الكميات، وتذكر البيع نقدًا وبالتقسيط.",
+          "grade": "original",
+          "refs": [
+            "zmo-eastern-damina-carpet-workshop-homs-distribution"
+          ]
+        },
+        {
+          "id": "documents",
+          "title": "سجل شحن القطع وبيعها",
+          "text": "يدل الخبر على مسار صناعي يختلف عن الموازين الخاصة بالسلع الزراعية. يمكن فحص تواتر تسليم السجاد عبر دفاتر الوحدتين والفواتير المؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "zmo-eastern-damina-carpet-workshop-homs-distribution",
+            "escwa-homs-farm-marketing-wholesale-2019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deir-baalba-school-stages-kanaan-1985",
+      "title": "الابتدائية والإعدادية والثانوية في شهادة دير بعلبة",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "انتقال درجات التعليم إلى الضاحية",
+      "scope": "دير بعلبة في محيط حمص",
+      "summary": "تضع شهادة سنة ١٩٨٥ ثلاث مراحل زمنية للتعليم في دير بعلبة، وتتيح مقارنتها بدلائل المدارس في المحافظة.",
+      "related": [
+        "deir-baalba-homs-residence-kanaan-1985",
+        "rural-schools-of-homs"
+      ],
+      "focus": "ما اسما الإعدادية والثانوية في دير بعلبة في سنة افتتاح كل منهما؟",
+      "question": "deir-baalba-school-stages-kanaan-1985-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "primary",
+          "title": "المرحلة الابتدائية في الرواية",
+          "text": "يربط الراوي الابتدائية في القرية بسنة ١٩٤٧ وبصفوف تنتهي وقتئذ في الصف الخامس. تحتمل صياغة العبارة بدء المدرسة أو التحاق الراوي بها، ويُطلب السجل لضبط الدلالة.",
+          "grade": "original",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "الإعدادية ثم الثانوية",
+          "text": "يؤرخ الراوي افتتاح الإعدادية في ١٩٧٥ والثانوية في ١٩٨٢. وتوضح السنوات الأفق الذي تغير فيه سفر الطلاب لمراحل أعلى بحسب سياق التعليم في الريف.",
+          "grade": "original",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985"
+          ]
+        },
+        {
+          "id": "admission",
+          "title": "أسماء المدرستين ونطاق التلاميذ",
+          "text": "يعين سجل التسجيل مصدر التلاميذ ومكان المدرسة ودرجاتها عند الفتح. تستند مقارنة قرى حمص إلى نوع الإدارة والمرحلة والزمن في كل وثيقة.",
+          "grade": "unresolved",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985",
+            "habib-2010-homs-rural-urban-speech-sample"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qaryatayn-mar-elian-community-feast-2006",
+      "title": "لقاء أهالي القريتين عند اكتمال قسم من دير مار إليان",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "مشاركة أهالي البلدة في نشاط مؤسسة دينية",
+      "scope": "القريتين وشمال موقع الدير الأثري",
+      "summary": "تروي رسالة دير مار موسى سنة ٢٠٠٦ لقاء محليًا بمناسبة أعمال بناء في الطرف الشمالي للموقع.",
+      "related": [
+        "qaryatayn-district-office-swap-1925-1926",
+        "qaryatayn-mar-elian-excavations-2001-2003"
+      ],
+      "focus": "هل تحفظ سجلات الدير برنامج اللقاء وقائمة القرى المشاركة سنة ٢٠٠٦؟",
+      "question": "qaryatayn-mar-elian-community-feast-2006-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "letter",
+          "title": "مجلس الرعية وأهالي البلدة",
+          "text": "تذكر الرسالة تعاون الدير ومجلس الرعية ومشاركين من أهل القريتين في لقاء رافق اكتمال أول جزء من البناء شمال الموقع الأثري.",
+          "grade": "original",
+          "refs": [
+            "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
+          ]
+        },
+        {
+          "id": "visit",
+          "title": "زيارة مرتبطة بمناسبة",
+          "text": "تعيّن الرسالة مناسبة جمع الحضور ومكانها. يضيف وصف الأبرشية سياق الدير في البلدة ويساعد على تعيين موضع الزيارة.",
+          "grade": "corroborated",
+          "refs": [
+            "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
+            "syrcathoms-qaryatayn-mar-elian-springs"
+          ]
+        },
+        {
+          "id": "memory",
+          "title": "معرفة مدى التكرار",
+          "text": "تدل الرسالة على لقاء مسمى. ويحتاج تتبع من حضر من قرى أخرى، وتواتر المناسبات، إلى برامج الدعوة وقوائم المناسبات المأذون بالرجوع إليها.",
+          "grade": "unresolved",
+          "refs": [
+            "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tarin-subdistrict-gazetteer-and-1950-census",
+      "title": "خربة تين نور مركز ناحية تارين في دليل ١٩٥٢",
+      "axis": "administration",
+      "also": [],
+      "period": "modern",
+      "topic": "الناحية وقرية الاسم ومركز الإدارة",
+      "scope": "تارين وخربة تين نور وقضاء مركز محافظة حمص",
+      "summary": "يعنون الدليل ناحية تارين ويعين خربة تين نور مركزًا لها، ثم يدرج قرية تارين في سطر مستقل.",
+      "related": [
+        "homs-rural-census-1950-village-total",
+        "homs-census-2004-city-district-governorate-units"
+      ],
+      "focus": "هل كانت خربة تين نور مركز ناحية تارين أيضًا عند إحصاء سنة ١٩٥٠؟",
+      "question": "tarin-subdistrict-gazetteer-and-1950-census-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "column",
+          "title": "خربة تين نور في السطر الأول",
+          "text": "تضع ص ٤٩ من دليل ١٩٥٢ ناحية تارين تحت قضاء مركز محافظة حمص. وتكتب «مركز الناحية» إلى جانب خربة تين نور في السطر الأول، ثم تدرج قرية تارين في السطر التاسع.",
+          "grade": "original",
+          "refs": [
+            "aco-homs-tarin-hamlets-gazetteer-page49"
+          ]
+        },
+        {
+          "id": "census",
+          "title": "التعداد والخبر المحلي",
+          "text": "تضع إعادة نشر إحصاء ١٩٥٠ تارين في عداد النواحي ذات القرى التابعة. ويصف خبر ٢٠٢١ القرية غرب حمص، فيستعمل الاسم في نطاق جغرافي أضيق.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables",
+            "ouruba-tarin-village-2021-description"
+          ]
+        },
+        {
+          "id": "bounds",
+          "title": "اختبار التطابق بين القوائم",
+          "text": "تتطلب مقارنة عدد قرى الناحية بجميع بنود الجدول قراءة الصفحات التالية وفهم طريقة عدّ التوابع مع القرى الرئيسة.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-homs-tarin-hamlets-gazetteer-page49",
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eastern-damina-workday-commute-and-residence",
+      "title": "سكان الدمينة الشرقية بين طريق العمل ومسكن المدينة",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "رحلات الموظفين اليومية",
+      "scope": "الدمينة الشرقية ومدينة حمص",
+      "summary": "تصف شهادة الدمينة الانتظار الصباحي للنقل إلى المدينة، وتفرق بين من بقي في القرية ومن اتخذ حمص مسكنًا.",
+      "related": [
+        "tall-shannan-urban-employment-and-village-residence",
+        "deir-baalba-homs-residence-kanaan-1985",
+        "eastern-damina-carpet-sales-through-homs-directorate",
+        "homs-marana-student-and-worker-daily-journey-cost-2026",
+        "ayn-al-nasr-tall-omari-university-bus-2026"
+      ],
+      "focus": "من أي نقطة على الطريق العام كان موظفو الدمينة الشرقية يصعدون إلى سيارات حمص؟",
+      "question": "eastern-damina-workday-commute-and-residence-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "morning",
+          "title": "انتظار سيارات النقل",
+          "text": "يذكر الدارس تجمع موظفين في الصباح الباكر على الطريق العام للالتحاق بمواقع العمل في المدينة. وتصف الفقرة تكرار هذا المسير ضمن يوم الخدمة.",
+          "grade": "original",
+          "refs": [
+            "zmo-eastern-damina-daily-commute-account"
+          ]
+        },
+        {
+          "id": "residence",
+          "title": "مقيمان مختلفان في الشهادة نفسها",
+          "text": "يضع النص في فئة من بقي بالقرية رغم عمله في المدينة، ويذكر إلى جانبها من هاجر ليعمل ويقيم في حمص. يفيد هذا التفريق عند قراءة الحكاية بوصفها تاريخ معيشة.",
+          "grade": "original",
+          "refs": [
+            "zmo-eastern-damina-daily-commute-account"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "المواعيد والمواقف",
+          "text": "يحدد الشاهد الطريق العام وبداية اليوم حدًا للمشاهدة. وتحتاج أوقات القيام الدقيقة ونقاط الركوب وأجور الرحلة إلى جدول أو تذكرة من زمن الشهادة.",
+          "grade": "unresolved",
+          "refs": [
+            "zmo-eastern-damina-daily-commute-account"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-marana-student-and-worker-daily-journey-cost-2026",
+      "title": "كلفة الذهاب اليومي من المرانة في خبر آب ٢٠٢٦",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "كلفة العمل والدراسة خارج القرية",
+      "scope": "المرانة وخط مشتى الحلو–حمص",
+      "summary": "ينقل خبر صحفي تكاليف يومية يذكرها ركاب من المرانة ويضعها في سياق أجرة الخط الطويل.",
+      "related": [
+        "ayn-al-nasr-tall-omari-university-bus-2026",
+        "eastern-damina-workday-commute-and-residence"
+      ],
+      "focus": "أي مسار وأجرة رسمية كانا نافذين من المرانة عند نشر الخبر في ٥ آب ٢٠٢٦؟",
+      "question": "homs-marana-student-and-worker-daily-journey-cost-2026-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "claims",
+          "title": "تكلفة المسير عند الركاب",
+          "text": "ينقل التقرير عن طلاب وموظفين في المرانة دفع ما بين ٢٠ و٢٥ ألف ليرة للاتجاه الواحد. ويبين تراكم المبلغ عند جمع رحلة الذهاب والعودة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-ayn-al-nasr-university-transport-2026"
+          ]
+        },
+        {
+          "id": "fare",
+          "title": "أجرة الخط ومسافة الجزء المقطوع",
+          "text": "يذكر التقرير أيضًا مبلغ ٣٥ ألف ليرة لرحلة الخط في وصفه العام. يتطلب ضبط سعر كل ركوب معرفة نقطة الصعود والوجهة وآلية احتساب الجزء من الخط.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-homs-ayn-al-nasr-university-transport-2026"
+          ]
+        },
+        {
+          "id": "case",
+          "title": "رحلة في يوم العمل أو الدرس",
+          "text": "تنسب الإفادات الحركة إلى طلاب وموظفين يقيمون في القرية. ينحصر الاستدلال في التنقل الذي تصفه الإفادات والشواهد المرتبطة به.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-ayn-al-nasr-university-transport-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayn-al-nasr-tall-omari-university-bus-2026",
+      "title": "خط عين النسر وتل عمري إلى جامعة حمص",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "اتصال قرى بالمرفق الجامعي",
+      "scope": "عين النسر وتل عمري وجامعة حمص",
+      "summary": "يصف خبر آب ٢٠٢٦ مركبتين مختلفتين في المسار والأجرة تخدمان عين النسر وتل عمري.",
+      "related": [
+        "homs-census-1950-rastan-jubb-jarrah-roads",
+        "eastern-damina-workday-commute-and-residence",
+        "homs-marana-student-and-worker-daily-journey-cost-2026",
+        "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood"
+      ],
+      "focus": "ما عدد الرحلات اليومية لحافلة عين النسر وأين كانت محطاتها الوسيطة؟",
+      "question": "ayn-al-nasr-tall-omari-university-bus-2026-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "bus",
+          "title": "حافلة البلدية إلى الجامعة",
+          "text": "يصف الخبر حافلة تتبع مجلس بلدية عين النسر تمر بتل عمري وحمص إلى الجامعة، وتخدم طلابًا وموظفين مقابل ٨٠٠٠ ليرة وفق التعرفة المذكورة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-ayn-al-nasr-university-transport-2026"
+          ]
+        },
+        {
+          "id": "service",
+          "title": "السرفيس إلى الكراج الشمالي",
+          "text": "يضع التقرير مبلغ ١٠ آلاف ليرة لخط سرفيس يصل المنطقتين بالكراج الشمالي. يتيح تحديد وجهة الوصول المقارنة من دون جمع أجرتَي خدمتين.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-ayn-al-nasr-university-transport-2026"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "حالة الطريق في زمن أقدم",
+          "text": "يعطي إحصاء ١٩٥٠ تمييزًا بين طريق مركز عين ظاط وطرق قراها. ويمثل خبر ٢٠٢٦ شاهدًا على خدمة معلنة في زمن مختلف.",
+          "grade": "corroborated",
+          "refs": [
+            "ouruba-homs-ayn-al-nasr-university-transport-2026",
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qaryatayn-palmyra-unpaved-roads-homs-1950",
+      "title": "الطريقان إلى القريتين وتدمر في وصف إحصاء ١٩٥٠",
+      "axis": "services",
+      "also": [],
+      "period": "modern",
+      "topic": "حالة مسارات إلى شرق حمص",
+      "scope": "حمص والقريتين وتدمر",
+      "summary": "يعطي خبر إحصاء ١٩٥٠ مسافتين من حمص ويصف الطريقين بغير المعبّدين يوم نُشر.",
+      "related": [
+        "homs-census-1950-rastan-jubb-jarrah-roads",
+        "qaryatayn-district-office-swap-1925-1926"
+      ],
+      "focus": "أين افترق طريق القريتين عن الطريق إلى تدمر في شبكة سنة ١٩٥٠؟",
+      "question": "qaryatayn-palmyra-unpaved-roads-homs-1950-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "qaryatayn",
+          "title": "ثمانون كيلومترًا إلى مركز القريتين",
+          "text": "يصف بند القريتين الطريق إلى حمص بأنه غير معبد ويذكر مسافة ٨٠ كم إلى مركز الناحية في إعادة نشر الخبر.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "tadmor",
+          "title": "مئة وخمسة وستون كيلومترًا إلى تدمر",
+          "text": "يضع بند تدمر المسافة عند ١٦٥ كم ويصف الطريق إلى المركز بغير المعبد. تخص الأرقام مسار التقرير في تلك السنة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables"
+          ]
+        },
+        {
+          "id": "alignment",
+          "title": "أين كان مفترق المسارين؟",
+          "text": "يحفظ الخبر حالة التعبيد ومسافة كل مركز. تُرسم مفارق الطريق ونقاط خدمة المسافرين بعد مقابلة خريطة معاصرة ونشرة تعبيد رسمية.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-villages-1950-census-tables",
+            "aita-homs-incorporated-villages-historical-social-2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tall-shannan-urban-employment-and-village-residence",
+      "title": "من تل شنان إلى أعمال حمص في شهادة محمد خضور",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "البقاء والرحيل في مسارات أسرة واحدة",
+      "scope": "تل شنان وحمص",
+      "summary": "تقدم شهادة منشورة مثالًا يختلف فيه مسار الفلاح الباقي في القرية عن مسارات المنتقلين للعمل والإقامة.",
+      "related": [
+        "eastern-damina-workday-commute-and-residence",
+        "deir-baalba-homs-residence-kanaan-1985",
+        "homs-2014-displacement-direction-escwa-estimates"
+      ],
+      "focus": "كيف تبدل عدد المقيمين في تل شنان بين تعدادَي ١٩٦٠ و١٩٧٠؟",
+      "question": "tall-shannan-urban-employment-and-village-residence-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "family",
+          "title": "المقيم في القرية والمقيم في المدينة",
+          "text": "يدوّن محمد خضور عن راوٍ من تل شنان خبر أسرة بقي أحد أبنائها يعمل في زراعة الحبوب، وذكر آخرين عملوا في المدينة أو أقاموا فيها.",
+          "grade": "original",
+          "refs": [
+            "zmo-tall-shannan-khaddour-employment-and-water"
+          ]
+        },
+        {
+          "id": "work",
+          "title": "الجفاف وفرص التوظيف",
+          "text": "تربط الرواية بين شح المطر والعمل في المعامل والدوائر العامة وما رافق ذلك من انتقال إلى المدن بعد ١٩٥٨. يؤرخ النص البداية بصيغة تذكّر لاحقة.",
+          "grade": "original",
+          "refs": [
+            "zmo-tall-shannan-khaddour-employment-and-water"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "الأعداد التي تذكرها الذاكرة",
+          "text": "تحمل الشهادة تقديرات عن عدد السكان قبل الحركة وبعدها. يطلب التعداد أو كشف المقيمين لاختبار الأعداد والتمييز بين من غاب مؤقتًا ومن عاد إلى القرية.",
+          "grade": "unresolved",
+          "refs": [
+            "zmo-tall-shannan-khaddour-employment-and-water",
+            "popstat-cbs-homs-census-hierarchy-2004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deir-baalba-homs-residence-kanaan-1985",
+      "title": "العمل والتجارة والهجرة إلى حمص في شهادة دير بعلبة",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "رواية انتقال بين مسكنين",
+      "scope": "دير بعلبة ومدينة حمص",
+      "summary": "يروي دياب كنعان انتقال قسم من السكان إلى حمص للعمل في التجارة ويتحدث عن صورة الحركة عند تدوين شهادته.",
+      "related": [
+        "tall-shannan-urban-employment-and-village-residence",
+        "homs-baalba-baba-amr-former-villages-city-growth",
+        "deir-baalba-mud-houses-and-roof-repair-1985",
+        "deir-baalba-school-stages-kanaan-1985",
+        "eastern-damina-workday-commute-and-residence",
+        "rural-homs-language-sample-oyoun-ikrama-hamidiya"
+      ],
+      "focus": "متى انتقلت الأسر التي تتحدث عنها الشهادة إلى بيوت داخل حمص؟",
+      "question": "deir-baalba-homs-residence-kanaan-1985-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "source",
+          "title": "تدوين شهادة من القرية",
+          "text": "يعين النص صاحب الشهادة دياب كنعان والدارس مرشد كنعان، ويؤرخ التدوين في ١ أيار ١٩٨٥. وتظهر دير بعلبة مكانًا للسكن في مقدمة الشهادة.",
+          "grade": "original",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985"
+          ]
+        },
+        {
+          "id": "moves",
+          "title": "تجارة وسكن في حمص",
+          "text": "يربط الراوي هجرة بعض السكان في الماضي بقلة ما كانت تدره الزراعة، ويذكر عملهم في التجارة في المدينة ثم يصف تراجع الهجرة عند زمن حديثه.",
+          "grade": "original",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "تتابع الذكرى ونمو المدينة",
+          "text": "تصف دراسة عمرانية لاحقة اندماج دير بعلبة في توسع حمص. يتيح وضع المصدرين في أزمنتهما فحص الفرق بين انتقال الأسرة وتوسع حد المدينة حول القرية.",
+          "grade": "corroborated",
+          "refs": [
+            "zmo-diab-kanaan-deir-baalba-interview-1985",
+            "aita-homs-incorporated-villages-historical-social-2021"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood",
+      "title": "عين ظاط وعين النسر في ذاكرة نبيل سليمان",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "تسمية القرية وذاكرة الجوار",
+      "scope": "عين النسر في ريف حمص",
+      "summary": "يحفظ نص «البيوت الأولى» الصيغة القديمة لاسم عين النسر ووصفًا للحياة في ساحة البيت.",
+      "related": [
+        "ayn-al-nasr-tall-omari-university-bus-2026",
+        "homs-census-2004-city-district-governorate-units"
+      ],
+      "focus": "في أي سنة صدر قرار اعتماد اسم عين النسر بدل عين ظاط؟",
+      "question": "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "name",
+          "title": "اسم القرية في السيرة",
+          "text": "يذكر نبيل سليمان اسم عين ظاط ويربطه بعين النسر، ويضع تغيير الاسم في زمن الوحدة السورية المصرية بحسب روايته.",
+          "grade": "original",
+          "refs": [
+            "faisal-nabil-sulaiman-ayn-zat-early-homes"
+          ]
+        },
+        {
+          "id": "sources",
+          "title": "عين ظاط في الإحصاء وعين النسر في الجدول",
+          "text": "يستعمل خبر سنة ١٩٥٠ اسم عين ظاط، ويستعمل جدول ٢٠٠٤ اسم عين النسر للناحية والقرية. يعين النص الشخصي موضع البحث عن قرار التسمية.",
+          "grade": "corroborated",
+          "refs": [
+            "faisal-nabil-sulaiman-ayn-zat-early-homes",
+            "syrmh-homs-villages-1950-census-tables",
+            "popstat-cbs-homs-census-hierarchy-2004"
+          ]
+        },
+        {
+          "id": "home",
+          "title": "الجوار كما يبقى في الذاكرة",
+          "text": "يصف الكاتب الساحة القريبة من البيت وما تذكره من لغة الجوار. يخص هذا الوصف خبرة الكاتب في المكان، ويكمل مضمون الجداول الإدارية.",
+          "grade": "original",
+          "refs": [
+            "faisal-nabil-sulaiman-ayn-zat-early-homes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rural-homs-language-sample-oyoun-ikrama-hamidiya",
+      "title": "عيون الوادي والحميدية وعكرمة في عينة رانيا حبيب",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "الإقامة والعودة للقرية في دراسة لغة",
+      "scope": "عيون الوادي وقرى وادي النصارى والحميدية وعكرمة",
+      "summary": "تضبط الدراسة العلمية منشأ أفراد العينة وأحياء إقامتهم، وتبين كيف تستمر زيارة الريف بعد الاستقرار في المدينة.",
+      "related": [
+        "deir-baalba-homs-residence-kanaan-1985",
+        "homs-census-2004-city-district-governorate-units"
+      ],
+      "focus": "ما مصادر البيانات التي تتيح وضع حجم انتقال سكان وادي النصارى في سياق العينة اللغوية؟",
+      "question": "rural-homs-language-sample-oyoun-ikrama-hamidiya-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "sample",
+          "title": "اثنان وخمسون متحدثًا",
+          "text": "تضم عينة رانيا حبيب ٥٢ متحدثًا من ريف حمص. ينحدر ٤٠ منهم من عيون الوادي، والاثنا عشر الآخرون من قرى مجاورة معظمها في وادي النصارى.",
+          "grade": "original",
+          "refs": [
+            "habib-2010-homs-rural-urban-speech-sample"
+          ]
+        },
+        {
+          "id": "city",
+          "title": "موضع الإقامة ومكان إجراء الحوار",
+          "text": "تعين الدراسة الحميدية وعكرمة بين أحياء الإقامة. وتذكر إجراء الحوارات في بيوت بالمدينة وتحفظ صفة العودة أحيانًا إلى القرية لبعض من يقيمون في حمص.",
+          "grade": "original",
+          "refs": [
+            "habib-2010-homs-rural-urban-speech-sample"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "من عينة لغوية إلى وصف الحركة",
+          "text": "توضح العينة علاقة مستمرة بين مجالين في حالات منتقاة. يخص عدد المشاركين تصميم الدراسة ولا يساوي تقدير عدد المهاجرين من وادي النصارى.",
+          "grade": "unresolved",
+          "refs": [
+            "habib-2010-homs-rural-urban-speech-sample",
+            "popstat-cbs-homs-census-hierarchy-2004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-census-2004-city-district-governorate-units",
+      "title": "مدينة حمص ومركزها والمحافظة في تعداد ٢٠٠٤",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "مستويات عد السكان",
+      "scope": "المحافظة والمنطقة والناحية والمدينة",
+      "summary": "يحفظ جدول التعداد أربعة نطاقات متداخلة ويُقابل رقم المحافظة بخريطة كثافة مستقلة.",
+      "related": [
+        "homs-rural-census-1950-village-total",
+        "rural-homs-language-sample-oyoun-ikrama-hamidiya",
+        "tarin-subdistrict-gazetteer-and-1950-census",
+        "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood",
+        "homs-2014-displacement-direction-escwa-estimates"
+      ],
+      "focus": "أي القرى والمحلات تُكوّن الفرق بين مدينة حمص وناحية المركز في جدول ٢٠٠٤؟",
+      "question": "homs-census-2004-city-district-governorate-units-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "units",
+          "title": "أربعة مسميات متداخلة",
+          "text": "تورد إعادة النشر ١٬٥٢٩٬٤٠٢ للمحافظة، و١٬٠٣٥٬٤٣٨ لمنطقة مركز حمص، و٧٥٠٬٥٠١ لناحية مركز حمص، و٦٥٢٬٦٠٩ للمدينة.",
+          "grade": "original",
+          "refs": [
+            "popstat-cbs-homs-census-hierarchy-2004"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "نطاق الرقم على خريطة الكثافة",
+          "text": "ينقل تقرير كانون الثاني ٢٠١٣ رقم المحافظة عن تعداد ٢٠٠٤ ويرفقه بخريطة كثافة. تبقى تسمية نطاق كل رقم جزءًا من قراءته.",
+          "grade": "corroborated",
+          "refs": [
+            "popstat-cbs-homs-census-hierarchy-2004",
+            "acaps-homs-2004-density-map-regional-analysis-2013"
+          ]
+        },
+        {
+          "id": "difference",
+          "title": "العدد خارج حد المدينة داخل الناحية",
+          "text": "يعطي الفرق الحسابي في الجدول ٩٧٬٨٩٢ بين الناحية والمدينة. ولتوزيعهم على المواضع يلزم جمع صفوف المحلات التابعة للناحية بحسب تصنيفها في التعداد.",
+          "grade": "corroborated",
+          "refs": [
+            "popstat-cbs-homs-census-hierarchy-2004",
+            "acaps-homs-2004-density-map-regional-analysis-2013"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "droubi-name-musharrfa-oral-land-account",
+      "title": "اسم الدروبي في رواية أراضي المشرفة المدونة في الثمانينيات",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "نسبة أرض إلى أسرة في رواية شفهية",
+      "scope": "المشرفة والجابرية ومدينة حمص",
+      "summary": "عُثر على نص الشهادة في مجموعة عبد الله حنا، وفيها نسبة أرض إلى فرد غير مسمى من الدروبي قبل منتصف القرن التاسع عشر.",
+      "related": [
+        "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
+        "homs-land-reform-two-names"
+      ],
+      "focus": "هل توجد حجة مؤرخة قرب منتصف القرن التاسع عشر تسمي صاحب الأرض المنسوبة إلى الدروبي؟",
+      "question": "droubi-name-musharrfa-oral-land-account-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "source",
+          "title": "المرجع واسم الموضع في الطبعة",
+          "text": "تظهر المادة الثالثة والعشرون في ص ٨٣ تحت عنوان «المشرفة والإقطاع». وتصرح الصفحة بأن مرشد كنعان دوّن شهادتَي إبراهيم خليل وعبد الكريم كنعان في ١ أيار ١٩٨٥.",
+          "grade": "original",
+          "refs": [
+            "zmo-musharrfa-droubi-unnamed-oral-record"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "اسم الأسرة دون الاسم الشخصي",
+          "text": "تذكر الرواية أن فردًا من أسرة الدروبي ارتبط بأراضي المكان إلى نحو ١٨٥٠. لا يعيّن النص اسمه ولا رقم أي قطعة، ويفصل التحقيق بين ورود الاسم وثبوت الملكية.",
+          "grade": "original",
+          "refs": [
+            "zmo-musharrfa-droubi-unnamed-oral-record"
+          ]
+        },
+        {
+          "id": "deed",
+          "title": "الفرق بين الشهادة وقيد الأرض",
+          "text": "تعطي قائمة الإصلاح الزراعي اللاحقة أسماء وقرى في سياق قانون آخر. تبقى نسبة ملكية القرن التاسع عشر رهينة وثيقة معاصرة من الطابو أو المحكمة.",
+          "grade": "unresolved",
+          "refs": [
+            "zmo-musharrfa-droubi-unnamed-oral-record",
+            "homs-land-reform-names"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-2014-displacement-direction-escwa-estimates",
+      "title": "الحركة داخل محافظة حمص وإليها في تقديرات النزوح لسنة ٢٠١٤",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "جهات خروج ووصول في تقدير سكاني",
+      "scope": "محافظة حمص ومدنها وقراها",
+      "summary": "يعطي تقرير الإسكوا تقديرين يتعلقان بحركة داخل المحافظة ووصول من محافظات أخرى في سنة واحدة.",
+      "related": [
+        "homs-census-2004-city-district-governorate-units",
+        "tall-shannan-urban-employment-and-village-residence"
+      ],
+      "focus": "كيف صنّف المصدر الأول وجهة الوصول داخل المحافظة بحسب المدينة والريف؟",
+      "question": "homs-2014-displacement-direction-escwa-estimates-evidence",
+      "batch": 10,
+      "edition": 29,
+      "sections": [
+        {
+          "id": "internal",
+          "title": "انتقال داخل نطاق المحافظة",
+          "text": "يقدر التقرير ١٥٠٬٢٠٠ شخص انتقلوا من مناطق إقامتهم الأصلية إلى مناطق أخرى داخل محافظة حمص سنة ٢٠١٤، وفق بيانات الفصل والشكل المرافق.",
+          "grade": "original",
+          "refs": [
+            "escwa-homs-2014-displacement-origin-and-destination"
+          ]
+        },
+        {
+          "id": "inflow",
+          "title": "القدوم من محافظات أخرى",
+          "text": "يورد التقرير ٢٤٠٬٣٠٠ نازح قدموا إلى حمص من محافظات أخرى. تتعلق العبارة بوجهة القدوم عند تاريخ التقدير.",
+          "grade": "original",
+          "refs": [
+            "escwa-homs-2014-displacement-origin-and-destination"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "التعداد وواقعة الحركة",
+          "text": "يخص تعداد ٢٠٠٤ سكان وحدات جغرافية في تاريخ مرجعي مختلف. ويخص رقما ٢٠١٤ تقدير حركة في زمن النزوح، ويحتاج تقدير العودة إلى مسار بيانات مستقل.",
+          "grade": "corroborated",
+          "refs": [
+            "escwa-homs-2014-displacement-origin-and-destination",
+            "popstat-cbs-homs-census-hierarchy-2004"
           ]
         }
       ]
@@ -35469,6 +36938,307 @@
         "lengiprotrans-homs-ii-workshop-design-1980s",
         "syrian-heritage-homs-railway-depot"
       ]
+    },
+    {
+      "id": "homs-baalba-baba-amr-former-villages-city-growth-evidence",
+      "title": "متى دخلت دير بعلبة وبابا عمرو في الحدود الإدارية لمدينة حمص؟",
+      "period": "modern",
+      "summary": "يعرض سمير عيطة أسماء قرى سابقة أصبحت ضمن عمران حمص، وتوضح شهادة دير بعلبة كيف تبقى تسمية القرية متداولة.",
+      "next": "تُراجع خرائط البلدية قبل التوسعة وبعدها وقرارات اعتماد الحدود لكل حي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aita-homs-incorporated-villages-historical-social-2021",
+        "zmo-diab-kanaan-deir-baalba-interview-1985",
+        "popstat-cbs-homs-census-hierarchy-2004"
+      ]
+    },
+    {
+      "id": "hassia-industrial-housing-statement-2026-evidence",
+      "title": "ما أول قسم سكني سيُسلّم للعاملين في مشروع حسياء؟",
+      "period": "recent",
+      "summary": "يضع خبر مذكرة التفاهم ضاحية للعاملين إلى جانب المنطقة المتخصصة، ويوفر نقطة بدء لمتابعة تغير المساكن في المحور الصناعي.",
+      "next": "تُراجع خرائط المقاسم وبيان اعتماد المخطط ومحاضر تسليم الوحدات والخطوط العاملة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsmd-hassia-housing-and-technology-mou-2026",
+        "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+      ]
+    },
+    {
+      "id": "ziyad-haydar-sabri-droubi-agrarian-reform-lists-evidence",
+      "title": "ما أرقام القطع وحصص زياد وحيدر في موضعي أبي دلي والأعور؟",
+      "period": "modern",
+      "summary": "تجمع القائمة زياد وحيدر في قيدين متجاورين، وتعين مواضع مشتركة وأخرى خاصة بكل قيد.",
+      "next": "تُطلب قرارات الاستيلاء الفردية وقيود العقارات بأسماء القرى، مع مراجعة هجاء وازعية في أصل القائمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-land-reform-names",
+        "syrian-land-reform-law-161-1958"
+      ]
+    },
+    {
+      "id": "behjat-akhras-first-aid-list-1945-homs-evidence",
+      "title": "هل تحفظ نشرة إسعاف حمص أو سجلها اسم بهجت أخرس كاملًا؟",
+      "period": "modern",
+      "summary": "تضع إعادة نشر قائمة محلية اسم بهجت أخرس في بند الإسعاف العام، وتضيف صيغة اسم مستقلة إلى بحث الأخرس.",
+      "next": "تُراجع سجلات اللجان والمدارس والهيئات الإسعافية في حمص بين ١٩٤٤ و١٩٤٧.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ssnp-homs-1945-behjat-akhras-first-aid-list",
+        "nahda-sadad-may-1946-transcript"
+      ]
+    },
+    {
+      "id": "tarif-morhaf-akhras-hassia-enterprise-listing-evidence",
+      "title": "ما رقم سجل منشأة طريف ومرهف الأخرس وتاريخ قيدها في حسياء؟",
+      "period": "recent",
+      "summary": "تجمع بطاقة منشأة تجارية اسمي طريف ومرهف الأخرس وتعين موقعها في حسياء الصناعية.",
+      "next": "تُقابل تسمية الدليل بسجل المؤسسة الصناعي والتجاري ودفتر إشغال المقاسم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syriadirectory-tarif-morhaf-akhras-hassia-listing"
+      ]
+    },
+    {
+      "id": "qaryatayn-mar-elian-excavations-2001-2003-evidence",
+      "title": "أين ترسم تقارير المواسم الثلاثة حد الموقع المبني مقارنة بمنشآت ٢٠٠٦؟",
+      "period": "recent",
+      "summary": "يعين تقرير Levant مواسم التنقيب الأولى وتحفظ نشرة المسح ملاحظات عن توزع الآثار والبئر في محيط الموقع.",
+      "next": "تُقابل مخططات الحفريات والرفع المغناطيسي بموقع أعمال التعمير الذي تحدده رسالة الدير.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "loosley-finneran-qaryatayn-excavation-2001-2003",
+        "cbrl-2003-mar-elian-survey-and-aerial-well",
+        "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
+      ]
+    },
+    {
+      "id": "deir-baalba-mud-houses-and-roof-repair-1985-evidence",
+      "title": "أين بقي نموذج موثق لبيت دير بعلبة الطيني المسقوف بالخشب؟",
+      "period": "modern",
+      "summary": "يحفظ دياب كنعان وصف البيت الطيني المسقوف بالخشب وعمل تهيئة السطح قبل الشتاء.",
+      "next": "تُراجع صور البيوت الأقدم وسجلات العقار، وتُطلب إفادة منشورة عن تاريخ بناء النموذج المسمى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-diab-kanaan-deir-baalba-interview-1985",
+        "aita-homs-incorporated-villages-historical-social-2021"
+      ]
+    },
+    {
+      "id": "homs-irrigated-crops-wells-surface-water-escwa-evidence",
+      "title": "أي المحاصيل في كل ناحية تغيّر مصدر ريها بين موسم اعتيادي وموسم المسح؟",
+      "period": "recent",
+      "summary": "يصنف تقرير الإسكوا المحاصيل المروية في موسم اعتيادي بحسب مصدر المياه، ويشرح اختلاف الكلفة والتوزع.",
+      "next": "تُراجع سجلات جهات الري بحسب الناحية والمحصول وسنة الموسم مع فصل بئر الحقل عن ري الشبكة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "escwa-homs-irrigation-sources-normal-season",
+        "world-bank-homs-hama-irrigation-and-rail-map",
+        "escwa-homs-farm-marketing-wholesale-2019"
+      ]
+    },
+    {
+      "id": "qaryatayn-wadi-al-ayn-canals-and-monastery-well-evidence",
+      "title": "ما موضع البئر التي تظهر في مسح الدير بالنسبة إلى وادي العين وقنوات البساتين؟",
+      "period": "modern",
+      "summary": "تصف الأبرشية الينابيع وقنوات البساتين، وتسجل نشرة المسح شاهدًا مستقلًا يتعلق ببئر قرب الدير.",
+      "next": "يُطلب رقم الصورة الجوية وتُراجع خرائط القنوات القديمة وطريق الوصول إليها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrcathoms-qaryatayn-mar-elian-springs",
+        "cbrl-2003-mar-elian-survey-and-aerial-well"
+      ]
+    },
+    {
+      "id": "homs-farm-products-central-and-rural-wholesale-markets-evidence",
+      "title": "ما المحاصيل التي كانت تصل من خربة تين نور أو الريان إلى سوق حمص المركزي في موسم ٢٠١٩؟",
+      "period": "recent",
+      "summary": "يفهرس مسح سبل العيش أسواقًا محددة ونقاط تخزين وتصنيع، ويتيح بدء تتبع رحلة السلعة من الحقل إلى المستهلك.",
+      "next": "تُراجع دفاتر الاستلام في سوق الجملة وتُقابل بمسميات القرى وأوزان الشحن اليومية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "escwa-homs-farm-marketing-wholesale-2019"
+      ]
+    },
+    {
+      "id": "eastern-damina-carpet-sales-through-homs-directorate-evidence",
+      "title": "أين كانت تُسلّم سجادات الدمينة الشرقية في حمص وبأي بطاقة بيع؟",
+      "period": "modern",
+      "summary": "تصف شهادة الدمينة وحدة سجاد محلية وتعين مديرية في حمص ضمن مسار تصريف إنتاجها.",
+      "next": "تُطلب سجلات التسليم والبيع التابعة للوحدة الإرشادية ومديرية الشؤون الاجتماعية والعمل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-eastern-damina-carpet-workshop-homs-distribution",
+        "escwa-homs-farm-marketing-wholesale-2019"
+      ]
+    },
+    {
+      "id": "deir-baalba-school-stages-kanaan-1985-evidence",
+      "title": "ما اسما الإعدادية والثانوية في دير بعلبة في سنة افتتاح كل منهما؟",
+      "period": "modern",
+      "summary": "تضع شهادة سنة ١٩٨٥ ثلاث مراحل زمنية للتعليم في دير بعلبة، وتتيح مقارنتها بدلائل المدارس في المحافظة.",
+      "next": "تُراجع قرارات مديرية التربية ودفاتر تسجيل الفوج الأول وجداول المدارس الثانوية في المنطقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-diab-kanaan-deir-baalba-interview-1985",
+        "habib-2010-homs-rural-urban-speech-sample"
+      ]
+    },
+    {
+      "id": "qaryatayn-mar-elian-community-feast-2006-evidence",
+      "title": "هل تحفظ سجلات الدير برنامج اللقاء وقائمة القرى المشاركة سنة ٢٠٠٦؟",
+      "period": "recent",
+      "summary": "تروي رسالة دير مار موسى سنة ٢٠٠٦ لقاء محليًا بمناسبة أعمال بناء في الطرف الشمالي للموقع.",
+      "next": "تُراجع رسالة الأصدقاء وسجل الرعية وإعلانات المناسبات في القريتين لتعيين التاريخ والنطاق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
+        "syrcathoms-qaryatayn-mar-elian-springs"
+      ]
+    },
+    {
+      "id": "tarin-subdistrict-gazetteer-and-1950-census-evidence",
+      "title": "هل كانت خربة تين نور مركز ناحية تارين أيضًا عند إحصاء سنة ١٩٥٠؟",
+      "period": "modern",
+      "summary": "يعنون الدليل ناحية تارين ويعين خربة تين نور مركزًا لها، ثم يدرج قرية تارين في سطر مستقل.",
+      "next": "تُقابل صورة الخبر ودليل ١٩٥٢ بالقرارات المؤرخة التي عينت مركز ناحية تارين وحدودها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-homs-tarin-hamlets-gazetteer-page49",
+        "syrmh-homs-villages-1950-census-tables",
+        "ouruba-tarin-village-2021-description"
+      ]
+    },
+    {
+      "id": "eastern-damina-workday-commute-and-residence-evidence",
+      "title": "من أي نقطة على الطريق العام كان موظفو الدمينة الشرقية يصعدون إلى سيارات حمص؟",
+      "period": "modern",
+      "summary": "تصف شهادة الدمينة الانتظار الصباحي للنقل إلى المدينة، وتفرق بين من بقي في القرية ومن اتخذ حمص مسكنًا.",
+      "next": "تُراجع خرائط الطريق وخطوط الترخيص المعاصرة للشهادة وأسماء مواقف الخدمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-eastern-damina-daily-commute-account"
+      ]
+    },
+    {
+      "id": "homs-marana-student-and-worker-daily-journey-cost-2026-evidence",
+      "title": "أي مسار وأجرة رسمية كانا نافذين من المرانة عند نشر الخبر في ٥ آب ٢٠٢٦؟",
+      "period": "recent",
+      "summary": "ينقل خبر صحفي تكاليف يومية يذكرها ركاب من المرانة ويضعها في سياق أجرة الخط الطويل.",
+      "next": "تُراجع نشرة التعرفة وقرارات لجنة النقل، وتُقابل أجرة الجزء المقطوع بالمسار الكامل ذهابًا وإيابًا.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-ayn-al-nasr-university-transport-2026"
+      ]
+    },
+    {
+      "id": "ayn-al-nasr-tall-omari-university-bus-2026-evidence",
+      "title": "ما عدد الرحلات اليومية لحافلة عين النسر وأين كانت محطاتها الوسيطة؟",
+      "period": "recent",
+      "summary": "يصف خبر آب ٢٠٢٦ مركبتين مختلفتين في المسار والأجرة تخدمان عين النسر وتل عمري.",
+      "next": "يُطلب جدول البلدية أو دفتر حركة الخط مع اسم نقاط التوقف وتاريخ بدء العمل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-ayn-al-nasr-university-transport-2026",
+        "syrmh-homs-villages-1950-census-tables"
+      ]
+    },
+    {
+      "id": "qaryatayn-palmyra-unpaved-roads-homs-1950-evidence",
+      "title": "أين افترق طريق القريتين عن الطريق إلى تدمر في شبكة سنة ١٩٥٠؟",
+      "period": "modern",
+      "summary": "يعطي خبر إحصاء ١٩٥٠ مسافتين من حمص ويصف الطريقين بغير المعبّدين يوم نُشر.",
+      "next": "تُراجع الخرائط المؤرخة للناحيتين وتقارير تعبيد الطريقين في دفاتر وزارة الأشغال.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-villages-1950-census-tables",
+        "aita-homs-incorporated-villages-historical-social-2021"
+      ]
+    },
+    {
+      "id": "tall-shannan-urban-employment-and-village-residence-evidence",
+      "title": "كيف تبدل عدد المقيمين في تل شنان بين تعدادَي ١٩٦٠ و١٩٧٠؟",
+      "period": "modern",
+      "summary": "تقدم شهادة منشورة مثالًا يختلف فيه مسار الفلاح الباقي في القرية عن مسارات المنتقلين للعمل والإقامة.",
+      "next": "تُراجع جداول القرى المتاحة بأسماء تل شنان وناحيتها، وتُقابل بفقرات العمل والإقامة عند الراوي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-tall-shannan-khaddour-employment-and-water",
+        "popstat-cbs-homs-census-hierarchy-2004"
+      ]
+    },
+    {
+      "id": "deir-baalba-homs-residence-kanaan-1985-evidence",
+      "title": "متى انتقلت الأسر التي تتحدث عنها الشهادة إلى بيوت داخل حمص؟",
+      "period": "modern",
+      "summary": "يروي دياب كنعان انتقال قسم من السكان إلى حمص للعمل في التجارة ويتحدث عن صورة الحركة عند تدوين شهادته.",
+      "next": "تُقابل تواريخ التجارة والعقارات بدليل التجار وشواهد الأسرة المنشورة، وتُحفظ حالات الانتقال التي تحمل تاريخًا معينًا.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-diab-kanaan-deir-baalba-interview-1985",
+        "aita-homs-incorporated-villages-historical-social-2021"
+      ]
+    },
+    {
+      "id": "ayn-zat-ayn-al-nasr-nabil-sulaiman-childhood-evidence",
+      "title": "في أي سنة صدر قرار اعتماد اسم عين النسر بدل عين ظاط؟",
+      "period": "modern",
+      "summary": "يحفظ نص «البيوت الأولى» الصيغة القديمة لاسم عين النسر ووصفًا للحياة في ساحة البيت.",
+      "next": "تُراجع الجريدة الرسمية وسجلات البلديات في زمن الوحدة، وتُقابل تسميات الخرائط قبل القرار وبعده.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "faisal-nabil-sulaiman-ayn-zat-early-homes",
+        "syrmh-homs-villages-1950-census-tables",
+        "popstat-cbs-homs-census-hierarchy-2004"
+      ]
+    },
+    {
+      "id": "rural-homs-language-sample-oyoun-ikrama-hamidiya-evidence",
+      "title": "ما مصادر البيانات التي تتيح وضع حجم انتقال سكان وادي النصارى في سياق العينة اللغوية؟",
+      "period": "recent",
+      "summary": "تضبط الدراسة العلمية منشأ أفراد العينة وأحياء إقامتهم، وتبين كيف تستمر زيارة الريف بعد الاستقرار في المدينة.",
+      "next": "تُراجع جداول محل الإقامة السابقة عند توافرها وتُقابل بأحياء العينة وقرى منشأ المشاركين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "habib-2010-homs-rural-urban-speech-sample",
+        "popstat-cbs-homs-census-hierarchy-2004"
+      ]
+    },
+    {
+      "id": "homs-census-2004-city-district-governorate-units-evidence",
+      "title": "أي القرى والمحلات تُكوّن الفرق بين مدينة حمص وناحية المركز في جدول ٢٠٠٤؟",
+      "period": "recent",
+      "summary": "يحفظ جدول التعداد أربعة نطاقات متداخلة ويُقابل رقم المحافظة بخريطة كثافة مستقلة.",
+      "next": "يُقابل تسلسل الصفوف بما نشره المكتب المركزي من كود جغرافي وخريطة لحدود التعداد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "popstat-cbs-homs-census-hierarchy-2004",
+        "acaps-homs-2004-density-map-regional-analysis-2013"
+      ]
+    },
+    {
+      "id": "droubi-name-musharrfa-oral-land-account-evidence",
+      "title": "هل توجد حجة مؤرخة قرب منتصف القرن التاسع عشر تسمي صاحب الأرض المنسوبة إلى الدروبي؟",
+      "period": "modern",
+      "summary": "عُثر على نص الشهادة في مجموعة عبد الله حنا، وفيها نسبة أرض إلى فرد غير مسمى من الدروبي قبل منتصف القرن التاسع عشر.",
+      "next": "تُراجع أسماء المشرفة والمشرقة والجابرية في سجلات المحكمة والملكية، مع فصل رواية انتقال الأرض عما تثبته الوثيقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-musharrfa-droubi-unnamed-oral-record",
+        "homs-land-reform-names"
+      ]
+    },
+    {
+      "id": "homs-2014-displacement-direction-escwa-estimates-evidence",
+      "title": "كيف صنّف المصدر الأول وجهة الوصول داخل المحافظة بحسب المدينة والريف؟",
+      "period": "recent",
+      "summary": "يعطي تقرير الإسكوا تقديرين يتعلقان بحركة داخل المحافظة ووصول من محافظات أخرى في سنة واحدة.",
+      "next": "تُطلب بيانات الشكل الأصلية وجداول النواحي مع تثبيت تاريخ العد وتعريف من تم إحصاؤه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "escwa-homs-2014-displacement-origin-and-destination",
+        "popstat-cbs-homs-census-hierarchy-2004"
+      ]
     }
   ],
   "releases": [
@@ -35611,6 +37381,11 @@
       "edition": 28,
       "count": 25,
       "notes": "اكتملت دفعة محطة حمص وخطوط السفر. أضيف شاهد ١٧ آب ١٩٠٢ لتشغيل رياق–حماة، وجدولا ٢٠١٠، ومراجع فرع طرابلس، وثلاث قرائن مؤرخة إلى ملفّي الدروبي والأخرس."
+    },
+    {
+      "edition": 29,
+      "count": 25,
+      "notes": "بدأت دفعة الحركة بين حمص وريفها بدراسات عن الإقامة والعمل اليومي، وتعداد ٢٠٠٤، وطرق القريتين وعين النسر، وشواهد جديدة للدروبي والأخرس."
     }
   ]
 }

@@ -423,6 +423,21 @@
         "kind": "record",
         "source": "aco-droubi-third-cabinet-notice-25-july-1920",
         "info": "يحمل الإعلان المنقول في مجموعة جوزف صادر تاريخ ٢٥ تموز ويعين علاء الدين الدروبي رئيسًا للوزارة ووكيلًا للخارجية."
+      },
+      {
+        "kind": "record",
+        "source": "homs-land-reform-names",
+        "info": "يظهر زياد صبري الدروبي في الصف ١٤٠ مع شتاي والأعور ودلبوز ووازعية وأبي دلي."
+      },
+      {
+        "kind": "record",
+        "source": "homs-land-reform-names",
+        "info": "يظهر حيدر صبري الدروبي في القيد التالي. وترد فيه كمام وعيفير وأبو دلي والأعور ودمينة غربية، مع رسم اسم موضع يحتاج إلى مقابلة الأصل."
+      },
+      {
+        "kind": "record",
+        "source": "zmo-musharrfa-droubi-unnamed-oral-record",
+        "info": "تذكر شهادتان مدونتان سنة ١٩٨٥ فردًا غير مسمى من الدروبي في رواية عن أراضي المشرفة. بقي الاسم الشخصي والسند العقاري قيد التحقيق."
       }
     ],
     "articles": [
@@ -474,7 +489,9 @@
       "abdulhamid-droubi-1910-station-landing-protocol",
       "alaeddin-droubi-official-rail-trip-hawran-1920",
       "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
-      "alaeddin-droubi-signed-third-cabinet-notice-1920"
+      "alaeddin-droubi-signed-third-cabinet-notice-1920",
+      "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
+      "droubi-name-musharrfa-oral-land-account"
     ],
     "see": []
   },
@@ -743,6 +760,16 @@
         "kind": "record",
         "source": "bmj-akhras-hospital-affiliation-1985",
         "info": "تورد الصفحة المطبوعة اسم Fawaz Akhras وصفة المحاضر في أمراض القلب تحت عنوان مستشفيي كينغز كوليدج ولويشام سنة ١٩٨٥."
+      },
+      {
+        "kind": "record",
+        "source": "ssnp-homs-1945-behjat-akhras-first-aid-list",
+        "info": "تقيد قائمة منشورة اسم بهجت أخرس في بند الإسعاف العام بحمص المنسوب إلى ١٩٤٥. يُطلب أصل القائمة وشاهد يحمل الاسم كاملًا."
+      },
+      {
+        "kind": "record",
+        "source": "syriadirectory-tarif-morhaf-akhras-hassia-listing",
+        "info": "يظهر طريف ومرهف الأخرس معًا في اسم منشأة تجارة عامة في دليل يضعها في حسياء الصناعية. بقي رقم السجل وبنية الشراكة قيد التحقيق."
       }
     ],
     "articles": [
@@ -780,7 +807,9 @@
       "homs-halim-akhras-imports-october-2007",
       "ghayath-akhras-ghassan-sibai-early-homs-circle",
       "fawaz-akhras-wembley-meeting-1980-record",
-      "fawaz-akhras-coauthor-record-june-1985"
+      "fawaz-akhras-coauthor-record-june-1985",
+      "behjat-akhras-first-aid-list-1945-homs",
+      "tarif-morhaf-akhras-hassia-enterprise-listing"
     ],
     "see": []
   }
