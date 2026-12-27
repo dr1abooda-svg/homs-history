@@ -1,5 +1,5 @@
 {
-  "version": "27.0.0",
+  "version": "28.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -5629,6 +5629,266 @@
       "locator": "٢٥ كانون الثاني، فقرتا ١٥٠٠ طن والمرور بمحافظتي حمص وحماة",
       "url": "https://alikhbariah.com/الأولى-منذ-15-عاماً-تسيير-رحلة-قطار-لنقل/",
       "note": "يورد التقرير كمية ١٥٠٠ طن للرحلة الأولى المعلنة، مع تسمية طريقها بين مرفأ اللاذقية وحلب."
+    },
+    {
+      "id": "brisse-1903-rayak-hama-service-1902",
+      "title": "تأريخ تشغيل رياق–حماة في بحث أندريه بريس",
+      "by": "أندريه بريس، حوليات الجغرافيا، المجلد ١٢ والعدد ٦٢",
+      "year": "١٩٠٣",
+      "type": "بحث جغرافي معاصر مصوّر",
+      "locator": "ص ١٧٧ المطبوعة، الصورة ٢١٧ من المجلد الكامل، فقرة طول قسم رياق–حماة",
+      "url": "https://archive.org/details/annalesdegogra12soci/page/177/mode/2up",
+      "note": "يذكر البحث أن قسم رياق–حماة بطول ١٩٢ كم في الخدمة منذ ١٧ آب ١٩٠٢. معرف المقال 10.3406/geo.1903.6308."
+    },
+    {
+      "id": "sadaf-cfs-aleppo-damascus-2010",
+      "title": "جدول حلب–دمشق المارّ بحمص في نشرة ٢٠١٠",
+      "by": "المؤسسة العامة للخطوط الحديدية السورية بحسب نشرة صدف",
+      "year": "٢٠١٠",
+      "type": "إعادة نشر جدول خدمة",
+      "locator": "جدول المنطقة من حلب إلى دمشق، صفوف ٢٣٠ و١٧٠ و١٠ و١٢ و١٦، عمود القيام من حمص",
+      "url": "https://sadaf-b2b.com/cfsssyria.htm",
+      "note": "يضع الجدول خمسة مواعيد للقيام من حمص في هذا الاتجاه، ويميز عربة نوم وثلاث رحلات ترين سيت."
+    },
+    {
+      "id": "sadaf-cfs-aleppo-homs-17457-2010",
+      "title": "صف قطار ١٧٤٥٧ من حلب إلى حمص",
+      "by": "المؤسسة العامة للخطوط الحديدية السورية بحسب نشرة صدف",
+      "year": "٢٠١٠",
+      "type": "إعادة نشر جدول خدمة",
+      "locator": "جدول حلب–حمص، القطار ١٧٤٥٧، عمود الوصول إلى حمص وملاحظة سنجار",
+      "url": "https://sadaf-b2b.com/cfsssyria.htm",
+      "note": "يضع الجدول الانطلاق من حلب عند ١٣:٣٥ والوصول إلى حمص عند ١٨:١٧، ويذكر الوقوف في سنجار."
+    },
+    {
+      "id": "aub-diplomatic-homs-tripoli-retrocession-1922",
+      "title": "قيد مذكرة سعر إعادة نقل خط حمص–طرابلس",
+      "by": "الأرشيف الدبلوماسي الفرنسي، معرض مكتبات الجامعة الأميركية في بيروت",
+      "year": "١٩٢٢",
+      "type": "قيد وثيقة إدارية",
+      "locator": "٢٢ شباط، سلسلة المشرق، سورية–لبنان–قيليقية، بكرة ٨٧، ص ٥٢",
+      "url": "https://online-exhibit.aub.edu.lb/items/show/3716",
+      "note": "يعطي القيد عنوان المذكرة وتاريخها وموضعها في البكرة. ما زال مبلغ العملية وشروطها قيد القراءة من الوثيقة."
+    },
+    {
+      "id": "aub-dhp-mandate-railway-accounts-1921-1922",
+      "title": "كشف شبكة سورية–قيليقية ورد السلفة لشركة دمشق–حماة",
+      "by": "الأرشيف الدبلوماسي الفرنسي، معرض مكتبات الجامعة الأميركية في بيروت",
+      "year": "١٩٢١–١٩٢٢",
+      "type": "فهارس وثائق إدارية",
+      "locator": "معرض شركة السكك، مدخل كشف ١٤ أيلول ١٩٢١ وصيغة رد سلفة الدولة المؤرخة ١٣ آذار ١٩٢٢",
+      "url": "https://online-exhibit.aub.edu.lb/exhibits/show/emergence-of-greater-lebanon/the-railway-company",
+      "note": "يفصل المعرض بين كشف نفقات الشبكة وسجل رد مبلغ سلفته الدولة للشركة. يحتاج استخراج الحساب المحلي إلى صور أصلية."
+    },
+    {
+      "id": "aub-dhp-engineer-gay-beirut-transfer-1919",
+      "title": "قيد نقل مهندس الجر غاي إلى بيروت",
+      "by": "الأرشيف الدبلوماسي الفرنسي، معرض مكتبات الجامعة الأميركية في بيروت",
+      "year": "١٩١٩",
+      "type": "قيد مراسلة وظيفية",
+      "locator": "معرض شركة السكك، مدخل Transfert à Beyrouth de M. Gay، ٣ كانون الثاني",
+      "url": "https://online-exhibit.aub.edu.lb/exhibits/show/emergence-of-greater-lebanon/the-railway-company",
+      "note": "يعرف عنوان القيد غاي بوظيفته في جر قطارات شركة دمشق–حماة وامتداداتها ويعين بيروت جهة النقل."
+    },
+    {
+      "id": "diplomatic-1sl500-homs-forklos-profiles-1929",
+      "title": "مخططات مسار حمص–الفرقلس والملامح الطولية",
+      "by": "الأرشيف الدبلوماسي الفرنسي، فهرس الخدمات الفنية 1SL/500",
+      "year": "١٩٢٩–١٩٣٠ بحسب وصف الملف",
+      "type": "فهرس مخططات هندسية",
+      "locator": "الصفحة الرقمية ٩، القيد ١١٧، Chemin de fer de Homs à Deir Ez Zor",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/271e5097-6990-48ff-a139-a37de191b12c.pdf#page=9",
+      "note": "يفهرس مخططات وملامح طولية لجزء حمص–الفرقلس ضمن ملف حمص–تدمر–دير الزور."
+    },
+    {
+      "id": "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+      "title": "محطة طرابلس في دراسة التراث الصناعي للميناء",
+      "by": "محمد نصري وألين منصور، WIT Transactions، المجلد ١٩١",
+      "year": "٢٠١٩",
+      "type": "دراسة في العمارة الصناعية",
+      "locator": "ص ٤٤٧ وما يليها، وصف محطة طرابلس وموقعها وأشكال الصور والخطة المقترحة",
+      "url": "https://www.witpress.com/Secure/elibrary/papers/STR19/STR19038FU1.pdf#page=5",
+      "note": "تصف الدراسة المحطة المهجورة في النطاق المرفئي، وتوثقها قبل عرض مقترح لإعادة استخدام الموقع."
+    },
+    {
+      "id": "mwnf-tripoli-railway-terminal-1911",
+      "title": "قيد محطة الميناء الطرفية في سجل «مشاركة التاريخ»",
+      "by": "متحف بلا حدود، بطاقة محطة طرابلس",
+      "year": "١٩١١ في سرد تاريخ المحطة",
+      "type": "بطاقة تراث معماري",
+      "locator": "رقم AWE lb 56، وصف المحطة وفتح الخط الأحادي إلى حمص",
+      "url": "https://sharinghistory.museumwnf.org/database_item.php?id=monument%3BAWE%3Blb%3B56%3Ben",
+      "note": "تؤرخ البطاقة أول افتتاح للمحطة سنة ١٩١١ وتذكر اتصالها بحمص بسكة مفردة وتاريخها في سنوات الانتداب."
+    },
+    {
+      "id": "loc-matson-tripoli-homs-train-02130",
+      "title": "قطار فرع طرابلس–حمص في سالب ماتسون ٠٢١٣٠",
+      "by": "مجموعة ماتسون، مكتبة الكونغرس، نسخة العرض المفتوحة في ويكيميديا",
+      "year": "نحو ١٩٠٠–١٩٢٠ في فهرس مكتبة الكونغرس",
+      "type": "سالب زجاجي مفهرس",
+      "locator": "LC-DIG-matpc-02130، LC-M32-1731، عبارة وصف السالب Train on Tripoli-Homs Railway",
+      "url": "https://commons.wikimedia.org/wiki/File:Tripoli._Train_on_Tripoli-Homs_Railway._LOC_matpc.02130.jpg",
+      "note": "يربط وصف السالب القطار بفرع طرابلس–حمص، ويسمي الفهرس طرابلس. يحتاج يوم الرحلة واتجاهها إلى قرينة مستقلة."
+    },
+    {
+      "id": "lengiprotrans-homs-ii-workshop-design-1980s",
+      "title": "مشروع ورش قاطرات الديزل في محطة حمص الثانية",
+      "by": "لينغيبرتـرانس، سجل أعمال المكتب في سورية",
+      "year": "ثمانينيات القرن العشرين في سجل المكتب",
+      "type": "سجل جهة التصميم",
+      "locator": "صفحة سورية، فقرة أعمال الثمانينيات وورش القاطرات في Homs-II",
+      "url": "https://lgt.ru/en/strana/syria?page=1",
+      "note": "ينسب المكتب إلى نفسه إعداد تصميم ورشة لصيانة قاطرات الديزل مع ورش المستودع في حمص الثانية."
+    },
+    {
+      "id": "world-bank-third-highway-homs-rail-network-1978",
+      "title": "خطا حمص–دمشق ومناجم الفوسفات في تقييم الطرق",
+      "by": "البنك الدولي، تقرير التقييم لمشروع الطرق الثالث",
+      "year": "١٩٧٨",
+      "type": "تقرير تقييم معاصر",
+      "locator": "١٦ آذار، الفقرة ١٫٠٧، ص ٢–٣ المطبوعة و٦–٧ الرقمية، فقرة السكك",
+      "url": "https://documents1.worldbank.org/curated/en/123851468341928427/pdf/multi-page.pdf#page=7",
+      "note": "يعرض التقرير شبكة مخططة ويذكر أعمالًا جارية في وصلتي حمص–دمشق ومهين باتجاه مناجم الفوسفات."
+    },
+    {
+      "id": "jica-2001-aleppo-damascus-passenger-plan",
+      "title": "فرضيات زمن قطار حلب–دمشق في مخطط السكك",
+      "by": "الوكالة اليابانية للتعاون الدولي، دراسة تحديث ورش القاطرات",
+      "year": "٢٠٠١",
+      "type": "جدول تخطيطي رسمي",
+      "locator": "المجلد الثالث، الجدول ٣٫٢ في ص ٣–٧ المطبوعة و٤٥ الرقمية، أسطر حلب–دمشق",
+      "url": "https://openjicareport.jica.go.jp/pdf/11661600_01.pdf#page=45",
+      "note": "يعرض جدول الخطة قطار نوم وقطارًا سريعًا بين حلب ودمشق، ويذكر حمص وحماة في وقف القطار السريع المقترح."
+    },
+    {
+      "id": "jica-2001-tartous-homs-al-sharqia-feasibility",
+      "title": "دراسة تأهيل محور طرطوس–حمص–الشرقية",
+      "by": "الوكالة اليابانية للتعاون الدولي، المخطط العام لتطوير السكك",
+      "year": "٢٠٠١",
+      "type": "دراسة جدوى رسمية",
+      "locator": "المجلد الثاني، عنوان قطاع الدراسة، وملخص الجدوى ص ٤٢ الرقمية عن التنفيذ المرحلي",
+      "url": "https://openjicareport.jica.go.jp/pdf/11661568_03.pdf#page=42",
+      "note": "يبحث الملخص تجديد المسار القائم وتطوير طاقة النقل على مراحل من طرطوس عبر حمص إلى الشرقية."
+    },
+    {
+      "id": "alkhabar-tartous-homs-transformer-train-2016",
+      "title": "وصول قطار معدات الكهرباء من طرطوس إلى حمص",
+      "by": "تلفزيون الخبر",
+      "year": "٢٠١٦",
+      "type": "خبر وصول مؤرخ",
+      "locator": "٢١ تشرين الأول، فقرتا وصول الحمولة الأولى واستقبال الرحلة الثانية",
+      "url": "https://alkhabar-sy.com/archives/6550",
+      "note": "يميز الخبر رحلة أولى لنقل تجهيزات كهربائية ووصول رحلة ثانية من النوع نفسه."
+    },
+    {
+      "id": "alwatan-homs-shenshar-power-equipment-2016",
+      "title": "نقطة تجمع القطارات في حمص ومحطة شنشار",
+      "by": "الوطن السورية",
+      "year": "٢٠١٦",
+      "type": "خبر وتصريحات ميدانية",
+      "locator": "تقرير انطلاق رحلة القطار الأولى من الساحل، فقرة جمع الشحنات في طرطوس ووصولها إلى حمص ثم شنشار",
+      "url": "https://alwatan.sy/%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%A7%D8%AD%D9%84-%D8%A5%D9%84/",
+      "note": "يصف التقرير حمص كنقطة تجمع، ويعين شنشار في مرحلة وصول معدات الكهرباء."
+    },
+    {
+      "id": "world-bank-homs-hama-irrigation-and-rail-map",
+      "title": "خريطة العاصي والري والسكة بين حمص وحماة",
+      "by": "البنك الدولي، تقرير تقييم مشروع الصرف الصحي لحمص وحماة، 4836-SYR",
+      "year": "١٩٨٤",
+      "type": "خريطة إقليمية في تقرير",
+      "locator": "الصفحة الرقمية ٥٧، مفتاح المناطق المروية والقنوات والسكة ومقياس المسافات",
+      "url": "https://documents1.worldbank.org/curated/en/812191468117871985/pdf/multi-page.pdf#page=57",
+      "note": "تجمع الخريطة الإقليمية نهر العاصي والقنوات ومناطق الري والسدود والطرق والسكة على رسم واحد."
+    },
+    {
+      "id": "persee-digue-lac-homs-survey-1923",
+      "title": "وصف الطريق إلى سد بحيرة حمص في دورية «سورية»",
+      "by": "دورية Syria، المجلد ٤ والعدد ٣",
+      "year": "١٩٢٣",
+      "type": "معاينة منشورة",
+      "locator": "ص ٢٣٥ المطبوعة، أول مقالة La digue du lac de Homs، فقرة وصول العربات إلى الطرف الشمالي",
+      "url": "https://www.persee.fr/doc/syria_0039-7946_1923_num_4_3_2995?pageId=T1_235",
+      "note": "يضع النص السد على مسافة تقارب اثني عشر كيلومترًا من حمص ويصف طريق عربات إلى الطرف الشمالي من البحيرة."
+    },
+    {
+      "id": "muhammad-ali-droubi-homs-tripoli-carriages-1910",
+      "title": "مركبة عبد الحميد الدروبي ومركبات الإيجار في طريق طرابلس",
+      "by": "الأمير محمد علي، الرحلة الشامية، نسخة الجامعة التقنية الشمالية",
+      "year": "١٩١٠ سنة الرحلة",
+      "type": "رحلة منشورة مصوّرة",
+      "locator": "الصورة الرقمية ١٢١، صدر وصف مغادرة حمص إلى طرابلس",
+      "url": "https://htilibr.ntu.edu.iq/wp-content/uploads/2024/08/الرحلة-الشامية-محمد-علي.pdf#page=121",
+      "note": "يسجل المؤلف أربع مركبات، خاصة للباشا وثلاثًا مستأجرة، ويسمي عبد الحميد جليسًا له في المركبة الأولى."
+    },
+    {
+      "id": "aco-droubi-third-cabinet-notice-25-july-1920",
+      "title": "إعلان الوزارة السورية الثالثة المؤرخ في ٢٥ تموز ١٩٢٠",
+      "by": "جوزف أ. صادر، مجموعة القوانين والمراسيم والقرارات، نسخة الجامعة الأميركية في بيروت",
+      "year": "١٩٢٠ تاريخ الإعلان المنقول",
+      "type": "إعلان منقول في مطبوع مصوّر",
+      "locator": "ص ١٤٥ المطبوعة، ١٢٨ الرقمية، العنوان وقائمة الحقائب والتوقيع",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003970/aub_aco003970_hi.pdf#page=128",
+      "note": "يورد النص تشكيل الوزارة ويضع علاء الدين الدروبي على رأسها ووكيلًا للخارجية، ويحمل الإعلان المطبوع تاريخ ٢٥ تموز."
+    },
+    {
+      "id": "pubmed-akhras-upward-jackson-1985",
+      "title": "فواز الأخرس وأبوورد وجاكسون في قيد نشر حزيران ١٩٨٥",
+      "by": "المكتبة الوطنية الأميركية للطب، فهرس PubMed ومجلة BMJ",
+      "year": "١٩٨٥",
+      "type": "بيانات نشر دورية علمية",
+      "locator": "PMID 3924314، ٢٩ حزيران ١٩٨٥، المجلد ٢٩٠، العدد ٦٤٨٦، سطر المؤلفين",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3924314/",
+      "note": "يحمل القيد أسماء F Akhras وJ Upward وG Jackson مع رقم المجلد والعدد وتاريخ النشر ومعرّف المقال."
+    },
+    {
+      "id": "bmj-akhras-hospital-affiliation-1985",
+      "title": "اسم فواز الأخرس وصفته البحثية في الصفحة المطبوعة سنة ١٩٨٥",
+      "by": "فواز الأخرس وجيمس أبوورد وغراهام جاكسون، المجلة الطبية البريطانية",
+      "year": "١٩٨٥",
+      "type": "صفحة دورية علمية مصوّرة",
+      "locator": "٢٩ حزيران، ص ١٩٣١ المطبوعة، خانة المؤلفين وقسم أمراض القلب أسفل العمود",
+      "url": "https://www.bmj.com/content/bmj/290/6486/1931.full.pdf",
+      "note": "تورد الصفحة الأسماء كاملة وتصف فواز الأخرس بمسمى محاضر في أمراض القلب، وتذكر مستشفيي كينغز كوليدج ولويشام في لندن."
+    },
+    {
+      "id": "lengiprotrans-homs-akkari-reconstruction",
+      "title": "إعادة رسم جزء من مسار حمص–العكاري",
+      "by": "لينغيبرتـرانس، سجل أعمال خطوط السكك العامة",
+      "year": "القرن العشرون في سجل المشروع",
+      "type": "توثيق جهة التصميم",
+      "locator": "فقرة وصف مشروع ٦٢ كم وتقسيم نطاق التجديد وتحويل المسار",
+      "url": "https://lgt.ru/en/projects/public-railway-lines/reconstruction-homs-akkari-section",
+      "note": "يعرض المشروع تحديث ٤٠ كم وتحويل ٢٢ كم من خط حمص–العكاري، وينسب اختيار التحويل إلى ظروف العمران والتضاريس."
+    },
+    {
+      "id": "fr-mae-homs-tripoli-general-file-1922-1929",
+      "title": "ملف خط حمص–طرابلس في فهرس سورية–لبنان–قيليقية",
+      "by": "وزارة أوروبا والشؤون الخارجية الفرنسية، الأرشيف الدبلوماسي",
+      "year": "آب ١٩٢٢–كانون الثاني ١٩٢٩ للملف",
+      "type": "فهرس محفوظات",
+      "locator": "ص ١٥ الرقمية، بند Chemins de fer، سطر الملف العام لخط حمص–طرابلس",
+      "url": "https://www.diplomatie.gouv.fr/IMG/pdf/mn_50cpcom_syrie-liban-cilicie_1918-1940_cle01c53c.pdf#page=15",
+      "note": "يسجل الفهرس نطاق الملف العام لوصلة حمص–طرابلس من آب ١٩٢٢ إلى كانون الثاني ١٩٢٩."
+    },
+    {
+      "id": "gremmo-tripoli-homs-rail-restoration-1921",
+      "title": "إعادة تأهيل وصلة حمص وطرابلس سنة ١٩٢١ في دراسة النقل",
+      "by": "دفاتر مجموعة أبحاث المتوسط والشرق الأوسط، دار المشرق والمتوسط",
+      "year": "١٩٩٦",
+      "type": "بحث تاريخي مصوّر",
+      "locator": "ص ٤٨ الرقمية، «Vapeur, moteur et rail contournent la Palmyrène»، الحاشية ٧",
+      "url": "https://www.mom.fr/sites/mom.fr/files/img/Publications/Collections_les_cahiers_du_Gremmo/cahiers05territoiresetmobilites.pdf#page=48",
+      "note": "تنسب الحاشية إعادة تشغيل الوصلة إلى أعمال إعادة السكة في ١٩٢١ بعد رفع قضبانها في ١٩١٥ بحسب الدراسة."
+    },
+    {
+      "id": "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections",
+      "title": "شهادة مانفريد شتراوس عن مستودع بابا عمرو ومركز حمص الثانية",
+      "by": "مانفريد شتراوس، أرشيف التراث السوري",
+      "year": "١٩٨٠–١٩٨٤، سنوات العمل في الشهادة",
+      "type": "شهادة وصور مفهرسة",
+      "locator": "مقال Fraternal help from the German Democratic Republic، فقرتا Homs II وBaba Amr",
+      "url": "https://syrian-heritage.org/assistance-of-german-democratic-republic-with-the-modernisation-of-the-syrian-state-railway/",
+      "note": "تميز الشهادة مركز حمص الثانية من مستودع المواد قرب بابا عمرو، وتتذكر خط خدمة إلى محطة البضائع."
     }
   ],
   "articles": [
@@ -8949,7 +9209,10 @@
         "homs-tripoli-carriage-road-1906-before-rail-link",
         "homs-tripoli-station-list-guide-line-1912",
         "homs-dhp-three-lines-in-syria-palestine-guide",
-        "homs-tripoli-concession-estimate-vs-measured-route"
+        "homs-tripoli-concession-estimate-vs-measured-route",
+        "dhp-financial-records-1921-1922-homs-network",
+        "homs-tripoli-retrocession-price-note-february-1922",
+        "tripoli-homs-matson-negative-02130-caption"
       ],
       "edition": 7,
       "sections": [
@@ -8993,6 +9256,16 @@
             "loc-syria-palestine-dhp-railways-1919"
           ],
           "grade": "conflicting"
+        },
+        {
+          "id": "retrocession-record",
+          "title": "قيد مذكرة شباط ١٩٢٢",
+          "text": "يحمل قيد معرض بيروت مذكرة عن قيمة إعادة نقل الخط مؤرخة في ٢٢ شباط ١٩٢٢. ويبدأ نطاق الملف العام في فهرس الخارجية في آب من السنة نفسها.",
+          "grade": "corroborated",
+          "refs": [
+            "aub-diplomatic-homs-tripoli-retrocession-1922",
+            "fr-mae-homs-tripoli-general-file-1922-1929"
+          ]
         }
       ]
     },
@@ -9711,7 +9984,8 @@
         "homs-fruit-vendors-railway-station",
         "homs-ryak-baedeker-daily-train-schedule-1906",
         "homs-qusayr-kattineh-rail-station-village-1906",
-        "rayak-hama-authorisation-construction-service-1902-1903"
+        "rayak-hama-authorisation-construction-service-1902-1903",
+        "rayak-hama-service-17-august-1902-brisse"
       ],
       "sections": [
         {
@@ -12292,7 +12566,9 @@
         "homs-mujahidiya-canal-photo-sequence",
         "bell-homs-marj-and-canal",
         "homs-hama-main-irrigation-canal",
-        "qattina-dam-awm-two-plates-1918"
+        "qattina-dam-awm-two-plates-1918",
+        "homs-qattina-dam-road-survey-1923",
+        "qattina-lake-dimensions-baedeker-rail-view-1906"
       ],
       "question": "qattina-dam-fatio-visit-1895-evidence",
       "sections": [
@@ -15427,7 +15703,8 @@
       "related": [
         "anas-akhras-homs-september-2013",
         "abdulbasit-akhras-municipal-1954",
-        "fawaz-akhras-wembley-meeting-1980-record"
+        "fawaz-akhras-wembley-meeting-1980-record",
+        "fawaz-akhras-coauthor-record-june-1985"
       ],
       "focus": "ما أقدم مادة منشورة توثّق تعليم فواز الأخرس في حمص وتصل مراحل سيرته؟",
       "question": "fawaz-akhras-early-medical-publications-evidence",
@@ -16755,7 +17032,8 @@
       "related": [
         "droubi-and-homs-election",
         "droubi-palace-and-municipality",
-        "alaeddin-droubi-official-rail-trip-hawran-1920"
+        "alaeddin-droubi-official-rail-trip-hawran-1920",
+        "alaeddin-droubi-signed-third-cabinet-notice-1920"
       ],
       "focus": "أي وثيقتين مؤرختين تثبتان يوم التكليف ويوم بدء عمل حكومة علاء الدين الدروبي؟",
       "question": "alaeddin-droubi-cabinet-dates-july-1920-evidence",
@@ -16791,6 +17069,16 @@
             "alaeddin-droubi-cabinet"
           ],
           "grade": "original"
+        },
+        {
+          "id": "printed-notice-25-july",
+          "title": "إعلان مطبوع بتاريخ ٢٥ تموز",
+          "text": "تنقل مجموعة جوزف صادر إعلانًا يحمل تاريخ ٢٥ تموز ١٩٢٠ ويضع علاء الدين الدروبي رئيسًا للوزارة ووكيلًا للخارجية. يفيد التفريق بين تاريخ الإعلان وتواريخ كتب التكليف في ضبط التسلسل.",
+          "grade": "corroborated",
+          "refs": [
+            "aco-droubi-third-cabinet-notice-25-july-1920",
+            "alaeddin-droubi-cabinet"
+          ]
         }
       ]
     },
@@ -27100,7 +27388,10 @@
         "homs-matson-06174-station-clock-shelter",
         "homs-ryak-rail-fares-and-carriage-1906",
         "abdulhamid-droubi-1910-station-landing-protocol",
-        "homs-hotel-and-train-arrival-baedeker-1906"
+        "homs-hotel-and-train-arrival-baedeker-1906",
+        "homs-forklos-eastern-route-survey-1929-1930",
+        "tripoli-mina-homs-rail-and-port-urban-edge",
+        "homs-ii-diesel-workshop-design-and-yard"
       ],
       "focus": "من أي نقطة في عمران حمص كان يقاس الميل الذي يفصل المدينة عن المحطة؟",
       "question": "homs-railway-station-southwest-baedeker-1906-evidence",
@@ -27199,7 +27490,9 @@
         "homs-fruit-vendors-railway-station",
         "homs-railway-station-southwest-baedeker-1906",
         "homs-railway-depot-yard-heritage-record",
-        "homs-station-photographs-frankl-1930-date-range"
+        "homs-station-photographs-frankl-1930-date-range",
+        "tripoli-rail-terminal-architecture-survey-2019",
+        "tripoli-homs-matson-negative-02130-caption"
       ],
       "focus": "هل تظهر الساعة نفسها أو دعامات المظلة في صورة مؤرخة أخرى للمحطة؟",
       "question": "homs-matson-06174-station-clock-shelter-evidence",
@@ -27248,7 +27541,10 @@
       "summary": "يسمي الفهرس مستودع السكك في حمص ويصف بكرات وحاويات تخزين في ساحته.",
       "related": [
         "homs-matson-06174-station-clock-shelter",
-        "homs-fruit-vendors-railway-station"
+        "homs-fruit-vendors-railway-station",
+        "homs-electric-transfer-tartous-october-2016",
+        "homs-ii-diesel-workshop-design-and-yard",
+        "homs-baba-amr-rail-workers-memory-depot"
       ],
       "focus": "ما تاريخ إنشاء مستودع حمص، وكيف نُظّمت ساحته بالنسبة إلى محطة الركاب؟",
       "question": "homs-railway-depot-yard-heritage-record-evidence",
@@ -27349,7 +27645,11 @@
         "homs-tripoli-rail-1911",
         "homs-ryak-rail-fares-and-carriage-1906",
         "homs-hama-rail-stops-and-villages-1906",
-        "homs-bell-1905-last-hour-beside-rail"
+        "homs-bell-1905-last-hour-beside-rail",
+        "rayak-hama-service-17-august-1902-brisse",
+        "homs-five-through-trains-2010-sheet",
+        "homs-terminus-train-17457-2010-sheet",
+        "homs-damascus-fast-train-2001-plan-and-2010-sheet"
       ],
       "focus": "هل يُظهر جدول الشركة القريب من سنة ١٩٠٦ الساعات نفسها والتبديلات في رياق؟",
       "question": "homs-ryak-baedeker-daily-train-schedule-1906-evidence",
@@ -27449,7 +27749,8 @@
         "homs-ryak-baedeker-daily-train-schedule-1906",
         "rastan-railway-relocation-records",
         "homs-qusayr-kattineh-rail-station-village-1906",
-        "homs-hama-orontes-33-yard-rail-bridge-1906"
+        "homs-hama-orontes-33-yard-rail-bridge-1906",
+        "homs-five-through-trains-2010-sheet"
       ],
       "focus": "أين كان القطار يقف بانتظام بين حمص وحماة في ١٩٠٦؟",
       "question": "homs-hama-rail-stops-and-villages-1906-evidence",
@@ -27498,7 +27799,10 @@
       "related": [
         "bahiri-homs-baalbek-rail-1902",
         "homs-hama-rail-stops-and-villages-1906",
-        "ryak-homs-railway-baalbek-watershed-1906"
+        "ryak-homs-railway-baalbek-watershed-1906",
+        "homs-rail-lengths-comparison-2000-2024",
+        "homs-qattina-dam-road-survey-1923",
+        "qattina-lake-dimensions-baedeker-rail-view-1906"
       ],
       "focus": "ما اسم المواجهة التي سجلت المحطة على لوحتها في زمن الدليل؟",
       "question": "homs-qusayr-kattineh-rail-station-village-1906-evidence",
@@ -27548,7 +27852,8 @@
         "homs-tripoli-rail-1911",
         "homs-ryak-rail-fares-and-carriage-1906",
         "homs-tripoli-station-list-guide-line-1912",
-        "homs-tripoli-caravan-grain-nelson-1914"
+        "homs-tripoli-caravan-grain-nelson-1914",
+        "abdulhamid-droubi-homs-tripoli-carriage-departure-1910"
       ],
       "focus": "ما المواضع المشتركة بين طريق العربات ومسار القطار بعد ١٩١١؟",
       "question": "homs-tripoli-carriage-road-1906-before-rail-link-evidence",
@@ -27598,7 +27903,8 @@
         "homs-tripoli-rail-1911",
         "homs-tripoli-carriage-road-1906-before-rail-link",
         "homs-mahin-railway-passenger-waiting-2008",
-        "homs-dhp-three-lines-in-syria-palestine-guide"
+        "homs-dhp-three-lines-in-syria-palestine-guide",
+        "homs-akkari-western-rail-alignment-reconstruction"
       ],
       "focus": "ما جدول الذهاب والإياب في الفرع في شباط ١٩١٢، وأين تتوقف القطارات؟",
       "question": "homs-tripoli-station-list-guide-line-1912-evidence",
@@ -27646,7 +27952,8 @@
       "summary": "يصف التقرير صالة الركاب ومرافق الانتظار في مهين، ويورد ملاحظات السكان عن حالة الخدمة في زمن الزيارة.",
       "related": [
         "homs-tripoli-station-list-guide-line-1912",
-        "homs-ryak-rail-fares-and-carriage-1906"
+        "homs-ryak-rail-fares-and-carriage-1906",
+        "homs-tartous-phosphate-freight-plans-1978-2001"
       ],
       "focus": "متى كانت تقف قطارات الركاب في مهين بانتظام عند نشر التقرير؟",
       "question": "homs-mahin-railway-passenger-waiting-2008-evidence",
@@ -27695,7 +28002,8 @@
       "related": [
         "droubi-palace-and-municipality",
         "homs-railway-station-southwest-baedeker-1906",
-        "alaeddin-droubi-official-rail-trip-hawran-1920"
+        "alaeddin-droubi-official-rail-trip-hawran-1920",
+        "abdulhamid-droubi-homs-tripoli-carriage-departure-1910"
       ],
       "focus": "هل حفظت صحافة حمص إعلانًا للأعيان المشاركين في استقبال المحطة؟",
       "question": "abdulhamid-droubi-1910-station-landing-protocol-evidence",
@@ -27744,7 +28052,8 @@
       "summary": "تذكر مرويات العياشي الرحلة الحكومية بالقطار إلى حوران، وتثبت الوثائق الزمنية موت علاء الدين الدروبي في ٢١ آب ١٩٢٠.",
       "related": [
         "alaeddin-droubi-cabinet-dates-july-1920",
-        "abdulhamid-droubi-1910-station-landing-protocol"
+        "abdulhamid-droubi-1910-station-landing-protocol",
+        "alaeddin-droubi-signed-third-cabinet-notice-1920"
       ],
       "focus": "هل يذكر قيد حكومي أو خبر معاصر صفة الوفد وغاية رحلته في آب ١٩٢٠؟",
       "question": "alaeddin-droubi-official-rail-trip-hawran-1920-evidence",
@@ -27793,7 +28102,8 @@
       "summary": "يثبت المحضر اسم F Akhras في فريق بحث من لندن في اجتماع ٨–٩ كانون الأول ١٩٨٠، ونُشر القيد سنة ١٩٨١.",
       "related": [
         "fawaz-akhras-early-medical-publications",
-        "homs-halim-akhras-imports-october-2007"
+        "homs-halim-akhras-imports-october-2007",
+        "fawaz-akhras-coauthor-record-june-1985"
       ],
       "focus": "هل يحفظ برنامج الاجتماع اسم مقدّم العرض من بين المؤلفين؟",
       "question": "fawaz-akhras-wembley-meeting-1980-record-evidence",
@@ -27841,7 +28151,8 @@
       "summary": "يضع الدليل قرب بعلبك مقسم مياه يوجه القسم الجنوبي نحو الليطاني والشمالي نحو العاصي، ويذكر واحدًا من ينابيع العاصي عند اللبوة.",
       "related": [
         "homs-qusayr-kattineh-rail-station-village-1906",
-        "homs-banjakiya-nabi-mend-river-setting"
+        "homs-banjakiya-nabi-mend-river-setting",
+        "qattina-lake-dimensions-baedeker-rail-view-1906"
       ],
       "focus": "أين يقع مقسم الحوضين بالنسبة إلى مسار السكة التاريخي قرب بعلبك؟",
       "question": "ryak-homs-railway-baalbek-watershed-1906-evidence",
@@ -27889,7 +28200,8 @@
       "summary": "يذكر بادِكر عبور العاصي على جسر طوله ٣٣ ياردة، ثم يصف وادي النفسي عند الميل ٩٨.",
       "related": [
         "homs-hama-rail-stops-and-villages-1906",
-        "rastan-railway-relocation-records"
+        "rastan-railway-relocation-records",
+        "homs-hama-irrigation-and-rail-on-regional-map"
       ],
       "focus": "هل تُظهر خريطة قبل سد الرستن موضع الجسر الذي مر به دليل سنة ١٩٠٦؟",
       "question": "homs-hama-orontes-33-yard-rail-bridge-1906-evidence",
@@ -27938,7 +28250,8 @@
       "related": [
         "homs-tripoli-carriage-road-1906-before-rail-link",
         "homs-fruit-vendors-railway-station",
-        "homs-grain-freight-latakia-aleppo-january-2026"
+        "homs-grain-freight-latakia-aleppo-january-2026",
+        "homs-tripoli-port-transfer-commerce-records"
       ],
       "focus": "هل تسمي قوائم طرابلس التجارية منشأ البضائع المتجهة عبر حمص قبل ١٩١١ وبعدها؟",
       "question": "homs-tripoli-caravan-grain-nelson-1914-evidence",
@@ -27986,7 +28299,9 @@
       "summary": "تسجل سانا مرور القطار بمحافظتي حمص وحماة، وتذكر الإخبارية حمولة بلغت ١٥٠٠ طن في الرحلة المعلنة.",
       "related": [
         "homs-tripoli-caravan-grain-nelson-1914",
-        "homs-makki-seized-grains-market-households"
+        "homs-makki-seized-grains-market-households",
+        "homs-electric-transfer-tartous-october-2016",
+        "homs-tartous-phosphate-freight-plans-1978-2001"
       ],
       "focus": "ما بيانات العبور أو التحميل في حمص للرحلة المعلنة وما تلاها؟",
       "question": "homs-grain-freight-latakia-aleppo-january-2026-evidence",
@@ -28037,7 +28352,11 @@
         "homs-tripoli-station-list-guide-line-1912",
         "homs-tripoli-rail-1911",
         "tripoli-mina-homs-line-station-centenary-2011",
-        "homs-tripoli-concession-estimate-vs-measured-route"
+        "homs-tripoli-concession-estimate-vs-measured-route",
+        "homs-rail-lengths-comparison-2000-2024",
+        "homs-forklos-eastern-route-survey-1929-1930",
+        "dhp-financial-records-1921-1922-homs-network",
+        "dhp-traction-engineer-gay-transfer-1919"
       ],
       "focus": "كيف وزعت الشركة خدمات الفرع والمحور على إداراتها في حمص؟",
       "question": "homs-dhp-three-lines-in-syria-palestine-guide-evidence",
@@ -28086,7 +28405,9 @@
       "summary": "يربط سجل المعرض البلدي صور المحطة بمئوية قطار طرابلس–حمص سنة ١٩١١، ويعين الجهة المحلية التي احتفظت بقصته.",
       "related": [
         "homs-dhp-three-lines-in-syria-palestine-guide",
-        "homs-station-photographs-frankl-1930-date-range"
+        "homs-station-photographs-frankl-1930-date-range",
+        "tripoli-mina-homs-rail-and-port-urban-edge",
+        "tripoli-rail-terminal-architecture-survey-2019"
       ],
       "focus": "هل بقي فهرس معرض مئوية محطة الميناء مع عناوين الصور وأصحابها؟",
       "question": "tripoli-mina-homs-line-station-centenary-2011-evidence",
@@ -28135,7 +28456,9 @@
       "related": [
         "homs-tripoli-rail-1911",
         "homs-dhp-three-lines-in-syria-palestine-guide",
-        "rayak-hama-authorisation-construction-service-1902-1903"
+        "rayak-hama-authorisation-construction-service-1902-1903",
+        "homs-akkari-western-rail-alignment-reconstruction",
+        "homs-tripoli-retrocession-price-note-february-1922"
       ],
       "focus": "أي نقطتين تحددان بدء القياس ونهايته في كل تقرير عن الفرع؟",
       "question": "homs-tripoli-concession-estimate-vs-measured-route-evidence",
@@ -28180,10 +28503,11 @@
       "period": "mandate",
       "topic": "تفسير تاريخين في مراحل العمل الإداري والفني",
       "scope": "اتفاق ١٩٠٠ وأخبار الإنشاء في ١٩٠٢ والتشغيل في ١٩٠٣",
-      "summary": "تضع أطروحة مرمرة وصول الإنشاء إلى حماة في تموز ١٩٠٢، بينما تسند دراسة الاستثمارات بدء التشغيل إلى ١٩٠٣.",
+      "summary": "تُقابل مواعيد امتياز الخط وإنشائه بما نشره أندريه بريس عن تشغيل قسم رياق–حماة في ١٧ آب ١٩٠٢، وتبقى رواية ١٩٠٣ في سجل الاختلاف.",
       "related": [
         "bahiri-homs-baalbek-rail-1902",
-        "homs-tripoli-concession-estimate-vs-measured-route"
+        "homs-tripoli-concession-estimate-vs-measured-route",
+        "rayak-hama-service-17-august-1902-brisse"
       ],
       "focus": "ما تاريخ أول رحلة ركاب معلنة على القسم المار بحمص؟",
       "question": "rayak-hama-authorisation-construction-service-1902-1903-evidence",
@@ -28216,6 +28540,17 @@
           "refs": [
             "bahiri-homs-rail-1902",
             "marmara-damascus-hama-rail-thesis",
+            "levantine-fdi-rayak-hama-service-1903"
+          ]
+        },
+        {
+          "id": "near-contemporary-service",
+          "title": "بحث معاصر يذكر ١٧ آب ١٩٠٢",
+          "text": "يسجل بريس في بحث سنة ١٩٠٣ أن قسم رياق–حماة البالغ ١٩٢ كم في الخدمة منذ ١٧ آب ١٩٠٢. يضاف تاريخ التشغيل المعاصر إلى رواية البحيري وتاريخ ١٩٠٣ الوارد في الدراسة الاقتصادية اللاحقة.",
+          "grade": "conflicting",
+          "refs": [
+            "brisse-1903-rayak-hama-service-1902",
+            "bahiri-homs-rail-1902",
             "levantine-fdi-rayak-hama-service-1903"
           ]
         }
@@ -28280,7 +28615,8 @@
       "summary": "يذكر بادِكر فندقًا في القسم الشمالي الغربي من حمص، ويصف طريق الوصول إليه من المحطة والأجرة.",
       "related": [
         "homs-ryak-rail-fares-and-carriage-1906",
-        "homs-railway-station-southwest-baedeker-1906"
+        "homs-railway-station-southwest-baedeker-1906",
+        "homs-2010-sleeper-and-trainset-passenger-day"
       ],
       "focus": "ما عنوان الفندق واسمه العربي في سجل محال حمص أو إعلان معاصر؟",
       "question": "homs-hotel-and-train-arrival-baedeker-1906-evidence",
@@ -28313,6 +28649,1232 @@
           "grade": "unresolved",
           "refs": [
             "baedeker-1906-homs-station-kattineh-page366"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rayak-hama-service-17-august-1902-brisse",
+      "title": "تشغيل قسم رياق–حماة منذ ١٧ آب ١٩٠٢ في شاهد معاصر",
+      "axis": "services",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تأريخ بدء الخدمة",
+      "scope": "رياق، حمص وحماة",
+      "summary": "تؤرخ صفحة من بحث أندريه بريس تشغيل قسم رياق–حماة البالغ ١٩٢ كم وتوفر شاهدًا قريبًا من الحدث.",
+      "related": [
+        "rayak-hama-authorisation-construction-service-1902-1903",
+        "bahiri-homs-baalbek-rail-1902",
+        "homs-ryak-baedeker-daily-train-schedule-1906"
+      ],
+      "focus": "متى أُعلن أول موعد لركوب القطار من حمص؟",
+      "question": "rayak-hama-service-17-august-1902-brisse-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "date",
+          "title": "ما تثبته صفحة المجلد",
+          "text": "يقول أندريه بريس في الصفحة ١٧٧ من البحث المنشور في العام التالي إن قسم رياق–حماة في الخدمة منذ ١٧ آب ١٩٠٢. ويضع طوله عند ١٩٢ كم.",
+          "grade": "original",
+          "refs": [
+            "brisse-1903-rayak-hama-service-1902"
+          ]
+        },
+        {
+          "id": "journey",
+          "title": "رواية ركوب من حمص",
+          "text": "يصف البحيري خروج قطاره من حمص باتجاه بعلبك في رواية رحلة مؤرخة في سياق ١٩٠٢. ويظهر اسم حمص محطةً في دليل السفر المنشور سنة ١٩٠٦.",
+          "grade": "corroborated",
+          "refs": [
+            "bahiri-homs-rail-1902",
+            "baedeker-1906-route45-homs-timetable"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "مواعيد الخدمة في المحطة",
+          "text": "يتعلق تاريخ بريس بالقسم كله. وتظل نشرة الافتتاح أو تذكرة محلية مؤرخة الشاهد المطلوب لتعيين أول موعد معلن للركوب من حمص.",
+          "grade": "unresolved",
+          "refs": [
+            "brisse-1903-rayak-hama-service-1902",
+            "baedeker-1906-route45-homs-timetable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-five-through-trains-2010-sheet",
+      "title": "خمسة مواعيد للقيام من حمص إلى دمشق في جدول ٢٠١٠",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "جدول قطار حلب–دمشق",
+      "scope": "حمص وحماة ودمشق",
+      "summary": "تنقل نشرة صدف خمسة صفوف في اتجاه حلب–دمشق وتضع ساعة القيام من حمص في عمود مستقل.",
+      "related": [
+        "homs-ryak-baedeker-daily-train-schedule-1906",
+        "homs-hama-rail-stops-and-villages-1906",
+        "homs-terminus-train-17457-2010-sheet",
+        "homs-damascus-fast-train-2001-plan-and-2010-sheet",
+        "homs-2010-sleeper-and-trainset-passenger-day"
+      ],
+      "focus": "ما فترة سريان مواعيد قطارات حلب–دمشق في نشرة ٢٠١٠؟",
+      "question": "homs-five-through-trains-2010-sheet-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "rows",
+          "title": "أرقام الخمس رحلات",
+          "text": "تظهر الأرقام ٢٣٠ و١٧٠ و١٠ و١٢ و١٦. ومواعيد القيام من حمص في الترتيب نفسه ٠٣:٢٨ و٠٦:٢٦ و٠٧:٤٦ و١٢:٣٠ و١٨:٥٩.",
+          "grade": "original",
+          "refs": [
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        },
+        {
+          "id": "columns",
+          "title": "القيام من حمص والوصول إلى دمشق",
+          "text": "يقرأ الصف ١٢ القيام من حماة عند ١١:٣٩، ومن حمص عند ١٢:٣٠، ثم الوصول إلى دمشق عند ١٤:٣٣. تفصل العناوين بين وقتي القيام والوصول.",
+          "grade": "original",
+          "refs": [
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "فترة عمل النسخة",
+          "text": "تنسب النشرة الجدول إلى المؤسسة العامة للخطوط الحديدية وتؤرخه بسنة ٢٠١٠. ويتطلب تحديد أيام السريان وقياس الالتزام بالمواعيد نسخة التعليمات وسجل الحركة.",
+          "grade": "unresolved",
+          "refs": [
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-terminus-train-17457-2010-sheet",
+      "title": "حمص محطة وصول القطار ١٧٤٥٧ في جدول ٢٠١٠",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "رحلة تنتهي في حمص",
+      "scope": "حلب وأبو الظهور وحماة وحمص",
+      "summary": "يعين جدول حلب–حمص قطارًا منفصلًا يصل إلى حمص مساءً، ويذكر سنجار في الملاحظات.",
+      "related": [
+        "homs-five-through-trains-2010-sheet",
+        "homs-ryak-baedeker-daily-train-schedule-1906"
+      ],
+      "focus": "كيف سجّل دليل التشغيل وقوف القطار ١٧٤٥٧ في سنجار؟",
+      "question": "homs-terminus-train-17457-2010-sheet-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "time",
+          "title": "أوقات المسير إلى حمص",
+          "text": "يحدد الصف الانطلاق من حلب عند ١٣:٣٥، والقيام من أبي الظهور عند ١٦:٢٤ ومن حماة عند ١٧:٢٦، والوصول إلى حمص عند ١٨:١٧.",
+          "grade": "original",
+          "refs": [
+            "sadaf-cfs-aleppo-homs-17457-2010"
+          ]
+        },
+        {
+          "id": "sincar",
+          "title": "موضع سنجار في النشرة",
+          "text": "يحفظ حقل الملاحظات اسم سنجار بوصفها نقطة توقف. يخلو الصف المنشور من عمود يبين ساعة ذلك التوقف.",
+          "grade": "original",
+          "refs": [
+            "sadaf-cfs-aleppo-homs-17457-2010"
+          ]
+        },
+        {
+          "id": "read",
+          "title": "وظيفة محطة حمص في الجدولين",
+          "text": "تُقرأ آخر خانة في جدول حلب–حمص بوصفها وصولًا، فيما يعرض جدول حلب–دمشق قيام القطار من حمص إلى الوجهة التالية.",
+          "grade": "corroborated",
+          "refs": [
+            "sadaf-cfs-aleppo-homs-17457-2010",
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-damascus-fast-train-2001-plan-and-2010-sheet",
+      "title": "موضع حمص في خطة القطار السريع سنة ٢٠٠١",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تخطيط ساعات القطار",
+      "scope": "حمص على خط حلب–دمشق",
+      "summary": "تضع دراسة الجدوى حمص وحماة في خانة محطات القطار السريع المقترح، ثم تقابل الدراسة بخدمة معلنة سنة ٢٠١٠.",
+      "related": [
+        "homs-five-through-trains-2010-sheet",
+        "homs-ryak-baedeker-daily-train-schedule-1906"
+      ],
+      "focus": "أي جزء من خطة السرعة استُعمل في النشرة الرسمية للخط؟",
+      "question": "homs-damascus-fast-train-2001-plan-and-2010-sheet-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "proposal",
+          "title": "الجدول رقم ٣٫٢",
+          "text": "تضع الدراسة زمن أربع ساعات لقطار سريع مفترض بين حلب ودمشق على مسافة ٣٩٩٫٨ كم، وتذكر حمص وحماة في حقل محطات الوقوف.",
+          "grade": "original",
+          "refs": [
+            "jica-2001-aleppo-damascus-passenger-plan"
+          ]
+        },
+        {
+          "id": "publish",
+          "title": "وقت رحلة منشورة لاحقًا",
+          "text": "يسجل جدول ٢٠١٠ القطار ١٠ من حلب الساعة ٠٥:٤٠ إلى دمشق الساعة ٠٩:٤٠ مع القيام من حمص في ٠٧:٤٦. يخصه وصف ترين سيت في خانة الملاحظات.",
+          "grade": "original",
+          "refs": [
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "مدلول تشابه المدتين",
+          "text": "تتفق المدتان في هذا المثال. ويحتاج إثبات اعتماد الخطة بعينها إلى تعميم فني يربط دراسة الجدوى بنشرة التشغيل.",
+          "grade": "unresolved",
+          "refs": [
+            "jica-2001-aleppo-damascus-passenger-plan",
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-electric-transfer-tartous-october-2016",
+      "title": "رحلات معدات الكهرباء بين طرطوس وحمص في ٢٠١٦",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "عودة شحنات مسماة",
+      "scope": "طرطوس وحمص",
+      "summary": "يسجل خبر مؤرخ في تشرين الأول ٢٠١٦ وصول قطار معدات كهربائية ويصف استقبال شحنة لاحقة.",
+      "related": [
+        "homs-grain-freight-latakia-aleppo-january-2026",
+        "homs-railway-depot-yard-heritage-record"
+      ],
+      "focus": "كم رحلة لمعدات الكهرباء وصلت إلى محافظة حمص بعد إعلان تشرين الأول ٢٠١٦؟",
+      "question": "homs-electric-transfer-tartous-october-2016-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "arrival",
+          "title": "خبر وصول الشحنة",
+          "text": "يذكر تقرير ٢١ تشرين الأول وصول قطار من طرطوس يحمل محولات وأبراجًا لخدمة قطاع الكهرباء في المحافظة. ويتحدث عن استقبال الرحلة الثانية في السياق نفسه.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-tartous-homs-transformer-train-2016"
+          ]
+        },
+        {
+          "id": "destination",
+          "title": "تفصيل الوصول إلى شنشار",
+          "text": "تصف «الوطن» دور حمص في تجميع القطارات ثم تعين شنشار في طريق إيصال المعدات، وهو تفصيل يتيح تتبع المحطات عند العثور على وثيقة الشحن.",
+          "grade": "corroborated",
+          "refs": [
+            "alkhabar-tartous-homs-transformer-train-2016",
+            "alwatan-homs-shenshar-power-equipment-2016"
+          ]
+        },
+        {
+          "id": "interval",
+          "title": "الانتقال من الرحلة إلى سلسلة تشغيل",
+          "text": "تثبت المادتان شحنات في ظرف موصوف. يلزم سجل إضافي لتحديد تواتر القطار بعدها ووجهات العربات الفارغة أو الحمولات التالية.",
+          "grade": "unresolved",
+          "refs": [
+            "alkhabar-tartous-homs-transformer-train-2016",
+            "alwatan-homs-shenshar-power-equipment-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rail-lengths-comparison-2000-2024",
+      "title": "طول خطوط حمص في جداول النقل بين ٢٠٠٠ و٢٠٢٤",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة تعريف الخط الإحصائي",
+      "scope": "حلب وحماة وحمص والقصير",
+      "summary": "تختلف أرقام خط حلب–حماة–حمص وخط حمص–القصير بين أعوام الجدول المجمّع، ويحتاج تفسيرها إلى تعريف المقطع.",
+      "related": [
+        "homs-dhp-three-lines-in-syria-palestine-guide",
+        "homs-qusayr-kattineh-rail-station-village-1906"
+      ],
+      "focus": "كيف عرّفت النشرات الأصلية حدود خطَي القصير وحماة؟",
+      "question": "homs-rail-lengths-comparison-2000-2024-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "north",
+          "title": "خط حلب–حماة–حمص",
+          "text": "يعطي جدول الأطلس ٣٠٣ كم في ٢٠٠٠، و٣٠٤ في ٢٠١٠، و٢٩٠ في كلّ من ٢٠٢٠ و٢٠٢٣ و٢٠٢٤.",
+          "grade": "single",
+          "refs": [
+            "insightsyria-homs-rail-length-series-2000-2024"
+          ]
+        },
+        {
+          "id": "south",
+          "title": "خط حمص–القصير",
+          "text": "يورد الجدول ٤٥ كم في ٢٠٠٠ و٢٠١٠، و٧٠ كم في الأعوام الثلاثة اللاحقة المعروضة.",
+          "grade": "single",
+          "refs": [
+            "insightsyria-homs-rail-length-series-2000-2024"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "نقطتا القياس",
+          "text": "ويستعمل الدليل الأقدم حدود شبكة الشركة في رقم رياق–حلب. يحتاج الربط بين بيانات الأطلس وواقع السكة إلى أصل النشرة ومفتاح تعريف كل مقطع، بما فيه الفروع والأجزاء المعدودة.",
+          "grade": "unresolved",
+          "refs": [
+            "insightsyria-homs-rail-length-series-2000-2024",
+            "loc-syria-palestine-dhp-railways-1919"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
+      "title": "مركبة عبد الحميد الدروبي في رحلة حمص إلى طرابلس",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "عبد الحميد الدروبي وتنظيم السفر",
+      "scope": "حمص وطريق طرابلس",
+      "summary": "يصف الأمير محمد علي مغادرة حمص في أربع مركبات ويحدد أيها تخص عبد الحميد ومن شاركه الركوب.",
+      "related": [
+        "abdulhamid-droubi-1910-station-landing-protocol",
+        "homs-tripoli-carriage-road-1906-before-rail-link"
+      ],
+      "focus": "ما اليوم الميلادي الذي غادرت فيه المركبات حمص؟",
+      "question": "abdulhamid-droubi-homs-tripoli-carriage-departure-1910-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "carriage",
+          "title": "المركبة الخاصة ومركبات الإيجار",
+          "text": "يعدّ الأمير أربع مركبات جُهّزت صباح المغادرة. ويبين أن الأولى لعبد الحميد الدروبي وأن الثلاث الأخريات للإيجار، ويسجل أنه ركب في الأولى معه.",
+          "grade": "original",
+          "refs": [
+            "muhammad-ali-droubi-homs-tripoli-carriages-1910"
+          ]
+        },
+        {
+          "id": "start",
+          "title": "اتصال المشهد بالزيارة",
+          "text": "يصف الراوي حضور المتصرف والحكام وأعيان المدينة للوداع في دار عبد الحميد قبل الانطلاق. وتعين فقرة أسبق من الرحلة دور الباشا في الاستقبال عند وصول الوفد إلى حمص.",
+          "grade": "corroborated",
+          "refs": [
+            "muhammad-ali-droubi-homs-tripoli-carriages-1910",
+            "muhammad-ali-rihla-homs-railway-platform"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "المرحلة السابقة للخط الحديدي",
+          "text": "يذكر الراوي أن وصلة حمص إلى طرابلس ما زالت تنتظر السكة، وهو ما يقابل وصف العربات في دليل ١٩٠٦ وتقرير فتح الفرع في ١٩١١.",
+          "grade": "corroborated",
+          "refs": [
+            "muhammad-ali-droubi-homs-tripoli-carriages-1910",
+            "baedeker-1906-homs-hama-tracks-and-tripoli-road",
+            "british-railways-homs-tripoli-1911"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alaeddin-droubi-signed-third-cabinet-notice-1920",
+      "title": "اسم علاء الدين الدروبي وصفته في إعلان الوزارة الثالثة",
+      "axis": "people",
+      "also": [],
+      "period": "mandate",
+      "topic": "علاء الدين الدروبي في الوثيقة المطبوعة",
+      "scope": "سورية وحمص في سيرة الدروبي",
+      "summary": "يحمل الإعلان المطبوع تاريخ ٢٥ تموز ويجمع للدروبي رئاسة الوزارة ووكالة الخارجية في سطر واحد.",
+      "related": [
+        "alaeddin-droubi-cabinet-dates-july-1920",
+        "alaeddin-droubi-official-rail-trip-hawran-1920"
+      ],
+      "focus": "أين توجد الطبعة الرسمية الأولى لإعلان حكومة ٢٥ تموز؟",
+      "question": "alaeddin-droubi-signed-third-cabinet-notice-1920-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "signature",
+          "title": "الصفة في القائمة والتوقيع",
+          "text": "يظهر علاء الدين الدروبي في صف رئاسة الوزارة ووكالة وزارة الخارجية، وتحمل خاتمة النص اسمه بصفته رئيس الوزارة.",
+          "grade": "original",
+          "refs": [
+            "aco-droubi-third-cabinet-notice-25-july-1920"
+          ]
+        },
+        {
+          "id": "day",
+          "title": "تاريخ الصفحة وتواريخ الروايات",
+          "text": "يظهر ٢٥ تموز ١٩٢٠ في صدر الإعلان وفي خاتمته. ويحفظ الملف التاريخين الآخرين في الروايات المتاحة عند بحث سير التكليف.",
+          "grade": "conflicting",
+          "refs": [
+            "aco-droubi-third-cabinet-notice-25-july-1920",
+            "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+            "alaeddin-droubi-biography"
+          ]
+        },
+        {
+          "id": "office",
+          "title": "الوكالة وتوزيع الحقائب",
+          "text": "تحفظ الدراسة لفظ وكالة الخارجية كما في القائمة. ويساعد العثور على أصل الإعلان وكتاب المباشرة على رصد توزيع المسؤوليات في تلك الأيام.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-droubi-third-cabinet-notice-25-july-1920"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fawaz-akhras-coauthor-record-june-1985",
+      "title": "فواز الأخرس وزملاؤه في قيد النشر المؤرخ في حزيران ١٩٨٥",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "استمرار التعاون البحثي لفواز الأخرس",
+      "scope": "حمص في السيرة وسجل النشر البريطاني",
+      "summary": "يقيد الفهرس الطبي أسماء الأخرس وأبوورد وجاكسون في عمل واحد، ويتيح مقارنته بعمل فواز المنشور سنة ١٩٨٢.",
+      "related": [
+        "fawaz-akhras-early-medical-publications",
+        "fawaz-akhras-wembley-meeting-1980-record"
+      ],
+      "focus": "ما مدة عمل فواز الأخرس بالصفة الوظيفية المسجلة في صفحة ١٩٨٥؟",
+      "question": "fawaz-akhras-coauthor-record-june-1985-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "entry",
+          "title": "المؤلفون ومعرف النشر",
+          "text": "تورد بطاقة PMID 3924314 الأسماء F Akhras وJ Upward وG Jackson. وتحيل إلى مجلة BMJ في ٢٩ حزيران ١٩٨٥، المجلد ٢٩٠، العدد ٦٤٨٦.",
+          "grade": "original",
+          "refs": [
+            "pubmed-akhras-upward-jackson-1985"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "عودة اسمَي أبوورد وجاكسون",
+          "text": "تحمل ورقة سنة ١٩٨٢ الاسم الأول كاملًا، وتظهر فيها صيغتا اسمَي أبوورد وجاكسون. يساعد اجتماع الأسماء في العملين على تعيين مسار تعاون ممتد.",
+          "grade": "corroborated",
+          "refs": [
+            "pubmed-akhras-upward-jackson-1985",
+            "bmj-akhras-early-exercise-paper-1982"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "الاسم الكامل والصفة في لندن",
+          "text": "تطبع المجلة الاسم Fawaz Akhras وتصفه بمحاضر في أمراض القلب تحت عنوان قسم أمراض القلب في مستشفيي كينغز كوليدج ولويشام. وتذكر بطاقة السيرة المنشورة حمص مكانًا لمولده.",
+          "grade": "corroborated",
+          "refs": [
+            "bmj-akhras-hospital-affiliation-1985",
+            "fawaz-akhras-syrian-memory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-forklos-eastern-route-survey-1929-1930",
+      "title": "محور حمص–الفرقلس في مخططات ١٩٢٩–١٩٣٠",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "مشروع امتداد شرق المدينة",
+      "scope": "حمص والفرقلس وتدمر ودير الزور",
+      "summary": "يفهرس الأرشيف الفرنسي مقطع حمص–الفرقلس داخل ملف طريق حديدي شرقي، مع إحالة إلى خرائط وملامح طولية.",
+      "related": [
+        "homs-railway-station-southwest-baedeker-1906",
+        "homs-dhp-three-lines-in-syria-palestine-guide"
+      ],
+      "focus": "من أين يبدأ خط الفرقلس في المخطط المؤرّخ ١٩٢٩–١٩٣٠؟",
+      "question": "homs-forklos-eastern-route-survey-1929-1930-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "extent",
+          "title": "مقطع قريب من المدينة",
+          "text": "يسمي القيد ١١٧ حمص والفرقلس بوصفهما نقطتي قسم له مخططات وملامح طولية. ويسمي الخط الأوسع حمص–تدمر–دير الزور في الملف نفسه.",
+          "grade": "single",
+          "refs": [
+            "diplomatic-1sl500-homs-forklos-profiles-1929"
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "بين رسم المدينة ومسح الممر",
+          "text": "يصف دليل السفر الأقدم محطة حمص التاريخية من جهة جنوب غرب المدينة. أما الفهرس الهندسي فيعين اتجاه الدراسة إلى الشرق، وتحتاج وصلة البداية إلى الرسم نفسه.",
+          "grade": "corroborated",
+          "refs": [
+            "diplomatic-1sl500-homs-forklos-profiles-1929",
+            "baedeker-1906-homs-station-kattineh-page366"
+          ]
+        },
+        {
+          "id": "status",
+          "title": "مرحلة المشروع",
+          "text": "يثبت الفهرس وجود دراسة لمسار مقترح. عند الحصول على الخرائط، تُراجع المقاييس والرموز لمعرفة المحطات ونقاط اتصال المسار بالعمران.",
+          "grade": "unresolved",
+          "refs": [
+            "diplomatic-1sl500-homs-forklos-profiles-1929"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tripoli-mina-homs-rail-and-port-urban-edge",
+      "title": "محطة الميناء في عمران الواجهة المرفئية لطرابلس",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "عمران الطرف الساحلي لفرع حمص",
+      "scope": "محطة الميناء وواجهة طرابلس",
+      "summary": "تصف دراسة معمارية اندراج المحطة الطرفية للفرع وسط منطقة امتزجت فيها السكة بالمرفأ والمنشآت الصناعية.",
+      "related": [
+        "tripoli-mina-homs-line-station-centenary-2011",
+        "homs-railway-station-southwest-baedeker-1906",
+        "homs-tripoli-port-transfer-commerce-records"
+      ],
+      "focus": "كيف تغيّر حد عقار المحطة بين افتتاح الفرع وإعادة تخطيط المرفأ؟",
+      "question": "tripoli-mina-homs-rail-and-port-urban-edge-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "site",
+          "title": "موقع المحطة في النطاق المرفئي",
+          "text": "تضع الدراسة محطة طرابلس المهجورة في محيط المرفأ وتقاربها بوصفها جزءًا من نطاق صناعي أوسع. وتعين بطاقة التراث هذه المحطة على فرع حمص.",
+          "grade": "corroborated",
+          "refs": [
+            "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+            "mwnf-tripoli-railway-terminal-1911"
+          ]
+        },
+        {
+          "id": "edges",
+          "title": "طرفان مختلفان للخط",
+          "text": "يضع وصف ١٩٠٦ محطة حمص جنوب غرب المدينة على نحو ميل من العمران يومئذ. وفي الطرف الساحلي تنظم دراسة طرابلس قراءة الموقع حول علاقة المرفأ بالسكة.",
+          "grade": "corroborated",
+          "refs": [
+            "baedeker-1906-homs-station-kattineh-page366",
+            "nasri-mansour-tripoli-rail-industrial-landscape-2019"
+          ]
+        },
+        {
+          "id": "proposal",
+          "title": "الرسم المعماري المقترح",
+          "text": "تعرض دراسة ٢٠١٩ تصورًا لإدخال استعمالات مهنية وثقافية إلى حي المحطة. يفيد تاريخ الإعداد في تمييز الشواهد على الأرض من مراحل المشروع المقترحة.",
+          "grade": "original",
+          "refs": [
+            "nasri-mansour-tripoli-rail-industrial-landscape-2019"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-akkari-western-rail-alignment-reconstruction",
+      "title": "تحويل مسار غرب حمص في ملف مشروع العكاري",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "علاقة السكة بالعمران والتضاريس",
+      "scope": "محور حمص–العكاري في اتجاه الساحل",
+      "summary": "يقسم سجل التصميم مشروعًا طوله ٦٢ كم إلى مقاطع تحديث وتحويل، فيبين أن إعادة عمل الخط قد تغير ممره.",
+      "related": [
+        "homs-tripoli-station-list-guide-line-1912",
+        "homs-tripoli-concession-estimate-vs-measured-route"
+      ],
+      "focus": "أي القرى تغيّر اتصالها بمحطات الخط عند تنفيذ التحويل؟",
+      "question": "homs-akkari-western-rail-alignment-reconstruction-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "sections",
+          "title": "توزيع نطاق المشروع",
+          "text": "يصف سجل المكتب مشروعًا بطول ٦٢ كم، منها ٤٠ كم للتحديث و٢٢ كم لتحويل المسار. ويذكر ظروف السكان وتضاريس المنطقة.",
+          "grade": "single",
+          "refs": [
+            "lengiprotrans-homs-akkari-reconstruction"
+          ]
+        },
+        {
+          "id": "span",
+          "title": "المشروع جزء من ممر أطول",
+          "text": "يعطي الدليل الأقدم قيمة لخط طرابلس–حمص الكامل. أما سجل الأعمال فيحدد مشروع حمص–العكاري، فتُقارن الأرقام عند تثبيت الطرفين في الخريطة.",
+          "grade": "corroborated",
+          "refs": [
+            "lengiprotrans-homs-akkari-reconstruction",
+            "loc-syria-palestine-dhp-railways-1919"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "الأثر على القرى",
+          "text": "تفيد أسماء المواضع بحسب تهجئة سجل المكتب في طلب مخطط المسار. يُرجأ ضبط الأسماء العربية والمقاطع الداخلة في التنفيذ إلى مقابلة الخرائط.",
+          "grade": "unresolved",
+          "refs": [
+            "lengiprotrans-homs-akkari-reconstruction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-ii-diesel-workshop-design-and-yard",
+      "title": "ورش صيانة القاطرات في سجل تصميم حمص الثانية",
+      "axis": "archaeology",
+      "also": [],
+      "period": "modern",
+      "topic": "منشآت الصيانة والتراث الصناعي",
+      "scope": "محطة حمص الثانية",
+      "summary": "يعرف سجل المصمم مشروع ورشة للديزل في حمص الثانية. وتضيف شهادة لاحقة وظائف أخرى ضمن منشآت المنطقة.",
+      "related": [
+        "homs-railway-depot-yard-heritage-record",
+        "homs-railway-station-southwest-baedeker-1906",
+        "dhp-traction-engineer-gay-transfer-1919",
+        "homs-baba-amr-rail-workers-memory-depot"
+      ],
+      "focus": "أين تقع ورش تصميم الثمانينيات بالنسبة إلى ساحة المستودع المصوّرة؟",
+      "question": "homs-ii-diesel-workshop-design-and-yard-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "workshop",
+          "title": "الوصف الوظيفي في سجل التصميم",
+          "text": "ينسب المكتب إلى أعماله في الثمانينيات تصميم ورشة لصيانة قاطرات الديزل وورش المستودع بمحطة حمص الثانية. يفيد القيد في البحث عن الرسوم التنفيذية.",
+          "grade": "single",
+          "refs": [
+            "lengiprotrans-homs-ii-workshop-design-1980s"
+          ]
+        },
+        {
+          "id": "assets",
+          "title": "منشآت متمايزة",
+          "text": "تذكر شهادة التحديث مركز تحكم في حمص الثانية ومستودع مواد قرب بابا عمرو. ويفهرس أرشيف التراث صورة ساحة مستودع السكك في حمص.",
+          "grade": "corroborated",
+          "refs": [
+            "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections",
+            "syrian-heritage-homs-railway-depot"
+          ]
+        },
+        {
+          "id": "survey",
+          "title": "نسب المباني إلى الأعمال",
+          "text": "يتطلب تعيين كل بناء مطابقة عنوان الصورة برسم الموقع ولوحة البناء أو مخطط الاستلام. يفصل ذلك بين أقسام الصيانة والتخزين والتحكم.",
+          "grade": "unresolved",
+          "refs": [
+            "lengiprotrans-homs-ii-workshop-design-1980s",
+            "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tripoli-rail-terminal-architecture-survey-2019",
+      "title": "قراءة منشآت طرف طرابلس في مسح التراث الصناعي",
+      "axis": "archaeology",
+      "also": [],
+      "period": "recent",
+      "topic": "المادة الباقية من محطة الفرع",
+      "scope": "محطة الميناء في طرابلس",
+      "summary": "تقدم الدراسة المعمارية مشاهد للمحطة المهجورة وسياقها الصناعي، وتتيح سؤالًا عن أقدم أجزاء المجمع.",
+      "related": [
+        "tripoli-mina-homs-line-station-centenary-2011",
+        "homs-matson-06174-station-clock-shelter"
+      ],
+      "focus": "أي جزء من مجمع محطة الميناء ظاهر في أقدم صور الفرع؟",
+      "question": "tripoli-rail-terminal-architecture-survey-2019-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "record",
+          "title": "المحطة في الدراسة المعمارية",
+          "text": "تستعمل الدراسة الصور ووصف الموقع لتعيين مجمع سكة أوائل القرن العشرين داخل حيز صناعي قرب المرفأ. وتحفظ بطاقة التراث تاريخ الفتح الأول سنة ١٩١١.",
+          "grade": "corroborated",
+          "refs": [
+            "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+            "mwnf-tripoli-railway-terminal-1911"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "عناصر الرصيف في حمص",
+          "text": "يبين سالب ماتسون لمحطة حمص المظلة والساعة والرصيف. وتقود مقارنة الوظائف إلى جرد ما يظهر من عناصر الاستقبال في كل مجمع وفق صورته ومقياسها.",
+          "grade": "original",
+          "refs": [
+            "loc-matson-homs-station-06174",
+            "nasri-mansour-tripoli-rail-industrial-landscape-2019"
+          ]
+        },
+        {
+          "id": "phases",
+          "title": "أطوار البناء في الموقع",
+          "text": "يأتي تاريخ الفتح من بطاقة الخط. وتحديد عمر بناء بعينه يحتاج إلى مخطط محطة أو صورة مؤرخة تظهر المبنى نفسه.",
+          "grade": "unresolved",
+          "refs": [
+            "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+            "mwnf-tripoli-railway-terminal-1911"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-qattina-dam-road-survey-1923",
+      "title": "مسار معاينة سدّ قطينة في دورية «سورية» سنة ١٩٢٣",
+      "axis": "archaeology",
+      "also": [],
+      "period": "mandate",
+      "topic": "أثر السد وموضع معاينته",
+      "scope": "الطرف الشمالي لبحيرة قطّينة",
+      "summary": "تحدد مقالة معاصرة وجهة العربات من حمص إلى السد، وتضيف مسافة يمكن اختبارها مقابل وصف المحطة والقرية.",
+      "related": [
+        "qattina-dam-fatio-visit-1895",
+        "homs-qusayr-kattineh-rail-station-village-1906"
+      ],
+      "focus": "من أي طريق تاريخي كانت العربات تبلغ سد قطينة من حمص؟",
+      "question": "homs-qattina-dam-road-survey-1923-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "approach",
+          "title": "طريق العربات",
+          "text": "يذكر نص سنة ١٩٢٣ أن طريق عربات يفضي من حمص إلى الطرف الشمالي للبحيرة ويقدر بعد السد بنحو اثني عشر كيلومترًا عن المدينة.",
+          "grade": "single",
+          "refs": [
+            "persee-digue-lac-homs-survey-1923"
+          ]
+        },
+        {
+          "id": "earlier",
+          "title": "معاينة سابقة ودليل سفر",
+          "text": "يحفظ مسار فان برشم وفاتيو وصفًا لمعاينة السد سنة ١٨٩٥. وفي سنة ١٩٠٦ يضع دليل السفر قرية قطّينة عند طرف البحيرة الشمالي الشرقي ويذكر لها محطة أبعد.",
+          "grade": "corroborated",
+          "refs": [
+            "berchem-fatio-qattina-1895-route",
+            "baedeker-1906-homs-station-kattineh-page366"
+          ]
+        },
+        {
+          "id": "locate",
+          "title": "المدخل وموضع القياس",
+          "text": "ترد المسافة في سياق طريق المعاينة. ويُطلب رسم الأثر أو خريطة الطريق لتحديد نقطة الانطلاق ومكان بلوغ السد.",
+          "grade": "unresolved",
+          "refs": [
+            "persee-digue-lac-homs-survey-1923",
+            "baedeker-1906-homs-station-kattineh-page366"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qattina-lake-dimensions-baedeker-rail-view-1906",
+      "title": "أبعاد بحيرة حمص في دليل السفر بالقطار سنة ١٩٠٦",
+      "axis": "water",
+      "also": [],
+      "period": "ottoman",
+      "topic": "المسطح المائي في وصف خط رياق",
+      "scope": "بحيرة قطّينة ونهر العاصي",
+      "summary": "يصف بادِكر طول البحيرة وعرضها واتجاه جريان العاصي عند المرور بين القصير وحمص.",
+      "related": [
+        "qattina-dam-fatio-visit-1895",
+        "homs-qusayr-kattineh-rail-station-village-1906",
+        "ryak-homs-railway-baalbek-watershed-1906",
+        "homs-hama-irrigation-and-rail-on-regional-map"
+      ],
+      "focus": "من أي خريطة أخذ دليل ١٩٠٦ أبعاد البحيرة والسد؟",
+      "question": "qattina-lake-dimensions-baedeker-rail-view-1906-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "dimensions",
+          "title": "أبعاد تقريبية بوحدة الميل",
+          "text": "يورد الدليل أن البحيرة نحو ستة أميال طولًا وثلاثة عرضًا، ويذكر سدًا بإغلاق طرفها الشمالي. وتخص الأرقام وصف الدليل في سنة طباعته.",
+          "grade": "original",
+          "refs": [
+            "baedeker-1906-homs-station-kattineh-page366"
+          ]
+        },
+        {
+          "id": "flow",
+          "title": "جريان العاصي والفتحات",
+          "text": "يتتبع النص جريان العاصي من الجنوب إلى الشمال عبر البحيرة، ويصف فتحات أسفل السد يعود منها الماء إلى مجرى النهر.",
+          "grade": "original",
+          "refs": [
+            "baedeker-1906-homs-station-kattineh-page366"
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "الموسم ومقياس سطح البحيرة",
+          "text": "يورد دليل تنوع حيوي لاحق تقديرات موسمية لسطح البحيرة. تحتاج مقارنة الأبعاد بالمساحة إلى تثبيت الموسم وحدود الحوض ومقياس الرسم.",
+          "grade": "unresolved",
+          "refs": [
+            "baedeker-1906-homs-station-kattineh-page366",
+            "kba-qattina-seasonal-reported-area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-irrigation-and-rail-on-regional-map",
+      "title": "السكة وممر الري في خريطة حمص وحماة",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "العاصي في خريطة بنية إقليمية",
+      "scope": "حمص وحماة وسهل العاصي",
+      "summary": "تجمع خريطة تقرير عن المياه بين السدود والقنوات والسكة، ما يتيح قراءة جغرافية للممر الإقليمي.",
+      "related": [
+        "homs-hama-orontes-33-yard-rail-bridge-1906",
+        "qattina-lake-dimensions-baedeker-rail-view-1906"
+      ],
+      "focus": "أين تعبر السكة مجاري الري التاريخية في سهل حمص–حماة؟",
+      "question": "homs-hama-irrigation-and-rail-on-regional-map-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "symbols",
+          "title": "علامات النهر والسكة",
+          "text": "يفرق مفتاح الخريطة بين خط السكة والطريق والقناة وأراضي الري. ويمكّن مقياس الرسم من قراءة مواضعها النسبية بين المدينتين.",
+          "grade": "original",
+          "refs": [
+            "world-bank-homs-hama-irrigation-and-rail-map"
+          ]
+        },
+        {
+          "id": "before",
+          "title": "عبور العاصي في الوصف الأقدم",
+          "text": "يذكر دليل ١٩٠٦ جسرًا بطول ٣٣ ياردة في المسير شمال حمص. وتوفر الخريطة الإقليمية مرجعًا مكانيًا، فيما يعتمد تعيين الجسر على رسم محلي أكبر مقياسًا.",
+          "grade": "corroborated",
+          "refs": [
+            "world-bank-homs-hama-irrigation-and-rail-map",
+            "baedeker-1906-homs-hama-tracks-and-tripoli-road"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "قراءة شبكة المياه على مستوى المشروع",
+          "text": "توضح الخريطة امتداد القنوات ومساحات الري الكبرى. ويُطلب مسح تفصيلي عند بحث تقاطع قناة مع خط أو مكان عبارة قرب السكة.",
+          "grade": "unresolved",
+          "refs": [
+            "world-bank-homs-hama-irrigation-and-rail-map"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-tartous-phosphate-freight-plans-1978-2001",
+      "title": "الفوسفات في خطط الشحن عبر حمص إلى طرطوس",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "مسار سلعة معدنية إلى المرفأ",
+      "scope": "مناجم الفوسفات وحمص وطرطوس",
+      "summary": "تظهر حمص عقدة بين المناجم والمرفأ في تقرير ١٩٧٨ وتعود في دراسة تأهيل مسار الشرقية سنة ٢٠٠١.",
+      "related": [
+        "homs-mahin-railway-passenger-waiting-2008",
+        "homs-grain-freight-latakia-aleppo-january-2026"
+      ],
+      "focus": "ما حجم الفوسفات الذي سُجل حمله بالقطار عبر حمص في أعوام التشغيل الأولى؟",
+      "question": "homs-tartous-phosphate-freight-plans-1978-2001-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "projection",
+          "title": "شبكة الشحن في تقييم ١٩٧٨",
+          "text": "يربط تقرير الطرق مرفأ طرطوس بحمص ومناجم الفوسفات في محور شرقي غربي. كما يصف أعمالًا جارية في خط المناجم عند مهين.",
+          "grade": "original",
+          "refs": [
+            "world-bank-third-highway-homs-rail-network-1978",
+            "world-bank-syria-mahin-phosphate-rail-plan"
+          ]
+        },
+        {
+          "id": "study",
+          "title": "مقطع طرطوس–حمص–الشرقية",
+          "text": "تدرس الوكالة اليابانية تأهيل هذا المقطع في سنة ٢٠٠١، ومراحله على خط قائم. ويصل الملخص أعمال المسار بقدرة نقل البضائع على الممر.",
+          "grade": "original",
+          "refs": [
+            "jica-2001-tartous-homs-al-sharqia-feasibility"
+          ]
+        },
+        {
+          "id": "volumes",
+          "title": "قياس تجارة السلعة",
+          "text": "توضح الوثيقتان مكان المسار ودوره المخطط. تحتاج معرفة الحصة التي وصلت بالقطار إلى مقارنة حمولة العربات بسجلات استلام المرفأ.",
+          "grade": "unresolved",
+          "refs": [
+            "world-bank-third-highway-homs-rail-network-1978",
+            "jica-2001-tartous-homs-al-sharqia-feasibility"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-tripoli-port-transfer-commerce-records",
+      "title": "من قطار حمص إلى مرفأ طرابلس في سجل التجارة",
+      "axis": "trade",
+      "also": [],
+      "period": "mandate",
+      "topic": "وسائط تسليم السلع بين البر والبحر",
+      "scope": "حمص ومحطة الميناء في طرابلس",
+      "summary": "تثبت نصوص الفرع صلته بالميناء. ويبين اختلاف أغراض المصادر ما يلزم لتتبع شحنة واحدة من داخل سورية إلى السفينة.",
+      "related": [
+        "homs-tripoli-caravan-grain-nelson-1914",
+        "tripoli-mina-homs-rail-and-port-urban-edge"
+      ],
+      "focus": "هل تحفظ المجموعات وصلًا واحدًا لحبوب حُمّلت في حمص وسُلّمت في مرفأ طرابلس؟",
+      "question": "homs-tripoli-port-transfer-commerce-records-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "commerce",
+          "title": "الحبوب في رواية نلسون",
+          "text": "يذكر نلسون الحبوب في حديثه عن صلات حمص وطرابلس بالقوافل والسكة، وهو شاهد على تسمية سلعة ومسار في كتابة قريبة من فتح الفرع.",
+          "grade": "single",
+          "refs": [
+            "nelson-homs-tripoli-caravan-and-rail-trade"
+          ]
+        },
+        {
+          "id": "port",
+          "title": "موضع استلام تمهيدًا للتحميل",
+          "text": "تقرب دراسة عمران طرابلس المحطة من النطاق المرفئي، وتحدد بطاقة الخط السكة المتصلة بحمص. يتيح الجمع تحديد مواضع البحث عن سجلات تفريغ الشحنة.",
+          "grade": "corroborated",
+          "refs": [
+            "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+            "mwnf-tripoli-railway-terminal-1911"
+          ]
+        },
+        {
+          "id": "bill",
+          "title": "حساب كلفة المسير",
+          "text": "لتتبّع شحنة تجارية تُطلب وثيقة تسمي الوزن والمحطة والمرسل وتاريخ الوصول. ويقابل قيد السكة بفاتورة المرفأ أو بيان السفينة.",
+          "grade": "unresolved",
+          "refs": [
+            "nelson-homs-tripoli-caravan-and-rail-trade",
+            "loc-syria-palestine-dhp-railways-1919"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dhp-financial-records-1921-1922-homs-network",
+      "title": "كشف نفقات الشبكة ورد السلفة لشركة دمشق–حماة",
+      "axis": "institutions",
+      "also": [],
+      "period": "mandate",
+      "topic": "مالية الشركة في المراسلات الإدارية",
+      "scope": "شبكة الشركة وفيها حمص وفرع طرابلس",
+      "summary": "يفهرس معرض بيروت كشف نفقات لسنة ١٩٢١ وقيد رد سلفة في ١٩٢٢، ويعين قيد آخر ملف إعادة نقل الخط.",
+      "related": [
+        "homs-dhp-three-lines-in-syria-palestine-guide",
+        "homs-tripoli-rail-1911"
+      ],
+      "focus": "هل فُصلت نفقات خط حمص–طرابلس عن الحساب العام للشبكة؟",
+      "question": "dhp-financial-records-1921-1922-homs-network-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "statement",
+          "title": "كشف الشبكة في أيلول ١٩٢١",
+          "text": "يسمي المعرض كشف نفقات لشبكة سورية–قيليقية مؤرخًا في ١٤ أيلول باسم إدارة السكك والأشغال العامة.",
+          "grade": "single",
+          "refs": [
+            "aub-dhp-mandate-railway-accounts-1921-1922"
+          ]
+        },
+        {
+          "id": "advance",
+          "title": "بند رد سلفة في آذار ١٩٢٢",
+          "text": "يفرد المعرض قيدًا مؤرخًا في ١٣ آذار لرد مبلغ قدمته الدولة إلى شركة دمشق–حماة. ويعرض في قيد مستقل شأن قيمة إعادة نقل خط حمص–طرابلس.",
+          "grade": "corroborated",
+          "refs": [
+            "aub-dhp-mandate-railway-accounts-1921-1922",
+            "aub-diplomatic-homs-tripoli-retrocession-1922"
+          ]
+        },
+        {
+          "id": "accounting",
+          "title": "حساب الفرع في دفاتر الشركة",
+          "text": "يحدد كل عنوان نوع الإجراء وتاريخه، ويظل استخراج المبالغ وطريقة تسجيلها على فرع حمص متعلقًا بمعاينة الصفحات المحاسبية.",
+          "grade": "unresolved",
+          "refs": [
+            "aub-dhp-mandate-railway-accounts-1921-1922",
+            "aub-diplomatic-homs-tripoli-retrocession-1922"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dhp-traction-engineer-gay-transfer-1919",
+      "title": "وظيفة مهندس الجر في شركة دمشق–حماة وامتداداتها",
+      "axis": "institutions",
+      "also": [],
+      "period": "mandate",
+      "topic": "إدارة وظائف الجر في الشبكة",
+      "scope": "بيروت وشبكة شركة دمشق–حماة المتصلة بحمص",
+      "summary": "يذكر قيد مراسلة في مطلع ١٩١٩ نقل مهندس الجر غاي إلى بيروت، ويوضح مسمى وظيفة في إدارة الشبكة.",
+      "related": [
+        "homs-dhp-three-lines-in-syria-palestine-guide",
+        "homs-ii-diesel-workshop-design-and-yard"
+      ],
+      "focus": "أي مكتب كان يتولى أعمال الجر في محطة حمص بعد الحرب العالمية الأولى؟",
+      "question": "dhp-traction-engineer-gay-transfer-1919-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "posting",
+          "title": "مراسلة ٣ كانون الثاني",
+          "text": "يعطي عنوان الوثيقة اسم غاي وصفته مهندس جر لدى شركة دمشق–حماة وامتداداتها، ويذكر بيروت جهة نقله.",
+          "grade": "single",
+          "refs": [
+            "aub-dhp-engineer-gay-beirut-transfer-1919"
+          ]
+        },
+        {
+          "id": "network",
+          "title": "نطاق الشركة بعد الحرب",
+          "text": "يدرج الدليل خطّي رياق–حمص–حلب وطرابلس–حمص ضمن مجموعة الشركة. وتنسب دراسة لاحقة إعادة الوصلة الساحلية للخدمة إلى سنة ١٩٢١، وهو سياق للبحث عن توزع أعمال الجر.",
+          "grade": "corroborated",
+          "refs": [
+            "aub-dhp-engineer-gay-beirut-transfer-1919",
+            "loc-syria-palestine-dhp-railways-1919",
+            "gremmo-tripoli-homs-rail-restoration-1921"
+          ]
+        },
+        {
+          "id": "responsibility",
+          "title": "تعيين الاختصاص في حمص",
+          "text": "تحتاج نسبة تفقد ورشة أو خط إلى مهندس بعينه إلى سجل الزيارات أو كتاب التكليف، مع ضبط حدود مكتب الجر بين الفروع.",
+          "grade": "unresolved",
+          "refs": [
+            "aub-dhp-engineer-gay-beirut-transfer-1919"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-tripoli-retrocession-price-note-february-1922",
+      "title": "مذكرة قيمة إعادة نقل خط حمص–طرابلس في شباط ١٩٢٢",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "إدارة امتياز بين تاريخ المذكرة وفهرس الملف",
+      "scope": "خط حمص–طرابلس",
+      "summary": "يعين فهرس بيروت قيد مذكرة السعر بتاريخ ٢٢ شباط، فيما يبدأ نطاق ملف الخط العام المدرج في فهرس آخر في آب من السنة نفسها.",
+      "related": [
+        "homs-tripoli-rail-1911",
+        "homs-tripoli-concession-estimate-vs-measured-route"
+      ],
+      "focus": "ما المقابل المالي المثبت في مذكرة ٢٢ شباط ١٩٢٢ وما مرحلة اعتماده؟",
+      "question": "homs-tripoli-retrocession-price-note-february-1922-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "locator",
+          "title": "المذكرة في البكرة ٨٧",
+          "text": "يؤرخ قيد المعرض المذكرة في ٢٢ شباط ١٩٢٢ ويعين موضعها في ص ٥٢ من البكرة ٨٧ ضمن سلسلة المشرق.",
+          "grade": "single",
+          "refs": [
+            "aub-diplomatic-homs-tripoli-retrocession-1922"
+          ]
+        },
+        {
+          "id": "folder",
+          "title": "النطاق الزمني للملف العام",
+          "text": "يفهرس دليل الخارجية ملف الخط العام من آب ١٩٢٢ إلى كانون الثاني ١٩٢٩. يسبق قيد المذكرة هذا النطاق ويحتاج تحقيق موضعها في السلسلة إلى النسخة المصوّرة.",
+          "grade": "corroborated",
+          "refs": [
+            "aub-diplomatic-homs-tripoli-retrocession-1922",
+            "fr-mae-homs-tripoli-general-file-1922-1929"
+          ]
+        },
+        {
+          "id": "amount",
+          "title": "السعر وإتمام النقل",
+          "text": "يعين عنوان المذكرة موضوع السعر وتاريخه. يتطلب ذكر المبلغ وشروطه ووقت النفاذ نص المذكرة ومحاضر التنفيذ.",
+          "grade": "unresolved",
+          "refs": [
+            "aub-diplomatic-homs-tripoli-retrocession-1922",
+            "fr-mae-homs-tripoli-general-file-1922-1929"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-2010-sleeper-and-trainset-passenger-day",
+      "title": "عربة النوم ورحلات ترين سيت في يوم السفر من حمص",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "اختيار وقت السفر ونوع المركبة",
+      "scope": "محطة حمص في اتجاه دمشق",
+      "summary": "تحفظ ملاحظات النشرة أسماء عربات وأوقاتًا تبين خيارات مختلفة أمام الراكب على خط واحد.",
+      "related": [
+        "homs-five-through-trains-2010-sheet",
+        "homs-hotel-and-train-arrival-baedeker-1906"
+      ],
+      "focus": "هل أمكن للمسافر الصاعد في حمص حجز عربة النوم إلى دمشق؟",
+      "question": "homs-2010-sleeper-and-trainset-passenger-day-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "sleeper",
+          "title": "القيام صباحًا في قطار يضم عربة نوم",
+          "text": "يبدأ القطار ١٧٠ من حلب الساعة ٠٣:٥٠ ويقوم من حمص عند ٠٦:٢٦. ويصف الجدول العربة في الملاحظات بعبارة «مع عربة نوم».",
+          "grade": "original",
+          "refs": [
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        },
+        {
+          "id": "units",
+          "title": "أوقات رحلات ترين سيت",
+          "text": "يسجل الجدول الوصف نفسه للقطارات ١٠ و١٢ و١٦، التي تقوم من حمص في ٠٧:٤٦ و١٢:٣٠ و١٨:٥٩ على التوالي.",
+          "grade": "original",
+          "refs": [
+            "sadaf-cfs-aleppo-damascus-2010"
+          ]
+        },
+        {
+          "id": "ticket",
+          "title": "الدرجة التي يتيحها الحجز",
+          "text": "توفر ملاحظات النشرة اسم نوع الخدمة، ويعيّن دليل ١٩٠٦ أجرة الراكب في جدول من زمن آخر. يُطلب إعلان الحجز سنة ٢٠١٠ لتوثيق فئات التذاكر يومئذ.",
+          "grade": "unresolved",
+          "refs": [
+            "sadaf-cfs-aleppo-damascus-2010",
+            "baedeker-1906-route45-homs-timetable"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tripoli-homs-matson-negative-02130-caption",
+      "title": "اسم خط طرابلس–حمص في وصف سالب ماتسون ٠٢١٣٠",
+      "axis": "memory",
+      "also": [],
+      "period": "mandate",
+      "topic": "ذاكرة فرع طرابلس في الصورة",
+      "scope": "طرابلس على خط حمص",
+      "summary": "يربط تعليق السالب قطارًا مصورًا بالفرع. وتُعرض الصورة مع قيدها لتبقى دلالة التسمية ونطاق التأريخ قابلين للتحقق.",
+      "related": [
+        "homs-matson-06174-station-clock-shelter",
+        "homs-tripoli-rail-1911"
+      ],
+      "focus": "ما أقدم طبعة مؤرخة من سالب قطار طرابلس–حمص؟",
+      "question": "tripoli-homs-matson-negative-02130-caption-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "caption",
+          "title": "التعليق واسم المكان",
+          "text": "يسجل الفهرس طرابلس ويورد وصفًا من السالب ينسب القطار إلى خط طرابلس–حمص. يحمل الملف المرقمن المعرف LC-DIG-matpc-02130.",
+          "grade": "original",
+          "refs": [
+            "loc-matson-tripoli-homs-train-02130"
+          ]
+        },
+        {
+          "id": "pair",
+          "title": "سالب المحطة وسالب الخط",
+          "text": "يظهر في سالب حمص رصيف وساعة ومظلة. ويعين سالب طرابلس قطار الفرع في وصفه، فتتيح الصورتان مدخلين مختلفين إلى تاريخ الخدمة.",
+          "grade": "corroborated",
+          "refs": [
+            "loc-matson-tripoli-homs-train-02130",
+            "loc-matson-homs-station-06174"
+          ]
+        },
+        {
+          "id": "moment",
+          "title": "نطاق التأريخ في الفهرس الأصلي",
+          "text": "يضع فهرس مكتبة الكونغرس الصورة في نطاق نحو ١٩٠٠–١٩٢٠، ويورد تقرير الفرع فتحه في حزيران ١٩١١. يفيد الحدث في مراجعة البطاقات المتسلسلة لتقريب تاريخ المشهد.",
+          "grade": "corroborated",
+          "refs": [
+            "loc-matson-tripoli-homs-train-02130",
+            "british-railways-homs-tripoli-1911"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-baba-amr-rail-workers-memory-depot",
+      "title": "مستودع بابا عمرو في ذاكرة العمل على سكك حمص",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "شهادة عمل قرب محطة البضائع",
+      "scope": "بابا عمرو وحمص الثانية",
+      "summary": "تميز شهادة مهني عن تحديث السكك بين مستودع المواد قرب بابا عمرو ومركز حمص الثانية.",
+      "related": [
+        "homs-ii-diesel-workshop-design-and-yard",
+        "homs-railway-depot-yard-heritage-record"
+      ],
+      "focus": "هل توجد صورة مؤرخة تحمل اسم مستودع المواد قرب بابا عمرو؟",
+      "question": "homs-baba-amr-rail-workers-memory-depot-evidence",
+      "batch": 9,
+      "edition": 28,
+      "sections": [
+        {
+          "id": "remembered",
+          "title": "موقع المستودع في الرواية",
+          "text": "يذكر صاحب الشهادة مستودع المواد وإدارة الآليات قرب مبنى الإشارات في بابا عمرو، ويذكر وصلة فرعية إلى محطة بضائع حمص.",
+          "grade": "single",
+          "refs": [
+            "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections"
+          ]
+        },
+        {
+          "id": "worksites",
+          "title": "المستودع ومركز التحكم",
+          "text": "يذكر النص أيضًا موقعًا آخر سمّاه مركز حمص الثانية. ويتيح سجل تصميم ورش الديزل في حمص الثانية إحالة منفصلة تساعد في مراجعة تسميات المواقع.",
+          "grade": "corroborated",
+          "refs": [
+            "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections",
+            "lengiprotrans-homs-ii-workshop-design-1980s"
+          ]
+        },
+        {
+          "id": "check",
+          "title": "حدود الصور المحفوظة",
+          "text": "يصف فهرس التراث ساحة مستودع في حمص. يتطلب ربط الصورة بمستودع الشهادة ورود بابا عمرو في وصف مستقل أو مطابقة معالم الرسم والصورة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections",
+            "syrian-heritage-homs-railway-depot"
           ]
         }
       ]
@@ -29054,7 +30616,7 @@
       "title": "أول جدول قطارات طرابلس–حمص",
       "period": "ottoman",
       "summary": "يفصل التقرير بين الامتياز واكتمال الفرع وافتتاحه.",
-      "next": "تُقابل خريطة الامتياز وجداول المسافة بعد التشغيل لتعيين نقطتي القياس وتوثيق تواريخ الإنجاز والفتح في الفرع.",
+      "next": "تُراجع خرائط الفرع وجداول مسافاته ومذكرة شباط ١٩٢٢ لتوثيق مراحل التشغيل وإعادة نقل الحقوق.",
       "status": "قيد التحقيق",
       "refs": [
         "bell-qadesh-route-1905",
@@ -29063,7 +30625,9 @@
         "british-railways-homs-tripoli-1911",
         "nantes-homs-tripoli-files",
         "british-rail-homs-tripoli-concession-projection",
-        "loc-syria-palestine-dhp-railways-1919"
+        "loc-syria-palestine-dhp-railways-1919",
+        "aub-diplomatic-homs-tripoli-retrocession-1922",
+        "fr-mae-homs-tripoli-general-file-1922-1929"
       ]
     },
     {
@@ -30864,12 +32428,13 @@
       "title": "أي وثيقتين مؤرختين تثبتان يوم التكليف ويوم بدء عمل حكومة علاء الدين الدروبي؟",
       "period": "mandate",
       "summary": "تضيف قراءة غالب العيّاشي المؤرخة في سياق ٢٦ تموز شاهدًا إلى تاريخ التكليف المنشور في ٢٧ تموز وبداية المدة في قائمة تؤرخها في ٢٥ منه.",
-      "next": "يُبحث عن صورة مرسوم التكليف والبلاغ الحكومي، ثم تُقابل حقولهما بالتواريخ الثلاثة التي توردها المصادر.",
+      "next": "يُطلب أصل الإعلان وكتاب التكليف لتوثيق تاريخ كل مرحلة من تشكيل الوزارة.",
       "status": "قيد التحقيق",
       "refs": [
         "aco-ayyashi-alaeddin-droubi-cabinet-1920",
         "alaeddin-droubi-biography",
-        "alaeddin-droubi-cabinet"
+        "alaeddin-droubi-cabinet",
+        "aco-droubi-third-cabinet-notice-25-july-1920"
       ]
     },
     {
@@ -33556,13 +35121,14 @@
       "id": "rayak-hama-authorisation-construction-service-1902-1903-evidence",
       "title": "ما تاريخ أول رحلة ركاب معلنة على القسم المار بحمص؟",
       "period": "mandate",
-      "summary": "تضع أطروحة مرمرة وصول الإنشاء إلى حماة في تموز ١٩٠٢، بينما تسند دراسة الاستثمارات بدء التشغيل إلى ١٩٠٣.",
-      "next": "تُراجع إعلانات التعرفة والجرائد قبل افتتاح الخدمة وفي أوائل ١٩٠٣ وتُحفظ تواريخ التجربة والوصول والتشغيل كل على حدة.",
+      "summary": "تُقابل مواعيد امتياز الخط وإنشائه بما نشره أندريه بريس عن تشغيل قسم رياق–حماة في ١٧ آب ١٩٠٢، وتبقى رواية ١٩٠٣ في سجل الاختلاف.",
+      "next": "يُطلب إعلان شركة الخط وتُقابل تواريخه بموعد أول ركوب منشور من محطة حمص.",
       "status": "قيد التحقيق",
       "refs": [
         "marmara-damascus-hama-rail-thesis",
         "levantine-fdi-rayak-hama-service-1903",
-        "bahiri-homs-rail-1902"
+        "bahiri-homs-rail-1902",
+        "brisse-1903-rayak-hama-service-1902"
       ]
     },
     {
@@ -33587,6 +35153,321 @@
       "refs": [
         "baedeker-1906-homs-station-kattineh-page366",
         "baedeker-1906-route45-homs-timetable"
+      ]
+    },
+    {
+      "id": "rayak-hama-service-17-august-1902-brisse-evidence",
+      "title": "متى أُعلن أول موعد لركوب القطار من حمص؟",
+      "period": "ottoman",
+      "summary": "تؤرخ صفحة من بحث أندريه بريس تشغيل قسم رياق–حماة البالغ ١٩٢ كم وتوفر شاهدًا قريبًا من الحدث.",
+      "next": "تُراجع إعلانات الشركة والصحف في آب وأيلول ١٩٠٢ ويُقابل تاريخ الإعلان بموعد أول رحلة مدرجة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "brisse-1903-rayak-hama-service-1902",
+        "bahiri-homs-rail-1902",
+        "baedeker-1906-route45-homs-timetable"
+      ]
+    },
+    {
+      "id": "homs-five-through-trains-2010-sheet-evidence",
+      "title": "ما فترة سريان مواعيد قطارات حلب–دمشق في نشرة ٢٠١٠؟",
+      "period": "recent",
+      "summary": "تنقل نشرة صدف خمسة صفوف في اتجاه حلب–دمشق وتضع ساعة القيام من حمص في عمود مستقل.",
+      "next": "يُطلب تعميم المؤسسة الذي يحمل تاريخ بدء الجدول وختمه وملاحظات التشغيل الموسمية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sadaf-cfs-aleppo-damascus-2010"
+      ]
+    },
+    {
+      "id": "homs-terminus-train-17457-2010-sheet-evidence",
+      "title": "كيف سجّل دليل التشغيل وقوف القطار ١٧٤٥٧ في سنجار؟",
+      "period": "recent",
+      "summary": "يعين جدول حلب–حمص قطارًا منفصلًا يصل إلى حمص مساءً، ويذكر سنجار في الملاحظات.",
+      "next": "تُطلب ورقة المسير المفصلة ومواعيد الاتجاه المقابل من حمص.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sadaf-cfs-aleppo-homs-17457-2010",
+        "sadaf-cfs-aleppo-damascus-2010"
+      ]
+    },
+    {
+      "id": "homs-damascus-fast-train-2001-plan-and-2010-sheet-evidence",
+      "title": "أي جزء من خطة السرعة استُعمل في النشرة الرسمية للخط؟",
+      "period": "recent",
+      "summary": "تضع دراسة الجدوى حمص وحماة في خانة محطات القطار السريع المقترح، ثم تقابل الدراسة بخدمة معلنة سنة ٢٠١٠.",
+      "next": "تُراجع تقارير التنفيذ ودليل استخدام العربات وتعليمات بدء خدمة ٢٠١٠.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jica-2001-aleppo-damascus-passenger-plan",
+        "sadaf-cfs-aleppo-damascus-2010"
+      ]
+    },
+    {
+      "id": "homs-electric-transfer-tartous-october-2016-evidence",
+      "title": "كم رحلة لمعدات الكهرباء وصلت إلى محافظة حمص بعد إعلان تشرين الأول ٢٠١٦؟",
+      "period": "recent",
+      "summary": "يسجل خبر مؤرخ في تشرين الأول ٢٠١٦ وصول قطار معدات كهربائية ويصف استقبال شحنة لاحقة.",
+      "next": "تُراجع نشرات المؤسسة والتقارير الشهرية عن وصول تلك المحولات إلى شنشار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alkhabar-tartous-homs-transformer-train-2016",
+        "alwatan-homs-shenshar-power-equipment-2016"
+      ]
+    },
+    {
+      "id": "homs-rail-lengths-comparison-2000-2024-evidence",
+      "title": "كيف عرّفت النشرات الأصلية حدود خطَي القصير وحماة؟",
+      "period": "recent",
+      "summary": "تختلف أرقام خط حلب–حماة–حمص وخط حمص–القصير بين أعوام الجدول المجمّع، ويحتاج تفسيرها إلى تعريف المقطع.",
+      "next": "يُطلب أصل جدول الأطوال مع حواشي نقاط البدء والانتهاء وتعريف أطوال التشغيل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "insightsyria-homs-rail-length-series-2000-2024",
+        "loc-syria-palestine-dhp-railways-1919"
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-homs-tripoli-carriage-departure-1910-evidence",
+      "title": "ما اليوم الميلادي الذي غادرت فيه المركبات حمص؟",
+      "period": "ottoman",
+      "summary": "يصف الأمير محمد علي مغادرة حمص في أربع مركبات ويحدد أيها تخص عبد الحميد ومن شاركه الركوب.",
+      "next": "تُقابل تواريخ الرحلة الشامية بالأخبار المعاصرة عن وصول الوفد إلى طرابلس ومغادرته حمص.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "muhammad-ali-droubi-homs-tripoli-carriages-1910",
+        "muhammad-ali-rihla-homs-railway-platform",
+        "baedeker-1906-homs-hama-tracks-and-tripoli-road",
+        "british-railways-homs-tripoli-1911"
+      ]
+    },
+    {
+      "id": "alaeddin-droubi-signed-third-cabinet-notice-1920-evidence",
+      "title": "أين توجد الطبعة الرسمية الأولى لإعلان حكومة ٢٥ تموز؟",
+      "period": "mandate",
+      "summary": "يحمل الإعلان المطبوع تاريخ ٢٥ تموز ويجمع للدروبي رئاسة الوزارة ووكالة الخارجية في سطر واحد.",
+      "next": "تُراجع الصحف الرسمية والنسخ المؤرخة من إعلان الوزارة ومحاضر المباشرة وتاريخ نفاذ التعيينات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-droubi-third-cabinet-notice-25-july-1920",
+        "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+        "alaeddin-droubi-biography"
+      ]
+    },
+    {
+      "id": "fawaz-akhras-coauthor-record-june-1985-evidence",
+      "title": "ما مدة عمل فواز الأخرس بالصفة الوظيفية المسجلة في صفحة ١٩٨٥؟",
+      "period": "modern",
+      "summary": "يقيد الفهرس الطبي أسماء الأخرس وأبوورد وجاكسون في عمل واحد، ويتيح مقارنته بعمل فواز المنشور سنة ١٩٨٢.",
+      "next": "تُقابل صفة المحاضر في الصفحة المطبوعة بدلائل المستشفيين والأوراق العلمية المؤرخة في السنتين السابقتين واللاحقتين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "pubmed-akhras-upward-jackson-1985",
+        "bmj-akhras-early-exercise-paper-1982",
+        "bmj-akhras-hospital-affiliation-1985",
+        "fawaz-akhras-syrian-memory"
+      ]
+    },
+    {
+      "id": "homs-forklos-eastern-route-survey-1929-1930-evidence",
+      "title": "من أين يبدأ خط الفرقلس في المخطط المؤرّخ ١٩٢٩–١٩٣٠؟",
+      "period": "mandate",
+      "summary": "يفهرس الأرشيف الفرنسي مقطع حمص–الفرقلس داخل ملف طريق حديدي شرقي، مع إحالة إلى خرائط وملامح طولية.",
+      "next": "تُطلب الصفحات الأولى من المخطط الطولي وتُقابل بمخطط أرض المحطة وتوسع المدينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "diplomatic-1sl500-homs-forklos-profiles-1929",
+        "baedeker-1906-homs-station-kattineh-page366"
+      ]
+    },
+    {
+      "id": "tripoli-mina-homs-rail-and-port-urban-edge-evidence",
+      "title": "كيف تغيّر حد عقار المحطة بين افتتاح الفرع وإعادة تخطيط المرفأ؟",
+      "period": "modern",
+      "summary": "تصف دراسة معمارية اندراج المحطة الطرفية للفرع وسط منطقة امتزجت فيها السكة بالمرفأ والمنشآت الصناعية.",
+      "next": "تُقابل خرائط المرفأ الأولى بالمسح العقاري وصور أماكن الدخول إلى المحطة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+        "mwnf-tripoli-railway-terminal-1911",
+        "baedeker-1906-homs-station-kattineh-page366"
+      ]
+    },
+    {
+      "id": "homs-akkari-western-rail-alignment-reconstruction-evidence",
+      "title": "أي القرى تغيّر اتصالها بمحطات الخط عند تنفيذ التحويل؟",
+      "period": "modern",
+      "summary": "يقسم سجل التصميم مشروعًا طوله ٦٢ كم إلى مقاطع تحديث وتحويل، فيبين أن إعادة عمل الخط قد تغير ممره.",
+      "next": "تُقابل خريطة المسار المنفذ بقائمة الوقوف السابقة واللاحقة وسجل تسمية القرى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "lengiprotrans-homs-akkari-reconstruction",
+        "loc-syria-palestine-dhp-railways-1919"
+      ]
+    },
+    {
+      "id": "homs-ii-diesel-workshop-design-and-yard-evidence",
+      "title": "أين تقع ورش تصميم الثمانينيات بالنسبة إلى ساحة المستودع المصوّرة؟",
+      "period": "modern",
+      "summary": "يعرف سجل المصمم مشروع ورشة للديزل في حمص الثانية. وتضيف شهادة لاحقة وظائف أخرى ضمن منشآت المنطقة.",
+      "next": "يُطلب رسم حرم حمص الثانية وصور تاريخية تحمل تسميات الأبنية وتواريخها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "lengiprotrans-homs-ii-workshop-design-1980s",
+        "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections",
+        "syrian-heritage-homs-railway-depot"
+      ]
+    },
+    {
+      "id": "tripoli-rail-terminal-architecture-survey-2019-evidence",
+      "title": "أي جزء من مجمع محطة الميناء ظاهر في أقدم صور الفرع؟",
+      "period": "recent",
+      "summary": "تقدم الدراسة المعمارية مشاهد للمحطة المهجورة وسياقها الصناعي، وتتيح سؤالًا عن أقدم أجزاء المجمع.",
+      "next": "تُراجع صور ما قبل الانتداب ومخطط المباني وتواريخ إعادة الإعمار لمقابلة الكتل الظاهرة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+        "mwnf-tripoli-railway-terminal-1911",
+        "loc-matson-homs-station-06174"
+      ]
+    },
+    {
+      "id": "homs-qattina-dam-road-survey-1923-evidence",
+      "title": "من أي طريق تاريخي كانت العربات تبلغ سد قطينة من حمص؟",
+      "period": "mandate",
+      "summary": "تحدد مقالة معاصرة وجهة العربات من حمص إلى السد، وتضيف مسافة يمكن اختبارها مقابل وصف المحطة والقرية.",
+      "next": "تُقابل خريطة النواحي من زمن المقال بصور الطرق المؤدية إلى الطرف الشمالي للسد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "persee-digue-lac-homs-survey-1923",
+        "berchem-fatio-qattina-1895-route",
+        "baedeker-1906-homs-station-kattineh-page366"
+      ]
+    },
+    {
+      "id": "qattina-lake-dimensions-baedeker-rail-view-1906-evidence",
+      "title": "من أي خريطة أخذ دليل ١٩٠٦ أبعاد البحيرة والسد؟",
+      "period": "ottoman",
+      "summary": "يصف بادِكر طول البحيرة وعرضها واتجاه جريان العاصي عند المرور بين القصير وحمص.",
+      "next": "تُراجع خرائط البحيرة الملحقة بأدلة السفر والمسوح التي سبقت الطباعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "baedeker-1906-homs-station-kattineh-page366",
+        "kba-qattina-seasonal-reported-area"
+      ]
+    },
+    {
+      "id": "homs-hama-irrigation-and-rail-on-regional-map-evidence",
+      "title": "أين تعبر السكة مجاري الري التاريخية في سهل حمص–حماة؟",
+      "period": "modern",
+      "summary": "تجمع خريطة تقرير عن المياه بين السدود والقنوات والسكة، ما يتيح قراءة جغرافية للممر الإقليمي.",
+      "next": "تُقابل رموز خريطة التقرير بخرائط الري ومسار السكك السابقة لأعمال التوسعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "world-bank-homs-hama-irrigation-and-rail-map",
+        "baedeker-1906-homs-hama-tracks-and-tripoli-road"
+      ]
+    },
+    {
+      "id": "homs-tartous-phosphate-freight-plans-1978-2001-evidence",
+      "title": "ما حجم الفوسفات الذي سُجل حمله بالقطار عبر حمص في أعوام التشغيل الأولى؟",
+      "period": "modern",
+      "summary": "تظهر حمص عقدة بين المناجم والمرفأ في تقرير ١٩٧٨ وتعود في دراسة تأهيل مسار الشرقية سنة ٢٠٠١.",
+      "next": "يُطلب جدول شحن سنوي بحسب المحطة والسلعة وسجلات استقبال الفوسفات في مرفأ طرطوس.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "world-bank-third-highway-homs-rail-network-1978",
+        "world-bank-syria-mahin-phosphate-rail-plan",
+        "jica-2001-tartous-homs-al-sharqia-feasibility"
+      ]
+    },
+    {
+      "id": "homs-tripoli-port-transfer-commerce-records-evidence",
+      "title": "هل تحفظ المجموعات وصلًا واحدًا لحبوب حُمّلت في حمص وسُلّمت في مرفأ طرابلس؟",
+      "period": "mandate",
+      "summary": "تثبت نصوص الفرع صلته بالميناء. ويبين اختلاف أغراض المصادر ما يلزم لتتبع شحنة واحدة من داخل سورية إلى السفينة.",
+      "next": "تُراجع دفاتر غرفة التجارة ووثائق شركة السكة وقوائم الصادرات بحسب السنة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nelson-homs-tripoli-caravan-and-rail-trade",
+        "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+        "mwnf-tripoli-railway-terminal-1911",
+        "loc-syria-palestine-dhp-railways-1919"
+      ]
+    },
+    {
+      "id": "dhp-financial-records-1921-1922-homs-network-evidence",
+      "title": "هل فُصلت نفقات خط حمص–طرابلس عن الحساب العام للشبكة؟",
+      "period": "mandate",
+      "summary": "يفهرس معرض بيروت كشف نفقات لسنة ١٩٢١ وقيد رد سلفة في ١٩٢٢، ويعين قيد آخر ملف إعادة نقل الخط.",
+      "next": "تُطلب صورة الكشف والملاحق، وتُراجع مسميات الفروع والحسابات في الجدول الأصلي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aub-dhp-mandate-railway-accounts-1921-1922",
+        "aub-diplomatic-homs-tripoli-retrocession-1922"
+      ]
+    },
+    {
+      "id": "dhp-traction-engineer-gay-transfer-1919-evidence",
+      "title": "أي مكتب كان يتولى أعمال الجر في محطة حمص بعد الحرب العالمية الأولى؟",
+      "period": "mandate",
+      "summary": "يذكر قيد مراسلة في مطلع ١٩١٩ نقل مهندس الجر غاي إلى بيروت، ويوضح مسمى وظيفة في إدارة الشبكة.",
+      "next": "تُراجع المراسلات الوظيفية وقوائم المهندسين ومواقع ورش الجر في بنية الشركة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aub-dhp-engineer-gay-beirut-transfer-1919",
+        "loc-syria-palestine-dhp-railways-1919",
+        "gremmo-tripoli-homs-rail-restoration-1921"
+      ]
+    },
+    {
+      "id": "homs-tripoli-retrocession-price-note-february-1922-evidence",
+      "title": "ما المقابل المالي المثبت في مذكرة ٢٢ شباط ١٩٢٢ وما مرحلة اعتماده؟",
+      "period": "mandate",
+      "summary": "يعين فهرس بيروت قيد مذكرة السعر بتاريخ ٢٢ شباط، فيما يبدأ نطاق ملف الخط العام المدرج في فهرس آخر في آب من السنة نفسها.",
+      "next": "تُطلب ص ٥٢ من البكرة ٨٧ وتُقابل بالمراسلات اللاحقة عن إقرار نقل الحقوق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aub-diplomatic-homs-tripoli-retrocession-1922",
+        "fr-mae-homs-tripoli-general-file-1922-1929"
+      ]
+    },
+    {
+      "id": "homs-2010-sleeper-and-trainset-passenger-day-evidence",
+      "title": "هل أمكن للمسافر الصاعد في حمص حجز عربة النوم إلى دمشق؟",
+      "period": "recent",
+      "summary": "تحفظ ملاحظات النشرة أسماء عربات وأوقاتًا تبين خيارات مختلفة أمام الراكب على خط واحد.",
+      "next": "تُراجع لائحة تذاكر سنة ٢٠١٠ وتعليمات بيع تذاكر عربة النوم للمسافات بين المحطات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sadaf-cfs-aleppo-damascus-2010",
+        "baedeker-1906-route45-homs-timetable"
+      ]
+    },
+    {
+      "id": "tripoli-homs-matson-negative-02130-caption-evidence",
+      "title": "ما أقدم طبعة مؤرخة من سالب قطار طرابلس–حمص؟",
+      "period": "mandate",
+      "summary": "يربط تعليق السالب قطارًا مصورًا بالفرع. وتُعرض الصورة مع قيدها لتبقى دلالة التسمية ونطاق التأريخ قابلين للتحقق.",
+      "next": "تُراجع البطاقات الزجاجية وتسلسل مجموعة ماتسون والنسخ البريدية المأخوذة من المشهد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "loc-matson-tripoli-homs-train-02130",
+        "loc-matson-homs-station-06174",
+        "british-railways-homs-tripoli-1911"
+      ]
+    },
+    {
+      "id": "homs-baba-amr-rail-workers-memory-depot-evidence",
+      "title": "هل توجد صورة مؤرخة تحمل اسم مستودع المواد قرب بابا عمرو؟",
+      "period": "modern",
+      "summary": "تميز شهادة مهني عن تحديث السكك بين مستودع المواد قرب بابا عمرو ومركز حمص الثانية.",
+      "next": "تُراجع ألبومات العاملين وتسلسل الصور والخرائط والملصقات على مبنى المستودع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections",
+        "lengiprotrans-homs-ii-workshop-design-1980s",
+        "syrian-heritage-homs-railway-depot"
       ]
     }
   ],
@@ -33725,6 +35606,11 @@
       "edition": 27,
       "count": 25,
       "notes": "بدأت دفعة محطة حمص وخطوط السفر. قوبل جدول بادِكر المصوّر وأضيف سالب ماتسون لمحطة حمص، ووثقت صلة الدروبي برحلتين وظهور اسم فواز الأخرس في محضر اجتماع سنة ١٩٨٠."
+    },
+    {
+      "edition": 28,
+      "count": 25,
+      "notes": "اكتملت دفعة محطة حمص وخطوط السفر. أضيف شاهد ١٧ آب ١٩٠٢ لتشغيل رياق–حماة، وجدولا ٢٠١٠، ومراجع فرع طرابلس، وثلاث قرائن مؤرخة إلى ملفّي الدروبي والأخرس."
     }
   ]
 }

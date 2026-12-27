@@ -276,7 +276,10 @@
       "homs-tartus-salamiya-east-west-route-ibn-hawqal",
       "homs-market-copper-figure-muqaddasi",
       "homs-scorpion-stone-and-dome-folklore",
-      "homs-seville-landscape-memory-ibn-jubayr"
+      "homs-seville-landscape-memory-ibn-jubayr",
+      "homs-forklos-eastern-route-survey-1929-1930",
+      "homs-akkari-western-rail-alignment-reconstruction",
+      "homs-rail-lengths-comparison-2000-2024"
     ],
     "sources": [
       "yaqut-homs",
@@ -645,7 +648,10 @@
       "syrmh-homs-curfew-949-streets-and-establishments",
       "ibn-hawqal-hims-transect-tartus-salamiya",
       "yaqut-hims-white-stone-scorpion-account",
-      "sheikho-jubayr-hims-seville-comparison"
+      "sheikho-jubayr-hims-seville-comparison",
+      "diplomatic-1sl500-homs-forklos-profiles-1929",
+      "lengiprotrans-homs-akkari-reconstruction",
+      "insightsyria-homs-rail-length-series-2000-2024"
     ],
     "questions": [
       "aboud-prints",
@@ -900,7 +906,10 @@
       "homs-tartus-salamiya-east-west-route-ibn-hawqal-evidence",
       "homs-market-copper-figure-muqaddasi-evidence",
       "homs-scorpion-stone-and-dome-folklore-evidence",
-      "homs-seville-landscape-memory-ibn-jubayr-evidence"
+      "homs-seville-landscape-memory-ibn-jubayr-evidence",
+      "homs-forklos-eastern-route-survey-1929-1930-evidence",
+      "homs-akkari-western-rail-alignment-reconstruction-evidence",
+      "homs-rail-lengths-comparison-2000-2024-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1069,7 +1078,8 @@
       "homs-sabaa-mill-water-inlet-questions",
       "homs-umm-raghif-mill-upper-orontes-identification",
       "homs-hama-orontes-33-yard-rail-bridge-1906",
-      "ryak-homs-railway-baalbek-watershed-1906"
+      "ryak-homs-railway-baalbek-watershed-1906",
+      "homs-hama-irrigation-and-rail-on-regional-map"
     ],
     "sources": [
       "yaqut-homs",
@@ -1110,7 +1120,8 @@
       "damascus-journal-hydraulic-mills-morphology",
       "zaharawi-orontes-banjakiya-umm-raghif-report",
       "baedeker-1906-homs-hama-tracks-and-tripoli-road",
-      "baedeker-1906-baalbek-lebweh-drainage"
+      "baedeker-1906-baalbek-lebweh-drainage",
+      "world-bank-homs-hama-irrigation-and-rail-map"
     ],
     "questions": [
       "orontes-channels",
@@ -1138,7 +1149,8 @@
       "homs-sabaa-mill-water-inlet-questions-evidence",
       "homs-umm-raghif-mill-upper-orontes-identification-evidence",
       "homs-hama-orontes-33-yard-rail-bridge-1906-evidence",
-      "ryak-homs-railway-baalbek-watershed-1906-evidence"
+      "ryak-homs-railway-baalbek-watershed-1906-evidence",
+      "homs-hama-irrigation-and-rail-on-regional-map-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1357,7 +1369,9 @@
       "qattina-early-irrigation-release-2023",
       "qattina-weekend-shore-life-2026",
       "upper-orontes-quaternary-terrace-staircase",
-      "upper-orontes-shared-water-accounting-1994-1997"
+      "upper-orontes-shared-water-accounting-1994-1997",
+      "qattina-lake-dimensions-baedeker-rail-view-1906",
+      "homs-qattina-dam-road-survey-1923"
     ],
     "sources": [
       "qattina-dam-ads",
@@ -1377,7 +1391,9 @@
       "sana-lake-qattina-weekend-visits-2026",
       "bridgland-upper-orontes-terrace-survey-2003",
       "escwa-bgr-orontes-shared-water-1994-annex",
-      "un-escwa-orontes-regional-cooperation-2021"
+      "un-escwa-orontes-regional-cooperation-2021",
+      "baedeker-1906-homs-station-kattineh-page366",
+      "persee-digue-lac-homs-survey-1923"
     ],
     "questions": [
       "qattina-dam-building-date",
@@ -1392,7 +1408,9 @@
       "qattina-early-irrigation-release-2023-evidence",
       "qattina-weekend-shore-life-2026-evidence",
       "upper-orontes-quaternary-terrace-staircase-evidence",
-      "upper-orontes-shared-water-accounting-1994-1997-evidence"
+      "upper-orontes-shared-water-accounting-1994-1997-evidence",
+      "qattina-lake-dimensions-baedeker-rail-view-1906-evidence",
+      "homs-qattina-dam-road-survey-1923-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -3408,7 +3426,12 @@
       "homs-ryak-baedeker-daily-train-schedule-1906",
       "homs-ryak-rail-fares-and-carriage-1906",
       "homs-hotel-and-train-arrival-baedeker-1906",
-      "abdulhamid-droubi-1910-station-landing-protocol"
+      "abdulhamid-droubi-1910-station-landing-protocol",
+      "rayak-hama-service-17-august-1902-brisse",
+      "homs-five-through-trains-2010-sheet",
+      "homs-terminus-train-17457-2010-sheet",
+      "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
+      "homs-2010-sleeper-and-trainset-passenger-day"
     ],
     "sources": [
       "baedeker-1906-homs-station-kattineh-page366",
@@ -3416,7 +3439,11 @@
       "wisconsin-frankl-homs-station-photo-record",
       "syrianhistory-homs-rail-station-1930-photo-caption",
       "baedeker-1906-route45-homs-timetable",
-      "muhammad-ali-rihla-homs-railway-platform"
+      "muhammad-ali-rihla-homs-railway-platform",
+      "brisse-1903-rayak-hama-service-1902",
+      "sadaf-cfs-aleppo-damascus-2010",
+      "sadaf-cfs-aleppo-homs-17457-2010",
+      "muhammad-ali-droubi-homs-tripoli-carriages-1910"
     ],
     "questions": [
       "homs-railway-station-southwest-baedeker-1906-evidence",
@@ -3425,7 +3452,85 @@
       "homs-ryak-baedeker-daily-train-schedule-1906-evidence",
       "homs-ryak-rail-fares-and-carriage-1906-evidence",
       "homs-hotel-and-train-arrival-baedeker-1906-evidence",
-      "abdulhamid-droubi-1910-station-landing-protocol-evidence"
+      "abdulhamid-droubi-1910-station-landing-protocol-evidence",
+      "rayak-hama-service-17-august-1902-brisse-evidence",
+      "homs-five-through-trains-2010-sheet-evidence",
+      "homs-terminus-train-17457-2010-sheet-evidence",
+      "abdulhamid-droubi-homs-tripoli-carriage-departure-1910-evidence",
+      "homs-2010-sleeper-and-trainset-passenger-day-evidence"
+    ]
+  },
+  {
+    "id": "homs-ii-railway-workshops",
+    "name": "ورش محطة حمص الثانية",
+    "aliases": [],
+    "kind": "موقع سكك حديدية",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يذكر سجل المصمم ورش قاطرات الديزل وتذكر شهادة مهنية مركز حمص الثانية.",
+    "precision": "ارتباط مؤسسي موثق. حدود العقار ومواقع الورش تحتاج إلى رسم مطابق.",
+    "articles": [
+      "homs-ii-diesel-workshop-design-and-yard",
+      "homs-baba-amr-rail-workers-memory-depot"
+    ],
+    "sources": [
+      "lengiprotrans-homs-ii-workshop-design-1980s",
+      "syrian-heritage-strauss-homs-ii-baba-amr-rail-recollections"
+    ],
+    "questions": [
+      "homs-ii-diesel-workshop-design-and-yard-evidence",
+      "homs-baba-amr-rail-workers-memory-depot-evidence"
+    ]
+  },
+  {
+    "id": "shenshar-railway-freight-station",
+    "name": "محطة شنشار للشحن",
+    "aliases": [],
+    "kind": "محطة سكك حديدية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يسمي تقرير شحن معدات الكهرباء شنشار في مسار النقل من طرطوس إلى حمص.",
+    "precision": "موضع مسمى في تقرير الشحن. تحديد نقطة التفريغ يحتاج إلى خريطة محطة أو سجل استلام.",
+    "articles": [
+      "homs-electric-transfer-tartous-october-2016"
+    ],
+    "sources": [
+      "alwatan-homs-shenshar-power-equipment-2016",
+      "alkhabar-tartous-homs-transformer-train-2016"
+    ],
+    "questions": [
+      "homs-electric-transfer-tartous-october-2016-evidence"
+    ]
+  },
+  {
+    "id": "tripoli-mina-railway-terminal",
+    "name": "محطة الميناء في طرابلس",
+    "aliases": [],
+    "kind": "محطة طرفية",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تحدد بطاقة التراث محطة الميناء في طرابلس طرفًا ساحليًا لخط حمص المفتتح سنة ١٩١١.",
+    "precision": "موضع المحطة وفق فهرس تراثي. موضع القاطرة المصورة على طول الخط قيد التحقيق.",
+    "articles": [
+      "tripoli-mina-homs-rail-and-port-urban-edge",
+      "tripoli-rail-terminal-architecture-survey-2019",
+      "tripoli-homs-matson-negative-02130-caption"
+    ],
+    "sources": [
+      "mwnf-tripoli-railway-terminal-1911",
+      "nasri-mansour-tripoli-rail-industrial-landscape-2019",
+      "loc-matson-tripoli-homs-train-02130"
+    ],
+    "questions": [
+      "tripoli-mina-homs-rail-and-port-urban-edge-evidence",
+      "tripoli-rail-terminal-architecture-survey-2019-evidence",
+      "tripoli-homs-matson-negative-02130-caption-evidence"
     ]
   }
 ]

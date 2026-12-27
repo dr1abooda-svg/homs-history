@@ -1895,5 +1895,115 @@
     ],
     "article": "homs-grain-freight-latakia-aleppo-january-2026",
     "question": "homs-grain-freight-latakia-aleppo-january-2026-evidence"
+  },
+  {
+    "id": "rayak-hama-line-in-service-1902-08-17",
+    "title": "بدء تشغيل قسم رياق–حماة بحسب أندريه بريس",
+    "date": "١٧ آب ١٩٠٢",
+    "iso": "1902-08-17",
+    "sort": 1902,
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "services",
+    "topic": "تأريخ بدء الخدمة",
+    "description": "يؤرخ بحث معاصر خدمة القسم، ويورد طوله عند ١٩٢ كم.",
+    "source": "brisse-1903-rayak-hama-service-1902",
+    "where": "رياق–حمص–حماة",
+    "places": [
+      "homs"
+    ],
+    "article": "rayak-hama-service-17-august-1902-brisse",
+    "question": "rayak-hama-service-17-august-1902-brisse-evidence"
+  },
+  {
+    "id": "homs-station-2010-two-travel-schedules",
+    "title": "مواعيد حمص في جدولين منشورين لسنة ٢٠١٠",
+    "date": "٢٠١٠",
+    "iso": "2010",
+    "sort": 2010,
+    "precision": "year",
+    "period": "recent",
+    "axis": "services",
+    "topic": "جدول قطار حلب–دمشق",
+    "description": "تعطي النشرة مواعيد القيام إلى دمشق، وتذكر في جدول مستقل وصول القطار ١٧٤٥٧ إلى حمص.",
+    "source": "sadaf-cfs-aleppo-damascus-2010",
+    "where": "حمص على خط حلب–دمشق",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-five-through-trains-2010-sheet",
+    "question": "homs-five-through-trains-2010-sheet-evidence"
+  },
+  {
+    "id": "homs-tripoli-line-retrocession-note-1922-02-22",
+    "title": "قيد مذكرة قيمة إعادة نقل وصلة حمص–طرابلس",
+    "date": "٢٢ شباط ١٩٢٢",
+    "iso": "1922-02-22",
+    "sort": 1922,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "administration",
+    "topic": "إدارة امتياز بين تاريخ المذكرة وفهرس الملف",
+    "description": "تعيّن بطاقة المعرض المذكرة في البكرة ٨٧ وتُبقي مقدار السعر وشروط التنفيذ قيد التحقيق.",
+    "source": "aub-diplomatic-homs-tripoli-retrocession-1922",
+    "where": "حمص وطرابلس",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-tripoli-retrocession-price-note-february-1922",
+    "question": "homs-tripoli-retrocession-price-note-february-1922-evidence"
+  },
+  {
+    "id": "tartous-homs-electric-equipment-trains-reported-2016",
+    "title": "خبر وصول قطارات معدات الكهرباء إلى حمص",
+    "date": "٢١ تشرين الأول ٢٠١٦، تاريخ الخبر",
+    "iso": "2016-10-21",
+    "sort": 2016,
+    "precision": "day",
+    "period": "recent",
+    "axis": "services",
+    "topic": "عودة شحنات مسماة",
+    "description": "يصف التقرير المؤرخ وصول شحنة محولات وأبراج من الساحل واستقبال رحلة ثانية.",
+    "source": "alkhabar-tartous-homs-transformer-train-2016",
+    "where": "طرطوس وحمص وشنشار",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-electric-transfer-tartous-october-2016",
+    "question": "homs-electric-transfer-tartous-october-2016-evidence"
+  },
+  {
+    "id": "alaeddin-droubi-third-cabinet-printed-notice-1920",
+    "title": "الإعلان المطبوع للوزارة السورية الثالثة",
+    "date": "٢٥ تموز ١٩٢٠، تاريخ الإعلان المنقول",
+    "iso": "1920-07-25",
+    "sort": 1920,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "people",
+    "topic": "علاء الدين الدروبي في الوثيقة المطبوعة",
+    "description": "ينقل جوزف صادر إعلان تشكيل الوزارة برئاسة علاء الدين الدروبي ووكالته للخارجية.",
+    "source": "aco-droubi-third-cabinet-notice-25-july-1920",
+    "where": "دمشق",
+    "places": [],
+    "article": "alaeddin-droubi-signed-third-cabinet-notice-1920",
+    "question": "alaeddin-droubi-signed-third-cabinet-notice-1920-evidence"
+  },
+  {
+    "id": "fawaz-akhras-bmj-named-role-1985",
+    "title": "نشر بحث فواز الأخرس وأبوورد وجاكسون",
+    "date": "٢٩ حزيران ١٩٨٥",
+    "iso": "1985-06-29",
+    "sort": 1985,
+    "precision": "day",
+    "period": "modern",
+    "axis": "people",
+    "topic": "استمرار التعاون البحثي لفواز الأخرس",
+    "description": "تسجل الصفحة اسم فواز الأخرس كاملًا وصفته محاضرًا في أمراض القلب.",
+    "source": "bmj-akhras-hospital-affiliation-1985",
+    "where": "لندن",
+    "places": [],
+    "article": "fawaz-akhras-coauthor-record-june-1985",
+    "question": "fawaz-akhras-coauthor-record-june-1985-evidence"
   }
 ]

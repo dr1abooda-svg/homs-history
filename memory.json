@@ -1,6 +1,26 @@
 {
   "visuals": [
     {
+      "id": "tripoli-homs-matson-train-02130",
+      "title": "قطار طرابلس–حمص في سالب ماتسون",
+      "date": "نحو ١٩٠٠–١٩٢٠، نطاق الفهرس",
+      "source": "loc-matson-tripoli-homs-train-02130",
+      "place": "tripoli-mina-railway-terminal",
+      "kind": "سالب زجاجي مجسّم",
+      "period": "mandate",
+      "note": "تظهر قاطرة بخارية وعربات في مشهد مزدوج. ويثبت وصف السالب اسم الخط.",
+      "image": {
+        "path": "assets/homs-tripoli-matson-02130.jpg",
+        "alt": "مشهد مزدوج من سالب زجاجي مجسّم يظهر قاطرة بخارية تجر عربات في أرض مفتوحة على خط طرابلس–حمص.",
+        "width": 5043,
+        "height": 3747,
+        "credit": "مجموعة ج. إريك وإديث ماتسون، مكتبة الكونغرس. LC-DIG-matpc-02130. نسخة مفتوحة من ويكيميديا.",
+        "creditUrl": "https://hdl.loc.gov/loc.pnp/matpc.02130",
+        "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats"
+      },
+      "article": "tripoli-homs-matson-negative-02130-caption"
+    },
+    {
       "id": "homs-matson-station-platform",
       "title": "رصيف محطة حمص في صورة ماتسون",
       "date": "١٨٩٨–١٩٤٦، نطاق الفهرس",
@@ -620,6 +640,24 @@
         }
       ],
       "conclusion": "تضيء الصورة مكان استخدام الساعة، ويحدد الدليل ساعات خدمة مؤرخة. تحديد رحلة الصورة يحتاج قرينة على تاريخها ووجهة قطارها."
+    },
+    {
+      "id": "matson-tripoli-homs-train-and-platform",
+      "type": "صورتان أرشيفيتان",
+      "title": "قطار الفرع ورصيف حمص في مجموعة ماتسون",
+      "items": [
+        {
+          "source": "loc-matson-tripoli-homs-train-02130",
+          "article": "tripoli-homs-matson-negative-02130-caption",
+          "detail": "يسمى خط طرابلس–حمص في وصف السالب الزجاجي للقطار."
+        },
+        {
+          "source": "loc-matson-homs-station-06174",
+          "article": "homs-matson-06174-station-clock-shelter",
+          "detail": "تظهر الساعة والمظلة على الرصيف في صورة المحطة."
+        }
+      ],
+      "conclusion": "تقود الصورة الأولى إلى وصف فرع بعينه، وتوضح الثانية عناصر رصيف المدينة. يخضع تأريخ كل سالب لبطاقته."
     }
   ]
 }

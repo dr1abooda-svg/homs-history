@@ -131,7 +131,8 @@
       "isam-homs-commerce-court-1296-101",
       "isam-homs-council-salname-1308",
       "isam-homs-council-salname-1312",
-      "muhammad-ali-rihla-homs-railway-platform"
+      "muhammad-ali-rihla-homs-railway-platform",
+      "muhammad-ali-droubi-homs-tripoli-carriages-1910"
     ],
     "places": [
       "homs",
@@ -151,7 +152,8 @@
       "abdulhamid-droubi-canal-maintenance-and-water-plan",
       "droubi-homs-trade-court-salname-1294-1296",
       "homs-abdulhamid-1891-council-name-reading",
-      "abdulhamid-droubi-1910-station-landing-protocol"
+      "abdulhamid-droubi-1910-station-landing-protocol",
+      "abdulhamid-droubi-homs-tripoli-carriage-departure-1910"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -191,7 +193,8 @@
       "droubi-basra-order-1913",
       "aco-ayyashi-alaeddin-droubi-cabinet-1920",
       "syrmh-ayyashi-droubi-official-journey-hawran-1920",
-      "icarabe-syria-timeline-droubi-1920-travel"
+      "icarabe-syria-timeline-droubi-1920-travel",
+      "aco-droubi-third-cabinet-notice-25-july-1920"
     ],
     "places": [
       "homs"
@@ -199,10 +202,12 @@
     "articles": [
       "droubi-and-homs-election",
       "alaeddin-droubi-cabinet-dates-july-1920",
-      "alaeddin-droubi-official-rail-trip-hawran-1920"
+      "alaeddin-droubi-official-rail-trip-hawran-1920",
+      "alaeddin-droubi-signed-third-cabinet-notice-1920"
     ],
     "events": [
-      "alaeddin-droubi-hawran-rail-journey-1920"
+      "alaeddin-droubi-hawran-rail-journey-1920",
+      "alaeddin-droubi-third-cabinet-printed-notice-1920"
     ],
     "links": [
       {
@@ -580,18 +585,22 @@
       "fawaz-akhras-syrian-memory",
       "jstage-akhras-rickards-qt-1981",
       "bmj-akhras-early-exercise-paper-1982",
-      "bmj-1981-abstract-f-akhras-wembley-1980"
+      "bmj-1981-abstract-f-akhras-wembley-1980",
+      "bmj-akhras-hospital-affiliation-1985",
+      "pubmed-akhras-upward-jackson-1985"
     ],
     "places": [
       "homs"
     ],
     "articles": [
       "fawaz-akhras-early-medical-publications",
-      "fawaz-akhras-wembley-meeting-1980-record"
+      "fawaz-akhras-wembley-meeting-1980-record",
+      "fawaz-akhras-coauthor-record-june-1985"
     ],
     "events": [
       "fawaz-akhras-jstage-paper-1981",
-      "fawaz-akhras-wembley-meeting-december-1980"
+      "fawaz-akhras-wembley-meeting-december-1980",
+      "fawaz-akhras-bmj-named-role-1985"
     ],
     "links": []
   },

@@ -413,6 +413,16 @@
         "kind": "record",
         "source": "syrmh-ayyashi-droubi-official-journey-hawran-1920",
         "info": "تسمي رواية العياشي علاء الدين الدروبي في زيارة الوفد الرسمي إلى حوران ويؤرخ التسلسل الزمني وفاته في ٢١ آب ١٩٢٠."
+      },
+      {
+        "kind": "record",
+        "source": "muhammad-ali-droubi-homs-tripoli-carriages-1910",
+        "info": "يذكر الأمير محمد علي أن عربة عبد الحميد الدروبي كانت الأولى بين أربع عربات غادرت حمص إلى طرابلس، ويصرّح بأنه ركب معه."
+      },
+      {
+        "kind": "record",
+        "source": "aco-droubi-third-cabinet-notice-25-july-1920",
+        "info": "يحمل الإعلان المنقول في مجموعة جوزف صادر تاريخ ٢٥ تموز ويعين علاء الدين الدروبي رئيسًا للوزارة ووكيلًا للخارجية."
       }
     ],
     "articles": [
@@ -462,7 +472,9 @@
       "mamdouh-droubi-damascus-chambers-congress-1953",
       "aoun-droubi-homs-exhibitions-2022-2026",
       "abdulhamid-droubi-1910-station-landing-protocol",
-      "alaeddin-droubi-official-rail-trip-hawran-1920"
+      "alaeddin-droubi-official-rail-trip-hawran-1920",
+      "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
+      "alaeddin-droubi-signed-third-cabinet-notice-1920"
     ],
     "see": []
   },
@@ -726,6 +738,11 @@
         "kind": "record",
         "source": "bmj-1981-abstract-f-akhras-wembley-1980",
         "info": "يسجل المحضر المطبوع اسم F Akhras في فريق بحث من لندن لاجتماع ومبلي في كانون الأول ١٩٨٠. تُقابل صيغة الاسم بسجل بحث فواز الأخرس مع ريكاردز سنة ١٩٨١."
+      },
+      {
+        "kind": "record",
+        "source": "bmj-akhras-hospital-affiliation-1985",
+        "info": "تورد الصفحة المطبوعة اسم Fawaz Akhras وصفة المحاضر في أمراض القلب تحت عنوان مستشفيي كينغز كوليدج ولويشام سنة ١٩٨٥."
       }
     ],
     "articles": [
@@ -762,7 +779,8 @@
       "tarif-akhras-hassia-sugar-refinery-2010",
       "homs-halim-akhras-imports-october-2007",
       "ghayath-akhras-ghassan-sibai-early-homs-circle",
-      "fawaz-akhras-wembley-meeting-1980-record"
+      "fawaz-akhras-wembley-meeting-1980-record",
+      "fawaz-akhras-coauthor-record-june-1985"
     ],
     "see": []
   }

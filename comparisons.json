@@ -853,5 +853,50 @@
     },
     "synthesis": "يظهر اشتراك أحد الزملاء والانتماء المؤسسي في تتبع نشاط الباحث، ويُطلب برنامج الاجتماع لتعيين مقدم العرض.",
     "followup": "fawaz-akhras-wembley-meeting-1980-record-evidence"
+  },
+  {
+    "id": "rayak-hama-brisse-1902-and-economic-study-1903",
+    "title": "تشغيل رياق–حماة في شاهد بريس ودراسة الاستثمارات",
+    "question": "متى أُعلن أول موعد لركوب القطار من حمص؟",
+    "left": {
+      "source": "brisse-1903-rayak-hama-service-1902",
+      "finding": "بحث منشور في ١٩٠٣ يجعل بدء خدمة القسم في ١٧ آب ١٩٠٢."
+    },
+    "right": {
+      "source": "levantine-fdi-rayak-hama-service-1903",
+      "finding": "تؤرخ الدراسة الاقتصادية بدء التشغيل في ١٩٠٣."
+    },
+    "synthesis": "تُفحص دلالة كل تاريخ بمطابقة الإعلان والمحطة ونوع الخدمة المقيدة.",
+    "followup": "rayak-hama-service-17-august-1902-brisse-evidence"
+  },
+  {
+    "id": "homs-2010-departure-versus-terminus",
+    "title": "القيام من حمص والوصول إليها في جدولي ٢٠١٠",
+    "question": "كيف سجّل دليل التشغيل وقوف القطار ١٧٤٥٧ في سنجار؟",
+    "left": {
+      "source": "sadaf-cfs-aleppo-damascus-2010",
+      "finding": "يعرض جدول حلب–دمشق وقت القيام من حمص."
+    },
+    "right": {
+      "source": "sadaf-cfs-aleppo-homs-17457-2010",
+      "finding": "يعرض جدول حلب–حمص وصول القطار ١٧٤٥٧ عند ١٨:١٧."
+    },
+    "synthesis": "يحفظ كل جدول وظيفة مختلفة للمحطة في رحلة بعينها.",
+    "followup": "homs-terminus-train-17457-2010-sheet-evidence"
+  },
+  {
+    "id": "tripoli-homs-retrocession-note-and-general-file",
+    "title": "مذكرة شباط وملف خط حمص–طرابلس العام",
+    "question": "ما المقابل المالي المثبت في مذكرة ٢٢ شباط ١٩٢٢ وما مرحلة اعتماده؟",
+    "left": {
+      "source": "aub-diplomatic-homs-tripoli-retrocession-1922",
+      "finding": "يعين المعرض مذكرة سعر في ٢٢ شباط ١٩٢٢."
+    },
+    "right": {
+      "source": "fr-mae-homs-tripoli-general-file-1922-1929",
+      "finding": "يبدأ نطاق الملف العام في آب ١٩٢٢."
+    },
+    "synthesis": "يسند كل قيد تاريخ وثيقة أو مجموعة وثائق. تقابل المذكرة بأوراق التنفيذ لضبط التسلسل.",
+    "followup": "homs-tripoli-retrocession-price-note-february-1922-evidence"
   }
 ]

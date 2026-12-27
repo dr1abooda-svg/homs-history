@@ -940,7 +940,10 @@
       "homs-ryak-rail-fares-and-carriage-1906",
       "homs-hotel-and-train-arrival-baedeker-1906",
       "abdulhamid-droubi-1910-station-landing-protocol",
-      "homs-railway-depot-yard-heritage-record"
+      "homs-railway-depot-yard-heritage-record",
+      "homs-five-through-trains-2010-sheet",
+      "homs-terminus-train-17457-2010-sheet",
+      "abdulhamid-droubi-homs-tripoli-carriage-departure-1910"
     ],
     "docs": [
       "baedeker-1906-homs-station-kattineh-page366",
@@ -949,14 +952,18 @@
       "syrianhistory-homs-rail-station-1930-photo-caption",
       "baedeker-1906-route45-homs-timetable",
       "muhammad-ali-rihla-homs-railway-platform",
-      "syrian-heritage-homs-railway-depot"
+      "syrian-heritage-homs-railway-depot",
+      "sadaf-cfs-aleppo-damascus-2010",
+      "sadaf-cfs-aleppo-homs-17457-2010",
+      "muhammad-ali-droubi-homs-tripoli-carriages-1910"
     ],
     "people": [
       "abdulhamid-droubi"
     ],
     "events": [
       "homs-ryak-timetable-baedeker-edition-1906",
-      "droubi-palace-visit-1910"
+      "droubi-palace-visit-1910",
+      "homs-station-2010-two-travel-schedules"
     ]
   },
   {
@@ -971,18 +978,28 @@
       "homs-dhp-three-lines-in-syria-palestine-guide",
       "homs-tripoli-rail-1911",
       "homs-tripoli-concession-estimate-vs-measured-route",
-      "homs-ryak-baedeker-daily-train-schedule-1906"
+      "homs-ryak-baedeker-daily-train-schedule-1906",
+      "rayak-hama-service-17-august-1902-brisse",
+      "homs-tripoli-retrocession-price-note-february-1922",
+      "dhp-financial-records-1921-1922-homs-network",
+      "dhp-traction-engineer-gay-transfer-1919"
     ],
     "docs": [
       "loc-syria-palestine-dhp-railways-1919",
       "british-railways-homs-tripoli-1911",
       "british-rail-homs-tripoli-concession-projection",
-      "baedeker-1906-route45-homs-timetable"
+      "baedeker-1906-route45-homs-timetable",
+      "brisse-1903-rayak-hama-service-1902",
+      "aub-diplomatic-homs-tripoli-retrocession-1922",
+      "aub-dhp-mandate-railway-accounts-1921-1922",
+      "aub-dhp-engineer-gay-beirut-transfer-1919"
     ],
     "people": [],
     "events": [
       "homs-tripoli-rail-opening",
-      "homs-ryak-timetable-baedeker-edition-1906"
+      "homs-ryak-timetable-baedeker-edition-1906",
+      "rayak-hama-line-in-service-1902-08-17",
+      "homs-tripoli-line-retrocession-note-1922-02-22"
     ]
   },
   {
@@ -991,19 +1008,26 @@
     "type": "نقل بضائع",
     "summary": "يعين خبر نقل الحبوب رحلة من مرفأ اللاذقية إلى حلب عبر حمص وحماة. ويحفظ التقرير التاريخي أخبار خطوط الشحن.",
     "places": [
-      "homs"
+      "homs",
+      "shenshar-railway-freight-station"
     ],
     "articles": [
       "homs-grain-freight-latakia-aleppo-january-2026",
-      "homs-mahin-railway-passenger-waiting-2008"
+      "homs-mahin-railway-passenger-waiting-2008",
+      "homs-electric-transfer-tartous-october-2016",
+      "homs-tartous-phosphate-freight-plans-1978-2001"
     ],
     "docs": [
       "sana-latakia-aleppo-grain-train-via-homs-2026",
-      "world-bank-syria-mahin-phosphate-rail-plan"
+      "world-bank-syria-mahin-phosphate-rail-plan",
+      "alkhabar-tartous-homs-transformer-train-2016",
+      "alwatan-homs-shenshar-power-equipment-2016",
+      "jica-2001-tartous-homs-al-sharqia-feasibility"
     ],
     "people": [],
     "events": [
-      "latakia-aleppo-grain-train-via-homs-2026"
+      "latakia-aleppo-grain-train-via-homs-2026",
+      "tartous-homs-electric-equipment-trains-reported-2016"
     ]
   }
 ]

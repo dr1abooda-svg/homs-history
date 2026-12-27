@@ -1762,6 +1762,60 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-droubi-carriage-tripoli-1910",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "يذكر الأمير محمد علي أن عربة عبد الحميد الدروبي كانت الأولى بين أربع عربات غادرت حمص إلى طرابلس، ويصرّح بأنه ركب معه.",
+      "refs": [
+        "muhammad-ali-droubi-homs-tripoli-carriages-1910",
+        "muhammad-ali-rihla-homs-railway-platform"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُقابل تواريخ الرحلة الشامية بالأخبار المعاصرة عن وصول الوفد إلى طرابلس ومغادرته حمص.",
+        "question": "abdulhamid-droubi-homs-tripoli-carriage-departure-1910-evidence",
+        "witnesses": [
+          {
+            "source": "muhammad-ali-droubi-homs-tripoli-carriages-1910",
+            "type": "original",
+            "locator": "الصورة الرقمية ١٢١، صدر وصف مغادرة حمص إلى طرابلس"
+          },
+          {
+            "source": "muhammad-ali-rihla-homs-railway-platform",
+            "type": "text",
+            "locator": "ص ٨٨ الرقمية، وصف الوصول واستقبال عبد الحميد الدروبي وقائم مقام حمص"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alaeddin-droubi-sader-announcement-1920",
+      "section": "people",
+      "profile": "alaeddin-droubi",
+      "text": "يحمل الإعلان المنقول في مجموعة جوزف صادر تاريخ ٢٥ تموز ويعين علاء الدين الدروبي رئيسًا للوزارة ووكيلًا للخارجية.",
+      "refs": [
+        "aco-droubi-third-cabinet-notice-25-july-1920",
+        "aco-ayyashi-alaeddin-droubi-cabinet-1920"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُراجع الصحف الرسمية والنسخ المؤرخة من إعلان الوزارة ومحاضر المباشرة وتاريخ نفاذ التعيينات.",
+        "question": "alaeddin-droubi-signed-third-cabinet-notice-1920-evidence",
+        "witnesses": [
+          {
+            "source": "aco-droubi-third-cabinet-notice-25-july-1920",
+            "type": "original",
+            "locator": "ص ١٤٥ المطبوعة، ١٢٨ الرقمية، العنوان وقائمة الحقائب والتوقيع"
+          },
+          {
+            "source": "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+            "type": "text",
+            "locator": "ص ١٢٦ المطبوعة، ص ١٣٢ الرقمية، قسم تأليف الوزارة الدروبية"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3012,6 +3066,39 @@
             "source": "jstage-akhras-rickards-qt-1981",
             "type": "text",
             "locator": "المجلد ٢٢، العدد ٣، ص ٣٤٥–٣٥١، DOI 10.1536/ihj.22.345"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fawaz-akhras-published-position-1985",
+      "section": "people",
+      "profile": "fawaz-akhras",
+      "text": "تورد الصفحة المطبوعة اسم Fawaz Akhras وصفة المحاضر في أمراض القلب تحت عنوان مستشفيي كينغز كوليدج ولويشام سنة ١٩٨٥.",
+      "refs": [
+        "bmj-akhras-hospital-affiliation-1985",
+        "pubmed-akhras-upward-jackson-1985",
+        "bmj-akhras-early-exercise-paper-1982"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُقابل صفة المحاضر في الصفحة المطبوعة بدلائل المستشفيين والأوراق العلمية المؤرخة في السنتين السابقتين واللاحقتين.",
+        "question": "fawaz-akhras-coauthor-record-june-1985-evidence",
+        "witnesses": [
+          {
+            "source": "bmj-akhras-hospital-affiliation-1985",
+            "type": "original",
+            "locator": "٢٩ حزيران، ص ١٩٣١ المطبوعة، خانة المؤلفين وقسم أمراض القلب أسفل العمود"
+          },
+          {
+            "source": "pubmed-akhras-upward-jackson-1985",
+            "type": "text",
+            "locator": "PMID 3924314، ٢٩ حزيران ١٩٨٥، المجلد ٢٩٠، العدد ٦٤٨٦، سطر المؤلفين"
+          },
+          {
+            "source": "bmj-akhras-early-exercise-paper-1982",
+            "type": "text",
+            "locator": "المجلد ٢٨٤، ص ١٢٩٣، العنوان وقائمة المؤلفين"
           }
         ]
       }
