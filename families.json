@@ -403,6 +403,16 @@
         "place": "homs",
         "source": "ouruba-aoun-droubi-subhi-shuaib-2022",
         "info": "وثقت العروبة معرض عون الدروبي في صالة صبحي شعيب سنة ٢٠٢٢، وسجلت سانا معرضًا له في مديرية ثقافة حمص في ٢٠٢٦."
+      },
+      {
+        "kind": "record",
+        "source": "muhammad-ali-rihla-homs-railway-platform",
+        "info": "يعيّن محمد علي في الرحلة الشامية عبد الحميد الدروبي بين مستقبليه في محطة حمص ويصف قيامه بالتعريف بالأعيان وتقديم عربة للوفد."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-ayyashi-droubi-official-journey-hawran-1920",
+        "info": "تسمي رواية العياشي علاء الدين الدروبي في زيارة الوفد الرسمي إلى حوران ويؤرخ التسلسل الزمني وفاته في ٢١ آب ١٩٢٠."
       }
     ],
     "articles": [
@@ -450,7 +460,9 @@
       "homs-mamdouh-droubi-awqaf-1947",
       "sami-droubi-jamal-atassi-fanon-1963",
       "mamdouh-droubi-damascus-chambers-congress-1953",
-      "aoun-droubi-homs-exhibitions-2022-2026"
+      "aoun-droubi-homs-exhibitions-2022-2026",
+      "abdulhamid-droubi-1910-station-landing-protocol",
+      "alaeddin-droubi-official-rail-trip-hawran-1920"
     ],
     "see": []
   },
@@ -709,6 +721,11 @@
         "place": "homs",
         "source": "syrian-book-ghassan-sibai-1954-akhras-circle",
         "info": "تذكر مقالة ابتسام عيسى غياث الأخرس في زمالة غسان السباعي. تضع الفقرة سنة ١٩٥٤ عند معرض السباعي الجماعي الأول."
+      },
+      {
+        "kind": "record",
+        "source": "bmj-1981-abstract-f-akhras-wembley-1980",
+        "info": "يسجل المحضر المطبوع اسم F Akhras في فريق بحث من لندن لاجتماع ومبلي في كانون الأول ١٩٨٠. تُقابل صيغة الاسم بسجل بحث فواز الأخرس مع ريكاردز سنة ١٩٨١."
       }
     ],
     "articles": [
@@ -744,7 +761,8 @@
       "homs-halim-akhras-import-licensing",
       "tarif-akhras-hassia-sugar-refinery-2010",
       "homs-halim-akhras-imports-october-2007",
-      "ghayath-akhras-ghassan-sibai-early-homs-circle"
+      "ghayath-akhras-ghassan-sibai-early-homs-circle",
+      "fawaz-akhras-wembley-meeting-1980-record"
     ],
     "see": []
   }

@@ -1823,5 +1823,77 @@
     ],
     "article": "homs-bayada-automatic-bakery-september-2026",
     "question": "homs-bayada-automatic-bakery-september-2026-evidence"
+  },
+  {
+    "id": "homs-ryak-timetable-baedeker-edition-1906",
+    "title": "جدول قطار حمص ورياق في طبعة بادِكر",
+    "date": "١٩٠٦",
+    "iso": "1906",
+    "sort": 1906,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "services",
+    "topic": "مواعيد الذهاب والعودة ووصلات التبديل",
+    "description": "تثبت الصفحة مواعيد الاتجاهين ووصلات رياق وأميال الطريق في دليل سفر مؤرخ.",
+    "source": "baedeker-1906-route45-homs-timetable",
+    "where": "رياق وحمص وحماة",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-ryak-baedeker-daily-train-schedule-1906",
+    "question": "homs-ryak-baedeker-daily-train-schedule-1906-evidence"
+  },
+  {
+    "id": "alaeddin-droubi-hawran-rail-journey-1920",
+    "title": "رحلة علاء الدين الدروبي ووفد حكومي إلى حوران",
+    "date": "٢١ آب ١٩٢٠",
+    "iso": "1920-08-21",
+    "sort": 1920,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "people",
+    "topic": "موضع واقعة مؤرخة في سجل علاء الدين الدروبي",
+    "description": "تؤرخ مصادر تاريخية رحلة حكومة علاء الدين الدروبي ووفاته في ذلك اليوم في حوران.",
+    "source": "icarabe-syria-timeline-droubi-1920-travel",
+    "where": "خربة غزالة، حوران",
+    "places": [],
+    "article": "alaeddin-droubi-official-rail-trip-hawran-1920",
+    "question": "alaeddin-droubi-official-rail-trip-hawran-1920-evidence"
+  },
+  {
+    "id": "fawaz-akhras-wembley-meeting-december-1980",
+    "title": "اجتماع القلب البريطاني الذي يَرِد فيه اسم فواز الأخرس",
+    "date": "كانون الأول ١٩٨٠",
+    "iso": "1980-12",
+    "sort": 1980,
+    "precision": "month",
+    "period": "modern",
+    "axis": "people",
+    "topic": "توثيق حضور بحثي من سجل نشر معاصر",
+    "description": "يحدد محضر منشور سنة ١٩٨١ يومي ٨ و٩ كانون الأول ١٩٨٠ للاجتماع، ويسمي الأخرس في أحد الأعمال المنشورة معه.",
+    "source": "bmj-1981-abstract-f-akhras-wembley-1980",
+    "where": "ومبلي، لندن",
+    "places": [],
+    "article": "fawaz-akhras-wembley-meeting-1980-record",
+    "question": "fawaz-akhras-wembley-meeting-1980-record-evidence"
+  },
+  {
+    "id": "latakia-aleppo-grain-train-via-homs-2026",
+    "title": "تسيير قطار لنقل الحبوب يمر بمحافظتي حمص وحماة",
+    "date": "٢٥ كانون الثاني ٢٠٢٦",
+    "iso": "2026-01-25",
+    "sort": 2026,
+    "precision": "day",
+    "period": "recent",
+    "axis": "trade",
+    "topic": "توثيق شحنة حبوب على محور النقل",
+    "description": "يؤرخ الخبر رحلة حبوب على المحور ويحدد المرور بحمص وحماة بصفة المحافظتين ضمن مسار الرحلة.",
+    "source": "sana-latakia-aleppo-grain-train-via-homs-2026",
+    "where": "محور اللاذقية–حلب عبر حمص وحماة",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-grain-freight-latakia-aleppo-january-2026",
+    "question": "homs-grain-freight-latakia-aleppo-january-2026-evidence"
   }
 ]

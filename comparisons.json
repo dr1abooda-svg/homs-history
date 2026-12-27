@@ -808,5 +808,50 @@
     },
     "synthesis": "يُطلب نص الوثيقة المبكرة ويُقابل بوصف المبنى لتعيين ما إذا كان كل تاريخ يخص بدء الاستعمال أو طورًا معماريًا.",
     "followup": "homs-hammam-cafe-basalt-arch-door-evidence"
+  },
+  {
+    "id": "homs-1906-platform-to-hotel-two-costs",
+    "title": "تذكرة القطار وأجرة العربة في دليل حمص",
+    "question": "هل تظهر الدرجتان والأجرتان في تذكرة أو تعرفة صادرة عن شركة الخط؟",
+    "left": {
+      "source": "baedeker-1906-route45-homs-timetable",
+      "finding": "أجرتان للقطار من رياق إلى حمص بحسب القرش والبارة."
+    },
+    "right": {
+      "source": "baedeker-1906-homs-station-kattineh-page366",
+      "finding": "أجرة عربة بين المحطة والفندق من فرنكين إلى ثلاثة بحسب فقرة الوصول."
+    },
+    "synthesis": "تثبت كل صفحة وسيلة من وسائل المسير وأجرتها بالوحدة التي استعملها الدليل.",
+    "followup": "homs-ryak-rail-fares-and-carriage-1906-evidence"
+  },
+  {
+    "id": "homs-tripoli-early-estimate-and-later-rail-measure",
+    "title": "تقدير المسافة في امتياز طرابلس وقياسها في دليل الخطوط",
+    "question": "أي نقطتين تحددان بدء القياس ونهايته في كل تقرير عن الفرع؟",
+    "left": {
+      "source": "british-rail-homs-tripoli-concession-projection",
+      "finding": "يقدر الامتياز الفرع بنحو مئة كيلومتر."
+    },
+    "right": {
+      "source": "loc-syria-palestine-dhp-railways-1919",
+      "finding": "يعطي الدليل ١٠٢ كم في حصر خطوط الشركة."
+    },
+    "synthesis": "يُسجل تقرير ثالث ٨٢ كم. تُطلب خريطة الفرع وتراجع طريقة ضبط المسافة عند الطرفين.",
+    "followup": "homs-tripoli-concession-estimate-vs-measured-route-evidence"
+  },
+  {
+    "id": "fawaz-akhras-1980-meeting-and-1981-paper",
+    "title": "فواز الأخرس بين اجتماع ومبلي والورقة العلمية",
+    "question": "هل يحفظ برنامج الاجتماع اسم مقدّم العرض من بين المؤلفين؟",
+    "left": {
+      "source": "bmj-1981-abstract-f-akhras-wembley-1980",
+      "finding": "يورد المحضر اسم F Akhras في اجتماع كانون الأول ١٩٨٠ المطبوع سنة ١٩٨١."
+    },
+    "right": {
+      "source": "jstage-akhras-rickards-qt-1981",
+      "finding": "تورد صفحة دورية يابانية الاسم الكامل والباحث ريكاردز في ١٩٨١."
+    },
+    "synthesis": "يظهر اشتراك أحد الزملاء والانتماء المؤسسي في تتبع نشاط الباحث، ويُطلب برنامج الاجتماع لتعيين مقدم العرض.",
+    "followup": "fawaz-akhras-wembley-meeting-1980-record-evidence"
   }
 ]

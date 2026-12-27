@@ -1067,7 +1067,9 @@
       "upper-orontes-shared-water-accounting-1994-1997",
       "homs-sabaa-mill-entrance-inscription-864",
       "homs-sabaa-mill-water-inlet-questions",
-      "homs-umm-raghif-mill-upper-orontes-identification"
+      "homs-umm-raghif-mill-upper-orontes-identification",
+      "homs-hama-orontes-33-yard-rail-bridge-1906",
+      "ryak-homs-railway-baalbek-watershed-1906"
     ],
     "sources": [
       "yaqut-homs",
@@ -1106,7 +1108,9 @@
       "un-escwa-orontes-regional-cooperation-2021",
       "study-sabaa-orontes-mill-inscription-864",
       "damascus-journal-hydraulic-mills-morphology",
-      "zaharawi-orontes-banjakiya-umm-raghif-report"
+      "zaharawi-orontes-banjakiya-umm-raghif-report",
+      "baedeker-1906-homs-hama-tracks-and-tripoli-road",
+      "baedeker-1906-baalbek-lebweh-drainage"
     ],
     "questions": [
       "orontes-channels",
@@ -1132,7 +1136,9 @@
       "upper-orontes-shared-water-accounting-1994-1997-evidence",
       "homs-sabaa-mill-entrance-inscription-864-evidence",
       "homs-sabaa-mill-water-inlet-questions-evidence",
-      "homs-umm-raghif-mill-upper-orontes-identification-evidence"
+      "homs-umm-raghif-mill-upper-orontes-identification-evidence",
+      "homs-hama-orontes-33-yard-rail-bridge-1906-evidence",
+      "ryak-homs-railway-baalbek-watershed-1906-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1276,15 +1282,25 @@
       "mahatta-firdaws",
       "homs-tripoli-rail-1911",
       "homs-beyond-wall-to-1946",
-      "bahiri-homs-baalbek-rail-1902"
+      "bahiri-homs-baalbek-rail-1902",
+      "homs-almahatta-quarter-1946-cartography",
+      "homs-railway-station-southwest-baedeker-1906",
+      "abdulhamid-droubi-1910-station-landing-protocol"
     ],
     "sources": [
       "sha-firdaws",
-      "british-railways-homs-tripoli-1911"
+      "british-railways-homs-tripoli-1911",
+      "homs-historical-social-almahatta-1946-map",
+      "kassouha-homs-train-station-urban-map",
+      "baedeker-1906-homs-station-kattineh-page366",
+      "muhammad-ali-rihla-homs-railway-platform"
     ],
     "questions": [
       "firdaws-location",
-      "homs-tripoli-first-timetable"
+      "homs-tripoli-first-timetable",
+      "homs-almahatta-quarter-1946-cartography-evidence",
+      "homs-railway-station-southwest-baedeker-1906-evidence",
+      "abdulhamid-droubi-1910-station-landing-protocol-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثّل الحيّ في الدليل المعاصر."
@@ -3134,18 +3150,24 @@
     "articles": [
       "homs-qusayr-subdistrict-1308-to-1950",
       "homs-rural-census-1950-village-total",
-      "homs-umm-raghif-mill-upper-orontes-identification"
+      "homs-umm-raghif-mill-upper-orontes-identification",
+      "homs-qusayr-kattineh-rail-station-village-1906",
+      "homs-bell-1905-last-hour-beside-rail"
     ],
     "sources": [
       "isam-homs-agriculture-post-and-subdistricts-1308",
       "isam-homs-land-and-qusayr-register-salname-1312",
       "syrmh-homs-villages-1950-census-tables",
-      "zaharawi-orontes-banjakiya-umm-raghif-report"
+      "zaharawi-orontes-banjakiya-umm-raghif-report",
+      "baedeker-1906-homs-station-kattineh-page366",
+      "bell-qadesh-route-1905"
     ],
     "questions": [
       "homs-qusayr-subdistrict-1308-to-1950-evidence",
       "homs-rural-census-1950-village-total-evidence",
-      "homs-umm-raghif-mill-upper-orontes-identification-evidence"
+      "homs-umm-raghif-mill-upper-orontes-identification-evidence",
+      "homs-qusayr-kattineh-rail-station-village-1906-evidence",
+      "homs-bell-1905-last-hour-beside-rail-evidence"
     ]
   },
   {
@@ -3363,6 +3385,47 @@
     ],
     "questions": [
       "homs-bayada-automatic-bakery-september-2026-evidence"
+    ]
+  },
+  {
+    "id": "homs-railway-platform-historical",
+    "name": "محطة حمص الحديدية التاريخية",
+    "aliases": [
+      "محطة القطار",
+      "Railroad station Homs"
+    ],
+    "kind": "محطة ركاب",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يصف الدليل موقع المحطة جنوب غربي عمران حمص في ١٩٠٦. وتظهر صورة ماتسون مظلة الرصيف والساعة والعربات.",
+    "precision": "دلالة مكانية من دليل مؤرّخ وصور للرصيف. حدود العقار القديم وموضع المبنى الحالي قيد المقابلة.",
+    "articles": [
+      "homs-railway-station-southwest-baedeker-1906",
+      "homs-matson-06174-station-clock-shelter",
+      "homs-station-photographs-frankl-1930-date-range",
+      "homs-ryak-baedeker-daily-train-schedule-1906",
+      "homs-ryak-rail-fares-and-carriage-1906",
+      "homs-hotel-and-train-arrival-baedeker-1906",
+      "abdulhamid-droubi-1910-station-landing-protocol"
+    ],
+    "sources": [
+      "baedeker-1906-homs-station-kattineh-page366",
+      "loc-matson-homs-station-06174",
+      "wisconsin-frankl-homs-station-photo-record",
+      "syrianhistory-homs-rail-station-1930-photo-caption",
+      "baedeker-1906-route45-homs-timetable",
+      "muhammad-ali-rihla-homs-railway-platform"
+    ],
+    "questions": [
+      "homs-railway-station-southwest-baedeker-1906-evidence",
+      "homs-matson-06174-station-clock-shelter-evidence",
+      "homs-station-photographs-frankl-1930-date-range-evidence",
+      "homs-ryak-baedeker-daily-train-schedule-1906-evidence",
+      "homs-ryak-rail-fares-and-carriage-1906-evidence",
+      "homs-hotel-and-train-arrival-baedeker-1906-evidence",
+      "abdulhamid-droubi-1910-station-landing-protocol-evidence"
     ]
   }
 ]

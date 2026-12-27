@@ -1708,6 +1708,60 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-droubi-arrival-platform-1910",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "يعيّن محمد علي في الرحلة الشامية عبد الحميد الدروبي بين مستقبليه في محطة حمص ويصف قيامه بالتعريف بالأعيان وتقديم عربة للوفد.",
+      "refs": [
+        "muhammad-ali-rihla-homs-railway-platform",
+        "droubi-palace-visit"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُطلب صحيفة معاصرة لتعيين يوم الوصول وقائمة المستقبلين على الرصيف.",
+        "question": "abdulhamid-droubi-1910-station-landing-protocol-evidence",
+        "witnesses": [
+          {
+            "source": "muhammad-ali-rihla-homs-railway-platform",
+            "type": "original",
+            "locator": "ص ٨٨ الرقمية، وصف الوصول واستقبال عبد الحميد الدروبي وقائم مقام حمص"
+          },
+          {
+            "source": "droubi-palace-visit",
+            "type": "text",
+            "locator": "فصل حمص، فقرة النزول بمحطة حمص في ص ٨٨ الرقمية والصفحات التالية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alaeddin-droubi-hawran-rail-visit-1920",
+      "section": "people",
+      "profile": "alaeddin-droubi",
+      "text": "تسمي رواية العياشي علاء الدين الدروبي في زيارة الوفد الرسمي إلى حوران ويؤرخ التسلسل الزمني وفاته في ٢١ آب ١٩٢٠.",
+      "refs": [
+        "syrmh-ayyashi-droubi-official-journey-hawran-1920",
+        "icarabe-syria-timeline-droubi-1920-travel"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يتطلب ضبط تكليف الوفد ونطاق زيارته بيانًا حكوميًا معاصرًا.",
+        "question": "alaeddin-droubi-official-rail-trip-hawran-1920-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-ayyashi-droubi-official-journey-hawran-1920",
+            "type": "text",
+            "locator": "الفقرة التي تعين محطة خربة غزالة وتاريخ ٢١ آب، والفقرة اللاحقة عن الوفد"
+          },
+          {
+            "source": "icarabe-syria-timeline-droubi-1920-travel",
+            "type": "text",
+            "locator": "الصورة ١١، قيد ٢١ آب ١٩٢٠"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2931,6 +2985,33 @@
             "source": "syrian-book-ghassan-sibai-1954-akhras-circle",
             "type": "text",
             "locator": "الصورة ٢٩٢، فقرة مشغل غسان السباعي وزملائه ومعرضه الجماعي الأول"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fawaz-akhras-wembley-conference-record-1980",
+      "section": "people",
+      "profile": "fawaz-akhras",
+      "text": "يسجل المحضر المطبوع اسم F Akhras في فريق بحث من لندن لاجتماع ومبلي في كانون الأول ١٩٨٠. تُقابل صيغة الاسم بسجل بحث فواز الأخرس مع ريكاردز سنة ١٩٨١.",
+      "refs": [
+        "bmj-1981-abstract-f-akhras-wembley-1980",
+        "jstage-akhras-rickards-qt-1981"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يُطلب برنامج الاجتماع لمعرفة من قدّم الملخص من بين أسماء المؤلفين.",
+        "question": "fawaz-akhras-wembley-meeting-1980-record-evidence",
+        "witnesses": [
+          {
+            "source": "bmj-1981-abstract-f-akhras-wembley-1980",
+            "type": "original",
+            "locator": "المجلد ٤٥ العدد ٣، ص ٣٣٦، سطر C Ilsley وF Akhras وأسماء المشاركين"
+          },
+          {
+            "source": "jstage-akhras-rickards-qt-1981",
+            "type": "text",
+            "locator": "المجلد ٢٢، العدد ٣، ص ٣٤٥–٣٥١، DOI 10.1536/ihj.22.345"
           }
         ]
       }

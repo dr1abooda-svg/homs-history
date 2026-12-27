@@ -1,6 +1,26 @@
 {
   "visuals": [
     {
+      "id": "homs-matson-station-platform",
+      "title": "رصيف محطة حمص في صورة ماتسون",
+      "date": "١٨٩٨–١٩٤٦، نطاق الفهرس",
+      "source": "loc-matson-homs-station-06174",
+      "place": "homs-railway-platform-historical",
+      "kind": "سالب زجاجي مرقمن",
+      "period": "mandate",
+      "note": "تظهر ساعة كبيرة ومظلة قرب مسافرين وعربات. لا يحمل القيد يوم التقاط الصورة.",
+      "image": {
+        "path": "assets/homs-matson-station-06174.jpg",
+        "alt": "صورة أرشيفية لركاب وعربات في محطة حمص، وعلى يمين الرصيف مظلة وساعة مثبتة على جدار المبنى.",
+        "width": 5810,
+        "height": 4291,
+        "credit": "مجموعة ج. إريك وإديث ماتسون، مكتبة الكونغرس. LC-DIG-matpc-06174. نسخة مفتوحة من ويكيميديا كومنز.",
+        "creditUrl": "https://hdl.loc.gov/loc.pnp/matpc.06174",
+        "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats"
+      },
+      "article": "homs-matson-06174-station-clock-shelter"
+    },
+    {
       "id": "matson-city",
       "title": "حمص من القلعة، الصورة A",
       "date": "نحو ١٩٠٠–١٩٢٠",
@@ -582,6 +602,24 @@
         }
       ],
       "conclusion": "تجمع الشهادتان موضع المبنى واستعمال الضفة في الزيارات. يبقى تاريخ الصورة وموضع الجلسات بدقة موضوع تحقيق."
+    },
+    {
+      "id": "homs-station-clock-and-timetable-1906",
+      "type": "صورة وجدول سفر",
+      "title": "ساعة الرصيف ومواعيد السفر المكتوبة",
+      "items": [
+        {
+          "source": "loc-matson-homs-station-06174",
+          "article": "homs-matson-06174-station-clock-shelter",
+          "detail": "يظهر السالب الساعة المثبتة قرب رصيف المحطة."
+        },
+        {
+          "source": "baedeker-1906-route45-homs-timetable",
+          "article": "homs-ryak-baedeker-daily-train-schedule-1906",
+          "detail": "يسجل دليل ١٩٠٦ مواعيد القطار بين رياق وحمص وحماة وأوقات التبديل."
+        }
+      ],
+      "conclusion": "تضيء الصورة مكان استخدام الساعة، ويحدد الدليل ساعات خدمة مؤرخة. تحديد رحلة الصورة يحتاج قرينة على تاريخها ووجهة قطارها."
     }
   ]
 }

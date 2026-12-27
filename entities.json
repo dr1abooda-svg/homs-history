@@ -130,7 +130,8 @@
       "isam-homs-commerce-court-1295-100",
       "isam-homs-commerce-court-1296-101",
       "isam-homs-council-salname-1308",
-      "isam-homs-council-salname-1312"
+      "isam-homs-council-salname-1312",
+      "muhammad-ali-rihla-homs-railway-platform"
     ],
     "places": [
       "homs",
@@ -149,7 +150,8 @@
       "homs-five-roads-fountain-droubi",
       "abdulhamid-droubi-canal-maintenance-and-water-plan",
       "droubi-homs-trade-court-salname-1294-1296",
-      "homs-abdulhamid-1891-council-name-reading"
+      "homs-abdulhamid-1891-council-name-reading",
+      "abdulhamid-droubi-1910-station-landing-protocol"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -187,16 +189,21 @@
       "alaeddin-droubi-biography",
       "alaeddin-droubi-cabinet",
       "droubi-basra-order-1913",
-      "aco-ayyashi-alaeddin-droubi-cabinet-1920"
+      "aco-ayyashi-alaeddin-droubi-cabinet-1920",
+      "syrmh-ayyashi-droubi-official-journey-hawran-1920",
+      "icarabe-syria-timeline-droubi-1920-travel"
     ],
     "places": [
       "homs"
     ],
     "articles": [
       "droubi-and-homs-election",
-      "alaeddin-droubi-cabinet-dates-july-1920"
+      "alaeddin-droubi-cabinet-dates-july-1920",
+      "alaeddin-droubi-official-rail-trip-hawran-1920"
     ],
-    "events": [],
+    "events": [
+      "alaeddin-droubi-hawran-rail-journey-1920"
+    ],
     "links": [
       {
         "to": "abdulhamid-droubi",
@@ -572,16 +579,19 @@
     "refs": [
       "fawaz-akhras-syrian-memory",
       "jstage-akhras-rickards-qt-1981",
-      "bmj-akhras-early-exercise-paper-1982"
+      "bmj-akhras-early-exercise-paper-1982",
+      "bmj-1981-abstract-f-akhras-wembley-1980"
     ],
     "places": [
       "homs"
     ],
     "articles": [
-      "fawaz-akhras-early-medical-publications"
+      "fawaz-akhras-early-medical-publications",
+      "fawaz-akhras-wembley-meeting-1980-record"
     ],
     "events": [
-      "fawaz-akhras-jstage-paper-1981"
+      "fawaz-akhras-jstage-paper-1981",
+      "fawaz-akhras-wembley-meeting-december-1980"
     ],
     "links": []
   },

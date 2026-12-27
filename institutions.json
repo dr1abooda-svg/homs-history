@@ -923,5 +923,87 @@
     ],
     "people": [],
     "events": []
+  },
+  {
+    "id": "homs-historical-rail-station",
+    "title": "محطة حمص الحديدية",
+    "type": "مؤسسة نقل وخدمة ركاب",
+    "summary": "توثق أدلة السفر مواعيد الوصول والمغادرة والأجرة، وتوضح صور المجموعة التاريخية السكة والرصيف والمظلة.",
+    "places": [
+      "homs-railway-platform-historical"
+    ],
+    "articles": [
+      "homs-railway-station-southwest-baedeker-1906",
+      "homs-matson-06174-station-clock-shelter",
+      "homs-station-photographs-frankl-1930-date-range",
+      "homs-ryak-baedeker-daily-train-schedule-1906",
+      "homs-ryak-rail-fares-and-carriage-1906",
+      "homs-hotel-and-train-arrival-baedeker-1906",
+      "abdulhamid-droubi-1910-station-landing-protocol",
+      "homs-railway-depot-yard-heritage-record"
+    ],
+    "docs": [
+      "baedeker-1906-homs-station-kattineh-page366",
+      "loc-matson-homs-station-06174",
+      "wisconsin-frankl-homs-station-photo-record",
+      "syrianhistory-homs-rail-station-1930-photo-caption",
+      "baedeker-1906-route45-homs-timetable",
+      "muhammad-ali-rihla-homs-railway-platform",
+      "syrian-heritage-homs-railway-depot"
+    ],
+    "people": [
+      "abdulhamid-droubi"
+    ],
+    "events": [
+      "homs-ryak-timetable-baedeker-edition-1906",
+      "droubi-palace-visit-1910"
+    ]
+  },
+  {
+    "id": "damascus-hama-railway-homs-links",
+    "title": "شركة دمشق–حماة وامتداداتها في حمص",
+    "type": "شركة خطوط حديدية",
+    "summary": "يدرج الدليل الشركة بين مجموعات السكك ويعين خط رياق إلى حلب وفرع طرابلس ضمن شبكتها.",
+    "places": [
+      "homs-railway-platform-historical"
+    ],
+    "articles": [
+      "homs-dhp-three-lines-in-syria-palestine-guide",
+      "homs-tripoli-rail-1911",
+      "homs-tripoli-concession-estimate-vs-measured-route",
+      "homs-ryak-baedeker-daily-train-schedule-1906"
+    ],
+    "docs": [
+      "loc-syria-palestine-dhp-railways-1919",
+      "british-railways-homs-tripoli-1911",
+      "british-rail-homs-tripoli-concession-projection",
+      "baedeker-1906-route45-homs-timetable"
+    ],
+    "people": [],
+    "events": [
+      "homs-tripoli-rail-opening",
+      "homs-ryak-timetable-baedeker-edition-1906"
+    ]
+  },
+  {
+    "id": "homs-rail-grain-and-freight-service",
+    "title": "خدمة الشحن الحديدي عبر حمص",
+    "type": "نقل بضائع",
+    "summary": "يعين خبر نقل الحبوب رحلة من مرفأ اللاذقية إلى حلب عبر حمص وحماة. ويحفظ التقرير التاريخي أخبار خطوط الشحن.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-grain-freight-latakia-aleppo-january-2026",
+      "homs-mahin-railway-passenger-waiting-2008"
+    ],
+    "docs": [
+      "sana-latakia-aleppo-grain-train-via-homs-2026",
+      "world-bank-syria-mahin-phosphate-rail-plan"
+    ],
+    "people": [],
+    "events": [
+      "latakia-aleppo-grain-train-via-homs-2026"
+    ]
   }
 ]
