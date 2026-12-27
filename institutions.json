@@ -1040,16 +1040,22 @@
     ],
     "articles": [
       "qaryatayn-mar-elian-excavations-2001-2003",
-      "qaryatayn-mar-elian-community-feast-2006"
+      "qaryatayn-mar-elian-community-feast-2006",
+      "mar-elian-qaryatayn-2004-final-field-season-report",
+      "mar-elian-qaryatayn-return-to-site-in-2022-letter"
     ],
     "docs": [
       "loosley-finneran-qaryatayn-excavation-2001-2003",
-      "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
+      "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
+      "exeter-loosley-mar-elian-final-field-season-2004",
+      "ads-dmeap-loosley-2004-monastic-project",
+      "deir-mar-musa-letter-2022-qaryatayn-reconsecration"
     ],
     "people": [],
     "events": [
       "mar-elian-qaryatayn-first-dig-report-2005",
-      "deir-mar-elian-qaryatayn-community-2006"
+      "deir-mar-elian-qaryatayn-community-2006",
+      "mar-elian-qaryatayn-final-2004-season"
     ]
   },
   {
@@ -1065,6 +1071,42 @@
     ],
     "docs": [
       "zmo-eastern-damina-carpet-workshop-homs-distribution"
+    ],
+    "people": [],
+    "events": []
+  },
+  {
+    "id": "qaryatayn-mar-elian-orthodox-church",
+    "title": "كنيسة مار إليان الناسك في القريتين",
+    "type": "كنيسة رعوية",
+    "summary": "تؤرخ بطاقة أبرشية السريان الأرثوذكس بناء الكنيسة وتكريسها بسنة ١٩٣٧.",
+    "places": [
+      "qaryatayn-orthodox-st-elian-parish"
+    ],
+    "articles": [
+      "qaryatayn-orthodox-st-elian-church-1937-and-parish"
+    ],
+    "docs": [
+      "homs-syriac-orthodox-qaryatayn-1937-parish-church"
+    ],
+    "people": [],
+    "events": [
+      "qaryatayn-orthodox-mar-elian-parish-1937"
+    ]
+  },
+  {
+    "id": "qusayr-produce-refrigerated-collection",
+    "title": "مركز الجمع والتخزين المبرد في القصير",
+    "type": "مرفق جمع إنتاج زراعي",
+    "summary": "يظهر اسم المركز في منهجية دراسة الإسكوا عن سبل العيش الزراعية في محافظة حمص.",
+    "places": [
+      "homs-qusayr-district"
+    ],
+    "articles": [
+      "qusayr-produce-cold-storage-in-escwa-fieldwork"
+    ],
+    "docs": [
+      "escwa-qusayr-cold-storage-center-survey"
     ],
     "people": [],
     "events": []

@@ -720,6 +720,24 @@
         }
       ],
       "conclusion": "يتيح الجمع بين الشهادتين دراسة انتقال المسكن والانتقال المتكرر إلى العمل في روايات متقاربة الزمن."
+    },
+    {
+      "id": "homs-1952-units-and-2025-mobility",
+      "type": "جدول إداري ورسم سكاني",
+      "title": "مواضع محافظة حمص في دليل ١٩٥٢ وفئات سكانها في ٢٠٢٥",
+      "items": [
+        {
+          "source": "aco-homs-divisions-1952-villages-farms-table",
+          "article": "homs-1952-settlements-and-outlying-farms-counts",
+          "detail": "يقسم الدليل عد المواضع إلى المدن والقرى والمزارع والأحواش."
+        },
+        {
+          "source": "iom-homs-october-2025-mobility-share-baseline",
+          "article": "homs-iom-2025-residents-displaced-and-two-return-groups",
+          "detail": "يقسم الرسم تقدير السكان بحسب وضع الإقامة والحركة."
+        }
+      ],
+      "conclusion": "يقرأ كل رسم بوحدة العد المكتوبة فيه، وتُثبت التعريفات وحدود المحافظة قبل أي مقارنة زمنية."
     }
   ]
 }

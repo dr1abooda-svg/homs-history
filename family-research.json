@@ -1878,6 +1878,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulbaqi-droubi-shabiba-1911",
+      "section": "people",
+      "profile": "abdulbaqi-droubi-shabiba-press-record",
+      "text": "تظهر صيغة عبد الباقي الدروبي وشريكه عبد الكريم صباغ في فهرس طرّازي بتاريخ ١ نيسان ١٩١١. يُطلب أصل الترويسة لتعيين الاسم الكامل وصلته بالقيد العقاري.",
+      "refs": [
+        "tarrazi-homs-alshabiba-abdulbaqi-droubi-1911",
+        "jaraid-chronology-alshabiba-homs-1911"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُراجع فهارس الدوريات العثمانية وترويسات الأعداد الأولى وقيد الترخيص، ثم يقابل الاسم بالقيد العقاري عند توفر شاهد وصل.",
+        "question": "abdulbaqi-droubi-alshabiba-1911-press-and-name-evidence",
+        "witnesses": [
+          {
+            "source": "tarrazi-homs-alshabiba-abdulbaqi-droubi-1911",
+            "type": "original",
+            "locator": "ص ٨١٥ المطبوعة والرقمية، قسم مدينة حمص، السطر الثاني «الشبيبة»"
+          },
+          {
+            "source": "jaraid-chronology-alshabiba-homs-1911",
+            "type": "text",
+            "locator": "صف ١ نيسان ١٩١١، Al-Shabība، حمص، صيغة اسمَي المنشئين"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3203,6 +3230,54 @@
             "source": "syriadirectory-tarif-morhaf-akhras-hassia-listing",
             "type": "text",
             "locator": "اسم المنشأة، حقل النشاط وموقع حسياء الصناعية في حمص"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fawaz-akhras-bhj-research-team-1984",
+      "section": "people",
+      "profile": "fawaz-akhras",
+      "text": "تورد المجلة البريطانية فواز الأخرس مع جيمس أبوورد وجون كيتس وغراهام جاكسون سنة ١٩٨٤ وتسمي مستشفيي لويشام وكينغز كوليدج.",
+      "refs": [
+        "bhj-akhras-upward-keates-jackson-1984",
+        "bmj-akhras-hospital-affiliation-1985"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُراجع فهارس المستشفيين وصفحات الأبحاث بين ١٩٨٠ و١٩٨٥ لتعيين أول ورود للجهة والصفة الوظيفية.",
+        "question": "fawaz-akhras-1984-keates-and-london-department-evidence",
+        "witnesses": [
+          {
+            "source": "bhj-akhras-upward-keates-jackson-1984",
+            "type": "original",
+            "locator": "ص ٤١٣ من المجلد ٥٢، العدد ٤، سطر الأسماء وعنوان الجهة في لندن"
+          },
+          {
+            "source": "bmj-akhras-hospital-affiliation-1985",
+            "type": "text",
+            "locator": "٢٩ حزيران، ص ١٩٣١ المطبوعة، خانة المؤلفين وقسم أمراض القلب أسفل العمود"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-with-students-1973",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "تعرف بطاقة من مجموعة محمود حماد غياث الأخرس مع الطلاب في المعرض الخامس في المتحف الوطني بدمشق في نيسان ١٩٧٣.",
+      "refs": [
+        "atassi-hammad-archive-akhras-with-students-1973"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب برنامج المتحف أو إعلان المعرض وصور شقيقة تحمل أسماء الأعمال والطلاب.",
+        "question": "ghayath-akhras-national-museum-student-exhibition-1973-evidence",
+        "witnesses": [
+          {
+            "source": "atassi-hammad-archive-akhras-with-students-1973",
+            "type": "text",
+            "locator": "صور السبعينيات، المتحف الوطني بدمشق، وصف المعرض الخامس للطلاب أسفل الصورة"
           }
         ]
       }

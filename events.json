@@ -2120,5 +2120,134 @@
     ],
     "article": "ayn-al-nasr-tall-omari-university-bus-2026",
     "question": "ayn-al-nasr-tall-omari-university-bus-2026-evidence"
+  },
+  {
+    "id": "homs-alshabiba-journal-1911-04-01",
+    "title": "صدور «الشبيبة» في حمص بحسب فهرس طرّازي",
+    "date": "١ نيسان ١٩١١",
+    "iso": "1911-04-01",
+    "sort": 1911,
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "people",
+    "topic": "اسم في صحافة حمص واسم مطابق في كشف ريفها",
+    "description": "يورد القيد اسمَي عبد الباقي الدروبي وعبد الكريم صباغ.",
+    "source": "tarrazi-homs-alshabiba-abdulbaqi-droubi-1911",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "abdulbaqi-droubi-alshabiba-1911-press-and-name",
+    "question": "abdulbaqi-droubi-alshabiba-1911-press-and-name-evidence"
+  },
+  {
+    "id": "ghayath-akhras-fifth-students-art-exhibit-1973-04",
+    "title": "غياث الأخرس في صورة المعرض الخامس للطلاب",
+    "date": "نيسان ١٩٧٣ بحسب بطاقة الصورة",
+    "iso": "1973-04",
+    "sort": 1973,
+    "precision": "month",
+    "period": "modern",
+    "axis": "people",
+    "topic": "توثيق لقاء مهني بصورة مؤرخة",
+    "description": "يسمي أرشيف محمود حماد الأخرس مع الطلاب يوم المعرض في صورة من المجموعة.",
+    "source": "atassi-hammad-archive-akhras-with-students-1973",
+    "where": "المتحف الوطني بدمشق",
+    "places": [],
+    "article": "ghayath-akhras-national-museum-student-exhibition-1973",
+    "question": "ghayath-akhras-national-museum-student-exhibition-1973-evidence"
+  },
+  {
+    "id": "fawaz-akhras-bhj-coauthor-keates-1984",
+    "title": "نشر مقال فواز الأخرس وأبوورد وكيتس وجاكسون",
+    "date": "تشرين الأول ١٩٨٤",
+    "iso": "1984-10",
+    "sort": 1984,
+    "precision": "month",
+    "period": "modern",
+    "axis": "people",
+    "topic": "تأريخ فريق الأخرس ومؤسسته البحثية",
+    "description": "تقيد الصفحة أسماء المؤلفين ومستشفيَي لويشام وكينغز كوليدج.",
+    "source": "bhj-akhras-upward-keates-jackson-1984",
+    "where": "لندن",
+    "places": [],
+    "article": "fawaz-akhras-1984-keates-and-london-department",
+    "question": "fawaz-akhras-1984-keates-and-london-department-evidence"
+  },
+  {
+    "id": "mar-elian-qaryatayn-final-2004-season",
+    "title": "موسم التنقيب الأخير في دير مار إليان",
+    "date": "كانون الأول ٢٠٠٤، تاريخ الزيارة في السجل",
+    "iso": "2004-12",
+    "sort": 2004,
+    "precision": "month",
+    "period": "recent",
+    "axis": "archaeology",
+    "topic": "آخر مواسم مشروع التنقيب في القريتين",
+    "description": "يعين القيد التقرير وملفات موسم العمل في أرشيف إكستر.",
+    "source": "exeter-loosley-mar-elian-final-field-season-2004",
+    "where": "القريتين",
+    "places": [
+      "qaryatayn-mar-elian-monastery"
+    ],
+    "article": "mar-elian-qaryatayn-2004-final-field-season-report",
+    "question": "mar-elian-qaryatayn-2004-final-field-season-report-evidence"
+  },
+  {
+    "id": "qaryatayn-orthodox-mar-elian-parish-1937",
+    "title": "سنة تكريس كنيسة مار إليان الناسك بحسب الأبرشية",
+    "date": "١٩٣٧",
+    "iso": "1937",
+    "sort": 1937,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "institutions",
+    "topic": "تاريخ مبنى رعوي ومواقع إقامة لاحقة",
+    "description": "تسجل البطاقة الكنسية سنة بناء الكنيسة وتكريسها.",
+    "source": "homs-syriac-orthodox-qaryatayn-1937-parish-church",
+    "where": "القريتين",
+    "places": [
+      "qaryatayn-orthodox-st-elian-parish"
+    ],
+    "article": "qaryatayn-orthodox-st-elian-church-1937-and-parish",
+    "question": "qaryatayn-orthodox-st-elian-church-1937-and-parish-evidence"
+  },
+  {
+    "id": "homs-mobility-share-iom-round-nine-2025",
+    "title": "تقدير فئات الحركة في حمص في الجولة التاسعة",
+    "date": "تشرين الأول ٢٠٢٥",
+    "iso": "2025-10",
+    "sort": 2025,
+    "precision": "month",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "المقيمون والنازحون والعائدون والقادمون من الخارج",
+    "description": "يقسم الرسم سكان المحافظة إلى أربع فئات حسب وضع الحركة والإقامة.",
+    "source": "iom-homs-october-2025-mobility-share-baseline",
+    "where": "محافظة حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-iom-2025-residents-displaced-and-two-return-groups",
+    "question": "homs-iom-2025-residents-displaced-and-two-return-groups-evidence"
+  },
+  {
+    "id": "bab-hud-threshold-of-memory-exhibition-2026",
+    "title": "معرض عتبة الذاكرة في منزل شمس الدين",
+    "date": "نيسان ٢٠٢٦، تاريخ التغطية",
+    "iso": "2026-04",
+    "sort": 2026,
+    "precision": "month",
+    "period": "recent",
+    "axis": "memory",
+    "topic": "توثيق البيت بالصور والموجودات",
+    "description": "تذكر التغطية عرض صور المنزل ومقتنيات عثر عليها في موقعه.",
+    "source": "sana-bab-hud-shams-al-din-memory-threshold-exhibit",
+    "where": "باب هود في حمص",
+    "places": [
+      "bab-hud-shams-al-din-house"
+    ],
+    "article": "bab-hud-house-shams-al-din-memory-threshold",
+    "question": "bab-hud-house-shams-al-din-memory-threshold-evidence"
   }
 ]

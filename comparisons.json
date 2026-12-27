@@ -943,5 +943,65 @@
     },
     "synthesis": "يطلب قيد من زمن الملكية المنسوبة لتعيين الشخص والقطعة في رواية المشرفة.",
     "followup": "droubi-name-musharrfa-oral-land-account-evidence"
+  },
+  {
+    "id": "homs-1950-village-tally-and-1952-administrative-units",
+    "title": "عدّ القرى والمزارع في وثيقتي ١٩٥٠ و١٩٥٢",
+    "question": "كيف صنّف إحصاء ١٩٥٠ المزارع والأحواش التي فصلها دليل ١٩٥٢؟",
+    "left": {
+      "source": "syrmh-homs-villages-1950-census-tables",
+      "finding": "يعرض الخبر مجموع ٣٥١ قرية للمحافظة."
+    },
+    "right": {
+      "source": "aco-homs-divisions-1952-villages-farms-table",
+      "finding": "يعرض الدليل ٣٠٨ مدن وقرى و١٥٦ مزرعة وحوشًا في عمودين."
+    },
+    "synthesis": "تحتاج المقارنة الزمنية إلى تعريفات الفئات في أصل الصحيفة والدليل الإداري.",
+    "followup": "homs-1952-settlements-and-outlying-farms-counts-evidence"
+  },
+  {
+    "id": "homs-estimated-population-2003-and-census-2004",
+    "title": "توقع ٢٠٠٣ وتعداد مدينة حمص في ٢٠٠٤",
+    "question": "ما المناطق الداخلة في نطاق حمص الحضري في تعداد ١٩٨١ وفي توقع المشروع لسنة ٢٠٠٣؟",
+    "left": {
+      "source": "world-bank-homs-1981-enumeration-2003-projection-1984",
+      "finding": "يقدر تقرير ١٩٨٤ سكان ٢٠٠٣ المتوقعين عند ٧٨٤ ألفًا."
+    },
+    "right": {
+      "source": "popstat-cbs-homs-census-hierarchy-2004",
+      "finding": "يرصد جدول ٢٠٠٤ تعدادًا منقولًا قدره ٦٥٢٬٦٠٩ للمدينة."
+    },
+    "synthesis": "يخص الرقم الأول إسقاطًا تخطيطيًا ويخص الثاني تعدادًا. يُرجع إلى تعريف الحدود قبل تفسير الفارق بينهما.",
+    "followup": "homs-urban-population-1981-enumeration-and-2003-projection-evidence"
+  },
+  {
+    "id": "homs-return-shares-and-return-conditions-different-measures",
+    "title": "وضع الحركة وظروف العودة في تقريرين",
+    "question": "ما عناصر المؤشر التي تسهم في فرق الدرجة بين القصير والرستن في هذه الجولة؟",
+    "left": {
+      "source": "iom-homs-october-2025-mobility-share-baseline",
+      "finding": "يعرض شكل تشرين الأول ٢٠٢٥ نسب فئات السكان على مستوى المحافظة."
+    },
+    "right": {
+      "source": "iom-homs-districts-conditions-of-return-round5-2026",
+      "finding": "يعطي الملحق درجات مجتمعات العودة بحسب المنطقة."
+    },
+    "synthesis": "تتعلق النسب بتركيب السكان في تاريخ معين، وتعبر الدرجات عن مقياس مركب للأوضاع.",
+    "followup": "homs-qusayr-rastan-return-conditions-index-2026-evidence"
+  },
+  {
+    "id": "tarin-water-outage-and-replacement-well",
+    "title": "عطل بئر تارين وتجريب البئر الجديدة",
+    "question": "متى دخلت بئر تارين الجديدة شبكة التوزيع بعد التجريب؟",
+    "left": {
+      "source": "alwatan-tarin-well-casing-failure-2022",
+      "finding": "يسند التقرير توقف العمل إلى عطل في إكساء البئر القديمة."
+    },
+    "right": {
+      "source": "thawra-tarin-new-water-well-depth-and-flow",
+      "finding": "يسجل خبر لاحق إتمام أعمال البئر الجديدة وتجريبها."
+    },
+    "synthesis": "تثبت الوثيقتان مرحلتين في خدمة المياه وتؤجلان تعيين انتظام الضخ إلى سجل التشغيل.",
+    "followup": "tarin-old-well-failure-and-new-well-report-evidence"
   }
 ]

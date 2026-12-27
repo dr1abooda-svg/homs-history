@@ -587,7 +587,8 @@
       "bmj-akhras-early-exercise-paper-1982",
       "bmj-1981-abstract-f-akhras-wembley-1980",
       "bmj-akhras-hospital-affiliation-1985",
-      "pubmed-akhras-upward-jackson-1985"
+      "pubmed-akhras-upward-jackson-1985",
+      "bhj-akhras-upward-keates-jackson-1984"
     ],
     "places": [
       "homs"
@@ -595,12 +596,14 @@
     "articles": [
       "fawaz-akhras-early-medical-publications",
       "fawaz-akhras-wembley-meeting-1980-record",
-      "fawaz-akhras-coauthor-record-june-1985"
+      "fawaz-akhras-coauthor-record-june-1985",
+      "fawaz-akhras-1984-keates-and-london-department"
     ],
     "events": [
       "fawaz-akhras-jstage-paper-1981",
       "fawaz-akhras-wembley-meeting-december-1980",
-      "fawaz-akhras-bmj-named-role-1985"
+      "fawaz-akhras-bmj-named-role-1985",
+      "fawaz-akhras-bhj-coauthor-keates-1984"
     ],
     "links": []
   },
@@ -1242,7 +1245,8 @@
       "artsyria-ghayath-akhras-visual-arts-workshop",
       "alwatan-ghayath-akhras-visual-arts-interview-2016",
       "atassi-syrian-art-education-ghayath-faculty-context",
-      "syrian-book-ghassan-sibai-1954-akhras-circle"
+      "syrian-book-ghassan-sibai-1954-akhras-circle",
+      "atassi-hammad-archive-akhras-with-students-1973"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1255,7 +1259,8 @@
       "ghayath-akhras-mouna-ostiwani-siwann-gallery",
       "ghayath-akhras-national-visual-arts-center",
       "ghayath-akhras-cairo-and-return-to-art-faculty",
-      "ghayath-akhras-ghassan-sibai-early-homs-circle"
+      "ghayath-akhras-ghassan-sibai-early-homs-circle",
+      "ghayath-akhras-national-museum-student-exhibition-1973"
     ],
     "places": [
       "homs",
@@ -1266,7 +1271,8 @@
       "atassi-akhras-exhibition-1993",
       "homs-group-tribute-akhras-2009",
       "london-arab-graphics-akhras-1978",
-      "ghayath-akhras-visual-center-infographic-workshop-2017"
+      "ghayath-akhras-visual-center-infographic-workshop-2017",
+      "ghayath-akhras-fifth-students-art-exhibit-1973-04"
     ],
     "links": []
   },
@@ -1809,6 +1815,31 @@
       "behjat-akhras-first-aid-list-1945-homs"
     ],
     "events": [],
+    "links": []
+  },
+  {
+    "id": "abdulbaqi-droubi-shabiba-press-record",
+    "type": "شخص",
+    "name": "عبد الباقي الدروبي في قيد الشبيبة",
+    "aliases": [
+      "عبد الباقي الدروبي"
+    ],
+    "period": "ottoman",
+    "summary": "يسميه فهرس طرّازي مع عبد الكريم صباغ في قيد مجلة «الشبيبة» في حمص سنة ١٩١١.",
+    "refs": [
+      "tarrazi-homs-alshabiba-abdulbaqi-droubi-1911",
+      "jaraid-chronology-alshabiba-homs-1911"
+    ],
+    "places": [
+      "homs"
+    ],
+    "relation": "يتطابق رسم الاسم مع اسم في قائمة الإصلاح الزراعي. تعيين الشخص الواحد يحتاج إلى قرينة أخرى.",
+    "articles": [
+      "abdulbaqi-droubi-alshabiba-1911-press-and-name"
+    ],
+    "events": [
+      "homs-alshabiba-journal-1911-04-01"
+    ],
     "links": []
   }
 ]

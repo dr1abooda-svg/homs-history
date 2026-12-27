@@ -438,6 +438,11 @@
         "kind": "record",
         "source": "zmo-musharrfa-droubi-unnamed-oral-record",
         "info": "تذكر شهادتان مدونتان سنة ١٩٨٥ فردًا غير مسمى من الدروبي في رواية عن أراضي المشرفة. بقي الاسم الشخصي والسند العقاري قيد التحقيق."
+      },
+      {
+        "kind": "record",
+        "source": "tarrazi-homs-alshabiba-abdulbaqi-droubi-1911",
+        "info": "تظهر صيغة عبد الباقي الدروبي وشريكه عبد الكريم صباغ في فهرس طرّازي بتاريخ ١ نيسان ١٩١١. يُطلب أصل الترويسة لتعيين الاسم الكامل وصلته بالقيد العقاري."
       }
     ],
     "articles": [
@@ -491,7 +496,8 @@
       "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
       "alaeddin-droubi-signed-third-cabinet-notice-1920",
       "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
-      "droubi-name-musharrfa-oral-land-account"
+      "droubi-name-musharrfa-oral-land-account",
+      "abdulbaqi-droubi-alshabiba-1911-press-and-name"
     ],
     "see": []
   },
@@ -770,6 +776,16 @@
         "kind": "record",
         "source": "syriadirectory-tarif-morhaf-akhras-hassia-listing",
         "info": "يظهر طريف ومرهف الأخرس معًا في اسم منشأة تجارة عامة في دليل يضعها في حسياء الصناعية. بقي رقم السجل وبنية الشراكة قيد التحقيق."
+      },
+      {
+        "kind": "record",
+        "source": "bhj-akhras-upward-keates-jackson-1984",
+        "info": "تورد المجلة البريطانية فواز الأخرس مع جيمس أبوورد وجون كيتس وغراهام جاكسون سنة ١٩٨٤ وتسمي مستشفيي لويشام وكينغز كوليدج."
+      },
+      {
+        "kind": "record",
+        "source": "atassi-hammad-archive-akhras-with-students-1973",
+        "info": "تعرف بطاقة من مجموعة محمود حماد غياث الأخرس مع الطلاب في المعرض الخامس في المتحف الوطني بدمشق في نيسان ١٩٧٣."
       }
     ],
     "articles": [
@@ -809,7 +825,9 @@
       "fawaz-akhras-wembley-meeting-1980-record",
       "fawaz-akhras-coauthor-record-june-1985",
       "behjat-akhras-first-aid-list-1945-homs",
-      "tarif-morhaf-akhras-hassia-enterprise-listing"
+      "tarif-morhaf-akhras-hassia-enterprise-listing",
+      "fawaz-akhras-1984-keates-and-london-department",
+      "ghayath-akhras-national-museum-student-exhibition-1973"
     ],
     "see": []
   }

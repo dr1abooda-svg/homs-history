@@ -283,7 +283,16 @@
       "homs-census-2004-city-district-governorate-units",
       "ayn-al-nasr-tall-omari-university-bus-2026",
       "homs-2014-displacement-direction-escwa-estimates",
-      "homs-farm-products-central-and-rural-wholesale-markets"
+      "homs-farm-products-central-and-rural-wholesale-markets",
+      "homs-1952-settlements-and-outlying-farms-counts",
+      "homs-urban-population-1981-enumeration-and-2003-projection",
+      "homs-iom-2025-residents-displaced-and-two-return-groups",
+      "homs-qusayr-rastan-return-conditions-index-2026",
+      "abdulbaqi-droubi-alshabiba-1911-press-and-name",
+      "fawaz-akhras-1984-keates-and-london-department",
+      "ghayath-akhras-national-museum-student-exhibition-1973",
+      "homs-outskirts-water-and-sewer-extension-plan-1984",
+      "homs-land-use-built-open-green-1988-to-2007"
     ],
     "sources": [
       "yaqut-homs",
@@ -659,7 +668,16 @@
       "popstat-cbs-homs-census-hierarchy-2004",
       "ouruba-homs-ayn-al-nasr-university-transport-2026",
       "escwa-homs-2014-displacement-origin-and-destination",
-      "escwa-homs-farm-marketing-wholesale-2019"
+      "escwa-homs-farm-marketing-wholesale-2019",
+      "aco-homs-divisions-1952-villages-farms-table",
+      "world-bank-homs-1981-enumeration-2003-projection-1984",
+      "iom-homs-october-2025-mobility-share-baseline",
+      "iom-homs-districts-conditions-of-return-round5-2026",
+      "tarrazi-homs-alshabiba-abdulbaqi-droubi-1911",
+      "bhj-akhras-upward-keates-jackson-1984",
+      "atassi-hammad-archive-akhras-with-students-1973",
+      "world-bank-homs-outskirts-sewerage-appraisal-1984",
+      "alturkmani-homs-built-and-green-areas-1988-2007"
     ],
     "questions": [
       "aboud-prints",
@@ -921,7 +939,16 @@
       "homs-census-2004-city-district-governorate-units-evidence",
       "ayn-al-nasr-tall-omari-university-bus-2026-evidence",
       "homs-2014-displacement-direction-escwa-estimates-evidence",
-      "homs-farm-products-central-and-rural-wholesale-markets-evidence"
+      "homs-farm-products-central-and-rural-wholesale-markets-evidence",
+      "homs-1952-settlements-and-outlying-farms-counts-evidence",
+      "homs-urban-population-1981-enumeration-and-2003-projection-evidence",
+      "homs-iom-2025-residents-displaced-and-two-return-groups-evidence",
+      "homs-qusayr-rastan-return-conditions-index-2026-evidence",
+      "abdulbaqi-droubi-alshabiba-1911-press-and-name-evidence",
+      "fawaz-akhras-1984-keates-and-london-department-evidence",
+      "ghayath-akhras-national-museum-student-exhibition-1973-evidence",
+      "homs-outskirts-water-and-sewer-extension-plan-1984-evidence",
+      "homs-land-use-built-open-green-1988-to-2007-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1094,7 +1121,9 @@
       "homs-umm-raghif-mill-upper-orontes-identification",
       "homs-hama-orontes-33-yard-rail-bridge-1906",
       "ryak-homs-railway-baalbek-watershed-1906",
-      "homs-hama-irrigation-and-rail-on-regional-map"
+      "homs-hama-irrigation-and-rail-on-regional-map",
+      "homs-hama-rail-stops-and-villages-1906",
+      "homs-upper-orontes-basalt-survey-cairns-and-fields"
     ],
     "sources": [
       "yaqut-homs",
@@ -1136,7 +1165,8 @@
       "zaharawi-orontes-banjakiya-umm-raghif-report",
       "baedeker-1906-homs-hama-tracks-and-tripoli-road",
       "baedeker-1906-baalbek-lebweh-drainage",
-      "world-bank-homs-hama-irrigation-and-rail-map"
+      "world-bank-homs-hama-irrigation-and-rail-map",
+      "durham-upper-orontes-homs-landscape-survey-2005"
     ],
     "questions": [
       "orontes-channels",
@@ -1165,7 +1195,9 @@
       "homs-umm-raghif-mill-upper-orontes-identification-evidence",
       "homs-hama-orontes-33-yard-rail-bridge-1906-evidence",
       "ryak-homs-railway-baalbek-watershed-1906-evidence",
-      "homs-hama-irrigation-and-rail-on-regional-map-evidence"
+      "homs-hama-irrigation-and-rail-on-regional-map-evidence",
+      "homs-hama-rail-stops-and-villages-1906-evidence",
+      "homs-upper-orontes-basalt-survey-cairns-and-fields-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1575,21 +1607,24 @@
       "homs-scientific-school-bab-hud-petition-site-1912",
       "homs-salam-bakery-bab-hud-frontage",
       "homs-salam-bakery-workshop-and-window",
-      "homs-bab-hud-bread-ratl-memory"
+      "homs-bab-hud-bread-ratl-memory",
+      "bab-hud-house-shams-al-din-memory-threshold"
     ],
     "sources": [
       "sana-bab-hud-walk",
       "homs-gates-schematic-2017",
       "syrmh-homs-scientific-school-elders-1912",
       "ottoman-homs-scientific-school-1914",
-      "syria-tv-sawah-bab-hud-salam-bakery"
+      "syria-tv-sawah-bab-hud-salam-bakery",
+      "sana-bab-hud-shams-al-din-memory-threshold-exhibit"
     ],
     "questions": [
       "homs-hud-dreib-place-names",
       "homs-scientific-school-bab-hud-petition-site-1912-evidence",
       "homs-salam-bakery-bab-hud-frontage-evidence",
       "homs-salam-bakery-workshop-and-window-evidence",
-      "homs-bab-hud-bread-ratl-memory-evidence"
+      "homs-bab-hud-bread-ratl-memory-evidence",
+      "bab-hud-house-shams-al-din-memory-threshold-evidence"
     ]
   },
   {
@@ -1920,14 +1955,17 @@
     "description": "قناة في تاريخ تزويد حمص بالمياه، تحتفظ دراستها بمقابلة صورتين.",
     "precision": "تعيين في صور ودراسة. بقي خط المجرى على المخطط مطلوبًا.",
     "articles": [
-      "homs-mujahidiya-canal-photo-sequence"
+      "homs-mujahidiya-canal-photo-sequence",
+      "homs-makki-mujahidiya-opening-season"
     ],
     "sources": [
       "getty-old-homs-emesa-orontes",
-      "orontes-atlas-homs-irrigation"
+      "orontes-atlas-homs-irrigation",
+      "reilly-makki-mujahidiya-season-cycle"
     ],
     "questions": [
-      "homs-mujahidiya-canal-photo-sequence-evidence"
+      "homs-mujahidiya-canal-photo-sequence-evidence",
+      "homs-makki-mujahidiya-opening-season-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -3185,7 +3223,10 @@
       "homs-rural-census-1950-village-total",
       "homs-umm-raghif-mill-upper-orontes-identification",
       "homs-qusayr-kattineh-rail-station-village-1906",
-      "homs-bell-1905-last-hour-beside-rail"
+      "homs-bell-1905-last-hour-beside-rail",
+      "homs-milk-collectors-from-farms-to-dairy-2019",
+      "qusayr-produce-cold-storage-in-escwa-fieldwork",
+      "homs-qusayr-rastan-return-conditions-index-2026"
     ],
     "sources": [
       "isam-homs-agriculture-post-and-subdistricts-1308",
@@ -3193,14 +3234,20 @@
       "syrmh-homs-villages-1950-census-tables",
       "zaharawi-orontes-banjakiya-umm-raghif-report",
       "baedeker-1906-homs-station-kattineh-page366",
-      "bell-qadesh-route-1905"
+      "bell-qadesh-route-1905",
+      "escwa-homs-milk-collectors-marketing-2019",
+      "escwa-qusayr-cold-storage-center-survey",
+      "iom-homs-districts-conditions-of-return-round5-2026"
     ],
     "questions": [
       "homs-qusayr-subdistrict-1308-to-1950-evidence",
       "homs-rural-census-1950-village-total-evidence",
       "homs-umm-raghif-mill-upper-orontes-identification-evidence",
       "homs-qusayr-kattineh-rail-station-village-1906-evidence",
-      "homs-bell-1905-last-hour-beside-rail-evidence"
+      "homs-bell-1905-last-hour-beside-rail-evidence",
+      "homs-milk-collectors-from-farms-to-dairy-2019-evidence",
+      "qusayr-produce-cold-storage-in-escwa-fieldwork-evidence",
+      "homs-qusayr-rastan-return-conditions-index-2026-evidence"
     ]
   },
   {
@@ -3222,7 +3269,10 @@
       "homs-subdistricts-1904",
       "qaryatayn-mar-elian-excavations-2001-2003",
       "qaryatayn-mar-elian-community-feast-2006",
-      "qaryatayn-palmyra-unpaved-roads-homs-1950"
+      "qaryatayn-palmyra-unpaved-roads-homs-1950",
+      "qaryatayn-1952-head-village-and-admin-dependencies",
+      "qaryatayn-orthodox-st-elian-church-1937-and-parish",
+      "wasfi-zakariyya-manatir-villages-and-seasonal-mobility"
     ],
     "sources": [
       "syrmh-qaryatayn-jisr-governor-swap-correction-1925",
@@ -3230,7 +3280,10 @@
       "syrmh-homs-villages-1950-census-tables",
       "ottoman-homs-two-subdistricts-1904",
       "loosley-finneran-qaryatayn-excavation-2001-2003",
-      "deirmarmusa-mar-elian-qaryatayn-community-feast-2006"
+      "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
+      "aco-homs-qaryatayn-1952-admin-villages-and-dependencies",
+      "homs-syriac-orthodox-qaryatayn-1937-parish-church",
+      "aco-wasfi-zakariyya-homs-manatir-settlements-mobility"
     ],
     "questions": [
       "qaryatayn-district-office-swap-1925-1926-evidence",
@@ -3238,7 +3291,10 @@
       "homs-census-1904-coverage",
       "qaryatayn-mar-elian-excavations-2001-2003-evidence",
       "qaryatayn-mar-elian-community-feast-2006-evidence",
-      "qaryatayn-palmyra-unpaved-roads-homs-1950-evidence"
+      "qaryatayn-palmyra-unpaved-roads-homs-1950-evidence",
+      "qaryatayn-1952-head-village-and-admin-dependencies-evidence",
+      "qaryatayn-orthodox-st-elian-church-1937-and-parish-evidence",
+      "wasfi-zakariyya-manatir-villages-and-seasonal-mobility-evidence"
     ]
   },
   {
@@ -3543,17 +3599,25 @@
     "articles": [
       "tripoli-mina-homs-rail-and-port-urban-edge",
       "tripoli-rail-terminal-architecture-survey-2019",
-      "tripoli-homs-matson-negative-02130-caption"
+      "tripoli-homs-matson-negative-02130-caption",
+      "tripoli-mina-homs-line-station-centenary-2011",
+      "homs-tripoli-port-transfer-commerce-records",
+      "homs-tripoli-retrocession-price-note-february-1922"
     ],
     "sources": [
       "mwnf-tripoli-railway-terminal-1911",
       "nasri-mansour-tripoli-rail-industrial-landscape-2019",
-      "loc-matson-tripoli-homs-train-02130"
+      "loc-matson-tripoli-homs-train-02130",
+      "mina-municipality-station-centenary-2011",
+      "aub-diplomatic-homs-tripoli-retrocession-1922"
     ],
     "questions": [
       "tripoli-mina-homs-rail-and-port-urban-edge-evidence",
       "tripoli-rail-terminal-architecture-survey-2019-evidence",
-      "tripoli-homs-matson-negative-02130-caption-evidence"
+      "tripoli-homs-matson-negative-02130-caption-evidence",
+      "tripoli-mina-homs-line-station-centenary-2011-evidence",
+      "homs-tripoli-port-transfer-commerce-records-evidence",
+      "homs-tripoli-retrocession-price-note-february-1922-evidence"
     ]
   },
   {
@@ -3572,16 +3636,19 @@
     "articles": [
       "deir-baalba-homs-residence-kanaan-1985",
       "deir-baalba-school-stages-kanaan-1985",
-      "deir-baalba-mud-houses-and-roof-repair-1985"
+      "deir-baalba-mud-houses-and-roof-repair-1985",
+      "homs-deir-baalba-farmer-credit-from-city-merchants"
     ],
     "sources": [
       "zmo-diab-kanaan-deir-baalba-interview-1985",
-      "aita-homs-incorporated-villages-historical-social-2021"
+      "aita-homs-incorporated-villages-historical-social-2021",
+      "zmo-deir-baalba-farmers-city-merchants-credit"
     ],
     "questions": [
       "deir-baalba-homs-residence-kanaan-1985-evidence",
       "deir-baalba-school-stages-kanaan-1985-evidence",
-      "deir-baalba-mud-houses-and-roof-repair-1985-evidence"
+      "deir-baalba-mud-houses-and-roof-repair-1985-evidence",
+      "homs-deir-baalba-farmer-credit-from-city-merchants-evidence"
     ]
   },
   {
@@ -3599,15 +3666,21 @@
     "precision": "موضع مسمى في الشهادة. طريق النقل ومكان الوقوف قيد المقابلة.",
     "articles": [
       "eastern-damina-workday-commute-and-residence",
-      "eastern-damina-carpet-sales-through-homs-directorate"
+      "eastern-damina-carpet-sales-through-homs-directorate",
+      "eastern-damina-internal-roads-and-connection-to-homs",
+      "eastern-damina-village-core-and-southeast-building"
     ],
     "sources": [
       "zmo-eastern-damina-daily-commute-account",
-      "zmo-eastern-damina-carpet-workshop-homs-distribution"
+      "zmo-eastern-damina-carpet-workshop-homs-distribution",
+      "zmo-eastern-damina-roads-vehicles-page77",
+      "zmo-eastern-damina-built-form-southeast-page75"
     ],
     "questions": [
       "eastern-damina-workday-commute-and-residence-evidence",
-      "eastern-damina-carpet-sales-through-homs-directorate-evidence"
+      "eastern-damina-carpet-sales-through-homs-directorate-evidence",
+      "eastern-damina-internal-roads-and-connection-to-homs-evidence",
+      "eastern-damina-village-core-and-southeast-building-evidence"
     ]
   },
   {
@@ -3624,13 +3697,16 @@
     "description": "يربط وصف منشور عن القرية بين حركة السكان وشروط العمل والزراعة خلال القرن العشرين.",
     "precision": "موضع مسمى في شهادة. حدود التعداد وشبكة الطرق في زمنها تحتاجان إلى خريطة.",
     "articles": [
-      "tall-shannan-urban-employment-and-village-residence"
+      "tall-shannan-urban-employment-and-village-residence",
+      "tall-shannan-school-levels-and-the-village-schoolday"
     ],
     "sources": [
-      "zmo-tall-shannan-khaddour-employment-and-water"
+      "zmo-tall-shannan-khaddour-employment-and-water",
+      "zmo-tall-shannan-primary-and-middle-school-page66"
     ],
     "questions": [
-      "tall-shannan-urban-employment-and-village-residence-evidence"
+      "tall-shannan-urban-employment-and-village-residence-evidence",
+      "tall-shannan-school-levels-and-the-village-schoolday-evidence"
     ]
   },
   {
@@ -3677,18 +3753,25 @@
     "articles": [
       "qaryatayn-mar-elian-excavations-2001-2003",
       "qaryatayn-mar-elian-community-feast-2006",
-      "qaryatayn-wadi-al-ayn-canals-and-monastery-well"
+      "qaryatayn-wadi-al-ayn-canals-and-monastery-well",
+      "mar-elian-qaryatayn-2004-final-field-season-report",
+      "mar-elian-qaryatayn-return-to-site-in-2022-letter"
     ],
     "sources": [
       "loosley-finneran-qaryatayn-excavation-2001-2003",
       "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
       "cbrl-2003-mar-elian-survey-and-aerial-well",
-      "syrcathoms-qaryatayn-mar-elian-springs"
+      "syrcathoms-qaryatayn-mar-elian-springs",
+      "exeter-loosley-mar-elian-final-field-season-2004",
+      "ads-dmeap-loosley-2004-monastic-project",
+      "deir-mar-musa-letter-2022-qaryatayn-reconsecration"
     ],
     "questions": [
       "qaryatayn-mar-elian-excavations-2001-2003-evidence",
       "qaryatayn-mar-elian-community-feast-2006-evidence",
-      "qaryatayn-wadi-al-ayn-canals-and-monastery-well-evidence"
+      "qaryatayn-wadi-al-ayn-canals-and-monastery-well-evidence",
+      "mar-elian-qaryatayn-2004-final-field-season-report-evidence",
+      "mar-elian-qaryatayn-return-to-site-in-2022-letter-evidence"
     ]
   },
   {
@@ -3733,15 +3816,161 @@
     "description": "يرد عنوان ناحية تارين في «التقسيمات الإدارية» سنة ١٩٥٢ مع تعيين خربة تين نور مركزًا لها.",
     "precision": "هذا الموضع يمثل نطاق الناحية التاريخي في النص. رسم الحدود يتطلب استكمال قائمة التوابع والخريطة الإدارية.",
     "articles": [
-      "tarin-subdistrict-gazetteer-and-1950-census"
+      "tarin-subdistrict-gazetteer-and-1950-census",
+      "homs-1952-settlements-and-outlying-farms-counts"
     ],
     "sources": [
       "aco-homs-tarin-hamlets-gazetteer-page49",
       "syrmh-homs-villages-1950-census-tables",
-      "ouruba-tarin-village-2021-description"
+      "ouruba-tarin-village-2021-description",
+      "aco-homs-divisions-1952-villages-farms-table"
     ],
     "questions": [
-      "tarin-subdistrict-gazetteer-and-1950-census-evidence"
+      "tarin-subdistrict-gazetteer-and-1950-census-evidence",
+      "homs-1952-settlements-and-outlying-farms-counts-evidence"
+    ]
+  },
+  {
+    "id": "arjoune-excavation-upper-orontes",
+    "name": "موقع تنقيب عرجون على العاصي",
+    "aliases": [
+      "Arjoune"
+    ],
+    "kind": "موقع أثري",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يعين تقرير التنقيب مرتفعًا يشرف على العاصي جنوب بحيرة حمص، وتحفظ قاعدة العينات تسميات أطواره.",
+    "precision": "موضع أثري مسمى. يحتاج تعيين حدود الحفريات إلى مخطط التقرير، واسم القرية الحالية له نطاق مختلف في الفهرس.",
+    "articles": [
+      "arjoune-south-lake-homs-excavations-and-plant-samples"
+    ],
+    "sources": [
+      "parr-arjoune-excavation-volume-2003",
+      "ademnes-arjoune-archaeobotany-phases"
+    ],
+    "questions": [
+      "arjoune-south-lake-homs-excavations-and-plant-samples-evidence"
+    ]
+  },
+  {
+    "id": "qaryatayn-orthodox-st-elian-parish",
+    "name": "كنيسة مار إليان الناسك في القريتين",
+    "aliases": [
+      "كنيسة مار إليان للسريان الأرثوذكس"
+    ],
+    "kind": "كنيسة رعوية",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تؤرخ الأبرشية تشييد كنيسة الرعية وتكريسها سنة ١٩٣٧.",
+    "precision": "موضع مسمى في الفهرس الكنسي. يحتاج عنوان العقار الموثق إلى خريطة أو سجل الرعية.",
+    "articles": [
+      "qaryatayn-orthodox-st-elian-church-1937-and-parish"
+    ],
+    "sources": [
+      "homs-syriac-orthodox-qaryatayn-1937-parish-church"
+    ],
+    "questions": [
+      "qaryatayn-orthodox-st-elian-church-1937-and-parish-evidence"
+    ]
+  },
+  {
+    "id": "bab-hud-shams-al-din-house",
+    "name": "منزل شمس الدين في باب هود",
+    "aliases": [
+      "موضع معرض عتبة الذاكرة"
+    ],
+    "kind": "منزل ومعرض",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تذكر سانا المنزل في باب هود وتصف عرض صور المكان وموجوداته في داخله.",
+    "precision": "الحي موثق في التغطية. حدود العقار وتاريخ بنائه تحتاج إلى أصل أو فهرس ملكية.",
+    "articles": [
+      "bab-hud-house-shams-al-din-memory-threshold"
+    ],
+    "sources": [
+      "sana-bab-hud-shams-al-din-memory-threshold-exhibit"
+    ],
+    "questions": [
+      "bab-hud-house-shams-al-din-memory-threshold-evidence"
+    ]
+  },
+  {
+    "id": "tarin-water-well-village",
+    "name": "تارين القرية وبئرها",
+    "aliases": [
+      "Ţārīn"
+    ],
+    "kind": "قرية ومرفق إرواء",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تسمي أخبار المياه القرية وتوثق عطل بئرها وخبر حفر بئر جديدة وتجريبها.",
+    "precision": "يعين الخبر القرية ويتطلب تحديد موضع البئر رسم شبكة المياه.",
+    "articles": [
+      "tarin-old-well-failure-and-new-well-report"
+    ],
+    "sources": [
+      "alwatan-tarin-well-casing-failure-2022",
+      "thawra-tarin-new-water-well-depth-and-flow"
+    ],
+    "questions": [
+      "tarin-old-well-failure-and-new-well-report-evidence"
+    ]
+  },
+  {
+    "id": "musharrfa-village-spring",
+    "name": "نبع المشرفة في وصف جيبير",
+    "aliases": [
+      "Michrifé"
+    ],
+    "kind": "مورد ماء",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يعين وصف سنة ١٩٤٩ المشرفة مثالًا للاستفادة من نبع محلي في الزراعة.",
+    "precision": "المشرفة مسماة في الدراسة، وتحديد النبع ضمن القرية يحتاج إلى خريطة ري.",
+    "articles": [
+      "musharrfa-spring-irrigation-gibert-1949"
+    ],
+    "sources": [
+      "gibert-musharrfa-spring-agriculture-1949"
+    ],
+    "questions": [
+      "musharrfa-spring-irrigation-gibert-1949-evidence"
+    ]
+  },
+  {
+    "id": "musharrfa-village-homs",
+    "name": "المشرفة في ريف حمص",
+    "aliases": [
+      "المشرفة شرق حمص"
+    ],
+    "kind": "قرية في سجل الذاكرة",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تسمّي شهادة سنة ١٩٨٥ المشرفة والجابرية في وصف ماضٍ زراعي، وتذكر دراسة أسبق مورد ماء في المشرفة.",
+    "precision": "الموضع مسمى في الشاهدين. قطَع الأراضي التي تذكرها الشهادة تنتظر وثيقة ملكية مستقلة.",
+    "articles": [
+      "droubi-name-musharrfa-oral-land-account",
+      "musharrfa-spring-irrigation-gibert-1949"
+    ],
+    "sources": [
+      "zmo-musharrfa-droubi-unnamed-oral-record",
+      "gibert-musharrfa-spring-agriculture-1949"
+    ],
+    "questions": [
+      "droubi-name-musharrfa-oral-land-account-evidence",
+      "musharrfa-spring-irrigation-gibert-1949-evidence"
     ]
   }
 ]
