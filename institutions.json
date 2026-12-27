@@ -32,11 +32,18 @@
       "nuri-mosque"
     ],
     "articles": [
-      "nuri-entrance-market"
+      "nuri-entrance-market",
+      "homs-yuhanna-church-quarter-half-in-sources",
+      "homs-market-copper-figure-muqaddasi",
+      "homs-scorpion-stone-and-dome-folklore"
     ],
     "docs": [
       "sha-nuri-entry",
-      "sha-nuri-suq"
+      "sha-nuri-suq",
+      "baladhuri-hims-yuhanna-and-city-compact",
+      "muqaddasi-hims-citadel-rain-market-leiden",
+      "umari-hims-urban-water-and-textiles",
+      "yaqut-hims-white-stone-scorpion-account"
     ],
     "events": [
       "nuri-door-image"
@@ -219,7 +226,8 @@
       "anton-tripoli-chamber-and-shura",
       "husni-droubi-chamber-1935",
       "homs-waer-exhibition-city-2003-2017",
-      "homs-abdulwahhab-droubi-chamber-1938"
+      "homs-abdulwahhab-droubi-chamber-1938",
+      "homs-hama-trade-industry-decrees-1935"
     ],
     "docs": [
       "homs-chamber-trade-lists",
@@ -227,15 +235,19 @@
       "syrmh-husni-droubi-chamber-1935",
       "federation-homs-commerce-chamber-directory",
       "homschamber-exhibition-city-waer",
-      "syrmh-homs-commerce-industry-committee-76-1938"
+      "syrmh-homs-commerce-industry-committee-76-1938",
+      "syrmh-commercial-decree-3487-homs-hama",
+      "syrmh-industrial-decree-3486-homs-hama"
     ],
     "events": [
-      "homs-commerce-industry-1938-members"
+      "homs-commerce-industry-1938-members",
+      "homs-trade-industry-appointments-1935"
     ],
     "people": [
       "said-droubi-chamber",
       "anton-jarji-tripoli",
-      "abdulwahhab-droubi-1938"
+      "abdulwahhab-droubi-1938",
+      "husni-droubi"
     ]
   },
   {
@@ -776,5 +788,27 @@
     ],
     "events": [],
     "people": []
+  },
+  {
+    "id": "homs-awqaf-council-1947",
+    "title": "مجلس أوقاف حمص سنة ١٩٤٧",
+    "type": "هيئة أوقاف محلية",
+    "summary": "يورد قرار تثبيت الانتخاب أسماء ستة أعضاء عن فئات مختلفة، ويذكر قائمة مستقلة للردفاء.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-awqaf-council-1947-representation",
+      "homs-mamdouh-droubi-awqaf-1947"
+    ],
+    "docs": [
+      "syrmh-homs-awqaf-council-1947-election"
+    ],
+    "events": [
+      "homs-awqaf-election-confirmation-1947"
+    ],
+    "people": [
+      "mamdouh-droubi-awqaf-1947"
+    ]
   }
 ]

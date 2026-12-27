@@ -1639,5 +1639,62 @@
     ],
     "article": "homs-mayoral-office-march-april-1954",
     "question": "homs-mayoral-office-march-april-1954-evidence"
+  },
+  {
+    "id": "homs-trade-industry-appointments-1935",
+    "title": "مراسيم تعيين أعضاء التجارة والصناعة للوائي حمص وحماة",
+    "date": "٦ شباط ١٩٣٥",
+    "iso": "1935-02-06",
+    "sort": 1935,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "trade",
+    "topic": "حدود التمثيل في مرسومين متزامنين",
+    "description": "يعين مرسومان مؤرخان في اليوم نفسه قائمتين منفصلتين للتجارة والصناعة، ويثبت الأول موضع اسم حسني دروبي.",
+    "source": "syrmh-commercial-decree-3487-homs-hama",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-hama-trade-industry-decrees-1935",
+    "question": "homs-hama-trade-industry-decrees-1935-evidence"
+  },
+  {
+    "id": "homs-awqaf-election-confirmation-1947",
+    "title": "تثبيت انتخاب مجلس أوقاف حمص",
+    "date": "٢٢ أيلول ١٩٤٧",
+    "iso": "1947-09-22",
+    "sort": 1947,
+    "precision": "day",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تمثيل العلماء والتجار وأصحاب الأملاك",
+    "description": "يذكر خبر القرار ست فئات ممثلة في مجلس حمص وخمسة ردفاء بينهم ممدوح الدروبي.",
+    "source": "syrmh-homs-awqaf-council-1947-election",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-awqaf-council-1947-representation",
+    "question": "homs-awqaf-council-1947-representation-evidence"
+  },
+  {
+    "id": "homs-government-house-contract-1949",
+    "title": "إسناد إتمام بناء دار الحكومة",
+    "date": "٢٤ أيلول ١٩٤٩",
+    "iso": "1949-09-24",
+    "sort": 1949,
+    "precision": "day",
+    "period": "modern",
+    "axis": "urban",
+    "topic": "تجميع الدوائر الإدارية في مبنى",
+    "description": "ينقل سجل أيلول خبر إسناد إتمام بناء يفترض أن يستوعب الدوائر الرسمية في حمص.",
+    "source": "syrmh-homs-government-house-contract-1949",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-government-house-completion-contract-1949",
+    "question": "homs-government-house-completion-contract-1949-evidence"
   }
 ]

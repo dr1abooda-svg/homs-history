@@ -252,8 +252,8 @@
       {
         "kind": "record",
         "place": "homs",
-        "source": "syrmh-husni-droubi-chamber-1935",
-        "info": "يسجل النشر حسني دروبي مقرونًا بحمص في قائمة مرتبطة بمرسوم سنة ١٩٣٥، ويسمي غرفة دمشق في رأس الفقرة."
+        "source": "syrmh-commercial-decree-3487-homs-hama",
+        "info": "يرد حسني دروبي منسوبًا إلى حمص في فقرة لوائي حمص وحماة من مرسوم الغرف التجارية لسنة ١٩٣٥."
       },
       {
         "kind": "record",
@@ -374,6 +374,18 @@
         "place": "homs",
         "source": "syrmh-said-tahir-droubi-union-school",
         "info": "تعين بطاقة المدرس اسم سعيد بن طاهر الدروبي، وتضيف الرواية المؤسسية عضويته في قيادة نقابة معلمي حمص."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-commercial-decree-3487-homs-hama",
+        "info": "يظهر حسني دروبي منسوبًا إلى حمص في فقرة لوائي حمص وحماة من مرسوم الغرف التجارية رقم ٣٤٨٧."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-homs-awqaf-council-1947-election",
+        "info": "تسمي قراءة القرار ممدوح الدروبي في ردَفاء مجلس أوقاف حمص سنة ١٩٤٧، ويظهر هذا الاسم في خبر وفد حمص سنة ١٩٦٠."
       }
     ],
     "articles": [
@@ -416,7 +428,9 @@
       "homs-abdulhamid-1891-council-name-reading",
       "homs-muhyiddin-suburbs-proclamation-1918",
       "homs-abdulwahhab-droubi-chamber-1938",
-      "homs-said-tahir-droubi-teachers-union"
+      "homs-said-tahir-droubi-teachers-union",
+      "homs-hama-trade-industry-decrees-1935",
+      "homs-mamdouh-droubi-awqaf-1947"
     ],
     "see": []
   },
@@ -646,6 +660,18 @@
         "place": "homs",
         "source": "economy2day-homs-halim-akhras-import-2016",
         "info": "تثبت تغطيتان صفة حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية في حمص في سياق بيانات الاستيراد."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "boa-homs-thanks-1877-yee-68-33-first-leaf",
+        "info": "تتميز الورقة الثانية من Y.EE. 68/33 بمتن عثماني وأسماء مكتوبة إلى جوار الأختام، وتقابلها صفوف التجار في الورقة العربية الأولى."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+        "info": "يسمي خبر المشتل جميل الأخرس رئيسًا للاقتصاد الوطني في ٢٣ أيلول ١٩٤٧. ويسجل خبر تموين حمص لقاءً آخر في التاريخ نفسه وينسبه إلى وزير الاقتصاد الوطني."
       }
     ],
     "articles": [

@@ -253,7 +253,30 @@
       "homs-abdulwahhab-droubi-chamber-1938",
       "homs-said-tahir-droubi-teachers-union",
       "homs-halim-akhras-import-licensing",
-      "homs-agriculture-office-and-bank-1891"
+      "homs-agriculture-office-and-bank-1891",
+      "homs-citadel-silhouette-muqaddasi-jubayr",
+      "homs-northern-wall-church-and-city-limit",
+      "homs-market-streets-jubayr-battuta",
+      "homs-government-house-completion-contract-1949",
+      "homs-mamdouh-droubi-awqaf-1947",
+      "homs-citadel-sealed-floors-and-pottery",
+      "homs-citadel-redeposited-lamp-and-mosaic",
+      "emesa-hellenistic-layout-seleucid-dates",
+      "emesa-sharafa-catacombs-discovery-layers",
+      "homs-muqaddasi-rainfall-drinking-water",
+      "homs-hama-trade-industry-decrees-1935",
+      "homs-cloth-in-al-umari-comparison",
+      "homs-rice-and-fuel-supply-petition-1947",
+      "homs-yuhanna-church-quarter-half-in-sources",
+      "homs-awqaf-council-1947-representation",
+      "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi",
+      "homs-qinnasrin-jund-separation-baladhuri",
+      "homs-khan-al-sabil-travel-arrival-1184",
+      "homs-public-premises-closing-hours-1929",
+      "homs-tartus-salamiya-east-west-route-ibn-hawqal",
+      "homs-market-copper-figure-muqaddasi",
+      "homs-scorpion-stone-and-dome-folklore",
+      "homs-seville-landscape-memory-ibn-jubayr"
     ],
     "sources": [
       "yaqut-homs",
@@ -598,7 +621,31 @@
       "syrmh-said-tahir-droubi-union-school",
       "scppb-said-droubi-teachers-union-terms",
       "economy2day-homs-halim-akhras-import-2016",
-      "ouruba-homs-halim-akhras-imports-and-sectors"
+      "ouruba-homs-halim-akhras-imports-and-sectors",
+      "muqaddasi-hims-citadel-rain-market-leiden",
+      "ibn-jubayr-hims-walls-khan-and-qara",
+      "arabency-emesa-wall-church-and-north-area",
+      "arabency-emesa-hellenistic-plan-debate",
+      "ibn-battuta-hims-market-mosque-and-pool",
+      "syrmh-homs-government-house-contract-1949",
+      "syrmh-homs-awqaf-council-1947-election",
+      "mardambey-homs-delegation-mamdouh-droubi",
+      "arabency-emesa-sharafa-catacomb-finds",
+      "arabency-homs-early-christian-structures",
+      "syrmh-commercial-decree-3487-homs-hama",
+      "syrmh-industrial-decree-3486-homs-hama",
+      "umari-hims-urban-water-and-textiles",
+      "umari-hims-cloth-alexandria-sanaa",
+      "syrmh-homs-food-and-fuel-minister-1947",
+      "baladhuri-hims-yuhanna-and-city-compact",
+      "muqaddasi-hims-hawz-and-jusiya-leiden",
+      "muqaddasi-bab-hims-in-aleppo-leiden",
+      "sheikho-muqaddasi-hims-jusiya-commentary",
+      "baladhuri-hims-qinnasrin-jund-separation",
+      "syrmh-homs-curfew-949-streets-and-establishments",
+      "ibn-hawqal-hims-transect-tartus-salamiya",
+      "yaqut-hims-white-stone-scorpion-account",
+      "sheikho-jubayr-hims-seville-comparison"
     ],
     "questions": [
       "aboud-prints",
@@ -830,7 +877,30 @@
       "homs-abdulwahhab-droubi-chamber-1938-evidence",
       "homs-said-tahir-droubi-teachers-union-evidence",
       "homs-halim-akhras-import-licensing-evidence",
-      "homs-agriculture-office-and-bank-1891-evidence"
+      "homs-agriculture-office-and-bank-1891-evidence",
+      "homs-citadel-silhouette-muqaddasi-jubayr-evidence",
+      "homs-northern-wall-church-and-city-limit-evidence",
+      "homs-market-streets-jubayr-battuta-evidence",
+      "homs-government-house-completion-contract-1949-evidence",
+      "homs-mamdouh-droubi-awqaf-1947-evidence",
+      "homs-citadel-sealed-floors-and-pottery-evidence",
+      "homs-citadel-redeposited-lamp-and-mosaic-evidence",
+      "emesa-hellenistic-layout-seleucid-dates-evidence",
+      "emesa-sharafa-catacombs-discovery-layers-evidence",
+      "homs-muqaddasi-rainfall-drinking-water-evidence",
+      "homs-hama-trade-industry-decrees-1935-evidence",
+      "homs-cloth-in-al-umari-comparison-evidence",
+      "homs-rice-and-fuel-supply-petition-1947-evidence",
+      "homs-yuhanna-church-quarter-half-in-sources-evidence",
+      "homs-awqaf-council-1947-representation-evidence",
+      "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi-evidence",
+      "homs-qinnasrin-jund-separation-baladhuri-evidence",
+      "homs-khan-al-sabil-travel-arrival-1184-evidence",
+      "homs-public-premises-closing-hours-1929-evidence",
+      "homs-tartus-salamiya-east-west-route-ibn-hawqal-evidence",
+      "homs-market-copper-figure-muqaddasi-evidence",
+      "homs-scorpion-stone-and-dome-folklore-evidence",
+      "homs-seville-landscape-memory-ibn-jubayr-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -853,7 +923,10 @@
       "homs-citadel-area-c-vaulting",
       "oxford-homs-citadel-market-serail-postcards",
       "homs-citadel-shirkuh-tower-inscription-594",
-      "emesa-sun-temple-site-archaeological-debate"
+      "emesa-sun-temple-site-archaeological-debate",
+      "homs-citadel-silhouette-muqaddasi-jubayr",
+      "homs-citadel-sealed-floors-and-pottery",
+      "homs-citadel-redeposited-lamp-and-mosaic"
     ],
     "sources": [
       "matson-castle",
@@ -864,7 +937,10 @@
       "berchem-fatio-homs-town-165",
       "abdulkarim-emesa-religious-transformation",
       "sharjah-emesa-two-epigrams-2024",
-      "gis-emesa-oval-temple-location"
+      "gis-emesa-oval-temple-location",
+      "muqaddasi-hims-citadel-rain-market-leiden",
+      "ibn-jubayr-hims-walls-khan-and-qara",
+      "arabency-emesa-wall-church-and-north-area"
     ],
     "questions": [
       "castle-direction",
@@ -872,7 +948,10 @@
       "homs-citadel-area-c-vaulting-evidence",
       "oxford-homs-citadel-market-serail-postcards-evidence",
       "homs-citadel-shirkuh-tower-inscription-594-evidence",
-      "emesa-sun-temple-site-archaeological-debate-evidence"
+      "emesa-sun-temple-site-archaeological-debate-evidence",
+      "homs-citadel-silhouette-muqaddasi-jubayr-evidence",
+      "homs-citadel-sealed-floors-and-pottery-evidence",
+      "homs-citadel-redeposited-lamp-and-mosaic-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1105,7 +1184,11 @@
       "homs-public-water-fountains-market-types",
       "homs-nuri-courtyard-dosseman-2010-photograph",
       "homs-mujahidiya-ditch-levy-and-waqf-decree",
-      "homs-nuri-prayer-hall-basalt-and-column-fabric"
+      "homs-nuri-prayer-hall-basalt-and-column-fabric",
+      "homs-market-streets-jubayr-battuta",
+      "homs-market-copper-figure-muqaddasi",
+      "homs-scorpion-stone-and-dome-folklore",
+      "homs-yuhanna-church-quarter-half-in-sources"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -1134,7 +1217,13 @@
       "commons-homs-nuri-courtyard-dosseman-2010",
       "ejars-homs-mamluk-inscriptions-irrigation-waqf",
       "bibalex-homs-mamluk-decrees-catalogue-1870",
-      "zaman-homs-nuri-interior-hall-and-later-repairs"
+      "zaman-homs-nuri-interior-hall-and-later-repairs",
+      "ibn-jubayr-hims-walls-khan-and-qara",
+      "ibn-battuta-hims-market-mosque-and-pool",
+      "muqaddasi-hims-citadel-rain-market-leiden",
+      "umari-hims-urban-water-and-textiles",
+      "yaqut-hims-white-stone-scorpion-account",
+      "baladhuri-hims-yuhanna-and-city-compact"
     ],
     "questions": [
       "nuri-camera-sites",
@@ -1152,7 +1241,11 @@
       "homs-public-water-fountains-market-types-evidence",
       "homs-nuri-courtyard-dosseman-2010-photograph-evidence",
       "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence",
-      "homs-nuri-prayer-hall-basalt-and-column-fabric-evidence"
+      "homs-nuri-prayer-hall-basalt-and-column-fabric-evidence",
+      "homs-market-streets-jubayr-battuta-evidence",
+      "homs-market-copper-figure-muqaddasi-evidence",
+      "homs-scorpion-stone-and-dome-folklore-evidence",
+      "homs-yuhanna-church-quarter-half-in-sources-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -3079,6 +3172,82 @@
       "homs-salamiya-parallel-qadas-1308-evidence",
       "salamiya-yaqubi-canal-and-saffron-evidence",
       "homs-election-district-count-1914-evidence"
+    ]
+  },
+  {
+    "id": "homs-sharafa-catacombs",
+    "name": "دياميس حي الشرفة في حمص",
+    "aliases": [
+      "دياميس الشرفة",
+      "حي الشرفة"
+    ],
+    "kind": "منشآت جنائزية تحت الأرض",
+    "description": "يضع المرجع الأثري الدياميس في حي الشرفة ويصف الممرات والغرف والمصلى والكوى.",
+    "precision": "تعيين بحسب اسم الموضع في الشاهد، وحدوده أو إحداثيات المعلم قيد التحقيق.",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "emesa-sharafa-catacombs-discovery-layers"
+    ],
+    "sources": [
+      "arabency-emesa-sharafa-catacomb-finds",
+      "arabency-homs-early-christian-structures"
+    ],
+    "questions": [
+      "emesa-sharafa-catacombs-discovery-layers-evidence"
+    ]
+  },
+  {
+    "id": "qara-khan-on-homs-road",
+    "name": "خان قارا في رحلة ابن جبير",
+    "aliases": [
+      "خان قارة",
+      "صهريج خان قارا"
+    ],
+    "kind": "محطة على طريق حمص ودمشق",
+    "description": "وصف ابن جبير خانًا وصهريجًا عند نزوله بقارا بعد مغادرة حمص، وموضع الخان داخل القرية يحتاج إلى تعيين.",
+    "precision": "تعيين بحسب اسم الموضع في الشاهد، وحدوده أو إحداثيات المعلم قيد التحقيق.",
+    "area": "far",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "qara-khan-cistern-homs-travel-route"
+    ],
+    "sources": [
+      "ibn-jubayr-hims-walls-khan-and-qara",
+      "yaqubi-hims-south-road-and-shore-leiden"
+    ],
+    "questions": [
+      "qara-khan-cistern-homs-travel-route-evidence"
+    ]
+  },
+  {
+    "id": "homs-jusiya-in-geographies",
+    "name": "جوسية في كتب البلدان",
+    "aliases": [
+      "جوسية",
+      "مرحلة جوسية"
+    ],
+    "kind": "موضع على طريق حمص ودمشق",
+    "description": "يذكر اليعقوبي جوسية أول مرحلة بعد حمص ويختلف موضعها الإداري في قائمة المقدسي.",
+    "precision": "تعيين بحسب اسم الموضع في الشاهد، وحدوده أو إحداثيات المعلم قيد التحقيق.",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "articles": [
+      "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi",
+      "homs-jund-southern-entry-jusiya-qara"
+    ],
+    "sources": [
+      "yaqubi-hims-south-road-and-shore-leiden",
+      "muqaddasi-hims-hawz-and-jusiya-leiden",
+      "muqaddasi-bab-hims-in-aleppo-leiden",
+      "sheikho-muqaddasi-hims-jusiya-commentary"
+    ],
+    "questions": [
+      "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi-evidence",
+      "homs-jund-southern-entry-jusiya-qara-evidence"
     ]
   }
 ]

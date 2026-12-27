@@ -980,16 +980,22 @@
     {
       "id": "husni-droubi-1935-list",
       "section": "people",
-      "text": "يسجل النشر حسني دروبي مقرونًا بحمص في قائمة مرتبطة بمرسوم سنة ١٩٣٥، ويسمي غرفة دمشق في رأس الفقرة.",
+      "text": "يوافق نقل الغرفة نص المرسوم على اسم حسني دروبي (حمص)، ويختلف عنه في تعيين العنوان. تضعه المادة الأولى في فقرة لوائي حمص وحماة.",
       "refs": [
+        "syrmh-commercial-decree-3487-homs-hama",
         "syrmh-husni-droubi-chamber-1935"
       ],
       "profile": "husni-droubi",
       "assessment": {
-        "grade": "single",
-        "gap": "يُطلب رقم المرسوم وصفحة تسمية الأعضاء، ويحتاج تعيين فرع الشخص إلى وثيقة تسميه تسمية تامة.",
+        "grade": "conflicting",
+        "gap": "تُطلب صورة الجريدة الرسمية وسجل تجاري يعين اسم الأب وصفة حسني دروبي المهنية.",
         "question": "husni-droubi-chamber-1935-evidence",
         "witnesses": [
+          {
+            "source": "syrmh-commercial-decree-3487-homs-hama",
+            "type": "text",
+            "locator": "المادة الأولى، فقرة لوائي حمص وحماة، العدد ٣ من الجريدة الرسمية في ١٥ شباط ١٩٣٥"
+          },
           {
             "source": "syrmh-husni-droubi-chamber-1935",
             "type": "text",
@@ -1552,6 +1558,60 @@
             "source": "scppb-said-droubi-teachers-union-terms",
             "type": "text",
             "locator": "الفقرتان عن الميلاد وعضوية النقابة والنادي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "husni-droubi-3487-homs-hama-heading",
+      "section": "people",
+      "profile": "husni-droubi",
+      "text": "يظهر حسني دروبي منسوبًا إلى حمص في فقرة لوائي حمص وحماة من مرسوم الغرف التجارية رقم ٣٤٨٧.",
+      "refs": [
+        "syrmh-commercial-decree-3487-homs-hama",
+        "syrmh-husni-droubi-chamber-1935"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يبقى اسم الأب واسم المنشأة التجارية وتاريخ مباشرة المقعد مطلوبًا.",
+        "question": "homs-hama-trade-industry-decrees-1935-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-commercial-decree-3487-homs-hama",
+            "type": "text",
+            "locator": "المادة الأولى، فقرة لوائي حمص وحماة، العدد ٣ من الجريدة الرسمية في ١٥ شباط ١٩٣٥"
+          },
+          {
+            "source": "syrmh-husni-droubi-chamber-1935",
+            "type": "text",
+            "locator": "فقرة المرسوم لسنة ١٩٣٥، صيغة «حسني دروبي (حمص)»"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mamdouh-droubi-awqaf-and-delegation",
+      "section": "people",
+      "profile": "mamdouh-droubi-awqaf-1947",
+      "text": "تسمي قراءة القرار ممدوح الدروبي في ردَفاء مجلس أوقاف حمص سنة ١٩٤٧، ويظهر هذا الاسم في خبر وفد حمص سنة ١٩٦٠.",
+      "refs": [
+        "syrmh-homs-awqaf-council-1947-election",
+        "mardambey-homs-delegation-mamdouh-droubi"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تحتاج الصلة بين القيدين ومدة العضوية إلى وثيقة تحمل الاسم الأبوي أو توقيعًا يمكن مقابلته.",
+        "question": "homs-mamdouh-droubi-awqaf-1947-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-homs-awqaf-council-1947-election",
+            "type": "text",
+            "locator": "قيد ٢٢ أيلول ١٩٤٧: ممثلو الفئات وقائمة الردفاء"
+          },
+          {
+            "source": "mardambey-homs-delegation-mamdouh-droubi",
+            "type": "text",
+            "locator": "فقرة «وفد حمص» ضمن خبر التشييع"
           }
         ]
       }
@@ -2637,6 +2697,66 @@
             "source": "ouruba-homs-halim-akhras-imports-and-sectors",
             "type": "text",
             "locator": "الفقرة التي تعيّن المتحدث والجهة وتفرق بين المستوردين"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ahmad-akhras-1877-two-leaves",
+      "section": "history",
+      "profile": "ahmad-akhras-1877",
+      "text": "تتميز الورقة الثانية من Y.EE. 68/33 بمتن عثماني وأسماء مكتوبة إلى جوار الأختام، وتقابلها صفوف التجار في الورقة العربية الأولى.",
+      "refs": [
+        "boa-homs-thanks-1877-yee-68-33-first-leaf",
+        "boa-homs-thanks-1877-yee-68-33-second-leaf",
+        "homs-ottoman-petitions-1877"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُبحث عن اسم أحمد الأخرس في بصمات الورقة الأولى بحسب موضعه بين التجار في التفريغ. لم يتعين ختمه الفردي بعد.",
+        "question": "ahmad-akhras-1877-seal",
+        "witnesses": [
+          {
+            "source": "boa-homs-thanks-1877-yee-68-33-first-leaf",
+            "type": "original",
+            "locator": "Y.EE. 68/33، الورقة المرقمة ١ أسفل اليمين، صفوف الأختام تحت متن العربية"
+          },
+          {
+            "source": "boa-homs-thanks-1877-yee-68-33-second-leaf",
+            "type": "original",
+            "locator": "الرقم ٢ أسفل اليمين، وحاشية الحفظ أسفل اليسار، وتسميات الأسماء المكتوبة في أسفل المتن"
+          },
+          {
+            "source": "homs-ottoman-petitions-1877",
+            "type": "text",
+            "locator": "Y.EE. 68/33 · الورقتان ١ و٢ · فقرتا التجار والمخاتير في قراءة الكتاب العربي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "jamil-akhras-september-1947-tour-and-supply",
+      "section": "people",
+      "profile": "jamil-akhras-agriculture-tour-1947",
+      "text": "يسمي خبر المشتل جميل الأخرس رئيسًا للاقتصاد الوطني في ٢٣ أيلول ١٩٤٧. ويسجل خبر تموين حمص لقاءً آخر في التاريخ نفسه وينسبه إلى وزير الاقتصاد الوطني.",
+      "refs": [
+        "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+        "syrmh-homs-food-and-fuel-minister-1947"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يبقى أصل الصحيفة مطلوبًا لتثبيت ترتيب الخبرين وصفة المشاركين في كل لقاء.",
+        "question": "jamil-akhras-homs-agriculture-tour-1947-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+            "type": "text",
+            "locator": "العدد ٧٦١٤ من «ألف باء» بحسب الحاشية ٢؛ خبر مؤرخ في ٢٣ أيلول"
+          },
+          {
+            "source": "syrmh-homs-food-and-fuel-minister-1947",
+            "type": "text",
+            "locator": "فقرة زيارة وزير الاقتصاد الوطني ولقاء التجار"
           }
         ]
       }

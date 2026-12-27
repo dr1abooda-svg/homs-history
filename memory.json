@@ -528,6 +528,24 @@
         }
       ],
       "conclusion": "تظهر زاويتان مختلفتان خط المباني والمعبر وأرض الزرع. ويحتاج قياس تغير المساحة المبنية في السنتين إلى صور أو خرائط موحدة المقياس."
+    },
+    {
+      "id": "homs-market-dome-accounts",
+      "type": "روايات في كتب البلدان",
+      "title": "قبة السوق وقبة العقارب في أخبار جامع حمص",
+      "items": [
+        {
+          "source": "muqaddasi-hims-citadel-rain-market-leiden",
+          "article": "homs-market-copper-figure-muqaddasi",
+          "detail": "يذكر المقدسي قبة عند السوق وصورة رجل على سمكة في أعلاها."
+        },
+        {
+          "source": "umari-hims-urban-water-and-textiles",
+          "article": "homs-scorpion-stone-and-dome-folklore",
+          "detail": "يحدد العمري قبة العقارب إلى جانب مسجد حمص الجامع."
+        }
+      ],
+      "conclusion": "يجمع الوصفان القبة والجامع في مجال واحد، وتبقى مطابقة القبتين متوقفة على شاهد يعيّن البناء في مكانه وزمنه."
     }
   ]
 }

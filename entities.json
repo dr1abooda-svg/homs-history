@@ -597,7 +597,8 @@
     "relation": "تعيين الختم والاسم الكامل وصلته بأصحاب اللقب اللاحقين قيد التحقيق.",
     "refs": [
       "homs-ottoman-petitions-1877",
-      "boa-homs-thanks-1877-yee-68-33-first-leaf"
+      "boa-homs-thanks-1877-yee-68-33-first-leaf",
+      "boa-homs-thanks-1877-yee-68-33-second-leaf"
     ],
     "places": [
       "homs"
@@ -1382,20 +1383,24 @@
     ],
     "period": "mandate",
     "type": "شخص",
-    "summary": "يورد نشر عن غرف التجارة اسم حسني دروبي منسوبًا إلى حمص في قائمة مرتبطة بمرسوم سنة ١٩٣٥.",
-    "relation": "يبقى تعيين الغرفة والصفة المهنية وصلة صاحب القيد بالأفراد الآخرين من الأسرة بحاجة إلى أصل المرسوم وسجل مستقل.",
+    "summary": "يسميه نشر المرسوم ٣٤٨٧ في قائمة أعضاء الغرفة التجارية للوائي حمص وحماة، وأمام اسمه حمص.",
+    "relation": "يبقى الاسم الأبوي والمهنة ومدة مباشرة العضوية بحاجة إلى سجل الغرفة.",
     "refs": [
       "syrmh-husni-droubi-chamber-1935",
       "federation-homs-commerce-chamber-directory",
-      "homs-chamber-trade-lists"
+      "homs-chamber-trade-lists",
+      "syrmh-commercial-decree-3487-homs-hama"
     ],
     "articles": [
-      "husni-droubi-chamber-1935"
+      "husni-droubi-chamber-1935",
+      "homs-hama-trade-industry-decrees-1935"
     ],
     "places": [
       "homs"
     ],
-    "events": [],
+    "events": [
+      "homs-trade-industry-appointments-1935"
+    ],
     "links": []
   },
   {
@@ -1435,7 +1440,8 @@
     "period": "modern",
     "refs": [
       "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
-      "syrmh-alifba-syrian-american-experts-1947"
+      "syrmh-alifba-syrian-american-experts-1947",
+      "syrmh-homs-food-and-fuel-minister-1947"
     ],
     "places": [
       "homs"
@@ -1635,6 +1641,30 @@
     "events": [],
     "places": [
       "homs"
+    ],
+    "links": []
+  },
+  {
+    "id": "mamdouh-droubi-awqaf-1947",
+    "type": "شخص",
+    "name": "ممدوح الدروبي",
+    "aliases": [],
+    "period": "modern",
+    "summary": "تذكره قراءة قرار سنة ١٩٤٧ في ردَفاء مجلس الأوقاف، ويظهر اسمه في خبر وفد آخر من حمص سنة ١٩٦٠.",
+    "relation": "تبقى الفئة التي ردَف عنها والاسم الأبوي ومطابقة القيدين في سجل مؤرّخ مسائل مفتوحة.",
+    "places": [
+      "homs"
+    ],
+    "refs": [
+      "syrmh-homs-awqaf-council-1947-election",
+      "mardambey-homs-delegation-mamdouh-droubi"
+    ],
+    "articles": [
+      "homs-mamdouh-droubi-awqaf-1947",
+      "homs-awqaf-council-1947-representation"
+    ],
+    "events": [
+      "homs-awqaf-election-confirmation-1947"
     ],
     "links": []
   }

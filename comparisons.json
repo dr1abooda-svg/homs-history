@@ -628,5 +628,95 @@
     },
     "synthesis": "تعين المقابلة وظيفة كل مرسوم، وتوجّه إلى محاضر البلدية لتوثيق مباشرة الأعضاء.",
     "followup": "homs-mayoral-office-march-april-1954-evidence"
+  },
+  {
+    "id": "homs-1935-trade-and-industry-two-decrees",
+    "title": "تسميتا غرفتي التجارة والصناعة للوائي حمص وحماة",
+    "question": "أي قرار يعيّن مركز الغرفة واختصاصها والحدود التي لزم بها الأعضاء بعد التعيين؟",
+    "left": {
+      "source": "syrmh-commercial-decree-3487-homs-hama",
+      "finding": "قائمة ١٨ اسمًا في مرسوم الغرف التجارية، فيها حسني دروبي من حمص."
+    },
+    "right": {
+      "source": "syrmh-industrial-decree-3486-homs-hama",
+      "finding": "قائمة ١٧ اسمًا تحت لوائي حمص وحماة في مرسوم الصناعة."
+    },
+    "synthesis": "لكل مرسوم قائمة خاصة. ويرد عنوان دمشق في موضع مستقل عن فقرة اللواءين في نص تعيين التجاريين.",
+    "followup": "homs-hama-trade-industry-decrees-1935-evidence"
+  },
+  {
+    "id": "homs-1935-husni-chamber-heading",
+    "title": "حسني دروبي بين عنوان المرسوم وموجز غرفة حمص",
+    "question": "ما اسم والد حسني دروبي وما صفته التجارية في سجل الغرفة أو محاضرها؟",
+    "left": {
+      "source": "syrmh-commercial-decree-3487-homs-hama",
+      "finding": "اسم حسني دروبي تحت عنوان لوائي حمص وحماة في المادة الأولى."
+    },
+    "right": {
+      "source": "syrmh-husni-droubi-chamber-1935",
+      "finding": "يسمي الموجز غرفة دمشق مع إيراد اسم حسني دروبي من حمص."
+    },
+    "synthesis": "تُعتمد عبارة عنوان المرسوم في النقل المفصل، وتُطلب صورة الجريدة الرسمية وسجل الغرفة لضبط اسم الأب والوظيفة.",
+    "followup": "husni-droubi-chamber-1935-evidence"
+  },
+  {
+    "id": "homs-yuhanna-quarter-and-half-reports",
+    "title": "ربع كنيسة يوحنا في خبر الصلح ونصفها في الوصف الجغرافي",
+    "question": "هل تعكس نسبتا الربع والنصف مرحلتين في استعمال المبنى أو اختلاف روايات الواقعة؟",
+    "left": {
+      "source": "baladhuri-hims-yuhanna-and-city-compact",
+      "finding": "الربع وارد في رواية شروط صلح أهل حمص."
+    },
+    "right": {
+      "source": "muqaddasi-hims-citadel-rain-market-leiden",
+      "finding": "يأتي النصف في عرض المقدسي للمدينة وجامعها."
+    },
+    "synthesis": "يُراجع تسلسل أخبار المبنى قبل تعيين حصة معمارية في موضع الجامع الحالي.",
+    "followup": "homs-yuhanna-church-quarter-half-in-sources-evidence"
+  },
+  {
+    "id": "homs-jusiya-two-jund-attributions",
+    "title": "تبعية جوسية في كتابَي اليعقوبي والمقدسي",
+    "question": "هل تبيّن نسخ أخرى للمقدسي انتقال جوسية بين الكورتين أو تغير ترتيب القائمة؟",
+    "left": {
+      "source": "yaqubi-hims-south-road-and-shore-leiden",
+      "finding": "جوسية من حمص، أول مرحلة في الطريق إلى دمشق."
+    },
+    "right": {
+      "source": "muqaddasi-hims-hawz-and-jusiya-leiden",
+      "finding": "جوسية وسط تعداد مدن قنّسرين في الطبعة المصورة."
+    },
+    "synthesis": "تُستكمل المقابلة بقراءات المخطوطات لتعيين سبب اختلاف الموقع الإداري في الوصفين.",
+    "followup": "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi-evidence"
+  },
+  {
+    "id": "homs-thanks-1877-leaf-one-and-two",
+    "title": "صفوف الأختام في ورقتَي كتاب شكر حمص",
+    "question": "أي دليل يعين صفة أحمد وأين يمكن استعادة اسمه الأبوي؟",
+    "left": {
+      "source": "boa-homs-thanks-1877-yee-68-33-first-leaf",
+      "finding": "ورقة عربية فيها خانة «تاجر» فوق بصمات في الجزء السفلي."
+    },
+    "right": {
+      "source": "boa-homs-thanks-1877-yee-68-33-second-leaf",
+      "finding": "ورقة عثمانية بخانات أسماء مكتوبة إلى جوار أختامها."
+    },
+    "synthesis": "يُبحث عن ختم أحمد الأخرس في مجموعة التجار في الورقة الأولى، وهي المجموعة التي يضعه فيها تفريغ الناشر.",
+    "followup": "ahmad-akhras-1877-seal"
+  },
+  {
+    "id": "rastan-geographic-description-transmission",
+    "title": "وصف آثار الرستن عند أبي الفداء وابن سباهي زاده",
+    "question": "أي العقود أو أجزاء السور التي وصفها أبو الفداء يمكن تعيينها من المسح الأثري؟",
+    "left": {
+      "source": "abulfida-rastan-walls-arches-and-canal",
+      "finding": "بيوت وآثار عمارة وبعض العقود والأبواب والأسوار والقني."
+    },
+    "right": {
+      "source": "masaha-oudah-almasalik-rastan-masonry",
+      "finding": "ترتيب قريب لتعداد البيوت والجدران والعقود والأبواب والأسوار جنوب العاصي."
+    },
+    "synthesis": "تشابه الصياغة قرينة على تداول نص سابق. ويحتاج تأريخ معاينة ثانية للرستن إلى مصدر يصرح بها.",
+    "followup": "rastan-medieval-ruins-abulfida-evidence"
   }
 ]

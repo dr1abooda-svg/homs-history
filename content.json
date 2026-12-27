@@ -1,5 +1,5 @@
 {
-  "version": "23.0.0",
+  "version": "24.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -3156,9 +3156,9 @@
       "by": "ابن سباهي زاده، أوضح المسالك إلى معرفة البلدان والممالك",
       "year": "العصر العثماني، زمن المصنف",
       "type": "نص جغرافي تاريخي منشور",
-      "locator": "مدخل الرستن، وضع الموقع جنوب العاصي وصفة ما بقي من العمارة",
-      "url": "https://www.masaha.org/book/view/4656/page/522",
-      "note": "يذكر المدخل بيوتًا على هيئة قرية وبقايا من الجدران والعقود والأبواب، ويفصل الوصف عن رواية خراب المدينة."
+      "locator": "فصل الراء، قيد الرستن، ص ٣٦١ وفق فهرسة النسخة الرقمية",
+      "url": "https://lib.rafed.net/view.php?b_id=2187&page=361&type=c_fbook",
+      "note": "يسرد القيد بيوتًا وعقودًا وأبوابًا جنوب العاصي. تتقارب صيغته مع تقويم البلدان، ولذلك يُقرأ في تاريخ نقل الخبر."
     },
     {
       "id": "sana-lake-qattina-weekend-visits-2026",
@@ -4579,6 +4579,256 @@
       "locator": "الفقرة التي تعيّن المتحدث والجهة وتفرق بين المستوردين",
       "url": "https://ouruba.alwehda.gov.sy/?p=2174",
       "note": "تسمي الصحيفة حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية بحمص، وتورد عدد الموافقات موزعة بحسب قطاعات."
+    },
+    {
+      "id": "muqaddasi-hims-citadel-rain-market-leiden",
+      "title": "وصف حمص في طبعة بريل من أحسن التقاسيم",
+      "by": "المقدسي البشاري، أحسن التقاسيم في معرفة الأقاليم، طبعة بريل",
+      "year": "القرن الرابع الهجري، طبعة ١٩٠٦",
+      "type": "نص جغرافي في طبعة مصوّرة",
+      "locator": "ص ١٥٦ المطبوعة و١٥٨ الرقمية، فقرة حمص بعد قنّسرين",
+      "url": "https://upload.wikimedia.org/wikisource/ar/c/c9/أحسن_التقاسيم_في_معرفة_الأقاليم.pdf#page=158",
+      "note": "يصف ظهور القلعة من خارج حمص، وماء المطر والنهر، وقبة السوق، والقسم المخصص للصلاة في الكنيسة."
+    },
+    {
+      "id": "muqaddasi-hims-hawz-and-jusiya-leiden",
+      "title": "كُوَر الشام وجوسية في أحسن التقاسيم",
+      "by": "المقدسي البشاري، طبعة بريل",
+      "year": "القرن الرابع الهجري، طبعة ١٩٠٦",
+      "type": "نص جغرافي في طبعة مصوّرة",
+      "locator": "ص ١٥٤ المطبوعة و١٥٦ الرقمية، تعداد كور الشام ومدنها",
+      "url": "https://upload.wikimedia.org/wikisource/ar/c/c9/أحسن_التقاسيم_في_معرفة_الأقاليم.pdf#page=156",
+      "note": "يعدّ حمص وقنّسرين كورتين، ويسوق جوسية في تعداد قنّسرين. تبدأ قائمة حمص بعد ذلك بعنوان مستقل."
+    },
+    {
+      "id": "muqaddasi-bab-hims-in-aleppo-leiden",
+      "title": "رسم «باب حمص» في وصف حلب عند المقدسي",
+      "by": "المقدسي البشاري، طبعة بريل",
+      "year": "القرن الرابع الهجري، طبعة ١٩٠٦",
+      "type": "نص جغرافي في طبعة مصوّرة",
+      "locator": "ص ١٥٥ المطبوعة و١٥٧ الرقمية، سطرا أبواب حلب",
+      "url": "https://upload.wikimedia.org/wikisource/ar/c/c9/أحسن_التقاسيم_في_معرفة_الأقاليم.pdf#page=157",
+      "note": "يأتي باب حمص في لائحة أبواب حلب، وتظهر في اللائحة أبواب الرقة وقنّسرين والعراق وغيرها."
+    },
+    {
+      "id": "sheikho-muqaddasi-hims-jusiya-commentary",
+      "title": "لويس شيخو ومشكلة إدراج جوسية في قنّسرين",
+      "by": "لويس شيخو، المذكرات الجغرافية في الأقطار السورية، مؤسسة هنداوي",
+      "year": "دراسة جغرافية مطبوعة أعيد نشرها رقميًا",
+      "type": "مقابلة جغرافية لطبعة النص",
+      "locator": "المقدسي وجغرافية سورية، ص ٤٥ الرقمية، فقرة الكور",
+      "url": "https://downloads.hindawi.org/books/47908694.pdf#page=45",
+      "note": "يستغرب إدراج جوسية في قنّسرين، ويقترح تصرف النساخ في ترتيب السطور احتمالًا."
+    },
+    {
+      "id": "ibn-jubayr-hims-walls-khan-and-qara",
+      "title": "حمص وخان السبيل والطريق إلى قارا عند ابن جبير",
+      "by": "ابن جبير، رحلة ابن جبير، النص الرقمي لطبعة دار الهلال",
+      "year": "٥٨٠هـ / ١١٨٤م لزيارة حمص",
+      "type": "نص رحلة منشور",
+      "locator": "عنوان مدينة حمص، من خان السبيل إلى الرحيل نحو النبك",
+      "url": "https://arabic-keyboard.info/books/ar/read-book/رحلة-ابن-جبير-ط-دار-الهلال",
+      "note": "يفصل معالم ظاهر حمص عن داخلها، ويصف الحجر والأسوار وأبوابها والقلعة والمدرسة واستراحة قارا."
+    },
+    {
+      "id": "ibn-battuta-hims-market-mosque-and-pool",
+      "title": "أسواق حمص وبركة جامعها في رحلة ابن بطوطة",
+      "by": "ابن بطوطة وابن جزي، تحفة النظار، طبعة هنداوي الرقمية",
+      "year": "القرن الثامن الهجري للنص",
+      "type": "نص رحلة منشور",
+      "locator": "الجزء الأول، ص ٤٧ الرقمية، قيد حمص بين حصن الأكراد وحماة",
+      "url": "https://downloads.hindawi.org/books/30615370.pdf#page=47",
+      "note": "يعرض سعة شوارع الأسواق وبركة في وسط الجامع، ويسمّي جمال الدين الشريشي قاضيًا ويذكر موضع الزيارة خارج المدينة."
+    },
+    {
+      "id": "ibn-hawqal-hims-transect-tartus-salamiya",
+      "title": "المسافة على جانبي حمص في صورة الأرض",
+      "by": "ابن حوقل، صورة الأرض، مكتبة أصول",
+      "year": "القرن الرابع الهجري للنص",
+      "type": "نص جغرافي رقمي",
+      "locator": "باب الشام، عرض الشام والمسافة من حمص نحو البحر والبادية",
+      "url": "https://usul.ai/ps/t/surat-ard/188",
+      "note": "يذكر يومين إلى أنطرطوس غربًا ويومًا إلى سلمية شرقًا ضمن شرح عرض بلاد الشام."
+    },
+    {
+      "id": "baladhuri-hims-yuhanna-and-city-compact",
+      "title": "كنيسة يوحنا والصلح في أمر حمص عند البلاذري",
+      "by": "أحمد بن يحيى البلاذري، فتوح البلدان، نسخة ويكي مصدر المصوّرة",
+      "year": "القرن الثالث الهجري للنص",
+      "type": "نص تاريخي في نسخة مصوّرة",
+      "locator": "باب أمر حمص، ص ١٣١ الرقمية، فقرة باب الرستن والكنيسة",
+      "url": "https://upload.wikimedia.org/wikisource/ar/5/57/فتوح_البلدان.pdf#page=131",
+      "note": "يضم النص ذكر ربع كنيسة يوحنا في شروط الصلح، ويورد روايات متفاوتة عن عقد الصلح وتوزيع الخطط."
+    },
+    {
+      "id": "baladhuri-hims-qinnasrin-jund-separation",
+      "title": "صلة جند قنّسرين بحمص وتنظيم العواصم",
+      "by": "البلاذري، فتوح البلدان، نسخة ويكي مصدر المصوّرة",
+      "year": "القرن الثالث الهجري للنص",
+      "type": "نص تاريخي في نسخة مصوّرة",
+      "locator": "باب أخبار الأجناد، ص ١٤٥ الرقمية، بعد أخبار شيزر وفامية",
+      "url": "https://upload.wikimedia.org/wikisource/ar/c/c2/كتاب_فتوح_البلدان.pdf#page=145",
+      "note": "يروي اتصال قنّسرين بحمص وتعيين جند في عهد يزيد بن معاوية، ثم إفراد العواصم في عهد هارون الرشيد."
+    },
+    {
+      "id": "arabency-emesa-wall-church-and-north-area",
+      "title": "مجرى السور الشمالي وبقايا خارج السور في حمص الكلاسيكية",
+      "by": "مأمون عبد الكريم، موسوعة الآثار في سورية",
+      "year": "٢٠٢٠، المجلد السادس",
+      "type": "دراسة موسوعية أثرية",
+      "locator": "فقرة أسوار المدينة وموضع الكنيسة في الشمال",
+      "url": "https://arab-ency.com.sy/archeology/details/166890",
+      "note": "يعرض الكاتب تقاطع السور الإسلامي مع بقايا مبنى شمالي مصنّف كنيسة، ويناقش ما يحيط به من بقايا أقدم."
+    },
+    {
+      "id": "arabency-emesa-hellenistic-plan-debate",
+      "title": "فرضيتا تطوّر مخطط إيميسا في العصرين الهلنستي والروماني",
+      "by": "مأمون عبد الكريم، موسوعة الآثار في سورية",
+      "year": "٢٠٢٠، المجلد السادس",
+      "type": "دراسة موسوعية أثرية",
+      "locator": "مطلع حمص في العصور الكلاسيكية، وفقرة الصور الجوية والتقويم السلوقي",
+      "url": "https://arab-ency.com.sy/archeology/details/166890",
+      "note": "يجمع خلاف رينيه دوسو وهنري سيريغ وشواهد اتجاهات المخطط والنقوش المؤرخة بالتقويم السلوقي."
+    },
+    {
+      "id": "arabency-emesa-sharafa-catacomb-finds",
+      "title": "دياميس الشرفة وموادها المؤرخة في حمص",
+      "by": "مأمون عبد الكريم، موسوعة الآثار في سورية",
+      "year": "٢٠٢٠، المجلد السادس",
+      "type": "دراسة موسوعية أثرية",
+      "locator": "قسم الدياميس، العمارة ونطاق المواد المؤرّخة",
+      "url": "https://arab-ency.com.sy/archeology/details/166890",
+      "note": "يميّز بين التأريخ المقترح للإنشاء وبين مواد الجزء المنقّب، ويعرض الممرات والغرف وطرائق الدفن."
+    },
+    {
+      "id": "arabency-homs-early-christian-structures",
+      "title": "آثار الدياميس وعمائر الأربعين في عرض تاريخ حمص",
+      "by": "الموسوعة العربية، مدخل حمص",
+      "year": "عرض موسوعي منشور",
+      "type": "مرجع محلي في التاريخ والآثار",
+      "locator": "فقرتا الدياميس قرب السور الشرقي وآثار مباني حي الأربعين",
+      "url": "https://www.arab-ency.com.sy/details/160430",
+      "note": "يسمي مواضع اكتشاف مدافن وبقايا مبانٍ مختلفة، بما يتيح ضبط الفرق بين قيد الدياميس وأخبار مباني الأربعين."
+    },
+    {
+      "id": "umari-hims-urban-water-and-textiles",
+      "title": "ماء العاصي والبز وقبة العقارب في مسالك الأبصار",
+      "by": "ابن فضل الله العمري، مسالك الأبصار في ممالك الأمصار",
+      "year": "القرن الثامن الهجري للنص",
+      "type": "نص جغرافي وتاريخي رقمي",
+      "locator": "عنوان حمص بعد بعلبك، وص ٢٦٩ من المخطوط المشار إليه داخل النص",
+      "url": "https://arabic-keyboard.info/books/ar/read-book/مسالك-الأبصار-في-ممالك-الأمصار",
+      "note": "يذكر الماء المرفوع إلى دار النيابة، ويقرأ «أنواع البز» من بر بعلبك، ويورد حكاية قبة العقارب عند الجامع."
+    },
+    {
+      "id": "umari-hims-cloth-alexandria-sanaa",
+      "title": "قماش حمص في مقابلة الإسكندرية وصنعاء عند العمري",
+      "by": "ابن فضل الله العمري، مسالك الأبصار، السفر الثالث، نشر فؤاد سزكين",
+      "year": "القرن الثامن الهجري للنص، ١٩٨٨ للطبعة",
+      "type": "نص تاريخي في ملف رقمي",
+      "locator": "قيد حمص، ص ١٥ الرقمية في الملف، افتتاح الوصف وخاتمة القماش",
+      "url": "https://isamveri.org/pdfdkm/08/DKM080401.pdf#page=15",
+      "note": "يقرأ «أنواع البر» في العبارة التي يرد فيها البز في نسخة نصية أخرى، ثم يذكر قماش حمص في مقارنة الإسكندرية وصنعاء."
+    },
+    {
+      "id": "yaqut-hims-white-stone-scorpion-account",
+      "title": "صورة الإنسان والعقرب في مادة حمص عند ياقوت",
+      "by": "ياقوت الحموي، معجم البلدان، مكتبة صحراء النجف",
+      "year": "القرن السابع الهجري للنص",
+      "type": "خبر منقول في معجم جغرافي",
+      "locator": "ج ٢، ص ٣٠٣، عبارة «ومن عجائب حمص»",
+      "url": "https://najafdesertlibrary.com/book/معجم-البلدان/v/2/p/303",
+      "note": "ينسب النقل خبر حجر أبيض عليه صورتان إلى باب المسجد إلى جانب البيعة، في باب أخبار العجائب."
+    },
+    {
+      "id": "sheikho-jubayr-hims-seville-comparison",
+      "title": "حمص وإشبيلية في شرح لويس شيخو لرحلة ابن جبير",
+      "by": "لويس شيخو، المذكرات الجغرافية في الأقطار السورية، مؤسسة هنداوي",
+      "year": "إعادة نشر رقمي",
+      "type": "قراءة لخبر رحلة",
+      "locator": "فصل ابن جبير، ص ٥٧ الرقمية، المقابلة بإشبيلية",
+      "url": "https://downloads.hindawi.org/books/47908694.pdf#page=57",
+      "note": "ينقل المقارنة بين منظر حمص وإشبيلية ويقرأها ضمن عادة الرحالة في استحضار نظائر المدن."
+    },
+    {
+      "id": "syrmh-homs-awqaf-council-1947-election",
+      "title": "تثبيت انتخاب مجلس أوقاف حمص وردفائه سنة ١٩٤٧",
+      "by": "التاريخ السوري المعاصر، سجل أحداث مدينة حمص",
+      "year": "٢٢ أيلول ١٩٤٧",
+      "type": "ملخص قرار منشور في سجل مؤرخ",
+      "locator": "قيد ٢٢ أيلول ١٩٤٧: ممثلو الفئات وقائمة الردفاء",
+      "url": "https://syrmh.com/2019/01/10/مدينة-حمص/",
+      "note": "يسمي ست فئات ممثلة وخمسة ردفاء، وفي قائمة الردفاء ممدوح الدروبي."
+    },
+    {
+      "id": "mardambey-homs-delegation-mamdouh-droubi",
+      "title": "ممدوح الدروبي في وفد حمص الوارد في صفحات من حياة جميل مردم بك",
+      "by": "تميم مردم بك، صفحات من حياة جميل مردم بك",
+      "year": "١٩٦٠ للواقعة، نشر رقمي لاحق",
+      "type": "خبر صحفي معاد النشر",
+      "locator": "فقرة «وفد حمص» ضمن خبر التشييع",
+      "url": "https://tamimmardambey.wordpress.com/2012/10/23/jamil/comment-page-1/",
+      "note": "يذكر اسم ممدوح الدروبي ضمن وفد قدم من حمص إلى دمشق، من غير اسم أب أو صفة رسمية خاصة به."
+    },
+    {
+      "id": "syrmh-homs-government-house-contract-1949",
+      "title": "إسناد إتمام دار الحكومة في حمص في خبر أيلول ١٩٤٩",
+      "by": "التاريخ السوري المعاصر، سجل أحداث محافظة حمص",
+      "year": "٢٤ أيلول ١٩٤٩",
+      "type": "خبر مشروع بناء منقول",
+      "locator": "قيد إسناد إتمام البناء إلى نادر الأتاسي وعبد الحميد كسبي",
+      "url": "https://syrmh.com/2018/09/09/محافظة-حمص/",
+      "note": "يسمي المقاولين والمبلغ والموعد المستهدف ويعرض غرض جمع الدوائر الحكومية دون تحديد قطعة البناء."
+    },
+    {
+      "id": "syrmh-homs-food-and-fuel-minister-1947",
+      "title": "أرز حمص وعريضة الحطب والفحم في أيلول ١٩٤٧",
+      "by": "التاريخ السوري المعاصر، سجل أحداث محافظة حمص",
+      "year": "٢٣ أيلول ١٩٤٧",
+      "type": "خلاصة صحفية مؤرخة",
+      "locator": "فقرة زيارة وزير الاقتصاد الوطني ولقاء التجار",
+      "url": "https://syrmh.com/2018/09/09/محافظة-حمص/",
+      "note": "يذكر مناقشة تقدير حاجة حمص إلى الأرز وطلب تجارها تدبير الفحم والحطب في مطلع الموسم."
+    },
+    {
+      "id": "syrmh-commercial-decree-3487-homs-hama",
+      "title": "لواءا حمص وحماة في مرسوم الغرف التجارية رقم ٣٤٨٧",
+      "by": "التاريخ السوري المعاصر، تفريغ عن الجريدة الرسمية",
+      "year": "٦ شباط ١٩٣٥",
+      "type": "نص مرسوم معاد النشر",
+      "locator": "المادة الأولى، فقرة لوائي حمص وحماة، العدد ٣ من الجريدة الرسمية في ١٥ شباط ١٩٣٥",
+      "url": "https://syrmh.com/2017/09/05/مرسوم-تعيين-أعضاء-الغرف-التجارية-في-سو/",
+      "note": "يحمل رأس الفقرة اسمي اللواءين، ويرد فيها حسني دروبي مقرونًا بحمص."
+    },
+    {
+      "id": "syrmh-industrial-decree-3486-homs-hama",
+      "title": "لواءا حمص وحماة في مرسوم الغرف الصناعية رقم ٣٤٨٦",
+      "by": "التاريخ السوري المعاصر، تفريغ المرسوم",
+      "year": "٦ شباط ١٩٣٥",
+      "type": "نص مرسوم معاد النشر",
+      "locator": "المادة الأولى، فقرة لوائي حمص وحماه",
+      "url": "https://syrmh.com/2022/03/30/مرسوم-تعيين-أعضاء-الغرف-الصناعية-في-سو/",
+      "note": "يخصص للصناعة قائمة أسماء مستقلة في المرسوم نفسه من حيث التاريخ، ويضع إلى جوار الأسماء نسبتها إلى حمص أو حماة."
+    },
+    {
+      "id": "syrmh-homs-curfew-949-streets-and-establishments",
+      "title": "أوقات إغلاق المقاهي والمسارح في قرار حمص سنة ١٩٢٩",
+      "by": "التاريخ السوري المعاصر، عن الجريدة الرسمية",
+      "year": "٢٣ شباط ١٩٢٩",
+      "type": "نص قرار إداري معاد النشر",
+      "locator": "القرار ٩٤٩، المادة الأولى، العدد ٤ من الجريدة الرسمية، ص ٦",
+      "url": "https://syrmh.com/2023/12/02/قرار-فرض-منع-التجول-في-مدينة-حمص-عام-1929/",
+      "note": "يجمع القرار المقاهي والمسارح والنزل والمطاعم تحت الإغلاق من السابعة مساء، ويحدد نفاذه من إعلان القرار في المدينة."
+    },
+    {
+      "id": "boa-homs-thanks-1877-yee-68-33-second-leaf",
+      "title": "الورقة العثمانية الثانية من كتاب الشكر Y.EE. 68/33",
+      "by": "رئاسة دائرة الأرشيف العثماني، نشر التاريخ السوري المعاصر",
+      "year": "١٨٧٧ بحسب تأريخ الكتاب في النشر",
+      "type": "صورة وثيقة عثمانية أصلية",
+      "locator": "الرقم ٢ أسفل اليمين، وحاشية الحفظ أسفل اليسار، وتسميات الأسماء المكتوبة في أسفل المتن",
+      "url": "https://syrmh.com/wp-content/uploads/2020/06/فارس-الأتاسي-المشروطية-1216062020-125-scaled.jpg",
+      "note": "تظهر أسماء مكتوبة يدويًا إلى جانب الأختام، منها جرجي طرابلسي. تفيد الورقة في تمييز مجموعة التوقيعات العثمانية عن أختام التجار في الورقة العربية الأولى."
     }
   ],
   "articles": [
@@ -4648,7 +4898,8 @@
         "orontes-in-yaqut",
         "husayni-house",
         "oxford-homs-citadel-market-serail-postcards",
-        "homs-citadel-area-c-vaulting"
+        "homs-citadel-area-c-vaulting",
+        "homs-citadel-silhouette-muqaddasi-jubayr"
       ],
       "sections": [
         {
@@ -5585,7 +5836,8 @@
         "husayni-house",
         "homs-citadel-area-c-vaulting",
         "homs-citadel-shirkuh-tower-inscription-594",
-        "emesa-jundi-bath-drains-and-rescue-1991"
+        "emesa-jundi-bath-drains-and-rescue-1991",
+        "homs-citadel-silhouette-muqaddasi-jubayr"
       ],
       "sections": [
         {
@@ -6605,7 +6857,8 @@
       "related": [
         "homs-gates-drawn-and-walked",
         "homs-citadel-basalt-and-limestone",
-        "homs-citadel-shirkuh-tower-inscription-594"
+        "homs-citadel-shirkuh-tower-inscription-594",
+        "homs-northern-wall-church-and-city-limit"
       ],
       "sections": [
         {
@@ -6729,7 +6982,8 @@
         "homs-quwatli-street-1959-urban-axis",
         "oxford-homs-citadel-market-serail-postcards",
         "emesa-epitaph-2336-basalt-damascius",
-        "homs-city-stone-paving-istakhri"
+        "homs-city-stone-paving-istakhri",
+        "homs-government-house-completion-contract-1949"
       ],
       "sections": [
         {
@@ -7715,6 +7969,17 @@
             "homs-ottoman-petitions-1877"
           ],
           "grade": "original"
+        },
+        {
+          "id": "two-leaves",
+          "title": "تمييز صفوف الأسماء بين الورقتين",
+          "text": "تتفق صورتا الورقتين في رقم الحفظ وتختلفان في ترتيب الخانات. تظهر على الورقة العثمانية الثانية أسماء مكتوبة إلى جوار الأختام، منها جرجي طرابلسي. وفي الورقة العربية الأولى تظهر صفة تاجر فوق الأختام. يؤخذ اسم أحمد الأخرس من قراءة قائمة الورقة الأولى حتى يُعيَّن ختمه فيها.",
+          "refs": [
+            "boa-homs-thanks-1877-yee-68-33-first-leaf",
+            "boa-homs-thanks-1877-yee-68-33-second-leaf",
+            "homs-ottoman-petitions-1877"
+          ],
+          "grade": "original"
         }
       ]
     },
@@ -8252,7 +8517,8 @@
         "homs-sanjak-petition-1901",
         "homs-municipal-medal-haraki-1937",
         "husni-droubi-chamber-1935",
-        "homs-mayoral-office-march-april-1954"
+        "homs-mayoral-office-march-april-1954",
+        "homs-mamdouh-droubi-awqaf-1947"
       ],
       "sections": [
         {
@@ -9099,7 +9365,8 @@
         "ghayath-akhras-printmaking-1965",
         "sami-droubi-dostoevsky-cairo-1967-edition",
         "homs-naddaf-handloom-shuttle-and-reed",
-        "sami-droubi-teachers-college-and-homs-classrooms"
+        "sami-droubi-teachers-college-and-homs-classrooms",
+        "homs-cloth-in-al-umari-comparison"
       ],
       "batch": 2,
       "question": "sami-misbah-droubi-loom-translation-evidence",
@@ -9378,7 +9645,8 @@
         "homs-umm-zunnar-1852-1953-records",
         "emesa-epitaph-2336-basalt-damascius",
         "emesa-late-antique-family-monastery-inscriptions",
-        "emesa-infant-hercules-mosaic-catalogue"
+        "emesa-infant-hercules-mosaic-catalogue",
+        "emesa-sharafa-catacombs-discovery-layers"
       ],
       "batch": 2,
       "question": "mar-elian-frescoes-homs-evidence",
@@ -10521,7 +10789,8 @@
         "castle-view",
         "homs-gates-drawn-and-walked",
         "homs-citadel-shirkuh-tower-inscription-594",
-        "emesa-sun-temple-site-archaeological-debate"
+        "emesa-sun-temple-site-archaeological-debate",
+        "homs-citadel-sealed-floors-and-pottery"
       ],
       "question": "homs-citadel-area-c-vaulting-evidence",
       "sections": [
@@ -10846,7 +11115,8 @@
         "emesa-gold-funerary-mask-7602",
         "emesa-tomb-five-antioch-tetradrachm",
         "emesa-tomb-14-excavation-film-02787",
-        "homs-dar-al-salam-basalt-funerary-survey"
+        "homs-dar-al-salam-basalt-funerary-survey",
+        "emesa-sharafa-catacombs-discovery-layers"
       ],
       "question": "emesa-tomb-eleven-silver-and-gold-evidence",
       "sections": [
@@ -11008,7 +11278,9 @@
         "emesa-infant-hercules-mosaic-catalogue",
         "emesa-louvre-marble-altar-6602",
         "emesa-louvre-isis-and-horus-catalogues",
-        "homs-nuri-prayer-hall-basalt-and-column-fabric"
+        "homs-nuri-prayer-hall-basalt-and-column-fabric",
+        "emesa-hellenistic-layout-seleucid-dates",
+        "homs-yuhanna-church-quarter-half-in-sources"
       ],
       "question": "emesa-sun-temple-site-archaeological-debate-evidence",
       "sections": [
@@ -11115,7 +11387,8 @@
       "related": [
         "emesa-sun-temple-site-archaeological-debate",
         "mar-elian-frescoes-homs",
-        "homs-zahrawi-palace-study"
+        "homs-zahrawi-palace-study",
+        "homs-citadel-redeposited-lamp-and-mosaic"
       ],
       "question": "emesa-infant-hercules-mosaic-catalogue-evidence",
       "sections": [
@@ -11960,7 +12233,8 @@
         "homs-land-reform-two-names",
         "homs-cadastre-levelling-register-345",
         "homs-national-hospital-reopening-2018-2023",
-        "homs-rural-census-1950-village-total"
+        "homs-rural-census-1950-village-total",
+        "homs-government-house-completion-contract-1949"
       ],
       "batch": 3,
       "edition": 13,
@@ -12058,16 +12332,17 @@
       ],
       "period": "mandate",
       "topic": "الأسماء في تشكيلات الغرف",
-      "scope": "حمص ودمشق في نقل المرسوم",
-      "summary": "يرد حسني دروبي ضمن قائمة تجار يقرن ناقلها عددًا منهم بمدينة حمص. وتحتاج صفة التعيين واسم الغرفة إلى مقابلة رأس المرسوم الأصلي.",
+      "scope": "لواءا حمص وحماة في المادة الأولى من المرسوم ٣٤٨٧",
+      "summary": "يسمي تفريغ مرسوم الغرف التجارية رقم ٣٤٨٧ حسني دروبي تحت عنوان لوائي حمص وحماة، مع نسبة اسمه إلى حمص. وتُصحح هذه القراءة إحالة عرض لاحق إلى غرفة دمشق.",
       "related": [
         "droubi-merchants-and-chamber",
         "homs-sabri-shukri-municipal-1934",
         "abdallah-droubi-sindyaneh-1998",
         "droubi-homs-trade-court-salname-1294-1296",
-        "homs-abdulwahhab-droubi-chamber-1938"
+        "homs-abdulwahhab-droubi-chamber-1938",
+        "homs-hama-trade-industry-decrees-1935"
       ],
-      "focus": "ما رقم المرسوم الذي سمّى حسني دروبي وأي غرفة يعيّنها رأسه؟",
+      "focus": "ما اسم والد حسني دروبي وما صفته التجارية في سجل الغرفة أو محاضرها؟",
       "question": "husni-droubi-chamber-1935-evidence",
       "batch": 3,
       "edition": 14,
@@ -12077,19 +12352,20 @@
           "title": "الاسم كما ورد في القائمة",
           "text": "تورد الفقرة اسم حسني دروبي مقرونًا بحمص، بعد عبد الحسيب رسلان وقبل حوري شمسي باشا. يثبت هذا موضع الاسم في النقل ويسهّل طلب الوثيقة ولو تغيّر رسم اللقب في الفهرس.",
           "refs": [
-            "syrmh-husni-droubi-chamber-1935"
+            "syrmh-husni-droubi-chamber-1935",
+            "syrmh-commercial-decree-3487-homs-hama"
           ],
           "grade": "single"
         },
         {
           "id": "chamber",
-          "title": "الغرفة في رأس الفقرة",
-          "text": "يصف الناشر التشكيل بأنه لغرفة تجارة دمشق، بينما يتناول مقاله غرفة حمص ويعزو عدة أسماء إلى حمص. ويخصص دليل الاتحاد مدخلًا لغرفة حمص تظهر فيه سنة ١٩٢٨. يحتاج تفسير اجتماع المدينتين إلى نص المرسوم وبيان اختصاص الغرفة المسماة فيه.",
+          "title": "عنوان لوائي حمص وحماة في المرسوم",
+          "text": "تورد المادة الأولى من نشر المرسوم ٣٤٨٧ في ٦ شباط ١٩٣٥ فقرةً بعنوان «لوائي حمص وحماة». وفيها حسني دروبي بعد عبد الحسيب رسلان وقبل حوري شمسي باشا، وأمام اسمه حمص. يظهر عنوان دمشق قبل ذلك لقائمة مستقلة، وهو العنوان الذي أحال إليه عرض مختصر للغرفة.",
           "refs": [
-            "syrmh-husni-droubi-chamber-1935",
-            "federation-homs-commerce-chamber-directory"
+            "syrmh-commercial-decree-3487-homs-hama",
+            "syrmh-husni-droubi-chamber-1935"
           ],
-          "grade": "unresolved"
+          "grade": "conflicting"
         },
         {
           "id": "identity",
@@ -13923,7 +14199,8 @@
         "homs-market-bath-furnace-and-water-path",
         "emesa-jundi-bath-drains-and-rescue-1991",
         "homs-public-water-fountains-market-types",
-        "homs-hadith-transmission-khalid-madan-baqiyya"
+        "homs-hadith-transmission-khalid-madan-baqiyya",
+        "homs-muqaddasi-rainfall-drinking-water"
       ],
       "focus": "ما صيغ المواضع والماء في أقدم طبعة يمكن مقابلتها لكل واحد من النصوص الثلاثة؟",
       "question": "homs-medieval-water-journey-and-geography-evidence",
@@ -15339,11 +15616,12 @@
       "period": "ottoman",
       "topic": "قراءة أثر العمارة القائمة في وصف بلد قديم",
       "scope": "الرستن على المرتفع جنوب العاصي في نص أوضح المسالك",
-      "summary": "يجمع وصف الرستن بين بيوت قائمة وآثار جدران وعقود وأبواب. ويتيح هذا الوصف سؤالًا عن موضع تلك البقايا في مسح البلدة اللاحق.",
+      "summary": "يقابل وصف ابن سباهي زاده للرستن نص أبي الفداء الأسبق، ويتتبع خلفية نقل أخبار الجدران والأبواب قبل مقارنتها بصور الموقع في القرن العشرين.",
       "related": [
         "rastan-hillside-aerial-1932-1934",
         "rastan-river-mosaic-boat-and-bridge",
-        "rastan-roman-mosaic-disclosure-2022"
+        "rastan-roman-mosaic-disclosure-2022",
+        "rastan-medieval-ruins-abulfida"
       ],
       "focus": "أي أجزاء من الجدران والأبواب الموصوفة في النص يمكن تعيينها في مسح الرستن الأثري؟",
       "question": "rastan-walls-arches-and-gates-in-geography-evidence",
@@ -15362,11 +15640,12 @@
         {
           "id": "attribution",
           "title": "تاريخ الخراب في رواية المدخل",
-          "text": "يقدم النص تأريخ الخراب بصيغة المنقول، ويتبعه وصف الموقع وما بقي فيه. ويقتضي تعيين زمن كل جدار أو عقد بحث طبقة البناء أو قراءة أوصاف أقرب إلى الموضع من الرواية العامة.",
+          "text": "يعيد ابن سباهي زاده صياغةً تقارب قيد أبي الفداء في تعداد البيوت والآثار وموقعها. يتعلق بحث هذه الدراسة بانتقال الوصف، وتظل مطابقة ما بقي من معالم في العصر العثماني رهينة تقرير معاينة مستقل.",
           "refs": [
-            "masaha-oudah-almasalik-rastan-masonry"
+            "masaha-oudah-almasalik-rastan-masonry",
+            "abulfida-rastan-walls-arches-and-canal"
           ],
-          "grade": "single"
+          "grade": "unresolved"
         },
         {
           "id": "survey",
@@ -15661,7 +15940,8 @@
       "related": [
         "abdulbasit-akhras-municipal-1954",
         "rastan-water-users-associations-2023",
-        "homs-irrigation-works-ten-years-gibert"
+        "homs-irrigation-works-ten-years-gibert",
+        "homs-rice-and-fuel-supply-petition-1947"
       ],
       "focus": "أي قيد تعيين أو تقرير يضبط اسم جميل الأخرس وصفته وأسماء المواضع التي شملتها جولة ١٩٤٧؟",
       "question": "jamil-akhras-homs-agriculture-tour-1947-evidence",
@@ -15693,6 +15973,16 @@
           "text": "يثبت النقل ظهور اسم جميل الأخرس في هذا الخبر عن حمص. وتسمية والده وتاريخ تقلده العمل وصلته برجال الأخرس المعروفين في سجلات أخرى تحتاج إلى وثيقة تعيين أو ترجمة مؤرخة.",
           "refs": [
             "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
+          ],
+          "grade": "unresolved"
+        },
+        {
+          "id": "september-context",
+          "title": "خبر مستقل عن تموين حمص في تاريخ الجولة",
+          "text": "يسجل خبر مؤرخ في ٢٣ أيلول ١٩٤٧ لقاءً مع محافظ حمص بشأن الأرز والحطب والفحم، ويسمي زائر المدينة وزير الاقتصاد الوطني. أما خبر الجولة الزراعية فيسمي جميل الأخرس بصفة رئيس الاقتصاد الوطني. تبقى معرفة ترتيب اللقاءين وقائمة الحضور متوقفة على أصل عدد الصحيفة.",
+          "refs": [
+            "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+            "syrmh-homs-food-and-fuel-minister-1947"
           ],
           "grade": "unresolved"
         }
@@ -16825,7 +17115,8 @@
         "abdulbasit-akhras-municipal-1954",
         "homs-administrative-council-salname-1308",
         "homs-education-branch-officers-1891",
-        "homs-raghib-municipal-name-1891-and-1900"
+        "homs-raghib-municipal-name-1891-and-1900",
+        "homs-public-premises-closing-hours-1929"
       ],
       "focus": "هل بقي محضر بلدي يكمل أسماء أعضاء مجلس حمص في سنة ١٣١٨هـ؟",
       "question": "homs-municipal-council-salname-1318-evidence",
@@ -19491,7 +19782,8 @@
         "homs-mujahidiya-canal-photo-sequence",
         "homs-bab-suq-noria-water-route",
         "khalid-mosque-works-panel",
-        "homs-ibn-abi-asrun-schools-waqf-and-city"
+        "homs-ibn-abi-asrun-schools-waqf-and-city",
+        "homs-awqaf-council-1947-representation"
       ],
       "focus": "أي رقم للحفظ يتيح مقابلة سطر المجاهدية وسنة النقش في صورة هرتسفيلد؟",
       "question": "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence",
@@ -20545,7 +20837,8 @@
         "nuri-entrance-market",
         "homs-nuri-courtyard-dosseman-2010-photograph",
         "emesa-sun-temple-site-archaeological-debate",
-        "homs-ibn-abi-asrun-schools-waqf-and-city"
+        "homs-ibn-abi-asrun-schools-waqf-and-city",
+        "homs-yuhanna-church-quarter-half-in-sources"
       ],
       "focus": "ما الوحدات الحجرية التي يمكن ضبط موضعها وتاريخها داخل قاعة الصلاة؟",
       "question": "homs-nuri-prayer-hall-basalt-and-column-fabric-evidence",
@@ -20904,7 +21197,8 @@
       "summary": "يعين اليعقوبي تل منس أول عمل جند حمص في مسار واحد مدوَّن من جهة قنّسرين.",
       "related": [
         "homs-jund-southern-entry-jusiya-qara",
-        "homs-jund-four-coastal-towns-and-antartus"
+        "homs-jund-four-coastal-towns-and-antartus",
+        "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi"
       ],
       "focus": "أي مواضع أخرى عيّنها البلدانيون للدخول إلى جند حمص من جهة الشمال؟",
       "question": "homs-jund-northern-entry-tal-mannas-evidence",
@@ -20955,7 +21249,9 @@
       "summary": "يميز وصف اليعقوبي بين جوسية من حمص وقارا التي يبدأ عندها عمل جند دمشق.",
       "related": [
         "homs-jund-northern-entry-tal-mannas",
-        "homs-journey-days-istakhri-yaqubi"
+        "homs-journey-days-istakhri-yaqubi",
+        "qara-khan-cistern-homs-travel-route",
+        "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi"
       ],
       "focus": "أين كانت مواضع النزول في جوسية وقارا عند انتقال المسافر بين العملين؟",
       "question": "homs-jund-southern-entry-jusiya-qara-evidence",
@@ -21004,7 +21300,10 @@
       "summary": "تتسع قائمة الجند عند اليعقوبي إلى أربع مدن ساحلية، ويذكر الإصطخري وظيفة أنطرطوس ثغرًا لحمص.",
       "related": [
         "homs-jund-northern-entry-tal-mannas",
-        "homs-kharaj-yaqubi-ibn-faqih"
+        "homs-kharaj-yaqubi-ibn-faqih",
+        "homs-market-streets-jubayr-battuta",
+        "homs-qinnasrin-jund-separation-baladhuri",
+        "homs-tartus-salamiya-east-west-route-ibn-hawqal"
       ],
       "focus": "متى تغيّر إدراج المدن الساحلية الأربع ضمن عمل حمص في المصادر التالية؟",
       "question": "homs-jund-four-coastal-towns-and-antartus-evidence",
@@ -21102,7 +21401,8 @@
       "scope": "حمص في القرن الرابع الهجري",
       "summary": "يورد الإصطخري الرصف الحجري ضمن وصف عمران حمص، ويبقى تعيين الشوارع المشمولة مفتوحًا.",
       "related": [
-        "homs-saraya-plans-and-city"
+        "homs-saraya-plans-and-city",
+        "homs-market-streets-jubayr-battuta"
       ],
       "focus": "ما أقدم أثر مؤرخ يمكن ربطه بموضع رصف موصوف في حمص؟",
       "question": "homs-city-stone-paving-istakhri-evidence",
@@ -21152,7 +21452,8 @@
       "scope": "الرستن بين حمص وحماة",
       "summary": "يسجل أبو الفداء وجود بيوت وآثار عمارة متفرقة على الجانب الجنوبي لنهر العاصي في الرستن.",
       "related": [
-        "homs-rastan-cadastre-levelling-1935"
+        "homs-rastan-cadastre-levelling-1935",
+        "rastan-walls-arches-and-gates-in-geography"
       ],
       "focus": "أي العقود أو أجزاء السور التي وصفها أبو الفداء يمكن تعيينها من المسح الأثري؟",
       "question": "rastan-medieval-ruins-abulfida-evidence",
@@ -21186,6 +21487,16 @@
           "refs": [
             "abulfida-rastan-walls-arches-and-canal"
           ]
+        },
+        {
+          "id": "later-text",
+          "title": "استمرار صيغة الوصف في مصدر عثماني",
+          "text": "تتكرر عند ابن سباهي زاده عناصر البيوت والجدران والعقود والأبواب وجنوب العاصي في ترتيب قريب من قيد أبي الفداء. يرجح هذا التشابه انتقال الوصف في كتب البلدان، ويحتاج تاريخ النقل إلى مقابلة النسخ والحواشي.",
+          "refs": [
+            "abulfida-rastan-walls-arches-and-canal",
+            "masaha-oudah-almasalik-rastan-masonry"
+          ],
+          "grade": "unresolved"
         }
       ]
     },
@@ -21202,7 +21513,9 @@
       "summary": "يتحدث قيد العاصي عن بساتين حمص، ويتناول وصف الزرع البعلي نطاقًا أوسع هو الرساتيق.",
       "related": [
         "orontes-in-yaqut",
-        "salamiya-yaqubi-canal-and-saffron"
+        "salamiya-yaqubi-canal-and-saffron",
+        "homs-muqaddasi-rainfall-drinking-water",
+        "homs-cloth-in-al-umari-comparison"
       ],
       "focus": "أين كانت حدود البساتين المروية والقرى ذات الزرع البعلي في أوصاف حمص؟",
       "question": "homs-irrigated-gardens-and-rainfed-rustaqs-evidence",
@@ -21304,7 +21617,9 @@
       "scope": "طريق الشام عند الإصطخري واليعقوبي",
       "summary": "يختلف تقدير مسار حمص ودمشق بين خمسة أيام عند الإصطخري وأربع مراحل مسماة عند اليعقوبي.",
       "related": [
-        "homs-jund-southern-entry-jusiya-qara"
+        "homs-jund-southern-entry-jusiya-qara",
+        "qara-khan-cistern-homs-travel-route",
+        "homs-tartus-salamiya-east-west-route-ibn-hawqal"
       ],
       "focus": "أي اختلاف في المسلك أو طريقة العد يمكن أن يفسر الفرق بين الروايتين؟",
       "question": "homs-journey-days-istakhri-yaqubi-evidence",
@@ -22011,7 +22326,9 @@
       "summary": "يورد نشر القرار اسم عبد الوهاب الدروبي بين ستة أعضاء، مع إحالة إلى عدد الجريدة الرسمية.",
       "related": [
         "husni-droubi-chamber-1935",
-        "said-droubi-commerce-agriculture-salname-1318"
+        "said-droubi-commerce-agriculture-salname-1318",
+        "homs-mamdouh-droubi-awqaf-1947",
+        "homs-hama-trade-industry-decrees-1935"
       ],
       "focus": "هل تذكر صفحة القرار أو محاضر جلسات غرفة حمص اسم والد عبد الوهاب الدروبي وصفته التجارية؟",
       "question": "homs-abdulwahhab-droubi-chamber-1938-evidence",
@@ -22113,7 +22430,8 @@
       "scope": "إجازات الاستيراد في محافظة حمص",
       "summary": "تثبت تغطيتان صفة حليم الأخرس في مديرية الاقتصاد، وتوضحان نوع البيانات التي كان يعرضها عن نشاطها.",
       "related": [
-        "abdulbasit-akhras-municipal-1954"
+        "abdulbasit-akhras-municipal-1954",
+        "homs-rice-and-fuel-supply-petition-1947"
       ],
       "focus": "متى باشر حليم الأخرس منصبه في حمص وما القرار الذي يعيّن صفته كاملة؟",
       "question": "homs-halim-akhras-import-licensing-evidence",
@@ -22198,6 +22516,1212 @@
           "refs": [
             "isam-homs-municipal-education-salname-1312",
             "isam-homs-land-and-qusayr-register-salname-1312"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-citadel-silhouette-muqaddasi-jubayr",
+      "title": "موضع قلعة حمص في منظر المدينة عند المقدسي وابن جبير",
+      "axis": "urban",
+      "also": [
+        "archaeology"
+      ],
+      "period": "medieval",
+      "topic": "علاقة التل بكتلة المدينة",
+      "scope": "حمص من خارج السور في وصفين",
+      "summary": "يركز المقدسي على ظهور القلعة من الخارج، ويضعها ابن جبير إلى الجنوب من المدينة في وصف الطريق.",
+      "related": [
+        "castle-view",
+        "homs-citadel-basalt-and-limestone",
+        "homs-northern-wall-church-and-city-limit",
+        "homs-khan-al-sabil-travel-arrival-1184",
+        "homs-seville-landscape-memory-ibn-jubayr"
+      ],
+      "focus": "أين كان موضع الراصد الذي وصف انفصال القلعة عن عمران حمص؟",
+      "question": "homs-citadel-silhouette-muqaddasi-jubayr-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "appearance",
+          "title": "القلعة في وصف المقدسي",
+          "text": "يبدأ المقدسي عرض حمص باتساعها ثم ارتفاع قلعتها وإمكان رؤيتها من الخارج. ترد هذه العلامة العمرانية قبل ذكر ماء المدينة وأسواقها.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden"
+          ]
+        },
+        {
+          "id": "position",
+          "title": "موضعها عند ابن جبير",
+          "text": "يضع ابن جبير القلعة قبلي حمص ويلاحظ انحياز موضعها عن المدينة. ويذكر أسوار المدينة بعد ذلك في قيد مستقل له مادته وأبوابه وأبراجه.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "levels",
+          "title": "المقابلة مع المسح الموقعي",
+          "text": "يضع البحث الأثري التل في طرف المدينة المسورة الجنوبي الغربي. يساعد هذا التعيين في تفسير جهة النظر في وصف ابن جبير، ويحتاج رسم خط النظر عند الرحالة إلى موضع خان السبيل وطريق الدخول.",
+          "grade": "corroborated",
+          "refs": [
+            "arabency-emesa-wall-church-and-north-area",
+            "ibn-jubayr-hims-walls-khan-and-qara",
+            "king-homs-citadel-excavations-1997-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-northern-wall-church-and-city-limit",
+      "title": "الحد الشمالي لحمص بين السور وبقايا مبنى كنسي",
+      "axis": "urban",
+      "also": [
+        "archaeology"
+      ],
+      "period": "medieval",
+      "topic": "تحول نطاق المدينة المسورة",
+      "scope": "الموضع الشمالي الذي تصفه الموسوعة الأثرية",
+      "summary": "يعطي تقاطع السور مع بقايا مبنى شمالي أساسًا لفحص حدود عمران حمص في حقبتين.",
+      "related": [
+        "homs-citadel-silhouette-muqaddasi-jubayr",
+        "homs-masdud-lintel",
+        "emesa-hellenistic-layout-seleucid-dates"
+      ],
+      "focus": "أين يمر الجدار في مخطط الحفر المنشور وما تاريخ الطبقة الملامسة لكل جدار؟",
+      "question": "homs-northern-wall-church-and-city-limit-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "intersection",
+          "title": "التقاطع في الرواية الأثرية",
+          "text": "يصف مأمون عبد الكريم مرور خط السور عبر جزء من مبنى كبير في شمال المدينة، عُرّف في التقرير بأنه كنيسة. ويذكر بقايا رومانية وبيزنطية خارج السور المعروف.",
+          "grade": "single",
+          "refs": [
+            "arabency-emesa-wall-church-and-north-area"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "حدّ محتمل للعمران الأقدم",
+          "text": "توحي البقايا خارج الخط بأن عمرانًا أقدم امتد إلى مدًى أوسع في الشمال. يبقى مسار السور الأقدم وموقع كل امتداد محتاجين إلى قطاعات مؤرخة على الخريطة.",
+          "grade": "unresolved",
+          "refs": [
+            "arabency-emesa-wall-church-and-north-area",
+            "arabency-emesa-hellenistic-plan-debate"
+          ]
+        },
+        {
+          "id": "travel",
+          "title": "سور مرئي في رواية ابن جبير",
+          "text": "يفرد ابن جبير للحجر الداكن والأبواب والأبراج وصفًا عند وصوله. وهو شاهد على هيئة السور في زمن الرحلة يمكن قراءته مع المسح الأثري عند تعيين مواضع التقاطع.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara",
+            "arabency-emesa-wall-church-and-north-area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-market-streets-jubayr-battuta",
+      "title": "طرقات أسواق حمص بين وصفي ابن جبير وابن بطوطة",
+      "axis": "urban",
+      "also": [
+        "trade"
+      ],
+      "period": "medieval",
+      "topic": "وصف المجال التجاري في الرحلات",
+      "scope": "أسواق حمص في القرن السادس والثامن الهجريين",
+      "summary": "ينظر ابن جبير إلى حال الأسواق عند زيارته، ويبرز ابن بطوطة اتساع شوارعها في روايته.",
+      "related": [
+        "homs-city-stone-paving-istakhri",
+        "homs-jund-four-coastal-towns-and-antartus",
+        "homs-public-premises-closing-hours-1929",
+        "homs-market-copper-figure-muqaddasi"
+      ],
+      "focus": "أي فروع السوق المعروفة من سجلات الأوقاف يمكن وصلها بوصف الرحالتين؟",
+      "question": "homs-market-streets-jubayr-battuta-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "jubayr",
+          "title": "حال الأسواق في رواية القرن السادس",
+          "text": "يصف ابن جبير نواحي الداخل ثم يعلق على كساد السوق وقت المرور. يُقرأ كلامه ضمن ملاحظاته من رحلة قصيرة ونزول أول عند ظاهر المدينة.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "battuta",
+          "title": "اتساع الشوارع عند ابن بطوطة",
+          "text": "يصف ابن بطوطة شوارع الأسواق بالسعة، ثم يذكر الجامع وبركة صحنه. الصياغة معنية بمشهد العمران أكثر من حركة البيع أو أسماء المحلات.",
+          "grade": "single",
+          "refs": [
+            "ibn-battuta-hims-market-mosque-and-pool"
+          ]
+        },
+        {
+          "id": "older",
+          "title": "السوق بوصفه موضعًا للجامع",
+          "text": "أحال المقدسي قبلهما إلى قبة في السوق عند الجامع. تفيد المقابلة في تتبع موضع الصرح وسط المدينة مع بقاء أسماء الفروع والأسواق في كل زمن مطلوبة.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden",
+            "ibn-jubayr-hims-walls-khan-and-qara",
+            "ibn-battuta-hims-market-mosque-and-pool"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-government-house-completion-contract-1949",
+      "title": "دار الحكومة الجديدة في حمص وعقد إتمامها سنة ١٩٤٩",
+      "axis": "urban",
+      "also": [
+        "administration"
+      ],
+      "period": "modern",
+      "topic": "تجميع الدوائر الإدارية في مبنى",
+      "scope": "مشروع دار الحكومة كما ظهر في سجل أيلول ١٩٤٩",
+      "summary": "ينقل سجل أيلول خبر إسناد إتمام بناء يفترض أن يستوعب الدوائر الرسمية في حمص.",
+      "related": [
+        "homs-saraya-plans-and-city",
+        "homs-governorate-decree-1936"
+      ],
+      "focus": "أي مخطط أو محضر استلام يعيّن موقع دار الحكومة المقصودة وتاريخ إشغالها؟",
+      "question": "homs-government-house-completion-contract-1949-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "contract",
+          "title": "إسناد إتمام البناء",
+          "text": "يورد خبر ٢٤ أيلول اسمَي نادر الأتاسي وعبد الحميد كسبي، ويسمي مبلغ ٦٥٠ ألف ليرة سورية لإتمام دار الحكومة. يصف القيد مرحلة الإتمام ويترك تاريخ بدء البناء لسجل آخر.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-government-house-contract-1949"
+          ]
+        },
+        {
+          "id": "programme",
+          "title": "برنامج الدوائر وموعد التسليم",
+          "text": "تربط الرواية المشروع بحاجة الحكومة إلى دار تجمع دوائرها، وتذكر مطلع ١٩٥٠ موعدًا منتظرًا لانتهاء العمل. يُطلب محضر التسليم لمعرفة تحقق الموعد.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-government-house-contract-1949"
+          ]
+        },
+        {
+          "id": "location",
+          "title": "تعيين الدار على الخريطة",
+          "text": "تعطي مخططات السرايا من القرن التاسع عشر مرجعًا لمبنى حكومي أقدم. ويحتاج مشروع سنة ١٩٤٩ إلى مخطط خاص به أو رقم عقار لتعيين موقعه بين الدوائر التي حملت الاسم نفسه.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-government-house-contract-1949",
+            "ottoman-homs-saraya-plans"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mamdouh-droubi-awqaf-1947",
+      "title": "ممدوح الدروبي في ردَفاء مجلس أوقاف حمص سنة ١٩٤٧",
+      "axis": "people",
+      "also": [
+        "institutions"
+      ],
+      "period": "modern",
+      "topic": "صيغة الاسم وصفة الرديف في قرار الأوقاف",
+      "scope": "حمص في سجل قرار أيلول والوفد اللاحق إلى دمشق",
+      "summary": "يظهر ممدوح الدروبي في قائمة الردفاء، ويرد الاسم نفسه في خبر وفد حمصي سنة ١٩٦٠.",
+      "related": [
+        "homs-sabri-shukri-municipal-1934",
+        "homs-abdulwahhab-droubi-chamber-1938",
+        "homs-awqaf-council-1947-representation"
+      ],
+      "focus": "هل يعيّن قرار الأوقاف اسم والد ممدوح الدروبي أو الفئة التي كان رديفًا عنها؟",
+      "question": "homs-mamdouh-droubi-awqaf-1947-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "deputy",
+          "title": "الاسم في قرار تثبيت الانتخاب",
+          "text": "ينقل سجل ٢٢ أيلول ١٩٤٧ قرار تثبيت مجلس الأوقاف ويذكر ممدوح الدروبي بين خمسة ردفاء. وترد صفات التمثيل إلى جانب الأعضاء الأصليين في صدر القائمة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-awqaf-council-1947-election"
+          ]
+        },
+        {
+          "id": "delegation",
+          "title": "ذكر الاسم في خبر وفد حمص",
+          "text": "يحفظ كتاب عن جميل مردم بك خبر وفد من حمص جاء إلى دمشق، وفيه الأستاذ ممدوح الدروبي مع عبد السلام عبارة وقاسم الأتاسي وآخرين. يساعد ظهور الاسمين معًا في سياق العمل العام على تتبع صاحبه.",
+          "grade": "single",
+          "refs": [
+            "mardambey-homs-delegation-mamdouh-droubi"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "تحقيق الهوية والمدة",
+          "text": "تختلف مناسبة الخبرين وتفصل بينهما سنوات. يُسجل الاسم في كل مناسبة كما نُشر، ويحتاج إثبات الاستمرار في عضوية الأوقاف أو تعيين الاسم الأبوي إلى محاضر وقرار مكتمل.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-awqaf-council-1947-election",
+            "mardambey-homs-delegation-mamdouh-droubi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-citadel-sealed-floors-and-pottery",
+      "title": "أرضيات القاعة الأولى في قلعة حمص وقرائن استعمالها",
+      "axis": "archaeology",
+      "also": [
+        "urban"
+      ],
+      "period": "medieval",
+      "topic": "تعاقب الأرضيات والفخار في القطاع ج",
+      "scope": "حفر القاعتين الأولى والثانية في ٢٠٠٠–٢٠٠١",
+      "summary": "تتيح مواضع الخزف في الأرضيات المختومة متابعة استعمال القاعات في فترات متباعدة.",
+      "related": [
+        "homs-citadel-area-c-vaulting",
+        "homs-citadel-redeposited-lamp-and-mosaic"
+      ],
+      "focus": "أي مستويات الأرضيات تقترن مباشرة بكل مرحلة من بناء القاعة؟",
+      "question": "homs-citadel-sealed-floors-and-pottery-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "floors",
+          "title": "الأرضيات فوق الركام الحجري",
+          "text": "بلغ الحفر في القاعتين الأولى والثانية أرضيات ترابية مغلقة تغطي مستوى من كتل حجرية مفككة. وضوح العلاقة بين المستوى والأرضيات مهم لتأريخ تجهيز الغرف.",
+          "grade": "original",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001"
+          ]
+        },
+        {
+          "id": "ceramics",
+          "title": "الخزف في الأرضيات العليا",
+          "text": "يذكر التقرير خزفًا صينيًا أزرق وأبيض مؤرخًا إلى القرن السادس عشر في الطبقات العليا. كما يذكر فخار تل منس ولقى من القرن الثالث عشر في سياق آثار استعمال أقدم.",
+          "grade": "original",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "تاريخ الاستعمال وتاريخ البناء",
+          "text": "يفيد الخزف الأعلى في تقدير استعمال القاعة في العهد العثماني. ويظل تأريخ بدء بناء الجدار والعقد مرتبطًا بالوصلات وبحدود طبقات الحفر.",
+          "grade": "unresolved",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001",
+            "levant-homs-citadel-fieldwork-1995-1999"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-citadel-redeposited-lamp-and-mosaic",
+      "title": "مصباح وفسيفساء في ردم منقول من قلعة حمص",
+      "axis": "archaeology",
+      "also": [],
+      "period": "late-antique",
+      "topic": "سياق العثور وعمر اللقية",
+      "scope": "ردم منقول في جنوب تل القلعة ووسطه وشماله",
+      "summary": "يسجّل فريق الحفر شواهد رومانية وبيزنطية في ردم منقول، ويحدد ما يمكن استنتاجه عن استيطان التل منها.",
+      "related": [
+        "homs-citadel-sealed-floors-and-pottery",
+        "emesa-infant-hercules-mosaic-catalogue"
+      ],
+      "focus": "هل يمكن ربط بقايا الفسيفساء أو المصباح بموضع ثابت أسفل الردم؟",
+      "question": "homs-citadel-redeposited-lamp-and-mosaic-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "finds",
+          "title": "الفخار والمكعبات والمصباح",
+          "text": "يذكر فريق الحفر فخارًا رومانيًا ومكعبات فسيفساء ومصباحًا ذا صليب يرجع إلى العصر البيزنطي. ويصرّح بأن أغلب مكتشفات هذه المواسم من طبقات أعيد ردمها.",
+          "grade": "original",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001"
+          ]
+        },
+        {
+          "id": "plaster",
+          "title": "قطع فسيفساء متصلة بالملاط",
+          "text": "ترجح تجمعات المكعبات الباقية في الملاط أن جزءًا من أرضية تهشّم خلال أعمال الردم، بحسب استدلال المنقّب. يبقى موضع هذه الأرضية قبل النقل مجهولًا.",
+          "grade": "unresolved",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001"
+          ]
+        },
+        {
+          "id": "well",
+          "title": "أثر مبني محتمل في وسط التل",
+          "text": "يميّز التقرير اللقى المنقولة من أثر ثابت يشمل الجزء السفلي من بئر ودرجًا من الآجر. ويعرض تأريخه الروماني أو البيزنطي احتمالًا يحتاج إلى طبقة متصلة.",
+          "grade": "unresolved",
+          "refs": [
+            "king-homs-citadel-excavations-1997-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emesa-hellenistic-layout-seleucid-dates",
+      "title": "المخطط الهلنستي لإيميسا بين الصور الجوية والتأريخ السلوقي",
+      "axis": "archaeology",
+      "also": [
+        "urban"
+      ],
+      "period": "ancient",
+      "topic": "أدلة إعادة تأسيس المدينة",
+      "scope": "إيميسا الكلاسيكية في البحث الأثري",
+      "summary": "يعتمد نقاش إعادة التأسيس الهلنستي على قراءة اتجاهات المخطط وصيغ التأريخ، ويرتبط الرأي الآخر بازدهار المدينة في العصر الروماني.",
+      "related": [
+        "emesa-sun-temple-site-archaeological-debate",
+        "homs-northern-wall-church-and-city-limit"
+      ],
+      "focus": "أي خط شارع أو جزء من المخطط أمكن وصله بطبقة هلنستية في حفر منشور؟",
+      "question": "emesa-hellenistic-layout-seleucid-dates-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "debate",
+          "title": "فرضيتا النشأة المدنية",
+          "text": "يلخص مأمون عبد الكريم رأي رينيه دوسو في إعادة تأسيس المدينة في العصر الهلنستي ورأي هنري سيريغ في بروزها مع تدمر في العصر الروماني.",
+          "grade": "single",
+          "refs": [
+            "arabency-emesa-hellenistic-plan-debate"
+          ]
+        },
+        {
+          "id": "grid",
+          "title": "علامات المخطط والنقوش",
+          "text": "يذكر البحث أن بعض الباحثين استقرأوا الصور الجوية بحثًا عن اتجاهات ومقاسات لمخطط أقدم، وقرأوا النقوش المؤرخة بالتقويم السلوقي ضمن الشواهد.",
+          "grade": "single",
+          "refs": [
+            "arabency-emesa-hellenistic-plan-debate"
+          ]
+        },
+        {
+          "id": "test",
+          "title": "التأريخ المكاني لكل شاهد",
+          "text": "تفسّر الإحالة إلى التقويم ما استعمله محرر النقش للتأريخ، وتحتاج استمرارية خطوط الشوارع إلى مطابقة أثرية مع موضع بناء مؤرخ. ويمكن لقيد السور الشمالي أن يحدّد حدود المقارنة لكل زمن.",
+          "grade": "unresolved",
+          "refs": [
+            "arabency-emesa-hellenistic-plan-debate",
+            "arabency-emesa-wall-church-and-north-area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emesa-sharafa-catacombs-discovery-layers",
+      "title": "دياميس حي الشرفة والفرق بين زمن الإنشاء وعمر اللقى",
+      "axis": "archaeology",
+      "also": [],
+      "period": "late-antique",
+      "topic": "مدافن تحت الأرض في حمص",
+      "scope": "الجزء المنقّب من دياميس حي الشرفة",
+      "summary": "يسجل العرض الأثري عمارة المدافن ومواد مؤرخة في الجزء الذي شمله الحفر، مع فصل ما اقترح عن التأسيس.",
+      "related": [
+        "mar-elian-frescoes-homs",
+        "emesa-tomb-eleven-silver-and-gold"
+      ],
+      "focus": "ما أقدم طبقة ثابتة التأريخ في دياميس الشرفة وما علاقتها بالممرات الأولى؟",
+      "question": "emesa-sharafa-catacombs-discovery-layers-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "space",
+          "title": "ممرات وكوى وغرف جنائزية",
+          "text": "يضع مأمون عبد الكريم الدياميس في حي الشرفة، ويذكر الممرات والغرف والمصلى والكوى. كما يميز النواويس من القبور الفردية والبئرية.",
+          "grade": "single",
+          "refs": [
+            "arabency-emesa-sharafa-catacomb-finds"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "حدود تأريخ الجزء المحفور",
+          "text": "يعرض المرجع فرضًا أقدم لبداية المدافن، ثم يصرح بأن مواد الجزء المنقّب تبدأ من القرن الثالث وتمتد حتى أواخر السابع الميلادي في التأريخ المنشور.",
+          "grade": "single",
+          "refs": [
+            "arabency-emesa-sharafa-catacomb-finds"
+          ]
+        },
+        {
+          "id": "separate-sites",
+          "title": "ضبط مواضع الاكتشاف",
+          "text": "يشير مدخل حمص إلى دياميس وبقايا عمائر في أكثر من موضع. يُستند إلى قيد حي الشرفة عند قراءة مواده، ويُطلب مخطط الحفر قبل ضم آثار حي الأربعين إليه.",
+          "grade": "unresolved",
+          "refs": [
+            "arabency-emesa-sharafa-catacomb-finds",
+            "arabency-homs-early-christian-structures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-muqaddasi-rainfall-drinking-water",
+      "title": "ماء المطر وماء النهر في وصف المقدسي لحمص",
+      "axis": "water",
+      "also": [
+        "daily"
+      ],
+      "period": "early-islamic",
+      "topic": "مصادر شرب سكان المدينة",
+      "scope": "من صدر قيد حمص في أحسن التقاسيم",
+      "summary": "تُثبت عبارة المقدسي أولوية ماء المطر في الشرب في وصفه، مع ذكر النهر في الجملة نفسها.",
+      "related": [
+        "homs-medieval-water-journey-and-geography",
+        "homs-irrigated-gardens-and-rainfed-rustaqs"
+      ],
+      "focus": "ما المنشآت التي كانت تجمع المطر للشرب في حمص في زمن المقدسي؟",
+      "question": "homs-muqaddasi-rainfall-drinking-water-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "rain",
+          "title": "تعيين العبارتين في الأصل",
+          "text": "في ص ١٥٦ من طبعة بريل يأتي وصف الماء بعد القلعة. يذكر المقدسي أن أكثر شرب أهل المدينة من ماء المطر ويضيف أن لهم نهرًا.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden"
+          ]
+        },
+        {
+          "id": "change",
+          "title": "معنى اختلاف الشرب عن ري الرساتيق",
+          "text": "يتعلق قول المقدسي بماء شرب السكان داخل المدينة، بينما تأتي عبارة الإصطخري عن الزرع العذي في وصف الرساتيق. يختلف نطاق استعمال الماء في الموضعين.",
+          "grade": "corroborated",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden",
+            "istakhri-hims-jund-city-leiden-1870"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "شاهد لاحق على جلب الماء",
+          "text": "يصف ابن جبير بعد قرنين تقريبًا جلب ماء العاصي، ويقدر بعده عن المدينة بنحو ميل. يحتاج تعيين أوعية التخزين وطرق الجلب إلى دلائل من العصرين.",
+          "grade": "unresolved",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara",
+            "muqaddasi-hims-citadel-rain-market-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qara-khan-cistern-homs-travel-route",
+      "title": "صهريج خان قارا في رحلة ابن جبير من حمص إلى دمشق",
+      "axis": "water",
+      "also": [
+        "services"
+      ],
+      "period": "medieval",
+      "topic": "ماء نزول المسافرين على طريق الشام",
+      "scope": "خان قارا ومحطتا المشعر والنبك",
+      "summary": "يعطي ابن جبير وصفًا لماء صهريج الخان المتصل بعين وبموضع نزول المسافر.",
+      "related": [
+        "homs-jund-southern-entry-jusiya-qara",
+        "homs-journey-days-istakhri-yaqubi",
+        "homs-khan-al-sabil-travel-arrival-1184"
+      ],
+      "focus": "هل يمكن تعيين خان قارا وصهريجه من مخطط أو كشف أثري؟",
+      "question": "qara-khan-cistern-homs-travel-route-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "route",
+          "title": "الموضع في مسار الرحلة",
+          "text": "يرحل ابن جبير من حمص وينزل بالمشعر ثم يبلغ قارا في صباح اليوم التالي، ويستريح فيها قبل أن يتابع إلى النبك.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "water",
+          "title": "الصهريج والعين",
+          "text": "يصف خانًا كبيرًا وفي وسطه صهريجًا مملوءًا. وينسب بقاء الماء فيه إلى اتصال تحت الأرض بعين بعيدة في روايته.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "earlier",
+          "title": "قارا في مراحل بلداني أقدم",
+          "text": "ترد قارا مرحلة في الطريق نفسه في كتاب اليعقوبي. ويضيف وصف ابن جبير خبر الخدمة المائية عند النزول، فيما يبقى مكان الخان الحالي سؤالًا للمعاينة.",
+          "grade": "corroborated",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara",
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-trade-industry-decrees-1935",
+      "title": "تشكيل غرفتي التجارة والصناعة للوائي حمص وحماة سنة ١٩٣٥",
+      "axis": "trade",
+      "also": [
+        "administration",
+        "people"
+      ],
+      "period": "mandate",
+      "topic": "حدود التمثيل في مرسومين متزامنين",
+      "scope": "لواءا حمص وحماة في المادة الأولى",
+      "summary": "يعين مرسومان مؤرخان في اليوم نفسه قائمتين منفصلتين للتجارة والصناعة، ويثبت الأول موضع اسم حسني دروبي.",
+      "related": [
+        "husni-droubi-chamber-1935",
+        "homs-abdulwahhab-droubi-chamber-1938"
+      ],
+      "focus": "أي قرار يعيّن مركز الغرفة واختصاصها والحدود التي لزم بها الأعضاء بعد التعيين؟",
+      "question": "homs-hama-trade-industry-decrees-1935-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "trade",
+          "title": "مرسوم التجارة رقم ٣٤٨٧",
+          "text": "يأتي اسم حسني دروبي في فقرة لوائي حمص وحماة، وأمام اسمه حمص مثل أسماء أخرى في القائمة. ولدمشق عنوان مستقل في صدر المادة الأولى.",
+          "grade": "single",
+          "refs": [
+            "syrmh-commercial-decree-3487-homs-hama"
+          ]
+        },
+        {
+          "id": "industry",
+          "title": "مرسوم الصناعة رقم ٣٤٨٦",
+          "text": "يسمي مرسوم الصناعة أعضاء تحت عنوان اللواءين أيضًا، من بينهم صادق قباقيبو وأحمد شعار من حمص. تُبقي القراءة أسماء هذا المرسوم في قائمة مستقلة عن التجاريين.",
+          "grade": "single",
+          "refs": [
+            "syrmh-industrial-decree-3486-homs-hama"
+          ]
+        },
+        {
+          "id": "count",
+          "title": "قراءة علامات النسبة بين القائمة والمدينة",
+          "text": "في التفريغ التجاري ١١ اسمًا موسومًا بحمص و٧ بحماة، وفي الصناعي ١١ اسمًا بحمص و٦ بحماة. تصف الأعداد هذه القراءتين وتعتمد على علامات النسبة في النص المنشور.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-commercial-decree-3487-homs-hama",
+            "syrmh-industrial-decree-3486-homs-hama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-cloth-in-al-umari-comparison",
+      "title": "صنعة قماش حمص في مقارنة ابن فضل الله العمري",
+      "axis": "trade",
+      "also": [],
+      "period": "medieval",
+      "topic": "لغة وصف القماش وتقدير صناعته",
+      "scope": "حمص وبعلبك والإسكندرية وصنعاء في مسالك الأبصار",
+      "summary": "يصف العمري قماش حمص ويقارنه بصنعة مدن أخرى، وتختلف قراءة السلعة في عبارة منفصلة عن بر بعلبك.",
+      "related": [
+        "sami-misbah-droubi-loom-translation",
+        "homs-irrigated-gardens-and-rainfed-rustaqs"
+      ],
+      "focus": "أي وثيقة حمصية تسمي نوع القماش أو موضع نسجه في زمن العمري؟",
+      "question": "homs-cloth-in-al-umari-comparison-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "baz",
+          "title": "البز أو البر من جهة بعلبك",
+          "text": "في قراءة النص على الويب «أنواع البز»، وفي صورة طبعة السفر الثالث «أنواع البر». يغيّر رسم الكلمة فهم السلعة في هذا السطر، وتحتاج القراءة إلى مقابلة المخطوط قبل إثبات برّ أو نسيج استُقدم من بعلبك.",
+          "grade": "conflicting",
+          "refs": [
+            "umari-hims-urban-water-and-textiles",
+            "umari-hims-cloth-alexandria-sanaa"
+          ]
+        },
+        {
+          "id": "cloth",
+          "title": "القماش في مقارنة العمري",
+          "text": "يفرد المؤلف لصنعة قماش حمص وصفًا يقارن تنوعها وثمنها بالإسكندرية وصنعاء. ترجع هذه المفاضلة إلى تقدير المؤلف وإلى طريقة عرضه للاقتصاد المحلي.",
+          "grade": "single",
+          "refs": [
+            "umari-hims-cloth-alexandria-sanaa"
+          ]
+        },
+        {
+          "id": "workshops",
+          "title": "الأصناف في وثائق الحرف",
+          "text": "يتيح خبر العمري سؤالًا عن تسمية الأقمشة وورشها وأثمانها. يحتاج التحقق إلى عقود بيع وأوقاف أو سجلات أسواق تجعل اسم المهنة والسلعة في مكان واحد.",
+          "grade": "unresolved",
+          "refs": [
+            "umari-hims-urban-water-and-textiles",
+            "umari-hims-cloth-alexandria-sanaa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rice-and-fuel-supply-petition-1947",
+      "title": "الأرز والحطب والفحم في طلبات تموين حمص سنة ١٩٤٧",
+      "axis": "trade",
+      "also": [
+        "daily"
+      ],
+      "period": "modern",
+      "topic": "طريقة تقدير السلع وطلبات التجار",
+      "scope": "زيارة وزير الاقتصاد الوطني لحمص في أيلول ١٩٤٧",
+      "summary": "يذكر سجل الزيارة مناقشة تقدير الأرز بحسب السكان وطلب تجار المدينة تدبير الحطب والفحم.",
+      "related": [
+        "jamil-akhras-homs-agriculture-tour-1947",
+        "homs-halim-akhras-import-licensing"
+      ],
+      "focus": "ما جدول التوزيع الذي أقرته الوزارة للأرز والحطب والفحم في حمص شتاء ١٩٤٧؟",
+      "question": "homs-rice-and-fuel-supply-petition-1947-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "rice",
+          "title": "تقدير الأرز وفق عدد السكان",
+          "text": "ينقل سجل ٢٣ أيلول أن الوزير بحث مع محافظ حمص الكمية التي تحتاجها المدينة من الأرز بحسب عدد سكانها، من غير تحديد حصة أو مقدار في الخبر المتاح.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-food-and-fuel-minister-1947"
+          ]
+        },
+        {
+          "id": "fuel",
+          "title": "عريضة في بداية الموسم",
+          "text": "قدّم تجار طلبًا لتأمين الحطب والفحم، ويربط الخبر صعوبة التوريد في مطلع كل عام بشرط وثيقة رسمية لنقل الوقود.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-food-and-fuel-minister-1947"
+          ]
+        },
+        {
+          "id": "attribution",
+          "title": "لقاء التموين والجولة الزراعية",
+          "text": "يذكر خبر آخر جميل الأخرس بالاسم في جولة زراعية في اليوم نفسه. وينسب سجل التموين اجتماعه إلى وزير الاقتصاد الوطني، فتُحفظ صفة كل جهة كما نُقلت حتى تتضح قائمة الحضور.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-food-and-fuel-minister-1947",
+            "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-yuhanna-church-quarter-half-in-sources",
+      "title": "ربع كنيسة يوحنا ونصفها بين فتوح البلدان وأحسن التقاسيم",
+      "axis": "institutions",
+      "also": [
+        "archaeology"
+      ],
+      "period": "early-islamic",
+      "topic": "مقدار القسم المخصص للصلاة",
+      "scope": "كنيسة يوحنا وجامع حمص في روايتين",
+      "summary": "يحفظ البلاذري صيغة الربع في خبر الصلح، ويعرض المقدسي رواية النصف في وصف المدينة.",
+      "related": [
+        "emesa-sun-temple-site-archaeological-debate",
+        "homs-nuri-prayer-hall-basalt-and-column-fabric",
+        "homs-market-copper-figure-muqaddasi"
+      ],
+      "focus": "هل تعكس نسبتا الربع والنصف مرحلتين في استعمال المبنى أو اختلاف روايات الواقعة؟",
+      "question": "homs-yuhanna-church-quarter-half-in-sources-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "quarter",
+          "title": "الربع في خبر الصلح",
+          "text": "يقرن البلاذري استثناء ربع كنيسة يوحنا بشروط الأمان على السور والكنائس والممتلكات. تأتي العبارة في سياق خبر مبكر نقله بعد زمن الواقعة.",
+          "grade": "original",
+          "refs": [
+            "baladhuri-hims-yuhanna-and-city-compact"
+          ]
+        },
+        {
+          "id": "half",
+          "title": "النصف في وصف المقدسي",
+          "text": "يذكر المقدسي أن المسلمين جعلوا نصف الكنيسة جامعًا، ويصف قبة مجاورة في السوق. تعود عبارته إلى وصف بلداني من القرن الرابع الهجري.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "موقع المقادير في البحث العمراني",
+          "text": "تعطي المقارنة وحدتي وصف مختلفتين لمرحلتين من التدوين. ويحتاج إسقاط مقدار على المخطط المعماري الحالي إلى معرفة حدود المبنى القديم وتاريخ إضافات الجامع.",
+          "grade": "unresolved",
+          "refs": [
+            "baladhuri-hims-yuhanna-and-city-compact",
+            "muqaddasi-hims-citadel-rain-market-leiden",
+            "berchem-fatio-homs-town-165"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-awqaf-council-1947-representation",
+      "title": "مجلس أوقاف حمص وتمثيل المهن والفئات سنة ١٩٤٧",
+      "axis": "institutions",
+      "also": [
+        "administration",
+        "people"
+      ],
+      "period": "modern",
+      "topic": "تمثيل العلماء والتجار وأصحاب الأملاك",
+      "scope": "قرار تثبيت الانتخاب في مديرية الأوقاف العام",
+      "summary": "يذكر خبر القرار ست فئات ممثلة في مجلس حمص وخمسة ردفاء بينهم ممدوح الدروبي.",
+      "related": [
+        "homs-mamdouh-droubi-awqaf-1947",
+        "homs-mujahidiya-ditch-levy-and-waqf-decree"
+      ],
+      "focus": "ما اللائحة التي حدّدت طريقة انتخاب فئات مجلس الأوقاف ومتى كان الرديف يحل محل العضو؟",
+      "question": "homs-awqaf-council-1947-representation-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "categories",
+          "title": "الفئات الست في الخبر",
+          "text": "يسمي الخبر العلماء والتجار وأصحاب الأملاك والمتولين والمهندسين والخبراء الفنيين والمحامين. يرد إلى جوار كل فئة عضو ممثل في قائمة التثبيت.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-awqaf-council-1947-election"
+          ]
+        },
+        {
+          "id": "alternates",
+          "title": "ردفاء في قائمة متميزة",
+          "text": "يأتي الردفاء بعد الأعضاء المسمّين. ويظهر ممدوح الدروبي مع أربعة أسماء أخرى من دون بيان الفئة التي يردف عنها كل واحد في القراءة المتاحة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-awqaf-council-1947-election"
+          ]
+        },
+        {
+          "id": "function",
+          "title": "الاختصاص الذي يحتاج إلى لائحة",
+          "text": "يعطي القرار تركيب المجلس في تاريخ معين. وتساعد اللوائح ومحاضر النظر في الأوقاف على معرفة حق الرديف في المشاركة وأنواع القضايا التي عُرضت على المجلس.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-awqaf-council-1947-election"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi",
+      "title": "جوسية في قائمتي حمص وقنّسرين عند اليعقوبي والمقدسي",
+      "axis": "administration",
+      "also": [],
+      "period": "early-islamic",
+      "topic": "إشكال تبعية إحدى مراحل الطريق",
+      "scope": "جوسية في كتاب البلدان وأحسن التقاسيم",
+      "summary": "ينص اليعقوبي على أن جوسية من حمص، وتقع في تعداد مدن قنّسرين في طبعة المقدسي المصورة.",
+      "related": [
+        "homs-jund-southern-entry-jusiya-qara",
+        "homs-jund-northern-entry-tal-mannas",
+        "homs-qinnasrin-jund-separation-baladhuri"
+      ],
+      "focus": "هل تبيّن نسخ أخرى للمقدسي انتقال جوسية بين الكورتين أو تغير ترتيب القائمة؟",
+      "question": "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "yaqubi",
+          "title": "التبعية في أول طريق دمشق",
+          "text": "يضع اليعقوبي جوسية أول مرحلة من حمص إلى دمشق، ويلحقها بحمص. ويصرح أن قارا يبدأ عندها عمل دمشق في هذا المسار.",
+          "grade": "original",
+          "refs": [
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        },
+        {
+          "id": "muqaddasi",
+          "title": "موضع جوسية في طبعة بريل",
+          "text": "يجعل المتن اسم جوسية بعد رفنية في القائمة التي تبدأ بقنّسرين. ثم يفتتح قيد حمص بعنوان يعيّن اسم القصبة ويمضي إلى مدنها. وفي وصف حلب التالي يرد باب حمص بين أبوابها، وهو موضع آخر لكلمة حمص في الصفحات المجاورة.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-hims-hawz-and-jusiya-leiden",
+            "muqaddasi-bab-hims-in-aleppo-leiden"
+          ]
+        },
+        {
+          "id": "variant",
+          "title": "فرضية اختلاف النقل",
+          "text": "نبّه لويس شيخو إلى غرابة إدراج جوسية في قنّسرين، واقترح اضطراب ترتيب بعض الأسطر احتمالًا. يحتاج تعيين سبب الفرق بين النصين إلى فحص النسخ ومعرفة تبعية الموضع في كل زمن.",
+          "grade": "unresolved",
+          "refs": [
+            "muqaddasi-hims-hawz-and-jusiya-leiden",
+            "sheikho-muqaddasi-hims-jusiya-commentary",
+            "yaqubi-hims-south-road-and-shore-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-qinnasrin-jund-separation-baladhuri",
+      "title": "حمص وقنّسرين في رواية نشأة الجندين عند البلاذري",
+      "axis": "administration",
+      "also": [],
+      "period": "early-islamic",
+      "topic": "تعاقب التسميات الإدارية للأجناد",
+      "scope": "حمص وقنّسرين والعواصم",
+      "summary": "يروي البلاذري مرحلة اجتماع حمص وقنّسرين ثم ينقل أخبار إفراد قنّسرين وتكوين العواصم.",
+      "related": [
+        "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi",
+        "homs-jund-four-coastal-towns-and-antartus"
+      ],
+      "focus": "ما أقدم قيد مستقل يعيّن تاريخ فصل قنّسرين عن حمص على وجه الضبط؟",
+      "question": "homs-qinnasrin-jund-separation-baladhuri-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "same",
+          "title": "الوحدة الإدارية في خبر الفتح",
+          "text": "يضع البلاذري في آخر خبر حمص وقنّسرين عبارةً تدل على اجتماعهما في ترتيب أول. ويذكر اختلاف أصحاب الأخبار في تفسير إطلاق لفظ الجند.",
+          "grade": "original",
+          "refs": [
+            "baladhuri-hims-yuhanna-and-city-compact",
+            "baladhuri-hims-qinnasrin-jund-separation"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "الإفراد والعواصم",
+          "text": "ينسب نص فتوح البلدان جعل قنّسرين وأنطاكية ومنبج جندًا إلى يزيد بن معاوية، ثم يذكر ترتيبًا آخر لهارون الرشيد يفرد عددًا من المدن في العواصم.",
+          "grade": "original",
+          "refs": [
+            "baladhuri-hims-qinnasrin-jund-separation"
+          ]
+        },
+        {
+          "id": "books",
+          "title": "الكورتان في قراءة لاحقة",
+          "text": "تأتي حمص وقنّسرين في رأس قائمة الشام عند المقدسي بوصفهما كورتين. وتفيد سلسلة الشواهد في تتبع اختلاف الاستعمال الإداري بين المصنفين والحقب.",
+          "grade": "corroborated",
+          "refs": [
+            "baladhuri-hims-qinnasrin-jund-separation",
+            "muqaddasi-hims-hawz-and-jusiya-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-khan-al-sabil-travel-arrival-1184",
+      "title": "الوصول إلى حمص والنزول في خان السبيل سنة ١١٨٤",
+      "axis": "daily",
+      "also": [
+        "services"
+      ],
+      "period": "medieval",
+      "topic": "زمن الوصول وعادة النزول بظاهر المدينة",
+      "scope": "من معبر الرستن إلى خان السبيل في رحلة ابن جبير",
+      "summary": "يضبط ابن جبير زمن وصوله ويعيّن نزوله في خان بظاهر حمص قبل عرض معالمها.",
+      "related": [
+        "qara-khan-cistern-homs-travel-route",
+        "homs-citadel-silhouette-muqaddasi-jubayr",
+        "homs-seville-landscape-memory-ibn-jubayr"
+      ],
+      "focus": "ما موضع خان السبيل الذي كان ينزل فيه القادمون من الرستن إلى حمص؟",
+      "question": "homs-khan-al-sabil-travel-arrival-1184-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "crossing",
+          "title": "السير ليلًا من حماة",
+          "text": "يذكر الرحالة خروجه من حماة مساء السبت، وعبوره العاصي على جسر حجري في نصف الليل قرب الرستن. يفصل بذلك بين المعبر وبين مدينة النزول عند الفجر.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "arrival",
+          "title": "شروق الأحد وخان السبيل",
+          "text": "يضبط وصوله إلى حمص في العشرين من ربيع الأول ويقابله بأول تموز في الرواية. ونزل بخان السبيل في ظاهر المدينة.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "stay",
+          "title": "الإقامة ومواصلة السير",
+          "text": "تذكر الرحلة بقاءه يوم الأحد وصباح الاثنين، ثم الرحيل إلى المشعر وقارا. يتيح هذا التسلسل اختبار يوم الوصول من داخل الرواية ووضع مسافة الخان ضمن مسار عملي.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-public-premises-closing-hours-1929",
+      "title": "إغلاق المقاهي والمسارح والنزل في قرار حمص سنة ١٩٢٩",
+      "axis": "daily",
+      "also": [
+        "administration"
+      ],
+      "period": "mandate",
+      "topic": "أثر قرار مؤقت في أوقات عمل الأماكن العامة",
+      "scope": "مدينة حمص في العدد الرابع من الجريدة الرسمية لسنة ١٩٢٩",
+      "summary": "تحفظ المادة الأولى قائمة أماكن كان يشملها الإغلاق المسائي وزمن بدء التنفيذ.",
+      "related": [
+        "homs-market-streets-jubayr-battuta",
+        "homs-municipal-council-salname-1318"
+      ],
+      "focus": "كم دام الإغلاق وكيف أعلنت البلدية للناس بدءه ورفعه؟",
+      "question": "homs-public-premises-closing-hours-1929-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "hours",
+          "title": "ساعة الإغلاق في النص",
+          "text": "يحدد القرار السابعة مساء لتوقف التجول وإغلاق المؤسسات العامة في المدينة. ويأتي التوقيت بصيغة «السابعة زوالية» في التفريغ.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-curfew-949-streets-and-establishments"
+          ]
+        },
+        {
+          "id": "places",
+          "title": "الأماكن التي تعددها المادة",
+          "text": "يمثل النص بالمقاهي والمسارح والنزل والمطاعم. تعرّف هذه الأسماء ما كان يدخل في الأماكن العامة المشمولة في مناسبة بعينها.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-curfew-949-streets-and-establishments"
+          ]
+        },
+        {
+          "id": "duration",
+          "title": "المدة الفعلية في سجلات المدينة",
+          "text": "تربط خاتمة القرار بدء النفاذ بإعلانه في المدينة. يُطلب خبر إعلان التنفيذ أو رفعه لتحديد مدة تغير عمل هذه الأماكن.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-curfew-949-streets-and-establishments"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-tartus-salamiya-east-west-route-ibn-hawqal",
+      "title": "من حمص إلى أنطرطوس وسلمية في حساب ابن حوقل",
+      "axis": "services",
+      "also": [
+        "trade"
+      ],
+      "period": "early-islamic",
+      "topic": "مراحل الطريق عرضًا بين البحر والبادية",
+      "scope": "حمص نقطة وسط في وصف عرض بلاد الشام",
+      "summary": "يضع ابن حوقل حمص على يومين سيرًا نحو ثغر أنطرطوس ويوم نحو سلمية في طرف البادية.",
+      "related": [
+        "homs-journey-days-istakhri-yaqubi",
+        "homs-jund-four-coastal-towns-and-antartus"
+      ],
+      "focus": "ما المحطات الوسيطة التي كان يمر بها المسافر بين طرطوس وحمص وسلمية؟",
+      "question": "homs-tartus-salamiya-east-west-route-ibn-hawqal-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "west",
+          "title": "يومان نحو الساحل",
+          "text": "يذكر ابن حوقل أن المسافة من حمص إلى أنطرطوس على بحر الروم مسيرة يومين غربًا. ويصف الإصطخري أنطرطوس في موضع آخر بأنها ثغر لأهل حمص.",
+          "grade": "corroborated",
+          "refs": [
+            "ibn-hawqal-hims-transect-tartus-salamiya",
+            "istakhri-hims-jund-city-leiden-1870"
+          ]
+        },
+        {
+          "id": "east",
+          "title": "يوم نحو البادية",
+          "text": "يقدّر الكاتب سير حمص إلى سلمية يومًا في اتجاه الشرق، ويضع سلمية عند البادية ضمن حسابه العرضي.",
+          "grade": "single",
+          "refs": [
+            "ibn-hawqal-hims-transect-tartus-salamiya"
+          ]
+        },
+        {
+          "id": "other",
+          "title": "المسافة العرضية والطريق الطولي",
+          "text": "يستعمل ابن حوقل هذا المثال في تحديد عرض الشام. أما طريق حلب وحمص ودمشق فيدخل في حساب الطول عنده وعند الإصطخري، وتظل التقديرات بوحدات السير الأصلية.",
+          "grade": "corroborated",
+          "refs": [
+            "ibn-hawqal-hims-transect-tartus-salamiya",
+            "istakhri-hims-aleppo-damascus-days"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-market-copper-figure-muqaddasi",
+      "title": "قبة السوق وصورة الرجل على السمكة في وصف المقدسي",
+      "axis": "memory",
+      "also": [
+        "urban"
+      ],
+      "period": "early-islamic",
+      "topic": "الفصل بين وصف الصنعة والروايات الشائعة",
+      "scope": "السوق القريب من جامع حمص في أحسن التقاسيم",
+      "summary": "تذكر فقرة المقدسي صورة من نحاس فوق قبة السوق وتشير إلى الرياح، ثم تتحفظ على أقوال جرت حولها.",
+      "related": [
+        "homs-yuhanna-church-quarter-half-in-sources",
+        "homs-market-streets-jubayr-battuta",
+        "homs-scorpion-stone-and-dome-folklore"
+      ],
+      "focus": "هل وصف رحالة آخر موضع تمثال النحاس وصفًا يعيّن القبة ذاتها؟",
+      "question": "homs-market-copper-figure-muqaddasi-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "top",
+          "title": "الصورة في متن طبعة بريل",
+          "text": "يصف المقدسي قبة عند سوق الجامع، ويذكر على رأسها ما يشبه رجلًا نحاسيًا واقفًا على سمكة. وتأتي الإشارة إلى الرياح الأربع في الجملة نفسها.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden"
+          ]
+        },
+        {
+          "id": "report",
+          "title": "حدّ ما يسنده المؤلف",
+          "text": "يفصل سياق المقدسي بين وصف الصورة وبين أقوال يذكر أنها غير صحيحة. يساعد موقع التحفظ في ضبط العبارة عند نقلها إلى وصف المعلم.",
+          "grade": "original",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden"
+          ]
+        },
+        {
+          "id": "next",
+          "title": "تتبع القبة في الروايات اللاحقة",
+          "text": "يضع العمري قبة مشهورة إلى جانب الجامع. وتحتاج نسبة صورة النحاس إلى القبة التي يصفها إلى شاهد يذكر الموضع والصورة معًا.",
+          "grade": "unresolved",
+          "refs": [
+            "muqaddasi-hims-citadel-rain-market-leiden",
+            "umari-hims-urban-water-and-textiles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-scorpion-stone-and-dome-folklore",
+      "title": "حجر العقرب وقبة الجامع في روايات عجائب حمص",
+      "axis": "memory",
+      "also": [],
+      "period": "medieval",
+      "topic": "التقاليد الأدبية المرتبطة بموضع أثري",
+      "scope": "باب الجامع والسوق عند ياقوت والعمري",
+      "summary": "يقارن الأرشيف حكاية حجر عند الباب بخبر قبة بجوار الجامع، ويحفظهما شاهدين على الذاكرة المحلية.",
+      "related": [
+        "homs-market-copper-figure-muqaddasi"
+      ],
+      "focus": "هل يثبت رسم للسوق أو للجامع موضع الحجر أو القبة ذات التسمية الشعبية؟",
+      "question": "homs-scorpion-stone-and-dome-folklore-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "stone",
+          "title": "صورتان على حجر عند ياقوت",
+          "text": "ينقل ياقوت خبر حجر أبيض فيه صورة إنسان وصورة عقرب ويضعه قرب باب المسجد والبيعة. يرد الخبر في مادة العجائب المنقولة عن أصحابها.",
+          "grade": "single",
+          "refs": [
+            "yaqut-hims-white-stone-scorpion-account"
+          ]
+        },
+        {
+          "id": "dome",
+          "title": "قبة العقارب في رواية العمري",
+          "text": "يسمي العمري قبة العقارب بجانب الجامع، ويروي ما شاع من قول عن علاقتها بتراب حمص. تفيد الرواية في تتبع تسمية مكان داخل الذاكرة الشعبية.",
+          "grade": "single",
+          "refs": [
+            "umari-hims-urban-water-and-textiles"
+          ]
+        },
+        {
+          "id": "evidence",
+          "title": "الموضع والتسمية كما بلغا الكاتب",
+          "text": "تتقارب الأخبار في صلتها بالجامع وتختلف في الشكل الذي تصفه. يحتاج تعيين حجر باقٍ أو موضع القبة إلى رسم أو صورة أو سجل آثار، ويُحفظ مضمون الروايتين ضمن تاريخ المعتقد الشعبي.",
+          "grade": "unresolved",
+          "refs": [
+            "yaqut-hims-white-stone-scorpion-account",
+            "umari-hims-urban-water-and-textiles",
+            "muqaddasi-hims-citadel-rain-market-leiden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-seville-landscape-memory-ibn-jubayr",
+      "title": "حمص وإشبيلية في ذاكرة ابن جبير للمنظر العمراني",
+      "axis": "memory",
+      "also": [],
+      "period": "medieval",
+      "topic": "تذكّر المدن في أدب الرحلات",
+      "scope": "المقارنة في وصف الوصول إلى حمص",
+      "summary": "يشبّه ابن جبير منظر حمص على البعد بإشبيلية في البسيط وهيئة الموضع، ويعزو خبر التسمية إلى ما يُذكر.",
+      "related": [
+        "homs-khan-al-sabil-travel-arrival-1184",
+        "homs-citadel-silhouette-muqaddasi-jubayr"
+      ],
+      "focus": "أي النصوص الأندلسية القديمة توثق استعمال اسم حمص لإشبيلية وسياقه؟",
+      "question": "homs-seville-landscape-memory-ibn-jubayr-evidence",
+      "batch": 7,
+      "edition": 24,
+      "sections": [
+        {
+          "id": "view",
+          "title": "تشبيه يبتدئ من الإطلال",
+          "text": "يحدد ابن جبير موضع التشبيه بفعل النظر إلى المدينة من بعيد، ثم يسمي البسيط والمنظر وهيئة الموضع. وفي العبارة نفسها يحد نطاق الشبه بما لاح له من جهة معينة.",
+          "grade": "single",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "narration",
+          "title": "خبر الاسم المنقول",
+          "text": "ينقل الرحالة قولًا عن تسمية إشبيلية بحمص وعن نزول أهل حمص فيها. يحتاج تتبع الخبر إلى مصادر الأندلس التي تروي التسمية ونزول الجند.",
+          "grade": "unresolved",
+          "refs": [
+            "ibn-jubayr-hims-walls-khan-and-qara"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "قراءة التشبيه في تاريخ الرحلة",
+          "text": "يستشهد لويس شيخو بعبارة ابن جبير مثالًا على استحضار بلد من الأندلس أثناء زيارة الشام. يفيد هذا الشرح في تمييز مشاهدة المنظر من الخبر المتوارث عن الاسم.",
+          "grade": "corroborated",
+          "refs": [
+            "sheikho-jubayr-hims-seville-comparison",
+            "ibn-jubayr-hims-walls-khan-and-qara"
           ]
         }
       ]
@@ -22895,14 +24419,15 @@
       "title": "تعيين ختم أحمد الأخرس واسمه الكامل",
       "period": "ottoman",
       "summary": "ظهر اسم أحمد الأخرس في القراءة المنشورة لأسماء التجار سنة ١٨٧٧.",
-      "next": "تُراجع الورقة الأولى من Y.EE. 68/33 بدقة أعلى، وتُقابل صفوف الأختام بتفريغ الأتاسي لتعيين الختم وقراءة لقبه واسم أبيه إن ورد.",
+      "next": "يُبحث عن بصمة أحمد الأخرس ضمن صفوف التجار من الورقة الأولى، وتُقابل بالأسماء المجاورة في ترتيب التفريغ وبأي ختم آخر لصاحب الاسم.",
       "status": "قيد التحقيق",
       "refs": [
         "homs-ottoman-petitions-1877",
         "atallah-akhras-betrothal",
         "homs-petition-sanjak-1901",
         "akhras-family-account",
-        "boa-homs-thanks-1877-yee-68-33-first-leaf"
+        "boa-homs-thanks-1877-yee-68-33-first-leaf",
+        "boa-homs-thanks-1877-yee-68-33-second-leaf"
       ]
     },
     {
@@ -23917,15 +25442,16 @@
     },
     {
       "id": "husni-droubi-chamber-1935-evidence",
-      "title": "ما رقم المرسوم الذي سمّى حسني دروبي وأي غرفة يعيّنها رأسه؟",
+      "title": "ما اسم والد حسني دروبي وما صفته التجارية في سجل الغرفة أو محاضرها؟",
       "period": "mandate",
-      "summary": "يرد حسني دروبي ضمن قائمة تجار يقرن ناقلها عددًا منهم بمدينة حمص. وتحتاج صفة التعيين واسم الغرفة إلى مقابلة رأس المرسوم الأصلي.",
-      "next": "يُطلب فهرس مراسيم ١٩٣٥، ثم تُعاين صفحة التعيين وخانة الاسم. وتُفحص قوائم الغرف والجرائد بطريقتَي الرسم «دروبي» و«الدروبي».",
+      "summary": "يسمي تفريغ مرسوم الغرف التجارية رقم ٣٤٨٧ حسني دروبي تحت عنوان لوائي حمص وحماة، مع نسبة اسمه إلى حمص. وتُصحح هذه القراءة إحالة عرض لاحق إلى غرفة دمشق.",
+      "next": "تُطلب صورة العدد ٣ من الجريدة الرسمية وسجل أعضاء الغرفة لتعيين الاسم الأبوي ومدة العضوية والمهنة.",
       "status": "قيد التحقيق",
       "refs": [
         "syrmh-husni-droubi-chamber-1935",
         "federation-homs-commerce-chamber-directory",
-        "homs-chamber-trade-lists"
+        "homs-chamber-trade-lists",
+        "syrmh-commercial-decree-3487-homs-hama"
       ]
     },
     {
@@ -24678,13 +26204,14 @@
       "id": "rastan-walls-arches-and-gates-in-geography-evidence",
       "title": "أي أجزاء من الجدران والأبواب الموصوفة في النص يمكن تعيينها في مسح الرستن الأثري؟",
       "period": "ottoman",
-      "summary": "يجمع وصف الرستن بين بيوت قائمة وآثار جدران وعقود وأبواب. ويتيح هذا الوصف سؤالًا عن موضع تلك البقايا في مسح البلدة اللاحق.",
+      "summary": "يقابل وصف ابن سباهي زاده للرستن نص أبي الفداء الأسبق، ويتتبع خلفية نقل أخبار الجدران والأبواب قبل مقارنتها بصور الموقع في القرن العشرين.",
       "next": "تُراجع إحالات المدخل الجغرافي إلى مصادره، ثم تُقابل عباراته بمخطط السور والجرد الميداني والمناظر الجوية.",
       "status": "قيد التحقيق",
       "refs": [
         "masaha-oudah-almasalik-rastan-masonry",
         "ifpo-rastan-aerial-21579-1932",
-        "ifpo-rastan-aerial-21580-1934"
+        "ifpo-rastan-aerial-21580-1934",
+        "abulfida-rastan-walls-arches-and-canal"
       ]
     },
     {
@@ -24758,7 +26285,8 @@
       "status": "قيد التحقيق",
       "refs": [
         "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
-        "syrmh-alifba-syrian-american-experts-1947"
+        "syrmh-alifba-syrian-american-experts-1947",
+        "syrmh-homs-food-and-fuel-minister-1947"
       ]
     },
     {
@@ -26006,7 +27534,8 @@
       "status": "قيد التحقيق",
       "refs": [
         "abulfida-rastan-walls-arches-and-canal",
-        "frmae-homs-rastan-levelling-1935"
+        "frmae-homs-rastan-levelling-1935",
+        "masaha-oudah-almasalik-rastan-masonry"
       ]
     },
     {
@@ -26262,6 +27791,301 @@
         "isam-homs-municipal-education-salname-1312",
         "isam-homs-land-and-qusayr-register-salname-1312"
       ]
+    },
+    {
+      "id": "homs-citadel-silhouette-muqaddasi-jubayr-evidence",
+      "title": "أين كان موضع الراصد الذي وصف انفصال القلعة عن عمران حمص؟",
+      "period": "medieval",
+      "summary": "يركز المقدسي على ظهور القلعة من الخارج، ويضعها ابن جبير إلى الجنوب من المدينة في وصف الطريق.",
+      "next": "تقابل أوصاف الوصول بخطوط الأفق في الخرائط وبموقع الخان إذا ظهر قيد يعيّنه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "muqaddasi-hims-citadel-rain-market-leiden",
+        "ibn-jubayr-hims-walls-khan-and-qara",
+        "arabency-emesa-wall-church-and-north-area",
+        "king-homs-citadel-excavations-1997-2001"
+      ]
+    },
+    {
+      "id": "homs-northern-wall-church-and-city-limit-evidence",
+      "title": "أين يمر الجدار في مخطط الحفر المنشور وما تاريخ الطبقة الملامسة لكل جدار؟",
+      "period": "medieval",
+      "summary": "يعطي تقاطع السور مع بقايا مبنى شمالي أساسًا لفحص حدود عمران حمص في حقبتين.",
+      "next": "تُطلب الرسوم التفصيلية لموضع المبنى الشمالي وسجل طبقات الحفر قبل تعيين خط للسور الأقدم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "arabency-emesa-wall-church-and-north-area",
+        "arabency-emesa-hellenistic-plan-debate",
+        "ibn-jubayr-hims-walls-khan-and-qara"
+      ]
+    },
+    {
+      "id": "homs-market-streets-jubayr-battuta-evidence",
+      "title": "أي فروع السوق المعروفة من سجلات الأوقاف يمكن وصلها بوصف الرحالتين؟",
+      "period": "medieval",
+      "summary": "ينظر ابن جبير إلى حال الأسواق عند زيارته، ويبرز ابن بطوطة اتساع شوارعها في روايته.",
+      "next": "تقابل نصوص الرحلات بسجلات العقار والوقف لتعيين السوق أو الشارع قبل رسمه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ibn-jubayr-hims-walls-khan-and-qara",
+        "ibn-battuta-hims-market-mosque-and-pool",
+        "muqaddasi-hims-citadel-rain-market-leiden"
+      ]
+    },
+    {
+      "id": "homs-government-house-completion-contract-1949-evidence",
+      "title": "أي مخطط أو محضر استلام يعيّن موقع دار الحكومة المقصودة وتاريخ إشغالها؟",
+      "period": "modern",
+      "summary": "ينقل سجل أيلول خبر إسناد إتمام بناء يفترض أن يستوعب الدوائر الرسمية في حمص.",
+      "next": "يُبحث في دفاتر الأشغال العامة وسجلات المحافظة والعقارات عن رسم المشروع ومحضر التسليم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-government-house-contract-1949",
+        "ottoman-homs-saraya-plans"
+      ]
+    },
+    {
+      "id": "homs-mamdouh-droubi-awqaf-1947-evidence",
+      "title": "هل يعيّن قرار الأوقاف اسم والد ممدوح الدروبي أو الفئة التي كان رديفًا عنها؟",
+      "period": "modern",
+      "summary": "يظهر ممدوح الدروبي في قائمة الردفاء، ويرد الاسم نفسه في خبر وفد حمصي سنة ١٩٦٠.",
+      "next": "يُطلب قرار الانتخاب الأصلي ومحضر مباشرته وأي سجل مهني يحمل الاسم الكامل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-awqaf-council-1947-election",
+        "mardambey-homs-delegation-mamdouh-droubi"
+      ]
+    },
+    {
+      "id": "homs-citadel-sealed-floors-and-pottery-evidence",
+      "title": "أي مستويات الأرضيات تقترن مباشرة بكل مرحلة من بناء القاعة؟",
+      "period": "medieval",
+      "summary": "تتيح مواضع الخزف في الأرضيات المختومة متابعة استعمال القاعات في فترات متباعدة.",
+      "next": "تقابل الرسوم الطبقية بصور الفخار والأرضيات ومقاطع الجدران.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "king-homs-citadel-excavations-1997-2001",
+        "levant-homs-citadel-fieldwork-1995-1999"
+      ]
+    },
+    {
+      "id": "homs-citadel-redeposited-lamp-and-mosaic-evidence",
+      "title": "هل يمكن ربط بقايا الفسيفساء أو المصباح بموضع ثابت أسفل الردم؟",
+      "period": "late-antique",
+      "summary": "يسجّل فريق الحفر شواهد رومانية وبيزنطية في ردم منقول، ويحدد ما يمكن استنتاجه عن استيطان التل منها.",
+      "next": "يُقابل سجل اللقى بتوثيق فرق الردم والقطاعات التي كشفت البئر والدرج.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "king-homs-citadel-excavations-1997-2001"
+      ]
+    },
+    {
+      "id": "emesa-hellenistic-layout-seleucid-dates-evidence",
+      "title": "أي خط شارع أو جزء من المخطط أمكن وصله بطبقة هلنستية في حفر منشور؟",
+      "period": "ancient",
+      "summary": "يعتمد نقاش إعادة التأسيس الهلنستي على قراءة اتجاهات المخطط وصيغ التأريخ، ويرتبط الرأي الآخر بازدهار المدينة في العصر الروماني.",
+      "next": "تُراجع خرائط الفرضيتين ومواضع النقوش والمنشآت ثابتة التأريخ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "arabency-emesa-hellenistic-plan-debate",
+        "arabency-emesa-wall-church-and-north-area"
+      ]
+    },
+    {
+      "id": "emesa-sharafa-catacombs-discovery-layers-evidence",
+      "title": "ما أقدم طبقة ثابتة التأريخ في دياميس الشرفة وما علاقتها بالممرات الأولى؟",
+      "period": "late-antique",
+      "summary": "يسجل العرض الأثري عمارة المدافن ومواد مؤرخة في الجزء الذي شمله الحفر، مع فصل ما اقترح عن التأسيس.",
+      "next": "يُطلب كتالوج اللقى والمقاطع المؤرخة بحسب كل غرفة وقطاع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "arabency-emesa-sharafa-catacomb-finds",
+        "arabency-homs-early-christian-structures"
+      ]
+    },
+    {
+      "id": "homs-muqaddasi-rainfall-drinking-water-evidence",
+      "title": "ما المنشآت التي كانت تجمع المطر للشرب في حمص في زمن المقدسي؟",
+      "period": "early-islamic",
+      "summary": "تُثبت عبارة المقدسي أولوية ماء المطر في الشرب في وصفه، مع ذكر النهر في الجملة نفسها.",
+      "next": "تُطلب نتائج تنقيب أو سجلات تصف خزانات الدور وأساليب إدخال مياهها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "muqaddasi-hims-citadel-rain-market-leiden",
+        "istakhri-hims-jund-city-leiden-1870",
+        "ibn-jubayr-hims-walls-khan-and-qara"
+      ]
+    },
+    {
+      "id": "qara-khan-cistern-homs-travel-route-evidence",
+      "title": "هل يمكن تعيين خان قارا وصهريجه من مخطط أو كشف أثري؟",
+      "period": "medieval",
+      "summary": "يعطي ابن جبير وصفًا لماء صهريج الخان المتصل بعين وبموضع نزول المسافر.",
+      "next": "تقابل مواضع الخانات ومصادر المياه في سجلات قارا بوصف الرحالة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ibn-jubayr-hims-walls-khan-and-qara",
+        "yaqubi-hims-south-road-and-shore-leiden"
+      ]
+    },
+    {
+      "id": "homs-hama-trade-industry-decrees-1935-evidence",
+      "title": "أي قرار يعيّن مركز الغرفة واختصاصها والحدود التي لزم بها الأعضاء بعد التعيين؟",
+      "period": "mandate",
+      "summary": "يعين مرسومان مؤرخان في اليوم نفسه قائمتين منفصلتين للتجارة والصناعة، ويثبت الأول موضع اسم حسني دروبي.",
+      "next": "تُطلب صورة العدد ٣ والمرسومان السابقان ٣١٨٧ و٣١٨٥ لسنة ١٩٣٤ لإثبات مقار الغرف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-commercial-decree-3487-homs-hama",
+        "syrmh-industrial-decree-3486-homs-hama"
+      ]
+    },
+    {
+      "id": "homs-cloth-in-al-umari-comparison-evidence",
+      "title": "أي وثيقة حمصية تسمي نوع القماش أو موضع نسجه في زمن العمري؟",
+      "period": "medieval",
+      "summary": "يصف العمري قماش حمص ويقارنه بصنعة مدن أخرى، وتختلف قراءة السلعة في عبارة منفصلة عن بر بعلبك.",
+      "next": "تُقابل ألفاظ البز والقماش بأسماء الحرف في سجلات السوق والوقف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "umari-hims-urban-water-and-textiles",
+        "umari-hims-cloth-alexandria-sanaa"
+      ]
+    },
+    {
+      "id": "homs-rice-and-fuel-supply-petition-1947-evidence",
+      "title": "ما جدول التوزيع الذي أقرته الوزارة للأرز والحطب والفحم في حمص شتاء ١٩٤٧؟",
+      "period": "modern",
+      "summary": "يذكر سجل الزيارة مناقشة تقدير الأرز بحسب السكان وطلب تجار المدينة تدبير الحطب والفحم.",
+      "next": "تُطلب عريضة التجار الأصلية وقرارات التموين ومحضر لقاء المحافظة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-food-and-fuel-minister-1947",
+        "syrmh-alifba-jamil-akhras-agriculture-tour-1947"
+      ]
+    },
+    {
+      "id": "homs-yuhanna-church-quarter-half-in-sources-evidence",
+      "title": "هل تعكس نسبتا الربع والنصف مرحلتين في استعمال المبنى أو اختلاف روايات الواقعة؟",
+      "period": "early-islamic",
+      "summary": "يحفظ البلاذري صيغة الربع في خبر الصلح، ويعرض المقدسي رواية النصف في وصف المدينة.",
+      "next": "تُطلب النصوص الوسيطة ومخططات المنشآت المكتشفة، وتُقارن بها الروايتان من غير استخراج مساحة تقريبية منهما.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "baladhuri-hims-yuhanna-and-city-compact",
+        "muqaddasi-hims-citadel-rain-market-leiden",
+        "berchem-fatio-homs-town-165"
+      ]
+    },
+    {
+      "id": "homs-awqaf-council-1947-representation-evidence",
+      "title": "ما اللائحة التي حدّدت طريقة انتخاب فئات مجلس الأوقاف ومتى كان الرديف يحل محل العضو؟",
+      "period": "modern",
+      "summary": "يذكر خبر القرار ست فئات ممثلة في مجلس حمص وخمسة ردفاء بينهم ممدوح الدروبي.",
+      "next": "تُطلب صورة قرار التثبيت ولائحة المجالس ومحاضر جلسة تتضمن حضور الردفاء.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-awqaf-council-1947-election"
+      ]
+    },
+    {
+      "id": "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi-evidence",
+      "title": "هل تبيّن نسخ أخرى للمقدسي انتقال جوسية بين الكورتين أو تغير ترتيب القائمة؟",
+      "period": "early-islamic",
+      "summary": "ينص اليعقوبي على أن جوسية من حمص، وتقع في تعداد مدن قنّسرين في طبعة المقدسي المصورة.",
+      "next": "تُقابل مواضع جوسية وحدود قنّسرين وحمص في النصوص المخطوطة وفي الشواهد على الطريق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "yaqubi-hims-south-road-and-shore-leiden",
+        "muqaddasi-hims-hawz-and-jusiya-leiden",
+        "muqaddasi-bab-hims-in-aleppo-leiden",
+        "sheikho-muqaddasi-hims-jusiya-commentary"
+      ]
+    },
+    {
+      "id": "homs-qinnasrin-jund-separation-baladhuri-evidence",
+      "title": "ما أقدم قيد مستقل يعيّن تاريخ فصل قنّسرين عن حمص على وجه الضبط؟",
+      "period": "early-islamic",
+      "summary": "يروي البلاذري مرحلة اجتماع حمص وقنّسرين ثم ينقل أخبار إفراد قنّسرين وتكوين العواصم.",
+      "next": "تُقابل رواية البلاذري بصيغ الخراج والجباية وأخبار الولايات المرتبة زمنيًا.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "baladhuri-hims-yuhanna-and-city-compact",
+        "baladhuri-hims-qinnasrin-jund-separation",
+        "muqaddasi-hims-hawz-and-jusiya-leiden"
+      ]
+    },
+    {
+      "id": "homs-khan-al-sabil-travel-arrival-1184-evidence",
+      "title": "ما موضع خان السبيل الذي كان ينزل فيه القادمون من الرستن إلى حمص؟",
+      "period": "medieval",
+      "summary": "يضبط ابن جبير زمن وصوله ويعيّن نزوله في خان بظاهر حمص قبل عرض معالمها.",
+      "next": "تُجمع أسماء الخانات الواقعة خارج السور في نصوص الرحلات والأوقاف والخرائط.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ibn-jubayr-hims-walls-khan-and-qara"
+      ]
+    },
+    {
+      "id": "homs-public-premises-closing-hours-1929-evidence",
+      "title": "كم دام الإغلاق وكيف أعلنت البلدية للناس بدءه ورفعه؟",
+      "period": "mandate",
+      "summary": "تحفظ المادة الأولى قائمة أماكن كان يشملها الإغلاق المسائي وزمن بدء التنفيذ.",
+      "next": "تُطلب أعداد الصحف القريبة من تاريخ القرار وما نشرته عن الإغلاق وإعادة العمل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-curfew-949-streets-and-establishments"
+      ]
+    },
+    {
+      "id": "homs-tartus-salamiya-east-west-route-ibn-hawqal-evidence",
+      "title": "ما المحطات الوسيطة التي كان يمر بها المسافر بين طرطوس وحمص وسلمية؟",
+      "period": "early-islamic",
+      "summary": "يضع ابن حوقل حمص على يومين سيرًا نحو ثغر أنطرطوس ويوم نحو سلمية في طرف البادية.",
+      "next": "تُقابل أسماء المحطات في الرحلات والأدلة اللاحقة بشواهد المسلك العرضي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ibn-hawqal-hims-transect-tartus-salamiya",
+        "istakhri-hims-jund-city-leiden-1870",
+        "istakhri-hims-aleppo-damascus-days"
+      ]
+    },
+    {
+      "id": "homs-market-copper-figure-muqaddasi-evidence",
+      "title": "هل وصف رحالة آخر موضع تمثال النحاس وصفًا يعيّن القبة ذاتها؟",
+      "period": "early-islamic",
+      "summary": "تذكر فقرة المقدسي صورة من نحاس فوق قبة السوق وتشير إلى الرياح، ثم تتحفظ على أقوال جرت حولها.",
+      "next": "تُقابل ألفاظ القبة والصورة والموضع في مؤلفات متعاقبة وفي خرائط السوق وصور معالمه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "muqaddasi-hims-citadel-rain-market-leiden",
+        "umari-hims-urban-water-and-textiles"
+      ]
+    },
+    {
+      "id": "homs-scorpion-stone-and-dome-folklore-evidence",
+      "title": "هل يثبت رسم للسوق أو للجامع موضع الحجر أو القبة ذات التسمية الشعبية؟",
+      "period": "medieval",
+      "summary": "يقارن الأرشيف حكاية حجر عند الباب بخبر قبة بجوار الجامع، ويحفظهما شاهدين على الذاكرة المحلية.",
+      "next": "تُراجع صور واجهات الجامع وخرائط السوق وتواريخ الأسماء المحلية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "yaqut-hims-white-stone-scorpion-account",
+        "umari-hims-urban-water-and-textiles",
+        "muqaddasi-hims-citadel-rain-market-leiden"
+      ]
+    },
+    {
+      "id": "homs-seville-landscape-memory-ibn-jubayr-evidence",
+      "title": "أي النصوص الأندلسية القديمة توثق استعمال اسم حمص لإشبيلية وسياقه؟",
+      "period": "medieval",
+      "summary": "يشبّه ابن جبير منظر حمص على البعد بإشبيلية في البسيط وهيئة الموضع، ويعزو خبر التسمية إلى ما يُذكر.",
+      "next": "تُقابل رواية ابن جبير بكتب البلدان الأندلسية التي تؤرخ التسمية والمواضع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ibn-jubayr-hims-walls-khan-and-qara",
+        "sheikho-jubayr-hims-seville-comparison"
+      ]
     }
   ],
   "releases": [
@@ -26379,6 +28203,11 @@
       "edition": 23,
       "count": 26,
       "notes": "بدأت دفعة كتب البلدان وسجلات الإدارة بمقابلة حدود جند حمص وصفحات سالنامة ١٣٠٨هـ. أضيفت دراسات في الأقضية ومضبطة الانتخابات وإحصاء القرى، ووُثّقت شواهد جديدة للدروبي والأخرس."
+    },
+    {
+      "edition": 24,
+      "count": 24,
+      "notes": "اكتملت دفعة كتب البلدان وسجلات الإدارة بخمسين دراسة. قوبلت روايات السور والسوق والماء بنصوص الرحلات، وروجعت قيود غرفة التجارة والأوقاف وشواهد الدروبي والأخرس."
     }
   ]
 }
