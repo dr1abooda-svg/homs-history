@@ -1873,5 +1873,50 @@
     },
     "synthesis": "تُطلب صفحة العنوان وآخر صفحة مرقمة لقراءة بيانات النسخة مباشرة.",
     "followup": "homs-folklore-al-sufi-book-author-and-pagination-2008-evidence"
+  },
+  {
+    "id": "homs-zita-tannour-august-plan-and-september-operation",
+    "title": "خط زيتا في خبر آب وخبر تشغيله في أيلول",
+    "question": "كم بلغ التدفق اليومي المقيس من خط زيتا في أول شهر وأي قطاعات وصلتها الزيادة؟",
+    "left": {
+      "source": "sana-2557216-homs-water-tannour-august-2026-home-and-network",
+      "finding": "يذكر خبر ١٩ آب أعمال خط داعم من سد زيتا."
+    },
+    "right": {
+      "source": "sana-2594131-zita-ain-tannour-adduction-operation-sept2026",
+      "finding": "يؤرخ خبر ٣٠ أيلول إعلان التشغيل ويذكر كمية مستهدفة."
+    },
+    "synthesis": "تعيّن المادتان مرحلتين. ويحتاج إثبات الماء الواصل إلى أحياء بعينها إلى جداول توزيع بعد إدخال الخط إلى الخدمة.",
+    "followup": "homs-zita-ain-tannour-2026-adduction-announcement-to-service-evidence"
+  },
+  {
+    "id": "homs-qusayr-2026-health-agreement-opening-evidence",
+    "title": "عيادات القصير في اتفاق كانون الثاني وافتتاح كانون الأول",
+    "question": "هل يسمي محضر الافتتاح الملحقات التي سُلّمت مع مركز العيادات وتاريخ كل منها؟",
+    "left": {
+      "source": "sana-2377579-january2026-ministry-alameen-qusayr-clinics-agreement",
+      "finding": "يفرد خبر التوقيع الاتفاقية الثالثة للمركز والعيادات وبعض الملحقات."
+    },
+    "right": {
+      "source": "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026",
+      "finding": "يعين خبر الافتتاح المركز ويذكر أقسامًا وموعدًا لأعمال دراسات أخرى."
+    },
+    "synthesis": "يسجل الخبران خطة المشروع وافتتاح العيادات. ويتيح محضر الاستلام تعيين أي من الملحقات انتقل إلى العمل في اليوم نفسه.",
+    "followup": "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening-evidence"
+  },
+  {
+    "id": "droubi-imad-ifia-medal-and-cv-patent-number",
+    "title": "محمد عماد الدروبي بين تقرير الميدالية ورقم البراءة في السيرة",
+    "question": "هل تسمّي نشرة البراءات الجهة المانحة للرقم ٥٣٦١ وصفة الإيداع وتاريخ المنح؟",
+    "left": {
+      "source": "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal",
+      "finding": "يثبت اتحاد جمعيات المخترعين بند ميدالية الابتكار واسم الدروبي سنة ٢٠٠٩."
+    },
+    "right": {
+      "source": "droubident-cv-imad-droubi-5361-identifier",
+      "finding": "يرد الرقم ٥٣٦١ في السيرة المهنية لابتكار من المجال نفسه."
+    },
+    "synthesis": "تحتاج مطابقة عنوان الابتكار ورقم البراءة وتاريخها إلى نشرات الجهة المانحة.",
+    "followup": "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference-evidence"
   }
 ]

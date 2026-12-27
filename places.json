@@ -496,7 +496,17 @@
       "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout",
       "homs-maasara-spiral-stair-upper-tailors-and-roof-1956",
       "homs-women-market-household-sales-and-separated-bala-descriptions",
-      "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba"
+      "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba",
+      "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
+      "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026",
+      "homs-waer-birr-hospital-2024-service-and-2025-reopening",
+      "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony",
+      "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference",
+      "homs-national-hospital-ct-recommissioning-july-2025",
+      "homs-central-health-lab-2023-handover-and-reported-activity",
+      "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster",
+      "homs-hama-ghajar-line-voltage-1932-report-variant-readings",
+      "homs-zita-ain-tannour-2026-adduction-announcement-to-service"
     ],
     "sources": [
       "yaqut-homs",
@@ -1145,7 +1155,26 @@
       "echo-32586-homs-souk-maasara-upper-floor-tailors",
       "alkhabar-homs-nuri-sulhafah-textile-trader-interview",
       "ouruba-101140-homs-market-women-secondhand-and-bazaar-labels",
-      "al-mashaher-homs-turki-abu-raddan-copper-coffee-pot"
+      "al-mashaher-homs-turki-abu-raddan-copper-coffee-pot",
+      "sana-2446520-waer-mawasalat-rawafid-well-works-2026",
+      "sana-2464281-waer-mawasalat-rawafid-wells-completion-caption",
+      "homsmd-dec2026-bab-hud-nahw-hilal-sewer-project-start",
+      "homsmd-nov2026-wadi-sayeh-sabki-sewer-works",
+      "who-health-sector-december-2024-homs-birr-service-roster",
+      "sana-2281140-birr-hospital-waer-reopening-september-2025",
+      "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026",
+      "tkamol-imad-droubi-founder-company-presentation",
+      "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal",
+      "droubident-cv-imad-droubi-5361-identifier",
+      "sana-2250976-homs-national-hospital-ct-recommissioning-2025",
+      "who-homs-central-lab-rehabilitation-handover-october-2023",
+      "thawra-514392-homs-health-central-lab-repair-and-volume-2023",
+      "frmae-92poa-366-barakat-homs-hospital-1909-1914",
+      "lyon-syrie-liban-1925-homs-hama-hospitals-1923",
+      "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
+      "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+      "sana-2557216-homs-water-tannour-august-2026-home-and-network",
+      "sana-2594131-zita-ain-tannour-adduction-operation-sept2026"
     ],
     "questions": [
       "aboud-prints",
@@ -1620,7 +1649,17 @@
       "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout-evidence",
       "homs-maasara-spiral-stair-upper-tailors-and-roof-1956-evidence",
       "homs-women-market-household-sales-and-separated-bala-descriptions-evidence",
-      "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba-evidence"
+      "homs-turki-abu-raddan-coffee-pot-coppersmith-souk-to-aqraba-evidence",
+      "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026-evidence",
+      "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026-evidence",
+      "homs-waer-birr-hospital-2024-service-and-2025-reopening-evidence",
+      "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony-evidence",
+      "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference-evidence",
+      "homs-national-hospital-ct-recommissioning-july-2025-evidence",
+      "homs-central-health-lab-2023-handover-and-reported-activity-evidence",
+      "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster-evidence",
+      "homs-hama-ghajar-line-voltage-1932-report-variant-readings-evidence",
+      "homs-zita-ain-tannour-2026-adduction-announcement-to-service-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1847,19 +1886,26 @@
       "baba-amr-market",
       "homs-inshaat-well-neighborhood-water-service-2025",
       "homs-baalba-baba-amr-former-villages-city-growth",
-      "homs-bab-omar-gap-on-may-1945-map"
+      "homs-bab-omar-gap-on-may-1945-map",
+      "homs-baba-amr-between-bridges-transformer-and-low-voltage-network",
+      "homs-northwest-bath-remains-town-conduit-in-1871-travel-account"
     ],
     "sources": [
       "un-baba-amr",
       "sana-homs-inshaat-well-reopened-2279211",
       "aita-homs-incorporated-villages-historical-social-2021",
-      "ifpo-gallica-homs-may-1945-city-plan-f1"
+      "ifpo-gallica-homs-may-1945-city-plan-f1",
+      "homsmd-nov2026-baba-amr-transformer-installation",
+      "homsgov-baba-amr-between-two-bridges-low-voltage-network-notice",
+      "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit"
     ],
     "questions": [
       "baba-amr-boundaries",
       "homs-inshaat-well-neighborhood-water-service-2025-evidence",
       "homs-baalba-baba-amr-former-villages-city-growth-evidence",
-      "homs-bab-omar-gap-on-may-1945-map-evidence"
+      "homs-bab-omar-gap-on-may-1945-map-evidence",
+      "homs-baba-amr-between-bridges-transformer-and-low-voltage-network-evidence",
+      "homs-northwest-bath-remains-town-conduit-in-1871-travel-account-evidence"
     ],
     "area": "city",
     "precision": "نقطة تمثّل الحيّ بحسب الدليل المعاصر. لا ترسم حدوده."
@@ -1940,7 +1986,9 @@
       "homs-orontes-distance-water-supply-ibn-jubayr-580",
       "hasya-shamsin-homs-water-cisterns-route-note-1918",
       "homs-mazraa-orontes-bridge-old-mill-and-three-openings",
-      "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage"
+      "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage",
+      "homs-northwest-bath-remains-town-conduit-in-1871-travel-account",
+      "homs-hama-ghajar-line-voltage-1932-report-variant-readings"
     ],
     "sources": [
       "yaqut-homs",
@@ -2018,7 +2066,10 @@
       "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918",
       "aco-003539-mazraa-orontes-old-and-new-bridge-1944-1946",
       "atallah-diaries-welcome",
-      "aco-003539-homs-hama-irrigation-area-and-works-1944-1946"
+      "aco-003539-homs-hama-irrigation-area-and-works-1944-1946",
+      "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit",
+      "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
+      "syrmh-homs-electricity-saraya-office-share-purchase-1951"
     ],
     "questions": [
       "orontes-channels",
@@ -2079,7 +2130,9 @@
       "homs-orontes-distance-water-supply-ibn-jubayr-580-evidence",
       "hasya-shamsin-homs-water-cisterns-route-note-1918-evidence",
       "homs-mazraa-orontes-bridge-old-mill-and-three-openings-evidence",
-      "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage-evidence"
+      "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage-evidence",
+      "homs-northwest-bath-remains-town-conduit-in-1871-travel-account-evidence",
+      "homs-hama-ghajar-line-voltage-1932-report-variant-readings-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -2607,7 +2660,8 @@
       "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
       "rifat-atassi-bab-hood-to-jableh-municipal-practice",
       "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout",
-      "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys"
+      "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys",
+      "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026"
     ],
     "sources": [
       "sana-bab-hud-walk",
@@ -2621,7 +2675,9 @@
       "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
       "ouruba-148956-bab-hood-ablaq-and-concealed-floors",
       "aleqt-homs-traditional-crafts-2009",
-      "eqtsad-15384-abdel-fattah-tarbardar-bab-hood-tarboosh-2016"
+      "eqtsad-15384-abdel-fattah-tarbardar-bab-hood-tarboosh-2016",
+      "homsmd-dec2026-bab-hud-nahw-hilal-sewer-project-start",
+      "homsmd-nov2026-wadi-sayeh-sabki-sewer-works"
     ],
     "questions": [
       "homs-hud-dreib-place-names",
@@ -2633,7 +2689,8 @@
       "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi-evidence",
       "rifat-atassi-bab-hood-to-jableh-municipal-practice-evidence",
       "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout-evidence",
-      "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys-evidence"
+      "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys-evidence",
+      "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026-evidence"
     ]
   },
   {
@@ -4501,7 +4558,9 @@
       "qusayr-orontes-three-structures-canal-records-metrals",
       "homs-irrigated-wheat-1987-procurement-price-and-area",
       "homs-qusayr-potato-purchases-storage-2015-and-2016",
-      "upper-orontes-millstones-basalt-granite-and-aleppo-supply"
+      "upper-orontes-millstones-basalt-granite-and-aleppo-supply",
+      "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening",
+      "hasan-mustafa-akhras-qusayr-dental-directory-specialty"
     ],
     "sources": [
       "isam-homs-agriculture-post-and-subdistricts-1308",
@@ -4521,7 +4580,10 @@
       "atlas-orontes-ancient-canals-qusayr-and-rural-norias",
       "wateralternatives-homs-irrigated-wheat-1987-napc-figure2",
       "b2b-homs-potato-marketing-storage-july2015",
-      "syriandays-homs-spunta-potato-receiving-july2016"
+      "syriandays-homs-spunta-potato-receiving-july2016",
+      "sana-2377579-january2026-ministry-alameen-qusayr-clinics-agreement",
+      "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026",
+      "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr"
     ],
     "questions": [
       "homs-qusayr-subdistrict-1308-to-1950-evidence",
@@ -4539,7 +4601,9 @@
       "qusayr-orontes-three-structures-canal-records-metrals-evidence",
       "homs-irrigated-wheat-1987-procurement-price-and-area-evidence",
       "homs-qusayr-potato-purchases-storage-2015-and-2016-evidence",
-      "upper-orontes-millstones-basalt-granite-and-aleppo-supply-evidence"
+      "upper-orontes-millstones-basalt-granite-and-aleppo-supply-evidence",
+      "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening-evidence",
+      "hasan-mustafa-akhras-qusayr-dental-directory-specialty-evidence"
     ]
   },
   {
@@ -5308,7 +5372,8 @@
       "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983",
       "qatna-royal-tomb-cloth-burial-table-and-gypsum-fragments",
       "qatna-room-n-plaster-findspot-and-paint-surface-marks",
-      "qatna-amber-lion-vessel-findspot-and-workshop-evidence"
+      "qatna-amber-lion-vessel-findspot-and-workshop-evidence",
+      "qatna-palace-water-well-room-u-and-lime-lined-basin-f"
     ],
     "sources": [
       "zmo-musharrfa-droubi-unnamed-oral-record",
@@ -5320,7 +5385,9 @@
       "heidelberg-qatna-excavations-2002-room-n-gypsum-debris",
       "heidelberg-pfaelzner-2013-qatna-plaster-painting-technique",
       "antiquity-2008-qatna-amber-lion-msh02g-i0759",
-      "antiquity-2008-qatna-amber-lion-material-and-carving"
+      "antiquity-2008-qatna-amber-lion-material-and-carving",
+      "heidelberg-qatna-levantine-kingdoms-2012-palace-well-shaft",
+      "heidelberg-qatna-palace-well-room-u-and-bath-basin-f"
     ],
     "questions": [
       "droubi-name-musharrfa-oral-land-account-evidence",
@@ -5328,7 +5395,8 @@
       "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983-evidence",
       "qatna-royal-tomb-cloth-burial-table-and-gypsum-fragments-evidence",
       "qatna-room-n-plaster-findspot-and-paint-surface-marks-evidence",
-      "qatna-amber-lion-vessel-findspot-and-workshop-evidence-evidence"
+      "qatna-amber-lion-vessel-findspot-and-workshop-evidence-evidence",
+      "qatna-palace-water-well-room-u-and-lime-lined-basin-f-evidence"
     ]
   },
   {
@@ -5800,7 +5868,8 @@
       "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen",
       "palmyra-kitot-tower-tomb-floral-wool-25-by-33",
       "palmyra-cashmere-wool-yarn-local-weaving-stauffer",
-      "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief"
+      "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief",
+      "palmyra-efqa-spring-grotto-and-rock-cut-water-access"
     ],
     "sources": [
       "met-palmyra-limestone-portrait-spindle-distaff-01-25-1",
@@ -5809,13 +5878,16 @@
       "anabasis-zuchowska-palmyra-textile-production-and-trade-2022",
       "persee-stauffer-palmyra-cashmere-wool-and-roman-textile-trade",
       "british-museum-arab-world-tamma-distaff-and-spindle",
-      "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata"
+      "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata",
+      "springer-2024-palmyra-crossroads-efqa-water-supply",
+      "warwick-williams-reed-2018-efqa-spring-rock-cut-installations"
     ],
     "questions": [
       "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen-evidence",
       "palmyra-kitot-tower-tomb-floral-wool-25-by-33-evidence",
       "palmyra-cashmere-wool-yarn-local-weaving-stauffer-evidence",
-      "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief-evidence"
+      "palmyra-tamma-125204-spindle-and-distaff-in-funerary-relief-evidence",
+      "palmyra-efqa-spring-grotto-and-rock-cut-water-access-evidence"
     ]
   },
   {
@@ -6159,6 +6231,34 @@
     ],
     "questions": [
       "firqlus-harclean-gospels-catalogue-two-parts-1475-1920-evidence"
+    ]
+  },
+  {
+    "id": "homs-waer-neighborhood-services",
+    "name": "حي الوعر وشواهد مرافقه الخدمية",
+    "aliases": [
+      "الوعر في حمص"
+    ],
+    "kind": "حي",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تسمي تقارير الخدمات بئرَي المواصلات والروافد ومشفى جمعية البر ضمن الوعر.",
+    "precision": "تعيين بحسب اسم الحي. يتطلب تحديد نطاق كل منشأة سجل خدمة مفصلًا.",
+    "articles": [
+      "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
+      "homs-waer-birr-hospital-2024-service-and-2025-reopening"
+    ],
+    "sources": [
+      "sana-2446520-waer-mawasalat-rawafid-well-works-2026",
+      "sana-2464281-waer-mawasalat-rawafid-wells-completion-caption",
+      "who-health-sector-december-2024-homs-birr-service-roster",
+      "sana-2281140-birr-hospital-waer-reopening-september-2025"
+    ],
+    "questions": [
+      "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026-evidence",
+      "homs-waer-birr-hospital-2024-service-and-2025-reopening-evidence"
     ]
   }
 ]

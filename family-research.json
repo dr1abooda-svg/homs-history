@@ -3275,6 +3275,69 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-muhammad-imad-homs-ceremony-may-2026",
+      "section": "people",
+      "profile": "muhammad-imad-droubi-dentist-inventor",
+      "text": "يعرف خبر ١٩ أيار ٢٠٢٦ محمد عماد الدروبي طبيب أسنان من حمص، ويؤرخ تكريمه في مدرج مديرية الشؤون السياسية.",
+      "refs": [
+        "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مراجعة صورة البرنامج وملخصات القيود الرسمية وتدوين اسم المخترع وتاريخ الإيداع والمنح كلًّا في موضعه.",
+        "question": "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony-evidence",
+        "witnesses": [
+          {
+            "source": "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026",
+            "type": "text",
+            "locator": "خبر المدرج والجهات المشاركة وخاتمة التعريف بمسيرة محمد عماد الدروبي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-muhammad-imad-ifia-medal-2009",
+      "section": "people",
+      "profile": "muhammad-imad-droubi-dentist-inventor",
+      "text": "يسمي تقرير الاتحاد المؤرخ في ٢٧ تموز ٢٠٠٩ محمد عماد الدروبي في بند ميدالية الابتكار لمشروع سوري.",
+      "refs": [
+        "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "مطابقة عنوان موضوع البراءة والاسم في النشرة الرسمية بعنوان المشروع في تقرير معرض الباسل.",
+        "question": "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference-evidence",
+        "witnesses": [
+          {
+            "source": "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal",
+            "type": "original",
+            "locator": "ص ٢، بند ميدالية الابتكار، السطر باسم Mohamad Imad Droubi"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-muhammad-imad-cv-number-5361",
+      "section": "people",
+      "profile": "muhammad-imad-droubi-dentist-inventor",
+      "text": "تضع السيرة المهنية الرقم ٥٣٦١ لتجهيز في مجال زراعة الأسنان. تاريخ الإيداع والمنح واسم الجهة المانحة قيد التحقيق.",
+      "refs": [
+        "droubident-cv-imad-droubi-5361-identifier"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "مطابقة عنوان موضوع البراءة والاسم في النشرة الرسمية بعنوان المشروع في تقرير معرض الباسل.",
+        "question": "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference-evidence",
+        "witnesses": [
+          {
+            "source": "droubident-cv-imad-droubi-5361-identifier",
+            "type": "text",
+            "locator": "ص ١، بند الأرقام الواردة في قسم براءات الاختراع"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -5744,6 +5807,26 @@
             "source": "ebla-antoine-zaki-akhras-homs-goldsmith-souk",
             "type": "text",
             "locator": "اسم المنشأة وسطر العنوان التجاري بحي سوق الصاغة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-hasan-mustafa-qusayr-specialty-directory",
+      "section": "people",
+      "text": "يضع الدليل الطبي السوري حسن مصطفى الأخرس في فئة جراحة الفم والفكين بمدينة القصير. تُطلب وثيقة نقابية مؤرخة لتدقيق سنة القيد.",
+      "refs": [
+        "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مقابلة اسم الاختصاص بالدليل المهني للفرع، وتسجيل سنة القيد والموضع وتاريخ ظهور الاسم في كل قائمة.",
+        "question": "hasan-mustafa-akhras-qusayr-dental-directory-specialty-evidence",
+        "witnesses": [
+          {
+            "source": "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr",
+            "type": "text",
+            "locator": "قسم جراحة الفم والفكين، سطر حسن مصطفى الأخرس وموضع القصير"
           }
         ]
       }

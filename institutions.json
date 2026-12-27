@@ -1949,5 +1949,41 @@
     ],
     "people": [],
     "events": []
+  },
+  {
+    "id": "homs-waer-birr-hospital",
+    "title": "مشفى جمعية البر والخدمات الاجتماعية",
+    "type": "مشفى أهلي",
+    "summary": "تذكر نشرة كانون الأول ٢٠٢٤ خدمة المشفى، ويعين خبر أيلول ٢٠٢٥ تاريخ إعادة افتتاحه بعد التأهيل.",
+    "places": [
+      "homs-waer-neighborhood-services"
+    ],
+    "articles": [
+      "homs-waer-birr-hospital-2024-service-and-2025-reopening"
+    ],
+    "docs": [
+      "who-health-sector-december-2024-homs-birr-service-roster",
+      "sana-2281140-birr-hospital-waer-reopening-september-2025"
+    ],
+    "people": [],
+    "events": []
+  },
+  {
+    "id": "alqusayr-outpatient-care-complex",
+    "title": "مجمّع الرعاية الصحية في القصير",
+    "type": "مجمع عيادات صحية",
+    "summary": "يرد المشروع في اتفاقية كانون الثاني، وتعين تغطية كانون الأول ٢٠٢٦ تاريخ افتتاح العيادات وبعض أقسامها.",
+    "places": [
+      "homs-qusayr-district"
+    ],
+    "articles": [
+      "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening"
+    ],
+    "docs": [
+      "sana-2377579-january2026-ministry-alameen-qusayr-clinics-agreement",
+      "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026"
+    ],
+    "people": [],
+    "events": []
   }
 ]

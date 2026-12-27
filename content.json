@@ -1,5 +1,5 @@
 {
-  "version": "46.0.0",
+  "version": "47.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -11211,6 +11211,366 @@
       "locator": "وصف اليدين ومواضع الحلي، وقيد ANE 125204",
       "url": "https://zenodo.org/records/21162139",
       "note": "تعيّن البطاقة يد النصب اليسرى لمغزل وعود يحمل الألياف، وتورد نسب تمّا بحسب نص النقش."
+    },
+    {
+      "id": "sana-2446520-waer-mawasalat-rawafid-well-works-2026",
+      "title": "تأهيل بئرَي المواصلات والروافد في الوعر في تقرير مرحلي",
+      "by": "سانا · تصريحات مؤسسة مياه حمص والمشرف على الأعمال",
+      "year": "٩ نيسان ٢٠٢٦",
+      "type": "خبر نسبة إنجاز ومواصفات منشأة",
+      "locator": "تصريح حاتم السبسبي عن النسبة، وعبد المنعم الرفاعي عن المضخة",
+      "url": "https://sana.sy/locals/2446520/",
+      "note": "يعين الخبر البئرين ويسجل نسبة إنجاز ٦٥ بالمئة وقت النشر ويورد معدل ضخ مضخة مذكورة في الخبر."
+    },
+    {
+      "id": "sana-2464281-waer-mawasalat-rawafid-wells-completion-caption",
+      "title": "انتهاء تأهيل بئرَي المواصلات والروافد في بطاقة سانا",
+      "by": "سانا · وصف مادة صحفية مصورة",
+      "year": "٣٠ نيسان ٢٠٢٦",
+      "type": "بطاقة مادة مرئية عن انتهاء التأهيل",
+      "locator": "عنوان البطاقة وتاريخ نشرها",
+      "url": "https://sana.sy/video/2464281/",
+      "note": "تذكر البطاقة انتهاء أعمال تأهيل البئرين اللذين عيّنهما الخبر السابق في حي الوعر."
+    },
+    {
+      "id": "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
+      "title": "تقريرا شركة كهرباء حمص وحماة وتوتر خط الغجر",
+      "by": "التاريخ السوري المعاصر · عرض يستشهد بتقارير شركة الكهرباء",
+      "year": "٢٢ تشرين الأول ٢٠٢٢، تاريخ النشر",
+      "type": "ملخص تاريخي لتقارير الشركة",
+      "locator": "المطلع عن دخول الكهرباء، وفقرة تقرير ١٠ أيار ١٩٣٢ ثم شبكة التوزيع سنة ١٩٣٤",
+      "url": "https://syrmh.com/2022/10/22/الكهرباء-في-محافظة-حماة/",
+      "note": "يورد النشر رقمين مختلفين لتوتر الخط بين الغجر والمدينتين مع تكرار تاريخ بدء الاستثمار."
+    },
+    {
+      "id": "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+      "title": "مقر شركة كهرباء حمص وحماة وتواريخ شراء الأسهم في عرض منشور",
+      "by": "التاريخ السوري المعاصر · عرض يحيل إلى دراسة محافظة حماة",
+      "year": "٢ تشرين الأول ٢٠٢٢، تاريخ النشر",
+      "type": "مادة تاريخية ثانوية",
+      "locator": "فقرة مقر شارع السرايا ومكتب الكهرباء، وفقرة المرسومين وشراء الأسهم وتسميات الشركة",
+      "url": "https://syrmh.com/2022/10/02/الكهرباء-في-حمص/",
+      "note": "يضع النشر مقر الشركة في شارع السرايا، ويورد تواريخ مختلفة للتوقيع والتصديق والإشراف واسم الشركة."
+    },
+    {
+      "id": "who-homs-central-lab-rehabilitation-handover-october-2023",
+      "title": "تسليم المخبر الرئيس في حمص في تقرير منظمة الصحة العالمية",
+      "by": "منظمة الصحة العالمية · تقرير عمليات سوريا",
+      "year": "تشرين الأول ٢٠٢٣",
+      "type": "تقرير شهري عن اكتمال أعمال صحية",
+      "locator": "ص ٥ من التقرير، قسم حمص، فقرة تسليم مخبر مديرية الصحة",
+      "url": "https://www.emro.who.int/images/stories/syria/WOS_Monthly_report_October2023.pdf#page=5",
+      "note": "يرد اكتمال تأهيل مخبر المديرية وتسليمه إليها ضمن أعمال تشرين الأول."
+    },
+    {
+      "id": "thawra-514392-homs-health-central-lab-repair-and-volume-2023",
+      "title": "مخبر مديرية صحة حمص بعد الصيانة في تصريح مسلم الأتاسي",
+      "by": "سهيلة إسماعيل · الثورة · مقابلة مدير الصحة",
+      "year": "٣ كانون الأول ٢٠٢٣",
+      "type": "تقرير عن الصيانة وحجم استعمال المرفق",
+      "locator": "فقرة الصيانة وقول مدير الصحة عن عدد التحاليل في النصف الأول",
+      "url": "https://archive.thawra.sy/?p=514392",
+      "note": "يذكر مدير الصحة صيانة المخبر وبعض أقسامه، وينسب ١٣٧٤٤ تحليلًا إلى النصف الأول من السنة."
+    },
+    {
+      "id": "sana-2281140-birr-hospital-waer-reopening-september-2025",
+      "title": "إعادة افتتاح مشفى جمعية البر في حي الوعر",
+      "by": "سانا · تصريحات الجمعية ومديرية الصحة وإدارة المشفى",
+      "year": "٧ أيلول ٢٠٢٥",
+      "type": "تقرير عن إعادة افتتاح مرفق صحي",
+      "locator": "مطلع الافتتاح وفقرتا مدير المشفى وسنة التأسيس",
+      "url": "https://sana.sy/governorates/2281140/",
+      "note": "يعين تاريخ إعادة الافتتاح ويذكر التجهيزات والأقسام التي أعلنها مدير المشفى، ويميز بعض الأعمال المزمعة."
+    },
+    {
+      "id": "who-health-sector-december-2024-homs-birr-service-roster",
+      "title": "مشفى البر في قائمة المرافق العاملة ضمن تقرير الصحة في حمص",
+      "by": "منظمة الصحة العالمية · نشرة القطاع الصحي في سوريا",
+      "year": "كانون الأول ٢٠٢٤",
+      "type": "تقرير شهري بقائمة مرافق عاملة",
+      "locator": "الصفحة الرقمية ٢٠، بند مرافق الشركاء الصحيين في حمص",
+      "url": "https://healthcluster.who.int/docs/librariesprovider16/meeting-reports/syria-health-sector-bulletin-december-2024-%28002%29.pdf?download=true#page=20",
+      "note": "تضع القائمة مشفى البر بين مرافق الشركاء التي تقدم خدماتها في حمص عند إعداد التقرير."
+    },
+    {
+      "id": "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr",
+      "title": "حسن مصطفى الأخرس في قسم جراحة الفم والفكين في الدليل الطبي",
+      "by": "الدليل الطبي السوري",
+      "year": "دون تاريخ قيد ظاهر",
+      "type": "دليل مهني علني",
+      "locator": "قسم جراحة الفم والفكين، سطر حسن مصطفى الأخرس وموضع القصير",
+      "url": "https://www.medicalsy.com/sub/17/6",
+      "note": "يعطي الدليل الاسم الكامل والفئة المهنية والمدينة."
+    },
+    {
+      "id": "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026",
+      "title": "محمد عماد الدروبي في برنامج تكريم طبيب الأسنان بحمص",
+      "by": "سانا · خبر تكريم وتصريح الطبيب",
+      "year": "١٩ أيار ٢٠٢٦",
+      "type": "تقرير عن برنامج تكريم مهني",
+      "locator": "خبر المدرج والجهات المشاركة وخاتمة التعريف بمسيرة محمد عماد الدروبي",
+      "url": "https://sana.sy/governorates/homs/2480242/",
+      "note": "يعين التقرير المناسبة ومكانها ويعرّف الدروبي طبيب أسنان من مواليد حمص وفق الخبر."
+    },
+    {
+      "id": "tkamol-imad-droubi-founder-company-presentation",
+      "title": "تعريف مؤسسي بمحمد عماد الدروبي في موقع الشركة",
+      "by": "موقع تكامل ودروبي دنت · صفحة التعريف المؤسسي",
+      "year": "دون تاريخ ظاهر في صفحة التعريف",
+      "type": "عرض صادر عن الجهة المذكورة",
+      "locator": "قسم مؤسسي الشركة، سطر اسم محمد عماد الدروبي",
+      "url": "https://www.droubident.com/",
+      "note": "يسمي الموقع محمد عماد الدروبي في قائمة المؤسسين. تستعمل البطاقة هذا التعريف مع خبر التكريم في حمص."
+    },
+    {
+      "id": "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal",
+      "title": "محمد عماد الدروبي في تقرير اتحاد جمعيات المخترعين عن معرض الباسل الرابع عشر",
+      "by": "أندراش فيدريش · الاتحاد الدولي لجمعيات المخترعين IFIA",
+      "year": "٢٧ تموز ٢٠٠٩، تاريخ توقيع التقرير",
+      "type": "تقرير الجهة المانحة عن معرض",
+      "locator": "ص ٢، بند ميدالية الابتكار، السطر باسم Mohamad Imad Droubi",
+      "url": "https://www.invention-ifia.ch/albassel/IFIA%20Presidential%20Report.pdf#page=2",
+      "note": "يذكر تقرير الاتحاد اسم الدروبي وبند ميدالية الابتكار وموضوع العمل المقدم من سوريا."
+    },
+    {
+      "id": "droubident-cv-imad-droubi-5361-identifier",
+      "title": "الرقم ٥٣٦١ في السيرة المهنية لمحمد عماد الدروبي",
+      "by": "محمد عماد الدروبي · سيرة منشورة على موقعه المهني",
+      "year": "دون تاريخ ظاهر في صدر الملف",
+      "type": "سيرة ذاتية منشورة تتضمن أرقام اختراعات",
+      "locator": "ص ١، بند الأرقام الواردة في قسم براءات الاختراع",
+      "url": "https://www.droubident.com/assets/CV%20Mohamad%20Imad%20Droubi.pdf#page=1",
+      "note": "تعطي السيرة ٥٣٦١ لموضوع يتعلق بموسعات زراعة الأسنان، وتخضع إحالة الرقم للمقابلة مع السجل المانح."
+    },
+    {
+      "id": "ouruba-158031-homs-city-street-lighting-service-2026-inventory",
+      "title": "توزع أعمال الإنارة العامة في حمص في حصيلة ٢٠٢٦",
+      "by": "العروبة · مقابلة رئيس مجلس المدينة محمد رامي خلف",
+      "year": "كانون الأول ٢٠٢٦",
+      "type": "تقرير حصيلة سنوية من جهة التنفيذ",
+      "locator": "قسم الإنارة العامة، فقرات المداخل والأحياء والمحاور المسماة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=158031",
+      "note": "يعدد رئيس المجلس أحياء وشوارع وردت في أعمال الإنارة ويذكر عقد صيانة وأعمالًا مع شركاء."
+    },
+    {
+      "id": "homsmd-dec2026-bab-hud-nahw-hilal-sewer-project-start",
+      "title": "بدء استبدال خط الصرف من باب هود باتجاه شارع الهلال",
+      "by": "مديرية إعلام حمص · الشركة العامة لمياه الشرب والصرف الصحي",
+      "year": "٥ كانون الأول ٢٠٢٦",
+      "type": "إعلان تنفيذ مشروع في الحي",
+      "locator": "المطلع عن امتداد الخط وفقرة المدة التقديرية",
+      "url": "https://homsmd.sy/news/astbdal-kht-alsrf-alshy-fy-hy-bab-hwd-btwl-1100-mtr",
+      "note": "يعين الإعلان المسار وطول الخط ويتحدث عن بدء العمل ومدة متوقعة."
+    },
+    {
+      "id": "homsmd-nov2026-wadi-sayeh-sabki-sewer-works",
+      "title": "إنجاز أعمال الصرف في شارع السبكي في وادي السايح",
+      "by": "مديرية إعلام حمص · الشركة العامة لمياه الشرب والصرف الصحي",
+      "year": "٤ تشرين الثاني ٢٠٢٦",
+      "type": "بيان أعمال منفذة",
+      "locator": "وصف الموضع قرب المدرسة الأموية وخبر عمل القساطل وغرف التفتيش",
+      "url": "https://www.homsmd.sy/news/iaadh-tahyl-shbkh-alsrf-alshy-fy-shara-alsbky-bwady-alsayh",
+      "note": "يصف الإعلان تمديدًا بطول ١٠٥ أمتار وتركيب ثلاث غرف تفتيش في شارع السبكي."
+    },
+    {
+      "id": "frmae-92poa-366-barakat-homs-hospital-1909-1914",
+      "title": "مشروع مشفى الطبيب بركات في فهرس قنصلية بيروت",
+      "by": "وزارة الخارجية الفرنسية · الأرشيف الدبلوماسي",
+      "year": "١٩٠٩–١٩١٤، مدى ملف الفهرس",
+      "type": "قيد فهرس أرشيفي لملف مراسلات",
+      "locator": "ص ٢٨، الحافظة 92PO/A/366، قيد تأسيس مشفى في حمص للطبيب بركات",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/ca652a03-7029-4a37-8ecd-adc8a411ab68.pdf#page=28",
+      "note": "يسمي المدخل الطبيب بصيغة Barakat ويذكر تأسيس مشفى في حمص، ضمن حافظة تمتد تواريخها من ١٩٠٩ إلى ١٩١٤."
+    },
+    {
+      "id": "lyon-syrie-liban-1925-homs-hama-hospitals-1923",
+      "title": "مشافٍ في حمص وحماة وإحصاءات الصحة سنة ١٩٢٣",
+      "by": "لجنة المعرض الفرنسي السوري · دار الشرق والمتوسط في ليون",
+      "year": "١٩٢٥، نشر الكتيب؛ ١٩٢٣، سنة الإحصاء",
+      "type": "كتيب مؤسسي عن المرافق",
+      "locator": "ص ٣٨ المطبوعة، ص ٢٨ الرقمية، قسم المرافق الصحية في دولة دمشق",
+      "url": "https://tpsalomonreinach.mom.fr/files/original/24be6f724219d6937c5bf5e195a26e1b4b79ae28.pdf#page=28",
+      "note": "يذكر الكتيب المشافي في حمص وحماة ويعطي إجمالي مراجعات وعلاجات المشافي والمستوصفات في المنطقة التي يصفها."
+    },
+    {
+      "id": "homsmd-east-damina-solar-pump-operation-nov-2026",
+      "title": "تشغيل محطة ضخ الدمينة الشرقية على الطاقة الشمسية",
+      "by": "مديرية إعلام حمص · الشركة العامة لمياه الشرب والصرف الصحي",
+      "year": "١١ تشرين الثاني ٢٠٢٦",
+      "type": "إعلان تشغيل محطة بعد التأهيل",
+      "locator": "فقرة الاستثمار الفعلي، وأسماء القرى والاشتراكات",
+      "url": "https://homsmd.sy/news/tahyl-mhth-dhkh-aldmynh-alshrqyh-wtshghylha-baltaqh-alshmsyh",
+      "note": "يذكر البيان بدء الاستثمار في المحطة المؤهلة، ويسمي القرى الأربع ويورد أعداد الاشتراكات واستطاعة المنظومة الجديدة."
+    },
+    {
+      "id": "heidelberg-qatna-palace-well-room-u-and-bath-basin-f",
+      "title": "الغرفتان U وF وإمداد أقسام القصر بالماء في تقرير قطنا",
+      "by": "بيتر بفلتسنر · تقرير قصر قطنا، جامعة هايدلبرغ",
+      "year": "٢٠٠٧، نشر التقرير",
+      "type": "وصف منشآت أثرية ومقترح توزيع وظائفها",
+      "locator": "ص ١٩ الرقمية، وصف الممر K وبيت البئر U والحوض في الغرفة F",
+      "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/891/1/Pfaelzner_Qatna_Royal_Palace_2007.pdf#page=19",
+      "note": "يعرض التقرير موضع الدرج من بيت البئر وممر القصر والحوض المكسو بملاط كلسي في الغرفة F."
+    },
+    {
+      "id": "heidelberg-qatna-levantine-kingdoms-2012-palace-well-shaft",
+      "title": "مقاس بئر القصر ودرج البازلت في قطنا",
+      "by": "بيتر بفلتسنر · فصل الممالك الشامية، نسخة جامعة هايدلبرغ",
+      "year": "٢٠١٢، نشر الدراسة",
+      "type": "دراسة أثرية مقارنة",
+      "locator": "ص ١٥ الرقمية، فقرة بئر القصر والدرج وبقايا الخشب",
+      "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/2856/1/Pfaelzner_Levantine%20Kingdoms%202012.pdf#page=15",
+      "note": "يذكر الوصف بئرًا بمسقط ٩ × ٩ أمتار ودرجًا من البازلت، ويذكر بقايا خشبية يُقترح ربطها بأعمال رفع الماء."
+    },
+    {
+      "id": "springer-2024-palmyra-crossroads-efqa-water-supply",
+      "title": "عين إفقا ومصادر الماء في تدمر في مراجعة أثرية",
+      "by": "مجلة Journal of Archaeological Research، مستودع سبرنغر",
+      "year": "٢٠٢٤، النشر الإلكتروني",
+      "type": "مراجعة أثرية محكّمة",
+      "locator": "الفقرة عن مصادر الماء الدائمة في الواحة، ثم الإحالات إلى هَمّاد وسيني وزوخوفْسكا",
+      "url": "https://link.springer.com/article/10.1007/s10814-024-09203-8",
+      "note": "يضع البحث نبع إفقا بين الموارد الدائمة التي اعتمدت عليها الواحة ويستعرض مواضع لا تزال بحاجة إلى توثيق أوسع."
+    },
+    {
+      "id": "warwick-williams-reed-2018-efqa-spring-rock-cut-installations",
+      "title": "مجرى إفقا بين المغارة والدرج في مراجعة منشآت النبع",
+      "by": "إيما وليامز ريد · جامعة ووريك",
+      "year": "٢٠١٨، سنة الأطروحة",
+      "type": "أطروحة تتبع دراسات النبع وتاريخه",
+      "locator": "ص ١٦٦ الرقمية، القسم ٢٫٥، إفقا والملحقات المنحوتة في الصخر",
+      "url": "https://warwick.ac.uk/fac/arts/classics/intranets/staffrefresh/reed/e_williams_reed_2018_water_and_religious_life_in_the_roman_near_east.pdf#page=166",
+      "note": "يصف مسار خروج الماء من مغارة صغيرة شرقًا ومواضع الدرج والمقاعد وعناصر أخرى، ويربط بعضها بأعمال المسح والتنقيب."
+    },
+    {
+      "id": "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit",
+      "title": "حمّام شمال غربي حمص وساقية البلد في وصف الرحلة سنة ١٨٧١",
+      "by": "ريتشارد بَرتن وتشارلز دريك · Unexplored Syria، المجلد الثاني",
+      "year": "١٨٧٢، نشر الكتاب؛ شباط ١٨٧١، تاريخ المشاهدة المذكور",
+      "type": "رحلة منشورة عن معاينة موضع أثري",
+      "locator": "المقطع الذي يذكر الحمام ومجرى ساقية البلد قرب جسر بابا عمرو",
+      "url": "https://burtoniana.org/books/1872-Unexplored%20Syria/unexploredsyria-ocr-vol2.htm",
+      "note": "يضع المقطع الحمام في شمال غربي حمص، ويرجح وصول الماء إليه من ساقية البلد قرب جسر بابا عمرو."
+    },
+    {
+      "id": "homsmd-shamsin-december-2026-well-drilling-notice",
+      "title": "بئر شمسين الجديدة في إعلان إتمام الحفر",
+      "by": "مديرية إعلام حمص · الشركة العامة لمياه الشرب والصرف الصحي",
+      "year": "٧ كانون الأول ٢٠٢٦",
+      "type": "إعلان إتمام مرحلة من المشروع",
+      "locator": "المطلع عن عمق الحفر والغزارة والغرض من البئر الجديدة",
+      "url": "https://www.homsmd.sy/news/ber-jdydh-tazz-msadr-myah-alshrb-fy-qryh-shmsyn",
+      "note": "يورد الإعلان اكتمال الحفر وعمق ٢٦٠ مترًا وغزارة ٥٥ مترًا مكعبًا في الساعة، ويتحدث عن وضع البئر في الخدمة لاحقًا."
+    },
+    {
+      "id": "homsmd-nov2026-baba-amr-transformer-installation",
+      "title": "تركيب محولة كهرباء في بابا عمرو في إعلان مديرية الإعلام",
+      "by": "مديرية إعلام حمص",
+      "year": "١٤ تشرين الثاني ٢٠٢٦",
+      "type": "إعلان مرحلي لأعمال كهربائية",
+      "locator": "صدر البيان عن المحولة وأثر التوسعة المتوقع",
+      "url": "https://homsmd.sy/news/trkyb-mhwlh-khrbaeyh-jdydh-lthsyn-altghthyh-fy-hy-baba-amrw",
+      "note": "يضع الإعلان الأشغال في الحي ويصف استمرار العمل والغاية من تخفيف الأحمال."
+    },
+    {
+      "id": "homsgov-baba-amr-between-two-bridges-low-voltage-network-notice",
+      "title": "بين الجسرين في بيان تمديد شبكة بابا عمرو",
+      "by": "محافظة حمص · القناة العامة على تلغرام",
+      "year": "٢٠٢٦، تاريخ مواد الإعلان",
+      "type": "بيان مشروع منشور مع وصف مرئي",
+      "locator": "منشور تركيب محولة جديدة ومد شبكة توتر منخفض في بابا عمرو",
+      "url": "https://t.me/s/HomsGov1?after=8106",
+      "note": "يذكر النص منطقة بين الجسرين على الطريق العام ويجمع مد شبكة توتر منخفض مع تركيب محولة."
+    },
+    {
+      "id": "homsmd-nov2026-kalathosn-two-transformers-capacity",
+      "title": "استطاعتا مركزي التحويل في الحصن التحتاني والبيادر",
+      "by": "مديرية إعلام حمص · المكتب الإعلامي في تلكلخ",
+      "year": "٢٦ تشرين الثاني ٢٠٢٦",
+      "type": "بيان عن تنفيذ تغيير في مركزَي تحويل",
+      "locator": "فقرة الاستطاعتين السابقتين والجديدتين",
+      "url": "https://homsmd.sy/news/khrbaa-hms-trfa-asttaah-mrkzy-thwyl-fy-qlah-alhsn-lthsyn-altghthyh-alkhrbaeyh",
+      "note": "يعطي البيان اسمَي المركزين وقيم الاستطاعة قبل التغيير وبعده بالكيلو فولت أمبير."
+    },
+    {
+      "id": "homsmd-dec2026-alqusayr-three-replacement-transformers",
+      "title": "ثلاث محولات مستبدلة في القصير في بيان الشركة",
+      "by": "مديرية إعلام حمص · قسم كهرباء القصير",
+      "year": "٢٦ كانون الأول ٢٠٢٦",
+      "type": "بيان عن استبدال معدات مرفق",
+      "locator": "صدر البيان عن عدد المحولات وغاية الاستبدال",
+      "url": "https://homsmd.sy/news/khrbaa-alqsyr-tstbdl-3-mhwlat-lzyadh-saaat-alimdad-wthsyn-alkhdmh",
+      "note": "يحدد البيان العدد ويصف غرض تحسين التغذية الكهربائية في المدينة."
+    },
+    {
+      "id": "sana-2250976-homs-national-hospital-ct-recommissioning-2025",
+      "title": "إعادة تشغيل جهاز التصوير الطبقي في مشفى حمص الوطني",
+      "by": "سانا · تصريح إيلي عازار ورئيس قسم التصوير",
+      "year": "١٠ تموز ٢٠٢٥",
+      "type": "تقرير عودة تشغيل تجهيز في مشفى",
+      "locator": "خبر استئناف خدمة التصوير وموضع تصريح رئيس القسم",
+      "url": "https://sana.sy/governorates/homs/2250976/",
+      "note": "يؤرخ التقرير إعادة تشغيل جهاز ويذكر مدة توقفه حسب المدير والطاقة التي وصفها رئيس القسم."
+    },
+    {
+      "id": "sana-2557216-homs-water-tannour-august-2026-home-and-network",
+      "title": "التزويد بالماء في السكن الشبابي وتوزيع المياه على الأحياء",
+      "by": "سانا · تصريحات شركة المياه وسكان السكن الشبابي",
+      "year": "١٩ آب ٢٠٢٦",
+      "type": "تقرير عن إجراءات التوزيع وشهادات سكان",
+      "locator": "فقرة الخزانات وطرق الضخ، وشهادتا ميار مشرف ومحمد مصعب ملوك",
+      "url": "https://sana.sy/governorates/homs/2557216/",
+      "note": "يسمي التقرير الخزانات وطرق إيصال الماء، وينقل شهادتين من السكن الشبابي عن الصهاريج وتعبئة خزانات الأبنية."
+    },
+    {
+      "id": "sana-2594131-zita-ain-tannour-adduction-operation-sept2026",
+      "title": "إدخال خط الجر من سد زيتا إلى محطة عين التنور في الخدمة",
+      "by": "سانا · تصريحات شركة المياه ووزارة الطاقة",
+      "year": "٣٠ أيلول ٢٠٢٦",
+      "type": "خبر مؤرخ عن تشغيل مشروع مياه",
+      "locator": "مطلع التشغيل وفقرة الطول وقطر الخط وكميته المستهدفة",
+      "url": "https://sana.sy/locals/2594131/",
+      "note": "يؤرخ التقرير بدء العمل بالخط ويورد طوله التقريبي وكمية الماء التي يستهدف إضافتها يوميًا."
+    },
+    {
+      "id": "sana-2377579-january2026-ministry-alameen-qusayr-clinics-agreement",
+      "title": "مركز القصير في الاتفاقية الثالثة بين وزارة الصحة ومنظمة الأمين",
+      "by": "سانا · تصريح إدارة التعاون الدولي في وزارة الصحة",
+      "year": "١٨ كانون الثاني ٢٠٢٦",
+      "type": "خبر توقيع اتفاقيات صحية",
+      "locator": "فقرة الاتفاقية الثالثة عن مركز القصير والعيادات الخارجية والخدمات الملحقة",
+      "url": "https://sana.sy/health/2377579/",
+      "note": "يعين خبر التوقيع نطاق إنشاء مركز القصير ويضعه في اتفاقية مستقلة ضمن ثلاث اتفاقيات."
+    },
+    {
+      "id": "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026",
+      "title": "افتتاح مركز عيادات القصير ومرافق صحية أخرى في حمص",
+      "by": "سانا · تصريحات وزارة الصحة ومديرية صحة حمص",
+      "year": "٢٣ كانون الأول ٢٠٢٦",
+      "type": "خبر افتتاح وتعيين أقسام ومواقع",
+      "locator": "فقرة افتتاح مركز القصير وفقرة مرحلتَي العيادات وتأهيل المستشفى",
+      "url": "https://sana.sy/health/2673291/",
+      "note": "يؤرخ الخبر افتتاح العيادات بعد إعادة البناء، ويعرض الخدمات المذكورة وخطة إعداد دراسات المستشفى."
+    },
+    {
+      "id": "ouruba-158584-east-buwayda-joubar-health-centres-dec2026",
+      "title": "مركزا البويضة الشرقية وجوبر في وصف افتتاح منشآت حمص",
+      "by": "العروبة · تصريحات مديرية الصحة",
+      "year": "٢٣ كانون الأول ٢٠٢٦",
+      "type": "تقرير افتتاح يتضمن وصف الخدمات في المواقع",
+      "locator": "فقرتا مركز البويضة الشرقية ومركز جوبر",
+      "url": "https://ouruba.alwehda.gov.sy/?p=158584",
+      "note": "يميز التقرير بين الخدمات الموصوفة في مركز البويضة الشرقية وما أعلنه عن مركز جوبر."
+    },
+    {
+      "id": "damasradio-dec2026-homs-east-buwayda-joubar-health-services",
+      "title": "توزيع خدمات البويضة الشرقية وجوبر في تقرير إذاعة دمشق",
+      "by": "إذاعة دمشق · نص تقرير عن افتتاح مرافق حمص",
+      "year": "٢٣ كانون الأول ٢٠٢٦، تاريخ الجولة المذكور",
+      "type": "تغطية تُعين مراكز وخدمات",
+      "locator": "المقطع عن البويضة الشرقية وجوبر وتقدير السكان المخدومين",
+      "url": "https://damasradio.fm/مراكز-صحية-بريف-حمص/",
+      "note": "يسمي التقرير نموذج مركز البويضة الشرقية ويعطي لمركز جوبر تقديرًا للانتفاع ونطاقًا للخدمات المتاحة في خبر الجولة."
     }
   ],
   "articles": [
@@ -19837,7 +20197,8 @@
       "related": [
         "anas-akhras-homs-september-2013",
         "homs-governorate-decree-1936",
-        "homs-kazkhane-municipal-hospital-temporary-site-1914"
+        "homs-kazkhane-municipal-hospital-temporary-site-1914",
+        "homs-national-hospital-ct-recommissioning-july-2025"
       ],
       "focus": "أين نص المرسوم ٣٤٠ ومحضر استلام كتلة المشفى؟",
       "question": "homs-national-hospital-reopening-2018-2023-evidence",
@@ -46471,7 +46832,8 @@
       "summary": "يؤرخ خبر الجهة الهندسية بدء تكليف تقييم عين التنور في آذار ٢٠٢٢. ويضع تقرير برنامج المياه اكتمال التقييم في نهاية الربع الرابع من السنة نفسها.",
       "related": [
         "homs-orontes-irrigated-perimeters-sewage-plan-1984",
-        "homs-groundwater-series-2003-and-2007-2008-model-inputs"
+        "homs-groundwater-series-2003-and-2007-2008-model-inputs",
+        "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026"
       ],
       "focus": "أي محضر يعيّن الأعمال التي اكتملت بعد صدور تقييم عين التنور؟",
       "question": "homs-ayn-tannour-water-service-diagnosis-2022-evidence",
@@ -52535,7 +52897,8 @@
       "summary": "يفصّل تقرير تشرين الأول ١٩١٨ اختلاف مصادر الماء على الطريق، ويعطي قياسات تاريخية لبعض الصهاريج والبرك.",
       "related": [
         "homs-orontes-distance-water-supply-ibn-jubayr-580",
-        "homs-topographic-maps-1934-1942"
+        "homs-topographic-maps-1934-1942",
+        "shamsin-water-cistern-1918-and-new-well-announcement-2026"
       ],
       "focus": "أي الصهاريج المذكورة في وصف ١٩١٨ يظهر في الخرائط المحلّية اللاحقة؟",
       "question": "hasya-shamsin-homs-water-cisterns-route-note-1918-evidence",
@@ -54718,7 +55081,10 @@
       "summary": "تعيّن بطاقة الأرشيف تقارير الكهرباء قبل الاستقلال، وتبرهن صورة إيصال من حماة على صيغة اسم الشركة وكيفية عرض التكلفة سنة ١٩٥٣.",
       "related": [
         "muhyiddin-droubi-homs-water-electricity-committee-1927",
-        "homs-omar-atassi-water-concession-estimate-1914"
+        "homs-omar-atassi-water-concession-estimate-1914",
+        "homs-hama-ghajar-line-voltage-1932-report-variant-readings",
+        "homs-hama-electricity-1951-signature-approval-and-municipal-supervision",
+        "homs-sugar-factory-and-lababidi-mill-temporary-electric-supply-1949-1951"
       ],
       "focus": "هل استعملت الشركة التعرفة نفسها لاستهلاك مماثل في حمص وحماة في كانون الثاني ١٩٥٣؟",
       "question": "homs-hama-electricity-company-archives-and-1953-bill-evidence",
@@ -55939,7 +56305,8 @@
       "related": [
         "homs-rural-khabiya-jar-and-stone-trough",
         "homs-folklore-al-sufi-book-author-and-pagination-2008",
-        "homs-mazraa-orontes-bridge-old-mill-and-three-openings"
+        "homs-mazraa-orontes-bridge-old-mill-and-three-openings",
+        "qatna-palace-water-well-room-u-and-lime-lined-basin-f"
       ],
       "focus": "أي صورة مؤرخة من ريف حمص تُظهر السربس أو الطرمبة في موضع الاستعمال؟",
       "question": "homs-rural-water-draw-bucket-sarbass-pump-evidence",
@@ -55987,7 +56354,8 @@
       "related": [
         "homs-rural-water-draw-bucket-sarbass-pump",
         "homs-river-laundry-mikhbat-and-shannan",
-        "homs-karam-al-zaytun-pottery-kiln-and-roundabout-recollections"
+        "homs-karam-al-zaytun-pottery-kiln-and-roundabout-recollections",
+        "homs-youth-housing-water-tanks-and-tanker-accounts-august-2026"
       ],
       "focus": "هل تحمل خابية حمصية محفوظة اسم صانعها أو تاريخ صنعها؟",
       "question": "homs-rural-khabiya-jar-and-stone-trough-evidence",
@@ -56967,7 +57335,8 @@
       "summary": "ينقل تقرير الجلسة استعداد الاتحاد لتسجيل ممارسي المهن التراثية عند إثبات الخبرة والعمل. وتوضح الشهادات صلة القيد بالتشاور بين الحرفيين.",
       "related": [
         "homs-craft-association-eligibility-decision294-1934",
-        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952"
+        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952",
+        "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony"
       ],
       "focus": "ما الوثائق التي كانت تقبلها الجمعية لإثبات الخبرة وفق تعميم مؤرخ سنة ٢٠٢٦؟",
       "question": "homs-heritage-craft-union-registration-proof-april-2026-evidence",
@@ -57065,7 +57434,8 @@
       "related": [
         "homs-rural-water-draw-bucket-sarbass-pump",
         "rastan-river-mosaic-boat-and-bridge",
-        "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage"
+        "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage",
+        "homs-northwest-bath-remains-town-conduit-in-1871-travel-account"
       ],
       "focus": "هل تحفظ سجلات الأشغال خريطة تضع الطريق والجسر القديم والطاحونة بالنسبة إلى الركائز الجديدة؟",
       "question": "homs-mazraa-orontes-bridge-old-mill-and-three-openings-evidence",
@@ -57308,7 +57678,8 @@
       "summary": "يعين تقرير التنقيب قطع ملاط مصبوغ قرب جدار الغرفة N. وتناقش دراسة لاحقة أثر التسوية واللون في قطع الزخرفة الجدارية بالقصـر.",
       "related": [
         "qatna-royal-tomb-cloth-burial-table-and-gypsum-fragments",
-        "qatna-amber-lion-vessel-findspot-and-workshop-evidence"
+        "qatna-amber-lion-vessel-findspot-and-workshop-evidence",
+        "qatna-palace-water-well-room-u-and-lime-lined-basin-f"
       ],
       "focus": "ما أرقام القطع التي يمكن ردها من دراسة الطلاء إلى مربعات تنقيب الغرفة N؟",
       "question": "qatna-room-n-plaster-findspot-and-paint-surface-marks-evidence",
@@ -57548,7 +57919,8 @@
       "summary": "يعرض تقرير عن باب هود السمات التي يربطها المعاين بعمارة الحي، ومنها الفناء الداخلي والأبلق وما يسميه الطوابق المخفية.",
       "related": [
         "homs-bab-hood-tarbardar-tarboosh-shop-and-craft-surveys",
-        "homs-mearjalani-roof-roller-and-awm-rooftops-1918"
+        "homs-mearjalani-roof-roller-and-awm-rooftops-1918",
+        "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026"
       ],
       "focus": "ما اسم دار في باب هود تُظهر وثيقة رفعها الفناء والأبلق وتقسيم الطوابق؟",
       "question": "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout-evidence",
@@ -57822,6 +58194,1219 @@
           "refs": [
             "british-museum-arab-world-tamma-distaff-and-spindle",
             "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
+      "title": "بئرا المواصلات والروافد في الوعر بين تقرير الإنجاز وبطاقة انتهاء التأهيل",
+      "axis": "water",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز مراحل تجهيز البئر عن التشغيل الفعلي وقياس الضخ",
+      "scope": "حمص · حي الوعر",
+      "summary": "ينسب خبر ٩ نيسان ٢٠٢٦ إنجاز ٦٥ بالمئة من التأهيل إلى البئرين، وتذكر بطاقة ٣٠ نيسان انتهاء التأهيل. ويظل تاريخ التشغيل الفعلي بحاجة إلى سجل مرفق.",
+      "related": [
+        "homs-ayn-tannour-water-service-diagnosis-2022",
+        "homs-waer-birr-hospital-2024-service-and-2025-reopening",
+        "homs-public-street-lighting-2026-quarters-and-named-corridors",
+        "homs-east-damina-solar-pumping-service-four-villages-2026",
+        "homs-youth-housing-water-tanks-and-tanker-accounts-august-2026",
+        "homs-zita-ain-tannour-2026-adduction-announcement-to-service"
+      ],
+      "focus": "ما تاريخ أول ضخ للبئرين إلى شبكة الوعر بعد انتهاء التأهيل وما القياسات المسجلة؟",
+      "question": "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "works",
+          "title": "مرحلة استبدال التجهيزات",
+          "text": "يعدد معاون مدير المؤسسة تجهيز غواطس وكابلات وغرف التشغيل ضمن الأعمال. ويضع الخبر نسبة ٦٥ بالمئة في ٩ نيسان ويشرح ارتباط التأهيل بإمداد الوعر والمناطق المجاورة.",
+          "grade": "single",
+          "refs": [
+            "sana-2446520-waer-mawasalat-rawafid-well-works-2026"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "قراءة معدل الضخ من الخبر المرحلي",
+          "text": "يذكر المشرف مضخة بقدرة اسمية ٣٠ حصانًا وتدفقًا يصل إلى ٣٠ مترًا مكعبًا في الساعة. يُحفظ الرقم لوصف المضخة المذكورة، ويُطلب سجل تجربة الأداء لتعيين التدفق المحقق لكل بئر.",
+          "grade": "single",
+          "refs": [
+            "sana-2446520-waer-mawasalat-rawafid-well-works-2026"
+          ]
+        },
+        {
+          "id": "finish",
+          "title": "انتهاء التأهيل وتاريخ وضع البئرين في الخدمة",
+          "text": "تسمي بطاقة ٣٠ نيسان البئرين وتعلن انتهاء التأهيل. ويمكن لجدول المؤسسة أو سجل القياس أن يؤرخ التوصيل إلى الشبكة ومقدار الضخ في أيام التشغيل الأولى.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2446520-waer-mawasalat-rawafid-well-works-2026",
+            "sana-2464281-waer-mawasalat-rawafid-wells-completion-caption"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-ghajar-line-voltage-1932-report-variant-readings",
+      "title": "خط الغجر إلى حمص وحماة واختلاف قراءة التوتر في نشر تقرير سنة ١٩٣٢",
+      "axis": "services",
+      "also": [],
+      "period": "mandate",
+      "topic": "تأريخ بدء استثمار الخط وتمييز طبقات الشبكة",
+      "scope": "محطة الغجر · حمص · حماة",
+      "summary": "يذكر النشر بدء استثمار الخط في ٦ كانون الثاني ١٩٣٢ ورقمين مختلفين لتوتره. ويورد رقمًا آخر لشبكة توزيع أُنشئت لاحقًا.",
+      "related": [
+        "homs-hama-electricity-company-archives-and-1953-bill",
+        "homs-public-street-lighting-2026-quarters-and-named-corridors",
+        "homs-hama-electricity-1951-signature-approval-and-municipal-supervision"
+      ],
+      "focus": "كيف كتب تقرير ١٠ أيار ١٩٣٢ قيمة توتر خط النقل وميّزها من توتر التوزيع؟",
+      "question": "homs-hama-ghajar-line-voltage-1932-report-variant-readings-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "start",
+          "title": "بدء الاستثمار وطول خط النقل",
+          "text": "يضع المصدر بداية الاستثمار في ٦ كانون الثاني ١٩٣٢ وفقًا لعرض تقرير الشركة. ويذكر خطًا هوائيًا من معمل الغجر يخدم حمص وحماة بطول ٥٠ كيلومترًا.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages"
+          ]
+        },
+        {
+          "id": "voltage",
+          "title": "صيغتا التوتر ونطاق كل رقم في النشر",
+          "text": "يقرأ المطلع الرقم ٢٥٠٠ فولط، وتقرأ الفقرة التي تحيل إلى تقرير ١٠ أيار ١٩٣٢ الرقم ٢٥٠٠٠ فولط للخط نفسه. ويذكر النشر ٥٥٠٠ فولط لشبكة التوزيع التي يورد بدء إنشائها في ١٩٣٤. وتظهر القراءتان أيضًا في مادة الموقع الخاصة بحمص.",
+          "grade": "conflicting",
+          "refs": [
+            "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
+            "syrmh-homs-electricity-saraya-office-share-purchase-1951"
+          ]
+        },
+        {
+          "id": "original",
+          "title": "الرجوع إلى تقرير التشغيل الأصلي",
+          "text": "يحتاج حسم رقم جهد خط النقل إلى صورة التقرير المشار إليه أو مخطط مؤرخ للشبكة. وتظل مدة الإنارة في أحياء حمص موضوعًا لدفاتر اشتراك كل منطقة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-central-health-lab-2023-handover-and-reported-activity",
+      "title": "تسليم مخبر صحة حمص سنة ٢٠٢٣ وفترة تعداد التحاليل في الصحافة",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "تأريخ تأهيل المرفق وقراءة مجال الأرقام المنشورة",
+      "scope": "حمص · مديرية الصحة · مخبر التحاليل المركزي",
+      "summary": "يذكر تقرير تشرين الأول اكتمال التأهيل وتسليم المخبر، ويورد خبر كانون الأول عددًا للتحاليل عن النصف الأول من السنة.",
+      "related": [
+        "homs-waer-birr-hospital-2024-service-and-2025-reopening",
+        "homs-primary-healthcare-december-2024-recovery-statistical-scopes",
+        "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster",
+        "homs-national-hospital-ct-recommissioning-july-2025"
+      ],
+      "focus": "متى عادت أقسام المخبر إلى العمل تباعًا وما نطاق الخدمة في أول أشهر ما بعد التسليم؟",
+      "question": "homs-central-health-lab-2023-handover-and-reported-activity-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "handover",
+          "title": "ذكر التسليم في تقرير تشرين الأول",
+          "text": "يذكر قسم حمص في تقرير منظمة الصحة العالمية اكتمال تأهيل مخبر مديرية الصحة وتسليمه إليها. يحمل التقرير شهر تشرين الأول ٢٠٢٣ إطارًا زمنيًا للتسليم.",
+          "grade": "original",
+          "refs": [
+            "who-homs-central-lab-rehabilitation-handover-october-2023"
+          ]
+        },
+        {
+          "id": "report",
+          "title": "فترة العدد المذكور في الصحافة",
+          "text": "يعيد مسلم الأتاسي وصف الصيانة في خبر مؤرخ في ٣ كانون الأول، ويذكر ١٣٧٤٤ تحليلًا خلال النصف الأول من العام. يحتاج رصد الاستعمال بعد التسليم إلى أعداد تخص الفترة اللاحقة.",
+          "grade": "single",
+          "refs": [
+            "thawra-514392-homs-health-central-lab-repair-and-volume-2023"
+          ]
+        },
+        {
+          "id": "reopen",
+          "title": "تشغيل أقسام المخبر بحسب الجداول",
+          "text": "يذكر الخبر أقسامًا للمخبر وتخصصات مختلفة. ويمكن لسجل بدء العمل أو تقرير سنوي أن يوضح أوقات عودة الأقسام إلى العمل بعد التأهيل ونطاق الخدمة.",
+          "grade": "unresolved",
+          "refs": [
+            "who-homs-central-lab-rehabilitation-handover-october-2023",
+            "thawra-514392-homs-health-central-lab-repair-and-volume-2023"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-waer-birr-hospital-2024-service-and-2025-reopening",
+      "title": "مشفى البر في الوعر بين قائمة تشغيل سنة ٢٠٢٤ وإعادة الافتتاح سنة ٢٠٢٥",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز تقديم الخدمة قبل التأهيل من استئناف الأقسام بعده",
+      "scope": "حمص · حي الوعر · مشفى جمعية البر",
+      "summary": "يظهر مشفى البر في نشرة القطاع الصحي سنة ٢٠٢٤، ويؤرخ خبر سانا إعادة افتتاح المشفى بعد أعمال التأهيل والتجهيز إلى ٧ أيلول ٢٠٢٥.",
+      "related": [
+        "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
+        "homs-central-health-lab-2023-handover-and-reported-activity",
+        "hasan-mustafa-akhras-qusayr-dental-directory-specialty",
+        "homs-primary-healthcare-december-2024-recovery-statistical-scopes",
+        "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster"
+      ],
+      "focus": "ما تاريخ استئناف عمل كل قسم بعد التأهيل وأي أقسام خدمت السكان طوال مرحلة العمل؟",
+      "question": "homs-waer-birr-hospital-2024-service-and-2025-reopening-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "previous",
+          "title": "المشفى في قائمة الشركاء الصحيين",
+          "text": "تضع نشرة كانون الأول ٢٠٢٤ مشفى البر في قائمة ثلاثة مشافٍ تابعة لشركاء محليين في حمص تقدم خدماتها. تؤرخ القائمة لوضع المرفق في زمن النشرة.",
+          "grade": "original",
+          "refs": [
+            "who-health-sector-december-2024-homs-birr-service-roster"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "إعادة الافتتاح وأعمال التجهيز",
+          "text": "يؤرخ خبر سانا إعادة افتتاح المبنى في الوعر إلى ٧ أيلول ٢٠٢٥. وينقل عن مدير المشفى افتتاح أقسام وتوسيع العناية إلى عشرة أسرّة، ويورد خبر التأسيس سنة ١٩٩٤.",
+          "grade": "single",
+          "refs": [
+            "sana-2281140-birr-hospital-waer-reopening-september-2025"
+          ]
+        },
+        {
+          "id": "start",
+          "title": "تفاصيل الخدمة قبل وبعد احتفال الافتتاح",
+          "text": "توثق المادتان وجود خدمة سابقة وحفل إعادة الافتتاح. ويحتاج بيان استئناف العمل لكل قسم إلى نشرات تشغيل أو سجلات شهرية تميّز بدء الخدمة من تاريخ تجهيزها.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2281140-birr-hospital-waer-reopening-september-2025",
+            "who-health-sector-december-2024-homs-birr-service-roster"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hasan-mustafa-akhras-qusayr-dental-directory-specialty",
+      "title": "حسن مصطفى الأخرس في دليل اختصاص الفم والفكين بالقصير",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "ضبط اسم الطبيب والموضع والاختصاص بحسب قيد مهني علني",
+      "scope": "ريف حمص · مدينة القصير",
+      "summary": "يضع الدليل الطبي حسن مصطفى الأخرس ضمن قائمة جراحة الفم والفكين، ويفهرس موضعه في مدينة القصير.",
+      "related": [
+        "homs-waer-birr-hospital-2024-service-and-2025-reopening",
+        "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening"
+      ],
+      "focus": "هل يثبت دليل نقابي مؤرخ صفة الطبيب في القصير ويعين تاريخ التسجيل؟",
+      "question": "hasan-mustafa-akhras-qusayr-dental-directory-specialty-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "name",
+          "title": "رسم الاسم في الدليل",
+          "text": "يورد الدليل الاسم بصيغة حسن مصطفى الأخرس في القائمة المهنية. يُحفظ رسم الاسم وموضعه في هذه البطاقة إلى حين العثور على قيد مؤرخ ثانٍ.",
+          "grade": "single",
+          "refs": [
+            "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr"
+          ]
+        },
+        {
+          "id": "specialty",
+          "title": "القصير في قائمة اختصاص متعددة المدن",
+          "text": "يُدرج الاسم تحت جراحة الفم والفكين ويعين حمص والقصير في حقل المكان. ويمكن لدليل فرع النقابة أن يضبط بداية الممارسة وصلتها بمرفق محدد.",
+          "grade": "single",
+          "refs": [
+            "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr"
+          ]
+        },
+        {
+          "id": "relation",
+          "title": "إثبات الصلة بين أصحاب الاسم",
+          "text": "تحتاج مقارنة هذا القيد بأسماء أخرى من الأخرس إلى وثيقة تعيّن العيادة أو الاسم الأوسط والمرحلة المهنية لكل صاحب قيد.",
+          "grade": "unresolved",
+          "refs": [
+            "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony",
+      "title": "محمد عماد الدروبي في تكريم عن الابتكار المهني بحمص سنة ٢٠٢٦",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين مناسبة التكريم وصفة الطبيب والجهات المنظمة",
+      "scope": "حمص · مدرج مديرية الشؤون السياسية",
+      "summary": "يسمي خبر ١٩ أيار ٢٠٢٦ الطبيب محمد عماد الدروبي في ندوة عن الحرفة والابتكار، ويحدد الجهة المنظمة والقاعة وصفته المهنية.",
+      "related": [
+        "homs-heritage-craft-union-registration-proof-april-2026",
+        "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference"
+      ],
+      "focus": "ما أرقام وثائق الابتكار التي يسميها برنامج التكريم وأين يمكن مقابلة بياناتها بالسجل؟",
+      "question": "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "programme",
+          "title": "تاريخ التكريم والجهات المشاركة",
+          "text": "يذكر الخبر إقامة التكريم على مدرج المديرية في حمص بالتعاون مع اتحاد الحرفيين وغرفة التجارة ومركز تدريبي. ويعدد عرضًا تعريفيًا وحوارًا مهنيًا ضمن اللقاء.",
+          "grade": "single",
+          "refs": [
+            "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026"
+          ]
+        },
+        {
+          "id": "role",
+          "title": "الاسم والصفة في تعريفين مهنيين",
+          "text": "يعرّف الخبر الدروبي بصفته طبيب أسنان من مواليد حمص سنة ١٩٥٩. ويسمي موقع الشركة محمد عماد الدروبي في قائمة المؤسسين وفق التعريف الذي نشرته الجهة عن نفسها.",
+          "grade": "single",
+          "refs": [
+            "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026",
+            "tkamol-imad-droubi-founder-company-presentation"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "وثائق التكريم وسجل البراءات",
+          "text": "يعرض الخبر خبر التكريم وبعض المراحل المهنية. ويُطلب برنامج الحفل وسجل البراءات الرسمي لتعيين عناوين الابتكارات وأرقام قيودها وتواريخها.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference",
+      "title": "محمد عماد الدروبي في تقرير معرض الباسل ٢٠٠٩ وقيد الرقم ٥٣٦١",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "إثبات تسمية الميدالية وفصلها عن رقم البراءة في السيرة",
+      "scope": "حمص · محمد عماد الدروبي · معرض الباسل في دمشق",
+      "summary": "يسمي اتحاد جمعيات المخترعين محمد عماد الدروبي في تقرير معرض الباسل سنة ٢٠٠٩. وتضع سيرته رقم ٥٣٦١ في وصف اختراع من المجال نفسه.",
+      "related": [
+        "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony"
+      ],
+      "focus": "هل تسمّي نشرة البراءات الجهة المانحة للرقم ٥٣٦١ وصفة الإيداع وتاريخ المنح؟",
+      "question": "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "award",
+          "title": "اسم الميدالية في تقرير الاتحاد",
+          "text": "يذكر التقرير المؤرخ في ٢٧ تموز ٢٠٠٩ اسم Mohamad Imad Droubi في بند ميدالية الابتكار. ويحدد عنوان مشروعه في مجال تجهيزات زراعة الأسنان ويذكر سوريا.",
+          "grade": "original",
+          "refs": [
+            "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal"
+          ]
+        },
+        {
+          "id": "number",
+          "title": "رقم البراءة كما يرويه صاحب السيرة",
+          "text": "تذكر سيرة الدروبي الرقم ٥٣٦١ لموضوع قريب من تسمية المشروع في التقرير. ويظل تحديد الجهة المانحة وتاريخ الإيداع والمنح معتمدًا على بطاقة البراءة عند العثور عليها.",
+          "grade": "unresolved",
+          "refs": [
+            "droubident-cv-imad-droubi-5361-identifier",
+            "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal"
+          ]
+        },
+        {
+          "id": "followup",
+          "title": "شاهد التكريم في حمص بعد المعرض",
+          "text": "يؤرخ خبر سانا تكريمًا مهنيًا في حمص سنة ٢٠٢٦، ويضعه ضمن برنامج عن الابتكار. يعتمد توثيق كل جائزة على خبر الجهة المانحة وتاريخها وصيغة عنوانها.",
+          "grade": "single",
+          "refs": [
+            "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-public-street-lighting-2026-quarters-and-named-corridors",
+      "title": "إنارة المداخل ومحاور الأحياء في حصيلة مجلس حمص لسنة ٢٠٢٦",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز المواقع المسماة من نطاق عقد صيانة الإنارة",
+      "scope": "حمص · الخالدية وباب السباع وبابا عمرو والبياضة وأحياء أخرى",
+      "summary": "يسمي تقرير مجلس المدينة أعمالًا عند مداخل حمص وفي أحياء منها الخالدية وباب السباع والحميدية، ويذكر محاور مفردة في بابا عمرو والبياضة.",
+      "related": [
+        "homs-hama-ghajar-line-voltage-1932-report-variant-readings",
+        "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
+        "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026",
+        "homs-east-damina-solar-pumping-service-four-villages-2026",
+        "homs-baba-amr-between-bridges-transformer-and-low-voltage-network"
+      ],
+      "focus": "أي محضر استلام أو سجل تشغيل يحدد أيام الإنارة في المحاور المسماة؟",
+      "question": "homs-public-street-lighting-2026-quarters-and-named-corridors-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "zones",
+          "title": "المداخل والأحياء الواردة في التقرير",
+          "text": "يعدد تصريح المجلس المداخل الغربية والجنوبية والشمالية وأحياء من المدينة منها الخالدية وجورة الشياح والحميدية وباب السباع. ويعطي هذا التعداد نطاق الأعمال وفق وصف الجهة المنفذة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-158031-homs-city-street-lighting-service-2026-inventory"
+          ]
+        },
+        {
+          "id": "corridors",
+          "title": "شوارع بعينها في حصيلة الإنارة",
+          "text": "يسمي التقرير شارع الوفاء عند ملعب الباسل في بابا عمرو، والشارعين الرئيسيين في العشيرة والبياضة. ويذكر شارع الشهداء في الوعر ضمن إنجازات البلدية الموصوفة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-158031-homs-city-street-lighting-service-2026-inventory"
+          ]
+        },
+        {
+          "id": "delivery",
+          "title": "تعيين تاريخ الاستلام وتشغيل المصابيح",
+          "text": "يميز التصريح بين أعمال مسماة وعقد صيانة يغطي نطاقًا أوسع. ويُطلب سجل استلام كل محور أو قيد تشغيله لتوثيق أمد الخدمة وموضعها المحدد.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-158031-homs-city-street-lighting-service-2026-inventory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026",
+      "title": "مسارا أعمال الصرف من باب هود إلى الهلال وفي شارع السبكي",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين الشوارع والقطاعات التي تصفها إعلانات الأشغال",
+      "scope": "حمص القديمة · باب هود · وادي السايح",
+      "summary": "تحدد بيانات مديرية الإعلام مسارين لأعمال الصرف، واحدًا في باب هود باتجاه الهلال وآخر قرب المدرسة الأموية في وادي السايح، في مرحلتين مختلفتين من التنفيذ.",
+      "related": [
+        "homs-bab-hood-inward-courtyards-ablaq-and-vertical-layout",
+        "homs-public-street-lighting-2026-quarters-and-named-corridors"
+      ],
+      "focus": "متى استُلم كل قطاع من أعمال الصرف، وما نطاق البيوت والمحال الذي يقيده الرسم النهائي؟",
+      "question": "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "hilal",
+          "title": "بداية التنفيذ بين شارعَي باب هود والهلال",
+          "text": "يعلن بيان ٥ كانون الأول بدء استبدال خط يمتد من شارع باب هود نحو شارع الهلال بنحو ١١٠٠ متر. ويقدّر البيان مدة التنفيذ بشهرين ويضم الأسواق ومنافذ البيع إلى نطاق الخدمة المتوقع.",
+          "grade": "original",
+          "refs": [
+            "homsmd-dec2026-bab-hud-nahw-hilal-sewer-project-start"
+          ]
+        },
+        {
+          "id": "sabki",
+          "title": "بيان عمل في قطاع من شارع السبكي",
+          "text": "يشير بيان تشرين الثاني إلى أعمال تمت قرب المدرسة الأموية وجامع خالد بن الوليد ويذكر جامع العدنان في نطاق الانتفاع. ويحدد القطاع بنحو ١٠٥ أمتار وثلاث غرف تفتيش.",
+          "grade": "original",
+          "refs": [
+            "homsmd-nov2026-wadi-sayeh-sabki-sewer-works"
+          ]
+        },
+        {
+          "id": "service",
+          "title": "تعيين القطاعات والمواقع التي عادت إلى الخدمة",
+          "text": "تسمّي الوثيقتان مسارين في حزمة أثر وتصف كل منهما مرحلة من العمل. وتحتاج معرفة نقاط الاتصال بالشبكة وتاريخ الانتفاع إلى محاضر استلام مؤرخة ومخططات خدمة منشورة.",
+          "grade": "unresolved",
+          "refs": [
+            "homsmd-dec2026-bab-hud-nahw-hilal-sewer-project-start",
+            "homsmd-nov2026-wadi-sayeh-sabki-sewer-works"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-primary-healthcare-december-2024-recovery-statistical-scopes",
+      "title": "مراكز الرعاية الأولية في حمص وقواعد حساب عددها في تقرير كانون الأول ٢٠٢٤",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز أعداد المراكز باختلاف الخدمة الواردة في التقرير",
+      "scope": "مدينة حمص وريفها · نشرات القطاع الصحي",
+      "summary": "يذكر التقرير ١٥١ مركزًا من ١٦٩ في سياق التلقيح، ويستعمل مجاميع مختلفة لخدمات التغذية والترصد. تتتبع الدراسة وحدة العد ونطاق كل رقم.",
+      "related": [
+        "homs-waer-birr-hospital-2024-service-and-2025-reopening",
+        "homs-central-health-lab-2023-handover-and-reported-activity",
+        "homs-east-buwayda-and-joubar-health-centre-coverage-dec2026"
+      ],
+      "focus": "ما أسماء المراكز التي أعادت فتح التلقيح في كل ناحية بعد كانون الأول ٢٠٢٤؟",
+      "question": "homs-primary-healthcare-december-2024-recovery-statistical-scopes-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "epi",
+          "title": "المراكز العاملة في فقرة التلقيح",
+          "text": "يضع التقرير ١٥١ مركزًا عاملًا في مقابل ١٦٩ في سياق برنامج التلقيح. ويسجل أن الفرق بقي غير جاهز لتوفير هذه الخدمة في زمن التقرير.",
+          "grade": "original",
+          "refs": [
+            "who-health-sector-december-2024-homs-birr-service-roster"
+          ]
+        },
+        {
+          "id": "denominators",
+          "title": "مجموعات التقارير تختلف بتغير الخدمة",
+          "text": "يستعمل التقرير ١٤٥ من ١٤٨ في التغذية، و١٣٤ من ١٩٠ للإبلاغ عبر الترصد في الأسبوع المذكور. تُقرأ كل نسبة ضمن البرنامج وجملة المراكز التي يستعملها في حسابه.",
+          "grade": "original",
+          "refs": [
+            "who-health-sector-december-2024-homs-birr-service-roster"
+          ]
+        },
+        {
+          "id": "districts",
+          "title": "من النطاق العام إلى اسم المركز",
+          "text": "يجمع التقرير المدينة والريف في بعض الأعداد ويختلف الإطار في فقرة الترصد. ويحتاج تحديد استفادة حي أو ناحية إلى سجل مفصل لمراكزها يبين اسم الخدمة ويوم عودتها.",
+          "grade": "unresolved",
+          "refs": [
+            "who-health-sector-december-2024-homs-birr-service-roster"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster",
+      "title": "اسم الطبيب بركات في فهرس مشفى حمص ووصف مرافق المدينة في مطلع الانتداب",
+      "axis": "institutions",
+      "also": [],
+      "period": "mandate",
+      "topic": "فصل موضوع ملف تأسيس المشفى عن وصف تشغيل المشافي اللاحق",
+      "scope": "حمص · سجلات قنصلية بيروت · دولة دمشق",
+      "summary": "يسمي فهرس قنصلية بيروت موضوع تأسيس مشفى للطبيب بركات في حمص. وفي كتيب سنة ١٩٢٥ ترد المشافي في حمص وحماة ضمن وصف شبكة دولة دمشق.",
+      "related": [
+        "homs-central-health-lab-2023-handover-and-reported-activity",
+        "homs-waer-birr-hospital-2024-service-and-2025-reopening"
+      ],
+      "focus": "ماذا تقول مراسلات الحافظة 92PO/A/366 عن مقر المشفى وقرار افتتاحه والاسم الكامل للطبيب؟",
+      "question": "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "index",
+          "title": "رقم الملف وموضوعه الحمصي",
+          "text": "يورد الفهرس مادة تأسيس مشفى في حمص باسم الطبيب بركات في الحافظة 92PO/A/366. ويمتد تأريخ محتويات الحافظة من ١٩٠٩ إلى ١٩١٤، في حين تبقى تواريخ المراسلة الخاصة بالمشفى قيد الفحص.",
+          "grade": "original",
+          "refs": [
+            "frmae-92poa-366-barakat-homs-hospital-1909-1914"
+          ]
+        },
+        {
+          "id": "list",
+          "title": "المشافي في كتيب دولة دمشق",
+          "text": "يذكر كتيب سنة ١٩٢٥ مشافي حمص وحماة في قسم عن دولة دمشق. ويرد فيه تعداد دخول المشافي والمراجعات على مستوى نطاق القسم، ويحتاج رقم خاص بحمص إلى جدول مفصل.",
+          "grade": "original",
+          "refs": [
+            "lyon-syrie-liban-1925-homs-hama-hospitals-1923"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "تاريخ بدء المرفق ومقره",
+          "text": "يحفظ المدخل اسم الطبيب، ويعطي الكتيب وصفًا لاحقًا لشبكة المشافي. وتحتاج مطابقة مشروع الطبيب بمشفى مذكور في الانتداب إلى خطاب من الحافظة يسمي المكان أو وثيقة تشغيل لاحقة.",
+          "grade": "unresolved",
+          "refs": [
+            "frmae-92poa-366-barakat-homs-hospital-1909-1914",
+            "lyon-syrie-liban-1925-homs-hama-hospitals-1923"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-east-damina-solar-pumping-service-four-villages-2026",
+      "title": "محطة الدمينة الشرقية بين وثيقة التشغيل ونطاق القرى المخدومة",
+      "axis": "water",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز بيان تشغيل المحطة من تقدير المستفيدين وأعداد الاشتراكات",
+      "scope": "ريف حمص · الدمينة الشرقية والحمراء والصالحية والمسعودية",
+      "summary": "يصرح بيان تشرين الثاني ٢٠٢٦ ببدء استثمار المحطة بعد التأهيل ويحدد أربعة مواضع تخدمها الشبكة.",
+      "related": [
+        "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
+        "homs-public-street-lighting-2026-quarters-and-named-corridors",
+        "shamsin-water-cistern-1918-and-new-well-announcement-2026"
+      ],
+      "focus": "ما تاريخ أول تغذية منشور لكل واحدة من القرى الأربع بعد إعادة التأهيل؟",
+      "question": "homs-east-damina-solar-pumping-service-four-villages-2026-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "operation",
+          "title": "صيغة وضع المحطة في الاستثمار",
+          "text": "يعلن تقرير المديرية أن تأهيل المحطة انتهى وأن المنظومة الشمسية المخصصة للبئر الجديدة بدأت العمل. ويؤرخ النشر إلى ١١ تشرين الثاني ٢٠٢٦.",
+          "grade": "original",
+          "refs": [
+            "homsmd-east-damina-solar-pump-operation-nov-2026"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "أربع قرى وعدّان للخدمة",
+          "text": "يعين المصدر الدمينة الشرقية والحمراء والصالحية والمسعودية. ويورد نحو ٥٠٠٠ نسمة في نطاق الانتفاع و٩٦٠ اشتراكًا مسجلًا، فيميز بين المستفيدين أفرادًا وبين سجلات الاشتراك.",
+          "grade": "original",
+          "refs": [
+            "homsmd-east-damina-solar-pump-operation-nov-2026"
+          ]
+        },
+        {
+          "id": "starts",
+          "title": "وقت التزويد بالإمداد في القرى",
+          "text": "يعلن البيان وضع المحطة في الاستثمار. وتحتاج الأوقات التي بدأت فيها التغذية في كل من القرى الأربع إلى جدول الضخ أو سجل يبين بدء العمل في الفرع المغذي لكل قرية.",
+          "grade": "unresolved",
+          "refs": [
+            "homsmd-east-damina-solar-pump-operation-nov-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qatna-palace-water-well-room-u-and-lime-lined-basin-f",
+      "title": "بيت البئر والحوض المكسو بالملاط في قصر قطنا",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "تعيين منشأة السحب ومسار خدمة الغرف بحسب تقرير التنقيب",
+      "scope": "حمص · المشرفة · قصر قطنا الملكي",
+      "summary": "يسجل البحث بئرًا ودرجًا داخل بيت البئر U، ويصف حوضًا مكسوًا بملاط كلسي في الغرفة F. ويتتبع التحقيق القرائن على علاقة البئر بالحوض ومسالك القصر.",
+      "related": [
+        "qatna-room-n-plaster-findspot-and-paint-surface-marks",
+        "homs-rural-water-draw-bucket-sarbass-pump",
+        "palmyra-efqa-spring-grotto-and-rock-cut-water-access",
+        "homs-northwest-bath-remains-town-conduit-in-1871-travel-account"
+      ],
+      "focus": "هل يسجل مخطط الغرف أثر قناة أو عتبة يوضح انتقال الماء من بيت البئر إلى الغرفة F؟",
+      "question": "qatna-palace-water-well-room-u-and-lime-lined-basin-f-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "shaft",
+          "title": "قياس المسقط ومواد الدرج",
+          "text": "يذكر فصل الممالك الشامية بئرًا بقياس ٩ × ٩ أمتار ودرجًا ملتفًا بدرجات من البازلت. ويربط الباحث بقايا خشبية في الأسفل باحتمال رفع الماء منها.",
+          "grade": "single",
+          "refs": [
+            "heidelberg-qatna-levantine-kingdoms-2012-palace-well-shaft"
+          ]
+        },
+        {
+          "id": "corridor",
+          "title": "الممر وبيت البئر في مخطط القصر",
+          "text": "يعين تقرير التنقيب الممر K طريقًا إلى بيت البئر U ويذكر عتبة اكتُشفت أدنى من أرضية الغرف المحيطة. ويناقش شكل العبور من تلك العتبة إلى موضع أول الدرج.",
+          "grade": "original",
+          "refs": [
+            "heidelberg-qatna-palace-well-room-u-and-bath-basin-f"
+          ]
+        },
+        {
+          "id": "bath",
+          "title": "الحوض المكسو بالملاط والتزويد بالماء",
+          "text": "يصف التقرير حوضًا مكسوًا بملاط كلسي في الغرفة F ويقترح قراءته حوضًا للاستحمام. ويسند إمكان تزويده بالماء إلى علاقة الغرفة بمنشآت البئر، وتحتاج معرفة وسيلة النقل الدقيقة إلى قرينة إضافية.",
+          "grade": "unresolved",
+          "refs": [
+            "heidelberg-qatna-palace-well-room-u-and-bath-basin-f",
+            "heidelberg-qatna-levantine-kingdoms-2012-palace-well-shaft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palmyra-efqa-spring-grotto-and-rock-cut-water-access",
+      "title": "مسار ماء إفقا في تدمر من المغارة إلى الدرج المنحوت",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "تحديد طريق الماء وفحص مواضع المنشآت عند النبع",
+      "scope": "تدمر · عين إفقا",
+      "summary": "تضع المراجعة الأثرية إفقا ضمن موارد الواحة الدائمة، وتصف أطروحة عن منشآت الماء مغارة خروج الماء والدرج والعناصر الواقعة على امتداد مساره.",
+      "related": [
+        "qatna-palace-water-well-room-u-and-lime-lined-basin-f"
+      ],
+      "focus": "أي لوحة تنقيب تُعيّن مستوى الدرج القديم بالنسبة إلى مجرى إفقا؟",
+      "question": "palmyra-efqa-spring-grotto-and-rock-cut-water-access-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "spring",
+          "title": "موضع إفقا في الواحة",
+          "text": "تربط المراجعة الأثرية نمو المستوطنة باستمرار موارد الماء في الواحة وتذكر إفقا بين تلك الموارد. وتحيل إلى أعمال درست مجرى الماء وموضعه بين أجزاء المدينة.",
+          "grade": "single",
+          "refs": [
+            "springer-2024-palmyra-crossroads-efqa-water-supply"
+          ]
+        },
+        {
+          "id": "steps",
+          "title": "المغارة والمنشآت على مجرى الماء",
+          "text": "تضع الأطروحة منبع الماء في مغارة في القسم الجنوبي الغربي من المدينة القديمة. وتصف مسارًا نحو الشرق عنده درجات ومقاعد وعناصر أخرى، وتذكر أعمال الحفر قرب النبع.",
+          "grade": "single",
+          "refs": [
+            "warwick-williams-reed-2018-efqa-spring-rock-cut-installations"
+          ]
+        },
+        {
+          "id": "phases",
+          "title": "تعيين مرحلة كل موضع وصول إلى الماء",
+          "text": "توفر الأطروحة وصفًا لمجموعة عناصر في المكان. وتحتاج معرفة تاريخ كل درج أو مقعد وعلاقته بمرحلة من جريان الماء إلى مخططات الحفر وبيانات الطبقات.",
+          "grade": "unresolved",
+          "refs": [
+            "springer-2024-palmyra-crossroads-efqa-water-supply",
+            "warwick-williams-reed-2018-efqa-spring-rock-cut-installations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-northwest-bath-remains-town-conduit-in-1871-travel-account",
+      "title": "حمّام شمال غربي حمص وساقية البلد في وصف شاهد من سنة ١٨٧١",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "قراءة وصف بقايا الحمام وفرضية مجرى الماء في نص رحلة",
+      "scope": "حمص · شمال غرب المدينة · ساقية البلد",
+      "summary": "يذكر نص رحلة بقايا حمام وموضعًا شمال غربي حمص، ويرجح أنه كان يستمد الماء من ساقية تتفرع من العاصي قرب جسر بابا عمرو.",
+      "related": [
+        "qatna-palace-water-well-room-u-and-lime-lined-basin-f",
+        "homs-mazraa-orontes-bridge-old-mill-and-three-openings"
+      ],
+      "focus": "أي خريطة قديمة أو تقرير حفر يصل بقايا الحمام بتفرع ساقية البلد عند الجسر؟",
+      "question": "homs-northwest-bath-remains-town-conduit-in-1871-travel-account-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "visit",
+          "title": "موضع البقايا وزمن المشاهدة",
+          "text": "يسمي المصدر المكان حمامًا قديمًا شمال غربي حمص. ويذكر في سياق مشاهدته المؤرخة في شباط ١٨٧١ أعمال استخراج حجارة من الموضع واختفاء الفسيفساء التي أشار إليها رحالة سابقون.",
+          "grade": "original",
+          "refs": [
+            "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit"
+          ]
+        },
+        {
+          "id": "supply",
+          "title": "ساقية البلد في تفسير وصول الماء",
+          "text": "يرجح النص تزويد الحمام من ساقية البلد، ويضع تفرعها عن العاصي أسفل جسر بابا عمرو على مسافة قصيرة بحسب الوصف. يبقى تعيين صلة القناة بالبناء محتاجًا إلى مسح موقعي.",
+          "grade": "unresolved",
+          "refs": [
+            "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit"
+          ]
+        },
+        {
+          "id": "plan",
+          "title": "تأريخ منشأة الحمام",
+          "text": "ينسب صاحب النص الحمام إلى العصر الروماني. ويمكن لتقرير تنقيب أو رسم قديم أن يثبت تاريخ المنشأة وحدودها ويعين موضع القناة إلى جانبها.",
+          "grade": "unresolved",
+          "refs": [
+            "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-electricity-1951-signature-approval-and-municipal-supervision",
+      "title": "شركة كهرباء حمص وحماة وتواريخ انتقال الإشراف البلدي سنة ١٩٥١",
+      "axis": "administration",
+      "also": [],
+      "period": "modern",
+      "topic": "تحديد تواريخ الإشراف والتوقيع والتصديق واسم الشركة",
+      "scope": "حمص وحماة · شركة الكهرباء · مقر شارع السرايا",
+      "summary": "ينقل عرض تاريخي تواريخ الإشراف والتوقيع والتصديق في ربيع ١٩٥١، وتحفظ فاتورة من ١٩٥٣ الصيغة التجارية للشركة بعد ذلك.",
+      "related": [
+        "homs-hama-electricity-company-archives-and-1953-bill",
+        "homs-hama-ghajar-line-voltage-1932-report-variant-readings",
+        "homs-sugar-factory-and-lababidi-mill-temporary-electric-supply-1949-1951"
+      ],
+      "focus": "هل تحفظ وثيقة التصديق في ٨ أيار سنة ١٩٥١ نص العقد المؤرخ في ١٩ نيسان؟",
+      "question": "homs-hama-electricity-1951-signature-approval-and-municipal-supervision-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "supervision",
+          "title": "موعد الإشراف في العرض التاريخي",
+          "text": "يرد تاريخ ١١ نيسان ١٩٥١ لبدء الإشراف الفعلي لبلديتي حمص وحماة بحسب النشر. ويذكر العرض أن المقر الرئيس في شارع السرايا بحمص.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-electricity-saraya-office-share-purchase-1951"
+          ]
+        },
+        {
+          "id": "contract",
+          "title": "توقيع مشروع شراء الأسهم والتصديق عليه",
+          "text": "يؤرخ المصدر التوقيع بين البلديتين وشركة كهرباء بيروت إلى ١٩ نيسان والتصديق إلى ٨ أيار من السنة نفسها. ويذكر ٢٠ حزيران في خبر تسمية الشركة بصيغة المساهمة المغفلة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-electricity-saraya-office-share-purchase-1951"
+          ]
+        },
+        {
+          "id": "receipt",
+          "title": "استمرار اسم الشركة في قيد حساب لاحق",
+          "text": "يحمل إيصال من كانون الثاني ١٩٥٣ اسم شركة كهرباء حمص وحماة. وتلزم مقابلة العقود ومحاضر البلديتين لتعيين صفة كل إجراء وتاريخ انتقال الأسهم وفق وثيقته.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+            "syrmh-homs-hama-electricity-receipt-january1953-c50584"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shamsin-water-cistern-1918-and-new-well-announcement-2026",
+      "title": "شمسين بين صهاريج وصف الطريق وإعلان حفر البئر سنة ٢٠٢٦",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "مقارنة وظيفتَي حفظ الماء وتوريده عند تعاقب المصادر",
+      "scope": "ريف حمص · قرية شمسين",
+      "summary": "يذكر تقرير طريق سنة ١٩١٨ صهاريج شمسين، وتذكر وثيقة حديثة حفر بئر لقرية شمسين وتحدد مواصفاتها ومرحلة تجهيزها.",
+      "related": [
+        "hasya-shamsin-homs-water-cisterns-route-note-1918",
+        "homs-east-damina-solar-pumping-service-four-villages-2026"
+      ],
+      "focus": "هل تظهر الصهاريج القديمة في مخطط القرية عند تاريخ تشغيل بئرها الجديدة؟",
+      "question": "shamsin-water-cistern-1918-and-new-well-announcement-2026-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "route",
+          "title": "موارد الماء في وصف الطريق",
+          "text": "يذكر تقرير الطريق صهاريج شمسين وشنشار ضمن أخبار موارد الماء على طريق حمص. ويؤخذ الاسم من وصف الطريق في زمنه دون تعيين منشأة حديثة بإحالته.",
+          "grade": "original",
+          "refs": [
+            "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918"
+          ]
+        },
+        {
+          "id": "drilling",
+          "title": "ما أُنجز من أعمال البئر الجديدة",
+          "text": "يؤرخ إعلان كانون الأول ٢٠٢٦ اكتمال الحفر بعمق ٢٦٠ مترًا ويذكر غزارة بلغت ٥٥ مترًا مكعبًا في الساعة. ويربط المشروع بإعداد بديل للبئر السابقة.",
+          "grade": "original",
+          "refs": [
+            "homsmd-shamsin-december-2026-well-drilling-notice"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "مقابلة مواضع الموارد وتاريخ التشغيل",
+          "text": "تختلف وظيفتا الصهريج والبئر بحسب السجلين. ويحتاج ربط موضع الصهاريج بذاكرة القرية ومقابلة اختبار البئر بمواعيد الضخ إلى خريطة وسجل خدمة مؤرخين.",
+          "grade": "unresolved",
+          "refs": [
+            "homsmd-shamsin-december-2026-well-drilling-notice",
+            "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-baba-amr-between-bridges-transformer-and-low-voltage-network",
+      "title": "المحولة وشبكة التوتر المنخفض عند موضع بين الجسرين في بابا عمرو",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين الموضع داخل الحي وقراءة صيغ التنفيذ في الإعلانين",
+      "scope": "حمص · حي بابا عمرو · بين الجسرين",
+      "summary": "يعلن بيانان أعمالًا كهربائية في بابا عمرو، ويعيّن أحدهما منطقة بين الجسرين لعمل يتضمن تمديد شبكة توتر منخفض.",
+      "related": [
+        "homs-public-street-lighting-2026-quarters-and-named-corridors",
+        "homs-rural-grid-transformer-upgrades-kalathosn-and-alqusayr-2026"
+      ],
+      "focus": "أين يرد معرّف المحولة ووصف حدود القطاعات التي يغذيها مركز بين الجسرين؟",
+      "question": "homs-baba-amr-between-bridges-transformer-and-low-voltage-network-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "quarter",
+          "title": "المحولة في إعلان تشرين الثاني",
+          "text": "يذكر البيان تركيب محولة جديدة في الحي ضمن استمرار أعمال رفع قدرة الشبكة. ويربط تحسين التغذية بالأحمال التي تتحملها المحولات القائمة وقت الخبر.",
+          "grade": "original",
+          "refs": [
+            "homsmd-nov2026-baba-amr-transformer-installation"
+          ]
+        },
+        {
+          "id": "crossing",
+          "title": "الموضع الذي عيّنه بيان المحافظة",
+          "text": "يسمي منشور المحافظة منطقة بين الجسرين على الطريق العام. ويصف تركيب محولة ومد شبكة ذات توتر منخفض في المشروع الذي يعيّنه بهذا الموضع.",
+          "grade": "original",
+          "refs": [
+            "homsgov-baba-amr-between-two-bridges-low-voltage-network-notice"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "مطابقة المشروعين ونطاق الانتفاع",
+          "text": "يتوافق الإعلانان في الحي ونوع العمل. ويحتاج وصل القيدين إلى معرف المحولة أو رقم أمر العمل، وتحديد نطاق الانتفاع إلى سجل تشغيل يذكر القطاعات المخدومة.",
+          "grade": "unresolved",
+          "refs": [
+            "homsmd-nov2026-baba-amr-transformer-installation",
+            "homsgov-baba-amr-between-two-bridges-low-voltage-network-notice"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rural-grid-transformer-upgrades-kalathosn-and-alqusayr-2026",
+      "title": "استطاعتا التحويل في الحصن وثلاث محولات مستبدلة في القصير",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز قدرة التجهيز في البيان من ساعات التغذية التي يقيسها سجل التشغيل",
+      "scope": "قلعة الحصن · القصير",
+      "summary": "يعين بيان الحصن استطاعة كل من مركزين قبل التبديل وبعده. ويحصي بيان القصير ثلاث محولات مستبدلة ويذكر تحسين التغذية غرضًا للعمل.",
+      "related": [
+        "homs-baba-amr-between-bridges-transformer-and-low-voltage-network"
+      ],
+      "focus": "أي جداول تحدد القطاعات المخدومة ومواعيد تغذيتها بعد تغيير المحولات؟",
+      "question": "homs-rural-grid-transformer-upgrades-kalathosn-and-alqusayr-2026-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "castle",
+          "title": "تغيير استطاعة المركزين في الحصن",
+          "text": "يذكر البيان أن استطاعة الحصن التحتاني زادت من ٢٠٠ إلى ٤٠٠ كيلو فولت أمبير، وأن استطاعة مركز البيادر زادت من ١٠٠ إلى ٢٠٠ بالوحدة نفسها.",
+          "grade": "original",
+          "refs": [
+            "homsmd-nov2026-kalathosn-two-transformers-capacity"
+          ]
+        },
+        {
+          "id": "qusayr",
+          "title": "عدد المحولات في بيان القصير",
+          "text": "يثبت بيان ٢٦ كانون الأول خبر استبدال ثلاث محولات باستطاعات مختلفة. ويذكر زيادة تغطية ساعات الإمداد وتحسين الخدمة غرضًا معلنًا.",
+          "grade": "original",
+          "refs": [
+            "homsmd-dec2026-alqusayr-three-replacement-transformers"
+          ]
+        },
+        {
+          "id": "hours",
+          "title": "ساعات الإمداد في سجل التشغيل",
+          "text": "ترصد الوثيقتان تغيير معدات الشبكة. ويحتاج تعيين تغير ساعات التغذية في كل حي إلى سجل يضم تواريخ الإدخال ومواعيد التغذية قبل العمل وبعده.",
+          "grade": "unresolved",
+          "refs": [
+            "homsmd-nov2026-kalathosn-two-transformers-capacity",
+            "homsmd-dec2026-alqusayr-three-replacement-transformers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-national-hospital-ct-recommissioning-july-2025",
+      "title": "التصوير الطبقي في مشفى حمص الوطني بعد إعادة تشغيل الجهاز سنة ٢٠٢٥",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تأريخ استئناف خدمة جهاز وفصل القدرة المعلنة عن عدد المراجعات",
+      "scope": "حمص · المشفى الوطني · قسم التصوير",
+      "summary": "يؤرخ تقرير سانا استئناف عمل الجهاز إلى تموز ٢٠٢٥، ويورد تصريحين عن مدة التوقف وقدرة القسم.",
+      "related": [
+        "homs-national-hospital-reopening-2018-2023",
+        "homs-central-health-lab-2023-handover-and-reported-activity",
+        "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening"
+      ],
+      "focus": "هل يوجد جدول شهري منشور يحدد بدء عمل الجهاز وحجم التصوير بعد الصيانة؟",
+      "question": "homs-national-hospital-ct-recommissioning-july-2025-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "return",
+          "title": "إعادة التشغيل ومدة التوقف المروية",
+          "text": "يعلن الخبر إعادة تشغيل جهاز التصوير، ويذكر إيلي عازار توقفه ثمانية عشر شهرًا وفق شهادته. يُسند التاريخ إلى خبر القسم في تموز ٢٠٢٥.",
+          "grade": "single",
+          "refs": [
+            "sana-2250976-homs-national-hospital-ct-recommissioning-2025"
+          ]
+        },
+        {
+          "id": "volume",
+          "title": "القدرة عند وصف القسم",
+          "text": "يذكر رئيس القسم طاقة تصل إلى مئة صورة يوميًا، ويصف تنظيم الخدمة على مدار الساعة في وقت التصريح. يحتاج عدد الصور المنجزة إلى جدول فعلي عن الفترة نفسها.",
+          "grade": "single",
+          "refs": [
+            "sana-2250976-homs-national-hospital-ct-recommissioning-2025"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "مسار عودة المرفق وعودة القسم",
+          "text": "يضم سجل المشفى أخبار إعادة افتتاح المبنى من سنوات سابقة. وتعين المادة الجديدة إعادة تشغيل جهاز محدد، وتظل تواريخ صيانته وأولى أيام العمل بحاجة إلى سجل القسم.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2250976-homs-national-hospital-ct-recommissioning-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-youth-housing-water-tanks-and-tanker-accounts-august-2026",
+      "title": "خزانات الأبنية والصهاريج في شهادتَي السكن الشبابي بحمص",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز رواية الأسرة عن مسارات التوزيع في تصريح الشركة",
+      "scope": "حمص · السكن الشبابي",
+      "summary": "يورد تقرير آب ٢٠٢٦ مسارات توزيع الماء في المدينة وشهادتين عن نقص التزويد وملء الخزانات ونقل الماء بالصهاريج في السكن الشبابي.",
+      "related": [
+        "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
+        "homs-rural-khabiya-jar-and-stone-trough",
+        "homs-zita-ain-tannour-2026-adduction-announcement-to-service"
+      ],
+      "focus": "كيف عُيّن دور مياه السكن الشبابي في جدول الشركة صيف ٢٠٢٦؟",
+      "question": "homs-youth-housing-water-tanks-and-tanker-accounts-august-2026-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "network",
+          "title": "الخزانات وطرق الوصول إلى الأحياء",
+          "text": "يذكر مدير شركة المياه تجميعها في الخزانات على طريق تدمر، ثم طرقًا تشمل الإسالة والضخ من محطات وخزانات عالية. ويشرح تنظيم الحصص بحسب السكان والمشتركين.",
+          "grade": "single",
+          "refs": [
+            "sana-2557216-homs-water-tannour-august-2026-home-and-network"
+          ]
+        },
+        {
+          "id": "homes",
+          "title": "مواعيد التعبئة والصهاريج في شهادات السكن",
+          "text": "يذكر ميار مشرف إرسال صهاريج لتعويض بعض النقص. ويصف محمد مصعب ملوك محدودية الكمية وصعوبة وصولها إلى خزانات الأبنية، ويذكر شراء بعض الأهالي الماء من خارج الشبكة.",
+          "grade": "single",
+          "refs": [
+            "sana-2557216-homs-water-tannour-august-2026-home-and-network"
+          ]
+        },
+        {
+          "id": "timing",
+          "title": "مقابلة جدول الحي بمواعيد التزويد",
+          "text": "ترتبط الأقوال بالسكن الشبابي في وقت التقرير. ويُطلب جدول توزيع يتيح مقابلة موعد ضخ المياه إلى الحي بوقت وصولها في الروايات المتاحة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2557216-homs-water-tannour-august-2026-home-and-network"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-zita-ain-tannour-2026-adduction-announcement-to-service",
+      "title": "خط زيتا وعين التنور من الإعلان في آب إلى بدء التشغيل في أيلول ٢٠٢٦",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين تاريخ تشغيل الخط وقدر الماء المقصود إضافته للخدمة",
+      "scope": "سد زيتا · محطة عين التنور · حمص وريفها",
+      "summary": "يضع خبر آب الخط ضمن الأعمال الواجب إنجازها، ويؤرخ خبر أيلول بدء تشغيله ويورد الكمية المستهدفة.",
+      "related": [
+        "homs-youth-housing-water-tanks-and-tanker-accounts-august-2026",
+        "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026"
+      ],
+      "focus": "كم بلغ التدفق اليومي المقيس من خط زيتا في أول شهر وأي قطاعات وصلتها الزيادة؟",
+      "question": "homs-zita-ain-tannour-2026-adduction-announcement-to-service-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "plan",
+          "title": "الخط في برنامج معالجة الانخفاض",
+          "text": "يذكر مدير الشركة في ١٩ آب العمل على خط داعم من سد زيتا إلى عين التنور. يربط إعلانه بحالة انخفاض المورد وخطط استثمار آبار إضافية.",
+          "grade": "single",
+          "refs": [
+            "sana-2557216-homs-water-tannour-august-2026-home-and-network"
+          ]
+        },
+        {
+          "id": "operation",
+          "title": "موعد بدء التشغيل وبيان الاستطاعة",
+          "text": "يؤرخ الخبر دخول الخط الخدمة إلى ٣٠ أيلول ويصف خطًا طوله نحو كيلومترين. ويقول إن المشروع يستهدف إضافة نحو خمسة عشر ألف متر مكعب يوميًا إلى المياه المستجرة.",
+          "grade": "single",
+          "refs": [
+            "sana-2594131-zita-ain-tannour-adduction-operation-sept2026"
+          ]
+        },
+        {
+          "id": "delivery",
+          "title": "قياسات التدفق وأثره على الأحياء",
+          "text": "يثبت الخبر النصي تاريخ إعلان التشغيل. وتحتاج مقارنة الإمداد الفعلي بالمستهدف إلى سجل تدفق وإلى بيانات تبين تغير حصص القطاعات المخدومة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2557216-homs-water-tannour-august-2026-home-and-network",
+            "sana-2594131-zita-ain-tannour-adduction-operation-sept2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening",
+      "title": "عيادات القصير بين اتفاقية كانون الثاني وافتتاح مجمّعها في كانون الأول",
+      "axis": "administration",
+      "also": [],
+      "period": "recent",
+      "topic": "مقارنة نطاق الاتفاق المنشور بوصف المرفق عند افتتاحه",
+      "scope": "القصير · مجمّع الرعاية الصحية وعيادات المستشفى",
+      "summary": "تذكر الاتفاقية الثالثة إنشاء العيادات في القصير، ويصف خبر ٢٣ كانون الأول افتتاح المركز وخدماته بعد إعادة البناء.",
+      "related": [
+        "hasan-mustafa-akhras-qusayr-dental-directory-specialty",
+        "homs-national-hospital-ct-recommissioning-july-2025",
+        "homs-east-buwayda-and-joubar-health-centre-coverage-dec2026"
+      ],
+      "focus": "هل يسمي محضر الافتتاح الملحقات التي سُلّمت مع مركز العيادات وتاريخ كل منها؟",
+      "question": "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "signing",
+          "title": "اختصاص اتفاقية القصير",
+          "text": "يذكر خبر ١٨ كانون الثاني الاتفاقية الثالثة لمركز صحي وعيادات خارجية في القصير، ويضيف مرافق منها بئر للمياه بحسب العرض المنشور.",
+          "grade": "single",
+          "refs": [
+            "sana-2377579-january2026-ministry-alameen-qusayr-clinics-agreement"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "الأقسام في خبر افتتاح المجمّع",
+          "text": "يؤرخ تقرير ٢٣ كانون الأول افتتاح مركز العيادات، ويذكر غرف عمليات ومخبرًا وقسمًا لغسيل الكلى. وترد دراسة إعادة تأهيل المستشفى الكامل ضمن الأشغال المزمعة لسنة ٢٠٢٧.",
+          "grade": "single",
+          "refs": [
+            "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "مقابلة وثيقة المشروع بمحضر افتتاحه",
+          "text": "توجد صلة في الموضع والجهة ونوع المرفق في الخبرين. ويحتاج وصول كل ملحق ورد عند التوقيع إلى مرحلة الاستخدام إلى مقابلة محضر التسليم بالاتفاقية.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2377579-january2026-ministry-alameen-qusayr-clinics-agreement",
+            "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-east-buwayda-and-joubar-health-centre-coverage-dec2026",
+      "title": "مركزا البويضة الشرقية وجوبر في خريطة الخدمات الصحية المحلية",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين موضع المركزين وحدود الخدمات في مواد الافتتاح",
+      "scope": "حمص · البويضة الشرقية · جوبر",
+      "summary": "تفرق التغطية بين مركز البويضة الشرقية ذي العيادة المتنقلة ومركز جوبر الذي يضم عيادتين وخدمات رعاية أولية ضمن وصف يوم افتتاحهما.",
+      "related": [
+        "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening",
+        "homs-primary-healthcare-december-2024-recovery-statistical-scopes"
+      ],
+      "focus": "ما القرى والأحياء التي تسميها جداول مديرية الصحة ضمن نطاق كل مركز بعد الافتتاح؟",
+      "question": "homs-east-buwayda-and-joubar-health-centre-coverage-dec2026-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "buwayda",
+          "title": "نموذج المركز في البويضة الشرقية",
+          "text": "تصف العروبة البويضة الشرقية بمركز من النموذج أ وتذكر عيادات ومخبرًا وخدمات عيادة متنقلة. ويسمي خبر الوزارة المركز في جولة ٢٣ كانون الأول.",
+          "grade": "corroborated",
+          "refs": [
+            "ouruba-158584-east-buwayda-joubar-health-centres-dec2026",
+            "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026"
+          ]
+        },
+        {
+          "id": "joubar",
+          "title": "الخدمات التي ينسبها التقرير إلى جوبر",
+          "text": "تعطي إذاعة دمشق تفاصيل تشمل عيادة عامة وعيادة أطفال، وتذكر نحو ثمانية آلاف شخص ضمن النطاق المستهدف لمركز جوبر.",
+          "grade": "single",
+          "refs": [
+            "damasradio-dec2026-homs-east-buwayda-joubar-health-services"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "حدود القرى والأحياء التي تسلك إلى كل مركز",
+          "text": "يعين الخبران موقعين وخدمات خلال الافتتاح. ويمكن لسجل المراكز من مديرية الصحة بيان القطاعات التي يستقبلها كل مركز في العمل اليومي والفترات التي تغطيها عيادة متنقلة.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-158584-east-buwayda-joubar-health-centres-dec2026",
+            "damasradio-dec2026-homs-east-buwayda-joubar-health-services"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sugar-factory-and-lababidi-mill-temporary-electric-supply-1949-1951",
+      "title": "معمل السكر ومطحنة اللبابيدي في رواية إسناد كهرباء حمص بين ١٩٤٩ و١٩٥١",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "توثيق المنشآت الصناعية التي يُذكر أنها أسهمت في تعويض نقص التوليد",
+      "scope": "حمص · معمل السكر · مطحنة اللبابيدي",
+      "summary": "ينسب عرض تاريخ الكهرباء تعويض جانب من نقص القدرة إلى معمل السكر ومطحنة اللبابيدي في حمص وإلى معمل تبريد في حماة.",
+      "related": [
+        "homs-hama-electricity-company-archives-and-1953-bill",
+        "homs-hama-electricity-1951-signature-approval-and-municipal-supervision"
+      ],
+      "focus": "هل يوجد بيان شراء أو سجل تشغيل يفصل ما قدمه معمل السكر ومطحنة اللبابيدي للشبكة؟",
+      "question": "homs-sugar-factory-and-lababidi-mill-temporary-electric-supply-1949-1951-evidence",
+      "batch": 19,
+      "edition": 47,
+      "sections": [
+        {
+          "id": "local",
+          "title": "أسماء معامل حمص في الفترة المروية",
+          "text": "يسمي النشر معمل السكر ومطحنة اللبابيدي في وصف تعويض النقص في أعوام ١٩٤٩ و١٩٥٠ و١٩٥١. ويذكر في السياق نفسه معمل تبريد في حماة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-electricity-saraya-office-share-purchase-1951"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "سبب الاستعانة بالمعامل بحسب الرواية",
+          "text": "يربط العرض الاستعانة بالمعامل بارتفاع الاستهلاك وتأخر إضافة مجموعة في محطة الغجر. ويؤرخ تركيب المجموعة في الربع الأول من ١٩٥٢ بحسب نقله.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+            "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages"
+          ]
+        },
+        {
+          "id": "accounts",
+          "title": "سجل الإنتاج والمقابل التجاري",
+          "text": "يبقى مقدار ما قدمه كل معمل ونطاق الانتفاع وكيفية قيد الطاقة في الحسابات بحاجة إلى تقرير تشغيل أو عقد توريد. وتصلح وثائق الشركة لمقابلة أسماء المعامل وتواريخ الاعتماد.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+            "frmae-1sl500-305-306-homs-hama-electricity-reports"
           ]
         }
       ]
@@ -68838,6 +70423,302 @@
         "british-museum-arab-world-tamma-distaff-and-spindle",
         "zenodo-21162139-tamma-125204-palmyra-relief-catalogue-metadata"
       ]
+    },
+    {
+      "id": "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026-evidence",
+      "title": "ما تاريخ أول ضخ للبئرين إلى شبكة الوعر بعد انتهاء التأهيل وما القياسات المسجلة؟",
+      "period": "recent",
+      "summary": "ينسب خبر ٩ نيسان ٢٠٢٦ إنجاز ٦٥ بالمئة من التأهيل إلى البئرين، وتذكر بطاقة ٣٠ نيسان انتهاء التأهيل. ويظل تاريخ التشغيل الفعلي بحاجة إلى سجل مرفق.",
+      "next": "مطابقة تاريخ انتهاء الأعمال بمحضر تشغيل كل بئر وبيانات الضخ التي تنشرها مؤسسة المياه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2446520-waer-mawasalat-rawafid-well-works-2026",
+        "sana-2464281-waer-mawasalat-rawafid-wells-completion-caption"
+      ]
+    },
+    {
+      "id": "homs-hama-ghajar-line-voltage-1932-report-variant-readings-evidence",
+      "title": "كيف كتب تقرير ١٠ أيار ١٩٣٢ قيمة توتر خط النقل وميّزها من توتر التوزيع؟",
+      "period": "mandate",
+      "summary": "يذكر النشر بدء استثمار الخط في ٦ كانون الثاني ١٩٣٢ ورقمين مختلفين لتوتره. ويورد رقمًا آخر لشبكة توزيع أُنشئت لاحقًا.",
+      "next": "مقابلة نقل الرقم في مطلع المقال بصورة تقرير الشركة وأي مخطط مؤرخ يعيّن حدود الخط والشبكة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
+        "syrmh-homs-electricity-saraya-office-share-purchase-1951"
+      ]
+    },
+    {
+      "id": "homs-central-health-lab-2023-handover-and-reported-activity-evidence",
+      "title": "متى عادت أقسام المخبر إلى العمل تباعًا وما نطاق الخدمة في أول أشهر ما بعد التسليم؟",
+      "period": "recent",
+      "summary": "يذكر تقرير تشرين الأول اكتمال التأهيل وتسليم المخبر، ويورد خبر كانون الأول عددًا للتحاليل عن النصف الأول من السنة.",
+      "next": "مقابلة بيان التسليم بجداول تشغيل الأقسام والإحصاءات المؤرخة وتصنيف كل رقم بحسب الفترة التي يغطيها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "who-homs-central-lab-rehabilitation-handover-october-2023",
+        "thawra-514392-homs-health-central-lab-repair-and-volume-2023"
+      ]
+    },
+    {
+      "id": "homs-waer-birr-hospital-2024-service-and-2025-reopening-evidence",
+      "title": "ما تاريخ استئناف عمل كل قسم بعد التأهيل وأي أقسام خدمت السكان طوال مرحلة العمل؟",
+      "period": "recent",
+      "summary": "يظهر مشفى البر في نشرة القطاع الصحي سنة ٢٠٢٤، ويؤرخ خبر سانا إعادة افتتاح المشفى بعد أعمال التأهيل والتجهيز إلى ٧ أيلول ٢٠٢٥.",
+      "next": "مقابلة تصريح إعادة الافتتاح بنشرة تشغيل مؤرخة لكل قسم، مع إثبات زمن كل قيد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "who-health-sector-december-2024-homs-birr-service-roster",
+        "sana-2281140-birr-hospital-waer-reopening-september-2025"
+      ]
+    },
+    {
+      "id": "hasan-mustafa-akhras-qusayr-dental-directory-specialty-evidence",
+      "title": "هل يثبت دليل نقابي مؤرخ صفة الطبيب في القصير ويعين تاريخ التسجيل؟",
+      "period": "recent",
+      "summary": "يضع الدليل الطبي حسن مصطفى الأخرس ضمن قائمة جراحة الفم والفكين، ويفهرس موضعه في مدينة القصير.",
+      "next": "مقابلة اسم الاختصاص بالدليل المهني للفرع، وتسجيل سنة القيد والموضع وتاريخ ظهور الاسم في كل قائمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr"
+      ]
+    },
+    {
+      "id": "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony-evidence",
+      "title": "ما أرقام وثائق الابتكار التي يسميها برنامج التكريم وأين يمكن مقابلة بياناتها بالسجل؟",
+      "period": "recent",
+      "summary": "يسمي خبر ١٩ أيار ٢٠٢٦ الطبيب محمد عماد الدروبي في ندوة عن الحرفة والابتكار، ويحدد الجهة المنظمة والقاعة وصفته المهنية.",
+      "next": "مراجعة صورة البرنامج وملخصات القيود الرسمية وتدوين اسم المخترع وتاريخ الإيداع والمنح كلًّا في موضعه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026",
+        "tkamol-imad-droubi-founder-company-presentation"
+      ]
+    },
+    {
+      "id": "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference-evidence",
+      "title": "هل تسمّي نشرة البراءات الجهة المانحة للرقم ٥٣٦١ وصفة الإيداع وتاريخ المنح؟",
+      "period": "modern",
+      "summary": "يسمي اتحاد جمعيات المخترعين محمد عماد الدروبي في تقرير معرض الباسل سنة ٢٠٠٩. وتضع سيرته رقم ٥٣٦١ في وصف اختراع من المجال نفسه.",
+      "next": "مطابقة عنوان موضوع البراءة والاسم في النشرة الرسمية بعنوان المشروع في تقرير معرض الباسل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal",
+        "droubident-cv-imad-droubi-5361-identifier",
+        "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026"
+      ]
+    },
+    {
+      "id": "homs-public-street-lighting-2026-quarters-and-named-corridors-evidence",
+      "title": "أي محضر استلام أو سجل تشغيل يحدد أيام الإنارة في المحاور المسماة؟",
+      "period": "recent",
+      "summary": "يسمي تقرير مجلس المدينة أعمالًا عند مداخل حمص وفي أحياء منها الخالدية وباب السباع والحميدية، ويذكر محاور مفردة في بابا عمرو والبياضة.",
+      "next": "قراءة قوائم الاستلام وتعليمات الصيانة وإثبات اسم الشارع والقطعة وتاريخ تشغيلها في كل قيد علني.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-158031-homs-city-street-lighting-service-2026-inventory"
+      ]
+    },
+    {
+      "id": "homs-bab-hud-hilal-and-wadi-sayeh-sabki-sewer-projects-2026-evidence",
+      "title": "متى استُلم كل قطاع من أعمال الصرف، وما نطاق البيوت والمحال الذي يقيده الرسم النهائي؟",
+      "period": "recent",
+      "summary": "تحدد بيانات مديرية الإعلام مسارين لأعمال الصرف، واحدًا في باب هود باتجاه الهلال وآخر قرب المدرسة الأموية في وادي السايح، في مرحلتين مختلفتين من التنفيذ.",
+      "next": "مقابلة مسار الإعلان بالبيانات المعلنة عند التسليم والتحقق من الأسماء وحدود القطاعات كما وردت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsmd-dec2026-bab-hud-nahw-hilal-sewer-project-start",
+        "homsmd-nov2026-wadi-sayeh-sabki-sewer-works"
+      ]
+    },
+    {
+      "id": "homs-primary-healthcare-december-2024-recovery-statistical-scopes-evidence",
+      "title": "ما أسماء المراكز التي أعادت فتح التلقيح في كل ناحية بعد كانون الأول ٢٠٢٤؟",
+      "period": "recent",
+      "summary": "يذكر التقرير ١٥١ مركزًا من ١٦٩ في سياق التلقيح، ويستعمل مجاميع مختلفة لخدمات التغذية والترصد. تتتبع الدراسة وحدة العد ونطاق كل رقم.",
+      "next": "مقابلة الإجمالي بإعلانات مديرية الصحة ونشرات تشغيل المراكز وتحديد التاريخ والنطاق لكل برنامج.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "who-health-sector-december-2024-homs-birr-service-roster"
+      ]
+    },
+    {
+      "id": "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster-evidence",
+      "title": "ماذا تقول مراسلات الحافظة 92PO/A/366 عن مقر المشفى وقرار افتتاحه والاسم الكامل للطبيب؟",
+      "period": "mandate",
+      "summary": "يسمي فهرس قنصلية بيروت موضوع تأسيس مشفى للطبيب بركات في حمص. وفي كتيب سنة ١٩٢٥ ترد المشافي في حمص وحماة ضمن وصف شبكة دولة دمشق.",
+      "next": "مقابلة أوراق التأسيس داخل الحافظة بأدلة المرافق الصحية في حمص بحثًا عن تاريخ تشغيل أو اسم شارع مؤرخ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "frmae-92poa-366-barakat-homs-hospital-1909-1914",
+        "lyon-syrie-liban-1925-homs-hama-hospitals-1923"
+      ]
+    },
+    {
+      "id": "homs-east-damina-solar-pumping-service-four-villages-2026-evidence",
+      "title": "ما تاريخ أول تغذية منشور لكل واحدة من القرى الأربع بعد إعادة التأهيل؟",
+      "period": "recent",
+      "summary": "يصرح بيان تشرين الثاني ٢٠٢٦ ببدء استثمار المحطة بعد التأهيل ويحدد أربعة مواضع تخدمها الشبكة.",
+      "next": "مقارنة إعلان تشغيل المحطة بجدول توزيع المياه المحفوظ علنًا وتدوين تاريخ بدء الخدمة لكل قرية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsmd-east-damina-solar-pump-operation-nov-2026"
+      ]
+    },
+    {
+      "id": "qatna-palace-water-well-room-u-and-lime-lined-basin-f-evidence",
+      "title": "هل يسجل مخطط الغرف أثر قناة أو عتبة يوضح انتقال الماء من بيت البئر إلى الغرفة F؟",
+      "period": "ancient",
+      "summary": "يسجل البحث بئرًا ودرجًا داخل بيت البئر U، ويصف حوضًا مكسوًا بملاط كلسي في الغرفة F. ويتتبع التحقيق القرائن على علاقة البئر بالحوض ومسالك القصر.",
+      "next": "مقابلة مخطط المقاطع العميقة بسجل الحوض والممرات واللقى المرتبطة باستعمال الماء.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "heidelberg-qatna-levantine-kingdoms-2012-palace-well-shaft",
+        "heidelberg-qatna-palace-well-room-u-and-bath-basin-f"
+      ]
+    },
+    {
+      "id": "palmyra-efqa-spring-grotto-and-rock-cut-water-access-evidence",
+      "title": "أي لوحة تنقيب تُعيّن مستوى الدرج القديم بالنسبة إلى مجرى إفقا؟",
+      "period": "ancient",
+      "summary": "تضع المراجعة الأثرية إفقا ضمن موارد الواحة الدائمة، وتصف أطروحة عن منشآت الماء مغارة خروج الماء والدرج والعناصر الواقعة على امتداد مساره.",
+      "next": "مقابلة مخطط المنشآت بقرائن التأريخ وإثبات مسافة كل عنصر عن مجرى النبع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "springer-2024-palmyra-crossroads-efqa-water-supply",
+        "warwick-williams-reed-2018-efqa-spring-rock-cut-installations"
+      ]
+    },
+    {
+      "id": "homs-northwest-bath-remains-town-conduit-in-1871-travel-account-evidence",
+      "title": "أي خريطة قديمة أو تقرير حفر يصل بقايا الحمام بتفرع ساقية البلد عند الجسر؟",
+      "period": "ancient",
+      "summary": "يذكر نص رحلة بقايا حمام وموضعًا شمال غربي حمص، ويرجح أنه كان يستمد الماء من ساقية تتفرع من العاصي قرب جسر بابا عمرو.",
+      "next": "مقابلة وصف الطريق بمخطط مؤرخ والتحقق من استعمالات الاسم في دليل الأمكنة. ",
+      "status": "قيد التحقيق",
+      "refs": [
+        "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit"
+      ]
+    },
+    {
+      "id": "homs-hama-electricity-1951-signature-approval-and-municipal-supervision-evidence",
+      "title": "هل تحفظ وثيقة التصديق في ٨ أيار سنة ١٩٥١ نص العقد المؤرخ في ١٩ نيسان؟",
+      "period": "modern",
+      "summary": "ينقل عرض تاريخي تواريخ الإشراف والتوقيع والتصديق في ربيع ١٩٥١، وتحفظ فاتورة من ١٩٥٣ الصيغة التجارية للشركة بعد ذلك.",
+      "next": "مضاهاة تاريخ التوقيع والتصديق في الجريدة الرسمية ومحاضر البلديتين بنص التسمية اللاحق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+        "syrmh-homs-hama-electricity-receipt-january1953-c50584"
+      ]
+    },
+    {
+      "id": "shamsin-water-cistern-1918-and-new-well-announcement-2026-evidence",
+      "title": "هل تظهر الصهاريج القديمة في مخطط القرية عند تاريخ تشغيل بئرها الجديدة؟",
+      "period": "recent",
+      "summary": "يذكر تقرير طريق سنة ١٩١٨ صهاريج شمسين، وتذكر وثيقة حديثة حفر بئر لقرية شمسين وتحدد مواصفاتها ومرحلة تجهيزها.",
+      "next": "مقابلة سجلات الطرق والمياه لتعيين حدود الموضع وتاريخ التحول في الخدمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918",
+        "homsmd-shamsin-december-2026-well-drilling-notice"
+      ]
+    },
+    {
+      "id": "homs-baba-amr-between-bridges-transformer-and-low-voltage-network-evidence",
+      "title": "أين يرد معرّف المحولة ووصف حدود القطاعات التي يغذيها مركز بين الجسرين؟",
+      "period": "recent",
+      "summary": "يعلن بيانان أعمالًا كهربائية في بابا عمرو، ويعيّن أحدهما منطقة بين الجسرين لعمل يتضمن تمديد شبكة توتر منخفض.",
+      "next": "قراءته في بيان استلام منشور ومقابلة تاريخ كل إعلان بوقت دخول المحولة في الخدمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsmd-nov2026-baba-amr-transformer-installation",
+        "homsgov-baba-amr-between-two-bridges-low-voltage-network-notice"
+      ]
+    },
+    {
+      "id": "homs-rural-grid-transformer-upgrades-kalathosn-and-alqusayr-2026-evidence",
+      "title": "أي جداول تحدد القطاعات المخدومة ومواعيد تغذيتها بعد تغيير المحولات؟",
+      "period": "recent",
+      "summary": "يعين بيان الحصن استطاعة كل من مركزين قبل التبديل وبعده. ويحصي بيان القصير ثلاث محولات مستبدلة ويذكر تحسين التغذية غرضًا للعمل.",
+      "next": "مقابلة أسماء المركزين وعدد محولات القصير بقيود التشغيل المنشورة عن مناطق الخدمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsmd-nov2026-kalathosn-two-transformers-capacity",
+        "homsmd-dec2026-alqusayr-three-replacement-transformers"
+      ]
+    },
+    {
+      "id": "homs-national-hospital-ct-recommissioning-july-2025-evidence",
+      "title": "هل يوجد جدول شهري منشور يحدد بدء عمل الجهاز وحجم التصوير بعد الصيانة؟",
+      "period": "recent",
+      "summary": "يؤرخ تقرير سانا استئناف عمل الجهاز إلى تموز ٢٠٢٥، ويورد تصريحين عن مدة التوقف وقدرة القسم.",
+      "next": "مقابلة خبر تموز بسجل تشغيل القسم وتدوين يوم العودة والفترة التي يشملها كل تعداد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2250976-homs-national-hospital-ct-recommissioning-2025"
+      ]
+    },
+    {
+      "id": "homs-youth-housing-water-tanks-and-tanker-accounts-august-2026-evidence",
+      "title": "كيف عُيّن دور مياه السكن الشبابي في جدول الشركة صيف ٢٠٢٦؟",
+      "period": "recent",
+      "summary": "يورد تقرير آب ٢٠٢٦ مسارات توزيع الماء في المدينة وشهادتين عن نقص التزويد وملء الخزانات ونقل الماء بالصهاريج في السكن الشبابي.",
+      "next": "مقابلة جدول الحي المنشور بأيام دراسة المقابلات وحفظ نطاق كل رواية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2557216-homs-water-tannour-august-2026-home-and-network"
+      ]
+    },
+    {
+      "id": "homs-zita-ain-tannour-2026-adduction-announcement-to-service-evidence",
+      "title": "كم بلغ التدفق اليومي المقيس من خط زيتا في أول شهر وأي قطاعات وصلتها الزيادة؟",
+      "period": "recent",
+      "summary": "يضع خبر آب الخط ضمن الأعمال الواجب إنجازها، ويؤرخ خبر أيلول بدء تشغيله ويورد الكمية المستهدفة.",
+      "next": "مقابلة رقم المشروع بتقرير تدفق مؤرخ وإشعارات توزيع الأحياء بعد أيلول ٢٠٢٦.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2557216-homs-water-tannour-august-2026-home-and-network",
+        "sana-2594131-zita-ain-tannour-adduction-operation-sept2026"
+      ]
+    },
+    {
+      "id": "homs-qusayr-2026-health-agreement-and-outpatient-complex-opening-evidence",
+      "title": "هل يسمي محضر الافتتاح الملحقات التي سُلّمت مع مركز العيادات وتاريخ كل منها؟",
+      "period": "recent",
+      "summary": "تذكر الاتفاقية الثالثة إنشاء العيادات في القصير، ويصف خبر ٢٣ كانون الأول افتتاح المركز وخدماته بعد إعادة البناء.",
+      "next": "قراءة محضر تسليم العيادات والملحقات عند نشره وإحالة كل بند إلى نطاق اتفاقية كانون الثاني.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2377579-january2026-ministry-alameen-qusayr-clinics-agreement",
+        "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026"
+      ]
+    },
+    {
+      "id": "homs-east-buwayda-and-joubar-health-centre-coverage-dec2026-evidence",
+      "title": "ما القرى والأحياء التي تسميها جداول مديرية الصحة ضمن نطاق كل مركز بعد الافتتاح؟",
+      "period": "recent",
+      "summary": "تفرق التغطية بين مركز البويضة الشرقية ذي العيادة المتنقلة ومركز جوبر الذي يضم عيادتين وخدمات رعاية أولية ضمن وصف يوم افتتاحهما.",
+      "next": "ربط بطاقة كل مركز بالخدمات التي يقدمها وتاريخ بدء كل خدمة في القوائم المنشورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-158584-east-buwayda-joubar-health-centres-dec2026",
+        "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026",
+        "damasradio-dec2026-homs-east-buwayda-joubar-health-services"
+      ]
+    },
+    {
+      "id": "homs-sugar-factory-and-lababidi-mill-temporary-electric-supply-1949-1951-evidence",
+      "title": "هل يوجد بيان شراء أو سجل تشغيل يفصل ما قدمه معمل السكر ومطحنة اللبابيدي للشبكة؟",
+      "period": "modern",
+      "summary": "ينسب عرض تاريخ الكهرباء تعويض جانب من نقص القدرة إلى معمل السكر ومطحنة اللبابيدي في حمص وإلى معمل تبريد في حماة.",
+      "next": "تتبع دفاتر حساب شركة الكهرباء وملفات التوليد في كل معمل وإثبات مدة الإسهام ومقداره من المستند المنشور.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+        "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
+        "frmae-1sl500-305-306-homs-hama-electricity-reports"
+      ]
     }
   ],
   "releases": [
@@ -69070,6 +70951,11 @@
       "edition": 46,
       "count": 25,
       "notes": "اكتملت دفعة «ألفاظ الحرفة ومائدة البيت وأغاني المناسبات» بخمسين دراسة. أضيفت وثائق لمعارض عون الدروبي وغياث الأخرس وشاهد مبكر لتسمية قاعة سامي الدروبي وتحقيق اسم الصائغ أنطوان بن زكي الأخرس. وتشمل الدفعة ألواح حمص الثلاثة من المتحف الأسترالي وقيود ري العاصي وألفاظ المطبخ والورش."
+    },
+    {
+      "edition": 47,
+      "count": 25,
+      "notes": "بدأت دفعة «الماء والكهرباء والصحة في الأحياء» بخمس وعشرين دراسة. تتبع الإصدار تشغيل خط زيتا، وتأهيل بئرَي الوعر، وافتتاح عيادات القصير، ومعدلات العمل في نشرات الرعاية. وأضيف تقرير معرض الباسل عن محمد عماد الدروبي وقيد حسن مصطفى الأخرس في دليل الاختصاص بالقصير."
     }
   ]
 }
