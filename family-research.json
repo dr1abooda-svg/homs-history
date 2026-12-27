@@ -3413,6 +3413,54 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-abdulhamid-house-oppenheim-attribution-1899",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "ينسب تعليق منشور قصر عبد الحميد الدروبي في صورة مؤرخة إلى ١٨٩٩ إلى أوبنهايم، ويقترح نقطة نظر تستدل بالسرايا وجسر الساقية.",
+      "refs": [
+        "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+        "arachne-dainst-oppenheim-photo-collection-finding-aid"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "البحث في فهرس المجموعة بأسماء حمص والسرايا والدروبي، ثم مقابلة عنوان اللوح بالمخططات المعاصرة له.",
+        "question": "abdulhamid-droubi-palace-oppenheim-1899-photo-viewpoint-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+            "type": "text",
+            "locator": "فقرتا الواجهة والصالون، وتعليق صورة ١٨٩٩ وشرح زاوية الالتقاط"
+          },
+          {
+            "source": "arachne-dainst-oppenheim-photo-collection-finding-aid",
+            "type": "text",
+            "locator": "https://arachne.dainst.org/project/oppenheim"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-muhammad-naif-market-participant-2026",
+      "section": "people",
+      "profile": "muhammad-naif-droubi-homs-participant",
+      "text": "يسمي تقرير سانا محمد نايف الدروبي أحد المشاركين في فعالية أسواق حمص في ٧ شباط ٢٠٢٦، ويورد رأيه في سياق نشاط البيع والشراء.",
+      "refs": [
+        "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مقابلة قيد المشارك بفهرس علني مؤرخ أو بتغطية مستقلة تسمّي عمله.",
+        "question": "muhammad-naif-droubi-homs-market-participant-february-2026-evidence",
+        "witnesses": [
+          {
+            "source": "sana-2394489-homs-market-activity-three-trading-areas-feb2026",
+            "type": "text",
+            "locator": "المطلع عن مواقع التنفيذ وفقرتا الغرفة والجولات الميدانية"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -5910,10 +5958,10 @@
       "id": "akhras-fawaz-jackson-lancet-authorship-1991",
       "section": "people",
       "profile": "fawaz-akhras",
-      "text": "يسجل فهرس لانسيت فواز الأخرس وغوردون جاكسون مؤلفين في ١٣ نيسان ١٩٩١، مع تسمية قسم أمراض القلب في مستشفيات غاي بلندن في فهرس المقالة.",
+      "text": "يسجل PubMed مقالة فواز الأخرس والمؤلف G. Jackson في ١٣ نيسان ١٩٩١ ضمن قسم القلب في مستشفيات غاي بلندن. ويتوافق رسم اسم المؤلف الثاني مع بيانات الناشر.",
       "refs": [
         "pubmed-1672979-akhras-jackson-april1991",
-        "openalex-w2067784269-akhras-jackson-full-author-names"
+        "crossref-1991-lancet-akhras-jackson-author-initials"
       ],
       "assessment": {
         "grade": "corroborated",
@@ -5926,9 +5974,9 @@
             "locator": "المجلد ٣٣٧، العدد ٨٧٤٦، الصفحتان ٨٩٩–٩٠٠، حقول المؤلفين والانتماء المؤسسي"
           },
           {
-            "source": "openalex-w2067784269-akhras-jackson-full-author-names",
+            "source": "crossref-1991-lancet-akhras-jackson-author-initials",
             "type": "text",
-            "locator": "معرّفا DOI وPMID وحقلا أسماء المؤلفين"
+            "locator": "حقل author لبيانات DOI 10.1016/0140-6736(91)90216-c"
           }
         ]
       }
@@ -5956,6 +6004,33 @@
             "source": "pubmed-1672979-akhras-jackson-april1991",
             "type": "text",
             "locator": "المجلد ٣٣٧، العدد ٨٧٤٦، الصفحتان ٨٩٩–٩٠٠، حقول المؤلفين والانتماء المؤسسي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-fawaz-chambers-jefferies-graham-jackson-1989",
+      "section": "people",
+      "profile": "fawaz-akhras",
+      "text": "تثبت بيانات ناشر مقالة آب ١٩٨٩ أسماء فواز الأخرس وجون تشامبرز وسو جيفريز وغراهام جاكسون، ويعين PubMed قسم القلب في مستشفى غاي.",
+      "refs": [
+        "crossref-1989-akhras-chambers-jefferies-graham-jackson",
+        "pubmed-2504673-akhras-chambers-jefferies-jackson-1989"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "مقابلة ترويسة العدد بفهرس تقارير المستشفى وقائمة أعضاء القسم المؤرخة.",
+        "question": "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989-evidence",
+        "witnesses": [
+          {
+            "source": "crossref-1989-akhras-chambers-jefferies-graham-jackson",
+            "type": "text",
+            "locator": "حقل author في بيانات DOI 10.1016/0167-5273(89)90304-5"
+          },
+          {
+            "source": "pubmed-2504673-akhras-chambers-jefferies-jackson-1989",
+            "type": "text",
+            "locator": "PMID 2504673، المجلد ٢٤، العدد ٢، الصفحات ١٩١–١٩٦، حقلا المؤلفين والانتماء"
           }
         ]
       }

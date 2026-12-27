@@ -1,6 +1,66 @@
 {
   "visuals": [
     {
+      "id": "ifpo-21532-homs-aerial-may-1933",
+      "title": "حمص في اللوح الجوي المائل Ifpo 21532",
+      "date": "١٠ أيار ١٩٣٣",
+      "period": "mandate",
+      "source": "ifpo-21532-homs-oblique-aerial-10may1933",
+      "place": "homs",
+      "article": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload",
+      "kind": "صورة أرشيفية",
+      "note": "منظر مائل لأحياء حمص، في مقدمته حقول وتظهر حافة جناح الطائرة أعلى الإطار",
+      "image": {
+        "path": "assets/ifpo-21532.jpg",
+        "width": 2098,
+        "height": 1574,
+        "alt": "منظر مائل لأحياء حمص، في مقدمته حقول وتظهر حافة جناح الطائرة أعلى الإطار",
+        "credit": "المعهد الفرنسي للشرق الأدنى Ifpo؛ مؤسسة ALIPH · Ifpo 21532 · Licence Ouverte 1.0",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ifpo_21532_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_oblique.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2014/05/Licence_Ouverte.pdf"
+      }
+    },
+    {
+      "id": "ifpo-21529-homs-aerial-may-1932",
+      "title": "حمص في اللوح الجوي المائل Ifpo 21529",
+      "date": "٢١ أيار ١٩٣٢",
+      "period": "mandate",
+      "source": "ifpo-21529-homs-oblique-aerial-21may1932",
+      "place": "homs",
+      "article": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload",
+      "kind": "صورة أرشيفية",
+      "note": "واجهة مسجد ذي قباب ومئذنتين وسط أحياء متراصة وكتابة تأريخ أعلى الإطار",
+      "image": {
+        "path": "assets/ifpo-21529.jpg",
+        "width": 2098,
+        "height": 1574,
+        "alt": "واجهة مسجد ذي قباب ومئذنتين وسط أحياء متراصة وكتابة تأريخ أعلى الإطار",
+        "credit": "المعهد الفرنسي للشرق الأدنى Ifpo؛ مؤسسة ALIPH · Ifpo 21529 · Licence Ouverte 1.0",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ifpo_21529_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_oblique.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/wp-content/uploads/2014/05/Licence_Ouverte.pdf"
+      }
+    },
+    {
+      "id": "awm-b03269-homs-market-stalls",
+      "title": "بسطات سوق حمص في الصورة B03269",
+      "date": "نحو ١٩١٨",
+      "period": "mandate",
+      "source": "awm-b03269-homs-market-stalls-under-a-tree-c1918",
+      "place": "homs",
+      "article": "homs-awm-market-c1918-h02559-and-b03269-catalogue",
+      "kind": "صورة أرشيفية",
+      "note": "بسطات تحت شجرة أمام واجهة حجرية ذات باب مقوس",
+      "image": {
+        "path": "assets/awm-b03269.jpg",
+        "width": 640,
+        "height": 390,
+        "alt": "بسطات تحت شجرة أمام واجهة حجرية ذات باب مقوس",
+        "credit": "النصب التذكاري الحربي الأسترالي، B03269. الملك العام.",
+        "creditUrl": "https://www.awm.gov.au/collection/C988027",
+        "licenseUrl": "https://www.awm.gov.au/collection/C988027"
+      }
+    },
+    {
       "id": "harle-71509-palmyra-afqa-bath",
       "title": "حمام عين أفقا في صورة يوزف هارله",
       "date": "١٩٩٠",
@@ -1081,6 +1141,24 @@
     }
   ],
   "pairs": [
+    {
+      "id": "homs-ifpo-21529-21532-aerial-viewpair",
+      "type": "صور جوية",
+      "title": "لوحان جويان لحمص في أيار ١٩٣٢ وأيار ١٩٣٣",
+      "items": [
+        {
+          "source": "ifpo-21529-homs-oblique-aerial-21may1932",
+          "article": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload",
+          "detail": "ذكر التاريخ في طرف اللوح الأعلى ويظهر بناء ذو قباب ومئذنتين."
+        },
+        {
+          "source": "ifpo-21532-homs-oblique-aerial-10may1933",
+          "article": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload",
+          "detail": "ذكر التاريخ في الحافة السفلى وتظهر حقول عند طرف النسيج المبني."
+        }
+      ],
+      "conclusion": "يتيح فهرس اللوحين فصل يوم الالتقاط عن يوم رفع الملف. وتحتاج جهة النظر إلى مطابقة معالم مشتركة."
+    },
     {
       "id": "mosque-photograph-pair",
       "type": "صور تاريخية",

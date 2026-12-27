@@ -1,5 +1,5 @@
 {
-  "version": "48.0.0",
+  "version": "49.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -1506,9 +1506,9 @@
       "by": "مروة الصابوني، معهد غيتي للحفظ",
       "year": "٢٠٢٣",
       "type": "فصل بحثي بصور مقارنة",
-      "locator": "الأشكال ١١٫٧ للضريح و١١٫٩ أ وب للمجاهدية و١١٫١٠ لسوق الناعورة",
+      "locator": "الأشكال ١١٫٤ للقلعة و١١٫٧ للضريح و١١٫٩ للمجاهدية و١١٫١٠ لسوق الناعورة",
       "url": "https://www.getty.edu/publications/cultural-heritage-mass-atrocities/part-2/11-al-sabouni/",
-      "note": "تربط الدراسة صورًا تاريخية بأمكنة وزيارات ميدانية. يعيّن تعليق كل صورة موضوعها وزمنها المتاح."
+      "note": "يجمع الفصل شواهد موضع القلعة والضريح وشبكة المجاهدية. وتعين تعليقات مجموعة ١١٫١٠ مبنى التأمين وقطاعًا من الواجهات التجارية في سوق الناعورة."
     },
     {
       "id": "damascus-emesa-helmet-card",
@@ -7438,9 +7438,9 @@
       "by": "التاريخ السوري المعاصر، مادة قصر عبد الحميد الدروبي في حمص",
       "year": "١٣ كانون الأول ٢٠١٧، تاريخ النشر",
       "type": "وصف معماري مصور",
-      "locator": "فقرتا تناظر الواجهة وأروقة الشرفة والصالون",
+      "locator": "فقرتا الواجهة والصالون، وتعليق صورة ١٨٩٩ وشرح زاوية الالتقاط",
       "url": "https://syrmh.com/2017/12/13/قصر-عبد-الحميد-باشا-الدروبي-1899/",
-      "note": "يميز الوصف عقود المدخل من عقود الشرفة، ويذكر الرخام والخشب والبلور والقرميد والجص في مواضعها."
+      "note": "يميز المصدر عقود المدخل من عقود الشرفة ويصف مواد البيت. كما ينسب صورة إلى أوبنهايم ويقترح موضع الساعة الجديدة لاختبار اتجاه النظر نحو السرايا والقصر."
     },
     {
       "id": "homs-soufi-muhammad-khidr-jamali-bazarbashi-teaching",
@@ -11614,7 +11614,7 @@
     },
     {
       "id": "pubmed-1672979-akhras-jackson-april1991",
-      "title": "قيد فواز الأخرس وغوردون جاكسون في لانسيت",
+      "title": "قيد فواز الأخرس والمؤلف G. Jackson في لانسيت",
       "by": "PubMed · F. Akhras و G. Jackson",
       "year": "١٣ نيسان ١٩٩١",
       "type": "فهرس المقالة الأصلية",
@@ -11634,13 +11634,13 @@
     },
     {
       "id": "openalex-w2067784269-akhras-jackson-full-author-names",
-      "title": "توسعة اسمي الأخرس وجاكسون في قيد المقالة",
+      "title": "مطابقة معرّفي مقالة ١٩٩١ في فهرس OpenAlex",
       "by": "OpenAlex",
       "year": "قيد مقالة سنة ١٩٩١",
       "type": "فهرس أسماء المؤلفين",
       "locator": "معرّفا DOI وPMID وحقلا أسماء المؤلفين",
       "url": "https://openalex.org/W2067784269",
-      "note": "يعطي الفهرس الاسمين Fawaz Akhras وGordon S. Jackson بالقيد المطابق للمعرّف الرقمي. أُخذ تاريخ اليوم والعدد من PubMed."
+      "note": "يطابق الفهرس المعرّفين الرقمي والطبي. وتُعتمد صيغة G. Jackson التي أودعها الناشر في Crossref وتوافق قيد PubMed عند ضبط اسم المؤلف الثاني."
     },
     {
       "id": "sana-2584143-tissnin-household-water-report-sept2026",
@@ -11911,6 +11911,346 @@
       "locator": "حقول موقع نبعة أفقا والفترة الزمنية والمؤلف ورقم EasyDB 71509",
       "url": "https://syrian-heritage.org/afqa-spring-sulfuric-water-of-the-historic-bath/",
       "note": "تعطي البطاقة مكان الصورة واسم المصور ورقم الحفظ، وتصف موضوعها بمياه الحمام التاريخي."
+    },
+    {
+      "id": "awm-h02559-homs-town-market-print-c1918",
+      "title": "صورة سوق حمص H02559 في فهرس النصب التذكاري الحربي الأسترالي",
+      "by": "النصب التذكاري الحربي الأسترالي",
+      "year": "نحو ١٩١٨",
+      "type": "بطاقة مطبوعة فوتوغرافية",
+      "locator": "رقم الحفظ H02559، وصف الموضع وتصنيف الحامل ورخصة الإتاحة",
+      "url": "https://collection.awm.gov.au/C248127",
+      "note": "تصف البطاقة مدنيين في سوق حمص وتذكر أن الحامل مطبوعة فوتوغرافية بالأبيض والأسود."
+    },
+    {
+      "id": "awm-b03269-homs-market-stalls-under-a-tree-c1918",
+      "title": "بسطات سوق حمص في صورة B03269",
+      "by": "النصب التذكاري الحربي الأسترالي",
+      "year": "نحو ١٩١٨",
+      "type": "بطاقة صورة أرشيفية",
+      "locator": "رقم الحفظ B03269، وصف البسطات والشجرة والبناء الحجري",
+      "url": "https://www.awm.gov.au/collection/C988027",
+      "note": "يسمّي الفهرس حمص موضعًا للالتقاط ويصف البسطات تحت شجرة بجوار بناء حجري."
+    },
+    {
+      "id": "postcard-118847-homs-general-view-date-30-may-1926",
+      "title": "بطاقة منظر حمص العام ذات التاريخ المعروض ٣٠ أيار ١٩٢٦",
+      "by": "فهرس Stamps-Auction",
+      "year": "٣٠ أيار ١٩٢٦ كما في القيد",
+      "type": "وصف بطاقة بريدية في فهرس تداول",
+      "locator": "البطاقة 118847، السطر الذي يعطي اسم المدينة ونوع المنظر وتاريخًا بالفرنسية",
+      "url": "https://www.stamps-auction.com/syria-syrie-1926-old-postcard-homs-panoramageneral-view-for-sale-118847",
+      "note": "ينشر الفهرس وصفًا وصورة للوجه، ويضع تاريخ ٣٠ أيار بجوار بيانات البطاقة. تحتاج دلالة اليوم إلى معاينة ظهرها."
+    },
+    {
+      "id": "syrianmemories-new-clock-1967-postcard-reprint-catalogue",
+      "title": "الساعة الجديدة وشارع القوتلي في فهرس بطاقة مؤرخة إلى ١٩٦٧",
+      "by": "Syrian Memories",
+      "year": "١٩٦٧ بحسب نسبة البطاقة",
+      "type": "وصف مفهرس لطبعة حديثة عن بطاقة تاريخية",
+      "locator": "العنوان، وصف طرف شارع القوتلي وحديقة الدبابير، وبيان إعادة الطبع",
+      "url": "https://syrianmemories.com/products/1967-homs-new-clock-tower-framed-vintage-postcard",
+      "note": "يميز الفهرس النسخة المطبوعة حديثًا ويضع ١٩٦٧ في تعريف البطاقة التاريخية."
+    },
+    {
+      "id": "thawra-580786-homs-new-clock-approaches-and-dial-faces",
+      "title": "طرق الوصول إلى الساعة الجديدة ووجوه الساعة في وصف الثورة",
+      "by": "صحيفة الثورة · سهيلة إسماعيل",
+      "year": "١١ آب ٢٠٢٤",
+      "type": "وصف صحفي للبرج والشوارع المحيطة",
+      "locator": "فقرتا وجوه الساعة ودروب الدبلان والقوتلي والسرايا وأبي العلاء المعري",
+      "url": "https://archive.thawra.sy/?p=580786",
+      "note": "يعدد المقال الشوارع المرتبطة بالساحة ويقدم وصفًا لوجوه الساعة وموقعها بالنسبة إلى السوق."
+    },
+    {
+      "id": "enab-295275-homs-new-clock-building-date-and-repair-memory",
+      "title": "تاريخ برج الساعة الجديدة وأعمال إصلاحها في رواية عنب بلدي",
+      "by": "عنب بلدي",
+      "year": "١٨ نيسان ٢٠١٩",
+      "type": "مقال ذاكرة محلية يتناول البناء والصيانة",
+      "locator": "فقرتا نسبة الإنشاء إلى ١٩٥٨ وذكر عبد الله كيشي في الإصلاح",
+      "url": "https://www.enabbaladi.net/295275/",
+      "note": "يخص القيد الفقرات المتعلقة بتشييد المعلم وتشييده بتبرع كرجية حداد وأعمال صيانته."
+    },
+    {
+      "id": "elitephotoart-rami-dweiri-new-clock-construction-chronology",
+      "title": "مراحل بناء الساعة الجديدة في عرض رامي الدويري المنشور",
+      "by": "مجلة إيلت فوتو آرت · رامي الدويري",
+      "year": "٢٠٢٤",
+      "type": "عرض منشور يتضمن سردًا زمنيًا وتعليقًا على صورة",
+      "locator": "الأسطر عن الأساس وبدء البناء والانتهاء والافتتاح",
+      "url": "https://elitephotoart.net/بناء-ساعة-حمص-الجديدة/",
+      "note": "يعطي أربع سنوات بحسب مراحل البناء والافتتاح. تحتاج التواريخ إلى مقابلة سجل البلدية."
+    },
+    {
+      "id": "sana-2191855-homs-new-clock-rehabilitation-feb2025",
+      "title": "أعمال تأهيل الساعة الجديدة في إعلان شباط ٢٠٢٥",
+      "by": "سانا · محافظة حمص",
+      "year": "٢٠ شباط ٢٠٢٥",
+      "type": "خبر بدء صيانة ميكانيكية ومدنية",
+      "locator": "المطلع عن بدء العمل وفقرتا أعمال الصيانة وموعد التشغيل المتوقع",
+      "url": "https://sana.sy/governorates/homs/2191855/",
+      "note": "يعطي تاريخ بدء أعمال التأهيل، ويذكر مشاركة عائلة كيشي وتقديرًا لموعد التشغيل."
+    },
+    {
+      "id": "arachne-dainst-oppenheim-photo-collection-finding-aid",
+      "title": "دليل الوصول إلى مجموعة صور ماكس فون أوبنهايم",
+      "by": "المعهد الألماني للآثار · Arachne",
+      "year": "دليل أرشيفي بلا تاريخ نشر ظاهر",
+      "type": "فهرس مجموعة رقمية",
+      "locator": "صفحة مشروع مجموعة ماكس فون أوبنهايم، مدخل فهرس اللقطات",
+      "url": "https://arachne.dainst.org/project/oppenheim",
+      "note": "يوفر نقطة بدء للبحث عن رقم الحفظ والبيانات الأصلية الخاصة بصورة القصر."
+    },
+    {
+      "id": "ouruba-155307-homs-forty-martyrs-tower-clock-inscription",
+      "title": "ساعة الأربعين شهيدًا وسنتا وصول آليتها وبناء برجها",
+      "by": "العروبة · قراءة رامي الدويري",
+      "year": "١٣ تشرين الأول ٢٠٢٦",
+      "type": "تحقيق صحفي ينقل الإشارة إلى نقش وتاريخ محلي",
+      "locator": "الفقرة عن «زفرات القلوب» وفقرة اكتمال البرج والنقش الغربي",
+      "url": "https://ouruba.alwehda.gov.sy/?p=155307",
+      "note": "يعزو الخبر إلى كتاب الخوري عيسى أسعد تاريخ الوصول إلى بيروت ويذكر نقشًا منسوبًا إلى يوسف شاهين."
+    },
+    {
+      "id": "ifpo-21529-homs-oblique-aerial-21may1932",
+      "title": "منظر حمص الجوي المائل Ifpo 21529",
+      "by": "المعهد الفرنسي للشرق الأدنى · ويكيميديا كومنز",
+      "year": "٢١ أيار ١٩٣٢",
+      "type": "سجل لوحة تصوير جوي مائل",
+      "locator": "رقم Ifpo 21529، حقلا تاريخ الالتقاط والرفع الرقمي، معرّف Médihal hal-02500959",
+      "url": "https://commons.wikimedia.org/wiki/File:Ifpo_21529_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_oblique.jpg",
+      "note": "تضع البطاقة تاريخ التصوير في أيار ١٩٣٢ وتذكر الرفع في آذار ٢٠٢٠."
+    },
+    {
+      "id": "ifpo-21532-homs-oblique-aerial-10may1933",
+      "title": "منظر حمص الجوي المائل Ifpo 21532",
+      "by": "المعهد الفرنسي للشرق الأدنى · ويكيميديا كومنز",
+      "year": "١٠ أيار ١٩٣٣",
+      "type": "سجل لوحة تصوير جوي مائل",
+      "locator": "رقم Ifpo 21532، حقلا تاريخ الالتقاط والرفع الرقمي، معرّف Médihal hal-02503987",
+      "url": "https://commons.wikimedia.org/wiki/File:Ifpo_21532_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_oblique.jpg",
+      "note": "تضع البطاقة تاريخ التصوير في أيار ١٩٣٣ وتذكر الرفع في آذار ٢٠٢٠."
+    },
+    {
+      "id": "pubmed-2504673-akhras-chambers-jefferies-jackson-1989",
+      "title": "فواز الأخرس وزملاؤه في قيد نشر سنة ١٩٨٩",
+      "by": "PubMed · International Journal of Cardiology",
+      "year": "آب ١٩٨٩",
+      "type": "فهرس ببليوغرافي لمقالة مشتركة",
+      "locator": "PMID 2504673، المجلد ٢٤، العدد ٢، الصفحات ١٩١–١٩٦، حقلا المؤلفين والانتماء",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2504673/",
+      "note": "يسجل F Akhras وJ Chambers وS Jefferies وG Jackson، ويسمي قسم أمراض القلب في مستشفى غاي."
+    },
+    {
+      "id": "elsevier-0167527389903045-akhras-team-publisher-1989",
+      "title": "صفحة المجلة لمقالة الأخرس وتشامبرز وجيفريز وجاكسون",
+      "by": "International Journal of Cardiology · Elsevier",
+      "year": "آب ١٩٨٩",
+      "type": "فهرسة الناشر للمقالة الأصلية",
+      "locator": "الترويسة الببليوغرافية ومعرّف DOI 10.1016/0167-5273(89)90304-5",
+      "url": "https://www.sciencedirect.com/science/article/pii/0167527389903045",
+      "note": "تتطابق بيانات العدد والمعرّف مع PubMed. وتورد وديعة الناشر أسماء Fawaz Akhras وJohn Chambers وSue Jefferies وGraham Jackson."
+    },
+    {
+      "id": "crossref-1989-akhras-chambers-jefferies-graham-jackson",
+      "title": "أسماء المؤلفين في وديعة ناشر بحث الأخرس لسنة ١٩٨٩",
+      "by": "Crossref · بيانات الناشر Elsevier",
+      "year": "آب ١٩٨٩",
+      "type": "بيانات ببليوغرافية مودعة من الناشر",
+      "locator": "حقل author في بيانات DOI 10.1016/0167-5273(89)90304-5",
+      "url": "https://api.crossref.org/works/10.1016/0167-5273%2889%2990304-5",
+      "note": "يورد السجل الأسماء كاملة، وبينها Graham Jackson. ويبقى اسم G. Jackson في القيد الآخر على صيغته المنشورة."
+    },
+    {
+      "id": "crossref-1991-lancet-akhras-jackson-author-initials",
+      "title": "صيغة اسمَي المؤلفين في بيانات ناشر مقالة لانسيت سنة ١٩٩١",
+      "by": "Crossref · بيانات الناشر Elsevier",
+      "year": "١٣ نيسان ١٩٩١",
+      "type": "قيد الناشر للمقالة الأصلية",
+      "locator": "حقل author لبيانات DOI 10.1016/0140-6736(91)90216-c",
+      "url": "https://api.crossref.org/works/10.1016/0140-6736%2891%2990216-c",
+      "note": "يكتب الناشر الاسمين F. Akhras وG. Jackson. ويطابق الاسم المختصر في قيد PubMed."
+    },
+    {
+      "id": "photorientalist-schiller-homs-citadel-and-old-souk-2005",
+      "title": "نوربرت شيلر عن تصوير القلعة والسوق في أيلول ٢٠٠٥",
+      "by": "نوربرت شيلر · Photorientalist",
+      "year": "٢٠٠٥، زمن الزيارة كما في الشهادة",
+      "type": "رواية مصور مرتبطة بمعرض رقمي",
+      "locator": "فقرتا الصعود إلى القلعة وحركة السوق عند انكسار الحر في أيلول",
+      "url": "https://photorientalist.org/exhibitions/homs-hidden-treasure-now-ruins/article/",
+      "note": "يفصل وصف المصور بين زمن الزيارة وزمن كتابة الاستعادة، ويضع بقايا القلعة والسوق في المسار الذي صوّره."
+    },
+    {
+      "id": "sana-2209220-homs-clock-square-commemoration-2025",
+      "title": "ساحة الساعة الجديدة في إحياء ذكرى اعتصام حمص سنة ٢٠٢٥",
+      "by": "سانا",
+      "year": "١٨ نيسان ٢٠٢٥",
+      "type": "تغطية لحدث تذكاري مع شهادة مشارك",
+      "locator": "المطلع عن اسم ساحة الحرية وفقرة الشهادة التي تسمّي الدبلان والسرايا والساعة القديمة",
+      "url": "https://sana.sy/governorates/homs/2209220/",
+      "note": "يعين الخبر ساحة الساعة الجديدة موضعًا لإحياء الذكرى، ويسجل في شهادة مشارك أسماء شوارع وساحات في توصيف حدث سابق."
+    },
+    {
+      "id": "sana-2311371-homs-clock-square-anniversary-and-street-announcement-2026",
+      "title": "الساعة الجديدة وإعلان اسم شارع ١٨ نيسان في تغطية الذكرى الخامسة عشرة",
+      "by": "سانا، النسخة الإنجليزية",
+      "year": "١٩ نيسان ٢٠٢٦، تاريخ النشر",
+      "type": "تغطية حدث تذكاري وإعلان تسمية",
+      "locator": "المطلع عن موضع الحفل وفقرة إعلان تسمية شارع عبد المنعم رياض",
+      "url": "https://sana.sy/en/syria/2311371/",
+      "note": "يحدد التقرير الساعة الجديدة موضعًا للحفل وينقل تسمية أبريل ١٨ للشارع في سياق الإعلان."
+    },
+    {
+      "id": "zaman-133755-raghadan-hotel-location-and-dated-history",
+      "title": "قصر رغدان وتقاطُع القوتلي والملك فيصل في تحقيق سنة ٢٠٢١",
+      "by": "زمان الوصل",
+      "year": "١١ كانون الثاني ٢٠٢١",
+      "type": "تحقيق عمراني عن فندق ومحيطه",
+      "locator": "فقرتا موقع الفندق وتأريخ بنائه، وفقرة نشوء سوق الناعورة",
+      "url": "https://www.zamanalwsl.net/news/article/133755/",
+      "note": "يضع الخبر الفندق عند تقاطع القوتلي والملك فيصل ويذكر ١٩٣١ في سياق تأسيسه."
+    },
+    {
+      "id": "thawra-461405-homs-raghadan-hotel-architectural-memory",
+      "title": "الملامح المعمارية لفندق قصر رغدان في ذاكرة مدينة حمص",
+      "by": "صحيفة الثورة",
+      "year": "سجل صحفي لاحق عن الفندق",
+      "type": "مادة وصفية",
+      "locator": "العنوان ووصف موقع الفندق وواجهته في مركز المدينة",
+      "url": "https://archive.thawra.sy/?p=461405",
+      "note": "تتناول المادة المبنى تحت اسم قصر رغدان وتضيف شاهدًا وصفيًا لمقابلة تعريف الموقع."
+    },
+    {
+      "id": "sana-2294779-homs-dablan-shopfront-painting-sept2025",
+      "title": "واجهات محال الدبلان في المرحلة الأولى من مشروع واجهات حمص",
+      "by": "سانا · مجلس مدينة حمص",
+      "year": "٢٧ أيلول ٢٠٢٥",
+      "type": "تصريح بلدي عن تقدم الأعمال",
+      "locator": "فقرتا عدد واجهات الدبلان المستكملة عند النشر وألوان الواجهات المقررة",
+      "url": "https://sana.sy/governorates/2294779/",
+      "note": "يعطي الخبر ٢٠٠ واجهة مطلية في الدبلان و١٢٠٠ واجهة مستهدفة في محاور التجارة في المرحلة الأولى."
+    },
+    {
+      "id": "sana-2394489-homs-market-activity-three-trading-areas-feb2026",
+      "title": "فعالية شباط ٢٠٢٦ في أسواق حمص التراثية والناعورة والدبلان",
+      "by": "سانا · غرفة تجارة حمص ومديرية التجارة الداخلية",
+      "year": "٧ شباط ٢٠٢٦",
+      "type": "خبر جولة وفعالية تجارية",
+      "locator": "المطلع عن مواقع التنفيذ وفقرتا الغرفة والجولات الميدانية",
+      "url": "https://sana.sy/economy/2394489/",
+      "note": "يعدد الخبر الأسواق ويورد تصريح محمد نايف الدروبي بصفة مشارك."
+    },
+    {
+      "id": "thawra-394156-qaysariya-khan-courtyard-well-and-entrance",
+      "title": "الفناء وبئر خان القيصرية في وصف مشروع ترميم الخان",
+      "by": "صحيفة الثورة",
+      "year": "٢٠٢٢",
+      "type": "وصف معماري في خبر عن دراسة ترميم",
+      "locator": "فقرة الفناء والأروقة والبئر والباب المعروف بالخوخة",
+      "url": "https://archive.thawra.sy/?p=394156",
+      "note": "يستعمل التقرير اسم خان القيصرية، ويصف توزيع الفناء والماء والأروقة ومادتَي البناء والعقد."
+    },
+    {
+      "id": "sana-2304154-homs-heritage-walk-baths-and-khans-oct2025",
+      "title": "خان القيسارية ضمن معالم جولة حمص القديمة",
+      "by": "سانا",
+      "year": "١٠ تشرين الأول ٢٠٢٥",
+      "type": "خبر جولة تراثية تسمي معالمها",
+      "locator": "فقرة أسماء الحمامات والأسواق والخانات التي تناولتها الجولة",
+      "url": "https://sana.sy/locals/2304154/",
+      "note": "تسمي التغطية خان القيسارية ضمن الخانات التاريخية. وتحفظ صيغة الاسم كما استعملها خبر الجولة."
+    },
+    {
+      "id": "sana-2624128-orontes-clearance-mimmas-dik-al-jinn-nov2026",
+      "title": "تعزيل مجرى العاصي في الميماس وديك الجن",
+      "by": "سانا · مديرية الموارد المائية بحمص",
+      "year": "٢ تشرين الثاني ٢٠٢٦",
+      "type": "خبر تقدم أعمال المجرى قبل موسم المطر",
+      "locator": "المطلع عن منطقتَي الميماس وديك الجن ومواد التعزيل",
+      "url": "https://sana.sy/services/2624128/",
+      "note": "يعيّن الخبر منطقتين في حمص ويصف أعمال إزالة الأعشاب والترسبات والعوائق في المجرى."
+    },
+    {
+      "id": "ouruba-157587-orontes-clearance-and-bank-support-homs-dec2026",
+      "title": "تعزيل العاصي وتدعيم جوانبه في تقرير العروبة",
+      "by": "صحيفة العروبة",
+      "year": "٢ كانون الأول ٢٠٢٦",
+      "type": "تغطية متابعة أعمال المجرى والبساتين",
+      "locator": "العنوان والمطلع عن التعزيل وتدعيم جوانب المجرى",
+      "url": "https://ouruba.alwehda.gov.sy/?p=157587",
+      "note": "تتابع المادة أعمال التعزيل إلى جانب تدعيم الضفاف في سياق حماية بساتين حمص."
+    },
+    {
+      "id": "ouruba-149546-homs-fish-production-and-qattina-fishing-rules",
+      "title": "الصيد في بحيرة قطينة في متابعة الثروة السمكية بحمص",
+      "by": "العروبة · فرع الهيئة العامة للثروة السمكية بحمص",
+      "year": "٣٠ حزيران ٢٠٢٦",
+      "type": "خبر يتناول إنتاج المحافظة وصفة الصيد في البحيرة",
+      "locator": "فقرة شمول رقم الإنتاج للمزارع والمسطحات وفقرة قصر الصيد على المسجّلين",
+      "url": "https://ouruba.alwehda.gov.sy/?p=149546",
+      "note": "يبين الخبر أن رقم الإنتاج يخص المحافظة، ويورد تصريح الفرع عن الصيد في قطينة والرستن."
+    },
+    {
+      "id": "ouruba-155265-qattina-water-flow-and-environmental-monitoring-2026",
+      "title": "بحيرة قطينة ومصادر المنصرفات في متابعة مديرية البيئة",
+      "by": "العروبة · مديرية البيئة في حمص",
+      "year": "١٢ تشرين الأول ٢٠٢٦",
+      "type": "تغطية عن ظروف البحيرة ورصدها",
+      "locator": "فقرتا تراجع الغزارة وأنواع المصادر المائية التي تتناولها المتابعة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=155265",
+      "note": "ينقل التقرير أقوال مدير البيئة عن أحوال البحيرة ومصادر المنصرفات والحاجة إلى رصد نوعية المياه."
+    },
+    {
+      "id": "syriatimes-2024-homs-heritage-market-technical-studies",
+      "title": "الدراسات الفنية لأسواق حمص في تقرير آب ٢٠٢٤",
+      "by": "Syrian Times · غرفتا التجارة والصناعة والأمانة السورية للتنمية",
+      "year": "٦ آب ٢٠٢٤",
+      "type": "تغطية لمرحلة دراسات الترميم",
+      "locator": "فقرتا إنجاز القسم الأكبر من الدراسة وأنواع مرافق السوق المذكورة",
+      "url": "https://syriatimes.sy/technical-studies-for-the-restoration-of-the-heritage-markets-in-homs-have-almost-completed/",
+      "note": "تصف التغطية تقدم الدراسة الفنية وعناصرها من الواجهات والأقواس إلى الصرف والخدمات."
+    },
+    {
+      "id": "sana-2206328-homs-historic-market-cleaning-april2025",
+      "title": "بدء تنظيف الأسواق الأثرية في حمص",
+      "by": "سانا · مجلس المدينة وبرنامج الأمم المتحدة الإنمائي",
+      "year": "١٠ نيسان ٢٠٢٥",
+      "type": "خبر بدء تدخل بلدي في السوق",
+      "locator": "المطلع عن بدء أعمال التنظيف وفقرة الجهات المشاركة ومحاور العمل",
+      "url": "https://sana.sy/governorates/homs/2206328/",
+      "note": "تسجل المادة بدء تنظيف منطقة الأسواق وتذكر لجنة تنميتها ضمن توزيع الأدوار."
+    },
+    {
+      "id": "fedcommsyr-homs-chamber-register-and-abu-al-ouf-address",
+      "title": "غرفة تجارة حمص في دليل غرف التجارة السورية",
+      "by": "اتحاد غرف التجارة السورية",
+      "year": "دليل مؤسسي قائم",
+      "type": "بطاقة غرفة تجارية",
+      "locator": "حقلا سنة التأسيس وعنوان المقر في سوق الناعورة",
+      "url": "https://fedcommsyr.sy/chambers/غرفة-تجارة-حمص",
+      "note": "يسجل الدليل سنة ١٩٢٨ ويعين المقر في شارع أبي العوف في سوق الناعورة."
+    },
+    {
+      "id": "sana-2420026-homs-covered-market-ramadan-evenings-2026",
+      "title": "مساء رمضان في السوق المسقوف في تقرير آذار ٢٠٢٦",
+      "by": "سانا · جولة ومقابلات في السوق المسقوف",
+      "year": "٦ آذار ٢٠٢٦",
+      "type": "جولة صحفية عن استعمال الأروقة مساءً",
+      "locator": "فقرتا دوام المحلات بعد الإفطار وتجول الزوار",
+      "url": "https://sana.sy/locals/2420026/",
+      "note": "تعطي التغطية وصفًا لزيارة الأسر وتصريحات عن فتح بعض المحلات إلى وقت متأخر."
+    },
+    {
+      "id": "syriatv-wael-sawah-dababeer-garden-used-bookstalls-memory",
+      "title": "بسطات الكتب على سور حديقة الدبابير في ذاكرة وائل السواح",
+      "by": "وائل السواح · تلفزيون سوريا",
+      "year": "٤ كانون الأول ٢٠٢٠، نشر الشهادة",
+      "type": "شهادة استعادة للحياة اليومية",
+      "locator": "فقرتا عرض الكتب ومحطات ارتياد الحديقة والمكتبات في الوسط",
+      "url": "https://www.syria.tv/ذاكرة-مدينة-سارتر-على-سور-حديقة-الدبابير",
+      "note": "يسمي نص الذاكرة حديقة الدبابير وطرائق عرض الكتب وإعارتها كما عرفها الكاتب."
     }
   ],
   "articles": [
@@ -12410,7 +12750,8 @@
         "homs-naoura-market-built-transition",
         "homs-quwatli-street-1959-urban-axis",
         "homs-five-roads-fountain-droubi",
-        "homs-1932-old-clock-serail-corner-map-match"
+        "homs-1932-old-clock-serail-corner-map-match",
+        "homs-new-clock-square-commemorations-and-street-naming-2025-2026"
       ],
       "sections": [
         {
@@ -12958,7 +13299,8 @@
         "homs-citadel-shirkuh-tower-inscription-594",
         "emesa-jundi-bath-drains-and-rescue-1991",
         "homs-citadel-silhouette-muqaddasi-jubayr",
-        "homs-juret-shayyah-lime-kilns-municipal-sale-1914"
+        "homs-juret-shayyah-lime-kilns-municipal-sale-1914",
+        "homs-schiller-citadel-and-covered-market-photography-2005"
       ],
       "sections": [
         {
@@ -13563,7 +13905,8 @@
         "homs-khan-abdulhamid-droubi-bab-houd",
         "alaeddin-droubi-cabinet-dates-july-1920",
         "abdulhamid-droubi-1910-station-landing-protocol",
-        "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi"
+        "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
+        "abdulhamid-droubi-palace-oppenheim-1899-photo-viewpoint"
       ],
       "sections": [
         {
@@ -17536,7 +17879,11 @@
         "homs-halawa-thursday-market-memories",
         "homs-kawjakiyya-takiyya-townscape",
         "homs-souk-reopening-statistics-2011-2025",
-        "homs-bab-suq-noria-water-route"
+        "homs-bab-suq-noria-water-route",
+        "homs-raghadan-hotel-quwatli-faisal-corner-building-record",
+        "homs-naoura-insurance-building-photo-and-commercial-corner",
+        "homs-qaysariya-khan-courtyard-well-and-small-door",
+        "homs-chamber-of-commerce-establishment-and-naoura-address"
       ],
       "question": "homs-naoura-market-built-transition-evidence",
       "sections": [
@@ -20975,7 +21322,9 @@
         "abdulhamid-droubi-canal-maintenance-and-water-plan",
         "homs-public-water-fountains-market-types",
         "homs-old-clock-nuri-khalid-public-axis-2026",
-        "homs-ghassania-clock-donation-and-mechanism"
+        "homs-ghassania-clock-donation-and-mechanism",
+        "homs-raghadan-hotel-quwatli-faisal-corner-building-record",
+        "homs-dababeer-garden-used-bookstalls-and-reading-walk"
       ],
       "focus": "هل يوجد محضر بلدي أو مخطط يعيّن تاريخ رفع البركة وإنشاء النافورة؟",
       "question": "homs-five-roads-fountain-droubi-evidence",
@@ -21193,7 +21542,8 @@
         "rastan-fajr-waterfall-power-history",
         "homs-khalidiya-water-reservoir-1933-250-cubic-metres",
         "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
-        "homs-omar-atassi-water-concession-estimate-1914"
+        "homs-omar-atassi-water-concession-estimate-1914",
+        "abdulhamid-droubi-palace-oppenheim-1899-photo-viewpoint"
       ],
       "focus": "أين محضر الساقية ومخطط جلب الماء وأمر تشكيل لجنة سنة ١٩٢٧؟",
       "question": "abdulhamid-droubi-canal-maintenance-and-water-plan-evidence",
@@ -25326,7 +25676,8 @@
         "homs-mujahidiya-ditch-levy-and-waqf-decree",
         "homs-inshaat-well-neighborhood-water-service-2025",
         "nuri-homs-ibn-battuta-pool-and-well-records",
-        "homs-dervishiyya-waterwheel-herzfeld-5125-5126"
+        "homs-dervishiyya-waterwheel-herzfeld-5125-5126",
+        "homs-qattina-lake-registered-fishing-and-inflow-reports-2026"
       ],
       "focus": "أي مخطط يبين قطاع القناة ومسار الماء عند باب السوق؟",
       "question": "homs-bab-suq-noria-water-route-evidence",
@@ -25751,7 +26102,8 @@
       "summary": "تقابل الدراسة إعلان مواقع البيع المتنقل في ٢٠٢٥ ببلاغ مهلة إزالة الإشغالات وآلية طلب مواقع البازار في ٢٠٢٦.",
       "related": [
         "homs-covered-market-stall-locations-2026",
-        "homs-old-souks-traffic-signs-and-parking-2025"
+        "homs-old-souks-traffic-signs-and-parking-2025",
+        "homs-heritage-market-april-2025-municipal-cleaning-and-coordination"
       ],
       "focus": "أي سوق متنقلة باشرت العمل بعد الإعلان ومن أي تاريخ؟",
       "question": "homs-mobile-bazaar-decisions-and-deadlines-evidence",
@@ -26709,7 +27061,8 @@
       "related": [
         "homs-ghassania-bustan-diwan-building-stages",
         "homs-five-roads-fountain-droubi",
-        "homs-ghassania-separate-building-station-annex"
+        "homs-ghassania-separate-building-station-annex",
+        "homs-forty-martyrs-clock-1921-arrival-and-1923-tower-inscription"
       ],
       "focus": "ما أول صورة تظهر الساعة مثبتة، وأي قطعة تحمل رقم المصنع؟",
       "question": "homs-ghassania-clock-donation-and-mechanism-evidence",
@@ -35399,7 +35752,8 @@
         "fawaz-akhras-early-medical-publications",
         "fawaz-akhras-wembley-meeting-1980-record",
         "fawaz-akhras-1984-keates-and-london-department",
-        "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment"
+        "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment",
+        "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989"
       ],
       "focus": "ما مدة عمل فواز الأخرس بالصفة الوظيفية المسجلة في صفحة ١٩٨٥؟",
       "question": "fawaz-akhras-coauthor-record-june-1985-evidence",
@@ -39347,7 +39701,8 @@
       "related": [
         "homs-citadel-area-c-vaulting",
         "homs-citadel-redeposited-lamp-and-mosaic",
-        "homs-citadel-miger-after-cassas-engraving-provenance"
+        "homs-citadel-miger-after-cassas-engraving-provenance",
+        "homs-citadel-hill-two-documented-photo-viewpoints"
       ],
       "focus": "أين يقع القطاع C بالنسبة إلى المستطيلات على خريطة ١٩٤٥؟",
       "question": "homs-citadel-summit-footprints-1945-and-later-excavation-evidence",
@@ -39646,7 +40001,8 @@
       "related": [
         "homs-garden-produce-jundi-and-khudar-markets",
         "homs-quwatli-street-1959-urban-axis",
-        "homs-central-wholesale-market-delivery-windows-and-service-needs-2026"
+        "homs-central-wholesale-market-delivery-windows-and-service-needs-2026",
+        "homs-awm-market-c1918-h02559-and-b03269-catalogue"
       ],
       "focus": "أي عنوان واسم رسمي يحمل كل من سوق الهال وفندق زهرة حمص في دليل تجاري من الخمسينيات؟",
       "question": "homs-souq-al-hal-and-zahrat-homs-in-panorama-evidence",
@@ -40245,7 +40601,9 @@
         "clock-square-memory",
         "homs-quwatli-street-1959-urban-axis",
         "homs-saraya-east-municipal-park-two-parcels-1914",
-        "homs-citadel-urban-edge-ifpo-21544-1930"
+        "homs-citadel-urban-edge-ifpo-21544-1930",
+        "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden",
+        "homs-new-clock-square-commemorations-and-street-naming-2025-2026"
       ],
       "focus": "ما الواجهة التي تعين موضع المصور في تقاطع السرايا سنة ١٩٣٢؟",
       "question": "homs-1932-old-clock-serail-corner-map-match-evidence",
@@ -55480,7 +55838,8 @@
       "summary": "تغطي اللقطة امتدادًا من الحقول إلى الشوارع والمباني، وتتلاقى مع اللوح ٢١٥٤٤ عند معالم تسمح بتثبيت موضعها النسبي.",
       "related": [
         "homs-citadel-urban-edge-ifpo-21544-1930",
-        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet"
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
+        "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload"
       ],
       "focus": "ما أسماء الطرق التي خرجت من أطراف حمص إلى الحقول الظاهرة في اللوح؟",
       "question": "homs-field-and-road-edges-ifpo-21543-1930-evidence",
@@ -55529,7 +55888,8 @@
       "related": [
         "homs-citadel-urban-edge-ifpo-21544-1930",
         "homs-railway-station-southwest-baedeker-1906",
-        "homs-railway-depot-yard-heritage-record"
+        "homs-railway-depot-yard-heritage-record",
+        "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload"
       ],
       "focus": "أي المباني والخطوط الظاهرة يمكن مطابقتها بخطة محطة حمص؟",
       "question": "homs-rail-approach-and-open-ground-ifpo-21545-1930-evidence",
@@ -58220,7 +58580,9 @@
       "summary": "يتيح نشر الألواح الثلاثة مقابلة معالم منظر حمص. وتظهر في اللوح الأيمن وفي H10684 واجهتان سوداوان متشابهتان بنوافذ مقوسة متجاورة.",
       "related": [
         "homs-awm-triptych-panorama-catalogue-location-conflict",
-        "homs-mearjalani-roof-roller-and-awm-rooftops-1918"
+        "homs-mearjalani-roof-roller-and-awm-rooftops-1918",
+        "homs-awm-market-c1918-h02559-and-b03269-catalogue",
+        "homs-postcard-panorama-30-may-1926-circulation-date-question"
       ],
       "focus": "أي خريطة أو صورة أرضية تسمي المبنى الداكن ذي النوافذ المقوسة في اللوح الأيمن وتضبط اتجاه الأفق؟",
       "question": "homs-awm-panorama-1918-three-plates-and-roofed-facade-evidence",
@@ -59588,7 +59950,8 @@
       "related": [
         "homs-youth-housing-water-tanks-and-tanker-accounts-august-2026",
         "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
-        "homs-bayada-teachers-housing-well-drilling-and-delivery-stage"
+        "homs-bayada-teachers-housing-well-drilling-and-delivery-stage",
+        "homs-mimmas-dik-al-jinn-orontes-bed-clearance-2026"
       ],
       "focus": "كم بلغ التدفق اليومي المقيس من خط زيتا في أول شهر وأي قطاعات وصلتها الزيادة؟",
       "question": "homs-zita-ain-tannour-2026-adduction-announcement-to-service-evidence",
@@ -59966,7 +60329,7 @@
     },
     {
       "id": "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment",
-      "title": "فواز الأخرس وغوردون جاكسون في لانسيت ومراسلة أعقبت مقالتهما",
+      "title": "فواز الأخرس والمؤلف G. Jackson في لانسيت ومراسلة أعقبت مقالتهما",
       "axis": "people",
       "also": [],
       "period": "modern",
@@ -59975,7 +60338,8 @@
       "summary": "ينسب فهرس مقالة نيسان ١٩٩١ التأليف إلى الأخرس وجاكسون ويعين القسم. ويقود رابط التعليق إلى رسالة منشورة في آب تحمل أسماء خمسة مؤلفين آخرين.",
       "related": [
         "fawaz-akhras-coauthor-record-june-1985",
-        "fawaz-akhras-early-medical-publications"
+        "fawaz-akhras-early-medical-publications",
+        "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989"
       ],
       "focus": "أي دليل لمستشفيات غاي يوضح صفة فواز الأخرس الوظيفية وتاريخها حول سنة ١٩٩١؟",
       "question": "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment-evidence",
@@ -59985,11 +60349,11 @@
         {
           "id": "article",
           "title": "تاريخ المقالة وقسم المؤلفين",
-          "text": "يؤرخ PubMed المقالة في ١٣ نيسان ضمن العدد ٨٧٤٦، ويورد الحرفين الأولين للاسمين وانتماء القسم إلى مستشفيات غاي في لندن. ويطابق OpenAlex معرّف المقالة ويعطي اسمي المؤلفين كاملين.",
+          "text": "يؤرخ PubMed المقالة في ١٣ نيسان ضمن العدد ٨٧٤٦، وينسبها إلى F. Akhras وG. Jackson في قسم القلب بمستشفيات غاي. وتوافق الحروف الأولى وديعة الناشر في Crossref.",
           "grade": "corroborated",
           "refs": [
             "pubmed-1672979-akhras-jackson-april1991",
-            "openalex-w2067784269-akhras-jackson-full-author-names"
+            "crossref-1991-lancet-akhras-jackson-author-initials"
           ]
         },
         {
@@ -60009,7 +60373,8 @@
           "grade": "unresolved",
           "refs": [
             "pubmed-1672979-akhras-jackson-april1991",
-            "openalex-w2067784269-akhras-jackson-full-author-names"
+            "openalex-w2067784269-akhras-jackson-full-author-names",
+            "crossref-1991-lancet-akhras-jackson-author-initials"
           ]
         }
       ]
@@ -60122,7 +60487,8 @@
       "scope": "حمص · وادي العاصي الأعلى",
       "summary": "تضع شريحة حوض العاصي صورة طاحونة تحت عنوان حمص في الثلاثينيات. وتُقرأ بياناتها بجانب مسح طواحين العاصي لتحديد القرائن اللازمة إلى تعيين الموضع.",
       "related": [
-        "homs-mazraa-orontes-bridge-old-mill-and-three-openings"
+        "homs-mazraa-orontes-bridge-old-mill-and-three-openings",
+        "homs-mimmas-dik-al-jinn-orontes-bed-clearance-2026"
       ],
       "focus": "ما رقم حفظ الصورة ومنشؤها، وأي طاحونة من العاصي يظهر فيها مبنى المطحنة؟",
       "question": "homs-watermill-1930s-unece-caption-and-location-question-evidence",
@@ -60507,7 +60873,8 @@
       "summary": "يثبت القرار الوزاري عضوية مدى محمد سهيل الدروبي في المكتب التنفيذي المؤقت. وتعين تغطية العروبة مجال العمل المسند إليها.",
       "related": [
         "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony",
-        "homs-executive-sessions-49-51-sewer-and-street-lighting-decisions"
+        "homs-executive-sessions-49-51-sewer-and-street-lighting-decisions",
+        "muhammad-naif-droubi-homs-market-participant-february-2026"
       ],
       "focus": "أين نُشر محضر توزيع القطاعات أو تكليف مدى الدروبي بملف الشؤون الاجتماعية؟",
       "question": "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026-evidence",
@@ -60601,7 +60968,8 @@
       "scope": "حمص · سوق الهال المركزي",
       "summary": "يسجل خبر تموز مطالب تتعلق بالصرف والنظافة وساحة المواسم. وتوضح مقابلة آب كيف وصف أحد أعضاء اللجنة مواعيد دخول المحاصيل وتنظيم حركة السوق.",
       "related": [
-        "homs-souq-al-hal-and-zahrat-homs-in-panorama"
+        "homs-souq-al-hal-and-zahrat-homs-in-panorama",
+        "muhammad-naif-droubi-homs-market-participant-february-2026"
       ],
       "focus": "أي محضر تنفيذ يؤرخ أعمال النظافة والصرف في السوق بعد اجتماع تموز؟",
       "question": "homs-central-wholesale-market-delivery-windows-and-service-needs-2026-evidence",
@@ -60964,6 +61332,1226 @@
           "grade": "unresolved",
           "refs": [
             "syrian-heritage-harle-71509-afqa-bath-photo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-awm-market-c1918-h02559-and-b03269-catalogue",
+      "title": "سوق حمص نحو ١٩١٨ في فهرستَي الصورتين H02559 وB03269",
+      "axis": "memory",
+      "also": [],
+      "period": "mandate",
+      "topic": "تعريف المشهد وصيغة التأريخ ومواضع المقابلة بين سجلين",
+      "scope": "حمص · سوق المدينة · النصب التذكاري الحربي الأسترالي",
+      "summary": "تسمي بطاقة H02559 سوق حمص، ويصف قيد B03269 بسطات إلى جوار بناء حجري تحت شجرة. يؤرخ الفهرس المشهدين تقريبًا إلى سنة ١٩١٨.",
+      "related": [
+        "homs-souq-al-hal-and-zahrat-homs-in-panorama",
+        "homs-awm-panorama-1918-three-plates-and-roofed-facade",
+        "homs-schiller-citadel-and-covered-market-photography-2005"
+      ],
+      "focus": "هل يمكن تعيين السوق أو البناء الحجري الظاهر في الصورتين على مخطط مؤرخ؟",
+      "question": "homs-awm-market-c1918-h02559-and-b03269-catalogue-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "print",
+          "title": "حامل صورة سوق المدينة",
+          "text": "يسجل الفهرس H02559 مطبوعة فوتوغرافية بالأبيض والأسود، ويصف المشهد بأهالٍ في سوق حمص ويعطي ١٩١٨ على وجه التقريب.",
+          "grade": "original",
+          "refs": [
+            "awm-h02559-homs-town-market-print-c1918"
+          ]
+        },
+        {
+          "id": "scene",
+          "title": "الشجرة والبوابة في لقطة البسطات",
+          "text": "تظهر في الصورة B03269 شجرة أمام واجهة حجرية ببوابة مقوسة، وتظهر المعروضات بمحاذاة الجدار. ويسمي الفهرس حمص مكان الالتقاط.",
+          "grade": "original",
+          "refs": [
+            "awm-b03269-homs-market-stalls-under-a-tree-c1918"
+          ]
+        },
+        {
+          "id": "location",
+          "title": "مطابقة الموضع على مخطط السوق",
+          "text": "يبقى تحديد اسم السوق وموقع نقطة التصوير رهن مقابلة الواجهات الظاهرة بصور ذات موضع مضبوط ومخطط مؤرخ.",
+          "grade": "unresolved",
+          "refs": [
+            "awm-b03269-homs-market-stalls-under-a-tree-c1918",
+            "awm-h02559-homs-town-market-print-c1918"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-postcard-panorama-30-may-1926-circulation-date-question",
+      "title": "بطاقة منظر حمص العام ذات تاريخ ٣٠ أيار ١٩٢٦",
+      "axis": "memory",
+      "also": [],
+      "period": "mandate",
+      "topic": "ضبط صفة التاريخ المنشور ومقابلة جهة النظر بمجموعة مصورات مؤرخة",
+      "scope": "حمص · البطاقة البريدية 118847",
+      "summary": "يعرض فهرس التداول بطاقة ملونة بعنوان منظر عام لحمص ويورد يومًا محددًا سنة ١٩٢٦. وتُطلب صورة ظهر البطاقة لتعيين صفة التاريخ.",
+      "related": [
+        "homs-awm-panorama-1918-three-plates-and-roofed-facade"
+      ],
+      "focus": "أين تظهر نسخة للوجه والظهر تتيح تعيين الختم والناشر وموقع الالتقاط؟",
+      "question": "homs-postcard-panorama-30-may-1926-circulation-date-question-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "caption",
+          "title": "عنوان الوجه وطريقة كتابة حمص",
+          "text": "تعرض بطاقة الفهرس تسميتي Homs وHims لوصف المدينة، وتقدم المشهد بعنوان للمنظر العام.",
+          "grade": "single",
+          "refs": [
+            "postcard-118847-homs-general-view-date-30-may-1926"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "موضع التاريخ في قيد التداول",
+          "text": "يعطي سطر الوصف ٣٠ أيار ١٩٢٦. ويحتاج تحديد كون التاريخ لختم بريد أو رسالة إلى صورة الظهر ونص الختم.",
+          "grade": "unresolved",
+          "refs": [
+            "postcard-118847-homs-general-view-date-30-may-1926"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "جهة النظر المحتملة",
+          "text": "يتيح منظار القلعة في فهرس النصب الحربي شاهدًا مستقلًا يُقارن بالبطاقة. وتحتاج المطابقة الدقيقة إلى ترتيب المعالم والسطوح في المشهدين.",
+          "grade": "unresolved",
+          "refs": [
+            "postcard-118847-homs-general-view-date-30-may-1926",
+            "awm-homs-citadel-panorama-middle-c956194"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden",
+      "title": "الساعة الجديدة وطرف القوتلي في بطاقة منسوبة إلى ١٩٦٧",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "تعيين الشارع والحديقة وفصل البطاقة القديمة عن تاريخ إعادة الطبع",
+      "scope": "حمص · ساحة الساعة الجديدة · شارع شكري القوتلي",
+      "summary": "يعين وصف البطاقة الساعة الجديدة عند الطرف الغربي من شارع القوتلي ويشير إلى حديقة الدبابير. ويقدم وصف صحفي خريطة لفظية للشوارع المتصلة بالساحة.",
+      "related": [
+        "homs-1932-old-clock-serail-corner-map-match",
+        "homs-new-clock-construction-chronology-kurijeh-haddad",
+        "homs-new-clock-square-commemorations-and-street-naming-2025-2026",
+        "homs-dablan-frontages-painted-count-and-citywide-plan-2025",
+        "homs-dababeer-garden-used-bookstalls-and-reading-walk"
+      ],
+      "focus": "هل يظهر اسم الناشر أو ختم البريد على ظهر النسخة التي عُنونت بسنة ١٩٦٧؟",
+      "question": "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "street",
+          "title": "اسم الشارع ومعلم الحديقة",
+          "text": "يضع فهرس البطاقة الساعة عند الطرف الغربي لشارع شكري القوتلي، ويذكر حديقة الدبابير ضمن وصف المشهد.",
+          "grade": "single",
+          "refs": [
+            "syrianmemories-new-clock-1967-postcard-reprint-catalogue"
+          ]
+        },
+        {
+          "id": "approaches",
+          "title": "مسارات اتصال الساحة في الوصف الصحفي",
+          "text": "يسمي وصف الثورة الدبلان وأبا العلاء المعري والقوتلي والسرايا، ويذكر أن القوتلي يصل إلى الساعة القديمة. تفيد هذه الأسماء في ضبط الاتجاه بمخطط جامع للساحتين.",
+          "grade": "single",
+          "refs": [
+            "thawra-580786-homs-new-clock-approaches-and-dial-faces"
+          ]
+        },
+        {
+          "id": "issue",
+          "title": "الطبعة التاريخية وزمن الالتقاط",
+          "text": "يصف العرض نسخة معاد طبعها من بطاقة منسوبة إلى ١٩٦٧. تُطلب بطاقة أصلية كاملة يظهر عليها اسم المصوّر أو الناشر أو بيانات الإرسال.",
+          "grade": "unresolved",
+          "refs": [
+            "syrianmemories-new-clock-1967-postcard-reprint-catalogue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-new-clock-construction-chronology-kurijeh-haddad",
+      "title": "سنوات تشييد الساعة الجديدة في حمص ونسبة المبادرة إلى كرجية حداد",
+      "axis": "archaeology",
+      "also": [],
+      "period": "modern",
+      "topic": "تعيين معنى السنة في روايات الإنشاء والافتتاح",
+      "scope": "حمص · برج الساعة الجديدة",
+      "summary": "تجتمع روايات منشورة على ذكر كرجية حداد، وتأتي السنوات فيها بصيغ متعددة. ويعدد أحد العروض وضع الأساس وبدء البناء والإتمام والافتتاح.",
+      "related": [
+        "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden",
+        "homs-new-clock-2025-mechanical-repairs-and-keishi-work"
+      ],
+      "focus": "أي محضر بلدي يثبت موعد إنجاز البرج، وأي إعلان يثبت يوم الافتتاح؟",
+      "question": "homs-new-clock-construction-chronology-kurijeh-haddad-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "patron",
+          "title": "اسم كرجية حداد في وصف منشأ الساعة",
+          "text": "تسمي عنب بلدي والثورة كرجية حداد عند نسبة المبادرة إلى مغتربة حمصية، وتورد الثورة الاسم في صيغة متداولة للمعلم.",
+          "grade": "corroborated",
+          "refs": [
+            "enab-295275-homs-new-clock-building-date-and-repair-memory",
+            "thawra-580786-homs-new-clock-approaches-and-dial-faces"
+          ]
+        },
+        {
+          "id": "years",
+          "title": "سنوات الروايات بحسب صفة المرحلة",
+          "text": "تورد عنب بلدي ١٩٥٨ للإنشاء، وتضع الثورة بناء البرج في الستينيات. ويسمي العرض الزمني ١٩٥٨ لبدء البناء و١٩٦١ لانتهائه و١٩٦٤ للافتتاح الرسمي، وهي تواريخ منسوبة إلى العرض.",
+          "grade": "conflicting",
+          "refs": [
+            "enab-295275-homs-new-clock-building-date-and-repair-memory",
+            "thawra-580786-homs-new-clock-approaches-and-dial-faces",
+            "elitephotoart-rami-dweiri-new-clock-construction-chronology"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "سجل البلدية لتأريخ مراحل العمل",
+          "text": "يمكن اعتماد تأريخ أدق عند العثور على قرار البناء ومحضر الاستلام وإعلان الافتتاح وتحديد ما تسميه كل ورقة.",
+          "grade": "unresolved",
+          "refs": [
+            "elitephotoart-rami-dweiri-new-clock-construction-chronology",
+            "enab-295275-homs-new-clock-building-date-and-repair-memory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-new-clock-2025-mechanical-repairs-and-keishi-work",
+      "title": "صيانة ساعة حمص الجديدة ومشاركة أسرة كيشي في خبر شباط ٢٠٢٥",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تأريخ بدء الصيانة وقراءة نطاق العمل المعلن",
+      "scope": "حمص · ساحة الساعة الجديدة",
+      "summary": "يؤرخ خبر ٢٠ شباط بدء العمل الميكانيكي والكهربائي والأعمال المدنية للمعلم. وتضع شهادة أقدم صيانة لعبد الله كيشي في سياق خبرة الأسرة.",
+      "related": [
+        "homs-new-clock-construction-chronology-kurijeh-haddad"
+      ],
+      "focus": "متى اختُبرت آلية الساعة وأُعلن تشغيلها بعد تأهيل شباط ٢٠٢٥؟",
+      "question": "homs-new-clock-2025-mechanical-repairs-and-keishi-work-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "parts",
+          "title": "عناصر الصيانة الواردة عند بدء الأعمال",
+          "text": "يسمي إعلان المحافظة الجزء الميكانيكي والكهربائي والبدن الخارجي ومصرف المياه والإنارة ضمن جوانب التدخل.",
+          "grade": "single",
+          "refs": [
+            "sana-2191855-homs-new-clock-rehabilitation-feb2025"
+          ]
+        },
+        {
+          "id": "workshop",
+          "title": "شاهدان على اسم كيشي في صيانة الساعة",
+          "text": "يسمي خبر شباط أسرة كيشي ضمن المشاركين. ويذكر مقال سنة ٢٠١٩ أعمالًا أقدم لعبد الله كيشي شملت تعديل الإضاءة وإضافة آلية للجرس.",
+          "grade": "single",
+          "refs": [
+            "sana-2191855-homs-new-clock-rehabilitation-feb2025",
+            "enab-295275-homs-new-clock-building-date-and-repair-memory"
+          ]
+        },
+        {
+          "id": "operation",
+          "title": "يوم عودة الآلية إلى العمل",
+          "text": "تعطي تغطية بدء التأهيل موعدًا متوقعًا. ويحتاج توثيق عودة الساعة إلى العمل إلى تقرير اختبار مؤرخ أو لقطة تشغيل مؤرخة من الساحة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2191855-homs-new-clock-rehabilitation-feb2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-palace-oppenheim-1899-photo-viewpoint",
+      "title": "قصر عبد الحميد الدروبي في صورة منسوبة إلى أوبنهايم سنة ١٨٩٩",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "مقابلة قيد صورة دار الدروبي بالمعالم المحيطة واتجاه التصوير",
+      "scope": "حمص · دار عبد الحميد الدروبي · محيط السرايا",
+      "summary": "ينسب تعليق منشور صورة للقصر إلى رحلة أوبنهايم ويؤرخها سنة ١٨٩٩. ويسمي جسر الساقية وموضع حديقة السرايا ضمن تفسيره للمشهد.",
+      "related": [
+        "droubi-palace-and-municipality",
+        "abdulhamid-droubi-canal-maintenance-and-water-plan"
+      ],
+      "focus": "ما رقم حفظ اللقطة في مجموعة أوبنهايم، وأين يضع مخطط مبكر الجسر والسرايا بالنسبة للقصر؟",
+      "question": "abdulhamid-droubi-palace-oppenheim-1899-photo-viewpoint-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "attribution",
+          "title": "نسبة الصورة وتاريخ تداول التعليق",
+          "text": "تنسب صفحة نشرت سنة ٢٠١٧ اللقطة إلى أوبنهايم وتصفها بصورة لقصر عبد الحميد باشا الدروبي سنة ١٨٩٩. ويتطلب توثيق النسبة رقم اللوح في مجموعة المصور.",
+          "grade": "single",
+          "refs": [
+            "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+            "arachne-dainst-oppenheim-photo-collection-finding-aid"
+          ]
+        },
+        {
+          "id": "view",
+          "title": "اتجاه التصوير المقترح عند موضع الساعة الجديدة",
+          "text": "يقترح نص البطاقة موضع الساعة الجديدة نقطةً تُقاس منها جهة الالتقاط إلى موضع مجمع البلازا، ويورد السرايا على يسار الناظر. ويصل الوصف المعماري المنشور بين مجمع البلازا وموضع القصر التاريخي.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+            "droubi-palace-architecture"
+          ]
+        },
+        {
+          "id": "negative",
+          "title": "مطابقة القصر مع لوحة مجموعة أوبنهايم",
+          "text": "يحتاج تثبيت الاتجاه إلى تقاطع قرينتَين على الأقل في مخطط مؤرخ، وتحتاج نسبة القصر إلى رقم اللوح وتعليق مجموعة المصور.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+            "arachne-dainst-oppenheim-photo-collection-finding-aid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-forty-martyrs-clock-1921-arrival-and-1923-tower-inscription",
+      "title": "وصول آلية ساعة الأربعين شهيدًا ونقش برجها في بستان الديوان",
+      "axis": "institutions",
+      "also": [],
+      "period": "mandate",
+      "topic": "الفصل بين تاريخ وصول الآلية وتاريخ تشييد البرج بحسب الخبر",
+      "scope": "حمص · كاتدرائية الأربعين شهيدًا · حي بستان الديوان",
+      "summary": "تنقل قراءة للساعة تاريخ وصول آليتها إلى بيروت، وتذكر سنة لاكتمال البرج ونقشًا على الواجهة الغربية.",
+      "related": [
+        "homs-ghassania-clock-donation-and-mechanism"
+      ],
+      "focus": "ماذا يثبت نص النقش في واجهة البرج عن اكتمال البناء أو بدء العمل؟",
+      "question": "homs-forty-martyrs-clock-1921-arrival-and-1923-tower-inscription-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "arrival",
+          "title": "محطة بيروت في قيد وصول الآلية",
+          "text": "ينسب التحقيق إلى كتاب «زفرات القلوب» ذكر وصول الآلية إلى بيروت في ١٢ تشرين الثاني ١٩٢١، ويأتي ذكر سليم نسطا في متابعة خبر التبرع.",
+          "grade": "single",
+          "refs": [
+            "ouruba-155307-homs-forty-martyrs-tower-clock-inscription"
+          ]
+        },
+        {
+          "id": "tower",
+          "title": "سنة اكتمال البرج وموضع النقش",
+          "text": "يؤرخ التحقيق اكتمال البرج بسنة ١٩٢٣، ويضع نقشًا شعريًا ليوسف شاهين في واجهته الغربية. يتيح ذلك طلب صورة للواجهة لمطابقة النص.",
+          "grade": "single",
+          "refs": [
+            "ouruba-155307-homs-forty-martyrs-tower-clock-inscription"
+          ]
+        },
+        {
+          "id": "firstuse",
+          "title": "تاريخ بدء عمل الساعة بعد التركيب",
+          "text": "يوجه تاريخ الوصول والنقش البحث إلى مرحلتَي الاستلام والبناء. ويتطلب تحديد بدء التشغيل قيد تدشين أو وصفًا عيانيًا مؤرخًا للفترة.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-155307-homs-forty-martyrs-tower-clock-inscription",
+            "ouruba-homs-ghassania-school-clock-1921-restoration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload",
+      "title": "لوحا حمص الجويان ٢١٥٢٩ و٢١٥٣٢ بين تأريخ اللقطة وإتاحة الملف",
+      "axis": "memory",
+      "also": [],
+      "period": "mandate",
+      "topic": "تثبيت تاريخ اللقطتين قبل مقارنة جهتي النظر",
+      "scope": "حمص · مجموعة التصوير الجوي للمعهد الفرنسي للشرق الأدنى",
+      "summary": "تسجل البطاقتان صورتي طيران مائلتين التقطتا في أيار ١٩٣٢ و١٩٣٣، مع تاريخ مستقل لرفع كل ملف سنة ٢٠٢٠.",
+      "related": [
+        "homs-field-and-road-edges-ifpo-21543-1930",
+        "homs-rail-approach-and-open-ground-ifpo-21545-1930"
+      ],
+      "focus": "ما المعالم الثابتة التي تسمح بتعيين موقعَي نظر الطائرة في اللوحين؟",
+      "question": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "date",
+          "title": "يوم الالتقاط لكل لوحة",
+          "text": "يضع الفهرس ٢١ أيار ١٩٣٢ للوح ٢١٥٢٩ و١٠ أيار ١٩٣٣ للوح ٢١٥٣٢. ويعطيهما الوصف العام نفسه لمدينة حمص ونوع اللقطة المائلة.",
+          "grade": "original",
+          "refs": [
+            "ifpo-21529-homs-oblique-aerial-21may1932",
+            "ifpo-21532-homs-oblique-aerial-10may1933"
+          ]
+        },
+        {
+          "id": "access",
+          "title": "رفع اللوحين وقراءة حافتيهما",
+          "text": "تورد البطاقتان تاريخين للرفع في آذار ٢٠٢٠. ويحمل اللوح الأول كتابة تاريخ أعلى الإطار، فيما تُقرأ إشارة التاريخ أسفل الثاني، وتظهر في زاويته العليا حافة جناح الطائرة.",
+          "grade": "original",
+          "refs": [
+            "ifpo-21529-homs-oblique-aerial-21may1932",
+            "ifpo-21532-homs-oblique-aerial-10may1933"
+          ]
+        },
+        {
+          "id": "registration",
+          "title": "مطابقة جهتي التصوير قبل قياس التغير",
+          "text": "تحتاج مقابلة مواضع القلعة والأسواق إلى تعيين معالم مشتركة وتصحيح أثر زاوية التصوير في كل لوحة.",
+          "grade": "unresolved",
+          "refs": [
+            "ifpo-21529-homs-oblique-aerial-21may1932",
+            "ifpo-21532-homs-oblique-aerial-10may1933"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989",
+      "title": "فواز الأخرس وفريق نشر آب ١٩٨٩ في قسم القلب بمستشفى غاي",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "متابعة قائمة شركاء التأليف ومؤسسة النشر في سجل الأخرس",
+      "scope": "ملف الأخرس · لندن · مستشفى غاي",
+      "summary": "يرد اسم فواز الأخرس مع جون تشامبرز وسو جيفريز وغراهام جاكسون في مقالة منشورة في آب ١٩٨٩. ويظهر اسم G. Jackson بصيغته المختصرة في قيد نيسان ١٩٩١.",
+      "related": [
+        "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment",
+        "fawaz-akhras-coauthor-record-june-1985"
+      ],
+      "focus": "أي دليل لقسم القلب بمستشفى غاي يوضح صفات أعضاء فريق النشر سنة ١٩٨٩؟",
+      "question": "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "credit",
+          "title": "قائمة المؤلفين ورقم العدد",
+          "text": "تتطابق صفحة الناشر وقيد PubMed في الصفحات ١٩١–١٩٦ ومعرّف DOI. وتورد وديعة الناشر فواز الأخرس وجون تشامبرز وسو جيفريز وغراهام جاكسون بهذا الترتيب.",
+          "grade": "corroborated",
+          "refs": [
+            "pubmed-2504673-akhras-chambers-jefferies-jackson-1989",
+            "elsevier-0167527389903045-akhras-team-publisher-1989",
+            "crossref-1989-akhras-chambers-jefferies-graham-jackson"
+          ]
+        },
+        {
+          "id": "department",
+          "title": "قسم القلب في قيدين",
+          "text": "يعطي PubMed قسم أمراض القلب في مستشفى غاي في مادة ١٩٨٩. ويعود اسم القسم في قيد نيسان ١٩٩١، حيث ورد اسم المؤلف الثاني بصيغة G. Jackson.",
+          "grade": "corroborated",
+          "refs": [
+            "pubmed-2504673-akhras-chambers-jefferies-jackson-1989",
+            "pubmed-1672979-akhras-jackson-april1991"
+          ]
+        },
+        {
+          "id": "titles",
+          "title": "تاريخ الصفات المؤسسية لكل باحث",
+          "text": "يساعد قيد التأليف في تعيين الشركاء والمؤسسة. ويحتاج تاريخ تعيين كل باحث وصفته إلى دليل مستقل للقسم أو سجل نشر مؤسسي.",
+          "grade": "unresolved",
+          "refs": [
+            "pubmed-2504673-akhras-chambers-jefferies-jackson-1989",
+            "elsevier-0167527389903045-akhras-team-publisher-1989"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-schiller-citadel-and-covered-market-photography-2005",
+      "title": "القلعة والسوق المسقوف في رواية المصور نوربرت شيلر عن زيارة ٢٠٠٥",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين زمن زيارة المصور ومسارها وبيانات صورها",
+      "scope": "حمص · تل القلعة · السوق القديم",
+      "summary": "استعاد نوربرت شيلر صعوده إلى القلعة وتصويره أحياء حمص في أيلول ٢٠٠٥. وتحدد شهادته زمن الزيارة ووضع الإضاءة وحركة السوق عند المساء.",
+      "related": [
+        "homs-awm-market-c1918-h02559-and-b03269-catalogue",
+        "homs-citadel-basalt-and-limestone",
+        "homs-citadel-hill-two-documented-photo-viewpoints",
+        "homs-covered-market-evening-visits-schiller-and-ramadan-2026"
+      ],
+      "focus": "أي قائمة من المعرض تعيّن موضع كل لقطة على خط سير المصور؟",
+      "question": "homs-schiller-citadel-and-covered-market-photography-2005-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "visit",
+          "title": "وقت زيارة المدينة ونقطة النظر",
+          "text": "يؤرخ شيلر زيارته إلى أيلول ٢٠٠٥ ويصف وصوله بعد الظهر وصعوده تل القلعة. ويربط في معرضه وصف بقايا القلعة بصورة منسوبة إليه.",
+          "grade": "original",
+          "refs": [
+            "photorientalist-schiller-homs-citadel-and-old-souk-2005"
+          ]
+        },
+        {
+          "id": "souk",
+          "title": "دخول السوق عند انكسار حر النهار",
+          "text": "يصف المصور عودة الحركة إلى السوق المسقوف مع انكسار حر النهار، ويسجل استمرار جولة التصوير حتى حلول الظلام. تحمل الشهادة وصف زيارة واحدة.",
+          "grade": "original",
+          "refs": [
+            "photorientalist-schiller-homs-citadel-and-old-souk-2005"
+          ]
+        },
+        {
+          "id": "list",
+          "title": "أرقام اللقطات وترتيبها على المسار",
+          "text": "تعطي الرواية ترتيبًا تقريبيًا بين القلعة والمركز. ويحتاج تعيين ترتيب كل إطار وزاوية الالتقاط إلى بيانات مجموعة المصور.",
+          "grade": "unresolved",
+          "refs": [
+            "photorientalist-schiller-homs-citadel-and-old-souk-2005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-citadel-hill-two-documented-photo-viewpoints",
+      "title": "تل القلعة في صورتين منشورتين لنوربرت شيلر ومروى الصابوني",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "مقابلة جهة النظر من التل بجهة النظر نحوه",
+      "scope": "حمص · تل القلعة ومحيط الطريق",
+      "summary": "يحدد شيلر نقطة نظر على تل القلعة. ويسمي تعليق صورة الصابوني التل في خلفية مشهد يشمل الطريق والبناء الحجري القريب.",
+      "related": [
+        "homs-schiller-citadel-and-covered-market-photography-2005",
+        "homs-citadel-summit-footprints-1945-and-later-excavation"
+      ],
+      "focus": "أين وقف المصوران بحسب موضع الطريق وبقايا السور الظاهرة؟",
+      "question": "homs-citadel-hill-two-documented-photo-viewpoints-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "crest",
+          "title": "الرؤية من أعالي التل في معرض شيلر",
+          "text": "يصف المصور مشهدًا واسعًا من الأعلى، وينسب إلى جولته صورة لبقايا القلعة وتخومها. ترجع مشاهدة التل في شهادته إلى زيارة أيلول ٢٠٠٥.",
+          "grade": "original",
+          "refs": [
+            "photorientalist-schiller-homs-citadel-and-old-souk-2005"
+          ]
+        },
+        {
+          "id": "base",
+          "title": "مشهد التل من الطريق في الشكل ١١٫٤ب",
+          "text": "يُظهر الشكل التل خلف بناء حجري في مقدمة اللقطة، ويسميه تعليق الفصل ويصف ما يبدو من حال المنشآت عند النشر.",
+          "grade": "original",
+          "refs": [
+            "getty-old-homs-emesa-orontes"
+          ]
+        },
+        {
+          "id": "view",
+          "title": "تعيين نقاط الوقوف على الخريطة",
+          "text": "يحتاج تحويل الوصفين إلى جهتين محددتين إلى مقابلة امتداد الطريق الظاهر واستعمال معلمين ثابتين في الأفق والواجهة.",
+          "grade": "unresolved",
+          "refs": [
+            "getty-old-homs-emesa-orontes",
+            "photorientalist-schiller-homs-citadel-and-old-souk-2005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-new-clock-square-commemorations-and-street-naming-2025-2026",
+      "title": "ساحة الساعة الجديدة في تغطيتَي نيسان ٢٠٢٥ و٢٠٢٦",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة موضعي الحفل والشارع في تسمية الساحة وذاكرة المدينة",
+      "scope": "حمص · ساحة الساعة الجديدة · شارع عبد المنعم رياض",
+      "summary": "يضع خبرا الذكرى السنوية الحفل في ساحة الساعة الجديدة. ويذكر خبر ٢٠٢٦ إعلان اسم شارع ١٨ نيسان في سياق الحفل.",
+      "related": [
+        "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden",
+        "homs-1932-old-clock-serail-corner-map-match",
+        "clock-square-memory"
+      ],
+      "focus": "أين نُشر قرار تسمية شارع ١٨ نيسان، وأي مقطع من الشارع يعيّنه؟",
+      "question": "homs-new-clock-square-commemorations-and-street-naming-2025-2026-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "2025",
+          "title": "موضع إحياء الذكرى في نيسان ٢٠٢٥",
+          "text": "يحدد خبر ١٨ نيسان ساحة الساعة الجديدة مكانًا لإحياء الذكرى ويورد اسم ساحة الحرية. وتذكر شهادة مضمّنة أسماء الدبلان والسرايا والساعة القديمة في وصف الحدث السابق.",
+          "grade": "single",
+          "refs": [
+            "sana-2209220-homs-clock-square-commemoration-2025"
+          ]
+        },
+        {
+          "id": "2026",
+          "title": "الحفل وإعلان اسم شارع في تغطية السنة التالية",
+          "text": "يؤرخ خبر ١٩ نيسان نشر التغطية لحفل جرى يوم السبت. ويربط إعلان اسم شارع ١٨ نيسان بشارع عبد المنعم رياض في سياق قراءة الذاكرة المكانية.",
+          "grade": "single",
+          "refs": [
+            "sana-2311371-homs-clock-square-anniversary-and-street-announcement-2026"
+          ]
+        },
+        {
+          "id": "gazette",
+          "title": "وثيقة التسمية وتاريخ نفاذها",
+          "text": "يسجل النص الصحفي صدور الإعلان أثناء الحفل. ويحتاج توثيق أول استعمال رسمي للاسم إلى قرار التسمية ولوحة شارع مؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2311371-homs-clock-square-anniversary-and-street-announcement-2026",
+            "sana-2209220-homs-clock-square-commemoration-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-raghadan-hotel-quwatli-faisal-corner-building-record",
+      "title": "فندق قصر رغدان عند تقاطع القوتلي والملك فيصل",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "تعيين التقاطع وأقدم وصف متاح لتحول قطعة البناء",
+      "scope": "حمص · ساحة الشهداء · سوق الناعورة",
+      "summary": "يضع التحقيق الفندق عند تقاطع القوتلي والملك فيصل، ويقرأ تعليق صورة الساحة المبكرة الموضع نفسه في سياق واجهتين للحوانيت السابقتين.",
+      "related": [
+        "homs-five-roads-fountain-droubi",
+        "homs-naoura-market-built-transition",
+        "homs-naoura-insurance-building-photo-and-commercial-corner",
+        "homs-chamber-of-commerce-establishment-and-naoura-address"
+      ],
+      "focus": "أين تظهر رخصة قصر رغدان أو ورقة إفراز العقار عند تقاطع الشارعين؟",
+      "question": "homs-raghadan-hotel-quwatli-faisal-corner-building-record-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "corner",
+          "title": "اسم الشارعين في خبر المبنى",
+          "text": "يضع التحقيق قصر رغدان عند تقاطع القوتلي والملك فيصل في ساحة الشهداء ويؤرخه إلى ١٩٣١. يعرفه الشاهد الصحفي بوظيفته الفندقية ضمن أبنية السوق.",
+          "grade": "single",
+          "refs": [
+            "zaman-133755-raghadan-hotel-location-and-dated-history",
+            "thawra-461405-homs-raghadan-hotel-architectural-memory"
+          ]
+        },
+        {
+          "id": "plot",
+          "title": "صورة البركة في قراءة الموضع السابق",
+          "text": "يشير شارح الصورة المبكرة إلى واجهتَي محلين في المساحة المنسوبة لاحقًا إلى الفندق. تبقى المطابقة على مستوى الموضع المقترح إلى حين معاينة سجل الإفراز.",
+          "grade": "single",
+          "refs": [
+            "alraafed-homs-five-roads-basin"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "تحديد حدود العقار وترخيص الفندق",
+          "text": "يتطلب التحقق من تاريخ البناء وتاريخ استقبال النزلاء وثيقتين قابلتين للتعيين، مثل رخصة البناء ودليل فندقي مصور مؤرخ.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-133755-raghadan-hotel-location-and-dated-history",
+            "alraafed-homs-five-roads-basin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-dablan-frontages-painted-count-and-citywide-plan-2025",
+      "title": "واجهات محال الدبلان في تقرير أيلول ٢٠٢٥ عن أعمال مركز حمص",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين عدد الواجهات في الشارع وصلته بالنطاق الأوسع لخطة المدينة",
+      "scope": "حمص · الدبلان · المحاور التجارية",
+      "summary": "يفصل تقرير أيلول عدد واجهات الدبلان المطلية حتى وقت النشر عن هدف المرحلة الأولى على مستوى محاور التجارة في حمص، ويعين الألوان المستخدمة.",
+      "related": [
+        "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden",
+        "homs-heritage-markets-technical-studies-and-cleaning-milestones",
+        "homs-dablan-naoura-heritage-market-commercial-outreach-feb2026"
+      ],
+      "focus": "أي سجل يبين مواقع واجهات الدبلان المشمولة عند إعلان رقم المئتين؟",
+      "question": "homs-dablan-frontages-painted-count-and-citywide-plan-2025-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "street",
+          "title": "واجهات الدبلان التي أُنجز طلاؤها",
+          "text": "ذكرت مديرة جمالية المدينة نحو مئتي واجهة في الدبلان عند النشر. وخص التصريح ١٢٠٠ واجهة بمستهدف المرحلة الأولى عبر المحاور التجارية.",
+          "grade": "single",
+          "refs": [
+            "sana-2294779-homs-dablan-shopfront-painting-sept2025"
+          ]
+        },
+        {
+          "id": "materials",
+          "title": "الألوان والعناصر المرتبطة بالواجهات",
+          "text": "يسمي الخبر اللونين البازلتي والرملي ويضع توحيد المظلات واللوحات في سياق التصميم، ويذكر أن الطلاء كان يُنفذ خلال ساعات الليل.",
+          "grade": "single",
+          "refs": [
+            "sana-2294779-homs-dablan-shopfront-painting-sept2025"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "تعيين بدايتي نطاق العمل ونهايته",
+          "text": "تتطلب مقابلة عدد الواجهات بتتابع الأبنية سجل قطع أو صور استلام تحمل عناوين واضحة لكل قطاع.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2294779-homs-dablan-shopfront-painting-sept2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-naoura-insurance-building-photo-and-commercial-corner",
+      "title": "مبنى التأمين وواجهات سوق الناعورة في الشكل ١١٫١٠",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين مواضع محددة في السوق عبر تعليقات صور عمرانية منشورة",
+      "scope": "حمص · سوق الناعورة · مبنى التأمين",
+      "summary": "يعرض فصل مروى الصابوني صورة لمبنى التأمين وصورة أخرى لمقطع من تجارة سوق الناعورة. ويعيد ربط التسميتين بالسياق العمراني للحي.",
+      "related": [
+        "homs-naoura-market-built-transition",
+        "homs-raghadan-hotel-quwatli-faisal-corner-building-record",
+        "homs-heritage-markets-technical-studies-and-cleaning-milestones"
+      ],
+      "focus": "أي مخطط يعيّن مبنى التأمين والكتلة ذات الواجهات الظاهرة في الشكل ١١٫١٠ج؟",
+      "question": "homs-naoura-insurance-building-photo-and-commercial-corner-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "complex",
+          "title": "مبنى التأمين في تعليق صورة الناعورة",
+          "text": "يسمي الشكل ١١٫١٠ب مبنى التأمين ويورد إنشاء المجمع في سياق تغيّر قسم من الحي التاريخي.",
+          "grade": "original",
+          "refs": [
+            "getty-old-homs-emesa-orontes"
+          ]
+        },
+        {
+          "id": "corner",
+          "title": "واجهات الطوابق العلوية والمحلات في المشهد المجاور",
+          "text": "يربط تعليق الشكل ١١٫١٠ج الأبنية ذات الطابع الفرنسي بالمكاتب والحوانيت. وتحفظ الدراسة لكل صورة وصف الموضع الذي أعطاه تعليقها.",
+          "grade": "original",
+          "refs": [
+            "getty-old-homs-emesa-orontes"
+          ]
+        },
+        {
+          "id": "block",
+          "title": "الكتل المبينة في المخططات العقارية",
+          "text": "لا يتيح التعليق وحده ترقيم الأبنية أو ضبط تاريخ تغيير كل واجهة. ويحتاج ضبط الطريق والكتلة إلى مخطط للناعورة وصورة من زاوية مقابلة.",
+          "grade": "unresolved",
+          "refs": [
+            "getty-old-homs-emesa-orontes",
+            "zaman-133755-raghadan-hotel-location-and-dated-history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muhammad-naif-droubi-homs-market-participant-february-2026",
+      "title": "محمد نايف الدروبي في تصريح مشارك بجولة أسواق حمص",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين الاسم والصفة اللذين يعطيهما الخبر في سياق نشاط تجاري",
+      "scope": "حمص · الأسواق التراثية والناعورة والدبلان",
+      "summary": "يذكر خبر سانا محمد نايف الدروبي بصفة أحد المشاركين في فعالية أسواق حمص في شباط ٢٠٢٦. وتعين التغطية مواضع الفعالية وتوضح صفة ورود الاسم.",
+      "related": [
+        "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026",
+        "homs-central-wholesale-market-delivery-windows-and-service-needs-2026",
+        "homs-dablan-naoura-heritage-market-commercial-outreach-feb2026"
+      ],
+      "focus": "هل يرد محمد نايف الدروبي في دليل مهني علني يحدد الصفة أو جهة العمل؟",
+      "question": "muhammad-naif-droubi-homs-market-participant-february-2026-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "credit",
+          "title": "الاسم والصفة في الخبر",
+          "text": "يورد قيد سانا اسم محمد نايف الدروبي بصفة مشارك. وينسب إليه رأيًا عن سهولة التعامل بالعملة في البيع والشراء.",
+          "grade": "single",
+          "refs": [
+            "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+          ]
+        },
+        {
+          "id": "setting",
+          "title": "أسواق الفعالية ومسارها العام",
+          "text": "تذكر التغطية الأسواق التراثية والناعورة والدبلان. ويُحفظ قيد المشارك ضمن الفعالية التي سمّاها المصدر مع تحديد تاريخ الخبر.",
+          "grade": "single",
+          "refs": [
+            "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+          ]
+        },
+        {
+          "id": "profile",
+          "title": "تعيين الصفة المهنية من وثيقة مستقلة",
+          "text": "يحتاج توسيع قيد الاسم إلى إعلان مهني أو سجل تجاري علني يربط الشخص بمحل أو نشاط محدد في حمص.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-qaysariya-khan-courtyard-well-and-small-door",
+      "title": "بئر خان القيصرية وفناؤه وبابه الصغير في الوصف المعماري",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ottoman",
+      "topic": "قراءة عناصر الخان وفصل وصفها عن تأريخ كل طبقة",
+      "scope": "حمص · الأسواق القديمة · خان القيصرية",
+      "summary": "يصف خبر مشروع الترميم فناء الخان وبئره والأروقة والمدخل، وتثبت جولة لاحقة استمرار اسم الخان في فهرسة مسارات التراث.",
+      "related": [
+        "homs-naoura-market-built-transition"
+      ],
+      "focus": "أي مخطط ترميم مرقّم يعيّن البئر والبحرة ومقاطع الأروقة؟",
+      "question": "homs-qaysariya-khan-courtyard-well-and-small-door-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "court",
+          "title": "موقع البحرة والبئر في توزيع الخان",
+          "text": "يصف التقرير فسحة تتوسطها بحرة، ويورد وجود بئر وأربعة أروقة وطابقين. يرتبط الوصف بالمخطط الذي يلزم لتعيين مواقع الفتحات ومناسيبها.",
+          "grade": "single",
+          "refs": [
+            "thawra-394156-qaysariya-khan-courtyard-well-and-entrance"
+          ]
+        },
+        {
+          "id": "entrance",
+          "title": "الباب الكبير والفتحة المسماة الخوخة",
+          "text": "يفصل وصف الخان بين الباب الكبير والفتحة الصغيرة في وسطه. ويذكر استخدام الحجر البازلتي والعقود في الطابق الأرضي.",
+          "grade": "single",
+          "refs": [
+            "thawra-394156-qaysariya-khan-courtyard-well-and-entrance"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "تثبيت طبقات البناء وصيغ اسم الخان",
+          "text": "يستعمل خبر الترميم القيصرية وخبر الجولة القيسارية. يحتاج تأريخ البناء والبئر والباب إلى مخطط رفع مؤرخ وصور واضحة تبين أجزاء الموقع.",
+          "grade": "unresolved",
+          "refs": [
+            "thawra-394156-qaysariya-khan-courtyard-well-and-entrance",
+            "sana-2304154-homs-heritage-walk-baths-and-khans-oct2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mimmas-dik-al-jinn-orontes-bed-clearance-2026",
+      "title": "مجرى العاصي عند الميماس وديك الجن في تقريري التعزيل",
+      "axis": "water",
+      "also": [],
+      "period": "recent",
+      "topic": "ربط تاريخَي نشر العمل بمواضع المجرى ووظيفته",
+      "scope": "حمص · الميماس وديك الجن · بساتين العاصي",
+      "summary": "تسمي سانا منطقتَي الميماس وديك الجن في متابعة التعزيل، وتوسّع تغطية العروبة وصف الأعمال لتشمل تدعيم جوانب المجرى.",
+      "related": [
+        "homs-zita-ain-tannour-2026-adduction-announcement-to-service",
+        "homs-watermill-1930s-unece-caption-and-location-question",
+        "homs-qattina-lake-registered-fishing-and-inflow-reports-2026"
+      ],
+      "focus": "أين تبدأ المقاطع التي شملها التعزيل والتدعيم وأين تنتهي في سجل الموارد المائية؟",
+      "question": "homs-mimmas-dik-al-jinn-orontes-bed-clearance-2026-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "places",
+          "title": "مقطعان مسميان في خبر تشرين الثاني",
+          "text": "يصف الخبر إزالة أعشاب وترسبات وعوائق في منطقة الميماس وديك الجن قبل الموسم المطري. ويعين المجرى الذي توضع فيه الأعمال.",
+          "grade": "single",
+          "refs": [
+            "sana-2624128-orontes-clearance-mimmas-dik-al-jinn-nov2026"
+          ]
+        },
+        {
+          "id": "banks",
+          "title": "جوانب المجرى في متابعة كانون الأول",
+          "text": "يضم تقرير العروبة تدعيم الجوانب في عرضه للأعمال. ويقرأ الخبر في ضوء وصف المجرى والبساتين المجاورة في تاريخ النشر.",
+          "grade": "single",
+          "refs": [
+            "ouruba-157587-orontes-clearance-and-bank-support-homs-dec2026"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "مواضع التنفيذ على خريطة خدمة البساتين",
+          "text": "تحتاج معرفة طول المقاطع وصفة إنجازها إلى مخطط عمل وبيان استلام. يسمّي الخبران حيز العمل على مستوى المواقع المذكورة فيهما.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2624128-orontes-clearance-mimmas-dik-al-jinn-nov2026",
+            "ouruba-157587-orontes-clearance-and-bank-support-homs-dec2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-qattina-lake-registered-fishing-and-inflow-reports-2026",
+      "title": "قطينة في تقريري الصيد والغزارة المائية سنة ٢٠٢٦",
+      "axis": "water",
+      "also": [],
+      "period": "recent",
+      "topic": "تحديد نطاق إحصاء الصيد والحدود المكانية للملاحظات عن الماء",
+      "scope": "ريف حمص · بحيرة قطينة وسدها",
+      "summary": "يخص تصريح حزيران قطينة بتوصيف للصيد المسجّل ضمن خبر إنتاج المحافظة، وينقل تقرير تشرين الأول متابعة مديرية البيئة لتراجع الغزارة ومصادر المنصرفات.",
+      "related": [
+        "homs-bab-suq-noria-water-route",
+        "homs-mimmas-dik-al-jinn-orontes-bed-clearance-2026"
+      ],
+      "focus": "أي كشوف منشورة تجمع غزارة الوارد ومنسوب البحيرة على تواريخ متقاربة؟",
+      "question": "homs-qattina-lake-registered-fishing-and-inflow-reports-2026-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "scope",
+          "title": "إجمالي المحافظة وقيد بحيرة قطينة",
+          "text": "ذكر فرع الهيئة العامة للثروة السمكية إنتاجًا تراكميًا من المزارع والمسطحات في محافظة حمص. وحفظ التصريح لقطينة قيدًا مستقلًا يخص اقتصار الصيد على المسجّلين لدى الفرع بحسب الخبر.",
+          "grade": "single",
+          "refs": [
+            "ouruba-149546-homs-fish-production-and-qattina-fishing-rules"
+          ]
+        },
+        {
+          "id": "flow",
+          "title": "وصف الغزارة ومصادر المنصرفات في تشرين الأول",
+          "text": "يتناول تصريح مدير البيئة تراجع الغزارة ويذكر المنصرفات الصناعية والصحية والجريان الزراعي ضمن حديثه عن أحوال البحيرة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-155265-qattina-water-flow-and-environmental-monitoring-2026"
+          ]
+        },
+        {
+          "id": "monitoring",
+          "title": "القراءات المؤرخة بحسب موضعها",
+          "text": "يحتاج قياس تغير الغزارة ومستوى البحيرة إلى سلسلة رصد بفترات معروفة وبمواضع قياس محددة. تفيد التغطية في تعيين الجهة المعنية بطلب السجل.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-149546-homs-fish-production-and-qattina-fishing-rules",
+            "ouruba-155265-qattina-water-flow-and-environmental-monitoring-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-heritage-markets-technical-studies-and-cleaning-milestones",
+      "title": "مرافق أسواق حمص في خبرَي الدراسة الفنية وبدء التنظيف",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة أثر قابلية استعمال الحوانيت في شاهدين عن مراحل العمل",
+      "scope": "حمص · الأسواق التاريخية",
+      "summary": "يصف خبر سنة ٢٠٢٤ تقدم الدراسات الفنية للأسواق. ويؤرخ تقرير نيسان ٢٠٢٥ بدء أعمال تنظيف في الأسواق الأثرية، فتتضح صفة كل تدخل في الخبرين.",
+      "related": [
+        "homs-naoura-insurance-building-photo-and-commercial-corner",
+        "homs-dablan-frontages-painted-count-and-citywide-plan-2025",
+        "homs-heritage-market-april-2025-municipal-cleaning-and-coordination",
+        "homs-covered-market-evening-visits-schiller-and-ramadan-2026"
+      ],
+      "focus": "أين نُشر جرد مؤرخ للمحلات المفتوحة بعد بدء تنظيف الممرات؟",
+      "question": "homs-heritage-markets-technical-studies-and-cleaning-milestones-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "survey",
+          "title": "العناصر التي شملتها الدراسة الفنية",
+          "text": "يعد تقرير آب الواجهات والأقواس والأرصفة وشبكات الصرف والكهرباء والنظافة ضمن نطاق الدراسة. ويصف المرحلة بأنها إنجاز الجزء الأكبر من التحضير الفني.",
+          "grade": "single",
+          "refs": [
+            "syriatimes-2024-homs-heritage-market-technical-studies"
+          ]
+        },
+        {
+          "id": "cleaning",
+          "title": "التنظيف في خبر التنفيذ",
+          "text": "يؤرخ خبر ١٠ نيسان بدء التنظيف في الأسواق الأثرية. ويحدد التقرير عمل التنظيف بوصفه تدخلًا وظيفيًا يمس حركة الزوار والوصول إلى المحلات.",
+          "grade": "single",
+          "refs": [
+            "sana-2206328-homs-historic-market-cleaning-april2025"
+          ]
+        },
+        {
+          "id": "outcome",
+          "title": "وضع المحال بعد التدخل",
+          "text": "يحتاج إثبات عدد الحوانيت المفتوحة في كل ممر إلى سجل مؤرخ لوضع المحلات. ويمكن مقارنته بعناصر المواصفات التي عيّنتها الدراسة الفنية.",
+          "grade": "unresolved",
+          "refs": [
+            "syriatimes-2024-homs-heritage-market-technical-studies",
+            "sana-2206328-homs-historic-market-cleaning-april2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-dablan-naoura-heritage-market-commercial-outreach-feb2026",
+      "title": "الدبلان والناعورة والأسواق التراثية في جولة شباط ٢٠٢٦ التجارية",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين مسار الفعالية وربطه بشواهد استعمال المحاور التجارية",
+      "scope": "حمص · أسواق الوسط والناعورة والدبلان",
+      "summary": "يعين التقرير ثلاثة مواضع لجولة شباط التجارية، ويورد مناسبة متزامنة في مدينة المعارض. وتفصل الدراسة بين مسار الأسواق وموقع معرض التسوق في الوعر.",
+      "related": [
+        "homs-dablan-frontages-painted-count-and-citywide-plan-2025",
+        "muhammad-naif-droubi-homs-market-participant-february-2026"
+      ],
+      "focus": "هل توجد خريطة لجولات الغرفة تُعيّن الأسواق الفرعية أو المحال التي تناولها النشاط؟",
+      "question": "homs-dablan-naoura-heritage-market-commercial-outreach-feb2026-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "route",
+          "title": "مسار الأسواق الذي تسميه سانا",
+          "text": "يسمي خبر ٧ شباط الأسواق التراثية والناعورة والدبلان في وصف إطلاق الفعالية. ويربط التصريح المسار بأعمال تعريف المتعاملين في الأسواق.",
+          "grade": "single",
+          "refs": [
+            "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+          ]
+        },
+        {
+          "id": "parallel",
+          "title": "موقع معرض التسوق بالتزامن مع الجولة",
+          "text": "يضع الخبر معرض «أهلًا رمضان» في مدينة المعارض بالوعر، ضمن الأحداث المتزامنة مع الجولة. وتبقى مواقع وسط المدينة موثقة بتسمياتها في الخبر.",
+          "grade": "single",
+          "refs": [
+            "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+          ]
+        },
+        {
+          "id": "ledger",
+          "title": "نطاق المحال التي تناولتها الجولة",
+          "text": "يسجل التقرير مواقع المحاور. ويحتاج تعيين المحال المشاركة أو تغير ساعات العمل في كل محور إلى بيان تفصيلي أو قوائم تاريخية منشورة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-chamber-of-commerce-establishment-and-naoura-address",
+      "title": "غرفة تجارة حمص بين سنة التأسيس وعنوانها في الناعورة",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط صفة التاريخ وعنوان الغرفة بحسب السجل المؤسسي",
+      "scope": "حمص · سوق الناعورة · شارع أبي العوف",
+      "summary": "يضع دليل اتحاد الغرف سنة ١٩٢٨ تحت التأسيس ويسمي سوق الناعورة عنوانًا. وتذكر رواية عمرانية تدشين الغرفة في سياق أعمال وسط المدينة مطلع الثلاثينيات.",
+      "related": [
+        "homs-raghadan-hotel-quwatli-faisal-corner-building-record",
+        "homs-naoura-market-built-transition"
+      ],
+      "focus": "أي وثيقة تؤرخ افتتاح مقر غرفة التجارة في سوق الناعورة وتعيّن عنوان مقرها الأول؟",
+      "question": "homs-chamber-of-commerce-establishment-and-naoura-address-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "record",
+          "title": "سنة التأسيس في دليل الاتحاد",
+          "text": "يرد رقم ١٩٢٨ في خانة سنة تأسيس الغرفة، ويعين الدليل عنوانها الحاضر في شارع أبي العوف بسوق الناعورة.",
+          "grade": "original",
+          "refs": [
+            "fedcommsyr-homs-chamber-register-and-abu-al-ouf-address"
+          ]
+        },
+        {
+          "id": "other",
+          "title": "تدشين الغرفة في سياق وصف أبنية المركز",
+          "text": "يذكر تحقيق قصر رغدان تدشين غرفة التجارة في سياق أعمال وسط المدينة مطلع الثلاثينيات. يختلف حقل التأسيس المؤسسي عن تاريخ استعمال مبنى بعينه.",
+          "grade": "single",
+          "refs": [
+            "zaman-133755-raghadan-hotel-location-and-dated-history",
+            "fedcommsyr-homs-chamber-register-and-abu-al-ouf-address"
+          ]
+        },
+        {
+          "id": "building",
+          "title": "المقرات السابقة وتاريخ الانتقال إلى الناعورة",
+          "text": "يتطلب تعيين تاريخ افتتاح المقر في الناعورة محضرًا أو إعلانًا يذكر عنوان المبنى، مع مقابلة دفاتر الغرفة بحسب سنوات النشر.",
+          "grade": "unresolved",
+          "refs": [
+            "fedcommsyr-homs-chamber-register-and-abu-al-ouf-address",
+            "zaman-133755-raghadan-hotel-location-and-dated-history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-heritage-market-april-2025-municipal-cleaning-and-coordination",
+      "title": "الجهات المشاركة في تنظيف الأسواق الأثرية في نيسان ٢٠٢٥",
+      "axis": "administration",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين صفة كل جهة في الخبر وتمييز التنسيق من التنفيذ",
+      "scope": "حمص · مجلس المدينة ولجنة تنمية الأسواق الأثرية",
+      "summary": "يسمي خبر نيسان مجلس المدينة وبرنامج الأمم المتحدة الإنمائي وجهات المشاركة والإشراف. ويعرض خبر متصل أعمال التنسيق الحضري في الأسواق.",
+      "related": [
+        "homs-heritage-markets-technical-studies-and-cleaning-milestones",
+        "homs-mobile-bazaar-decisions-and-deadlines"
+      ],
+      "focus": "ما الممرات التي يعيّنها محضر استلام الحملة وما تاريخ انتهاء التنظيف فيها؟",
+      "question": "homs-heritage-market-april-2025-municipal-cleaning-and-coordination-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "assignment",
+          "title": "التعاون والإشراف في إعلان بدء العمل",
+          "text": "يذكر المصدر مجلس المدينة وبرنامج الأمم المتحدة الإنمائي في إطار التعاون، ويسند الإشراف إلى لجنة تنمية الأسواق الأثرية. كما يسمي مديرية الأوقاف ومؤسسة إي كلين ضمن المشاركين.",
+          "grade": "original",
+          "refs": [
+            "sana-2206328-homs-historic-market-cleaning-april2025"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "موضع التنظيف في إدارة المرافق",
+          "text": "يخصص خبر بدء الحملة أحد محاورها لتنظيف منطقة السوق. ويسجل خبر الدراسة الفنية النظافة إلى جانب شبكات الكهرباء والصرف والأرصفة والواجهات.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-2206328-homs-historic-market-cleaning-april2025",
+            "syriatimes-2024-homs-heritage-market-technical-studies"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "محضر تسليم أعمال كل جهة",
+          "text": "يتطلب حصر الممرات المسلّمة وتاريخ استلامها بيانًا ينسب كل مهمة إلى منفذها وموقعها في السوق.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-2206328-homs-historic-market-cleaning-april2025",
+            "syriatimes-2024-homs-heritage-market-technical-studies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-covered-market-evening-visits-schiller-and-ramadan-2026",
+      "title": "زيارة السوق المسقوف مساءً في روايتَي أيلول ٢٠٠٥ ورمضان ٢٠٢٦",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة استعمال الأروقة بعد انكسار حر النهار وحول وقت الإفطار",
+      "scope": "حمص · السوق المسقوف",
+      "summary": "يصف مصور زار السوق سنة ٢٠٠٥ حركة بعد انكسار الحر، وتتابع جولة ٢٠٢٦ تجول زوار وأسر بعد الإفطار في رمضان.",
+      "related": [
+        "homs-schiller-citadel-and-covered-market-photography-2005",
+        "homs-heritage-markets-technical-studies-and-cleaning-milestones"
+      ],
+      "focus": "أي إعلانات مؤرخة تعين ساعات الفتح المسائي في السوق خلال أسابيع أخرى؟",
+      "question": "homs-covered-market-evening-visits-schiller-and-ramadan-2026-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "visit",
+          "title": "المساء في زيارة المصوّر سنة ٢٠٠٥",
+          "text": "يربط شيلر حركة السوق بانخفاض حرارة النهار في أيلول. ويخص الوصف الفترة التي أمضاها وسط المدينة في زيارته.",
+          "grade": "original",
+          "refs": [
+            "photorientalist-schiller-homs-citadel-and-old-souk-2005"
+          ]
+        },
+        {
+          "id": "ramadan",
+          "title": "التجول وفتح المحال بعد الإفطار",
+          "text": "تصف جولة آذار ٢٠٢٦ تجول الأسر والشراء في الأروقة، وتنقل أن عددًا من التجار أطالوا أوقات الفتح إلى المساء خلال الشهر.",
+          "grade": "single",
+          "refs": [
+            "sana-2420026-homs-covered-market-ramadan-evenings-2026"
+          ]
+        },
+        {
+          "id": "calendar",
+          "title": "تواتر السهر التجاري في الأسابيع المختلفة",
+          "text": "يتعلق الوصفان بموعدين وسياقين مختلفين. يحتاج تعيين مواعيد العمل المتكررة إلى مقارنة إعلانات المحلات أو يوميات أخرى مؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "photorientalist-schiller-homs-citadel-and-old-souk-2005",
+            "sana-2420026-homs-covered-market-ramadan-evenings-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-dababeer-garden-used-bookstalls-and-reading-walk",
+      "title": "بسطات الكتب وطرق القراءة عند حديقة الدبابير",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "تتبع استعمال سور الحديقة في شهادة عن القراءة وبيع الكتب",
+      "scope": "حمص · حديقة الدبابير عند مركز المدينة",
+      "summary": "يصف وائل السواح عرض الكتب المستعملة على سور الحديقة، ويعين محلات أخرى لبيع الكتب ضمن أحياء السوق. وتُقرأ شهادته مع بطاقة تعيّن الحديقة قرب القوتلي.",
+      "related": [
+        "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden",
+        "homs-five-roads-fountain-droubi"
+      ],
+      "focus": "ما الشواهد المصوّرة أو الصحفية التي تُظهر بسطات الكتب على السور القديم في تاريخ معين؟",
+      "question": "homs-dababeer-garden-used-bookstalls-and-reading-walk-evidence",
+      "batch": 20,
+      "edition": 49,
+      "sections": [
+        {
+          "id": "stalls",
+          "title": "الكتاب المستعمل على سور الحديقة",
+          "text": "يصف الكاتب بسطتي محمد وممدوح على طرفين من الحديقة، ويذكر تعليق بعض الكتب على القضبان وقراءة العناوين قرب السور.",
+          "grade": "original",
+          "refs": [
+            "syriatv-wael-sawah-dababeer-garden-used-bookstalls-memory"
+          ]
+        },
+        {
+          "id": "books",
+          "title": "السور والكتاب في مسار وسط المدينة",
+          "text": "تقابل الشهادة بين بسطات الحديقة وأسماء مكتبات في الأسواق، ومنها مكتبتا الوطنية وعبارة بسوق الحسبة. ويضع وصف البطاقة حديقة الدبابير قرب امتداد القوتلي.",
+          "grade": "single",
+          "refs": [
+            "syriatv-wael-sawah-dababeer-garden-used-bookstalls-memory",
+            "syrianmemories-new-clock-1967-postcard-reprint-catalogue"
+          ]
+        },
+        {
+          "id": "calendar",
+          "title": "تواريخ ظهور البسطات واختفاء السور",
+          "text": "يروي الكاتب تغيير السور في مطلع السبعينيات. وتحتاج تواريخ استعمال البسطات وموضع السور إلى صورة مؤرخة أو أخبار صادرة في وقت العمل.",
+          "grade": "unresolved",
+          "refs": [
+            "syriatv-wael-sawah-dababeer-garden-used-bookstalls-memory",
+            "syrianmemories-new-clock-1967-postcard-reprint-catalogue"
           ]
         }
       ]
@@ -72331,7 +73919,8 @@
       "refs": [
         "pubmed-1672979-akhras-jackson-april1991",
         "openalex-w2067784269-akhras-jackson-full-author-names",
-        "pubmed-1678817-davies-wannamethee-lancet-comment-1991"
+        "pubmed-1678817-davies-wannamethee-lancet-comment-1991",
+        "crossref-1991-lancet-akhras-jackson-author-initials"
       ]
     },
     {
@@ -72568,6 +74157,307 @@
       "refs": [
         "syrian-heritage-harle-71509-afqa-bath-photo",
         "warwick-williams-reed-2018-efqa-spring-rock-cut-installations"
+      ]
+    },
+    {
+      "id": "homs-awm-market-c1918-h02559-and-b03269-catalogue-evidence",
+      "title": "هل يمكن تعيين السوق أو البناء الحجري الظاهر في الصورتين على مخطط مؤرخ؟",
+      "period": "mandate",
+      "summary": "تسمي بطاقة H02559 سوق حمص، ويصف قيد B03269 بسطات إلى جوار بناء حجري تحت شجرة. يؤرخ الفهرس المشهدين تقريبًا إلى سنة ١٩١٨.",
+      "next": "مقابلة الصورتين بالحجم المتاح لدى المجموعة وصور مداخل الأسواق من زمن قريب.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awm-h02559-homs-town-market-print-c1918",
+        "awm-b03269-homs-market-stalls-under-a-tree-c1918"
+      ]
+    },
+    {
+      "id": "homs-postcard-panorama-30-may-1926-circulation-date-question-evidence",
+      "title": "أين تظهر نسخة للوجه والظهر تتيح تعيين الختم والناشر وموقع الالتقاط؟",
+      "period": "mandate",
+      "summary": "يعرض فهرس التداول بطاقة ملونة بعنوان منظر عام لحمص ويورد يومًا محددًا سنة ١٩٢٦. وتُطلب صورة ظهر البطاقة لتعيين صفة التاريخ.",
+      "next": "حصر نسخ البطاقة بالعنوان، وقراءة ظهر نسخة واضحة، ثم مقابلة معالم صورتها مع ألواح القلعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "postcard-118847-homs-general-view-date-30-may-1926",
+        "awm-homs-citadel-panorama-middle-c956194"
+      ]
+    },
+    {
+      "id": "homs-new-clock-quwatli-1967-postcard-and-dababeer-garden-evidence",
+      "title": "هل يظهر اسم الناشر أو ختم البريد على ظهر النسخة التي عُنونت بسنة ١٩٦٧؟",
+      "period": "modern",
+      "summary": "يعين وصف البطاقة الساعة الجديدة عند الطرف الغربي من شارع القوتلي ويشير إلى حديقة الدبابير. ويقدم وصف صحفي خريطة لفظية للشوارع المتصلة بالساحة.",
+      "next": "مقابلة نسخ البطاقة المنشورة بالفهارس وطلب صورة للظهر في مجموعة متاحة مجانًا.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrianmemories-new-clock-1967-postcard-reprint-catalogue",
+        "thawra-580786-homs-new-clock-approaches-and-dial-faces"
+      ]
+    },
+    {
+      "id": "homs-new-clock-construction-chronology-kurijeh-haddad-evidence",
+      "title": "أي محضر بلدي يثبت موعد إنجاز البرج، وأي إعلان يثبت يوم الافتتاح؟",
+      "period": "modern",
+      "summary": "تجتمع روايات منشورة على ذكر كرجية حداد، وتأتي السنوات فيها بصيغ متعددة. ويعدد أحد العروض وضع الأساس وبدء البناء والإتمام والافتتاح.",
+      "next": "مقابلة سجل مجلس المدينة والصحف اليومية وإعلانات الحفل بسنوات الروايات المنشورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "enab-295275-homs-new-clock-building-date-and-repair-memory",
+        "thawra-580786-homs-new-clock-approaches-and-dial-faces",
+        "elitephotoart-rami-dweiri-new-clock-construction-chronology"
+      ]
+    },
+    {
+      "id": "homs-new-clock-2025-mechanical-repairs-and-keishi-work-evidence",
+      "title": "متى اختُبرت آلية الساعة وأُعلن تشغيلها بعد تأهيل شباط ٢٠٢٥؟",
+      "period": "recent",
+      "summary": "يؤرخ خبر ٢٠ شباط بدء العمل الميكانيكي والكهربائي والأعمال المدنية للمعلم. وتضع شهادة أقدم صيانة لعبد الله كيشي في سياق خبرة الأسرة.",
+      "next": "تتبّع محاضر الصيانة ومواد التصوير المؤرخة، وإسناد كل موعد إلى المرحلة التي يصفها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2191855-homs-new-clock-rehabilitation-feb2025",
+        "enab-295275-homs-new-clock-building-date-and-repair-memory"
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-palace-oppenheim-1899-photo-viewpoint-evidence",
+      "title": "ما رقم حفظ اللقطة في مجموعة أوبنهايم، وأين يضع مخطط مبكر الجسر والسرايا بالنسبة للقصر؟",
+      "period": "ottoman",
+      "summary": "ينسب تعليق منشور صورة للقصر إلى رحلة أوبنهايم ويؤرخها سنة ١٨٩٩. ويسمي جسر الساقية وموضع حديقة السرايا ضمن تفسيره للمشهد.",
+      "next": "البحث في فهرس المجموعة بأسماء حمص والسرايا والدروبي، ثم مقابلة عنوان اللوح بالمخططات المعاصرة له.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+        "arachne-dainst-oppenheim-photo-collection-finding-aid",
+        "droubi-palace-architecture"
+      ]
+    },
+    {
+      "id": "homs-forty-martyrs-clock-1921-arrival-and-1923-tower-inscription-evidence",
+      "title": "ماذا يثبت نص النقش في واجهة البرج عن اكتمال البناء أو بدء العمل؟",
+      "period": "mandate",
+      "summary": "تنقل قراءة للساعة تاريخ وصول آليتها إلى بيروت، وتذكر سنة لاكتمال البرج ونقشًا على الواجهة الغربية.",
+      "next": "طلب صورة مأذون بها للواجهة الغربية ومقابلتها بصفحة كتاب الخوري عيسى أسعد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-155307-homs-forty-martyrs-tower-clock-inscription",
+        "ouruba-homs-ghassania-school-clock-1921-restoration"
+      ]
+    },
+    {
+      "id": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload-evidence",
+      "title": "ما المعالم الثابتة التي تسمح بتعيين موقعَي نظر الطائرة في اللوحين؟",
+      "period": "mandate",
+      "summary": "تسجل البطاقتان صورتي طيران مائلتين التقطتا في أيار ١٩٣٢ و١٩٣٣، مع تاريخ مستقل لرفع كل ملف سنة ٢٠٢٠.",
+      "next": "معاينة اللوحين عند الإتاحة بالحجم الكامل، وربط مواقع المعالم الثابتة بالمخطط المؤرخ للمدينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-21529-homs-oblique-aerial-21may1932",
+        "ifpo-21532-homs-oblique-aerial-10may1933"
+      ]
+    },
+    {
+      "id": "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989-evidence",
+      "title": "أي دليل لقسم القلب بمستشفى غاي يوضح صفات أعضاء فريق النشر سنة ١٩٨٩؟",
+      "period": "modern",
+      "summary": "يرد اسم فواز الأخرس مع جون تشامبرز وسو جيفريز وغراهام جاكسون في مقالة منشورة في آب ١٩٨٩. ويظهر اسم G. Jackson بصيغته المختصرة في قيد نيسان ١٩٩١.",
+      "next": "مقابلة ترويسة العدد بفهرس تقارير المستشفى وقائمة أعضاء القسم المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "pubmed-2504673-akhras-chambers-jefferies-jackson-1989",
+        "elsevier-0167527389903045-akhras-team-publisher-1989",
+        "crossref-1989-akhras-chambers-jefferies-graham-jackson",
+        "pubmed-1672979-akhras-jackson-april1991"
+      ]
+    },
+    {
+      "id": "homs-schiller-citadel-and-covered-market-photography-2005-evidence",
+      "title": "أي قائمة من المعرض تعيّن موضع كل لقطة على خط سير المصور؟",
+      "period": "recent",
+      "summary": "استعاد نوربرت شيلر صعوده إلى القلعة وتصويره أحياء حمص في أيلول ٢٠٠٥. وتحدد شهادته زمن الزيارة ووضع الإضاءة وحركة السوق عند المساء.",
+      "next": "مقابلة تعليقات الصور بما يذكره المصور عن وقت الوصول والاتجاه، واستعمال الصور ضمن شروط عرضها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "photorientalist-schiller-homs-citadel-and-old-souk-2005"
+      ]
+    },
+    {
+      "id": "homs-citadel-hill-two-documented-photo-viewpoints-evidence",
+      "title": "أين وقف المصوران بحسب موضع الطريق وبقايا السور الظاهرة؟",
+      "period": "recent",
+      "summary": "يحدد شيلر نقطة نظر على تل القلعة. ويسمي تعليق صورة الصابوني التل في خلفية مشهد يشمل الطريق والبناء الحجري القريب.",
+      "next": "مقابلة سطحين صالحين للاستدلال بالمواضع المعينة في المخطط الأثري وخريطة الطرق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "photorientalist-schiller-homs-citadel-and-old-souk-2005",
+        "getty-old-homs-emesa-orontes"
+      ]
+    },
+    {
+      "id": "homs-new-clock-square-commemorations-and-street-naming-2025-2026-evidence",
+      "title": "أين نُشر قرار تسمية شارع ١٨ نيسان، وأي مقطع من الشارع يعيّنه؟",
+      "period": "recent",
+      "summary": "يضع خبرا الذكرى السنوية الحفل في ساحة الساعة الجديدة. ويذكر خبر ٢٠٢٦ إعلان اسم شارع ١٨ نيسان في سياق الحفل.",
+      "next": "مقابلة تغطية الإعلان بقرار المجلس ولوحات الشارع الموثقة بعد الحفل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2209220-homs-clock-square-commemoration-2025",
+        "sana-2311371-homs-clock-square-anniversary-and-street-announcement-2026"
+      ]
+    },
+    {
+      "id": "homs-raghadan-hotel-quwatli-faisal-corner-building-record-evidence",
+      "title": "أين تظهر رخصة قصر رغدان أو ورقة إفراز العقار عند تقاطع الشارعين؟",
+      "period": "modern",
+      "summary": "يضع التحقيق الفندق عند تقاطع القوتلي والملك فيصل، ويقرأ تعليق صورة الساحة المبكرة الموضع نفسه في سياق واجهتين للحوانيت السابقتين.",
+      "next": "تتبّع سجل البلدية ومخططات العقارات، ومقابلة أقدم إعلان فندقي بتاريخ البناء المنقول.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-133755-raghadan-hotel-location-and-dated-history",
+        "thawra-461405-homs-raghadan-hotel-architectural-memory",
+        "alraafed-homs-five-roads-basin"
+      ]
+    },
+    {
+      "id": "homs-dablan-frontages-painted-count-and-citywide-plan-2025-evidence",
+      "title": "أي سجل يبين مواقع واجهات الدبلان المشمولة عند إعلان رقم المئتين؟",
+      "period": "recent",
+      "summary": "يفصل تقرير أيلول عدد واجهات الدبلان المطلية حتى وقت النشر عن هدف المرحلة الأولى على مستوى محاور التجارة في حمص، ويعين الألوان المستخدمة.",
+      "next": "مقابلة ملف الأعمال بمخطط الشارع وصور واجهاته المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2294779-homs-dablan-shopfront-painting-sept2025"
+      ]
+    },
+    {
+      "id": "homs-naoura-insurance-building-photo-and-commercial-corner-evidence",
+      "title": "أي مخطط يعيّن مبنى التأمين والكتلة ذات الواجهات الظاهرة في الشكل ١١٫١٠ج؟",
+      "period": "recent",
+      "summary": "يعرض فصل مروى الصابوني صورة لمبنى التأمين وصورة أخرى لمقطع من تجارة سوق الناعورة. ويعيد ربط التسميتين بالسياق العمراني للحي.",
+      "next": "مطابقة واجهتين قابلتين للاستدلال على الأقل مع خريطة العقارات في الحي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "getty-old-homs-emesa-orontes",
+        "zaman-133755-raghadan-hotel-location-and-dated-history"
+      ]
+    },
+    {
+      "id": "muhammad-naif-droubi-homs-market-participant-february-2026-evidence",
+      "title": "هل يرد محمد نايف الدروبي في دليل مهني علني يحدد الصفة أو جهة العمل؟",
+      "period": "recent",
+      "summary": "يذكر خبر سانا محمد نايف الدروبي بصفة أحد المشاركين في فعالية أسواق حمص في شباط ٢٠٢٦. وتعين التغطية مواضع الفعالية وتوضح صفة ورود الاسم.",
+      "next": "مقابلة قيد المشارك بفهرس علني مؤرخ أو بتغطية مستقلة تسمّي عمله.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+      ]
+    },
+    {
+      "id": "homs-qaysariya-khan-courtyard-well-and-small-door-evidence",
+      "title": "أي مخطط ترميم مرقّم يعيّن البئر والبحرة ومقاطع الأروقة؟",
+      "period": "ottoman",
+      "summary": "يصف خبر مشروع الترميم فناء الخان وبئره والأروقة والمدخل، وتثبت جولة لاحقة استمرار اسم الخان في فهرسة مسارات التراث.",
+      "next": "مراجعة ورقة الرفع في سجل الآثار ومقابلة صيغة الاسم بموضع الخان.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "thawra-394156-qaysariya-khan-courtyard-well-and-entrance",
+        "sana-2304154-homs-heritage-walk-baths-and-khans-oct2025"
+      ]
+    },
+    {
+      "id": "homs-mimmas-dik-al-jinn-orontes-bed-clearance-2026-evidence",
+      "title": "أين تبدأ المقاطع التي شملها التعزيل والتدعيم وأين تنتهي في سجل الموارد المائية؟",
+      "period": "recent",
+      "summary": "تسمي سانا منطقتَي الميماس وديك الجن في متابعة التعزيل، وتوسّع تغطية العروبة وصف الأعمال لتشمل تدعيم جوانب المجرى.",
+      "next": "مراجعة مخطط القطاعات وتقارير الاستلام وتعيين وظيفة الضفاف المتصلة بالبساتين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2624128-orontes-clearance-mimmas-dik-al-jinn-nov2026",
+        "ouruba-157587-orontes-clearance-and-bank-support-homs-dec2026"
+      ]
+    },
+    {
+      "id": "homs-qattina-lake-registered-fishing-and-inflow-reports-2026-evidence",
+      "title": "أي كشوف منشورة تجمع غزارة الوارد ومنسوب البحيرة على تواريخ متقاربة؟",
+      "period": "recent",
+      "summary": "يخص تصريح حزيران قطينة بتوصيف للصيد المسجّل ضمن خبر إنتاج المحافظة، وينقل تقرير تشرين الأول متابعة مديرية البيئة لتراجع الغزارة ومصادر المنصرفات.",
+      "next": "البحث في نشرات الرصد بالمحافظة عن جداول مؤرخة تفصل المنسوب عن غزارة الرافد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-149546-homs-fish-production-and-qattina-fishing-rules",
+        "ouruba-155265-qattina-water-flow-and-environmental-monitoring-2026"
+      ]
+    },
+    {
+      "id": "homs-heritage-markets-technical-studies-and-cleaning-milestones-evidence",
+      "title": "أين نُشر جرد مؤرخ للمحلات المفتوحة بعد بدء تنظيف الممرات؟",
+      "period": "recent",
+      "summary": "يصف خبر سنة ٢٠٢٤ تقدم الدراسات الفنية للأسواق. ويؤرخ تقرير نيسان ٢٠٢٥ بدء أعمال تنظيف في الأسواق الأثرية، فتتضح صفة كل تدخل في الخبرين.",
+      "next": "مقابلة سجلات الأعمال بقوائم استعمال المحال ورقم كل ممر في مخطط السوق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syriatimes-2024-homs-heritage-market-technical-studies",
+        "sana-2206328-homs-historic-market-cleaning-april2025"
+      ]
+    },
+    {
+      "id": "homs-dablan-naoura-heritage-market-commercial-outreach-feb2026-evidence",
+      "title": "هل توجد خريطة لجولات الغرفة تُعيّن الأسواق الفرعية أو المحال التي تناولها النشاط؟",
+      "period": "recent",
+      "summary": "يعين التقرير ثلاثة مواضع لجولة شباط التجارية، ويورد مناسبة متزامنة في مدينة المعارض. وتفصل الدراسة بين مسار الأسواق وموقع معرض التسوق في الوعر.",
+      "next": "مراجعة أخبار الغرفة المؤرخة ومقارنة مسار الجولة بجداول النشاط التجاري المتاحة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+      ]
+    },
+    {
+      "id": "homs-chamber-of-commerce-establishment-and-naoura-address-evidence",
+      "title": "أي وثيقة تؤرخ افتتاح مقر غرفة التجارة في سوق الناعورة وتعيّن عنوان مقرها الأول؟",
+      "period": "modern",
+      "summary": "يضع دليل اتحاد الغرف سنة ١٩٢٨ تحت التأسيس ويسمي سوق الناعورة عنوانًا. وتذكر رواية عمرانية تدشين الغرفة في سياق أعمال وسط المدينة مطلع الثلاثينيات.",
+      "next": "مقارنة أدلة الغرفة بحسب سنواتها بمحاضر المدينة وإعلانات استعمال المقر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fedcommsyr-homs-chamber-register-and-abu-al-ouf-address",
+        "zaman-133755-raghadan-hotel-location-and-dated-history"
+      ]
+    },
+    {
+      "id": "homs-heritage-market-april-2025-municipal-cleaning-and-coordination-evidence",
+      "title": "ما الممرات التي يعيّنها محضر استلام الحملة وما تاريخ انتهاء التنظيف فيها؟",
+      "period": "recent",
+      "summary": "يسمي خبر نيسان مجلس المدينة وبرنامج الأمم المتحدة الإنمائي وجهات المشاركة والإشراف. ويعرض خبر متصل أعمال التنسيق الحضري في الأسواق.",
+      "next": "طلب محضر أو خبر ختامي يذكر القطاعات والجهات ويتيح مطابقتها بالمهام المعلنة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-2206328-homs-historic-market-cleaning-april2025",
+        "syriatimes-2024-homs-heritage-market-technical-studies"
+      ]
+    },
+    {
+      "id": "homs-covered-market-evening-visits-schiller-and-ramadan-2026-evidence",
+      "title": "أي إعلانات مؤرخة تعين ساعات الفتح المسائي في السوق خلال أسابيع أخرى؟",
+      "period": "recent",
+      "summary": "يصف مصور زار السوق سنة ٢٠٠٥ حركة بعد انكسار الحر، وتتابع جولة ٢٠٢٦ تجول زوار وأسر بعد الإفطار في رمضان.",
+      "next": "مقارنة شهادات الزيارة بإعلانات الدوام والجولات المؤرخة خارج السياقين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "photorientalist-schiller-homs-citadel-and-old-souk-2005",
+        "sana-2420026-homs-covered-market-ramadan-evenings-2026"
+      ]
+    },
+    {
+      "id": "homs-dababeer-garden-used-bookstalls-and-reading-walk-evidence",
+      "title": "ما الشواهد المصوّرة أو الصحفية التي تُظهر بسطات الكتب على السور القديم في تاريخ معين؟",
+      "period": "modern",
+      "summary": "يصف وائل السواح عرض الكتب المستعملة على سور الحديقة، ويعين محلات أخرى لبيع الكتب ضمن أحياء السوق. وتُقرأ شهادته مع بطاقة تعيّن الحديقة قرب القوتلي.",
+      "next": "مقابلة شهادات أخرى بصور الحديقة السابقة على تبديل السور وفهارس مكتبات سوق الحسبة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syriatv-wael-sawah-dababeer-garden-used-bookstalls-memory",
+        "syrianmemories-new-clock-1967-postcard-reprint-catalogue"
       ]
     }
   ],
@@ -72811,6 +74701,11 @@
       "edition": 48,
       "count": 25,
       "notes": "اكتملت دفعة «الماء والكهرباء والصحة في الأحياء». قابل الإصدار مراحل تأهيل بئرَي تسنين وبرج قاعي، ووثّق افتتاح مركز القريتين، وأضاف صورة عين أفقا إلى الذاكرة البصرية. ونُشرت شواهد عبد الله الدروبي ومدى الدروبي وفواز الأخرس في سياق أعمالهم الموثقة."
+    },
+    {
+      "edition": 49,
+      "count": 25,
+      "notes": "بدأت دفعة «ذاكرة السوق والقلعة والساحتين». نُشرت صورة لبسطات سوق حمص ولوحان جويان، وقوبلت بطاقات الساعتين بوثائق المدينة. واتسع تحقيق قصر عبد الحميد الدروبي وتوثيق محمد نايف الدروبي وأسماء فريق فواز الأخرس في ١٩٨٩، وصُححت صيغة اسم المؤلف الثاني في قيد لانسيت لسنة ١٩٩١."
     }
   ]
 }

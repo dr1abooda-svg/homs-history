@@ -145,7 +145,9 @@
       "ifpo-boissiere-weulersse-homs-city-canal-300-litres-second",
       "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
       "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
-      "shami-journey-homs-noon-meal-and-visits-droubi-1910"
+      "shami-journey-homs-noon-meal-and-visits-droubi-1910",
+      "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+      "arachne-dainst-oppenheim-photo-collection-finding-aid"
     ],
     "places": [
       "homs",
@@ -179,7 +181,8 @@
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
       "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
       "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat",
-      "abdulhamid-droubi-homs-noon-meal-and-visit-routine-1910"
+      "abdulhamid-droubi-homs-noon-meal-and-visit-routine-1910",
+      "abdulhamid-droubi-palace-oppenheim-1899-photo-viewpoint"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -622,7 +625,10 @@
       "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
       "pubmed-1672979-akhras-jackson-april1991",
       "openalex-w2067784269-akhras-jackson-full-author-names",
-      "pubmed-1678817-davies-wannamethee-lancet-comment-1991"
+      "pubmed-1678817-davies-wannamethee-lancet-comment-1991",
+      "crossref-1991-lancet-akhras-jackson-author-initials",
+      "crossref-1989-akhras-chambers-jefferies-graham-jackson",
+      "pubmed-2504673-akhras-chambers-jefferies-jackson-1989"
     ],
     "places": [
       "homs"
@@ -633,7 +639,8 @@
       "fawaz-akhras-coauthor-record-june-1985",
       "fawaz-akhras-1984-keates-and-london-department",
       "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
-      "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment"
+      "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment",
+      "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989"
     ],
     "events": [
       "fawaz-akhras-jstage-paper-1981",
@@ -3211,5 +3218,25 @@
     ],
     "events": [],
     "links": []
+  },
+  {
+    "id": "muhammad-naif-droubi-homs-participant",
+    "name": "محمد نايف الدروبي",
+    "aliases": [],
+    "type": "شخص",
+    "period": "recent",
+    "summary": "ورد اسمه بصفة مشارك في تقرير سانا عن فعالية أسواق حمص في ٧ شباط ٢٠٢٦.",
+    "relation": "تثبت التغطية الاسم وصفة المشاركة. تحتاج أي نسبة مهنية أو صلة قرابة إلى قيد مستقل.",
+    "articles": [
+      "muhammad-naif-droubi-homs-market-participant-february-2026"
+    ],
+    "refs": [
+      "sana-2394489-homs-market-activity-three-trading-areas-feb2026"
+    ],
+    "places": [
+      "homs"
+    ],
+    "links": [],
+    "events": []
   }
 ]

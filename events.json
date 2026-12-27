@@ -3226,5 +3226,59 @@
     "article": "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
     "question": "homs-zahrawi-school-1971-droubi-akhras-photo-caption-evidence",
     "description": "تسمي بطاقة النشر عون الدروبي وحسان الأخرس وحامد الأخرس بين الحضور."
+  },
+  {
+    "id": "homs-ifpo-21529-flight-1932",
+    "sort": 1932.39,
+    "date": "٢١ أيار ١٩٣٢",
+    "iso": "1932-05-21",
+    "title": "التقاط اللوح الجوي ٢١٥٢٩",
+    "description": "تؤرخ بيانات اللوح وقت الالتقاط، وتذكر البطاقة تاريخًا منفصلًا لإتاحة الملف.",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "تثبيت تاريخ اللقطتين قبل مقارنة جهتي النظر",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "source": "ifpo-21529-homs-oblique-aerial-21may1932",
+    "article": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload",
+    "precision": "day"
+  },
+  {
+    "id": "homs-ifpo-21532-flight-1933",
+    "sort": 1933.35,
+    "date": "١٠ أيار ١٩٣٣",
+    "iso": "1933-05-10",
+    "title": "التقاط اللوح الجوي ٢١٥٣٢",
+    "description": "يثبت تاريخ أيار في بيانات اللوح المائل ويظهر على الحافة السفلية.",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "تثبيت تاريخ اللقطتين قبل مقارنة جهتي النظر",
+    "places": [
+      "homs"
+    ],
+    "where": "حمص",
+    "source": "ifpo-21532-homs-oblique-aerial-10may1933",
+    "article": "homs-ifpo-oblique-aerial-21529-and-21532-capture-and-upload",
+    "precision": "day"
+  },
+  {
+    "id": "homs-new-clock-repair-announcement-2025",
+    "sort": 2025.14,
+    "date": "٢٠ شباط ٢٠٢٥",
+    "iso": "2025-02-20",
+    "title": "بدء أعمال تأهيل الساعة الجديدة",
+    "description": "أعلنت المحافظة أعمالًا ميكانيكية وكهربائية ومدنية في المعلم.",
+    "period": "recent",
+    "axis": "services",
+    "topic": "تأريخ بدء الصيانة وقراءة نطاق العمل المعلن",
+    "places": [
+      "new-clock"
+    ],
+    "where": "الساعة الجديدة",
+    "source": "sana-2191855-homs-new-clock-rehabilitation-feb2025",
+    "article": "homs-new-clock-2025-mechanical-repairs-and-keishi-work",
+    "precision": "day"
   }
 ]

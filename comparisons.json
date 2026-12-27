@@ -1978,5 +1978,65 @@
     },
     "synthesis": "يثبت القرار التعيين وتوضح التغطية مجال العمل. يفيد محضر المكتب في تحديد تاريخ توزيع الاختصاص.",
     "followup": "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026-evidence"
+  },
+  {
+    "id": "homs-market-photograph-catalogues-c1918-two-accessions",
+    "title": "قيدا سوق حمص H02559 وB03269",
+    "question": "هل يمكن تعيين السوق أو البناء الحجري الظاهر في الصورتين على مخطط مؤرخ؟",
+    "left": {
+      "source": "awm-h02559-homs-town-market-print-c1918",
+      "finding": "يعرّف الفهرس مطبوعة لسوق المدينة نحو ١٩١٨."
+    },
+    "right": {
+      "source": "awm-b03269-homs-market-stalls-under-a-tree-c1918",
+      "finding": "تضع البطاقة مشهد البسطات تحت شجرة وبجوار بناء حجري."
+    },
+    "synthesis": "يثبت الاسم العام للمدينة والسوق، وتبقى مطابقة المبنى والطريق قيد التحقيق.",
+    "followup": "homs-awm-market-c1918-h02559-and-b03269-catalogue-evidence"
+  },
+  {
+    "id": "homs-new-clock-tower-1958-and-staged-chronology",
+    "title": "بدء بناء الساعة الجديدة في روايتين",
+    "question": "أي محضر بلدي يثبت موعد إنجاز البرج، وأي إعلان يثبت يوم الافتتاح؟",
+    "left": {
+      "source": "enab-295275-homs-new-clock-building-date-and-repair-memory",
+      "finding": "يسمي التقرير ١٩٥٨ سنة الإنشاء."
+    },
+    "right": {
+      "source": "elitephotoart-rami-dweiri-new-clock-construction-chronology",
+      "finding": "يضع العرض ١٩٥٨ لبدء البناء ويذكر سنتين للإتمام والافتتاح."
+    },
+    "synthesis": "يحتاج كل تاريخ إلى محضر المرحلة التي يؤرخها في سجل البلدية.",
+    "followup": "homs-new-clock-construction-chronology-kurijeh-haddad-evidence"
+  },
+  {
+    "id": "homs-old-city-market-planning-2024-cleaning-2025",
+    "title": "دراسة مرافق السوق وخبر تنظيفه",
+    "question": "أين نُشر جرد مؤرخ للمحلات المفتوحة بعد بدء تنظيف الممرات؟",
+    "left": {
+      "source": "syriatimes-2024-homs-heritage-market-technical-studies",
+      "finding": "يتناول الخبر إنجاز جزء كبير من الدراسة الفنية ومجالاتها."
+    },
+    "right": {
+      "source": "sana-2206328-homs-historic-market-cleaning-april2025",
+      "finding": "يؤرخ الخبر بدء أعمال تنظيف المنطقة."
+    },
+    "synthesis": "تصف المادتان مرحلة الدراسة وتدخل التنظيف في السوق. وتحتاج نتيجة فتح المحال إلى جرد مستقل.",
+    "followup": "homs-heritage-markets-technical-studies-and-cleaning-milestones-evidence"
+  },
+  {
+    "id": "fawaz-akhras-1989-1991-source-author-forms",
+    "title": "رسم اسم جاكسون في بيانات ناشر مقالتين للأخرس",
+    "question": "أي دليل لقسم القلب بمستشفى غاي يوضح صفات أعضاء فريق النشر سنة ١٩٨٩؟",
+    "left": {
+      "source": "crossref-1989-akhras-chambers-jefferies-graham-jackson",
+      "finding": "يثبت الناشر صيغة Graham Jackson في مادة آب ١٩٨٩."
+    },
+    "right": {
+      "source": "crossref-1991-lancet-akhras-jackson-author-initials",
+      "finding": "يثبت الناشر صيغة G. Jackson في مادة نيسان ١٩٩١."
+    },
+    "synthesis": "يُحفظ رسم اسم المؤلف في فهرس كل مقالة بحسب درجة اكتمال وديعة الناشر.",
+    "followup": "fawaz-akhras-chambers-jefferies-jackson-london-publication-1989-evidence"
   }
 ]
