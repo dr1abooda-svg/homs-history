@@ -2046,6 +2046,129 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-droubi-firman-mirmiran-1901",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "يفسر نشر فرمان ٢٣ جمادى الأولى ١٣١٩هـ ترقية عبد الحميد الدروبي إلى ميرميران ويؤرخ استعمال لقب الباشا بعده.",
+      "refs": [
+        "syrmh-droubi-mirmiran-firman-muheeb-archive-1901"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل الصيغة في دفتر الرتب مع اسم الموقّع في مراسلات البلدية، ويُستثبت التاريخ من صورة كاملة واضحة.",
+        "question": "abdulhamid-droubi-mirmiran-firman-and-name-1901-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+            "type": "text",
+            "locator": "صورة الفرمان تحت اسم المحرر، وخاتمة الصفحة التي تسمي الأرشيف"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghazi-and-sami-shared-misbah-father",
+      "section": "branches",
+      "profile": "ghazi-misbah-droubi-family-biography",
+      "text": "تصف ترجمة الأسرة غازي بن مصباح بأنه أخ لسامي بن مصباح. وتؤيد ترجمة صحفية صيغة اسم سامي الأبوي وتبقى وثيقة مشتركة للأخوّة مطلوبة.",
+      "refs": [
+        "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+        "thawra-sami-misbah-droubi"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب صورة القيد المدرسي والمواد المنشورة عن البيت ووالد الأخوين، وتُقابل الأسماء والتواريخ بكل شاهد.",
+        "question": "ghazi-and-sami-misbah-droubi-fraternal-source-evidence",
+        "witnesses": [
+          {
+            "source": "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+            "type": "text",
+            "locator": "عنوان ترجمة غازي وسطر الأخوّة وتفصيل الشهادة الثانوية"
+          },
+          {
+            "source": "thawra-sami-misbah-droubi",
+            "type": "text",
+            "locator": "صدر المادة؛ سامي مصباح الدروبي، حمص، ٢٧ نيسان ١٩٢١"
+          }
+        ]
+      }
+    },
+    {
+      "id": "muheeb-preservation-droubi-family-archive",
+      "section": "history",
+      "profile": "muheeb-droubi-family-archive",
+      "text": "يعرف موقع الأسرة بمهيب الدروبي محررًا ومشرفًا على الشجرة. ويعزو فارس الأتاسي صورة فرمان ١٩٠١ إلى أرشيفه.",
+      "refs": [
+        "droubi-family-why-site-muheeb-archive-editor",
+        "syrmh-droubi-mirmiran-firman-muheeb-archive-1901"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يُراجع وصف أرشيف الأسرة وبيان النشر، ويطلب أصل مؤرخ عند دراسة أي صلة أبوية داخل سلسلة الاسم.",
+        "question": "muheeb-droubi-firman-and-family-archive-credit-evidence",
+        "witnesses": [
+          {
+            "source": "droubi-family-why-site-muheeb-archive-editor",
+            "type": "text",
+            "locator": "صفحة «لماذا هذا الموقع»، الفقرة التي تسمي جامعي مادته ومحرريه"
+          },
+          {
+            "source": "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+            "type": "text",
+            "locator": "صورة الفرمان تحت اسم المحرر، وخاتمة الصفحة التي تسمي الأرشيف"
+          }
+        ]
+      }
+    },
+    {
+      "id": "salma-sami-droubi-distinct-from-salma-sabri",
+      "section": "branches",
+      "profile": "salma-sami-droubi-cairo-condolence",
+      "text": "يصف تعليق صورتَي ١٩٦٧ سلمى بأنها ابنة للسفير سامي الدروبي. ويُحفظ اسم سلمى صبري الوارد في كشف الأراضي في قيد منفصل.",
+      "refs": [
+        "syrmh-nasser-condolence-salma-sami-droubi-1967",
+        "homs-land-reform-names"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب نص رسالة التعزية إن وُجدت، وتُعاين الصفحة ذات الصلة من كتاب إحسان بيات لمحاولة وصل الاسم بالواقعة.",
+        "question": "salma-sami-droubi-in-cairo-condolence-1967-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-nasser-condolence-salma-sami-droubi-1967",
+            "type": "text",
+            "locator": "صفحة التعزية، الصورتان وشرح الناشر الذي يعيّن اسم الابنة وصفة السفير"
+          },
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ihsan-bayyat-wife-and-sami-book",
+      "section": "branches",
+      "profile": "ihsan-bayyat-droubi-memoir-author",
+      "text": "يصف عرض الكتاب إحسان بيات بأنها زوجة سامي ومؤلفة كتاب عنه نُشر في دمشق سنة ١٩٨٢.",
+      "refs": [
+        "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب نسخة من طبعة دار الكرمل، وتُسجل الإحالات إلى كل اسم مع بيان درجة قرب صاحبة المذكرات من الخبر.",
+        "question": "ihsan-bayyat-memoir-publication-and-droubi-house-memory-evidence",
+        "witnesses": [
+          {
+            "source": "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+            "type": "text",
+            "locator": "الفقرة التي تسمي كتاب «سامي الدروبي» ودار الكرمل في دمشق"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3569,6 +3692,187 @@
             "source": "afc-beirut-official-corporation-history-1974",
             "type": "text",
             "locator": "صفحة Who We Are، الفقرتان عن التأسيس والأسواق المالية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-fawaz-akhras-cousin-claim-aawsat-2020",
+      "section": "branches",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "يصف إبراهيم حميدي شفيقًا بأنه ابن عم فواز الأخرس في تقرير حزيران ٢٠٢٠. يحتاج تعيين الجد المشترك إلى وثيقة مستقلة.",
+      "refs": [
+        "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+        "figaro-chafic-akhras-homs-birth-notice-2012",
+        "bmj-akhras-hospital-affiliation-1985"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُبحث تراجم أفراد الأسرة والنعوات القديمة والقيود المدنية المنشورة، ثم تُفصل قوة الدليل عن توافق اللقب والموطن.",
+        "question": "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records-evidence",
+        "witnesses": [
+          {
+            "source": "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+            "type": "text",
+            "locator": "المادة 2320851، الفقرة التي تسمي شفيق ابن عم فواز"
+          },
+          {
+            "source": "figaro-chafic-akhras-homs-birth-notice-2012",
+            "type": "text",
+            "locator": "الإعلان 33498203، الاسم Chafic AKHRAS والسطر الذي يليه عن مكان المولد"
+          },
+          {
+            "source": "bmj-akhras-hospital-affiliation-1985",
+            "type": "text",
+            "locator": "٢٩ حزيران، ص ١٩٣١ المطبوعة، خانة المؤلفين وقسم أمراض القلب أسفل العمود"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sami-shafiq-akhras-family-notice",
+      "section": "branches",
+      "profile": "sami-akhras-family-notice-finance-directory",
+      "text": "يذكر نعي الأسرة سامي الأخرس بين أبناء شفيق. ويظهر رسم Sami Akhras في القيد المهني للمؤسسة، وتظل مطابقة الشخص المهني لصاحب النعي قيد التحقيق.",
+      "refs": [
+        "figaro-chafic-akhras-homs-birth-notice-2012",
+        "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُراجع تقارير مجلس الإدارة وصفحة بيانات طبعة الدليل، ثم ينسب كل اسم إلى قيده قبل تحديث ملف الأسرة.",
+        "question": "sami-akhras-in-shafiq-family-notice-and-directory-evidence",
+        "witnesses": [
+          {
+            "source": "figaro-chafic-akhras-homs-birth-notice-2012",
+            "type": "original",
+            "locator": "الإعلان 33498203، الاسم Chafic AKHRAS والسطر الذي يليه عن مكان المولد"
+          },
+          {
+            "source": "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+            "type": "text",
+            "locator": "ص ١٠ الرقمية من دليل المصارف، صف مؤسسة التمويل العربية في لبنان"
+          }
+        ]
+      }
+    },
+    {
+      "id": "george-hanna-akhras-betrothal-custom-three-mejidies",
+      "section": "branches",
+      "text": "يسمي قيد ٣٠ كانون الأول ١٨٨٩ جرجس حنا خاطبًا، وميخايل عبد المسيح أبا المخطوبة، ويذكر ثلاث مجيديات وموعدًا للعلامة.",
+      "refs": [
+        "atallah-akhras-betrothal"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "يُطلب دفتر الخطبة أو سجل الزواج في الأسابيع التالية، وتُراجع فيه صيغة المهر والأسماء قبل تثبيت أي مقدار.",
+        "question": "homs-1889-akhras-betrothal-three-mejidies-sign-evidence",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-betrothal",
+            "type": "original",
+            "locator": "ص ١١٩، القيد ٢٠٤، ص ١١١ الرقمية"
+          }
+        ]
+      }
+    }
+  ],
+  "family-atassi": [
+    {
+      "id": "atassi-manawwar-and-muhammad-ibrahim-marriage-reading",
+      "section": "branches",
+      "profile": "manawwar-najm-mahmud-atassi-marriage-record",
+      "text": "تسمي ترجمة محمد إبراهيم زوجته منوّر بنت نجم الدين بن محمود وتذكر أنها ابنة عمه. وتُطلب صورة عقد الزواج لتثبيت الجد المشترك.",
+      "refs": [
+        "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+        "feneks-muhammad-ibrahim-atassi-municipal-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب قيد العقد وسجل أسرة نجم الدين، ويقابل ضبط اسم الزوجة بكل نسخة منشورة.",
+        "question": "manawwar-najm-and-muhammad-ibrahim-atassi-marriage-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+            "type": "text",
+            "locator": "الفقرة العائلية بعد الميلاد، وتسمية والد الزوجة وجدها"
+          },
+          {
+            "source": "feneks-muhammad-ibrahim-atassi-municipal-biography",
+            "type": "text",
+            "locator": "رأس الترجمة وبيان الاسم والصفة البلدية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-abel-brothers-and-qusayr-mill-property",
+      "section": "places",
+      "text": "تنقل غينو خبر أخوين من آل الأتاسي مطالبين بأرض في آبل سنة ١٨٨٦، وتذكر شراء ثلاثة من الأسرة طاحونة في القصير سنة ١٩٣٤. تُراجع النسخ لتحديد أسمائهم.",
+      "refs": [
+        "gueno-abel-two-atassi-brothers-land-1886",
+        "gueno-atassi-six-millstones-qusayr-purchase-1934"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُستعاد النص الذي تحيل إليه الحاشية ٣٦٦، وتُقابل أسماء المشترين بقيود العقار والضريبة في القصير.",
+        "question": "homs-atassi-qusayr-six-millstones-1934-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-abel-two-atassi-brothers-land-1886",
+            "type": "text",
+            "locator": "ص ٢٢٢، الهامش ٣٦٧؛ SMBH 1، الوثيقة ١٦"
+          },
+          {
+            "source": "gueno-atassi-six-millstones-qusayr-purchase-1934",
+            "type": "text",
+            "locator": "ص ٢٢٢ المطبوعة، فقرة القصير والهوامش ٣٦٦–٣٦٧"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-mosque-library-reopening-family-support",
+      "section": "history",
+      "text": "تنسب سانا تأسيس مكتبة الجامع إلى جهود شاركت فيها الأسرة وعلماء ومثقفون، وتسجل إعادة فتحها في آذار ٢٠٢٦.",
+      "refs": [
+        "sana-atassi-mosque-library-homs-reopening-2026",
+        "shaam-atassi-mosque-library-and-digitization-plan-2026"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب قائمة رصيد قبل الترميم وبعده، وتُسند وثائق الإهداء إلى أصحابها بالاسم عند توافرها.",
+        "question": "homs-atassi-waqf-library-reopening-and-family-initiative-evidence",
+        "witnesses": [
+          {
+            "source": "sana-atassi-mosque-library-homs-reopening-2026",
+            "type": "original",
+            "locator": "المادة 2436064، وصف الافتتاح وتاريخ التأسيس الأهلي ومقتنيات المكتبة"
+          },
+          {
+            "source": "shaam-atassi-mosque-library-and-digitization-plan-2026",
+            "type": "text",
+            "locator": "فقرة خطة المكتبات الوقفية بعد إعادة افتتاح مكتبة جامع الأتاسي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-mill-waqf-makki-diary-references",
+      "section": "history",
+      "text": "تذكر أطروحة غينو الوقف الخاص لطواحين عند الحديث عن عائلات حمصية منها الأتاسي. وتُطلب حجج الوقف لتعيين اسم الواقف والجهة المستفيدة.",
+      "refs": [
+        "gueno-homs-family-mills-private-waqf-makki-folios"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقرأ صفحات المكّي المحال إليها أولًا، وتُبحث حجج كل طاحونة باسم الواقف وموضع المنشأة وجهة الانتفاع.",
+        "question": "homs-family-mill-waqf-and-collection-records-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-homs-family-mills-private-waqf-makki-folios",
+            "type": "text",
+            "locator": "ص ٢٢١–٢٢٢ المطبوعة، الهامش ٣٦٥؛ يوميات المكّي، الورقتان ١٢٥ و١٤٤ بحسب الإحالة"
           }
         ]
       }

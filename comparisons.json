@@ -1123,5 +1123,80 @@
     },
     "synthesis": "يُحفظ اختلاف العنوان والحقل في القيد الأوسط حتى تتيسر مقابلة المشهد الأصلي.",
     "followup": "homs-awm-triptych-panorama-catalogue-location-conflict-evidence"
+  },
+  {
+    "id": "homs-shafiq-fawaz-reported-cousin-and-personal-records",
+    "title": "صلة منقولة بين شفيق وفواز وقيد مستقل لاسم شفيق",
+    "question": "ما القيدان اللذان يسمّيان والدي فواز وشفيق الأخرس ويثبتان صلة الفرعين؟",
+    "left": {
+      "source": "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+      "finding": "يورد التقرير صيغة ابن عم في سياق تعريف الأسرة."
+    },
+    "right": {
+      "source": "figaro-chafic-akhras-homs-birth-notice-2012",
+      "finding": "يسمي النعي شفيقًا ومولده في حمص وأبناءه."
+    },
+    "synthesis": "يستقل إثبات كل اسم عن صلة الفرع. تُطلب وثيقة تسمي والدي شفيق وفواز والجد المشترك.",
+    "followup": "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records-evidence"
+  },
+  {
+    "id": "homs-salma-sami-and-salma-sabri-two-records",
+    "title": "سلمى ابنة سامي وسلمى صبري في شاهدين",
+    "question": "أين يظهر اسم سلمى بنَسَبه الكامل في وثيقة الأسرة المؤرخة سنة ١٩٦٧؟",
+    "left": {
+      "source": "syrmh-nasser-condolence-salma-sami-droubi-1967",
+      "finding": "ينسب التعليق صاحبة التعزية إلى أبيها السفير سامي الدروبي."
+    },
+    "right": {
+      "source": "homs-land-reform-names",
+      "finding": "تُسجل سلمى صبري في قائمة الإصلاح الزراعي مع أسماء القرى."
+    },
+    "synthesis": "الاسم الأبوي ونوع القيد يميزان المدخلين. ويُطلب التام من بيانات كل شاهد لتوسيع ترجمة الشخص المعني.",
+    "followup": "salma-sami-droubi-in-cairo-condolence-1967-evidence"
+  },
+  {
+    "id": "homs-droubi-mirmiran-firman-and-family-archive-credit",
+    "title": "صاحب الفرمان وحافظ نشره المصور",
+    "question": "هل يحمل أرشيف مهيب الدروبي رقمًا للفرمان أو صورة لظهره تسمح بتتبع الحفظ؟",
+    "left": {
+      "source": "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+      "finding": "يضع الناشر عبد الحميد في متن خبر الفرمان وينسب الصورة إلى أرشيف مهيب."
+    },
+    "right": {
+      "source": "droubi-family-why-site-muheeb-archive-editor",
+      "finding": "يصف موقع الأسرة عمل مهيب في حفظ المادة وإدارة الشجرة."
+    },
+    "synthesis": "يُسند الحدث التاريخي إلى صاحبه، ويُعزى مصدر الصورة وتسلسل حفظها إلى القيدين.",
+    "followup": "muheeb-droubi-firman-and-family-archive-credit-evidence"
+  },
+  {
+    "id": "homs-probate-1911-and-1886-inheritance-claims",
+    "title": "جرد تركة ودعوى قسمة في سجلين حمصيين",
+    "question": "هل ذكر سجل مقابل اسم المتوفى ووصي القاصرين في قضية التركة رقم ١٤٢؟",
+    "left": {
+      "source": "gueno-homs-1911-probate-inventory-smbh17-doc142",
+      "finding": "يحفظ السجل جردًا لزوجة وأربعة قاصرين مع رأس ممزق."
+    },
+    "right": {
+      "source": "gueno-fatima-khidr-abd-alhadi-land-share-1886",
+      "finding": "تضع قراءة الدعوى حصة ابن فاطمة في ست عشرة قطعة وتحدد سندات الخصوم."
+    },
+    "synthesis": "يقتضي تثبيت القرابة والحصص قراءة الصفحات والصفة التي يذكرها كل سجل.",
+    "followup": "homs-probate-inventory-torn-header-smbh17-1911-evidence"
+  },
+  {
+    "id": "homs-sami-akhras-family-and-finance-two-kinds",
+    "title": "سامي الأخرس في نعي الأسرة ودليل الأعمال",
+    "question": "أي تقرير مؤرخ للمؤسسة يثبت الاسم الكامل لسامي وصفته المهنية في سنة نشر الدليل؟",
+    "left": {
+      "source": "figaro-chafic-akhras-homs-birth-notice-2012",
+      "finding": "يظهر الاسم في قائمة أبناء شفيق."
+    },
+    "right": {
+      "source": "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+      "finding": "يظهر الاسمان في قيد مؤسسة التمويل العربية."
+    },
+    "synthesis": "تثبت البنوة من ترتيب الاسم في النعي. وتحتاج مطابقة الاسم المهني إلى بيانات سجل مستقل.",
+    "followup": "sami-akhras-in-shafiq-family-notice-and-directory-evidence"
   }
 ]

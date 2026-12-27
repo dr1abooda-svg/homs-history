@@ -468,6 +468,31 @@
         "kind": "record",
         "source": "thawra-homs-art-days-2024-aoun-droubi",
         "info": "يظهر عون الدروبي في خبر معرض حمص الجماعي في تشرين الأول ٢٠٢٤، ويصف في خبر تشرين الثاني لوحة زيتية شارك بها في معرض آخر."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+        "info": "يفسر نشر فرمان ٢٣ جمادى الأولى ١٣١٩هـ ترقية عبد الحميد الدروبي إلى ميرميران ويؤرخ استعمال لقب الباشا بعده."
+      },
+      {
+        "kind": "kin",
+        "source": "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+        "info": "تصف ترجمة الأسرة غازي بن مصباح بأنه أخ لسامي بن مصباح. وتؤيد ترجمة صحفية صيغة اسم سامي الأبوي وتبقى وثيقة مشتركة للأخوّة مطلوبة."
+      },
+      {
+        "kind": "record",
+        "source": "droubi-family-why-site-muheeb-archive-editor",
+        "info": "يعرف موقع الأسرة بمهيب الدروبي محررًا ومشرفًا على الشجرة. ويعزو فارس الأتاسي صورة فرمان ١٩٠١ إلى أرشيفه."
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-nasser-condolence-salma-sami-droubi-1967",
+        "info": "يصف تعليق صورتَي ١٩٦٧ سلمى بأنها ابنة للسفير سامي الدروبي. ويُحفظ اسم سلمى صبري الوارد في كشف الأراضي في قيد منفصل."
+      },
+      {
+        "kind": "kin",
+        "source": "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+        "info": "يصف عرض الكتاب إحسان بيات بأنها زوجة سامي ومؤلفة كتاب عنه نُشر في دمشق سنة ١٩٨٢."
       }
     ],
     "articles": [
@@ -527,7 +552,12 @@
       "muhammad-nazih-droubi-um-dulab-land-list",
       "abdulhamid-droubi-street-lamps-and-jundi-expansion",
       "homs-droubi-jundi-covered-market-renewal-stages",
-      "aoun-droubi-2024-homs-art-days-and-november-painting"
+      "aoun-droubi-2024-homs-art-days-and-november-painting",
+      "abdulhamid-droubi-mirmiran-firman-and-name-1901",
+      "ghazi-and-sami-misbah-droubi-fraternal-source",
+      "muheeb-droubi-firman-and-family-archive-credit",
+      "salma-sami-droubi-in-cairo-condolence-1967",
+      "ihsan-bayyat-memoir-publication-and-droubi-house-memory"
     ],
     "see": []
   },
@@ -841,6 +871,21 @@
         "kind": "record",
         "source": "fraser-business-week-march-1974-chafic-akhras",
         "info": "تذكر قصاصة آذار ١٩٧٤ صاحب الاسم مديرًا مرتقبًا لمؤسسة التمويل العربية. وتؤرخ المؤسسة تأسيسها إلى سنة ١٩٧٤. يُطلب سجل تعيينه ومباشرته."
+      },
+      {
+        "kind": "kin",
+        "source": "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+        "info": "يصف إبراهيم حميدي شفيقًا بأنه ابن عم فواز الأخرس في تقرير حزيران ٢٠٢٠. يحتاج تعيين الجد المشترك إلى وثيقة مستقلة."
+      },
+      {
+        "kind": "kin",
+        "source": "figaro-chafic-akhras-homs-birth-notice-2012",
+        "info": "يذكر نعي الأسرة سامي الأخرس بين أبناء شفيق. ويظهر رسم Sami Akhras في القيد المهني للمؤسسة، وتظل مطابقة الشخص المهني لصاحب النعي قيد التحقيق."
+      },
+      {
+        "kind": "record",
+        "source": "atallah-akhras-betrothal",
+        "info": "يسمي قيد ٣٠ كانون الأول ١٨٨٩ جرجس حنا خاطبًا، وميخايل عبد المسيح أبا المخطوبة، ويذكر ثلاث مجيديات وموعدًا للعلامة."
       }
     ],
     "articles": [
@@ -884,7 +929,54 @@
       "fawaz-akhras-1984-keates-and-london-department",
       "ghayath-akhras-national-museum-student-exhibition-1973",
       "shafiq-akhras-economic-center-and-weekly-1963",
-      "shafiq-akhras-1974-beirut-finance-corporation-reports"
+      "shafiq-akhras-1974-beirut-finance-corporation-reports",
+      "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
+      "sami-akhras-in-shafiq-family-notice-and-directory",
+      "homs-1889-akhras-betrothal-three-mejidies-sign"
+    ],
+    "see": []
+  },
+  {
+    "id": "family-atassi",
+    "name": "الأتاسي",
+    "variants": [
+      "آل الأتاسي",
+      "الأطاسي",
+      "آل الأطاسي"
+    ],
+    "lookupForms": [
+      "محمد إبراهيم الأتاسي",
+      "منوّر بنت نجم الدين الأتاسي",
+      "جامع الأتاسي",
+      "طاحونة الأتاسي في القصير"
+    ],
+    "evidence": [
+      {
+        "kind": "kin",
+        "source": "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+        "info": "تسمي ترجمة محمد إبراهيم زوجته منوّر بنت نجم الدين بن محمود وتذكر أنها ابنة عمه. وتُطلب صورة عقد الزواج لتثبيت الجد المشترك."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-abel-two-atassi-brothers-land-1886",
+        "info": "تنقل غينو خبر أخوين من آل الأتاسي مطالبين بأرض في آبل سنة ١٨٨٦، وتذكر شراء ثلاثة من الأسرة طاحونة في القصير سنة ١٩٣٤. تُراجع النسخ لتحديد أسمائهم."
+      },
+      {
+        "kind": "record",
+        "source": "sana-atassi-mosque-library-homs-reopening-2026",
+        "info": "تنسب سانا تأسيس مكتبة الجامع إلى جهود شاركت فيها الأسرة وعلماء ومثقفون، وتسجل إعادة فتحها في آذار ٢٠٢٦."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-homs-family-mills-private-waqf-makki-folios",
+        "info": "تذكر أطروحة غينو الوقف الخاص لطواحين عند الحديث عن عائلات حمصية منها الأتاسي. وتُطلب حجج الوقف لتعيين اسم الواقف والجهة المستفيدة."
+      }
+    ],
+    "articles": [
+      "manawwar-najm-and-muhammad-ibrahim-atassi-marriage",
+      "homs-atassi-qusayr-six-millstones-1934",
+      "homs-atassi-waqf-library-reopening-and-family-initiative",
+      "homs-family-mill-waqf-and-collection-records"
     ],
     "see": []
   }

@@ -305,7 +305,12 @@
       "homs-awqaf-new-building-1954-tender-news",
       "homs-hama-road-crushed-stone-tender-1954",
       "abdulhamid-droubi-street-lamps-and-jundi-expansion",
-      "homs-matson-02147-mosque-and-distant-citadel-view"
+      "homs-matson-02147-mosque-and-distant-citadel-view",
+      "abdulhamid-droubi-mirmiran-firman-and-name-1901",
+      "homs-probate-inventory-torn-header-smbh17-1911",
+      "homs-fatima-khidr-inheritance-claim-and-document-dates",
+      "emesa-roman-epitaphs-marthoon-azizos-parent-names",
+      "homs-1889-akhras-betrothal-three-mejidies-sign"
     ],
     "sources": [
       "yaqut-homs",
@@ -700,7 +705,11 @@
       "awm-environs-homs-1942-ni3713-4",
       "kassouha-homs-structural-chart-1998-submission-1999",
       "faris-atassi-muhammad-jundi-homs-municipal-works",
-      "homsonline-homs-city-map-2001"
+      "homsonline-homs-city-map-2001",
+      "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+      "gueno-homs-1911-probate-inventory-smbh17-doc142",
+      "gueno-fatima-khidr-abd-alhadi-land-share-1886",
+      "abdulkarim-roman-emesa-bilingual-parent-names-2023"
     ],
     "questions": [
       "aboud-prints",
@@ -984,7 +993,12 @@
       "homs-awqaf-new-building-1954-tender-news-evidence",
       "homs-hama-road-crushed-stone-tender-1954-evidence",
       "abdulhamid-droubi-street-lamps-and-jundi-expansion-evidence",
-      "homs-matson-02147-mosque-and-distant-citadel-view-evidence"
+      "homs-matson-02147-mosque-and-distant-citadel-view-evidence",
+      "abdulhamid-droubi-mirmiran-firman-and-name-1901-evidence",
+      "homs-probate-inventory-torn-header-smbh17-1911-evidence",
+      "homs-fatima-khidr-inheritance-claim-and-document-dates-evidence",
+      "emesa-roman-epitaphs-marthoon-azizos-parent-names-evidence",
+      "homs-1889-akhras-betrothal-three-mejidies-sign-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1199,7 +1213,10 @@
       "homs-sewage-treatment-1998-rated-capacity-and-population",
       "homs-tripoli-road-from-rail-crossing-to-western-orontes",
       "homs-ghouta-irrigation-canal-separate-from-orontes-2001",
-      "homs-mimas-riverside-recreation-from-travel-to-2001-map"
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map",
+      "homs-mimas-two-level-norias-and-mill-tenure",
+      "homs-orontes-river-mills-and-district-mill-counts",
+      "homs-family-mill-waqf-and-collection-records"
     ],
     "sources": [
       "yaqut-homs",
@@ -1247,7 +1264,10 @@
       "frmae-duraffourd-278-homs-rastan-irrigation-notes",
       "kassouha-homs-municipal-quarters-west-green-belt",
       "homsonline-homs-city-map-2001",
-      "jica-homs-treatment-plant-1998-capacity-table43"
+      "jica-homs-treatment-plant-1998-capacity-table43",
+      "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911",
+      "gueno-homs-water-mills-river-and-district-counts",
+      "gueno-homs-family-mills-private-waqf-makki-folios"
     ],
     "questions": [
       "orontes-channels",
@@ -1286,7 +1306,10 @@
       "homs-sewage-treatment-1998-rated-capacity-and-population-evidence",
       "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence",
       "homs-ghouta-irrigation-canal-separate-from-orontes-2001-evidence",
-      "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence"
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence",
+      "homs-mimas-two-level-norias-and-mill-tenure-evidence",
+      "homs-orontes-river-mills-and-district-mill-counts-evidence",
+      "homs-family-mill-waqf-and-collection-records-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1931,19 +1954,22 @@
     "articles": [
       "homs-market-palmyra-gates",
       "homs-old-city-scope-2014",
-      "homs-bab-dreib-eastern-extension-jundi-and-later-map"
+      "homs-bab-dreib-eastern-extension-jundi-and-later-map",
+      "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy"
     ],
     "sources": [
       "homs-rabahiya-gates",
       "unhabitat-old-homs-map-2014",
       "faris-atassi-muhammad-jundi-homs-municipal-works",
       "homsonline-homs-city-map-2001",
-      "encyclopedia-medieval-homs"
+      "encyclopedia-medieval-homs",
+      "gueno-rasul-al-hamad-heirs-proxy-bab-tadmur-page344"
     ],
     "questions": [
       "homs-market-palmyra-gate-footprints",
       "homs-mreijeh-karm-loaz-2014",
-      "homs-bab-dreib-eastern-extension-jundi-and-later-map-evidence"
+      "homs-bab-dreib-eastern-extension-jundi-and-later-map-evidence",
+      "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -1987,16 +2013,22 @@
     "articles": [
       "bahiri-mimas-and-homs-gardens",
       "homs-mimas-kornesh-hama-road-connection-2001",
-      "homs-mimas-riverside-recreation-from-travel-to-2001-map"
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map",
+      "homs-mimas-two-level-norias-and-mill-tenure",
+      "homs-orontes-river-mills-and-district-mill-counts"
     ],
     "sources": [
       "bahiri-homs-arrival-1902",
-      "homsonline-homs-city-map-2001"
+      "homsonline-homs-city-map-2001",
+      "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911",
+      "gueno-homs-water-mills-river-and-district-counts"
     ],
     "questions": [
       "bahiri-mimas-bridge-location",
       "homs-mimas-kornesh-hama-road-connection-2001-evidence",
-      "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence"
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence",
+      "homs-mimas-two-level-norias-and-mill-tenure-evidence",
+      "homs-orontes-river-mills-and-district-mill-counts-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -3377,7 +3409,8 @@
       "homs-bell-1905-last-hour-beside-rail",
       "homs-milk-collectors-from-farms-to-dairy-2019",
       "qusayr-produce-cold-storage-in-escwa-fieldwork",
-      "homs-qusayr-rastan-return-conditions-index-2026"
+      "homs-qusayr-rastan-return-conditions-index-2026",
+      "homs-atassi-qusayr-six-millstones-1934"
     ],
     "sources": [
       "isam-homs-agriculture-post-and-subdistricts-1308",
@@ -3388,7 +3421,9 @@
       "bell-qadesh-route-1905",
       "escwa-homs-milk-collectors-marketing-2019",
       "escwa-qusayr-cold-storage-center-survey",
-      "iom-homs-districts-conditions-of-return-round5-2026"
+      "iom-homs-districts-conditions-of-return-round5-2026",
+      "gueno-atassi-six-millstones-qusayr-purchase-1934",
+      "gueno-abel-two-atassi-brothers-land-1886"
     ],
     "questions": [
       "homs-qusayr-subdistrict-1308-to-1950-evidence",
@@ -3398,7 +3433,8 @@
       "homs-bell-1905-last-hour-beside-rail-evidence",
       "homs-milk-collectors-from-farms-to-dairy-2019-evidence",
       "qusayr-produce-cold-storage-in-escwa-fieldwork-evidence",
-      "homs-qusayr-rastan-return-conditions-index-2026-evidence"
+      "homs-qusayr-rastan-return-conditions-index-2026-evidence",
+      "homs-atassi-qusayr-six-millstones-1934-evidence"
     ]
   },
   {
@@ -4267,6 +4303,154 @@
     ],
     "questions": [
       "homs-sewage-treatment-1998-rated-capacity-and-population-evidence"
+    ]
+  },
+  {
+    "id": "homs-jabawi-zawiya-bustan-al-diwan",
+    "name": "زاوية الجباوي في بستان الديوان",
+    "aliases": [
+      "الزاوية الجباوية"
+    ],
+    "kind": "زاوية تاريخية",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تذكر موسوعة حمص معالم زاوية الجباوي في بستان الديوان في وصف زوايا المدينة.",
+    "precision": "يحفظ القيد اسم الحي. يُطلب مخطط يعيّن حدود البناء.",
+    "articles": [
+      "homs-jabawi-and-al-khamu-zawiya-building-fabric"
+    ],
+    "sources": [
+      "encyclopedia-medieval-homs"
+    ],
+    "questions": [
+      "homs-jabawi-and-al-khamu-zawiya-building-fabric-evidence"
+    ]
+  },
+  {
+    "id": "homs-north-and-zaydal-1886-land-claim",
+    "name": "سيدنا خالد وزيدل في سجل أرض سنة ١٨٨٦",
+    "aliases": [
+      "زيدل",
+      "سيدنا خالد"
+    ],
+    "kind": "مواضع في دعوى عقارية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تقيد قراءة الدعوى مواضع من بينها سيدنا خالد شمال حمص وزيدل إلى شرقها.",
+    "precision": "يحفظ القيد الموضعين الاسميين. تُراجع خريطة القطع لتعيين حدود كل حصة.",
+    "articles": [
+      "homs-khalid-zaydal-land-register-1886-spatial-scope",
+      "homs-fatima-khidr-inheritance-claim-and-document-dates"
+    ],
+    "sources": [
+      "gueno-fatima-khidr-abd-alhadi-land-share-1886"
+    ],
+    "questions": [
+      "homs-khalid-zaydal-land-register-1886-spatial-scope-evidence",
+      "homs-fatima-khidr-inheritance-claim-and-document-dates-evidence"
+    ]
+  },
+  {
+    "id": "homs-sibai-madafa-family-house",
+    "name": "مضافة آل السباعي في حمص",
+    "aliases": [
+      "مضافة السباعي",
+      "مضافة بني السباعي"
+    ],
+    "kind": "مضافة تاريخية",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يرد الموضع في حارة بني السباعي في قراءة تاريخية وتغطيتين حول صفة العقار واستعماله.",
+    "precision": "تُطلب صورة محضر التحديد والتحرير لتعيين رقم العقار وحدوده.",
+    "articles": [
+      "homs-sibai-madafa-adawiya-urban-location-records"
+    ],
+    "sources": [
+      "syriatv-sibai-homs-madafa-description-2026",
+      "sana-sibai-madafa-homs-public-waqf-statement",
+      "encyclopedia-medieval-homs"
+    ],
+    "questions": [
+      "homs-sibai-madafa-adawiya-urban-location-records-evidence"
+    ]
+  },
+  {
+    "id": "homs-orthodox-diocese-house-restored",
+    "name": "دار مطرانية حمص للروم الأرثوذكس",
+    "aliases": [
+      "المطرانية الأرثوذكسية في حمص"
+    ],
+    "kind": "دار مطرانية",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يصف البيان البطريركي الافتتاح بعد الترميم ويذكر الساحة والدار والصالون.",
+    "precision": "الموضع مثبت بتسمية دار المطرانية. يُطلب مخطط يعيّن المدخل والحدود زمن الافتتاح.",
+    "articles": [
+      "homs-orthodox-diocese-courtyard-and-reception-route-2017"
+    ],
+    "sources": [
+      "antioch-homs-diocese-seat-reopening-may-2017"
+    ],
+    "questions": [
+      "homs-orthodox-diocese-courtyard-and-reception-route-2017-evidence"
+    ]
+  },
+  {
+    "id": "homs-atassi-mosque-library",
+    "name": "مكتبة جامع الأتاسي في حمص",
+    "aliases": [
+      "مكتبة الأتاسي",
+      "مكتبة جامع آل الأتاسي"
+    ],
+    "kind": "مكتبة وقفية",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يقيد خبر سانا إعادة افتتاح المكتبة في ٢٨ آذار ٢٠٢٦ وينسب تأسيسها إلى جهود شاركت فيها الأسرة.",
+    "precision": "تعيّن الأخبار المكتبة باسم الجامع. تبقى إحداثية القاعة ورسم حدودها معلقين على مخطط.",
+    "articles": [
+      "homs-atassi-waqf-library-reopening-and-family-initiative"
+    ],
+    "sources": [
+      "sana-atassi-mosque-library-homs-reopening-2026",
+      "shaam-atassi-mosque-library-and-digitization-plan-2026"
+    ],
+    "questions": [
+      "homs-atassi-waqf-library-reopening-and-family-initiative-evidence"
+    ]
+  },
+  {
+    "id": "homs-tarjuman-al-shifa-hospital",
+    "name": "مشفى الترجمان والشفاء في الدبلان",
+    "aliases": [
+      "مشفى الشفاء",
+      "مشفى الترجمان"
+    ],
+    "kind": "مرفق صحي تاريخي",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تضع بطاقة المؤسسة المشفى في شارع الدبلان وتؤرخ تأسيسه إلى سنة ١٩٥٢.",
+    "precision": "ثبت اسم الشارع في البطاقة. يبقى رقم المبنى وموضعه على خريطة معاصرة للتأسيس مطلوبين.",
+    "articles": [
+      "homs-al-tarjuman-hospital-shifa-name-1952-1979"
+    ],
+    "sources": [
+      "syrmh-homs-tarjuman-shifa-hospital-1952-1979",
+      "syrmh-abd-alrahman-tarjuman-homs-medical-biography"
+    ],
+    "questions": [
+      "homs-al-tarjuman-hospital-shifa-name-1952-1979-evidence"
     ]
   }
 ]

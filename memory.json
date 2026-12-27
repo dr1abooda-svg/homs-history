@@ -852,6 +852,24 @@
         }
       ],
       "conclusion": "يُقابل الوصف المختلف للجزء الأوسط بمعالم التركيب إذا أتيحت للمعاينة."
+    },
+    {
+      "id": "homs-ihsan-bayyat-book-and-family-photographs",
+      "type": "كتاب ذاكرة وتعليق مصور",
+      "title": "الذاكرة المكتوبة والصورتان المنشورتان مع تعزية سلمى",
+      "items": [
+        {
+          "source": "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+          "article": "ihsan-bayyat-memoir-publication-and-droubi-house-memory",
+          "detail": "تعيين طبعة الكتاب وصفتها في قراءة منشورة."
+        },
+        {
+          "source": "syrmh-nasser-condolence-salma-sami-droubi-1967",
+          "article": "salma-sami-droubi-in-cairo-condolence-1967",
+          "detail": "تعريف الصورتين بالمناسبة وتسميته الابنة ووالدها."
+        }
+      ],
+      "conclusion": "يُذكر مصدر كل اسم وتاريخ، وتُراجع صفحة المذكرات مع تعليق الصور للتحقق من توافق الروايتين."
     }
   ]
 }

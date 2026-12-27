@@ -2473,5 +2473,117 @@
     "article": "shafiq-akhras-1974-beirut-finance-corporation-reports",
     "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
     "description": "تعرض القصاصة ترتيبًا إداريًا مرتقبًا في سياق تأسيس مؤسسة التمويل العربية."
+  },
+  {
+    "id": "abdulhamid-droubi-mirmiran-firman-1901-09-07",
+    "title": "فرمان ترفيع عبد الحميد الدروبي إلى ميرميران",
+    "date": "٧ أيلول ١٩٠١ بحسب قراءة الناشر",
+    "iso": "1901-09-07",
+    "sort": 1901,
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "people",
+    "topic": "تأريخ اختلاف اللقب عند مقارنة قيود الشخص نفسه",
+    "source": "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+    "where": "حمص في تعريف صاحب الرتبة",
+    "places": [
+      "homs"
+    ],
+    "article": "abdulhamid-droubi-mirmiran-firman-and-name-1901",
+    "question": "abdulhamid-droubi-mirmiran-firman-and-name-1901-evidence",
+    "description": "يقابل الناشر التاريخ الميلادي بـ٢٣ جمادى الأولى ١٣١٩هـ."
+  },
+  {
+    "id": "salma-sami-droubi-condolence-pictures-1967",
+    "title": "تعزية بوفاة سلمى الدروبي بحسب تعريف الصورتين",
+    "date": "١٩٦٧",
+    "iso": "1967",
+    "sort": 1967,
+    "precision": "year",
+    "period": "modern",
+    "axis": "people",
+    "topic": "توثيق اسم الابنة واسم أبيها في موضع له تاريخ",
+    "source": "syrmh-nasser-condolence-salma-sami-droubi-1967",
+    "where": "القاهرة",
+    "places": [],
+    "article": "salma-sami-droubi-in-cairo-condolence-1967",
+    "question": "salma-sami-droubi-in-cairo-condolence-1967-evidence",
+    "description": "يعرف الناشر سلمى بأنها ابنة السفير السوري سامي الدروبي."
+  },
+  {
+    "id": "homs-atassi-mosque-library-reopened-2026-03-28",
+    "title": "إعادة افتتاح مكتبة جامع الأتاسي",
+    "date": "٢٨ آذار ٢٠٢٦",
+    "iso": "2026-03-28",
+    "sort": 2026,
+    "precision": "day",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "ضبط رواية النشأة وإعادة الخدمة وفهرسة الاقتناء",
+    "source": "sana-atassi-mosque-library-homs-reopening-2026",
+    "where": "حمص",
+    "places": [
+      "homs-atassi-mosque-library"
+    ],
+    "article": "homs-atassi-waqf-library-reopening-and-family-initiative",
+    "question": "homs-atassi-waqf-library-reopening-and-family-initiative-evidence",
+    "description": "يؤرخ تصريح أوقاف حمص إعادة افتتاح المكتبة بعد التأهيل."
+  },
+  {
+    "id": "homs-diocese-reopened-2017-05-27",
+    "title": "افتتاح دار مطرانية حمص بعد الترميم",
+    "date": "٢٧ أيار ٢٠١٧",
+    "iso": "2017-05-27",
+    "sort": 2017,
+    "precision": "day",
+    "period": "recent",
+    "axis": "urban",
+    "topic": "تعيين مواضع متجاورة من وصف حركة مؤرخ",
+    "source": "antioch-homs-diocese-seat-reopening-may-2017",
+    "where": "حمص",
+    "places": [
+      "homs-orthodox-diocese-house-restored"
+    ],
+    "article": "homs-orthodox-diocese-courtyard-and-reception-route-2017",
+    "question": "homs-orthodox-diocese-courtyard-and-reception-route-2017-evidence",
+    "description": "تصف البطريركية جولة الافتتاح بين الساحة والدار والصالون."
+  },
+  {
+    "id": "homs-tarjuman-hospital-founded-1952",
+    "title": "تأسيس مشفى الترجمان في حمص",
+    "date": "١٩٥٢ بحسب بطاقة المؤسسة",
+    "iso": "1952",
+    "sort": 1952,
+    "precision": "year",
+    "period": "modern",
+    "axis": "services",
+    "topic": "تمييز تاريخ المرفق من تاريخ توسيع فريقه وتبديل اسمه",
+    "source": "syrmh-homs-tarjuman-shifa-hospital-1952-1979",
+    "where": "الدبلان، حمص",
+    "places": [
+      "homs-tarjuman-al-shifa-hospital"
+    ],
+    "article": "homs-al-tarjuman-hospital-shifa-name-1952-1979",
+    "question": "homs-al-tarjuman-hospital-shifa-name-1952-1979-evidence",
+    "description": "تسند بطاقة المشفى التأسيس إلى عبد الرحمن الترجمان."
+  },
+  {
+    "id": "homs-statement-betrothal-1889-12-30",
+    "title": "ذكر خطبة جرجس حنا الأخرس في يوميات المطران",
+    "date": "٣٠ كانون الأول ١٨٨٩",
+    "iso": "1889-12-30",
+    "sort": 1889,
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "daily",
+    "topic": "قراءة تفاصيل عادة الخطبة في قيد مؤرخ من اليوميات",
+    "source": "atallah-akhras-betrothal",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-1889-akhras-betrothal-three-mejidies-sign",
+    "question": "homs-1889-akhras-betrothal-three-mejidies-sign-evidence",
+    "description": "يسمي القيد الخاطب وأبا المخطوبة ويذكر ثلاثة مجيديات وموعد العلامة."
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "version": "32.0.0",
+  "version": "33.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -6861,6 +6861,276 @@
       "locator": "C989990، رقم التسجيل B01072P وروابط الأجزاء الثلاثة",
       "url": "https://www.awm.gov.au/collection/C989990",
       "note": "يصف الفهرس دمج الأجزاء الثلاثة، ويربط وصف التركيب ببطاقات اللوحات المنفردة."
+    },
+    {
+      "id": "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+      "title": "فرمان رتبة ميرميران لعبد الحميد الدروبي في أرشيف مهيب الدروبي",
+      "by": "أرشيف مهيب الدروبي؛ نشر فارس الأتاسي في التاريخ السوري المعاصر",
+      "year": "٢٣ جمادى الأولى ١٣١٩هـ، ٧ أيلول ١٩٠١ بحسب قراءة الناشر",
+      "type": "فرمان مصور مع شرح لألقابه",
+      "locator": "صورة الفرمان تحت اسم المحرر، وخاتمة الصفحة التي تسمي الأرشيف",
+      "url": "https://syrmh.com/2023/09/13/%D9%81%D8%B1%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%A7%D8%B4%D8%A7%D9%88%D9%8A%D8%A9-%D9%84%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%A8%D9%8A-%D8%B9/",
+      "note": "عُوينت صورة تحمل الطغراء والنص العثماني. تُنسب قراءة الرتبة والتاريخ والصيغة التي تلي الترفيع إلى شرح ناشرها."
+    },
+    {
+      "id": "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+      "title": "غازي وسامي ابنا مصباح في ترجمة غازي الدروبي",
+      "by": "موقع آل الدروبي، ترجمة غازي بن مصباح",
+      "year": "١٩٤٠ للمولد بحسب الترجمة",
+      "type": "ترجمة عائلية منشورة",
+      "locator": "عنوان ترجمة غازي وسطر الأخوّة وتفصيل الشهادة الثانوية",
+      "url": "https://www.droubi-family.com/%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1-%D8%BA%D8%A7%D8%B2%D9%8A-%D8%A7%D9%84%D8%AF%D8%B1%D9%88%D8%A8%D9%8A/",
+      "note": "تسمي الصفحة غازي بن مصباح الدروبي شقيقًا لسامي بن مصباح، وتذكر ثانوية الزهراوي في حمص ضمن دراسة غازي."
+    },
+    {
+      "id": "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+      "title": "فواز وشفيق الأخرس في رواية صحفية عن صلة الفرع",
+      "by": "إبراهيم حميدي، صحيفة الشرق الأوسط",
+      "year": "٦ حزيران ٢٠٢٠",
+      "type": "تقرير صحفي منشور",
+      "locator": "المادة 2320851، الفقرة التي تسمي شفيق ابن عم فواز",
+      "url": "https://aawsat.com/home/article/2320851",
+      "note": "يصرح الكاتب بالنسب بين شفيق وفواز بصيغة ابن عم. لا يسمي التقرير الأب أو الجد المشترك في الفقرة نفسها."
+    },
+    {
+      "id": "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+      "title": "شفيق وسامي الأخرس في دليل أعمال مؤسسة التمويل العربية",
+      "by": "دليل البيان التجاري، المراقب غروب",
+      "year": "تاريخ بيانات البطاقة بحاجة إلى ضبط",
+      "type": "دليل أعمال مصوّر",
+      "locator": "ص ١٠ الرقمية من دليل المصارف، صف مؤسسة التمويل العربية في لبنان",
+      "url": "https://almorakebgroup.com/wp-content/uploads/2018/10/Lebanon-Banks.pdf#page=10",
+      "note": "يجمع القيد اسمَي Chafic Akhras وSami Akhras في خانة المؤسسة. تعين وثيقة مؤرخة أدوار كل اسم في الفترة التي يصفها الدليل."
+    },
+    {
+      "id": "droubi-family-why-site-muheeb-archive-editor",
+      "title": "مهيب الدروبي وإدارة شجرة الأسرة في تعريف موقع آل الدروبي",
+      "by": "محررو موقع آل الدروبي",
+      "year": "بلا تاريخ ظاهر في بطاقة التعريف",
+      "type": "بيان تعريفي عائلي",
+      "locator": "صفحة «لماذا هذا الموقع»، الفقرة التي تسمي جامعي مادته ومحرريه",
+      "url": "https://www.droubi-family.com/%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9/",
+      "note": "تسمي الصفحة مهيب الدروبي بكنيته وتصف عمله في تحرير الموقع وإدارة شجرة الأسرة، وتعيّن مساهمة مستقلة لمحمد صلاح الدين الدروبي."
+    },
+    {
+      "id": "syrmh-nasser-condolence-salma-sami-droubi-1967",
+      "title": "تعزية جمال عبد الناصر بوفاة سلمى ابنة سامي الدروبي",
+      "by": "التاريخ السوري المعاصر، متحف الصور",
+      "year": "١٩٦٧ بحسب تعريف الصورة المنشورة",
+      "type": "صورتان منشورتان مع تعليق صحفي",
+      "locator": "صفحة التعزية، الصورتان وشرح الناشر الذي يعيّن اسم الابنة وصفة السفير",
+      "url": "https://syrmh.com/2024/02/11/%D8%AA%D8%B9%D8%B2%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D8%AC%D9%85%D8%A7%D9%84-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1-%D8%A8%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D8%A8%D9%86/",
+      "note": "يربط تعريف الوثيقة ابنة السفير السوري في القاهرة باسم سلمى الدروبي. تظهر في الصفحة صورتان للمناسبة، ويستند تعيين الاسم وصلة الأبوة إلى التعليق."
+    },
+    {
+      "id": "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+      "title": "إحسان بيات وطبعة كتابها عن سامي الدروبي",
+      "by": "العربي الجديد، مقال «عندما تحكي هؤلاء الزوجات»",
+      "year": "٢٠٢١، تاريخ المقال؛ ١٩٨٢ تاريخ الطبعة المذكورة",
+      "type": "قراءة صحفية ببليوغرافية",
+      "locator": "الفقرة التي تسمي كتاب «سامي الدروبي» ودار الكرمل في دمشق",
+      "url": "https://www.alaraby.co.uk/opinion/%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D8%AA%D8%AD%D9%83%D9%8A-%D9%87%D8%A4%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%B2%D9%88%D8%AC%D8%A7%D8%AA",
+      "note": "يقيد المقال تأليف إحسان بيات الدروبي كتابًا عن زوجها، وينسب نشره إلى دار الكرمل في دمشق سنة ١٩٨٢."
+    },
+    {
+      "id": "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+      "title": "زواج محمد إبراهيم الأتاسي ومنوّر ابنة نجم الدين في ترجمة حمصية",
+      "by": "التاريخ السوري المعاصر، ترجمة محمد إبراهيم الأتاسي",
+      "year": "٢٠٢٢، تاريخ النشر",
+      "type": "سيرة بحثية منشورة",
+      "locator": "الفقرة العائلية بعد الميلاد، وتسمية والد الزوجة وجدها",
+      "url": "https://syrmh.com/2022/11/15/%D9%85%D8%AD%D9%85%D8%AF-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A7%D9%84%D8%A3%D8%AA%D8%A7%D8%B3%D9%8A/",
+      "note": "تسمي الترجمة منوّر ابنة نجم الدين بن محمود زوجة لمحمد إبراهيم الأتاسي، وتصفها بابنة عمه."
+    },
+    {
+      "id": "feneks-muhammad-ibrahim-atassi-municipal-biography",
+      "title": "محمد بن إبراهيم الأتاسي في تراجم رؤساء بلدية حمص",
+      "by": "فينيكس، سيرة محمد بن إبراهيم الأتاسي",
+      "year": "في ترجمة رجل عاش بين ١٨٨٢ و١٩٣٠",
+      "type": "ترجمة منشورة",
+      "locator": "رأس الترجمة وبيان الاسم والصفة البلدية",
+      "url": "https://www.feneks.net/society/portrait/82791-alsyd-mhmd-bn-abrahym-alatasy-1882-1930m-alryys-alasbq-lbldyt-hms",
+      "note": "يظهر الاسم الأبوي صريحًا في رأس الترجمة، وتُعين هوية صاحب الاسم بصفته في البلدية."
+    },
+    {
+      "id": "gueno-rasul-al-hamad-heirs-proxy-bab-tadmur-page344",
+      "title": "وكالة ورثة رسول الحماد من محلة باب تدمر",
+      "by": "فانيسا غينو، حمص في العقود العثمانية الأخيرة",
+      "year": "٢٠٠٨، سنة الأطروحة",
+      "type": "قراءة سجل قضائي في أطروحة",
+      "locator": "ص ٣٤٤ المطبوعة، فقرة محمد مأمون الحنفي وورثة رسول الحماد",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تسمي فقرة حمص خمسة ورثة للحاج رسول الحماد ووكيلهم محمد مأمون أفندي الحنفي، وتعين محلتهم في باب تدمر."
+    },
+    {
+      "id": "gueno-homs-1911-probate-inventory-smbh17-doc142",
+      "title": "جرد تركة في سجل محكمة بداية حمص، الوثيقة ١٤٢",
+      "by": "فانيسا غينو، حمص في العقود العثمانية الأخيرة",
+      "year": "١٩١١، تاريخ مجموعة السجل",
+      "type": "وصف سجل قضائي في أطروحة",
+      "locator": "ص ١٣٠–١٣١ المطبوعة، الهامش ١٧٩؛ SMBH 17، الوثيقة ١٤٢، ص ٢٧٣–٢٧٦ من السجل",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تصف الباحثة جرد تركة لزوجة المتوفى وأربعة قاصرين، وتذكر تمزق رأس الوثيقة وحفظها في سجل لمحكمة البداية."
+    },
+    {
+      "id": "gueno-fatima-khidr-abd-alhadi-land-share-1886",
+      "title": "فاطمة بنت خضر في دعوى إرث أرض سنة ١٨٨٦",
+      "by": "فانيسا غينو، حمص في العقود العثمانية الأخيرة",
+      "year": "١٨٨٦ وفق رأس عرض الدعوى",
+      "type": "تحليل دعوى عقارية عثمانية",
+      "locator": "ص ٣١٤–٣١٦ المطبوعة، فقرة أربعة قراريط في دعوى ابن فاطمة بنت خضر والهامش ٥٤",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تسجل الباحثة اسم الأم والجد ومقدار الحصة المدعاة. ويحتاج تاريخ قيد الدعوى إلى مقابلة تاريخ المتن بتاريخ وثيقة الهامش."
+    },
+    {
+      "id": "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911",
+      "title": "طاحونة الناعورة ومورد الماء في الميماس الوارد في وثيقة ١٩١١",
+      "by": "فانيسا غينو، قراءة للزهراوي وبواسيير",
+      "year": "٢٤ نيسان ١٩١١ في مرجع الوثيقة",
+      "type": "دراسة قيد قضائي ووصف بساتين",
+      "locator": "ص ٢٢٠–٢٢٢ المطبوعة، فقرة زور الناعورة والهوامش ٣٦١–٣٦٢",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تعين الفقرة زور الناعورة وفرع الميماس، وتصف فائدة الناعورتين المتفاوتتين في الارتفاع للسقاية."
+    },
+    {
+      "id": "gueno-atassi-six-millstones-qusayr-purchase-1934",
+      "title": "شراء طاحونة من ست رحى في القصير سنة ١٩٣٤",
+      "by": "فانيسا غينو، عن الزهراوي والسجلات القضائية",
+      "year": "١٩٣٤ في وصف الشراء",
+      "type": "دراسة نشاط تجاري وعقاري",
+      "locator": "ص ٢٢٢ المطبوعة، فقرة القصير والهوامش ٣٦٦–٣٦٧",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تنسب القراءة شراء الطاحونة ذات الرحى الست إلى ثلاثة من آل الأتاسي، وتقابلها مع قيود ملكية أسبق في ريف حمص."
+    },
+    {
+      "id": "gueno-naqrour-gold-bracelets-1911-smbh17",
+      "title": "أساور ذهب في رهن أحد آل نقرور في قيد سنة ١٩١١",
+      "by": "فانيسا غينو، عن سجل محكمة البداية بحمص",
+      "year": "٢٩ آذار ١٩١١ وفق إحالة الوثيقة",
+      "type": "تحليل نوع ضمان في سجل قضائي",
+      "locator": "ص ٣٤٣ المطبوعة، الهامش ١٣٩؛ SMBH 17، الوثيقة ١٠، ص ١١–١٣",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تعين الحاشية نوع الضمان في وثيقة من أحد أفراد الأسرة، وتذكر قيد الأساور الذهبية في معاملة ائتمانية."
+    },
+    {
+      "id": "gueno-abel-two-atassi-brothers-land-1886",
+      "title": "قيد أخوين من آل الأتاسي يطالبان بأرض في آبل",
+      "by": "فانيسا غينو، عن سجل محكمة البداية بحمص",
+      "year": "٥ نيسان ١٨٨٦ وفق إحالة الوثيقة",
+      "type": "قراءة دعوى أرض في أطروحة",
+      "locator": "ص ٢٢٢، الهامش ٣٦٧؛ SMBH 1، الوثيقة ١٦",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تذكر الحاشية أخوين من آل الأتاسي يطالبان بإثبات حقهما في أرض بآبل بين حمص والقصير."
+    },
+    {
+      "id": "syriatv-sibai-homs-madafa-description-2026",
+      "title": "مضافة السباعي ومسألة توصيفها في تقرير من حمص",
+      "by": "تلفزيون سوريا، تقرير محلي",
+      "year": "٢٢ نيسان ٢٠٢٦",
+      "type": "تغطية لمعلم عمراني وشهادات عن إدارته",
+      "locator": "الفقرة الأولى وتصريح مدير إعلام الأوقاف عن محضر التحديد والتحرير",
+      "url": "https://www.syria.tv/بعد-جدل-توصيفها-الوقفي-مضافة-السباعي-على-أعتاب-تسوية-في-حمص",
+      "note": "يسمي التقرير المضافة، ويورد عن مديرية الأوقاف تسجيل العقار سنة ١٩٢٢ باسم وقف جامع العدوية. ويذكر أن التسوية كانت مرتقبة وقت نشره."
+    },
+    {
+      "id": "sana-sibai-madafa-homs-public-waqf-statement",
+      "title": "مضافة آل السباعي كما وصفها خبر أوقاف حمص",
+      "by": "سانا، تغطية مديرية الأوقاف بحمص",
+      "year": "نيسان ٢٠٢٦",
+      "type": "خبر رسمي عن معلم حضري",
+      "locator": "خبر 2454006، اسم المضافة وموجز توصيف العقار",
+      "url": "https://sana.sy/governorates/homs/2454006/",
+      "note": "تصف التغطية المضافة بوصفها جزءًا من التراث الاجتماعي الحمصي، وتعكس موقف الإدارة من صفة العقار في تاريخ النشر."
+    },
+    {
+      "id": "antioch-homs-diocese-seat-reopening-may-2017",
+      "title": "افتتاح دار مطرانية حمص بعد ترميمها",
+      "by": "بطريركية أنطاكية وسائر المشرق للروم الأرثوذكس",
+      "year": "٢٧ أيار ٢٠١٧",
+      "type": "خبر مؤسسي عن مبنى وتجهيزه",
+      "locator": "المادة 1665، وصف الوصول والصلاة ورفع الستار والاستقبال",
+      "url": "https://antiochpatriarchate.org/ar/page/1665/",
+      "note": "يحدد الخبر أن الافتتاح أعقب ترميمًا، ويذكر ساحة المطرانية ثم الدار وصالون الاستقبال في وصف الحركة داخل المكان."
+    },
+    {
+      "id": "abdulkarim-roman-emesa-bilingual-parent-names-2023",
+      "title": "أسماء الأمهات والآباء والأبناء في تحليل نقوش إيميسا وإقليمها",
+      "by": "مأمون عبد الكريم، Studia Eblaitica 9",
+      "year": "٢٠٢٣",
+      "type": "دراسة آثار منشورة",
+      "locator": "ص ١٥٤–١٥٦، قسم الأسماء المختلطة وأمثلة الأبوة؛ DOI 10.13173/STEBLA.9.1.145",
+      "url": "https://www.researchgate.net/publication/375527038_The_population_of_Emesa_and_its_region_in_Roman_period",
+      "note": "يسمي الباحث سيليثا ابنة تيبيريوس كلاوديوس تايمالاس ومارثون ابنة أنطيوخوس وعزيزوس ابن يوتيخوس لتوضيح اختلاف أصل الأسماء في الأسرة الواحدة."
+    },
+    {
+      "id": "sana-atassi-mosque-library-homs-reopening-2026",
+      "title": "إعادة افتتاح مكتبة جامع الأتاسي في حمص",
+      "by": "الوكالة العربية السورية للأنباء، عن مديرية الأوقاف",
+      "year": "٢٨ آذار ٢٠٢٦",
+      "type": "خبر افتتاح مكتبة عامة",
+      "locator": "المادة 2436064، وصف الافتتاح وتاريخ التأسيس الأهلي ومقتنيات المكتبة",
+      "url": "https://sana.sy/governorates/homs/2436064/",
+      "note": "يسمي الخبر الأسرة بين المساهمين في تأسيس المكتبة قبل الثورة، ويقيد إعادة الافتتاح بعد أعمال تأهيل."
+    },
+    {
+      "id": "shaam-atassi-mosque-library-and-digitization-plan-2026",
+      "title": "خطط توسيع تجربة المكتبة الوقفية في حمص",
+      "by": "شبكة شام، عن مديرية أوقاف حمص",
+      "year": "آذار ٢٠٢٦",
+      "type": "خبر ومقابلة مؤسسية",
+      "locator": "فقرة خطة المكتبات الوقفية بعد إعادة افتتاح مكتبة جامع الأتاسي",
+      "url": "https://shaam.org/local/أوقاف-حمص-توضح-لـشام-تفاصيل-افتتاح-أول-مكتبة-وقفية-وخطط-التوسع-والرقمنة",
+      "note": "ينقل التقرير الحديث عن خطط توسيع المكتبات ويذكر أماكن مقترحة بينها مكتبة المسجد الكبير."
+    },
+    {
+      "id": "gueno-homs-family-mills-private-waqf-makki-folios",
+      "title": "وقفيات الطواحين العائلية في حمص في إحالة إلى المجموعة الحميدية",
+      "by": "فانيسا غينو، حمص في العقود العثمانية الأخيرة",
+      "year": "٢٠٠٨ للأطروحة؛ اليوميات من أوائل القرن الثامن عشر",
+      "type": "دراسة وقف وطواحين",
+      "locator": "ص ٢٢١–٢٢٢ المطبوعة، الهامش ٣٦٥؛ يوميات المكّي، الورقتان ١٢٥ و١٤٤ بحسب الإحالة",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تعرض الأطروحة طواحين تندرج في وقف خاص للعائلات، ومن أمثلتها آل الأتاسي، وتحيل إلى موضعين من يوميات المكّي."
+    },
+    {
+      "id": "syrmh-homs-tarjuman-shifa-hospital-1952-1979",
+      "title": "مشفى الترجمان والشفاء في شارع الدبلان بحمص",
+      "by": "التاريخ السوري المعاصر، ملف المؤسسات الصحية",
+      "year": "١٩٥٢ للتأسيس و١٩٧٩ للتعاقدات كما ورد في الخبر",
+      "type": "بطاقة مؤسسة صحية تاريخية",
+      "locator": "فقرة العنوان والتأسيس وتغيير الاسم بعد التعاقد مع أطباء آخرين",
+      "url": "https://syrmh.com/2023/02/22/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AD%D9%85%D8%B5/",
+      "note": "يضع التقرير المشفى في الدبلان، وينسب إنشاءه إلى عبد الرحمن الترجمان، ويذكر اسم الشفاء في سياق التعاقدات اللاحقة."
+    },
+    {
+      "id": "syrmh-abd-alrahman-tarjuman-homs-medical-biography",
+      "title": "عبد الرحمن الترجمان في سيرة مهنية حمصية",
+      "by": "التاريخ السوري المعاصر، ترجمة الطبيب عبد الرحمن الترجمان",
+      "year": "٢٢ آذار ٢٠٢٣، تاريخ النشر",
+      "type": "ترجمة مهنية منشورة",
+      "locator": "الفقرة عن التأسيس والتعاقدات سنة ١٩٧٩ وتسمية المشفى",
+      "url": "https://syrmh.com/2023/03/22/%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%B1%D8%AC%D9%85%D8%A7%D9%86/",
+      "note": "تصف الترجمة عمل عبد الرحمن الترجمان في المشفى وتذكر أسماء من تعاقدوا معه في ١٩٧٩، منهم فواز وشبيب الأتاسي."
+    },
+    {
+      "id": "horrya-north-homs-civil-land-records-copying-report",
+      "title": "تجربة توثيق السجلات المدنية والعقارية في ريف حمص الشمالي",
+      "by": "حرية برس، تقرير ميداني",
+      "year": "١١ تشرين الثاني ٢٠١٧، تاريخ النشر",
+      "type": "تقرير حفظ وثائق محلية",
+      "locator": "المادة 37287، فقرة توثيق السجلات السابقة ومحاولة حفظها",
+      "url": "https://horrya.net/archives/37287",
+      "note": "يصف التقرير مبادرة توثيق تحفظ قيودًا مدنية وعقارية في ريف حمص. تظل صحة أي قيد أسري متوقفة على تسمية سجله وتاريخ صورته."
+    },
+    {
+      "id": "gueno-homs-water-mills-river-and-district-counts",
+      "title": "طواحين على مجرى العاصي وطواحين القضاء في إحصاءات القرن التاسع عشر",
+      "by": "فانيسا غينو، عن سالنامتين ووصف محلي لسنة ١٨٦٢–١٨٦٣",
+      "year": "من ١٨٦٢ إلى ١٨٧٣ في الشواهد المنقولة",
+      "type": "مقارنة أوصاف مائية وإحصاءات",
+      "locator": "ص ٢٢٠–٢٢١ المطبوعة والهوامش ٣٥٦–٣٥٨، فقرة عدد الطواحين ونطاق العد",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تورد غرّة الفترة نحو عشر طواحين على العاصي وفق وصف محلي، وتذكر أربعًا وعشرين طاحونة في جدول لقضاء حمص في السالنامات."
     }
   ],
   "articles": [
@@ -8109,7 +8379,8 @@
         "ghayath-akhras-atassi-exhibition-1993",
         "anas-akhras-homs-september-2013",
         "homs-ramadan-qanaqat-droubi-akhras",
-        "shukrallah-akhras-1901-autograph-location"
+        "shukrallah-akhras-1901-autograph-location",
+        "homs-1889-akhras-betrothal-three-mejidies-sign"
       ],
       "sections": [
         {
@@ -8408,7 +8679,8 @@
         "homs-sanjak-petition-1901",
         "droubi-and-homs-election",
         "abdulhalim-droubi-imperial-estates-promotion",
-        "homs-abdulhamid-1891-council-name-reading"
+        "homs-abdulhamid-1891-council-name-reading",
+        "abdulhamid-droubi-mirmiran-firman-and-name-1901"
       ],
       "sections": [
         {
@@ -9402,7 +9674,8 @@
         "droubi-ihsan-1889",
         "hawarin-through-three-registers",
         "nebi-mend-bell-route",
-        "droubi-merchants-and-chamber"
+        "droubi-merchants-and-chamber",
+        "abdulhamid-droubi-mirmiran-firman-and-name-1901"
       ],
       "sections": [
         {
@@ -10457,7 +10730,8 @@
         "homs-aga-farkouh-house-fabric",
         "homs-workshop-al-amin-siraj-neighborhood",
         "homs-rooflines-courtyard-openings-matson-castle-view",
-        "homs-dawami-idris-house-courtyard-2016-iccrom"
+        "homs-dawami-idris-house-courtyard-2016-iccrom",
+        "homs-jabawi-and-al-khamu-zawiya-building-fabric"
       ],
       "sections": [
         {
@@ -11490,7 +11764,9 @@
         "homs-naddaf-handloom-shuttle-and-reed",
         "sami-droubi-teachers-college-and-homs-classrooms",
         "homs-cloth-in-al-umari-comparison",
-        "sami-droubi-jamal-atassi-fanon-1963"
+        "sami-droubi-jamal-atassi-fanon-1963",
+        "ghazi-and-sami-misbah-droubi-fraternal-source",
+        "salma-sami-droubi-in-cairo-condolence-1967"
       ],
       "batch": 2,
       "question": "sami-misbah-droubi-loom-translation-evidence",
@@ -11549,7 +11825,8 @@
         "droubi-national-roads-1883",
         "homs-sanjak-petition-1901",
         "bahiri-mimas-and-homs-gardens",
-        "homs-maarif-bab-al-suq-properties"
+        "homs-maarif-bab-al-suq-properties",
+        "manawwar-najm-and-muhammad-ibrahim-atassi-marriage"
       ],
       "batch": 2,
       "question": "muhammad-najib-atassi-road-petition-house-evidence",
@@ -13036,7 +13313,8 @@
         "emesa-tomb-five-antioch-tetradrachm",
         "homs-old-city-scope-2014",
         "emesa-epitaph-2336-basalt-damascius",
-        "homs-dar-al-salam-basalt-funerary-survey"
+        "homs-dar-al-salam-basalt-funerary-survey",
+        "emesa-roman-epitaphs-marthoon-azizos-parent-names"
       ],
       "question": "emesa-hamidiyya-five-stelae-evidence",
       "sections": [
@@ -13143,7 +13421,8 @@
       "related": [
         "emesa-epitaph-2336-basalt-damascius",
         "mar-elian-frescoes-homs",
-        "homs-umm-zunnar-1852-1953-records"
+        "homs-umm-zunnar-1852-1953-records",
+        "emesa-roman-epitaphs-marthoon-azizos-parent-names"
       ],
       "question": "emesa-late-antique-family-monastery-inscriptions-evidence",
       "sections": [
@@ -13951,7 +14230,8 @@
       "related": [
         "homs-land-reform-two-names",
         "droubi-palace-and-municipality",
-        "ziyad-haydar-sabri-droubi-agrarian-reform-lists"
+        "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
+        "salma-sami-droubi-in-cairo-condolence-1967"
       ],
       "batch": 3,
       "edition": 13,
@@ -14220,7 +14500,8 @@
       "related": [
         "khalid-mosque-works-panel",
         "homs-hamidiyya-six-mortgaged-shops",
-        "homs-aerial-1933-ifpo-21535"
+        "homs-aerial-1933-ifpo-21535",
+        "homs-khalid-zaydal-land-register-1886-spatial-scope"
       ],
       "batch": 3,
       "edition": 13,
@@ -14535,7 +14816,10 @@
       "related": [
         "homs-khalid-northern-suburb-ottoman",
         "homs-beyond-wall-to-1946",
-        "homs-bidaya-court-yearbook-layout"
+        "homs-bidaya-court-yearbook-layout",
+        "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy",
+        "homs-fatima-khidr-inheritance-claim-and-document-dates",
+        "homs-naqrour-gold-bracelets-1911-credit-register"
       ],
       "focus": "أين تقع الدكاكين الستة وما تاريخ السند في الوثيقة ١٢؟",
       "question": "homs-hamidiyya-six-mortgaged-shops-evidence",
@@ -15609,7 +15893,8 @@
         "droubi-credit-and-kin",
         "homs-kharkhar-mill-wheat-plots-1886",
         "homs-garden-land-tenancy-boissiere",
-        "rastan-tekke-hospitality-evliya"
+        "rastan-tekke-hospitality-evliya",
+        "homs-family-mill-waqf-and-collection-records"
       ],
       "focus": "أي ساقية كانت تسقي بستان الفهم وكيف صيغ حقها في الوثيقة؟",
       "question": "homs-al-fahm-waqf-garden-water-1810-evidence",
@@ -15661,7 +15946,9 @@
         "upper-orontes-watermills-field-survey",
         "homs-al-fahm-waqf-garden-water-1810",
         "homs-garden-dress-and-irrigated-work",
-        "talbiseh-nawaz-petroleum-mill-1949"
+        "talbiseh-nawaz-petroleum-mill-1949",
+        "homs-atassi-qusayr-six-millstones-1934",
+        "homs-orontes-river-mills-and-district-mill-counts"
       ],
       "focus": "أين تقع الطاحونة بين النهر والساقية وكيف كُتب اسمها في سجل ١٨٨٦؟",
       "question": "homs-kharkhar-mill-wheat-plots-1886-evidence",
@@ -17209,7 +17496,8 @@
         "sami-misbah-droubi-loom-translation",
         "homs-national-library-first-decade",
         "sami-droubi-teachers-college-and-homs-classrooms",
-        "sami-droubi-jamal-atassi-fanon-1963"
+        "sami-droubi-jamal-atassi-fanon-1963",
+        "ihsan-bayyat-memoir-publication-and-droubi-house-memory"
       ],
       "focus": "ما تواريخ الإيداع وصفحات العنوان التي توثق نشر كل جزء من ترجمة سامي الدروبي؟",
       "question": "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
@@ -20056,7 +20344,8 @@
       "related": [
         "homs-sanjak-petition-1901",
         "said-droubi-commerce-agriculture-salname-1318",
-        "droubi-merchants-and-chamber"
+        "droubi-merchants-and-chamber",
+        "muheeb-droubi-firman-and-family-archive-credit"
       ],
       "focus": "أي أصل آخر يذكر اسم الأب لعبد الخالق الدروبي أو يربط أصحاب الصيغ الثلاث؟",
       "question": "droubi-three-name-block-sanjak-petition-1901-evidence",
@@ -21642,7 +21931,8 @@
       "related": [
         "sami-misbah-droubi-loom-translation",
         "sami-droubi-dostoevsky-cairo-1967-edition",
-        "homs-ittihad-scientific-school-merger-1915-1916"
+        "homs-ittihad-scientific-school-merger-1915-1916",
+        "ghazi-and-sami-misbah-droubi-fraternal-source"
       ],
       "focus": "أي كشف ثانوي أو قرار يحدد سنة تخرج سامي الدروبي وأول مدرسة درّس فيها في حمص؟",
       "question": "sami-droubi-teachers-college-and-homs-classrooms-evidence",
@@ -27677,7 +27967,8 @@
       "summary": "تسمّي الدراسة موضع طاحونة السبعة على العاصي، ويتيح بحث عمارة الطواحين تحديد أجزاء المسار التي تحتاج إلى معاينة.",
       "related": [
         "homs-sabaa-mill-entrance-inscription-864",
-        "homs-makki-mujahidiya-opening-season"
+        "homs-makki-mujahidiya-opening-season",
+        "homs-mimas-two-level-norias-and-mill-tenure"
       ],
       "focus": "هل بقي مسار قابل للمعاينة بين مأخذ النهر وغرفة التشغيل ومخرج الماء؟",
       "question": "homs-sabaa-mill-water-inlet-questions-evidence",
@@ -30984,7 +31275,8 @@
         "deir-baalba-mud-houses-and-roof-repair-1985",
         "homs-outskirts-water-and-sewer-extension-plan-1984",
         "homs-land-use-built-open-green-1988-to-2007",
-        "homs-bab-omar-gap-on-may-1945-map"
+        "homs-bab-omar-gap-on-may-1945-map",
+        "homs-khalid-zaydal-land-register-1886-spatial-scope"
       ],
       "focus": "متى دخلت دير بعلبة وبابا عمرو في الحدود الإدارية لمدينة حمص؟",
       "question": "homs-baalba-baba-amr-former-villages-city-growth-evidence",
@@ -32140,7 +32432,8 @@
       "related": [
         "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
         "homs-land-reform-two-names",
-        "musharrfa-spring-irrigation-gibert-1949"
+        "musharrfa-spring-irrigation-gibert-1949",
+        "north-homs-civil-and-land-record-documentation-2017"
       ],
       "focus": "هل توجد حجة مؤرخة قرب منتصف القرن التاسع عشر تسمي صاحب الأرض المنسوبة إلى الدروبي؟",
       "question": "droubi-name-musharrfa-oral-land-account-evidence",
@@ -32578,7 +32871,8 @@
       "summary": "تثبت صفحة المقال اسم فواز الأخرس كاملًا في فريق ضم جون كيتس وتعين القسم والمستشفيين في ذلك العام.",
       "related": [
         "fawaz-akhras-coauthor-record-june-1985",
-        "fawaz-akhras-early-medical-publications"
+        "fawaz-akhras-early-medical-publications",
+        "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records"
       ],
       "focus": "متى بدأ ارتباط فواز الأخرس بالقسم الذي يظهر باسمه في صفحة ١٩٨٤؟",
       "question": "fawaz-akhras-1984-keates-and-london-department-evidence",
@@ -33653,7 +33947,8 @@
       "summary": "يضع المخطط شارع السبيل واسم زنطة بين المحطة والقلعة، ويعين موضع الاسمين في شبكة أوسع من الطرق.",
       "related": [
         "homs-may-1945-station-and-citadel-on-same-map",
-        "homs-almahatta-quarter-1946-cartography"
+        "homs-almahatta-quarter-1946-cartography",
+        "homs-sibai-madafa-adawiya-urban-location-records"
       ],
       "focus": "هل بقي اسم زنطة في اللوحات البلدية وعناوين المباني، وما امتداده عند أهل المحطة؟",
       "question": "homs-sabil-street-and-zantah-near-station-1945-evidence",
@@ -33752,7 +34047,8 @@
         "homs-orchards-defined-planning-area-1946-1966",
         "homs-1954-ghouta-damascus-road-addresses",
         "homs-ghouta-and-hamra-streets-on-2001-city-map",
-        "homs-mimas-kornesh-hama-road-connection-2001"
+        "homs-mimas-kornesh-hama-road-connection-2001",
+        "homs-orthodox-diocese-courtyard-and-reception-route-2017"
       ],
       "focus": "أيّ حدّ من حدود الغوطة في الشكل يوافق حدًا سابقًا للأراضي الزراعية؟",
       "question": "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries-evidence",
@@ -33998,7 +34294,9 @@
       "related": [
         "homs-halim-akhras-import-licensing",
         "ahmad-akhras-merchants-1877",
-        "shafiq-akhras-1974-beirut-finance-corporation-reports"
+        "shafiq-akhras-1974-beirut-finance-corporation-reports",
+        "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
+        "sami-akhras-in-shafiq-family-notice-and-directory"
       ],
       "focus": "أي وثيقة شخصية تجمع بين مكان مولد شفيق الأخرس ودراسته في باريس ونشاطه في دمشق؟",
       "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
@@ -34458,7 +34756,8 @@
       "summary": "يرسم مخطط ١٩٤٥ معلمين كنسيين قريبين من بعضهما بتسميتين مختلفتين. وتسمح سجلات الرعايا باختبار التكريس والعنوان في ذلك التاريخ.",
       "related": [
         "homs-jesuit-monastery-courtyard-and-layout",
-        "homs-orthodox-scientific-school-1910-1914"
+        "homs-orthodox-scientific-school-1910-1914",
+        "homs-orthodox-diocese-courtyard-and-reception-route-2017"
       ],
       "focus": "أي أسماء تكريس تحملها المؤسستان في سجل منتصف الأربعينيات، وأي أرقام للعقارات تثبت المطابقة؟",
       "question": "homs-latin-and-orthodox-church-signs-1945-map-evidence",
@@ -34507,7 +34806,8 @@
       "related": [
         "homs-topographic-maps-1934-1942",
         "homs-beyond-wall-to-1946",
-        "homs-hama-road-crushed-stone-tender-1954"
+        "homs-hama-road-crushed-stone-tender-1954",
+        "homs-probate-inventory-torn-header-smbh17-1911"
       ],
       "focus": "ما الأوراق التي تثبت انتقال عمل المساحة والتوسعة من ملف الثلاثينيات إلى قرار اعتماد مخطط ١٩٤٦؟",
       "question": "homs-municipal-planning-contracts-1932-1934-and-1945-sheet-evidence",
@@ -34605,7 +34905,8 @@
       "summary": "تذكر دراسة نهضة حمص بناء خزان في الخالدية سنة ١٩٣٣ وتعين سعته، وتتيح مسألة جلب المياه سنة ١٩٢٧ تعيين سياق البحث عن عقده.",
       "related": [
         "muhyiddin-droubi-municipal-service",
-        "abdulhamid-droubi-canal-maintenance-and-water-plan"
+        "abdulhamid-droubi-canal-maintenance-and-water-plan",
+        "manawwar-najm-and-muhammad-ibrahim-atassi-marriage"
       ],
       "focus": "أين عقد بناء خزان الخالدية ومحضر تشغيله، وما مسارات الأنابيب المبيّنة في الرسم؟",
       "question": "homs-khalidiya-water-reservoir-1933-250-cubic-metres-evidence",
@@ -34653,7 +34954,8 @@
       "summary": "يسمي شرح المنظر الثالث مبنىً بسقف قرميدي أحمر مقرًا للبريد والبرق والهاتف، ويعيّن البلدية في المشهد نفسه.",
       "related": [
         "homs-mandate-post-homs-alexandrette",
-        "homs-government-house-completion-contract-1949"
+        "homs-government-house-completion-contract-1949",
+        "homs-al-tarjuman-hospital-shifa-name-1952-1979"
       ],
       "focus": "متى جُمعت خدمات البريد والبرق والهاتف في المبنى الظاهر في المنظر، وما أول عنوان رسمي له؟",
       "question": "homs-post-telegraph-and-telephone-in-city-centre-panorama-evidence",
@@ -34799,7 +35101,8 @@
       "summary": "تظهر خريطة ٢٠٠١ طريق الميماس عابرًا العاصي إلى اتجاه حي القصور والكورنيش. وتضيف دراسة البساتين شاهدًا لكيفية دخول الطرق في النسيج الزراعي.",
       "related": [
         "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries",
-        "homs-waer-orchard-crossing-zor-al-kharab"
+        "homs-waer-orchard-crossing-zor-al-kharab",
+        "homs-mimas-two-level-norias-and-mill-tenure"
       ],
       "focus": "في أي تاريخ وصل طريق الميماس إلى تقاطع الكورنيش بالمسار الظاهر في خريطة ٢٠٠١؟",
       "question": "homs-mimas-kornesh-hama-road-connection-2001-evidence",
@@ -34896,7 +35199,8 @@
       "summary": "تذكر سيرة محمد الجندي طريقًا وصل بيوتًا ودكاكين خارج السور بداخل المدينة من جهة البابين، وترسم خريطة ٢٠٠١ اسمي الحيين على الجانب الشرقي من البلدة القديمة.",
       "related": [
         "homs-market-palmyra-gates",
-        "homs-sour-cafe-east-wall-boundary"
+        "homs-sour-cafe-east-wall-boundary",
+        "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy"
       ],
       "focus": "أين يبدأ الطريق الذي تنسبه السيرة إلى الجندي وأين يلتقي طرق البابين؟",
       "question": "homs-bab-dreib-eastern-extension-jundi-and-later-map-evidence",
@@ -35044,7 +35348,8 @@
       "related": [
         "bahiri-droubi-new-street",
         "muhyiddin-droubi-municipal-service",
-        "homs-droubi-cafe-lux-lights-social-space-account"
+        "homs-droubi-cafe-lux-lights-social-space-account",
+        "abdulhamid-droubi-mirmiran-firman-and-name-1901"
       ],
       "focus": "أي سجل يعيّن الشوارع التي حُددت للمصابيح الثلاثمئة وتاريخ تعليق كل مجموعة؟",
       "question": "abdulhamid-droubi-street-lamps-and-jundi-expansion-evidence",
@@ -35140,7 +35445,9 @@
       "summary": "تسمي قصاصة آذار ١٩٧٤ الدكتور شفيق الأخرس في سياق إدارة مؤسسة التمويل العربية المرتقبة. ويثبت تعريف المؤسسة نفسها سنة تأسيسها.",
       "related": [
         "shafiq-akhras-economic-center-and-weekly-1963",
-        "homs-halim-akhras-import-licensing"
+        "homs-halim-akhras-import-licensing",
+        "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
+        "sami-akhras-in-shafiq-family-notice-and-directory"
       ],
       "focus": "أين أول سجل للمؤسسة يثبت مباشرة شفيق الأخرس للعمل والصفة التي حملها آنذاك؟",
       "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
@@ -35198,7 +35505,8 @@
       "summary": "تعين صورة منشورة اسمَي دار واحدة وتظهر الفناء وواجهة مقنطرة حوله. ويحدد تقرير لمى عبود الجهة العامة من البلدة القديمة.",
       "related": [
         "homs-amin-mhesh-courtyards",
-        "homs-rooflines-courtyard-openings-matson-castle-view"
+        "homs-rooflines-courtyard-openings-matson-castle-view",
+        "homs-sibai-madafa-adawiya-urban-location-records"
       ],
       "focus": "هل توجد لوحة رفع لدار إدريس تعين قياس الفناء وتاريخ كل مرحلة من عمارة الواجهة؟",
       "question": "homs-dawami-idris-house-courtyard-2016-iccrom-evidence",
@@ -35246,7 +35554,8 @@
       "summary": "تربط موسوعة الآثار اسم الباب بنقش منسوب إلى بيبرس وتضعه بجانب خندق القلعة. وتعين خريطة ٢٠٠١ الحي الذي ما زال يحمل الاسم.",
       "related": [
         "homs-masdud-lintel",
-        "homs-citadel-shirkuh-tower-inscription-594"
+        "homs-citadel-shirkuh-tower-inscription-594",
+        "homs-jabawi-and-al-khamu-zawiya-building-fabric"
       ],
       "focus": "أي رسم أو صورة مبكرة تثبت مكان شعار الباب وهيئته قبل زوال بنيان البوابة؟",
       "question": "homs-bab-al-sibaa-emblem-and-moat-record-evidence",
@@ -35491,7 +35800,8 @@
       "summary": "يسجل خبر محلي رسو مناقصة بناية كانت دائرة الأوقاف قد أعلنتها، ويعين العقارات بأنها من وقف الجامع الكبير.",
       "related": [
         "homs-government-house-completion-contract-1949",
-        "nuri-entrance-market"
+        "nuri-entrance-market",
+        "homs-atassi-waqf-library-reopening-and-family-initiative"
       ],
       "focus": "أي رقم محضر تعطيه مناقصة بناية الأوقاف سنة ١٩٥٤، وأين كانت واجهتها؟",
       "question": "homs-awqaf-new-building-1954-tender-news-evidence",
@@ -35539,7 +35849,8 @@
       "summary": "تصف أخبار سنة ٢٠٠٩ دورَي المقر ووظائفهما، وتورد رواية عن استعمال المبنى في مراحل سبقت عمل اتحاد الفنانين فيه.",
       "related": [
         "homs-art-cafe-union-garden-2009",
-        "homs-sobhi-shuayb-art-institute-workshops"
+        "homs-sobhi-shuayb-art-institute-workshops",
+        "homs-al-tarjuman-hospital-shifa-name-1952-1979"
       ],
       "focus": "أي قرار يثبت متى تسلّم اتحاد الفنانين المبنى، وأي مخطط يحدد استعمال كل طبقة؟",
       "question": "homs-visual-artists-union-house-two-floors-and-uses-evidence",
@@ -35914,6 +36225,1230 @@
             "awm-homs-citadel-panorama-composite-b01072p",
             "awm-homs-citadel-panorama-right-b01072c",
             "loc-matson-homs-castle-left-00154"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-mirmiran-firman-and-name-1901",
+      "title": "عبد الحميد الدروبي من صيغة البك إلى لقب الباشا في فرمان ١٩٠١",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تأريخ اختلاف اللقب عند مقارنة قيود الشخص نفسه",
+      "scope": "فرمان منشور من أرشيف آل الدروبي",
+      "summary": "ينشر فارس الأتاسي فرمانًا يقرأه في ترفيع عبد الحميد الدروبي إلى ميرميران سنة ١٩٠١، ويؤرخ به حمل لقب الباشا.",
+      "related": [
+        "droubi-ihsan-1889",
+        "bell-droubi-encounter",
+        "abdulhamid-droubi-street-lamps-and-jundi-expansion",
+        "muheeb-droubi-firman-and-family-archive-credit"
+      ],
+      "focus": "ما أقرب قيد عثماني مؤرخ بعد الفرمان يورد لقب عبد الحميد الجديد مع اسمه الكامل؟",
+      "question": "abdulhamid-droubi-mirmiran-firman-and-name-1901-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "image",
+          "title": "صورة مبينة لهيئة الفرمان",
+          "text": "تظهر الطغراء وأسطُر المتن العثماني في الصورة المنسوبة إلى أرشيف مهيب الدروبي. ويشرح ناشرها تاريخ الرتبة وتدرج صيغة المخاطبة.",
+          "grade": "original",
+          "refs": [
+            "syrmh-droubi-mirmiran-firman-muheeb-archive-1901"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "ميرميران في قراءة فارس الأتاسي",
+          "text": "يضع الناشر الترفيع في ٢٣ جمادى الأولى ١٣١٩هـ ويقابله بـ٧ أيلول ١٩٠١. وتضع سيرة كلا المعجمين لقب الباشا بعد الرتبة، وهي قرينة عند فرز الألقاب في القيود.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+            "abdulhamid-droubi-lexicon"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "اسم الدروبي قبل الترفيع وبعده",
+          "text": "تسمّي مصادر حمص عبد الحميد في مواقع تجارية وبلدية قبل سنة ١٩٠١، وتذكره يومية بيل بعد الترفيع. ويرجّح الجمع بين الاسم والمدينة والدور المطابقة أكثر من استعمال اللقب وحده.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+            "bell-diary-homs-1905",
+            "homs-ihsan-support-1889"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghazi-and-sami-misbah-droubi-fraternal-source",
+      "title": "غازي وسامي ابنا مصباح الدروبي في ترجمة عائلية وقيود نشر",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "فصل سند الأخوّة من الشواهد التي تضبط اسم كل شخص",
+      "scope": "فرع مصباح الدروبي، حمص",
+      "summary": "تصرح ترجمة غازي العائلية بأنه شقيق لسامي بن مصباح. ويثبت اسم سامي المصحوب باسم أبيه في شاهد منشور، وتعيّن كتب مترجمة صورته المهنية المختصرة.",
+      "related": [
+        "sami-misbah-droubi-loom-translation",
+        "sami-droubi-teachers-college-and-homs-classrooms",
+        "salma-sami-droubi-in-cairo-condolence-1967"
+      ],
+      "focus": "هل يسمي كشف ثانوية حمص أو سجل أسري الأب مصباح ويجمع اسمَي غازي وسامي مستقلًّا عن ترجمة الأسرة؟",
+      "question": "ghazi-and-sami-misbah-droubi-fraternal-source-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "relation",
+          "title": "صيغة الشقيق في الترجمة",
+          "text": "تضع ترجمة غازي اسم مصباح في عنوانه وتصرح بأخوته لسامي بن مصباح. هذا تعيين من جهة الأسرة، ويمكن طلب قيد مستقل لعقد الصلة برقم تسجيل أو شاهد منشور آخر.",
+          "grade": "single",
+          "refs": [
+            "droubi-family-ghazi-misbah-and-sami-fraternal-record"
+          ]
+        },
+        {
+          "id": "books",
+          "title": "اسم سامي في الترجمة وصفحات الكتب",
+          "text": "تورد الصحافة اسم سامي مصباح الدروبي، بينما تستعمل بعض صفحات الترجمة الاسم المختصر سامي الدروبي. تحفظ الصيغتان وظيفة كل وثيقة في تمييز الاسم.",
+          "grade": "corroborated",
+          "refs": [
+            "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+            "thawra-sami-misbah-droubi"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "الأخوّة سياق لطلب قيد مدرسي",
+          "text": "تذكر سيرة غازي ثانوية عبد الحميد الزهراوي بحمص قبل انتقاله إلى التخصص الجامعي. يفتح تعيين المدرسة والسنة باب مراجعة كشف الشهادة باسم الأب.",
+          "grade": "unresolved",
+          "refs": [
+            "droubi-family-ghazi-misbah-and-sami-fraternal-record"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
+      "title": "شفيق وفواز الأخرس في خبر صلة عائلية وقيود مهنية",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز من يصرح بفرع القرابة من المصادر التي تثبت هوية الشخصين",
+      "scope": "ملف الأخرس في حمص وقيود شفيق وفواز المهنية",
+      "summary": "يسمي إبراهيم حميدي شفيقًا ابن عم فواز. وتثبت شواهد مستقلة اسم شفيق في سجل مولد حمص والعمل الاقتصادي، واسم فواز في أبحاث موقعة، من دون أن تسمي تلك الشواهد الجد المشترك للفرعين.",
+      "related": [
+        "shafiq-akhras-economic-center-and-weekly-1963",
+        "shafiq-akhras-1974-beirut-finance-corporation-reports",
+        "fawaz-akhras-1984-keates-and-london-department"
+      ],
+      "focus": "ما القيدان اللذان يسمّيان والدي فواز وشفيق الأخرس ويثبتان صلة الفرعين؟",
+      "question": "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "report",
+          "title": "صيغة ابن العم في خبر ٢٠٢٠",
+          "text": "يصف تقرير إبراهيم حميدي شفيق بأنه ابن عم فواز. يثبت التقرير صيغة الرواية. وتحتاج صلة الفرع إلى شاهد يسمي والد كل منهما أو الجد الذي يجمعهما.",
+          "grade": "single",
+          "refs": [
+            "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "هوية شفيق في خبر المولد",
+          "text": "يذكر النعي أن Chafic Akhras ولد في حمص، وتكتمل قرائن الشخصية بدراسة العمل الاقتصادي. وتظهر صيغة فواز في أبحاث الطب المؤرخة بلندن.",
+          "grade": "corroborated",
+          "refs": [
+            "figaro-chafic-akhras-homs-birth-notice-2012",
+            "fraser-business-week-march-1974-chafic-akhras",
+            "bmj-akhras-hospital-affiliation-1985"
+          ]
+        },
+        {
+          "id": "witness",
+          "title": "سند مطلوب للفرع",
+          "text": "تساعد قيود المهن في التفريق بين الشخصين عند البحث عن عقد زواج أو نعي أقدم يسمي الوالدين. تُعلّق المطابقة العائلية على وثيقة تصل بينهما.",
+          "grade": "unresolved",
+          "refs": [
+            "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+            "figaro-chafic-akhras-homs-birth-notice-2012"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sami-akhras-in-shafiq-family-notice-and-directory",
+      "title": "سامي الأخرس بين نعي شفيق ودليل المؤسسة المالية",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "إثبات صيغة بنوة في شاهد ومقابلة اسم مهني بشاهد مستقل",
+      "scope": "شفيق الأخرس من حمص ومؤسسة التمويل العربية في لبنان",
+      "summary": "يضع نعي شفيق اسم سامي الأخرس في قائمة أبنائه. ويظهر الاسمان في قائمة مؤسسة التمويل العربية في دليل لبناني.",
+      "related": [
+        "shafiq-akhras-1974-beirut-finance-corporation-reports",
+        "shafiq-akhras-economic-center-and-weekly-1963",
+        "homs-1889-akhras-betrothal-three-mejidies-sign"
+      ],
+      "focus": "أي تقرير مؤرخ للمؤسسة يثبت الاسم الكامل لسامي وصفته المهنية في سنة نشر الدليل؟",
+      "question": "sami-akhras-in-shafiq-family-notice-and-directory-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "relation",
+          "title": "اسم سامي في سطر الأبناء",
+          "text": "تسمي الأسرة Sami Akhras ضمن أبناء شفيق في نعي نشرته «لو فيغارو» سنة ٢٠١٢. وتُقرأ صفته العائلية من ترتيب الأشخاص في سطر النعي.",
+          "grade": "original",
+          "refs": [
+            "figaro-chafic-akhras-homs-birth-notice-2012"
+          ]
+        },
+        {
+          "id": "directory",
+          "title": "شفيق وسامي في قيد مهني واحد",
+          "text": "يجمع دليل البيان اسمَي Dr. Chafic Akhras وM. Sami Akhras تحت مؤسسة التمويل العربية. ويُستخدم هذا التزامن قرينة للبحث عن توقيع رسمي باسم سامي على سجل مؤرخ من المؤسسة.",
+          "grade": "original",
+          "refs": [
+            "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+          ]
+        },
+        {
+          "id": "link",
+          "title": "قرائن المطابقة بين القيدين",
+          "text": "توافق الاسم وحضور شفيق في المصدرين يرجح أن يكون الاسم المهني لصاحب قيد البنوة. ويساعد سجل إداري مستقل في توثيق المطابقة وتاريخ بدء العمل.",
+          "grade": "corroborated",
+          "refs": [
+            "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+            "figaro-chafic-akhras-homs-birth-notice-2012"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "muheeb-droubi-firman-and-family-archive-credit",
+      "title": "مهيب الدروبي بين قيد أرشيف الفرمان وتعريف شجرة الأسرة",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز اسم حافظ الشاهد من اسم صاحب الفرمان",
+      "scope": "أرشيف آل الدروبي وواجهة نشر صورة ١٩٠١",
+      "summary": "ينسب نشر الفرمان صورته إلى أرشيف مهيب الدروبي. ويسجل موقع الأسرة اسمه وكنيته ودوره في تحرير الموقع وإدارة شجرته.",
+      "related": [
+        "abdulhamid-droubi-mirmiran-firman-and-name-1901",
+        "droubi-three-name-block-sanjak-petition-1901"
+      ],
+      "focus": "هل يحمل أرشيف مهيب الدروبي رقمًا للفرمان أو صورة لظهره تسمح بتتبع الحفظ؟",
+      "question": "muheeb-droubi-firman-and-family-archive-credit-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "credit",
+          "title": "اسم مهيب في بيان الحفظ",
+          "text": "يذكر ناشر الفرمان أن الصورة من أرشيف مهيب الدروبي. ويفرد هذا البيان اسم حافظ الأوراق عن عبد الحميد الذي يتناوله نص الترفيع.",
+          "grade": "original",
+          "refs": [
+            "syrmh-droubi-mirmiran-firman-muheeb-archive-1901"
+          ]
+        },
+        {
+          "id": "editor",
+          "title": "أبو عبد الله في بيان الأسرة",
+          "text": "تورد صفحة التعريف اسم مهيب الدروبي وكنيته أبا عبد الله، وتصف عمله في تحرير المواد وإدارة شجرة العائلة. وتحفظ الدراسة سلسلة الأسماء كما يوردها التعريف قبل تعيين رابط كل جيل.",
+          "grade": "original",
+          "refs": [
+            "droubi-family-why-site-muheeb-archive-editor"
+          ]
+        },
+        {
+          "id": "custody",
+          "title": "سجل النشر وحفظ الأصل",
+          "text": "يؤرخ الفرمان تصرفًا عثمانيًا سنة ١٩٠١، في حين يحدد بيان الأسرة صفة من جمع أو حفظ الصورة. ويثبت أصل قيد الحفظ أو رقم الصورة علاقة التحرير بنسخة واحدة بعينها.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+            "droubi-family-why-site-muheeb-archive-editor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salma-sami-droubi-in-cairo-condolence-1967",
+      "title": "سلمى ابنة سامي الدروبي في وثيقة تعزية من القاهرة",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "توثيق اسم الابنة واسم أبيها في موضع له تاريخ",
+      "scope": "حمص في فهرس الأسرة والقاهرة في سياق التعزية",
+      "summary": "يسمي تعريف صورتين عن تعزية في ١٩٦٧ سلمى ابنة سامي الدروبي السفير السوري. ويتيح كتاب إحسان بيات عن زوجها شاهدًا عائليًا للمقابلة.",
+      "related": [
+        "sami-misbah-droubi-loom-translation",
+        "ghazi-and-sami-misbah-droubi-fraternal-source",
+        "salma-dad-afaf-hind-droubi-land-reform",
+        "ihsan-bayyat-memoir-publication-and-droubi-house-memory"
+      ],
+      "focus": "أين يظهر اسم سلمى بنَسَبه الكامل في وثيقة الأسرة المؤرخة سنة ١٩٦٧؟",
+      "question": "salma-sami-droubi-in-cairo-condolence-1967-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "telegram",
+          "title": "اسم سلمى في تعليق صور التعزية",
+          "text": "يعين الناشر في تعليق الصورتين سلمى الدروبي ابنة للدكتور سامي الدروبي ويصفه بالسفير السوري بالقاهرة سنة ١٩٦٧. تُسند صيغة الاسم وصفة الابنة إلى التعليق المطبوع مع الصورتين.",
+          "grade": "single",
+          "refs": [
+            "syrmh-nasser-condolence-salma-sami-droubi-1967"
+          ]
+        },
+        {
+          "id": "memoir",
+          "title": "موقع الخبر في كتابة إحسان بيات",
+          "text": "تعرّف القراءة الصحفية بكتاب إحسان بيات «سامي الدروبي» عن زوجها، وتستعيد وقائع عائلية عن حياتهما. وتتيح طبعة الكتاب البحث عن رواية معاصرة لتاريخ الخبر.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-nasser-condolence-salma-sami-droubi-1967",
+            "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+          ]
+        },
+        {
+          "id": "distinction",
+          "title": "سلمى في قيد مختلف السياق",
+          "text": "تقيد قائمة الإصلاح الزراعي سلمى صبري الدروبي ضمن أسماء حمص. ويتيح تعيين الأب في بطاقة التعزية ضبط الفرق بين رسمَي الاسم في الفهرس.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-nasser-condolence-salma-sami-droubi-1967",
+            "homs-land-reform-names"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manawwar-najm-and-muhammad-ibrahim-atassi-marriage",
+      "title": "منوّر بنت نجم الدين وزواجها من محمد إبراهيم الأتاسي",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "إسناد قرابة الزوجين إلى لفظ صريح في السيرة",
+      "scope": "البيوت الحمصية في فرعين يحملان اسم الأتاسي",
+      "summary": "تنص ترجمة محمد إبراهيم الأتاسي على زواجه من منوّر ابنة نجم الدين بن محمود، وتصفها بابنة عمه.",
+      "related": [
+        "muhammad-najib-atassi-road-petition-house",
+        "homs-khalidiya-water-reservoir-1933-250-cubic-metres",
+        "homs-atassi-waqf-library-reopening-and-family-initiative"
+      ],
+      "focus": "أين يحفظ عقد زواج محمد إبراهيم ومنوّر، وهل يسمي الجد المشترك؟",
+      "question": "manawwar-najm-and-muhammad-ibrahim-atassi-marriage-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "names",
+          "title": "اسم منوّر واسم والدها",
+          "text": "تورد السيرة منوّر ابنة القاضي والشاعر نجم الدين بن محمود الأتاسي. ويفيد ترتيب الأسماء في الفرق بين اسم الزوجة واسم والدها وجدها في الفهرس.",
+          "grade": "single",
+          "refs": [
+            "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record"
+          ]
+        },
+        {
+          "id": "husband",
+          "title": "القيد الأبوي لمحمد إبراهيم",
+          "text": "يتفق عنوانا الترجمتين على صورة محمد بن إبراهيم الأتاسي، ويعينان عمله في بلدية حمص. وتضيف الترجمة العائلية بيان الزوجة والقرابة.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+            "feneks-muhammad-ibrahim-atassi-municipal-biography"
+          ]
+        },
+        {
+          "id": "degree",
+          "title": "تعيين الجد من وثيقة الزواج",
+          "text": "تسمي السيرة صلة بنت العم. وتتيح صيغة الأسماء طلب عقد يثبت درجة القرابة واسم الجد المشترك وفق القيد المعاصر.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy",
+      "title": "ورثة رسول الحماد الخمسة ومحمد مأمون الحنفي وكيلهم",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ضبط صفة الوكيل وتمييزها من أسماء الورثة",
+      "scope": "محلة باب تدمر ومحكمة بداية حمص",
+      "summary": "تورد أطروحة غينو أن محمد مأمون الحنفي حضر بصفة وكيل عن خمسة ورثة للحاج رسول الحماد من محلة باب تدمر.",
+      "related": [
+        "homs-hamidiyya-six-mortgaged-shops",
+        "homs-bab-dreib-eastern-extension-jundi-and-later-map",
+        "homs-probate-inventory-torn-header-smbh17-1911",
+        "homs-naqrour-gold-bracelets-1911-credit-register"
+      ],
+      "focus": "ما أسماء الورثة الخمسة في أصل الوكالة، وأي عقارات في باب تدمر تعيّنها؟",
+      "question": "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "identity",
+          "title": "اسم الحنفي في صفة الوكيل",
+          "text": "تفيد قراءة السجل أن محمد مأمون أفندي الحنفي باشر التمثيل أمام القسم المدني من المحكمة بصفته وكيلًا شرعيًا. وتربط الباحثة الوكالة بإدارة أملاك الورثة.",
+          "grade": "single",
+          "refs": [
+            "gueno-rasul-al-hamad-heirs-proxy-bab-tadmur-page344"
+          ]
+        },
+        {
+          "id": "five",
+          "title": "خمسة ورثة في وصف محلة باب تدمر",
+          "text": "تحصي الفقرة خمسة للحاج رسول الحماد وتنسب المجموعة إلى المحلة. ويمكن لقيد الوكالة الأصلي بيان الأسماء، والدور الذي مثّله الوكيل لكل واحد منهم.",
+          "grade": "single",
+          "refs": [
+            "gueno-rasul-al-hamad-heirs-proxy-bab-tadmur-page344"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "المحلة في شبكة الإثبات",
+          "text": "يظهر اسم باب تدمر في خرائط المدينة. وتطلب حدود العقارات من الحجة قبل إدخال أي دار أو متجر بموقع محدد باسم الحماد.",
+          "grade": "corroborated",
+          "refs": [
+            "gueno-rasul-al-hamad-heirs-proxy-bab-tadmur-page344",
+            "homsonline-homs-city-map-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-probate-inventory-torn-header-smbh17-1911",
+      "title": "جرد تركة الزوجة وأربعة قاصرين في سجل بداية حمص",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تحديد ما يمكن إسناده من جرد بقي بعد تمزق رأس الوثيقة",
+      "scope": "محكمة بداية حمص والسجل SMBH 17",
+      "summary": "تصف غينو جرد تركة في مجموعة سجل سنة ١٩١١. يذكر وصفها زوجة المتوفى وأربعة قاصرين، ويعين موضع الوثيقة ورقمها.",
+      "related": [
+        "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy",
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
+        "homs-fatima-khidr-inheritance-claim-and-document-dates",
+        "north-homs-civil-and-land-record-documentation-2017"
+      ],
+      "focus": "هل ذكر سجل مقابل اسم المتوفى ووصي القاصرين في قضية التركة رقم ١٤٢؟",
+      "question": "homs-probate-inventory-torn-header-smbh17-1911-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "register",
+          "title": "رقم الوثيقة في المجموعة",
+          "text": "تحيل غينو إلى الوثيقة ١٤٢ في السجل ١٧ بص ٢٧٣–٢٧٦ من السجل. وتذكر أن الوثيقة نفسها بلا تاريخ باقٍ، بينما تؤرخ المجموعة إلى ١٩١١.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-1911-probate-inventory-smbh17-doc142"
+          ]
+        },
+        {
+          "id": "family",
+          "title": "صفة الزوجة والقاصرين من الجرد",
+          "text": "تسمي قراءة الباحثة زوجة المتوفى وأربعة أبناء قاصرين في وصف أسرة القضية. ويُطلب فحص ترتيب الحصص والصفات في الأوراق الباقية.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-1911-probate-inventory-smbh17-doc142"
+          ]
+        },
+        {
+          "id": "court",
+          "title": "الوثيقة ضمن أوراق المحكمة المدنية",
+          "text": "تقترح الأطروحة سببين محتملين لوجود الجرد في السجل، منها استعمال مقرٍ واحد أو توجّه الأسرة إلى المحكمة النظامية. ويحتاج تعيين السبب إلى رقم إحالة أو قيد موازٍ.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-homs-1911-probate-inventory-smbh17-doc142"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-fatima-khidr-inheritance-claim-and-document-dates",
+      "title": "ابن فاطمة بنت خضر في دعوى إرث أربعة قراريط",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "فصل ادعاء القرابة من مقدار الحصص وما انتهى إليه القضاء",
+      "scope": "حمص في دعوى أرض موزعة على قرى عدة",
+      "summary": "تنقل قراءة غينو عن ابن فاطمة بنت خضر مطالبته بأربعة قراريط في ست عشرة قطعة، وتصف سندات خصومه من أبناء العمومة.",
+      "related": [
+        "homs-probate-inventory-torn-header-smbh17-1911",
+        "homs-hamidiyya-six-mortgaged-shops",
+        "homs-khalid-zaydal-land-register-1886-spatial-scope"
+      ],
+      "focus": "هل يسمي أصل القضية كل وارث بصفته، وأي تاريخ يعود إلى رفع الدعوى وأيهما إلى الحكم؟",
+      "question": "homs-fatima-khidr-inheritance-claim-and-document-dates-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "chain",
+          "title": "الاسم من جهة الأم والحصة",
+          "text": "يسمي تحليل غينو المطالب ابن فاطمة بنت خضر بن محمد عبد الهادي، ويثبت أن مطالبته تعلقت بأربعة من أربعة وعشرين قيراطًا. ويورد أسماء بعض القرى التي تقع فيها القطع.",
+          "grade": "single",
+          "refs": [
+            "gueno-fatima-khidr-abd-alhadi-land-share-1886"
+          ]
+        },
+        {
+          "id": "proof",
+          "title": "حجة الخصوم وسندات الطابو",
+          "text": "تذكر القراءة أن خصومه احتجوا بحجة شرعية في تسع قطع، وتعرض احتجاج الطرفين بالنوع القانوني للأرض. وترجع رفض الدعوى إلى ما قدّمه كل جانب من أدلة.",
+          "grade": "single",
+          "refs": [
+            "gueno-fatima-khidr-abd-alhadi-land-share-1886"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تاريخ المتن وإحالة الهامش",
+          "text": "يعطي سرد الأطروحة تاريخًا في تموز ١٨٨٦، بينما تحيل الحاشية ٥٤ إلى وثيقة في شباط ١٨٨٧. قد يخص التاريخان خطوتين في القضية، ويُطلب ضبطهما من متن السجل.",
+          "grade": "conflicting",
+          "refs": [
+            "gueno-fatima-khidr-abd-alhadi-land-share-1886"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mimas-two-level-norias-and-mill-tenure",
+      "title": "سقاية ضفتَي الميماس بطبقتين قرب طاحونة الناعورة",
+      "axis": "water",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ضبط العلاقة بين ارتفاع الماء ووظيفة الطاحونة المجاورة",
+      "scope": "زور الناعورة وفرع الميماس",
+      "summary": "تصف غينو نقلًا عن بواسيير ناعورتين ترفعان الماء لارتفاعين، وتضع طاحونة الناعورة قرب فرع الميماس في سياق وصف مؤرخ.",
+      "related": [
+        "homs-sabaa-mill-water-inlet-questions",
+        "homs-mimas-kornesh-hama-road-connection-2001",
+        "homs-atassi-qusayr-six-millstones-1934",
+        "homs-orontes-river-mills-and-district-mill-counts"
+      ],
+      "focus": "أي ساقيتين تخدمان حديقتين على مستويين مختلفين في نطاق الميماس؟",
+      "question": "homs-mimas-two-level-norias-and-mill-tenure-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "places",
+          "title": "طاحونة ناعورة وفرع الميماس",
+          "text": "تضع القراءة طاحونة الناعورة قرب العاصي في فرع الميماس وتذكر طاحونة السبعة في الجوار. وتكتسب هذه الأسماء قيمة مكانية عند تعيينها في خريطة الري.",
+          "grade": "single",
+          "refs": [
+            "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911"
+          ]
+        },
+        {
+          "id": "levels",
+          "title": "رفع الماء إلى قطع أقل وأعلى",
+          "text": "ينسب النص إلى بواسيير ملاحظة تشغيل بعض النواعير في أزواج، تخدم إحدى الآلتين الحدائق الأدنى وتوصل الثانية الماء إلى قطع أعلى في القطاع نفسه.",
+          "grade": "corroborated",
+          "refs": [
+            "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911",
+            "boissiere-gardens"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "سنة الشاهد ومتطلبات ضبط المهندس",
+          "text": "ترجع إحدى إحالات وصف الطاحونة إلى وثيقة محكمة شرعية مؤرخة سنة ١٩١١. ويُطلب مسقط أفقي وقطاع ارتفاع لتعيين سهم كل ساقية وموضع مأخذها.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-atassi-qusayr-six-millstones-1934",
+      "title": "طاحونة الأتاسي ذات الرحى الست في القصير بحسب خبر شراء سنة ١٩٣٤",
+      "axis": "trade",
+      "also": [],
+      "period": "mandate",
+      "topic": "تعيين صفقة مطحنة وعدد المشاركين وآلاتها",
+      "scope": "القصير واتصال طحن القمح بأراضي حمص",
+      "summary": "يذكر عرض غينو شراء ثلاثة من آل الأتاسي طاحونة بستّ رحى في القصير سنة ١٩٣٤، مع وصف اتساع نشاط الطحن في المنطقة.",
+      "related": [
+        "homs-kharkhar-mill-wheat-plots-1886",
+        "homs-mimas-two-level-norias-and-mill-tenure",
+        "homs-family-mill-waqf-and-collection-records"
+      ],
+      "focus": "من سمّى عقد ١٩٣٤ مشترين للطاحونة، وكيف قيد الرحى والأرض وحقوق الماء؟",
+      "question": "homs-atassi-qusayr-six-millstones-1934-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "purchase",
+          "title": "ثلاثة مشترين وست رحى",
+          "text": "تورد الأطروحة عدد المشاركين في صفقة مطحنة القصير وعدد الرحى. وتفيد إحالة الفقرة في طلب مرجع الصفقة قبل تفصيل حصة كل واحد.",
+          "grade": "single",
+          "refs": [
+            "gueno-atassi-six-millstones-qusayr-purchase-1934"
+          ]
+        },
+        {
+          "id": "surroundings",
+          "title": "أراضي العائلة في سجل أسبق",
+          "text": "تحيل الفقرة ذاتها إلى دعوى في آبل من سنة ١٨٨٦. ويمد هذا الشاهد البحث بنطاق جغرافي، ويتطلب تعيين صلة الأراضي بتزويد الطاحونة سجل حساب أو نقل.",
+          "grade": "corroborated",
+          "refs": [
+            "gueno-atassi-six-millstones-qusayr-purchase-1934",
+            "gueno-abel-two-atassi-brothers-land-1886"
+          ]
+        },
+        {
+          "id": "contract",
+          "title": "تعيين المشغّل ومصدر الطحن",
+          "text": "تتيح أسماء الشركاء في عقد الشراء المقارنة مع أسماء حائزي العقار، وتبيّن رخصة التشغيل نوع مصدر القوة ومواصفات آلات المطحنة.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-atassi-six-millstones-qusayr-purchase-1934"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-naqrour-gold-bracelets-1911-credit-register",
+      "title": "رهن أساور ذهب في معاملة لأحد آل نقرور سنة ١٩١١",
+      "axis": "trade",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تعريف الضمان في معاملة مسجلة من دون دمج أصحاب اللقب",
+      "scope": "محكمة بداية حمص ومعاملات الائتمان",
+      "summary": "تفرد حاشية أطروحة غينو وثيقة محكمة مؤرخة سنة ١٩١١ استُخدمت فيها أساور ذهب ضمانًا في معاملة لأحد آل نقرور.",
+      "related": [
+        "homs-hamidiyya-six-mortgaged-shops",
+        "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy"
+      ],
+      "focus": "أي اسم كامل وصفة ومعرّف رهن تثبته الوثيقة لأصحاب الأساور؟",
+      "question": "homs-naqrour-gold-bracelets-1911-credit-register-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "locator",
+          "title": "سجل الدفاتر والموضع",
+          "text": "تحيل غينو إلى الوثيقة العاشرة في السجل السابع عشر، ص ١١–١٣ من السجل. وتورد ٢٩ آذار ١٩١١ تاريخًا لها في الحاشية.",
+          "grade": "single",
+          "refs": [
+            "gueno-naqrour-gold-bracelets-1911-smbh17"
+          ]
+        },
+        {
+          "id": "security",
+          "title": "الأساور بوصفها ضمانًا",
+          "text": "تعين الحاشية الأساور الذهبية بوصفها مادة الرهن في معاملة ائتمانية. وتحتاج قيمتها ووزنها والجهة التي سلّمتها إلى قراءة أصل الصفحات.",
+          "grade": "single",
+          "refs": [
+            "gueno-naqrour-gold-bracelets-1911-smbh17"
+          ]
+        },
+        {
+          "id": "parties",
+          "title": "اسم المقترض وفروع الأسرة",
+          "text": "تنسب الحاشية المقترض إلى آل نقرور. ويستعين التحقيق باسم الأب أو اسم الطرف الضامن في أصل القيد قبل إلحاقه بفرع عائلي محدد.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-naqrour-gold-bracelets-1911-smbh17"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sibai-madafa-adawiya-urban-location-records",
+      "title": "مضافة السباعي ومقام العدوية في وصف حارة بني السباعي",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين الموضع العمراني مع حفظ اختلاف وصف العقار",
+      "scope": "حارة بني السباعي في حمص القديمة",
+      "summary": "يربط وصف الآثار مضافةً في الحي بمقام يُعرف باسم رابعة العدوية، وتربط التغطية الحديثة عقار المضافة بجامع العدوية بحسب بيان المديرية.",
+      "related": [
+        "homs-dawami-idris-house-courtyard-2016-iccrom",
+        "homs-sabil-street-and-zantah-near-station-1945"
+      ],
+      "focus": "أي رسم في محضر ١٩٢٢ يبين العلاقة المكانية بين المضافة والمقام والجامع؟",
+      "question": "homs-sibai-madafa-adawiya-urban-location-records-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "setting",
+          "title": "اسم الحي وموضع المقام",
+          "text": "يعرض المدخل الأثري مقام رابعة في حارة بني السباعي، ويذكر استعمال الموضع مضافة. وتفيد الإشارة في تحديد المنطقة التي يبدأ فيها البحث عن المدخل والعقار.",
+          "grade": "single",
+          "refs": [
+            "encyclopedia-medieval-homs"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "تاريخ قيد ورد في تصريح المديرية",
+          "text": "ينقل تلفزيون سوريا عن مديرية الأوقاف أنها تسند ارتباط العقار بجامع العدوية إلى محضر تحديد وتحرير سنة ١٩٢٢. ويطلب فحص صورة المحضر لإسناد موقع الرقم العقاري إلى الخريطة.",
+          "grade": "corroborated",
+          "refs": [
+            "syriatv-sibai-homs-madafa-description-2026",
+            "sana-sibai-madafa-homs-public-waqf-statement"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "استعمال المضافة واسمها ووصف تسجيلها",
+          "text": "تفيد تداولات الاسم في تتبّع الوظيفة الاجتماعية للمكان. ويحفظ الأرشيف وصف المدخل التاريخي ورواية تسجيل العقار في وقتهما، ويسند الحسم إلى الوثيقة العقارية.",
+          "grade": "unresolved",
+          "refs": [
+            "syriatv-sibai-homs-madafa-description-2026",
+            "encyclopedia-medieval-homs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-orthodox-diocese-courtyard-and-reception-route-2017",
+      "title": "ساحة المطرانية ودارها وصالونها في خبر افتتاح حمص سنة ٢٠١٧",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين مواضع متجاورة من وصف حركة مؤرخ",
+      "scope": "مجموعة المطرانية الأرثوذكسية في حمص القديمة",
+      "summary": "ينقل خبر الافتتاح مسارًا يمر بساحة المطرانية ثم دارها فالصالون. ويورد أسماء أحياء ومعالم قريبة يستعملها السياق للتعريف بمدينة حمص.",
+      "related": [
+        "homs-latin-and-orthodox-church-signs-1945-map",
+        "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries"
+      ],
+      "focus": "أين يظهر مدخل دار المطرانية وساحتها في مخطط للبلدة القديمة متصل بزمن ترميم ٢٠١٧؟",
+      "question": "homs-orthodox-diocese-courtyard-and-reception-route-2017-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "sequence",
+          "title": "عناصر المجموعة في ترتيب الزيارة",
+          "text": "يذكر بيان الافتتاح جولة في الساحة، ثم انتقالًا إلى الدار عند الستار التذكاري، وبعده استقبالًا في الصالون. وتعين سلسلة الحركة الحيز العام ثم عتبة المبنى وصالونه.",
+          "grade": "original",
+          "refs": [
+            "antioch-homs-diocese-seat-reopening-may-2017"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "أسماء الأحياء والكنائس في البيان",
+          "text": "يرد ذكر الحميدية وبستان الديوان ومار إليان وأم الزنار في كلمة المناسبة. ويُراجع استعمال الأسماء مع خريطة حدود الأحياء لتعيين صلتها بموقع الدار.",
+          "grade": "corroborated",
+          "refs": [
+            "antioch-homs-diocese-seat-reopening-may-2017",
+            "kassouha-homs-municipal-quarters-west-green-belt"
+          ]
+        },
+        {
+          "id": "historic",
+          "title": "مقابلة موقع الدار بإشارات الخريطة",
+          "text": "تسمي ورقة ١٩٤٥ معالم كنسية عدة. ويحتاج تتبع دار المطرانية عبر هذه الورقة إلى سند موقع يتصل بالمبنى الذي رُمم في القرن الحادي والعشرين.",
+          "grade": "unresolved",
+          "refs": [
+            "antioch-homs-diocese-seat-reopening-may-2017",
+            "ifpo-gallica-homs-may-1945-city-plan-f1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-khalid-zaydal-land-register-1886-spatial-scope",
+      "title": "سيدنا خالد وزيدل في نطاق دعوى أرض واحدة سنة ١٨٨٦",
+      "axis": "urban",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تمييز قرية تذكرها الوثيقة من أرض تمتد إلى جوار المدينة",
+      "scope": "سيدنا خالد وزيدل في سجل حمص",
+      "summary": "تورد قضية أربعة قراريط مجموعة قطع تمتد بين مواضع من بينها سيدنا خالد قرب حمص وزيدل شرقها.",
+      "related": [
+        "homs-fatima-khidr-inheritance-claim-and-document-dates",
+        "homs-khalid-northern-suburb-ottoman",
+        "homs-baalba-baba-amr-former-villages-city-growth"
+      ],
+      "focus": "أي القطع الست عشرة كانت عند سيدنا خالد، وأين تنتهي في خريطة أواخر عهد السور؟",
+      "question": "homs-khalid-zaydal-land-register-1886-spatial-scope-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "location",
+          "title": "جهتان في عبارة واحدة من السجل",
+          "text": "تضع قراءة غينو سيدنا خالد مباشرةً إلى الشمال من حمص وقت القضية، وتضع زيدل شرقها. وتمتد القطع المسماة إلى خارج رقعة واحدة في الجدول.",
+          "grade": "single",
+          "refs": [
+            "gueno-fatima-khidr-abd-alhadi-land-share-1886"
+          ]
+        },
+        {
+          "id": "neighborhood",
+          "title": "سيدنا خالد على رسم مدينة لاحق",
+          "text": "تضع خريطة ٢٠٠١ جامع خالد بن الوليد في شمال شبكة المركز، وتوضح دراسة الحي العثماني صلته بطريق حماة. ويحتاج قيد ١٨٨٦ إلى ضبط عقاري قبل وصل الأرض باسم حي متأخر.",
+          "grade": "corroborated",
+          "refs": [
+            "gueno-fatima-khidr-abd-alhadi-land-share-1886",
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "boundaries",
+          "title": "حدود القطع والأسماء",
+          "text": "تعرض قراءة الدعوى حصة بالقيراط من ست عشرة قطعةً موزعة. وتفيد التفرقة بين نطاق الحصة وحدود القطعة في البحث عن رقم مقيد لكل قرية.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-fatima-khidr-abd-alhadi-land-share-1886"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emesa-roman-epitaphs-marthoon-azizos-parent-names",
+      "title": "مارثون وعزيزوس في أمثلة صيغ الأبوة بإيميسا وإقليمها",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "قراءة أسماء الآباء في دراسة للنقوش وتعيين نطاقها",
+      "scope": "إيميسا وإقليمها في جمع نقوش العصر الروماني",
+      "summary": "يجمع مأمون عبد الكريم أمثلة صريحة لعبارة الابن أو الابنة ضمن أسماء من أصول لغوية متنوعة، ويبدأ بها دراسة تنوع التسمية داخل المجموعة العائلية.",
+      "related": [
+        "emesa-late-antique-family-monastery-inscriptions",
+        "emesa-hamidiyya-five-stelae"
+      ],
+      "focus": "ما أرقام النقوش التي تسمي مارثون وعزيزوس، وما الموضع الذي سجل فيه كل حجر؟",
+      "question": "emesa-roman-epitaphs-marthoon-azizos-parent-names-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "pairs",
+          "title": "ابنة أنطيوخوس وابن يوتيخوس",
+          "text": "يضع عبد الكريم مارثون ابنة أنطيوخوس وعزيزوس ابن يوتيخوس ضمن مجموعة يظهر فيها اسم الابنة أو الابن في مقابل اسم أب من أصل لغوي آخر.",
+          "grade": "single",
+          "refs": [
+            "abdulkarim-roman-emesa-bilingual-parent-names-2023"
+          ]
+        },
+        {
+          "id": "father",
+          "title": "صيغة اسم مركبة في اسم الأب",
+          "text": "يعرض المقال سيليثا ابنة تيبيريوس كلاوديوس تايمالاس مثالًا آخر. تُراجع صيغة النسبة في فهرس النقش عند تعيين من يحمل الاسم المركب.",
+          "grade": "single",
+          "refs": [
+            "abdulkarim-roman-emesa-bilingual-parent-names-2023"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "حدود المادة المنقوشة",
+          "text": "يجمع الباحث أمثلة من حمص ومحيطها ويرتبها لفحص الأسماء. وإسناد حجر بعينه إلى مقبرة أو شارع يحتاج رقم حجره وموضع العثور عليه في الفهرس الأثري.",
+          "grade": "corroborated",
+          "refs": [
+            "abdulkarim-roman-emesa-bilingual-parent-names-2023",
+            "arabency-emesa-wall-church-and-north-area"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-jabawi-and-al-khamu-zawiya-building-fabric",
+      "title": "عمارة زاويتي الجباوي وآل خمو في بستان الديوان وجوار القلعة",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "مقابلة وصف بناءين تنسب تسميتهما إلى جماعة أو أسرة",
+      "scope": "بستان الديوان وممرات السوق عند القلعة",
+      "summary": "يسمي مدخل موسوعة الآثار زاوية الجباوي في بستان الديوان ويضع زاوية آل خمو بين سوق الخضرة والقلعة، مع وصف اختلاف حال البناء.",
+      "related": [
+        "homs-bab-al-sibaa-emblem-and-moat-record",
+        "homs-amin-mhesh-courtyards"
+      ],
+      "focus": "أي وصفي الوقف أو الرفع المعماري يعين طبقات بناء كل من الزاويتين؟",
+      "question": "homs-jabawi-and-al-khamu-zawiya-building-fabric-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "first",
+          "title": "زاوية الجباوي في بستان الديوان",
+          "text": "يذكر مدخل الموسوعة زاوية الجباوي في بستان الديوان بوصفها منشأة قائمة ضمن ما بقي من الزوايا. وتعطي تسمية الحي أساسًا لطلب رسمها وواجهتها.",
+          "grade": "single",
+          "refs": [
+            "encyclopedia-medieval-homs"
+          ]
+        },
+        {
+          "id": "second",
+          "title": "خمو والكيلانية اسمان في وصف واحد",
+          "text": "يسمي المرجع الزاوية الأخرى بآل خمو والكيلانية، ويحدد موقعها بين سوق الخضرة والقلعة ويصف البناء بالطين. ويحتاج موضع العتبة وتاريخ مراحله إلى رفع موثق.",
+          "grade": "single",
+          "refs": [
+            "encyclopedia-medieval-homs"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "تقدير المجال في خريطة المدينة",
+          "text": "تعين خريطة ٢٠٠١ القلعة وعمران البلدة القديمة، وتضع مخططًا عامًا للوصول. ويظل إسناد معماري دقيق لكل زاوية مرتبطًا بخريطة تفاصيل تحمل رقم العقار.",
+          "grade": "corroborated",
+          "refs": [
+            "encyclopedia-medieval-homs",
+            "homsonline-homs-city-map-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-atassi-waqf-library-reopening-and-family-initiative",
+      "title": "مكتبة جامع الأتاسي بين مبادرة الأسرة وإعادة الافتتاح",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "ضبط رواية النشأة وإعادة الخدمة وفهرسة الاقتناء",
+      "scope": "مكتبة جامع الأتاسي في حمص",
+      "summary": "تذكر سانا مساهمة آل الأتاسي وعلماء ومثقفين في تأسيس المكتبة قبل الثورة، وتوثق إعادة فتحها في آذار ٢٠٢٦.",
+      "related": [
+        "homs-awqaf-new-building-1954-tender-news",
+        "manawwar-najm-and-muhammad-ibrahim-atassi-marriage"
+      ],
+      "focus": "أي فهرس يضبط الطبعات والإهداءات التي كانت موجودة قبل التأهيل، وما الذي بقي أو أضيف عند الافتتاح؟",
+      "question": "homs-atassi-waqf-library-reopening-and-family-initiative-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "foundation",
+          "title": "مساهمة الأسرة قبل إعادة التأهيل",
+          "text": "ينسب خبر سانا التأسيس إلى جهود مشتركة من الأسرة وعدد من علماء حمص ومثقفيها. ويحتاج تعيين أسماء المساهمين والنسخ المضافة إلى سجل المكتبة القديم.",
+          "grade": "single",
+          "refs": [
+            "sana-atassi-mosque-library-homs-reopening-2026"
+          ]
+        },
+        {
+          "id": "reopening",
+          "title": "موعد العودة إلى خدمة القراء",
+          "text": "يعطي الخبر يوم إعادة الافتتاح، ويذكر أن المكتبة فقدت جزءًا من المقتنيات. ويدل سجل الاستلام بعد الترميم على أثر التأهيل في القراء والمجموعات.",
+          "grade": "original",
+          "refs": [
+            "sana-atassi-mosque-library-homs-reopening-2026"
+          ]
+        },
+        {
+          "id": "programme",
+          "title": "موضع المكتبة في برنامج للأوقاف",
+          "text": "يسمي تقرير شبكة شام مكتبة الجامع ضمن تجربة قابلة للتوسع. وتحدد فهارس المكتبة المنشورة عناوين المقتنيات ومواعيد الاطلاع ودرجة إتاحة النسخ.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-atassi-mosque-library-homs-reopening-2026",
+            "shaam-atassi-mosque-library-and-digitization-plan-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-family-mill-waqf-and-collection-records",
+      "title": "طواحين الوقف العائلي في قراءة يوميات المكّي",
+      "axis": "institutions",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تمييز الوقف المؤسسي من شراء أدوات الطحن",
+      "scope": "الطواحين العائلية على العاصي ودليل الحجج الوقفية",
+      "summary": "تعرض غينو بناء طواحين أوقفت عليها عائلات من حمص، وتحيل إلى موضعين من يوميات المكّي في فصل عن الطواحين.",
+      "related": [
+        "homs-atassi-qusayr-six-millstones-1934",
+        "homs-al-fahm-waqf-garden-water-1810"
+      ],
+      "focus": "أي حجج تسمي طاحونة بعينها وتصف منافع الماء والريع فيها؟",
+      "question": "homs-family-mill-waqf-and-collection-records-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "institution",
+          "title": "استعمال الوقف في إدارة منشأة طحن",
+          "text": "تصف الأطروحة طواحين كانت تدار على أساس وقف عائلي، وتذكر آل الأتاسي مثالًا. وتحتاج صفة كل طاحونة إلى نص الحجة التي تقيدها باسم واقفها.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-family-mills-private-waqf-makki-folios"
+          ]
+        },
+        {
+          "id": "inventory",
+          "title": "مقابلة الأصل بقيد وقف ورد في مصدر آخر",
+          "text": "يحفظ بحث بستان الفهم شروط وقف أرض وغراس وحق شرب في وثيقة مستقلة. ويفيد تمييز عناصر الأصل وحقوقه عند طلب حجج الطواحين نفسها.",
+          "grade": "corroborated",
+          "refs": [
+            "gueno-homs-family-mills-private-waqf-makki-folios",
+            "gueno-al-fahm-garden-1810"
+          ]
+        },
+        {
+          "id": "acquisition",
+          "title": "شراء مطحنة في زمن لاحق",
+          "text": "تعرض الأطروحة صفقة شراء في القصير سنة ١٩٣٤. وتُطلب وثيقة تخصيص إن وصفت الطاحونة بأنها استعملت لاحقًا في وقف، مع تعيين ريعها وجهة استحقاقه.",
+          "grade": "corroborated",
+          "refs": [
+            "gueno-homs-family-mills-private-waqf-makki-folios",
+            "gueno-atassi-six-millstones-qusayr-purchase-1934"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-1889-akhras-betrothal-three-mejidies-sign",
+      "title": "ثلاثة مجيديات وموعد العلامة في خطبة جرجس الأخرس",
+      "axis": "daily",
+      "also": [],
+      "period": "ottoman",
+      "topic": "قراءة تفاصيل عادة الخطبة في قيد مؤرخ من اليوميات",
+      "scope": "حمص في ليلة ٣٠ كانون الأول ١٨٨٩",
+      "summary": "تسجل يومية المطران تقديم ثلاثة مجيديات في خبر خطبة جرجس حنا الأخرس، وتذكر وضع العلامة في اليوم التالي على صيغة التوقع.",
+      "related": [
+        "akhras-atallah-registers",
+        "sami-akhras-in-shafiq-family-notice-and-directory"
+      ],
+      "focus": "هل تذكر ورقة لاحقة من سجل الرعية تحقق وضع العلامة واسم الخطيبة؟",
+      "question": "homs-1889-akhras-betrothal-three-mejidies-sign-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "date",
+          "title": "موضع الخبر في آخر يوميات سنة ١٨٨٩",
+          "text": "يجيء الخبر في القيد ٢٠٤ من الصفحة ١١٩ المطبوعة، في سياق يوم يتعدد فيه الزوار والمعاملات. وتثبت الصفحة تاريخ ٣٠ كانون الأول ١٨٨٩.",
+          "grade": "original",
+          "refs": [
+            "atallah-akhras-betrothal"
+          ]
+        },
+        {
+          "id": "coins",
+          "title": "قيمة هبة الخطبة كما ثبتت في السطر",
+          "text": "يسجل المطران تقديم ثلاثة مجيديات في خبر الخطبة. ويترك القيد الاسم الشخصي للخطيبة دون ذكر، مع تسمية أبيها ميخايل عبد المسيح.",
+          "grade": "original",
+          "refs": [
+            "atallah-akhras-betrothal"
+          ]
+        },
+        {
+          "id": "tomorrow",
+          "title": "العلامة في صيغة الموعد",
+          "text": "يورد الخبر نية وضع العلامة في اليوم التالي. ويفيد ضبط الصيغة في التفريق بين مرحلة الخطبة المذكورة وموعد إجراء لاحق يُطلب إثباته من سجل الرعية.",
+          "grade": "original",
+          "refs": [
+            "atallah-akhras-betrothal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-al-tarjuman-hospital-shifa-name-1952-1979",
+      "title": "مشفى آل الترجمان في الدبلان من تأسيسه إلى تسمية الشفاء",
+      "axis": "services",
+      "also": [],
+      "period": "modern",
+      "topic": "تمييز تاريخ المرفق من تاريخ توسيع فريقه وتبديل اسمه",
+      "scope": "شارع الدبلان في حمص",
+      "summary": "تؤرخ بطاقة المشفى تأسيسه لعبد الرحمن الترجمان سنة ١٩٥٢، وتضع تسمية الشفاء في سياق تعاقدات الأطباء سنة ١٩٧٩.",
+      "related": [
+        "homs-post-telegraph-and-telephone-in-city-centre-panorama",
+        "homs-visual-artists-union-house-two-floors-and-uses"
+      ],
+      "focus": "في أي دليل رسمي يظهر اسم مشفى الشفاء لأول مرة، وما عنوانه الكامل آنذاك؟",
+      "question": "homs-al-tarjuman-hospital-shifa-name-1952-1979-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "start",
+          "title": "عنوان الدبلان وتاريخ التأسيس",
+          "text": "تضع بطاقة المؤسسة المشفى في شارع الدبلان، وتسند افتتاحه سنة ١٩٥٢ إلى عبد الرحمن الترجمان. ويستعمل العنوان لتعيين الموضع في دليل مرافق المدينة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-tarjuman-shifa-hospital-1952-1979"
+          ]
+        },
+        {
+          "id": "group",
+          "title": "أسماء التعاقدات في ١٩٧٩",
+          "text": "تذكر بطاقة المشفى وترجمة مؤسسه مجموعة أطباء انضموا سنة ١٩٧٩، بينهم فواز الأتاسي وشبيب الأتاسي. يظهر الاسمان بصفات مهنية ويحتاج إثبات القرابة بينهما إلى سند مستقل.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-homs-tarjuman-shifa-hospital-1952-1979",
+            "syrmh-abd-alrahman-tarjuman-homs-medical-biography"
+          ]
+        },
+        {
+          "id": "rename",
+          "title": "اسم الشفاء في سياق توسيع العمل",
+          "text": "يربط الخبر التسمية الجديدة بتوسيع الفريق. وتثبت رخصة استعمال الاسم أو دليل الهاتف تاريخ انتقاله إلى الأوراق الرسمية.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-tarjuman-shifa-hospital-1952-1979",
+            "syrmh-abd-alrahman-tarjuman-homs-medical-biography"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ihsan-bayyat-memoir-publication-and-droubi-house-memory",
+      "title": "إحسان بيات الدروبي وكتاب البيت في طبعة دمشق سنة ١٩٨٢",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط صاحبة المذكرات ونسخة النشر قبل الاستشهاد بذكريات القرابة",
+      "scope": "حمص في الذاكرة الأسرية ودمشق في بيانات الطبعة",
+      "summary": "يقيد مقال ببليوغرافي كتاب إحسان بيات عن زوجها بعنوان «سامي الدروبي»، ويذكر طبعة دار الكرمل في دمشق سنة ١٩٨٢.",
+      "related": [
+        "salma-sami-droubi-in-cairo-condolence-1967",
+        "sami-droubi-dostoevsky-cairo-1967-edition"
+      ],
+      "focus": "أي صفحات من الطبعة الأولى تصف بيت أسرة مصباح في حمص وتسمي أفرادَه مباشرةً؟",
+      "question": "ihsan-bayyat-memoir-publication-and-droubi-house-memory-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "edition",
+          "title": "عنوان الكتاب وبيانات الطبعة",
+          "text": "ينسب المقال الكتاب إلى إحسان بيات الدروبي ويذكر عنوانه ودار الكرمل ودمشق وسنة ١٩٨٢. وتتيح هذه البيانات طلب صفحة العنوان والمقدمة في فهرس مكتبي.",
+          "grade": "single",
+          "refs": [
+            "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+          ]
+        },
+        {
+          "id": "voices",
+          "title": "اختلاف موضع صاحب السيرة عن صاحبة الذاكرة",
+          "text": "تكتب إحسان بيات عن زوجها، وتظهر صفة سامي الدروبي في الكتب التي ترجمها بصفته العلمية. وتتيح مقابلة العناوين تمييز صوت المذكرات من بيانات العمل الذي يصفه.",
+          "grade": "corroborated",
+          "refs": [
+            "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+            "thawra-sami-misbah-droubi"
+          ]
+        },
+        {
+          "id": "images",
+          "title": "صورة المناسبة بجوار الذاكرة المكتوبة",
+          "text": "تقدم صفحتا التعزية مواد مصورة عن مناسبة تخص الأسرة، ويثبت التعليق صلتهما بسامي وسلمى. ويساعد نص المذكرات حين يُعاين في تقييد المكان واليوم والأسماء.",
+          "grade": "unresolved",
+          "refs": [
+            "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+            "syrmh-nasser-condolence-salma-sami-droubi-1967"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "north-homs-civil-and-land-record-documentation-2017",
+      "title": "توثيق السجلات المدنية والعقارية في ريف حمص الشمالي سنة ٢٠١٧",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "توثيق سلسلة الحفظ قبل الاستدلال باسم أسري أو قيد أرض",
+      "scope": "ريف حمص الشمالي",
+      "summary": "يصف تقرير ميداني جهودًا لحفظ قيود مدنية وعقارية في الريف الشمالي. ويتبع البحث رقم القيد وتاريخ نسخ الصفحة قبل استعمالها في الدلالة على القرابة.",
+      "related": [
+        "homs-probate-inventory-torn-header-smbh17-1911",
+        "droubi-name-musharrfa-oral-land-account"
+      ],
+      "focus": "ما عناصر الفهرسة التي بقيت عند نسخ السجلات، وكيف يشار من النسخة إلى دفترها الأصلي؟",
+      "question": "north-homs-civil-and-land-record-documentation-2017-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "purpose",
+          "title": "مبادرة حفظ مادة قيد التداول",
+          "text": "يوثق التقرير مبادرة تتعلق بالسجلات المدنية وسجلات العقار. ويساعد تعيين عمل الجهات المشاركة وتواريخه في طلب بيانات النسخ بدل الاكتفاء بإحالة إلى سجل محلي عام.",
+          "grade": "single",
+          "refs": [
+            "horrya-north-homs-civil-land-records-copying-report"
+          ]
+        },
+        {
+          "id": "links",
+          "title": "القيد المدني والقيد العقاري",
+          "text": "يتطلب إثبات الصلة الأسرية قيدًا يسمّي طرفيها. وقد يضيف قيد العقار وجهًا آخر يتعلق بالتملك أو الورثة، ويُقرأ مع رقم محضره وتاريخ انتقاله.",
+          "grade": "corroborated",
+          "refs": [
+            "horrya-north-homs-civil-land-records-copying-report",
+            "gueno-homs-1911-probate-inventory-smbh17-doc142"
+          ]
+        },
+        {
+          "id": "survival",
+          "title": "أثر حالة الصفحة في القراءة",
+          "text": "يوضح قيد التركة ذي الرأس الممزق سنة ١٩١١ مقدار الأثر الذي تحدثه حالة الصفحة في تفسير الوثيقة. وتساعد الإحالة إلى أصل النسخة الحديثة وتاريخ تصويرها في فحص ما بقي من عناصرها.",
+          "grade": "corroborated",
+          "refs": [
+            "horrya-north-homs-civil-land-records-copying-report",
+            "gueno-homs-1911-probate-inventory-smbh17-doc142"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-orontes-river-mills-and-district-mill-counts",
+      "title": "طواحين العاصي وإحصاء طواحين قضاء حمص في القرن التاسع عشر",
+      "axis": "water",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تمييز عدد يخص المجرى من تعداد مرافق القضاء",
+      "scope": "مجرى العاصي داخل قضاء حمص",
+      "summary": "تنقل غينو نحو عشر طواحين على العاصي في وصف محلي، وتقابله بأربع وعشرين طاحونة في جدول يشمل القضاء. ويحدد اختلاف النطاق ما يصلح لاستنتاجه من العددين.",
+      "related": [
+        "homs-mimas-two-level-norias-and-mill-tenure",
+        "homs-kharkhar-mill-wheat-plots-1886"
+      ],
+      "focus": "ما أسماء الطواحين المائية التي يمكن وصلها بعمود الجرد في سالنامة حمص؟",
+      "question": "homs-orontes-river-mills-and-district-mill-counts-evidence",
+      "batch": 12,
+      "edition": 33,
+      "sections": [
+        {
+          "id": "river",
+          "title": "وصف الطواحين الواقعة على العاصي",
+          "text": "ينقل النص عن كتاب في تاريخ حمص وجغرافيتها تقدير عشر طواحين تقريبًا على العاصي في أول الستينيات من القرن التاسع عشر. ويعين ذكر المجرى نطاق العدد المنقول.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-water-mills-river-and-district-counts"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "أربع وعشرون طاحونة في عدّ القضاء",
+          "text": "تورد القراءة عمودًا للطواحين في جداول القضاء لسنتي ١٨٧١–١٨٧٢ و١٨٧٢–١٨٧٣. وتحفظ تسمية العمود بصيغة عامة حتى يتبين إن كان يفصل الطواحين المائية من أنواع الطحن الأخرى.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-water-mills-river-and-district-counts"
+          ]
+        },
+        {
+          "id": "power",
+          "title": "تثبيت علاقة كل طاحونة بالماء",
+          "text": "تصف شواهد لاحقة مأخذ طواحين بعينها على العاصي وفرع الميماس. ويتيح ذلك اختبار نوع القوة لكل موضع مسمى قبل مقارنته بتعداد القضاء.",
+          "grade": "corroborated",
+          "refs": [
+            "gueno-homs-water-mills-river-and-district-counts",
+            "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911"
           ]
         }
       ]
@@ -42743,6 +44278,311 @@
         "awm-homs-citadel-panorama-composite-b01072p",
         "loc-matson-homs-castle-left-00154"
       ]
+    },
+    {
+      "id": "abdulhamid-droubi-mirmiran-firman-and-name-1901-evidence",
+      "title": "ما أقرب قيد عثماني مؤرخ بعد الفرمان يورد لقب عبد الحميد الجديد مع اسمه الكامل؟",
+      "period": "ottoman",
+      "summary": "ينشر فارس الأتاسي فرمانًا يقرأه في ترفيع عبد الحميد الدروبي إلى ميرميران سنة ١٩٠١، ويؤرخ به حمل لقب الباشا.",
+      "next": "تُقابل الصيغة في دفتر الرتب مع اسم الموقّع في مراسلات البلدية، ويُستثبت التاريخ من صورة كاملة واضحة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+        "abdulhamid-droubi-lexicon",
+        "bell-diary-homs-1905",
+        "homs-ihsan-support-1889"
+      ]
+    },
+    {
+      "id": "ghazi-and-sami-misbah-droubi-fraternal-source-evidence",
+      "title": "هل يسمي كشف ثانوية حمص أو سجل أسري الأب مصباح ويجمع اسمَي غازي وسامي مستقلًّا عن ترجمة الأسرة؟",
+      "period": "modern",
+      "summary": "تصرح ترجمة غازي العائلية بأنه شقيق لسامي بن مصباح. ويثبت اسم سامي المصحوب باسم أبيه في شاهد منشور، وتعيّن كتب مترجمة صورته المهنية المختصرة.",
+      "next": "تُطلب صورة القيد المدرسي والمواد المنشورة عن البيت ووالد الأخوين، وتُقابل الأسماء والتواريخ بكل شاهد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+        "thawra-sami-misbah-droubi"
+      ]
+    },
+    {
+      "id": "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records-evidence",
+      "title": "ما القيدان اللذان يسمّيان والدي فواز وشفيق الأخرس ويثبتان صلة الفرعين؟",
+      "period": "recent",
+      "summary": "يسمي إبراهيم حميدي شفيقًا ابن عم فواز. وتثبت شواهد مستقلة اسم شفيق في سجل مولد حمص والعمل الاقتصادي، واسم فواز في أبحاث موقعة، من دون أن تسمي تلك الشواهد الجد المشترك للفرعين.",
+      "next": "تُبحث تراجم أفراد الأسرة والنعوات القديمة والقيود المدنية المنشورة، ثم تُفصل قوة الدليل عن توافق اللقب والموطن.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+        "figaro-chafic-akhras-homs-birth-notice-2012",
+        "fraser-business-week-march-1974-chafic-akhras",
+        "bmj-akhras-hospital-affiliation-1985"
+      ]
+    },
+    {
+      "id": "sami-akhras-in-shafiq-family-notice-and-directory-evidence",
+      "title": "أي تقرير مؤرخ للمؤسسة يثبت الاسم الكامل لسامي وصفته المهنية في سنة نشر الدليل؟",
+      "period": "recent",
+      "summary": "يضع نعي شفيق اسم سامي الأخرس في قائمة أبنائه. ويظهر الاسمان في قائمة مؤسسة التمويل العربية في دليل لبناني.",
+      "next": "تُراجع تقارير مجلس الإدارة وصفحة بيانات طبعة الدليل، ثم ينسب كل اسم إلى قيده قبل تحديث ملف الأسرة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "figaro-chafic-akhras-homs-birth-notice-2012",
+        "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+      ]
+    },
+    {
+      "id": "muheeb-droubi-firman-and-family-archive-credit-evidence",
+      "title": "هل يحمل أرشيف مهيب الدروبي رقمًا للفرمان أو صورة لظهره تسمح بتتبع الحفظ؟",
+      "period": "recent",
+      "summary": "ينسب نشر الفرمان صورته إلى أرشيف مهيب الدروبي. ويسجل موقع الأسرة اسمه وكنيته ودوره في تحرير الموقع وإدارة شجرته.",
+      "next": "يُراجع وصف أرشيف الأسرة وبيان النشر، ويطلب أصل مؤرخ عند دراسة أي صلة أبوية داخل سلسلة الاسم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+        "droubi-family-why-site-muheeb-archive-editor"
+      ]
+    },
+    {
+      "id": "salma-sami-droubi-in-cairo-condolence-1967-evidence",
+      "title": "أين يظهر اسم سلمى بنَسَبه الكامل في وثيقة الأسرة المؤرخة سنة ١٩٦٧؟",
+      "period": "modern",
+      "summary": "يسمي تعريف صورتين عن تعزية في ١٩٦٧ سلمى ابنة سامي الدروبي السفير السوري. ويتيح كتاب إحسان بيات عن زوجها شاهدًا عائليًا للمقابلة.",
+      "next": "يُطلب نص رسالة التعزية إن وُجدت، وتُعاين الصفحة ذات الصلة من كتاب إحسان بيات لمحاولة وصل الاسم بالواقعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-nasser-condolence-salma-sami-droubi-1967",
+        "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+        "homs-land-reform-names"
+      ]
+    },
+    {
+      "id": "manawwar-najm-and-muhammad-ibrahim-atassi-marriage-evidence",
+      "title": "أين يحفظ عقد زواج محمد إبراهيم ومنوّر، وهل يسمي الجد المشترك؟",
+      "period": "modern",
+      "summary": "تنص ترجمة محمد إبراهيم الأتاسي على زواجه من منوّر ابنة نجم الدين بن محمود، وتصفها بابنة عمه.",
+      "next": "يُطلب قيد العقد وسجل أسرة نجم الدين، ويقابل ضبط اسم الزوجة بكل نسخة منشورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+        "feneks-muhammad-ibrahim-atassi-municipal-biography"
+      ]
+    },
+    {
+      "id": "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy-evidence",
+      "title": "ما أسماء الورثة الخمسة في أصل الوكالة، وأي عقارات في باب تدمر تعيّنها؟",
+      "period": "ottoman",
+      "summary": "تورد أطروحة غينو أن محمد مأمون الحنفي حضر بصفة وكيل عن خمسة ورثة للحاج رسول الحماد من محلة باب تدمر.",
+      "next": "يُطلب رقم القضية في سجل المحكمة، ثم تقابل أسماء ذوي الصفة وأرقام العقارات بنص الوكالة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-rasul-al-hamad-heirs-proxy-bab-tadmur-page344",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-probate-inventory-torn-header-smbh17-1911-evidence",
+      "title": "هل ذكر سجل مقابل اسم المتوفى ووصي القاصرين في قضية التركة رقم ١٤٢؟",
+      "period": "ottoman",
+      "summary": "تصف غينو جرد تركة في مجموعة سجل سنة ١٩١١. يذكر وصفها زوجة المتوفى وأربعة قاصرين، ويعين موضع الوثيقة ورقمها.",
+      "next": "تُقابل بقية أوراق السجل وقوائم الوصاية وقيد رأس الدفتر، مع تثبيت موضع القطع في الصورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-1911-probate-inventory-smbh17-doc142"
+      ]
+    },
+    {
+      "id": "homs-fatima-khidr-inheritance-claim-and-document-dates-evidence",
+      "title": "هل يسمي أصل القضية كل وارث بصفته، وأي تاريخ يعود إلى رفع الدعوى وأيهما إلى الحكم؟",
+      "period": "ottoman",
+      "summary": "تنقل قراءة غينو عن ابن فاطمة بنت خضر مطالبته بأربعة قراريط في ست عشرة قطعة، وتصف سندات خصومه من أبناء العمومة.",
+      "next": "تُستعاد ص ٦٣–٦٥ من السجل الأول وتُقابل بأي حكم شرعي سابق يحمل أرقام القطع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-fatima-khidr-abd-alhadi-land-share-1886"
+      ]
+    },
+    {
+      "id": "homs-mimas-two-level-norias-and-mill-tenure-evidence",
+      "title": "أي ساقيتين تخدمان حديقتين على مستويين مختلفين في نطاق الميماس؟",
+      "period": "ottoman",
+      "summary": "تصف غينو نقلًا عن بواسيير ناعورتين ترفعان الماء لارتفاعين، وتضع طاحونة الناعورة قرب فرع الميماس في سياق وصف مؤرخ.",
+      "next": "تُراجع صورة وثيقة ١٩١١ ورسوم النواعير التي تسمي الأراضي المستفيدة، ثم يُسجل اتجاه كل مجرى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911",
+        "boissiere-gardens"
+      ]
+    },
+    {
+      "id": "homs-atassi-qusayr-six-millstones-1934-evidence",
+      "title": "من سمّى عقد ١٩٣٤ مشترين للطاحونة، وكيف قيد الرحى والأرض وحقوق الماء؟",
+      "period": "mandate",
+      "summary": "يذكر عرض غينو شراء ثلاثة من آل الأتاسي طاحونة بستّ رحى في القصير سنة ١٩٣٤، مع وصف اتساع نشاط الطحن في المنطقة.",
+      "next": "يُستعاد النص الذي تحيل إليه الحاشية ٣٦٦، وتُقابل أسماء المشترين بقيود العقار والضريبة في القصير.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-atassi-six-millstones-qusayr-purchase-1934",
+        "gueno-abel-two-atassi-brothers-land-1886"
+      ]
+    },
+    {
+      "id": "homs-naqrour-gold-bracelets-1911-credit-register-evidence",
+      "title": "أي اسم كامل وصفة ومعرّف رهن تثبته الوثيقة لأصحاب الأساور؟",
+      "period": "ottoman",
+      "summary": "تفرد حاشية أطروحة غينو وثيقة محكمة مؤرخة سنة ١٩١١ استُخدمت فيها أساور ذهب ضمانًا في معاملة لأحد آل نقرور.",
+      "next": "تُراجع صفحات السجل ١١–١٣ وتُستخرج الأسماء والوزن ومقدار الدين من عناوين القيد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-naqrour-gold-bracelets-1911-smbh17"
+      ]
+    },
+    {
+      "id": "homs-sibai-madafa-adawiya-urban-location-records-evidence",
+      "title": "أي رسم في محضر ١٩٢٢ يبين العلاقة المكانية بين المضافة والمقام والجامع؟",
+      "period": "recent",
+      "summary": "يربط وصف الآثار مضافةً في الحي بمقام يُعرف باسم رابعة العدوية، وتربط التغطية الحديثة عقار المضافة بجامع العدوية بحسب بيان المديرية.",
+      "next": "يُراجع محضر التحديد والتحرير ودفتر توزيع العقارات، ويُقابل مدخل المضافة بالصور والمعالم المنشورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "encyclopedia-medieval-homs",
+        "syriatv-sibai-homs-madafa-description-2026",
+        "sana-sibai-madafa-homs-public-waqf-statement"
+      ]
+    },
+    {
+      "id": "homs-orthodox-diocese-courtyard-and-reception-route-2017-evidence",
+      "title": "أين يظهر مدخل دار المطرانية وساحتها في مخطط للبلدة القديمة متصل بزمن ترميم ٢٠١٧؟",
+      "period": "recent",
+      "summary": "ينقل خبر الافتتاح مسارًا يمر بساحة المطرانية ثم دارها فالصالون. ويورد أسماء أحياء ومعالم قريبة يستعملها السياق للتعريف بمدينة حمص.",
+      "next": "تُقابل صورة مدخل الدار في تقرير الترميم بخارطة حدود الحي وأبنيته الدينية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "antioch-homs-diocese-seat-reopening-may-2017",
+        "kassouha-homs-municipal-quarters-west-green-belt",
+        "ifpo-gallica-homs-may-1945-city-plan-f1"
+      ]
+    },
+    {
+      "id": "homs-khalid-zaydal-land-register-1886-spatial-scope-evidence",
+      "title": "أي القطع الست عشرة كانت عند سيدنا خالد، وأين تنتهي في خريطة أواخر عهد السور؟",
+      "period": "ottoman",
+      "summary": "تورد قضية أربعة قراريط مجموعة قطع تمتد بين مواضع من بينها سيدنا خالد قرب حمص وزيدل شرقها.",
+      "next": "تُفرغ حدود القطع من الحكم وتُقابل بشهود الشمال الحضري وتعيين زيدل في خريطة قضائية مؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-fatima-khidr-abd-alhadi-land-share-1886",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "emesa-roman-epitaphs-marthoon-azizos-parent-names-evidence",
+      "title": "ما أرقام النقوش التي تسمي مارثون وعزيزوس، وما الموضع الذي سجل فيه كل حجر؟",
+      "period": "ancient",
+      "summary": "يجمع مأمون عبد الكريم أمثلة صريحة لعبارة الابن أو الابنة ضمن أسماء من أصول لغوية متنوعة، ويبدأ بها دراسة تنوع التسمية داخل المجموعة العائلية.",
+      "next": "تُقابل أمثلة المقال مع نشر IGLS، ويُفصل موقع العثور من موقع حفظ الحجر ومن تفسير الاسم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "abdulkarim-roman-emesa-bilingual-parent-names-2023",
+        "arabency-emesa-wall-church-and-north-area"
+      ]
+    },
+    {
+      "id": "homs-jabawi-and-al-khamu-zawiya-building-fabric-evidence",
+      "title": "أي وصفي الوقف أو الرفع المعماري يعين طبقات بناء كل من الزاويتين؟",
+      "period": "medieval",
+      "summary": "يسمي مدخل موسوعة الآثار زاوية الجباوي في بستان الديوان ويضع زاوية آل خمو بين سوق الخضرة والقلعة، مع وصف اختلاف حال البناء.",
+      "next": "تُطلب بطاقات المديرية الأثرية ووثائق الوقف، وتُقابل صور الممرات والمدخل بمواضع السوق والقلعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "encyclopedia-medieval-homs",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-atassi-waqf-library-reopening-and-family-initiative-evidence",
+      "title": "أي فهرس يضبط الطبعات والإهداءات التي كانت موجودة قبل التأهيل، وما الذي بقي أو أضيف عند الافتتاح؟",
+      "period": "recent",
+      "summary": "تذكر سانا مساهمة آل الأتاسي وعلماء ومثقفين في تأسيس المكتبة قبل الثورة، وتوثق إعادة فتحها في آذار ٢٠٢٦.",
+      "next": "تُطلب قائمة رصيد قبل الترميم وبعده، وتُسند وثائق الإهداء إلى أصحابها بالاسم عند توافرها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-atassi-mosque-library-homs-reopening-2026",
+        "shaam-atassi-mosque-library-and-digitization-plan-2026"
+      ]
+    },
+    {
+      "id": "homs-family-mill-waqf-and-collection-records-evidence",
+      "title": "أي حجج تسمي طاحونة بعينها وتصف منافع الماء والريع فيها؟",
+      "period": "ottoman",
+      "summary": "تعرض غينو بناء طواحين أوقفت عليها عائلات من حمص، وتحيل إلى موضعين من يوميات المكّي في فصل عن الطواحين.",
+      "next": "تُقرأ صفحات المكّي المحال إليها أولًا، وتُبحث حجج كل طاحونة باسم الواقف وموضع المنشأة وجهة الانتفاع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-family-mills-private-waqf-makki-folios",
+        "gueno-al-fahm-garden-1810",
+        "gueno-atassi-six-millstones-qusayr-purchase-1934"
+      ]
+    },
+    {
+      "id": "homs-1889-akhras-betrothal-three-mejidies-sign-evidence",
+      "title": "هل تذكر ورقة لاحقة من سجل الرعية تحقق وضع العلامة واسم الخطيبة؟",
+      "period": "ottoman",
+      "summary": "تسجل يومية المطران تقديم ثلاثة مجيديات في خبر خطبة جرجس حنا الأخرس، وتذكر وضع العلامة في اليوم التالي على صيغة التوقع.",
+      "next": "يُطلب دفتر الخطبة أو سجل الزواج في الأسابيع التالية، وتُراجع فيه صيغة المهر والأسماء قبل تثبيت أي مقدار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atallah-akhras-betrothal"
+      ]
+    },
+    {
+      "id": "homs-al-tarjuman-hospital-shifa-name-1952-1979-evidence",
+      "title": "في أي دليل رسمي يظهر اسم مشفى الشفاء لأول مرة، وما عنوانه الكامل آنذاك؟",
+      "period": "modern",
+      "summary": "تؤرخ بطاقة المشفى تأسيسه لعبد الرحمن الترجمان سنة ١٩٥٢، وتضع تسمية الشفاء في سياق تعاقدات الأطباء سنة ١٩٧٩.",
+      "next": "تُقابل قوائم المشافي المرخصة وترويسات المراسلات وفهارس الدبلان منذ تأسيس المؤسسة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-tarjuman-shifa-hospital-1952-1979",
+        "syrmh-abd-alrahman-tarjuman-homs-medical-biography"
+      ]
+    },
+    {
+      "id": "ihsan-bayyat-memoir-publication-and-droubi-house-memory-evidence",
+      "title": "أي صفحات من الطبعة الأولى تصف بيت أسرة مصباح في حمص وتسمي أفرادَه مباشرةً؟",
+      "period": "modern",
+      "summary": "يقيد مقال ببليوغرافي كتاب إحسان بيات عن زوجها بعنوان «سامي الدروبي»، ويذكر طبعة دار الكرمل في دمشق سنة ١٩٨٢.",
+      "next": "تُطلب نسخة من طبعة دار الكرمل، وتُسجل الإحالات إلى كل اسم مع بيان درجة قرب صاحبة المذكرات من الخبر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+        "thawra-sami-misbah-droubi",
+        "syrmh-nasser-condolence-salma-sami-droubi-1967"
+      ]
+    },
+    {
+      "id": "north-homs-civil-and-land-record-documentation-2017-evidence",
+      "title": "ما عناصر الفهرسة التي بقيت عند نسخ السجلات، وكيف يشار من النسخة إلى دفترها الأصلي؟",
+      "period": "recent",
+      "summary": "يصف تقرير ميداني جهودًا لحفظ قيود مدنية وعقارية في الريف الشمالي. ويتبع البحث رقم القيد وتاريخ نسخ الصفحة قبل استعمالها في الدلالة على القرابة.",
+      "next": "تُطلب نماذج فهرسة متاحة علنًا وخالية من البيانات الخاصة، وتُقابل مع صور مسموح بفحصها من وثائق تاريخية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "horrya-north-homs-civil-land-records-copying-report",
+        "gueno-homs-1911-probate-inventory-smbh17-doc142"
+      ]
+    },
+    {
+      "id": "homs-orontes-river-mills-and-district-mill-counts-evidence",
+      "title": "ما أسماء الطواحين المائية التي يمكن وصلها بعمود الجرد في سالنامة حمص؟",
+      "period": "ottoman",
+      "summary": "تنقل غينو نحو عشر طواحين على العاصي في وصف محلي، وتقابله بأربع وعشرين طاحونة في جدول يشمل القضاء. ويحدد اختلاف النطاق ما يصلح لاستنتاجه من العددين.",
+      "next": "تُعاين صفحتا السالنامة والكتاب المحلي، ثم تُطلب قائمة مواضع الطحن ومآخذ المياه من خرائط الري والسجلات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-water-mills-river-and-district-counts",
+        "gueno-orontes-nawra-mimas-mill-and-noria-doc-1911"
+      ]
     }
   ],
   "releases": [
@@ -42905,6 +44745,11 @@
       "edition": 32,
       "count": 25,
       "notes": "اكتملت دفعة البلدة القديمة والمحطة والغوطة. قوبلت خريطتا ١٩٤٥ و٢٠٠١ وشواهد السوق والمياه، ووثقت أخبار إنارة عبد الحميد الدروبي ومعرض عون الدروبي وسجل شفيق الأخرس المهني في لبنان."
+    },
+    {
+      "edition": 33,
+      "count": 25,
+      "notes": "صدر النصف الأول من دفعة الفروع والكنى. أضيفت قيود للأبوّة والأخوّة والتمثيل عن الورثة، وافتتح ملف أسرة الأتاسي مع شواهد موثقة في العمران والطواحين والمكتبات والأوقاف."
     }
   ]
 }

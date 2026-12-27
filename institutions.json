@@ -1186,5 +1186,64 @@
     ],
     "people": [],
     "events": []
+  },
+  {
+    "id": "atassi-mosque-endowed-library-homs",
+    "title": "مكتبة جامع الأتاسي",
+    "type": "مكتبة وقفية",
+    "summary": "يذكر خبر إعادة الافتتاح مساهمة الأسرة في تأسيس المكتبة، ويؤرخ استئناف خدمتها في آذار ٢٠٢٦.",
+    "places": [
+      "homs-atassi-mosque-library"
+    ],
+    "articles": [
+      "homs-atassi-waqf-library-reopening-and-family-initiative"
+    ],
+    "docs": [
+      "sana-atassi-mosque-library-homs-reopening-2026",
+      "shaam-atassi-mosque-library-and-digitization-plan-2026"
+    ],
+    "people": [],
+    "events": [
+      "homs-atassi-mosque-library-reopened-2026-03-28"
+    ]
+  },
+  {
+    "id": "homs-al-shifa-tarjuman-historic-hospital",
+    "title": "مشفى الترجمان والشفاء",
+    "type": "مرفق صحي",
+    "summary": "تذكر بطاقة المشفى تأسيسه سنة ١٩٥٢ في الدبلان، وتربط تسمية الشفاء بتعاقدات لاحقة.",
+    "places": [
+      "homs-tarjuman-al-shifa-hospital"
+    ],
+    "articles": [
+      "homs-al-tarjuman-hospital-shifa-name-1952-1979"
+    ],
+    "docs": [
+      "syrmh-homs-tarjuman-shifa-hospital-1952-1979",
+      "syrmh-abd-alrahman-tarjuman-homs-medical-biography"
+    ],
+    "people": [],
+    "events": [
+      "homs-tarjuman-hospital-founded-1952"
+    ]
+  },
+  {
+    "id": "homs-restored-orthodox-diocese-2017",
+    "title": "دار مطرانية حمص للروم الأرثوذكس",
+    "type": "دار مطرانية",
+    "summary": "يؤرخ السجل البطريركي افتتاح الدار بعد الترميم في أيار ٢٠١٧.",
+    "places": [
+      "homs-orthodox-diocese-house-restored"
+    ],
+    "articles": [
+      "homs-orthodox-diocese-courtyard-and-reception-route-2017"
+    ],
+    "docs": [
+      "antioch-homs-diocese-seat-reopening-may-2017"
+    ],
+    "people": [],
+    "events": [
+      "homs-diocese-reopened-2017-05-27"
+    ]
   }
 ]

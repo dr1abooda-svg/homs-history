@@ -133,7 +133,8 @@
       "isam-homs-council-salname-1312",
       "muhammad-ali-rihla-homs-railway-platform",
       "muhammad-ali-droubi-homs-tripoli-carriages-1910",
-      "faris-atassi-muhammad-jundi-homs-municipal-works"
+      "faris-atassi-muhammad-jundi-homs-municipal-works",
+      "syrmh-droubi-mirmiran-firman-muheeb-archive-1901"
     ],
     "places": [
       "homs",
@@ -156,14 +157,16 @@
       "abdulhamid-droubi-1910-station-landing-protocol",
       "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
       "abdulhamid-droubi-street-lamps-and-jundi-expansion",
-      "homs-droubi-jundi-covered-market-renewal-stages"
+      "homs-droubi-jundi-covered-market-renewal-stages",
+      "abdulhamid-droubi-mirmiran-firman-and-name-1901"
     ],
     "events": [
       "droubi-istanbul-1889",
       "droubi-palace-visit-1910",
       "bell-droubi-meeting-1905",
       "homs-commerce-court-1295-yearbook",
-      "homs-council-yearbook-1891"
+      "homs-council-yearbook-1891",
+      "abdulhamid-droubi-mirmiran-firman-1901-09-07"
     ],
     "links": [
       {
@@ -591,7 +594,8 @@
       "bmj-1981-abstract-f-akhras-wembley-1980",
       "bmj-akhras-hospital-affiliation-1985",
       "pubmed-akhras-upward-jackson-1985",
-      "bhj-akhras-upward-keates-jackson-1984"
+      "bhj-akhras-upward-keates-jackson-1984",
+      "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020"
     ],
     "places": [
       "homs"
@@ -600,7 +604,8 @@
       "fawaz-akhras-early-medical-publications",
       "fawaz-akhras-wembley-meeting-1980-record",
       "fawaz-akhras-coauthor-record-june-1985",
-      "fawaz-akhras-1984-keates-and-london-department"
+      "fawaz-akhras-1984-keates-and-london-department",
+      "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records"
     ],
     "events": [
       "fawaz-akhras-jstage-paper-1981",
@@ -1032,7 +1037,10 @@
       "umc-sami-droubi-dostoevsky-vol-one-1967",
       "syrianprints-sami-droubi-homs-education-timeline",
       "cinii-fanon-droubi-atassi-1963",
-      "harding-fanon-arabic-droubi-atassi"
+      "harding-fanon-arabic-droubi-atassi",
+      "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+      "syrmh-nasser-condolence-salma-sami-droubi-1967",
+      "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
     ],
     "events": [
       "droubi-translation-loom-1961",
@@ -1041,7 +1049,23 @@
     "places": [
       "homs"
     ],
-    "links": []
+    "links": [
+      {
+        "to": "ghazi-misbah-droubi-family-biography",
+        "label": "أخوه بحسب ترجمة الأسرة",
+        "source": "droubi-family-ghazi-misbah-and-sami-fraternal-record"
+      },
+      {
+        "to": "salma-sami-droubi-cairo-condolence",
+        "label": "ابنته بحسب شرح صور التعزية",
+        "source": "syrmh-nasser-condolence-salma-sami-droubi-1967"
+      },
+      {
+        "to": "ihsan-bayyat-droubi-memoir-author",
+        "label": "زوجته ومؤلفة كتاب عنه بحسب القراءة المنشورة",
+        "source": "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+      }
+    ]
   },
   {
     "id": "muhammad-najib-atassi",
@@ -1910,7 +1934,9 @@
       "figaro-chafic-akhras-homs-birth-notice-2012",
       "lebanon-industrial-survey-1971-akhras-page55",
       "fraser-business-week-march-1974-chafic-akhras",
-      "afc-beirut-official-corporation-history-1974"
+      "afc-beirut-official-corporation-history-1974",
+      "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+      "bmj-akhras-hospital-affiliation-1985"
     ],
     "places": [
       "homs"
@@ -1918,7 +1944,8 @@
     "relation": "تظهر حمص صراحةً في نعي صاحب الاسم. تعزز مطابقة الاسم بالفرنسية وقرائن الزمن الربط بين النعي والباحث، ويحتاج توثيق الفرع العائلي إلى أصل يسمي الأب أو الأسرة المباشرة.",
     "articles": [
       "shafiq-akhras-economic-center-and-weekly-1963",
-      "shafiq-akhras-1974-beirut-finance-corporation-reports"
+      "shafiq-akhras-1974-beirut-finance-corporation-reports",
+      "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records"
     ],
     "events": [
       "shafiq-akhras-arab-economist-weekly-1963",
@@ -1926,6 +1953,204 @@
       "chafic-akhras-industry-survey-lebanon-1971-11-29",
       "chafic-akhras-beirut-press-1974-03-16"
     ],
+    "links": [
+      {
+        "to": "sami-akhras-family-notice-finance-directory",
+        "label": "ابنه بحسب نعي الأسرة",
+        "source": "figaro-chafic-akhras-homs-birth-notice-2012"
+      }
+    ]
+  },
+  {
+    "id": "ghazi-misbah-droubi-family-biography",
+    "name": "غازي بن مصباح الدروبي",
+    "type": "شخص",
+    "aliases": [
+      "غازي الدروبي"
+    ],
+    "period": "modern",
+    "summary": "تسمي ترجمة الأسرة غازي بن مصباح وتذكر ثانوية عبد الحميد الزهراوي في حمص.",
+    "relation": "تصف ترجمة الأسرة غازي بأنه شقيق سامي مصباح الدروبي.",
+    "refs": [
+      "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+      "thawra-sami-misbah-droubi"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "ghazi-and-sami-misbah-droubi-fraternal-source"
+    ],
+    "links": [
+      {
+        "to": "sami-misbah-droubi",
+        "label": "أخوه بحسب ترجمة الأسرة",
+        "source": "droubi-family-ghazi-misbah-and-sami-fraternal-record"
+      }
+    ]
+  },
+  {
+    "id": "salma-sami-droubi-cairo-condolence",
+    "name": "سلمى ابنة سامي الدروبي",
+    "type": "شخص",
+    "aliases": [
+      "سلمى سامي الدروبي"
+    ],
+    "period": "modern",
+    "summary": "يعين تعليق صور التعزية سنة ١٩٦٧ اسم سلمى وصفة أبيها السفير السوري في القاهرة.",
+    "relation": "يُنسب تحديد الأبوة إلى ناشر الصورتين. وتبقى سلمى صبري الدروبي في قيد عقاري منفصل.",
+    "refs": [
+      "syrmh-nasser-condolence-salma-sami-droubi-1967",
+      "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+      "homs-land-reform-names"
+    ],
+    "places": [],
+    "events": [
+      "salma-sami-droubi-condolence-pictures-1967"
+    ],
+    "articles": [
+      "salma-sami-droubi-in-cairo-condolence-1967"
+    ],
+    "links": [
+      {
+        "to": "sami-misbah-droubi",
+        "label": "أبوها بحسب شرح صور التعزية",
+        "source": "syrmh-nasser-condolence-salma-sami-droubi-1967"
+      }
+    ]
+  },
+  {
+    "id": "muheeb-droubi-family-archive",
+    "name": "مهيب الدروبي حافظ وثائق الأسرة",
+    "type": "شخص",
+    "aliases": [
+      "مهيب الدروبي",
+      "أبو عبد الله"
+    ],
+    "period": "recent",
+    "summary": "ينسب فارس الأتاسي نشر صورة الفرمان إلى أرشيف مهيب الدروبي، ويذكر التعريف العائلي عمله في تحرير الموقع وإدارة شجرته.",
+    "relation": "الصلة بالفرمان صلة حفظ ونشر. تُقابل الأسماء الأبوية عند دراسة شجرة الأسرة.",
+    "refs": [
+      "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+      "droubi-family-why-site-muheeb-archive-editor"
+    ],
+    "places": [],
+    "events": [],
+    "articles": [
+      "muheeb-droubi-firman-and-family-archive-credit"
+    ],
     "links": []
+  },
+  {
+    "id": "ihsan-bayyat-droubi-memoir-author",
+    "name": "إحسان بيات الدروبي",
+    "type": "شخص",
+    "aliases": [
+      "إحسان البيات"
+    ],
+    "period": "modern",
+    "summary": "يرجع سجل الطبعة عن حياة سامي الدروبي إلى كتاب لإحسان بيات نشرته دار الكرمل في دمشق.",
+    "relation": "تصفها القراءة المنشورة بزوجة سامي الدروبي ومؤلفة سيرته.",
+    "refs": [
+      "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+    ],
+    "places": [],
+    "events": [],
+    "articles": [
+      "ihsan-bayyat-memoir-publication-and-droubi-house-memory"
+    ],
+    "links": [
+      {
+        "to": "sami-misbah-droubi",
+        "label": "زوجها بحسب القراءة المنشورة للكتاب",
+        "source": "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+      }
+    ]
+  },
+  {
+    "id": "sami-akhras-family-notice-finance-directory",
+    "name": "سامي الأخرس في نعي شفيق",
+    "type": "شخص",
+    "aliases": [
+      "Sami Akhras"
+    ],
+    "period": "recent",
+    "summary": "يورد نعي شفيق الأخرس اسم سامي ضمن الأبناء، ويتكرر الاسم في بطاقة مؤسسة التمويل العربية.",
+    "relation": "البنوة مسماة في النعي. يبقى توثيق مطابقة شخص النعي بالقيد المهني قيد التحقيق.",
+    "refs": [
+      "figaro-chafic-akhras-homs-birth-notice-2012",
+      "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+    ],
+    "places": [],
+    "events": [],
+    "articles": [
+      "sami-akhras-in-shafiq-family-notice-and-directory"
+    ],
+    "links": [
+      {
+        "to": "shafiq-akhras-economic-publishing-record",
+        "label": "أبوه بحسب نعي الأسرة",
+        "source": "figaro-chafic-akhras-homs-birth-notice-2012"
+      }
+    ]
+  },
+  {
+    "id": "muhammad-ibrahim-atassi-marriage-record",
+    "name": "محمد إبراهيم الأتاسي",
+    "type": "شخص",
+    "aliases": [
+      "محمد بن إبراهيم الأتاسي"
+    ],
+    "period": "modern",
+    "summary": "تعين ترجمتان اسم محمد بن إبراهيم الأتاسي وصفته في بلدية حمص.",
+    "relation": "تسمي ترجمته منوّر ابنة نجم الدين الأتاسي زوجة له، وتصفها بابنة عمه.",
+    "refs": [
+      "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+      "feneks-muhammad-ibrahim-atassi-municipal-biography"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "manawwar-najm-and-muhammad-ibrahim-atassi-marriage"
+    ],
+    "links": [
+      {
+        "to": "manawwar-najm-mahmud-atassi-marriage-record",
+        "label": "زوجته بحسب الترجمة",
+        "source": "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record"
+      }
+    ]
+  },
+  {
+    "id": "manawwar-najm-mahmud-atassi-marriage-record",
+    "name": "منوّر بنت نجم الدين الأتاسي",
+    "type": "شخص",
+    "aliases": [
+      "منوّر الأتاسي"
+    ],
+    "period": "modern",
+    "summary": "تسمي سيرة محمد إبراهيم الأتاسي منوّر زوجة له وتذكر أباها نجم الدين وجدها محمودًا.",
+    "relation": "تُنسب القرابة في هذا القيد إلى السيرة المنشورة. يبقى عقد الزواج مطلوبًا لتثبيت بيانات الجد المشترك.",
+    "refs": [
+      "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record",
+      "feneks-muhammad-ibrahim-atassi-municipal-biography"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "manawwar-najm-and-muhammad-ibrahim-atassi-marriage"
+    ],
+    "links": [
+      {
+        "to": "muhammad-ibrahim-atassi-marriage-record",
+        "label": "زوجها بحسب الترجمة",
+        "source": "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record"
+      }
+    ]
   }
 ]
