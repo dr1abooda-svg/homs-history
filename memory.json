@@ -1,6 +1,26 @@
 {
   "visuals": [
     {
+      "id": "homs-mosque-matson-02147-double-negative",
+      "title": "السالب المجسم لمسجد حمص في مجموعة ماتسون",
+      "date": "نحو ١٩٠٠–١٩٢٠",
+      "source": "matson-mosque",
+      "place": "homs",
+      "kind": "سالب زجاجي مجسّم",
+      "period": "ottoman",
+      "note": "تظهر المئذنتان والقباب في اللوحين القريبين. يُقرأ اسم المسجد مع بيان الفهرس ومقابلة صور القلعة والخرائط.",
+      "image": {
+        "path": "assets/homs-mosque-matson-02147.jpg",
+        "width": 1024,
+        "height": 760,
+        "alt": "لوحان في صورة مجسمة لمسجد في حمص، له مئذنتان وقبة كبيرة وعدة قباب أصغر، وتظهر شواهد حجرية في المقدمة.",
+        "credit": "قسم تصوير المستعمرة الأميركية في القدس، مجموعة ماتسون، مكتبة الكونغرس. LC-DIG-matpc-02147",
+        "creditUrl": "https://hdl.loc.gov/loc.pnp/matpc.02147",
+        "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats"
+      },
+      "article": "homs-matson-02147-mosque-and-distant-citadel-view"
+    },
+    {
       "id": "homs-citadel-matson-00154",
       "title": "اللوح الأيسر لمنظر حمص المجسّم من القلعة",
       "date": "نحو ١٩٠٠–١٩٢٠ بحسب فهرس المجموعة",
@@ -796,6 +816,42 @@
         }
       ],
       "conclusion": "يُقرأ ترتيب اللوحين من بطاقة الصورة، وتُقابل الأبنية المشتركة قبل توثيق مساقطها وأسمائها."
+    },
+    {
+      "id": "homs-matson-mosque-close-and-citadel-distant",
+      "type": "مشهد قريب ومنظر عام",
+      "title": "مسجد حمص من قرب وعند الأفق في صور ماتسون",
+      "items": [
+        {
+          "source": "matson-mosque",
+          "article": "homs-matson-02147-mosque-and-distant-citadel-view",
+          "detail": "تظهر في السالب المجسم هيئة المسجد ذي المئذنتين والقباب."
+        },
+        {
+          "source": "loc-matson-homs-castle-right-00153",
+          "article": "homs-castle-matson-two-plates-one-stereograph",
+          "detail": "يظهر بناء ذو مئذنتين وقبة قرب الأفق في اللوح الأيمن."
+        }
+      ],
+      "conclusion": "تُستعمل سمات البناء في اقتراح المطابقة، ثم تُختبر باتجاه النظر ومقياس الخريطة."
+    },
+    {
+      "id": "homs-awm-citadel-catalogue-and-composite-record",
+      "type": "بطاقة جزء وسجل تركيب رقمي",
+      "title": "ملفات المنظر الثلاثي في الفهرس الأسترالي",
+      "items": [
+        {
+          "source": "awm-homs-citadel-panorama-right-b01072c",
+          "article": "homs-awm-triptych-panorama-catalogue-location-conflict",
+          "detail": "يعطي سجل الجزء الأيمن اسم حمص ورقم اللوح."
+        },
+        {
+          "source": "awm-homs-citadel-panorama-composite-b01072p",
+          "article": "homs-awm-triptych-panorama-catalogue-location-conflict",
+          "detail": "يربط قيد B01072P بطاقات الأجزاء الثلاثة."
+        }
+      ],
+      "conclusion": "يُقابل الوصف المختلف للجزء الأوسط بمعالم التركيب إذا أتيحت للمعاينة."
     }
   ]
 }

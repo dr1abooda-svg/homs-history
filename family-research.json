@@ -1965,6 +1965,87 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-droubi-three-hundred-municipal-lamps",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "تعود المادتان بإنارة ثلاثمئة مصباح إلى بلدية عبد الحميد الدروبي، وتذكر سيرة الجندي مئة وثلاثين مصباحًا أضيفت بعده. تُطلب دفاتر الأشغال لتعيين الشوارع.",
+      "refs": [
+        "abdulhamid-droubi-lexicon",
+        "faris-atassi-muhammad-jundi-homs-municipal-works"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُراجع حاشية المعجم إلى الخبر الصحفي ودفتر البلدية، ثم تُقابل قائمة الفوانيس بأسماء الشوارع المعاصرة.",
+        "question": "abdulhamid-droubi-street-lamps-and-jundi-expansion-evidence",
+        "witnesses": [
+          {
+            "source": "abdulhamid-droubi-lexicon",
+            "type": "text",
+            "locator": "الموجز، تعييناته، خلافه مع قائمقام حمص، فترات البلدية، والحواشي ١–٢١"
+          },
+          {
+            "source": "faris-atassi-muhammad-jundi-homs-municipal-works",
+            "type": "text",
+            "locator": "قسم النهضة العمرانية، فقرات السوق المسقوف وباب تدمر وإنارة الشوارع"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdulhamid-droubi-and-jundi-covered-market-renewal-sequence",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "تذكر سيرة الجندي استكمال عمل بدأ في عهد الدروبي في السوق المسقوف، وتفيد مقابلة الخبر بسيرة الدروبي في فحص حدود الأشغال التي يذكرها كل منهما.",
+      "refs": [
+        "faris-atassi-muhammad-jundi-homs-municipal-works",
+        "abdulhamid-droubi-lexicon"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يُطلب نص الخبر المعاصر وعقد الأشغال ومقابلات المحال بخرائط الإفراز والوقف وسط المدينة.",
+        "question": "homs-droubi-jundi-covered-market-renewal-stages-evidence",
+        "witnesses": [
+          {
+            "source": "faris-atassi-muhammad-jundi-homs-municipal-works",
+            "type": "text",
+            "locator": "قسم النهضة العمرانية، فقرات السوق المسقوف وباب تدمر وإنارة الشوارع"
+          },
+          {
+            "source": "abdulhamid-droubi-lexicon",
+            "type": "text",
+            "locator": "الموجز، تعييناته، خلافه مع قائمقام حمص، فترات البلدية، والحواشي ١–٢١"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aoun-droubi-homs-art-days-and-russian-centre-2024",
+      "section": "people",
+      "profile": "aoun-droubi-painter",
+      "text": "يظهر عون الدروبي في خبر معرض حمص الجماعي في تشرين الأول ٢٠٢٤، ويصف في خبر تشرين الثاني لوحة زيتية شارك بها في معرض آخر.",
+      "refs": [
+        "thawra-homs-art-days-2024-aoun-droubi",
+        "thawra-aoun-droubi-human-figure-exhibition-november-2024"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب قائمة أعمال فرع اتحاد الفنانين بحمص وقائمة العرض التالي قبل ربط أي لوحة بمعرضي العام.",
+        "question": "aoun-droubi-2024-homs-art-days-and-november-painting-evidence",
+        "witnesses": [
+          {
+            "source": "thawra-homs-art-days-2024-aoun-droubi",
+            "type": "text",
+            "locator": "المادة 597854، تصريح محمد طيب حمام وقائمة المشاركين"
+          },
+          {
+            "source": "thawra-aoun-droubi-human-figure-exhibition-november-2024",
+            "type": "original",
+            "locator": "المادة 605898، وصف دعوة المعرض والتقنية على القماش"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3440,6 +3521,54 @@
             "source": "figaro-chafic-akhras-homs-birth-notice-2012",
             "type": "original",
             "locator": "الإعلان 33498203، الاسم Chafic AKHRAS والسطر الذي يليه عن مكان المولد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-akhras-industrial-guide-lebanon-1971",
+      "section": "people",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "يقيد تقرير لورنس باس شفيق الأخرس في ١٩٧١ بصيغتي Chafik وChafic، في خانتي مركز البحوث الاقتصادية وإدارة بنك المشرق للاستثمارات.",
+      "refs": [
+        "lebanon-industrial-survey-1971-akhras-page55"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُقابل أوراق التأسيس وتقرير السنة الأولى مع خبر آذار، وتُطلب بطاقة تعريف مهنية تقرن مكان الميلاد بالدراسة والوظيفة.",
+        "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
+        "witnesses": [
+          {
+            "source": "lebanon-industrial-survey-1971-akhras-page55",
+            "type": "original",
+            "locator": "IND-71-4، ص ٥٥ المطبوعة وص ٦٥ الرقمية، تحت منظمات التنمية الصناعية والمؤسسات المالية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-akhras-beirut-finance-corporation-press-1974",
+      "section": "people",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "تذكر قصاصة آذار ١٩٧٤ صاحب الاسم مديرًا مرتقبًا لمؤسسة التمويل العربية. وتؤرخ المؤسسة تأسيسها إلى سنة ١٩٧٤. يُطلب سجل تعيينه ومباشرته.",
+      "refs": [
+        "fraser-business-week-march-1974-chafic-akhras",
+        "afc-beirut-official-corporation-history-1974"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُقابل أوراق التأسيس وتقرير السنة الأولى مع خبر آذار، وتُطلب بطاقة تعريف مهنية تقرن مكان الميلاد بالدراسة والوظيفة.",
+        "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
+        "witnesses": [
+          {
+            "source": "fraser-business-week-march-1974-chafic-akhras",
+            "type": "original",
+            "locator": "ص ٢٢١ الرقمية، خبر Business Week، فقرة Finding projects"
+          },
+          {
+            "source": "afc-beirut-official-corporation-history-1974",
+            "type": "text",
+            "locator": "صفحة Who We Are، الفقرتان عن التأسيس والأسواق المالية"
           }
         ]
       }

@@ -1,5 +1,5 @@
 {
-  "version": "31.0.1",
+  "version": "32.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -6671,6 +6671,196 @@
       "locator": "الإعلان 33498203، الاسم Chafic AKHRAS والسطر الذي يليه عن مكان المولد",
       "url": "https://carnetdujour.lefigaro.fr/annonce/print/33498203/",
       "note": "ينص الإعلان على مولد صاحب الاسم في حمص بسورية. يميز الأرشيف بيان مكان المولد من مطابقة صاحب النعي ببقية القيود ومن إثبات فرع أسرته."
+    },
+    {
+      "id": "homsonline-homs-city-map-2001",
+      "title": "خريطة مدينة حمص المنشورة سنة ٢٠٠١",
+      "by": "حمص أونلاين",
+      "year": "٢٠٠١ كما يظهر في رأس الخريطة",
+      "type": "خريطة مدينة منشورة",
+      "locator": "الصفحة المفردة، عنوان Homs City Map والمفتاح وتسميات الغوطة والمحطة والطرق",
+      "url": "https://homsonline.com/images/Homs/Homs_Map.pdf#page=1",
+      "note": "تعين الخريطة المحطة والقلعة والنواة القديمة، وتظهر طريق طرابلس وشارع الغوطة ومعابر العاصي. تُسند إليها أسماء الشوارع والمواضع بحسب مفتاحها، وتحتاج حدود العقارات إلى مخطط معتمد."
+    },
+    {
+      "id": "awm-environs-homs-1942-ni3713-4",
+      "title": "ورقة ضواحي حمص سنة ١٩٤٢ من سلسلة خرائط المشرق",
+      "by": "النصب الأسترالي التذكاري للحرب؛ المصلحة الجغرافية للقوات الفرنسية الحرة",
+      "year": "١٩٤٢",
+      "type": "قيد خريطة ١:٥٠٬٠٠٠",
+      "locator": "LIB100042439، اللوحة NI-37-XIII-4، ورقة خرائط المشرق",
+      "url": "https://www.awm.gov.au/collection/LIB100042439",
+      "note": "يورد القيد المقياس ويعدد التجمعات والطرق والسكة ومحطات القطار بين عناصر خريطة الضواحي."
+    },
+    {
+      "id": "syrmh-1932-old-clock-serail-junction-photograph",
+      "title": "صورة ملتقى ساحة الساعة القديمة وشارع السرايا المنسوبة إلى سنة ١٩٣٢",
+      "by": "التاريخ السوري المعاصر",
+      "year": "١٩٣٢ كما في التعليق",
+      "type": "صورة مع تعريف موضعي",
+      "locator": "عنوان الصورة المربوط بالساحة وشارع السرايا",
+      "url": "https://syrmh.com/2018/03/06/%D8%AD%D9%85%D8%B5-%D9%A1%D9%A9%D9%A3%D9%A2-%D8%AA%D9%82%D8%A7%D8%B7%D8%B9-%D8%B3%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9-%D9%85%D8%B9/",
+      "note": "يعطي عنوان النشر سنة ١٩٣٢ واسمي الموضعين. ويسمي التعليق سينما الفردوس وقبة حمام الصفا وواجهة خان الفيصل."
+    },
+    {
+      "id": "faris-atassi-muhammad-jundi-homs-municipal-works",
+      "title": "إنارة الشوارع ورصفها وتجديد السوق في سيرة محمد سليمان الجندي",
+      "by": "فارس الأتاسي، التاريخ السوري المعاصر",
+      "year": "٢٠٢٣؛ أعمال من أواخر العهد العثماني",
+      "type": "سيرة بحثية منشورة",
+      "locator": "قسم النهضة العمرانية، فقرات السوق المسقوف وباب تدمر وإنارة الشوارع",
+      "url": "https://syrmh.com/2023/07/16/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%8A/",
+      "note": "تورد السيرة خبر ٣٠٠ مصباح قبل رئاسة الجندي اللاحقة، و١٣٠ مصباحًا إضافيًا في عهده، وتذكر تجديد السوق وتعبيد طرق."
+    },
+    {
+      "id": "zaman-homs-doumari-lux-lamps-and-droubi-cafe",
+      "title": "الدومري واللوكسات في حمص قبل انتشار الكهرباء",
+      "by": "خالد عواد الأحمد، زمان الوصل",
+      "year": "٢٠١٥؛ يستعيد خبرًا يعود إلى ١٩١٢",
+      "type": "استعادة صحفية لروايات منشورة",
+      "locator": "فقرة «مصابيح لوكس» ثم تعريف الدومري",
+      "url": "https://www.zamanalwsl.net/news/article/62325",
+      "note": "يحيل الكاتب إلى السباعي والزهراوي في خبر شراء المصابيح، وينقل عن رضا صافي خبر استعمالها في مقهى الدروبي."
+    },
+    {
+      "id": "thawra-homs-art-days-2024-aoun-droubi",
+      "title": "عون الدروبي في معرض أيام الفن التشكيلي السوري بحمص",
+      "by": "صحيفة الثورة، تغطية فرع اتحاد الفنانين التشكيليين",
+      "year": "١٥ تشرين الأول ٢٠٢٤",
+      "type": "خبر معرض جماعي",
+      "locator": "المادة 597854، تصريح محمد طيب حمام وقائمة المشاركين",
+      "url": "https://archive.thawra.sy/?p=597854",
+      "note": "تسمي التغطية عون الدروبي بين المشاركين، وتنقل عن محمد طيب حمام عدد ٣٢ فنانًا وتعيين القاعة بصالة الاتحاد."
+    },
+    {
+      "id": "thawra-aoun-droubi-human-figure-exhibition-november-2024",
+      "title": "لوحة عون الدروبي في معرض المركز الثقافي الروسي",
+      "by": "صحيفة الثورة، مقابلة حول العمل التشكيلي",
+      "year": "١١ تشرين الثاني ٢٠٢٤",
+      "type": "خبر ومعطيات عن لوحة",
+      "locator": "المادة 605898، وصف دعوة المعرض والتقنية على القماش",
+      "url": "https://archive.thawra.sy/?p=605898",
+      "note": "يسمي الخبر مشاركة عون الدروبي في معرض المركز الثقافي الروسي ويصف لوحة بالألوان الزيتية وفق حديث الفنان."
+    },
+    {
+      "id": "fraser-business-week-march-1974-chafic-akhras",
+      "title": "شفيق الأخرس في خبر عن تأسيس مؤسسة تمويل عربية في بيروت",
+      "by": "Business Week، نسخة ضمن ملاحق محاضر مجلس النواب الأميركي على موقع FRASER",
+      "year": "١٦ آذار ١٩٧٤، تاريخ الخبر",
+      "type": "خبر صحفي في محضر منشور",
+      "locator": "ص ٢٢١ الرقمية، خبر Business Week، فقرة Finding projects",
+      "url": "https://fraser.stlouisfed.org/files/docs/historical/congressional/197408hr_intpetrodollar.pdf#page=221",
+      "note": "تسمي القصاصة الدكتور Chafic Akhras وتذكر توجه المؤسسة البيروتية لتسليمه إدارتها، وتصف عملًا سابقًا في الأمم المتحدة ومكتب استشارات."
+    },
+    {
+      "id": "afc-beirut-official-corporation-history-1974",
+      "title": "تاريخ تأسيس مؤسّسة التمويل العربية وفق تعريفها المؤسسي",
+      "by": "مؤسسة التمويل العربية، بيروت",
+      "year": "١٩٧٤ في تاريخ التأسيس المنشور",
+      "type": "تعريف مؤسسي منشور",
+      "locator": "صفحة Who We Are، الفقرتان عن التأسيس والأسواق المالية",
+      "url": "https://www.afc.com.lb/who-we-are/",
+      "note": "تضع المؤسسة تأسيسها في سنة ١٩٧٤ وتوضح غاياتها عند التأسيس. وتعيين المدير الأول يحتاج إلى محضر تعيين أو سجل الشركة."
+    },
+    {
+      "id": "lebanon-industrial-survey-1971-akhras-page55",
+      "title": "شفيق الأخرس في ملحق منظمات التنمية الصناعية بلبنان",
+      "by": "لورنس و. باس، «استراتيجية التنمية الصناعية في لبنان»، محفوظات مركز مشاريع ودراسات القطاع العام",
+      "year": "٢٩ تشرين الثاني ١٩٧١، تاريخ غلاف التقرير",
+      "type": "دليل جهات مالية واستشارية مصوّر",
+      "locator": "IND-71-4، ص ٥٥ المطبوعة وص ٦٥ الرقمية، تحت منظمات التنمية الصناعية والمؤسسات المالية",
+      "url": "https://studies.gov.lb/getattachment/Sectors/Labor-and-Production/1971/IND-71-4/IND-71-4.pdf#page=65",
+      "note": "يضع الدليل اسم Chafik Akhras عند مركز للبحوث الاقتصادية، ويورده بصيغة Chafic Akhras مديرًا عامًا في Bank Almashrek Investments."
+    },
+    {
+      "id": "iccrom-lama-abboud-dawami-idris-house-photo-2016",
+      "title": "قصر الدوامي المعروف سابقًا بدار إدريس في صورة سنة ٢٠١٦",
+      "by": "لمى عبود، إيكروم، دراسة تطبيقية من حمص",
+      "year": "٢٠١٦ للصورة؛ ٢٠٢١ للدليل",
+      "type": "دراسة وصورة مع تعليق",
+      "locator": "ص ٩٠ المطبوعة و٩١ الرقمية، عنوان دراسة حمص وتعليق صورة الدار",
+      "url": "https://www.iccrom.org/sites/default/files/publications/2021-03/path_final_9.3.21.pdf#page=91",
+      "note": "يسمي التعليق المبنى قصر الدوامي ودار إدريس سابقًا. وتظهر الصورة فناء وواجهة داخلية وتعدد الفتحات المقنطرة."
+    },
+    {
+      "id": "zeitoun-homs-quarter-names-bab-al-sibaa",
+      "title": "باب السباع وتفسير اسمه في عرض لأسماء أحياء حمص",
+      "by": "جوزيف زيتون، نشر لأخبار أسماء المحلات",
+      "year": "التاريخ بحسب نشر المادة",
+      "type": "عرض تاريخي محلي",
+      "locator": "فقرة باب السباع بين أسماء الأحياء القديمة",
+      "url": "https://josephzeitoun.com/%D8%A7%D8%B5%D9%84-%D8%AA%D8%B3%D9%85%D9%8A%D8%A9-%D8%AD%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AD%D9%85%D8%B5/",
+      "note": "تورد المادة وجهًا لتسمية الباب ترتبط فيه التسمية بالنقش المنسوب إلى بيبرس."
+    },
+    {
+      "id": "jica-homs-treatment-plant-1998-capacity-table43",
+      "title": "محطة معالجة الصرف في حمص في جدول الجرد ٤–٣",
+      "by": "الوكالة اليابانية للتعاون الدولي، جرد محطات معالجة الصرف في سورية",
+      "year": "١٩٩٨، سنة الإنجاز في الجدول",
+      "type": "جدول مرافق في تقرير مصور",
+      "locator": "ص ٥٤ المطبوعة وص ٢ الرقمية، الجدول ٤–٣، صف حمص في حوض العاصي",
+      "url": "https://openjicareport.jica.go.jp/pdf/11824133_02.pdf#page=2",
+      "note": "يسجل الجرد حالة قائمة للمحطة، وسنة إتمام ١٩٩٨، وسعة ١٣٣٬٩٠٠ متر مكعب يوميًا، وتقديرًا للسكان المخدومين يبلغ ٥٥٠ ألفًا."
+    },
+    {
+      "id": "worldbank-agriculture-water-homs-133900-indicative-capacity",
+      "title": "سعة المعالجة الموضوعة لحمص في جدول التقويم المائي",
+      "by": "البنك الدولي، ملخص القطاع المائي والزراعي في سورية",
+      "year": "تقدير منشور بالاستناد إلى تقرير ١٩٩٧",
+      "type": "جدول تقديرات",
+      "locator": "ص ٤٥ الرقمية، صف Homs تحت الجدول الخاص بمحطات الصرف، وإحالة الجدول إلى تقرير الوكالة اليابانية",
+      "url": "https://documents1.worldbank.org/curated/en/248751468777620327/pdf/multi0page.pdf#page=45",
+      "note": "يضم الجدول صف حمص مع سنة ١٩٩٨ وسعة ١٣٣٬٩٠٠ متر مكعب يوميًا وتقدير ٦٥٥ ألفًا، ضمن وصف مشروعات المدن."
+    },
+    {
+      "id": "zaman-homs-art-cafe-minister-building-reuse-report",
+      "title": "رواية تحوّل مبنى مقر الفنانين في شارع عبد الحميد الدروبي",
+      "by": "زمان الوصل، خبر عن مقر الفنانين ومقهى الفنون",
+      "year": "٢٠٠٩، زمن مناقشة مصير المقر",
+      "type": "تغطية صحفية عن مبنى مؤسسة",
+      "locator": "المادة 13154، فقرة أصل البناء وانتقال استعماله",
+      "url": "https://www.zamanalwsl.net/news/article/13154/",
+      "note": "يروي التقرير أن المبنى كان منزلًا قبل نشاط المقهى، ويذكر انتقاله بين جهات عامة بحسب المصدر الصحفي."
+    },
+    {
+      "id": "kassouha-homs-structural-chart-1998-submission-1999",
+      "title": "مخطط حمص الهيكلي وعقد إعداده وتاريخ تسليم الدراسة",
+      "by": "سناء قسوحة، أطروحة جامعة عين شمس وجامعة شتوتغارت",
+      "year": "٢٠١٤، سنة الأطروحة",
+      "type": "أطروحة تحيل إلى رسم تاريخي",
+      "locator": "ص ٨٠ المطبوعة وص ٩٨ الرقمية، الشكل ٦٠ والنص السابق له",
+      "url": "https://iusd.asu.edu.eg/wp-content/uploads/2018/04/15-Kassouha.pdf#page=98",
+      "note": "تعطي الأطروحة ١٩٨٩ للعقد مع الشركة العامة للدراسات والاستشارات الفنية، و١٩٩٨ لعنوان الرسم، ومطلع ١٩٩٩ لتسليم الدراسة."
+    },
+    {
+      "id": "awm-homs-citadel-panorama-right-b01072c",
+      "title": "الجزء الأيمن من منظر منسوب إلى قلعة حمص في الأرشيف الأسترالي",
+      "by": "النصب الأسترالي التذكاري للحرب",
+      "year": "نحو ١٩١٨ بحسب القيد",
+      "type": "بطاقة صورة تاريخية في الملك العام",
+      "locator": "C956195، رقم الصورة B01072C، حقلا مكان التصوير والوصف",
+      "url": "https://www.awm.gov.au/collection/C956195",
+      "note": "يعين الفهرس الجزء الأيمن من منظر ثلاثي ويسمي حمص في سورية، ويحيل إلى تركيب رقمي للمنظر."
+    },
+    {
+      "id": "awm-homs-citadel-panorama-middle-c956194",
+      "title": "الجزء الأوسط في قيد المنظر الثلاثي المنسوب إلى حمص",
+      "by": "النصب الأسترالي التذكاري للحرب",
+      "year": "نحو ١٩١٨ بحسب القيد",
+      "type": "بطاقة صورة تاريخية",
+      "locator": "C956194، رقم B01072B، عنوان الجزء الأوسط وإحالته من قيد الجزء الأيمن",
+      "url": "https://www.awm.gov.au/collection/C956194",
+      "note": "يضم عنوان القيد تعيين حمص وعبارة تشير إلى البحر. وتؤجل مطابقة الاسم الجغرافي إلى فحص الصورة ومعالمها."
+    },
+    {
+      "id": "awm-homs-citadel-panorama-composite-b01072p",
+      "title": "قيد التركيب الرقمي لمنظر القلعة ذي الأجزاء الثلاثة",
+      "by": "النصب الأسترالي التذكاري للحرب",
+      "year": "نحو ١٩١٨ لتصوير الأصول",
+      "type": "بطاقة تركيب رقمي مفهرس",
+      "locator": "C989990، رقم التسجيل B01072P وروابط الأجزاء الثلاثة",
+      "url": "https://www.awm.gov.au/collection/C989990",
+      "note": "يصف الفهرس دمج الأجزاء الثلاثة، ويربط وصف التركيب ببطاقات اللوحات المنفردة."
     }
   ],
   "articles": [
@@ -7055,7 +7245,8 @@
         "castle-view",
         "homs-cinemas-al-sharq-farouq-newsprint",
         "homs-railway-station-southwest-baedeker-1906",
-        "homs-1945-western-plots-and-old-city-fabric"
+        "homs-1945-western-plots-and-old-city-fabric",
+        "homs-inshaat-tawzee-and-mahatta-urban-grids-2001"
       ],
       "sections": [
         {
@@ -7110,7 +7301,8 @@
         "homs-textile-souk-south-gate-branches",
         "homs-goldsmith-souk-textile-bazarbashi-axis",
         "homs-nuri-courtyard-dosseman-2010-photograph",
-        "homs-nuri-prayer-hall-basalt-and-column-fabric"
+        "homs-nuri-prayer-hall-basalt-and-column-fabric",
+        "homs-awqaf-new-building-1954-tender-news"
       ],
       "sections": [
         {
@@ -7161,7 +7353,8 @@
         "castle-view",
         "homs-naoura-market-built-transition",
         "homs-quwatli-street-1959-urban-axis",
-        "homs-five-roads-fountain-droubi"
+        "homs-five-roads-fountain-droubi",
+        "homs-1932-old-clock-serail-corner-map-match"
       ],
       "sections": [
         {
@@ -8731,7 +8924,8 @@
         "homs-gates-drawn-and-walked",
         "homs-citadel-basalt-and-limestone",
         "homs-citadel-shirkuh-tower-inscription-594",
-        "homs-northern-wall-church-and-city-limit"
+        "homs-northern-wall-church-and-city-limit",
+        "homs-bab-al-sibaa-emblem-and-moat-record"
       ],
       "sections": [
         {
@@ -9323,7 +9517,8 @@
         "droubi-palace-and-municipality",
         "mosque-photographs",
         "homs-khalid-northern-suburb-ottoman",
-        "homs-mujahidiya-ditch-levy-and-waqf-decree"
+        "homs-mujahidiya-ditch-levy-and-waqf-decree",
+        "homs-matson-02147-mosque-and-distant-citadel-view"
       ],
       "sections": [
         {
@@ -10148,7 +10343,8 @@
       "related": [
         "homs-gates-drawn-and-walked",
         "atallah-turkman-and-sbaa",
-        "nuri-entrance-market"
+        "nuri-entrance-market",
+        "homs-bab-dreib-eastern-extension-jundi-and-later-map"
       ],
       "sections": [
         {
@@ -10260,7 +10456,8 @@
         "homs-droubi-vaulted-lane",
         "homs-aga-farkouh-house-fabric",
         "homs-workshop-al-amin-siraj-neighborhood",
-        "homs-rooflines-courtyard-openings-matson-castle-view"
+        "homs-rooflines-courtyard-openings-matson-castle-view",
+        "homs-dawami-idris-house-courtyard-2016-iccrom"
       ],
       "sections": [
         {
@@ -10565,7 +10762,8 @@
         "homs-municipal-council-salname-1318",
         "homs-muhyiddin-suburbs-proclamation-1918",
         "abdulhamid-muhyiddin-droubi-plot-localities-1958-list",
-        "homs-khalidiya-water-reservoir-1933-250-cubic-metres"
+        "homs-khalidiya-water-reservoir-1933-250-cubic-metres",
+        "abdulhamid-droubi-street-lamps-and-jundi-expansion"
       ],
       "sections": [
         {
@@ -10729,7 +10927,9 @@
         "bell-homs-stone-balconies",
         "homs-beyond-wall-to-1946",
         "homs-quwatli-street-1959-urban-axis",
-        "homs-five-roads-fountain-droubi"
+        "homs-five-roads-fountain-droubi",
+        "abdulhamid-droubi-street-lamps-and-jundi-expansion",
+        "homs-droubi-jundi-covered-market-renewal-stages"
       ],
       "sections": [
         {
@@ -10843,7 +11043,8 @@
         "muhammad-najib-atassi-road-petition-house",
         "homs-mujahidiya-canal-photo-sequence",
         "ghayath-akhras-homs-early-studios",
-        "homs-orchards-defined-planning-area-1946-1966"
+        "homs-orchards-defined-planning-area-1946-1966",
+        "homs-mimas-riverside-recreation-from-travel-to-2001-map"
       ],
       "sections": [
         {
@@ -11675,7 +11876,8 @@
       "related": [
         "homs-beyond-wall-to-1946",
         "homs-qafilah-commercial-advertisements",
-        "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries"
+        "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries",
+        "homs-ghouta-and-hamra-streets-on-2001-city-map"
       ],
       "batch": 2,
       "question": "homs-1954-ghouta-damascus-road-addresses-evidence",
@@ -11789,7 +11991,8 @@
         "abdulhamid-droubi-canal-maintenance-and-water-plan",
         "homs-medieval-water-journey-and-geography",
         "homs-bab-suq-noria-water-route",
-        "homs-mujahidiya-ditch-levy-and-waqf-decree"
+        "homs-mujahidiya-ditch-levy-and-waqf-decree",
+        "homs-ghouta-irrigation-canal-separate-from-orontes-2001"
       ],
       "batch": 2,
       "question": "homs-mujahidiya-canal-photo-sequence-evidence",
@@ -12281,7 +12484,8 @@
         "oxford-homs-citadel-market-serail-postcards",
         "homs-baliqa-bus-station-1964-1965",
         "homs-bank-syria-lebanon-near-serail-1945-map",
-        "homs-souq-al-hal-and-zahrat-homs-in-panorama"
+        "homs-souq-al-hal-and-zahrat-homs-in-panorama",
+        "homs-1932-old-clock-serail-corner-map-match"
       ],
       "question": "homs-quwatli-street-1959-urban-axis-evidence",
       "sections": [
@@ -13151,7 +13355,8 @@
       "related": [
         "homs-citadel-area-c-vaulting",
         "homs-citadel-basalt-and-limestone",
-        "homs-masdud-lintel"
+        "homs-masdud-lintel",
+        "homs-bab-al-sibaa-emblem-and-moat-record"
       ],
       "question": "homs-citadel-shirkuh-tower-inscription-594-evidence",
       "sections": [
@@ -14552,7 +14757,8 @@
         "homs-tripoli-rail-1911",
         "homs-cadastre-levelling-register-345",
         "homs-aerial-1933-ifpo-21535",
-        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet"
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
+        "homs-1942-environs-sheet-and-1945-city-map-scale"
       ],
       "focus": "أي معالم يمكن تعيينها في نسختَي اللوحة من ١٩٤١ و١٩٤٢؟",
       "question": "homs-topographic-maps-1934-1942-evidence",
@@ -14977,7 +15183,8 @@
       "related": [
         "homs-khalid-sports-club-origins",
         "ghayath-akhras-homs-early-studios",
-        "mimas-magazine-mary-shaqra-homs-1928"
+        "mimas-magazine-mary-shaqra-homs-1928",
+        "homs-mimas-riverside-recreation-from-travel-to-2001-map"
       ],
       "focus": "أين موافقة الترخيص، ومتى حملت الفرقة اسم النادي على أول برنامج؟",
       "question": "homs-douha-mimas-license-1933-evidence",
@@ -15129,7 +15336,8 @@
       "summary": "تجمع الدراسة وصف صور شتاء ١٩٦٤ مع بطاقة حافلة من ١٩٦٥ لقراءة موضع الكراج واتجاه خدماته.",
       "related": [
         "homs-quwatli-street-1959-urban-axis",
-        "homs-tripoli-rail-1911"
+        "homs-tripoli-rail-1911",
+        "homs-train-and-bus-stations-in-2001-city-map"
       ],
       "focus": "أين إعلان خط حمص وصافيتا والدريكيش، ومتى ظهر عنوان كراج باليقا في الصحف؟",
       "question": "homs-baliqa-bus-station-1964-1965-evidence",
@@ -17535,7 +17743,8 @@
       "related": [
         "homs-orchards-defined-planning-area-1946-1966",
         "homs-waer-exhibition-city-2003-2017",
-        "homs-gardeners-irrigation-professional-organization"
+        "homs-gardeners-irrigation-professional-organization",
+        "homs-mimas-kornesh-hama-road-connection-2001"
       ],
       "focus": "أي الطرق والقنوات الفرعية تغيّر مسارها عند إنشاء طريق الوعر عبر زور الخراب؟",
       "question": "homs-waer-orchard-crossing-zor-al-kharab-evidence",
@@ -17988,7 +18197,8 @@
         "homs-fur-market-roof-material-2025",
         "homs-bab-suq-noria-water-route",
         "homs-old-clock-nuri-khalid-public-axis-2026",
-        "homs-nuri-courtyard-dosseman-2010-photograph"
+        "homs-nuri-courtyard-dosseman-2010-photograph",
+        "homs-droubi-jundi-covered-market-renewal-stages"
       ],
       "focus": "أين تبدأ وتنتهي المسافة المغطاة البالغة ٧٥ مترًا في وصف سوق النوري سنة ٢٠٠١؟",
       "question": "homs-nuri-souk-2001-covered-section-evidence",
@@ -18324,7 +18534,8 @@
         "homs-garden-produce-jundi-and-khudar-markets",
         "homs-textile-souk-south-gate-branches",
         "homs-fur-garment-making-in-hisba",
-        "homs-old-souks-traffic-signs-and-parking-2025"
+        "homs-old-souks-traffic-signs-and-parking-2025",
+        "homs-droubi-jundi-covered-market-renewal-stages"
       ],
       "focus": "أي مدخل ظاهر في الصور والمخططات يطابق وصف العبور من سوق العرب إلى الحسبة؟",
       "question": "homs-arab-souk-hisba-gate-evidence",
@@ -22931,7 +23142,9 @@
         "ghayath-akhras-homs-early-studios",
         "ghayath-akhras-printmaking-teaching",
         "ghayath-akhras-cairo-and-return-to-art-faculty",
-        "homs-school-summer-clubs-in-theatre-halls"
+        "homs-school-summer-clubs-in-theatre-halls",
+        "aoun-droubi-2024-homs-art-days-and-november-painting",
+        "homs-visual-artists-union-house-two-floors-and-uses"
       ],
       "focus": "متى اعتمدت تسمية المعهد وما أسماء مقراته السابقة إن وجدت؟",
       "question": "homs-sobhi-shuayb-art-institute-workshops-evidence",
@@ -24441,7 +24654,8 @@
         "homs-rice-and-fuel-supply-petition-1947",
         "homs-halim-akhras-imports-october-2007",
         "tarif-morhaf-akhras-hassia-enterprise-listing",
-        "shafiq-akhras-economic-center-and-weekly-1963"
+        "shafiq-akhras-economic-center-and-weekly-1963",
+        "shafiq-akhras-1974-beirut-finance-corporation-reports"
       ],
       "focus": "متى باشر حليم الأخرس منصبه في حمص وما القرار الذي يعيّن صفته كاملة؟",
       "question": "homs-halim-akhras-import-licensing-evidence",
@@ -24713,7 +24927,8 @@
       "related": [
         "homs-saraya-plans-and-city",
         "homs-governorate-decree-1936",
-        "homs-post-telegraph-and-telephone-in-city-centre-panorama"
+        "homs-post-telegraph-and-telephone-in-city-centre-panorama",
+        "homs-awqaf-new-building-1954-tender-news"
       ],
       "focus": "أي مخطط أو محضر استلام يعيّن موقع دار الحكومة المقصودة وتاريخ إشغالها؟",
       "question": "homs-government-house-completion-contract-1949-evidence",
@@ -25224,7 +25439,8 @@
       "summary": "يذكر سجل الزيارة مناقشة تقدير الأرز بحسب السكان وطلب تجار المدينة تدبير الحطب والفحم.",
       "related": [
         "jamil-akhras-homs-agriculture-tour-1947",
-        "homs-halim-akhras-import-licensing"
+        "homs-halim-akhras-import-licensing",
+        "homs-latakia-seed-potato-distribution-1954-fajr"
       ],
       "focus": "ما جدول التوزيع الذي أقرته الوزارة للأرز والحطب والفحم في حمص شتاء ١٩٤٧؟",
       "question": "homs-rice-and-fuel-supply-petition-1947-evidence",
@@ -26671,7 +26887,8 @@
         "homs-farah-cafe-rear-plaque",
         "homs-brazil-cafe-reading-coffee-memory",
         "homs-rawda-wednesday-evening-biqai",
-        "homs-rawda-theatre-askariya-public-evenings"
+        "homs-rawda-theatre-askariya-public-evenings",
+        "homs-droubi-cafe-lux-lights-social-space-account"
       ],
       "focus": "ما الاسم المكتوب للشارع في أقدم قيد معروف لمقهى الروضة؟",
       "question": "homs-rawda-cafe-saraya-quwatli-evidence",
@@ -27020,7 +27237,8 @@
       "related": [
         "homs-farah-cafe-rear-plaque",
         "homs-muallaqa-oven-relative-location",
-        "homs-hammam-cafe-basalt-arch-door"
+        "homs-hammam-cafe-basalt-arch-door",
+        "homs-bab-dreib-eastern-extension-jundi-and-later-map"
       ],
       "focus": "أين تنتهي كتلة السور وتبدأ إضافات مبنى المقهى؟",
       "question": "homs-sour-cafe-east-wall-boundary-evidence",
@@ -27217,7 +27435,8 @@
       "related": [
         "homs-farah-cafe-theatre-published-memory",
         "sami-droubi-jamal-atassi-fanon-1963",
-        "homs-art-cafe-union-garden-2009"
+        "homs-art-cafe-union-garden-2009",
+        "aoun-droubi-2024-homs-art-days-and-november-painting"
       ],
       "focus": "ما الأعمال المؤرخة التي ترد في قائمة كل معرض؟",
       "question": "aoun-droubi-homs-exhibitions-2022-2026-evidence",
@@ -28091,7 +28310,8 @@
       "summary": "يصف تقريران في ٢٠٠٩ عمل الحديقة مقهى يدخله فنانون وكتّاب وزوار، بجوار صالة العرض في المقر نفسه.",
       "related": [
         "aoun-droubi-homs-exhibitions-2022-2026",
-        "homs-farah-cafe-morning-afternoon"
+        "homs-farah-cafe-morning-afternoon",
+        "homs-visual-artists-union-house-two-floors-and-uses"
       ],
       "focus": "هل تحفظ سجلات الفرع تاريخ بدء استعمال الحديقة مقهى وبرنامج اللقاءات؟",
       "question": "homs-art-cafe-union-garden-2009-evidence",
@@ -28404,7 +28624,8 @@
         "homs-fruit-vendors-railway-station",
         "homs-electric-transfer-tartous-october-2016",
         "homs-ii-diesel-workshop-design-and-yard",
-        "homs-baba-amr-rail-workers-memory-depot"
+        "homs-baba-amr-rail-workers-memory-depot",
+        "homs-train-and-bus-stations-in-2001-city-map"
       ],
       "focus": "ما تاريخ إنشاء مستودع حمص، وكيف نُظّمت ساحته بالنسبة إلى محطة الركاب؟",
       "question": "homs-railway-depot-yard-heritage-record-evidence",
@@ -28713,7 +28934,8 @@
         "homs-ryak-rail-fares-and-carriage-1906",
         "homs-tripoli-station-list-guide-line-1912",
         "homs-tripoli-caravan-grain-nelson-1914",
-        "abdulhamid-droubi-homs-tripoli-carriage-departure-1910"
+        "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
+        "homs-tripoli-road-from-rail-crossing-to-western-orontes"
       ],
       "focus": "ما المواضع المشتركة بين طريق العربات ومسار القطار بعد ١٩١١؟",
       "question": "homs-tripoli-carriage-road-1906-before-rail-link-evidence",
@@ -30317,7 +30539,8 @@
         "qattina-lake-dimensions-baedeker-rail-view-1906",
         "homs-irrigated-crops-wells-surface-water-escwa",
         "homs-gallica-1945-two-views-different-maps",
-        "homs-rastan-lake-irrigation-administrative-file-1935-1936"
+        "homs-rastan-lake-irrigation-administrative-file-1935-1936",
+        "homs-hama-road-crushed-stone-tender-1954"
       ],
       "focus": "أين تعبر السكة مجاري الري التاريخية في سهل حمص–حماة؟",
       "question": "homs-hama-irrigation-and-rail-on-regional-map-evidence",
@@ -31217,7 +31440,8 @@
         "tarif-akhras-hassia-sugar-refinery-2010",
         "homs-milk-collectors-from-farms-to-dairy-2019",
         "homs-deir-baalba-farmer-credit-from-city-merchants",
-        "qusayr-produce-cold-storage-in-escwa-fieldwork"
+        "qusayr-produce-cold-storage-in-escwa-fieldwork",
+        "homs-latakia-seed-potato-distribution-1954-fajr"
       ],
       "focus": "ما المحاصيل التي كانت تصل من خربة تين نور أو الريان إلى سوق حمص المركزي في موسم ٢٠١٩؟",
       "question": "homs-farm-products-central-and-rural-wholesale-markets-evidence",
@@ -32209,7 +32433,8 @@
       "related": [
         "homs-baalba-baba-amr-former-villages-city-growth",
         "homs-urban-population-1981-enumeration-and-2003-projection",
-        "homs-land-use-built-open-green-1988-to-2007"
+        "homs-land-use-built-open-green-1988-to-2007",
+        "homs-sewage-treatment-1998-rated-capacity-and-population"
       ],
       "focus": "أي تجمعات الأطراف كانت مشمولة فعليًا بامتداد الصرف المقترح في تقييم ١٩٨٤؟",
       "question": "homs-outskirts-water-and-sewer-extension-plan-1984-evidence",
@@ -32933,7 +33158,8 @@
       "summary": "ينقل تقييم المشروع عدد السكان الحضريين في ١٩٨١ ويستعمله في بناء توقعات تمتد إلى ٢٠٠٨.",
       "related": [
         "homs-census-2004-city-district-governorate-units",
-        "homs-outskirts-water-and-sewer-extension-plan-1984"
+        "homs-outskirts-water-and-sewer-extension-plan-1984",
+        "homs-sewage-treatment-1998-rated-capacity-and-population"
       ],
       "focus": "ما المناطق الداخلة في نطاق حمص الحضري في تعداد ١٩٨١ وفي توقع المشروع لسنة ٢٠٠٣؟",
       "question": "homs-urban-population-1981-enumeration-and-2003-projection-evidence",
@@ -33225,7 +33451,8 @@
         "homs-almahatta-quarter-1946-cartography",
         "homs-gallica-1945-two-views-different-maps",
         "homs-castle-matson-two-plates-one-stereograph",
-        "homs-sabil-street-and-zantah-near-station-1945"
+        "homs-sabil-street-and-zantah-near-station-1945",
+        "homs-tripoli-road-from-rail-crossing-to-western-orontes"
       ],
       "focus": "أي مسار من شارع المحطة في رسم ١٩٤٥ يطابق امتداد شارع القوتلي في مخططات ما بعد الاستقلال؟",
       "question": "homs-may-1945-station-and-citadel-on-same-map-evidence",
@@ -33273,7 +33500,9 @@
       "summary": "أظهرت معاينة الصورتين أنهما تحملان عنوانين ومقياسين مختلفين، أحدهما لحمص والآخر لسير الضنية.",
       "related": [
         "homs-may-1945-station-and-citadel-on-same-map",
-        "homs-hama-irrigation-and-rail-on-regional-map"
+        "homs-hama-irrigation-and-rail-on-regional-map",
+        "homs-1942-environs-sheet-and-1945-city-map-scale",
+        "homs-awm-triptych-panorama-catalogue-location-conflict"
       ],
       "focus": "هل حفظ المخطط على ظهر ورقة سير الضنية الملغاة أم جمع الوجهين ترتيب التصوير؟",
       "question": "homs-gallica-1945-two-views-different-maps-evidence",
@@ -33323,7 +33552,9 @@
       "related": [
         "homs-may-1945-station-and-citadel-on-same-map",
         "homs-matson-06174-station-clock-shelter",
-        "homs-rooflines-courtyard-openings-matson-castle-view"
+        "homs-rooflines-courtyard-openings-matson-castle-view",
+        "homs-matson-02147-mosque-and-distant-citadel-view",
+        "homs-awm-triptych-panorama-catalogue-location-conflict"
       ],
       "focus": "ما المباني التي يمكن وصل مواضعها في اللوحين بأسماء ثابتة في خريطة مؤرخة؟",
       "question": "homs-castle-matson-two-plates-one-stereograph-evidence",
@@ -33470,7 +33701,8 @@
       "summary": "تعرض الورقة نفسها فرقًا واضحًا بين تفاصيل الأزقة في الكتلة القديمة وشبكة قطع أكبر قرب السكة.",
       "related": [
         "homs-beyond-wall-to-1946",
-        "mahatta-firdaws"
+        "mahatta-firdaws",
+        "homs-inshaat-tawzee-and-mahatta-urban-grids-2001"
       ],
       "focus": "هل تؤيد خرائط المساحة ودفاتر البناء اختلاف نسب إشغال القطع بين مسارين متماثلين في الطول؟",
       "question": "homs-1945-western-plots-and-old-city-fabric-evidence",
@@ -33518,7 +33750,9 @@
       "summary": "يرسم شكل الأحياء في أطروحة قسوحة حدود الغوطة والمحطة، ويسند النص وظيفة الفصل العمراني إلى البساتين والعاصي غربًا.",
       "related": [
         "homs-orchards-defined-planning-area-1946-1966",
-        "homs-1954-ghouta-damascus-road-addresses"
+        "homs-1954-ghouta-damascus-road-addresses",
+        "homs-ghouta-and-hamra-streets-on-2001-city-map",
+        "homs-mimas-kornesh-hama-road-connection-2001"
       ],
       "focus": "أيّ حدّ من حدود الغوطة في الشكل يوافق حدًا سابقًا للأراضي الزراعية؟",
       "question": "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries-evidence",
@@ -33568,7 +33802,8 @@
       "related": [
         "homs-beyond-wall-to-1946",
         "homs-orchards-defined-planning-area-1946-1966",
-        "homs-1946-city-figure-and-kojnski-planning-drawing"
+        "homs-1946-city-figure-and-kojnski-planning-drawing",
+        "homs-structural-planning-contract-1989-chart-1998-delivery-1999"
       ],
       "focus": "أي مستوى من التنظيم العمراني يعرض الشكل ١٥٦، وبأي حدّ سكاني يعرّف مدينة حمص؟",
       "question": "homs-doxiadis-1961-slide-population-class-evidence",
@@ -33616,7 +33851,8 @@
       "summary": "تنشر قسوحة رسمين متعاقبين بعنوان حمص ١٩٤٦ ومخطط كوجنسكي ١٩٦٦–١٩٧٥، وتعين لكل منهما مرجعًا مختلفًا.",
       "related": [
         "homs-almahatta-quarter-1946-cartography",
-        "homs-doxiadis-1961-slide-population-class"
+        "homs-doxiadis-1961-slide-population-class",
+        "homs-structural-planning-contract-1989-chart-1998-delivery-1999"
       ],
       "focus": "أي عناصر الرسم المتأخر ترجع إلى حدود تخطيطية وأيها تمثل بناءً قائمًا بتاريخ إعداد المخطط؟",
       "question": "homs-1946-city-figure-and-kojnski-planning-drawing-evidence",
@@ -33761,7 +33997,8 @@
       "summary": "يذكر كتاب صدر في بيروت سنة ١٩٦٥ نشر شفيق الأخرس بالفرنسية منذ ١٩٥٨ وأسبوعيته العربية مطلع ١٩٦٣. ويذكر ملحقه أطروحة بالاسم الفرنسي نفسه، ويسمي نعي منشور صاحب الاسم مولودًا في حمص.",
       "related": [
         "homs-halim-akhras-import-licensing",
-        "ahmad-akhras-merchants-1877"
+        "ahmad-akhras-merchants-1877",
+        "shafiq-akhras-1974-beirut-finance-corporation-reports"
       ],
       "focus": "أي وثيقة شخصية تجمع بين مكان مولد شفيق الأخرس ودراسته في باريس ونشاطه في دمشق؟",
       "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
@@ -33927,7 +34164,8 @@
       "summary": "تظهر في مقدمة لوحي ماتسون سطوح شبه مستوية وفتحات معقودة وأفنية، ويمكن اختبار عناصرها بمخططات بيوت موثقة.",
       "related": [
         "homs-castle-matson-two-plates-one-stereograph",
-        "homs-amin-mhesh-courtyards"
+        "homs-amin-mhesh-courtyards",
+        "homs-dawami-idris-house-courtyard-2016-iccrom"
       ],
       "focus": "أي واجهات مقدمة المشهد يمكن مطابقتها بصورة أرضية معلومة العنوان؟",
       "question": "homs-rooflines-courtyard-openings-matson-castle-view-evidence",
@@ -33977,7 +34215,8 @@
       "summary": "يظهر مجرى العاصي محاطًا بشبكة قطع مرسومة، ويتيح مفتاح الخريطة تمييز علامات البساتين من خطوط الطرق والمياه.",
       "related": [
         "bell-homs-marj-and-canal",
-        "homs-orchards-defined-planning-area-1946-1966"
+        "homs-orchards-defined-planning-area-1946-1966",
+        "homs-ghouta-irrigation-canal-separate-from-orontes-2001"
       ],
       "focus": "أي الخطوط الزرقاء الفرعية في الورقة تطابق أسماء السواقي في سجلات بساتين العاصي؟",
       "question": "homs-orontes-meanders-and-garden-parcels-may-1945-evidence",
@@ -34267,7 +34506,8 @@
       "summary": "يذكر الأرشيف الفرنسي ملف اتفاقات بلدية سابقًا للخريطة، ويسجل فهرس المكتبة الوطنية المنتِج الجغرافي لورقة أيار ١٩٤٥.",
       "related": [
         "homs-topographic-maps-1934-1942",
-        "homs-beyond-wall-to-1946"
+        "homs-beyond-wall-to-1946",
+        "homs-hama-road-crushed-stone-tender-1954"
       ],
       "focus": "ما الأوراق التي تثبت انتقال عمل المساحة والتوسعة من ملف الثلاثينيات إلى قرار اعتماد مخطط ١٩٤٦؟",
       "question": "homs-municipal-planning-contracts-1932-1934-and-1945-sheet-evidence",
@@ -34446,6 +34686,1234 @@
           "grade": "unresolved",
           "refs": [
             "abbara-homs-center-panorama-3-post-office"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-ghouta-and-hamra-streets-on-2001-city-map",
+      "title": "شارع الغوطة وشارع الحمرا بين الدوار وطريق طرابلس",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "تثبيت اسمي الشارعين والحي في رسم مؤرخ",
+      "scope": "الغوطة عند دوار الغربية وشوارع الطرف الغربي",
+      "summary": "تفصل خريطة ٢٠٠١ بين اسم حي الغوطة وخط شارع الغوطة وشارع الحمرا، وتحدد نقاطًا لاختبار الأسماء المنشورة قبلها.",
+      "related": [
+        "homs-1954-ghouta-damascus-road-addresses",
+        "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries"
+      ],
+      "focus": "أي مقطع من شارع الغوطة في خريطة ٢٠٠١ يطابق عنوان إعلان ١٩٥٤؟",
+      "question": "homs-ghouta-and-hamra-streets-on-2001-city-map-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "names",
+          "title": "اسم الحي واسم الشارع",
+          "text": "يظهر اسم الغوطة بخط واسع فوق الحي، وتظهر تسمية شارع الغوطة على خط يتجه من قرب دوار الغربية إلى داخل النسيج العمراني. ويطبع الرسم أيضًا اسم شارع الحمرا على مسار مستقل.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "midcentury",
+          "title": "عنوان من إعلان سنة ١٩٥٤",
+          "text": "يرد اسم شارع الغوطة في إعلان سكن نشرته «الفجر». وتعين خريطة ٢٠٠١ مسارًا مسمى بالاسم نفسه يمكن اختبار استمراره بقرائن عنوان العقار.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "fajr-467-homs-advertisements"
+          ]
+        },
+        {
+          "id": "outline",
+          "title": "حد الحي في مخطط الأحياء",
+          "text": "يرسم الشكل ٣٥ حدود الأحياء في دراسة قسوحة، ويتيح الرجوع إليه تحديد موقع الشارع بالنسبة إلى حد الغوطة الذي كان معتمدًا في زمن الدراسة.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "kassouha-homs-municipal-quarters-west-green-belt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-tripoli-road-from-rail-crossing-to-western-orontes",
+      "title": "طريق طرابلس بين معبر العاصي ومحور المحطة في رسمين",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "متابعة طريق رئيسي من طرف المدينة إلى داخلها",
+      "scope": "غرب حمص من العاصي إلى المحطة",
+      "summary": "تسمّي ورقة ١٩٤٥ طريق طرابلس قرب السكة، ويبيّن رسم ٢٠٠١ اتجاه الطريق بين الأحياء ثم عبر العاصي، وصولًا إلى مخرج طرابلس وطرطوس.",
+      "related": [
+        "homs-may-1945-station-and-citadel-on-same-map",
+        "homs-tripoli-carriage-road-1906-before-rail-link"
+      ],
+      "focus": "أي مقاطع الطريق تبقى ثابتة بين رسم ١٩٤٥ وخريطة ٢٠٠١، وأين تغيّر مدخل المدينة؟",
+      "question": "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "older",
+          "title": "موضع التقاء الطريق والسكة",
+          "text": "يرسم مخطط أيار ١٩٤٥ طريق طرابلس عابرًا خط السكة شمال محطة DHP. ويتيح تثبيت الموضع مع المحطة والعاصي البحث عن شكل المعبر في وثيقة أدق.",
+          "grade": "original",
+          "refs": [
+            "ifpo-gallica-homs-may-1945-city-plan-f1"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "اتجاه الطريق إلى الساحل",
+          "text": "تسمي خريطة ٢٠٠١ الطريق عند أطراف الإنشاءات والمحطة، ثم تتابعه عبر الوادي إلى مخرج يحمل اتجاه طرابلس وطرطوس واللاذقية.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "extent",
+          "title": "دليل السفر قبل اتساع المدينة",
+          "text": "يبين بادِكر أن اتصال حمص بطرابلس كان يجري أيضًا بالعربات قبل افتتاح الفرع الحديدي. ويحتاج تحديد مطابقة خط العربات لمسار الخريطة إلى محطات وسطية في وصف الطريق.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "ifpo-gallica-homs-may-1945-city-plan-f1",
+            "baedeker-1906-homs-hama-tracks-and-tripoli-road"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mimas-kornesh-hama-road-connection-2001",
+      "title": "طريق الميماس من معبر العاصي إلى الكورنيش شمال الغوطة",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "تعيين ممر يربط أراضي الوادي بالأحياء الشمالية الغربية",
+      "scope": "طريق الميماس والكورنيش والقصور",
+      "summary": "تظهر خريطة ٢٠٠١ طريق الميماس عابرًا العاصي إلى اتجاه حي القصور والكورنيش. وتضيف دراسة البساتين شاهدًا لكيفية دخول الطرق في النسيج الزراعي.",
+      "related": [
+        "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries",
+        "homs-waer-orchard-crossing-zor-al-kharab"
+      ],
+      "focus": "في أي تاريخ وصل طريق الميماس إلى تقاطع الكورنيش بالمسار الظاهر في خريطة ٢٠٠١؟",
+      "question": "homs-mimas-kornesh-hama-road-connection-2001-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "crossing",
+          "title": "المعبر والاسم المطبوعان",
+          "text": "يظهر اسم طريق الميماس على خط يعبر العاصي عند منشآت نزهة مسماة في الرسم، ثم يمتد إلى الطريق المسمى الكورنيش داخل شبكة الأحياء.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "صلة الطريق بالقصور والغوطة",
+          "text": "يظهر حي القصور شمال المقطع الداخلي من طريق الميماس، وتقع الغوطة إلى جنوبه في الخريطة. يحدد الرسم علاقة مكانية يمكن اختبارها على مخطط حدود الأحياء.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "kassouha-homs-municipal-quarters-west-green-belt"
+          ]
+        },
+        {
+          "id": "gardens",
+          "title": "أثر عبور الطريق للأرض الزراعية",
+          "text": "يناقش بواسيير آثار طرق الربط باتجاه الوعر على وصول البستانيين وقطعهم الزراعية. وتتيح أسماء الطرق في خريطة ٢٠٠١ طلب خرائط أطوار إنشائها.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "ifpo-boissiere-homs-waer-road-and-gardens"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-inshaat-tawzee-and-mahatta-urban-grids-2001",
+      "title": "شبكات المحطة والإنشاءات والتوزيع الإجباري في خريطة ٢٠٠١",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "مقارنة اتصال شبكات الشوارع غرب المحطة وجنوبها",
+      "scope": "طريق طرابلس والمحطة والإنشاءات والتوزيع الإجباري",
+      "summary": "تبيّن الخريطة اتصال ثلاثة قطاعات سكنية عبر شوارع مختلفة الاتجاه، مع بقاء السكة وخط طريق طرابلس معلمين لتوجيه المقارنة.",
+      "related": [
+        "homs-1945-western-plots-and-old-city-fabric",
+        "mahatta-firdaws"
+      ],
+      "focus": "أي مخطط تقسيم يثبت تاريخ البناء في المنطقة التي سمّتها خريطة ٢٠٠١ التوزيع الإجباري؟",
+      "question": "homs-inshaat-tawzee-and-mahatta-urban-grids-2001-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "rail",
+          "title": "السكة بين مجموعتين من الشوارع",
+          "text": "يضع الرسم مبنى محطة القطار على امتداد السكة ويطبع اسم المحطة شرقيها واسم الإنشاءات غربيها. ويتغير اتجاه الشوارع على جانبي الخط.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "south",
+          "title": "التوزيع الإجباري عند الشوارع الجنوبية",
+          "text": "يظهر اسم التوزيع الإجباري في الامتداد الجنوبي للإنشاءات، عند شبكة شوارع يميل اتجاهها داخل الحي. وتتيح مقارنة شارع البرازيل وطريق طرابلس تعيين جانبين من امتدادها.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "time",
+          "title": "مقطع عام سابق للتوسع",
+          "text": "تظهر قرب محطة ١٩٤٥ قطع مفتوحة وأبنية متباعدة في مواضع من الرسم. وتساعد مقابلة السكة وطريق طرابلس على اختيار أجزاء للبحث عن زمن بلوغ البناء المتصل إليها.",
+          "grade": "corroborated",
+          "refs": [
+            "ifpo-gallica-homs-may-1945-city-plan-f1",
+            "homsonline-homs-city-map-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bab-dreib-eastern-extension-jundi-and-later-map",
+      "title": "طريق باب الدريب وباب تدمر من خبر التوسعة إلى خريطة ٢٠٠١",
+      "axis": "urban",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ربط خبر شق طريق بمحورين حول الحد الشرقي للنواة",
+      "scope": "شرقي البلدة القديمة عند باب الدريب وباب تدمر",
+      "summary": "تذكر سيرة محمد الجندي طريقًا وصل بيوتًا ودكاكين خارج السور بداخل المدينة من جهة البابين، وترسم خريطة ٢٠٠١ اسمي الحيين على الجانب الشرقي من البلدة القديمة.",
+      "related": [
+        "homs-market-palmyra-gates",
+        "homs-sour-cafe-east-wall-boundary"
+      ],
+      "focus": "أين يبدأ الطريق الذي تنسبه السيرة إلى الجندي وأين يلتقي طرق البابين؟",
+      "question": "homs-bab-dreib-eastern-extension-jundi-and-later-map-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "opening",
+          "title": "ربط البيوت والمحلات بالمدينة",
+          "text": "تسند سيرة محمد الجندي إليه إنشاء طريق واسع من جهة باب تدمر وباب الدريب لخدمة البناء خارج السور. يحدد النص الجهة العامة ويترك مقطع الشارع مورد بحث مستقل.",
+          "grade": "single",
+          "refs": [
+            "faris-atassi-muhammad-jundi-homs-municipal-works"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "حيّان مختلفان على طرف البلدة",
+          "text": "يظهر اسم باب تدمر أعلى اسم باب الدريب بمحاذاة شرقي النواة في خريطة ٢٠٠١. ويميز المدخل الموسوعي مسميات الأبواب وتعاقبها عبر مراحل السور.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "encyclopedia-medieval-homs"
+          ]
+        },
+        {
+          "id": "parcels",
+          "title": "المسار في وثيقة الإفراز",
+          "text": "قد تعين قيود افتتاح الطريق حدود البيوت المضافة وأرقام العقارات السابقة للتوسعة. تساعد مواضع الحيين المعروفين في حصر الدفاتر التي يرجع إليها أولًا.",
+          "grade": "unresolved",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "faris-atassi-muhammad-jundi-homs-municipal-works"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-1932-old-clock-serail-corner-map-match",
+      "title": "تقاطع السرايا وساحة الساعة القديمة في صورة منسوبة إلى ١٩٣٢",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "ضبط اتجاه الصورة في شبكة الشوارع بقرينة خريطة مستقلة",
+      "scope": "عقدة الساعة القديمة في مركز حمص",
+      "summary": "يسمي التعليق تقاطع السرايا وساحة الساعة، وتضع ورقة ١٩٤٥ مواضع الساعة والسرايا والشارع على رسم واحد.",
+      "related": [
+        "clock-square-memory",
+        "homs-quwatli-street-1959-urban-axis"
+      ],
+      "focus": "ما الواجهة التي تعين موضع المصور في تقاطع السرايا سنة ١٩٣٢؟",
+      "question": "homs-1932-old-clock-serail-corner-map-match-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "label",
+          "title": "خبر زاوية التقاطع في بطاقة الصورة",
+          "text": "تجمع بطاقة الصورة عبارة ساحة الساعة القديمة وشارع السرايا في التعريف، وتورد ١٩٣٢ سنة للتصوير. ويعين التعليق قبة حمام الصفا وواجهة خان الفيصل وسينما الفردوس علاماتٍ للمقابلة.",
+          "grade": "single",
+          "refs": [
+            "syrmh-1932-old-clock-serail-junction-photograph"
+          ]
+        },
+        {
+          "id": "cartography",
+          "title": "الساعة والسرايا معًا في الرسم",
+          "text": "يعطي مخطط ١٩٤٥ علامة الساعة قرب السرايا ويسمي الجادة المجاورة. وتساعد هذه العلاقة على تسمية الجهات عند فحص واجهات الصورة.",
+          "grade": "corroborated",
+          "refs": [
+            "ifpo-gallica-homs-may-1945-city-plan-f1",
+            "syrmh-1932-old-clock-serail-junction-photograph"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "تعيين اتجاه القوتلي عند الطرف الشرقي",
+          "text": "يضع الوصف المنشور لشارع القوتلي الساعة القديمة عند طرفه الشرقي. وتُراجع نقاط مشتركة بين هذه الشهادة وصورتين مؤرختين لمقابلة الجزء نفسه من الطريق.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-1932-old-clock-serail-junction-photograph",
+            "ouruba-homs-quwatli-street"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-1942-environs-sheet-and-1945-city-map-scale",
+      "title": "مدينة حمص وضواحيها بين مقياسي ١:٥٠٬٠٠٠ و١:١٠٬٠٠٠",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "اختيار الشاهد الذي يصلح للشارع أو للطريق الأوسع",
+      "scope": "حمص في ورقة الضواحي وفي مخطط المدينة",
+      "summary": "يحفظ الفهرس الأسترالي ورقة ضواحي حمص بمقياس ١:٥٠٬٠٠٠، وتقيد ورقة أيار ١٩٤٥ أسماء الشوارع وكتل المباني بمقياس ١:١٠٬٠٠٠.",
+      "related": [
+        "homs-topographic-maps-1934-1942",
+        "homs-gallica-1945-two-views-different-maps"
+      ],
+      "focus": "أي موضع في ورقة الضواحي يثبت على رسم ١٩٤٥ بالسكة والمجرى معًا؟",
+      "question": "homs-1942-environs-sheet-and-1945-city-map-scale-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "sheet",
+          "title": "ورقة الضواحي في قيد مستقل",
+          "text": "يعطي النصب الأسترالي التذكاري للحرب رقم LIB100042439 لخريطة ضواحي حمص المؤرخة في ١٩٤٢، ويحدد اللوحة NI-37-XIII-4 ومقياسها.",
+          "grade": "original",
+          "refs": [
+            "awm-environs-homs-1942-ni3713-4"
+          ]
+        },
+        {
+          "id": "dimension",
+          "title": "تحويل مقياس الرسم قبل المقابلة",
+          "text": "يمثل السنتيمتر على الورقة المحلية مئة متر، ويمثل على ورقة الضواحي خمس مئة متر. يُستعاد المقياس من بيانات كل ورقة عند أي مقارنة بين المسافتين.",
+          "grade": "corroborated",
+          "refs": [
+            "awm-environs-homs-1942-ni3713-4",
+            "ifpo-gallica-homs-may-1945-city-plan-f1"
+          ]
+        },
+        {
+          "id": "coverage",
+          "title": "من مسار القطار إلى باب المحطة",
+          "text": "يصف فهرس الورقة الإقليمية السكة والطرق والتجمعات. وتزيد ورقة المدينة تسمية محطة DHP وقطعًا في الشوارع القريبة. يبدأ تعيين التطابق بمعلم يمكن العثور عليه في المقياسين.",
+          "grade": "corroborated",
+          "refs": [
+            "awm-environs-homs-1942-ni3713-4",
+            "ifpo-gallica-homs-may-1945-city-plan-f1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-street-lamps-and-jundi-expansion",
+      "title": "مصابيح عبد الحميد الدروبي وإضافة الجندي إلى إنارة حمص",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "مقابلة رقمين وتعيين دور كل رئيس بلدية",
+      "scope": "شوارع حمص قبل خدمة الكهرباء",
+      "summary": "تنسب سيرة عبد الحميد الدروبي ثلاثمئة مصباح إلى دورته البلدية الأولى، وتورد سيرة وريث المنصب رقم مئة وثلاثين مصباحًا إضافيًا.",
+      "related": [
+        "bahiri-droubi-new-street",
+        "muhyiddin-droubi-municipal-service",
+        "homs-droubi-cafe-lux-lights-social-space-account"
+      ],
+      "focus": "أي سجل يعيّن الشوارع التي حُددت للمصابيح الثلاثمئة وتاريخ تعليق كل مجموعة؟",
+      "question": "abdulhamid-droubi-street-lamps-and-jundi-expansion-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "first",
+          "title": "ثلاثمئة مصباح في دورة الدروبي",
+          "text": "يرد عدد ثلاثمئة مصباح في مادة الدروبي بمعجم الدوحة، ضمن أعمال البلدة في دورته الأولى. وتربط المادة الحقبة نفسها برصف شوارع لتيسير سير العربات.",
+          "grade": "single",
+          "refs": [
+            "abdulhamid-droubi-lexicon"
+          ]
+        },
+        {
+          "id": "successor",
+          "title": "مئة وثلاثون في سيرة الجندي",
+          "text": "تزيد سيرة محمد سليمان الجندي خبر مئة وثلاثين مصباحًا في عهده، وتذكر ثلاثمئة لسلفه. تفصل صيغة كل سيرة بين زمن القرار وزمن أعمال الرئيس اللاحق.",
+          "grade": "corroborated",
+          "refs": [
+            "abdulhamid-droubi-lexicon",
+            "faris-atassi-muhammad-jundi-homs-municipal-works"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "شاهد آخر لطريقة الإنارة سنة ١٩١٢",
+          "text": "يعرض خبر الدومري شراء مصابيح لوكس في سنة ١٩١٢ منسوبًا إلى كتاب عن حمص. ويمكن مقارنة طريقة تجهيزها بمصابيح الدورة الأولى بعد استعادة المواصفات في دفتر الشراء.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-doumari-lux-lamps-and-droubi-cafe"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aoun-droubi-2024-homs-art-days-and-november-painting",
+      "title": "عون الدروبي في معرض حمص الجماعي وخبر لوحة تشرين الثاني ٢٠٢٤",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "فصل المشاركة الجماعية عن العمل ذي الوصف الفني",
+      "scope": "صالة اتحاد الفنانين بحمص ومعرض المركز الثقافي الروسي",
+      "summary": "تثبت تغطية تشرين الأول مشاركة عون الدروبي في أيام الفن التشكيلي بحمص. وفي تشرين الثاني وصف عملًا زيتيًا شارك به في معرض آخر.",
+      "related": [
+        "aoun-droubi-homs-exhibitions-2022-2026",
+        "homs-sobhi-shuayb-art-institute-workshops"
+      ],
+      "focus": "ما عنوان اللوحة التي عُرضت في حمص في تشرين الأول، وهل تظهر في فهرس المعرض مع أبعادها؟",
+      "question": "aoun-droubi-2024-homs-art-days-and-november-painting-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "homs",
+          "title": "اسم عون الدروبي بين المشاركين",
+          "text": "تعد تغطية معرض حمص اثنين وثلاثين فنانًا بحسب عضو الاتحاد محمد طيب حمام، وتذكر عون الدروبي بين المشاركين في صالة الاتحاد.",
+          "grade": "single",
+          "refs": [
+            "thawra-homs-art-days-2024-aoun-droubi"
+          ]
+        },
+        {
+          "id": "canvas",
+          "title": "وصف اللوحة عن صاحبها",
+          "text": "يصف الفنان في خبر تشرين الثاني لوحة زيتية على القماش، تتوزع على وحدتين متجاورتين. ويفصل الخبر وصف العمل عن تعداد الأسماء في معرض حمص.",
+          "grade": "original",
+          "refs": [
+            "thawra-aoun-droubi-human-figure-exhibition-november-2024"
+          ]
+        },
+        {
+          "id": "catalogues",
+          "title": "ما يحتاج إلى قائمة أعمال",
+          "text": "يعطي الخبران تاريخَي النشر واسمَي المعرضين، وتحدد بطاقة تعليق اللوحة أو كتالوج كل معرض عنوان العمل وأبعاده وأي انتقال بين المعرضين.",
+          "grade": "corroborated",
+          "refs": [
+            "thawra-homs-art-days-2024-aoun-droubi",
+            "thawra-aoun-droubi-human-figure-exhibition-november-2024"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shafiq-akhras-1974-beirut-finance-corporation-reports",
+      "title": "شفيق الأخرس في خبر تأسيس مؤسسة التمويل العربية ببيروت سنة ١٩٧٤",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "تمييز خبر المنصب المرتقب من الوثيقة التي تثبت مباشرتَه",
+      "scope": "بيروت في خبر صحفي أعيد نشره في ملاحق برلمانية",
+      "summary": "تسمي قصاصة آذار ١٩٧٤ الدكتور شفيق الأخرس في سياق إدارة مؤسسة التمويل العربية المرتقبة. ويثبت تعريف المؤسسة نفسها سنة تأسيسها.",
+      "related": [
+        "shafiq-akhras-economic-center-and-weekly-1963",
+        "homs-halim-akhras-import-licensing"
+      ],
+      "focus": "أين أول سجل للمؤسسة يثبت مباشرة شفيق الأخرس للعمل والصفة التي حملها آنذاك؟",
+      "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "press",
+          "title": "خبر آذار وإعادة نشره في المحضر",
+          "text": "يورد العدد المؤرخ في ١٦ آذار ١٩٧٤ عزم المؤسسة البيروتية إسناد إدارتها للدكتور Chafic Akhras. وتتيح النسخة المنشورة في محاضر مجلس النواب الأميركي استعادة الموضع في نص الخبر.",
+          "grade": "original",
+          "refs": [
+            "fraser-business-week-march-1974-chafic-akhras"
+          ]
+        },
+        {
+          "id": "career",
+          "title": "الاستشارات قبل العمل المصرفي",
+          "text": "ينسب الخبر إلى صاحب الاسم عملًا سابقًا في الأمم المتحدة ثم مكتبًا استشاريًا. ويساعد وجود الاسم بالفرنسية في ملحق أطروحات باريس على البحث عن التعريف بالمؤلف في سجل مهني.",
+          "grade": "corroborated",
+          "refs": [
+            "fraser-business-week-march-1974-chafic-akhras",
+            "aco-chafic-akhras-paris-thesis-1957"
+          ]
+        },
+        {
+          "id": "survey",
+          "title": "اسم واحد بصيغتين في تقرير عن الصناعة سنة ١٩٧١",
+          "text": "يضع تقرير لورنس باس اسم Chafik Akhras لدى مركز البحوث الاقتصادية، ويكتبه Chafic Akhras في قيد المدير العام لبنك المشرق للاستثمارات. تحدد قراءة كل خانة صفة صاحب الاسم في هذا الدليل، ويُطلب سجل يوضح الانتقال بين المؤسسات.",
+          "grade": "original",
+          "refs": [
+            "lebanon-industrial-survey-1971-akhras-page55"
+          ]
+        },
+        {
+          "id": "institution",
+          "title": "سنة التأسيس في تاريخ المؤسسة",
+          "text": "يضع التعريف المؤسسي بدء العمل في سنة ١٩٧٤. أما ما باشره المدير الأول فيثبته محضر تعيين أو تقرير سنوي يحمل توقيعه وصفته.",
+          "grade": "corroborated",
+          "refs": [
+            "fraser-business-week-march-1974-chafic-akhras",
+            "afc-beirut-official-corporation-history-1974"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-dawami-idris-house-courtyard-2016-iccrom",
+      "title": "فناء دار إدريس المعروفة بقصر الدوامي في صورة سنة ٢٠١٦",
+      "axis": "archaeology",
+      "also": [],
+      "period": "recent",
+      "topic": "تدقيق اسم دار وتوثيق عناصر واجهتها في شاهد مصور",
+      "scope": "جنوب شرق بلدة حمص القديمة في دراسة تأهيل",
+      "summary": "تعين صورة منشورة اسمَي دار واحدة وتظهر الفناء وواجهة مقنطرة حوله. ويحدد تقرير لمى عبود الجهة العامة من البلدة القديمة.",
+      "related": [
+        "homs-amin-mhesh-courtyards",
+        "homs-rooflines-courtyard-openings-matson-castle-view"
+      ],
+      "focus": "هل توجد لوحة رفع لدار إدريس تعين قياس الفناء وتاريخ كل مرحلة من عمارة الواجهة؟",
+      "question": "homs-dawami-idris-house-courtyard-2016-iccrom-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "name",
+          "title": "الدوامي وإدريس في تعليق واحد",
+          "text": "يورد تعليق الصورة اسم قصر الدوامي واسم دار إدريس بوصفه اسمًا سابقًا. ويسند الصورة إلى لمى عبود ويذكر سنة ٢٠١٦.",
+          "grade": "original",
+          "refs": [
+            "iccrom-lama-abboud-dawami-idris-house-photo-2016"
+          ]
+        },
+        {
+          "id": "fabric",
+          "title": "الفناء وصفوف الفتحات",
+          "text": "تُظهر الصورة فناءً داخليًا وقناطر وفتحات متكررة في الواجهة. وتظهر اختلافات لونية في مداميك الحجر يمكن فحص مادتها وتاريخها في تقرير رفع معماري.",
+          "grade": "original",
+          "refs": [
+            "iccrom-lama-abboud-dawami-idris-house-photo-2016"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "مقابلة هيئة الفناء بمخطط مسكن معروف",
+          "text": "تعرض قسوحة مخططي دار مفيد الأمين ودار محشّ. تفيد المقارنة في تعيين استعمال الأجزاء المشرفة على الفناء وتبقى نسب ارتفاعات القصر لرفع مستقل.",
+          "grade": "corroborated",
+          "refs": [
+            "iccrom-lama-abboud-dawami-idris-house-photo-2016",
+            "kassouha-homs-house-plans"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bab-al-sibaa-emblem-and-moat-record",
+      "title": "شعار باب السباع في وصف الأثر وموقعه قرب خندق القلعة",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "تمييز وصف أثر منحوت من حدود الحي الذي يحمل اسمه",
+      "scope": "الحافة الجنوبية للبلدة القديمة قرب قلعة حمص",
+      "summary": "تربط موسوعة الآثار اسم الباب بنقش منسوب إلى بيبرس وتضعه بجانب خندق القلعة. وتعين خريطة ٢٠٠١ الحي الذي ما زال يحمل الاسم.",
+      "related": [
+        "homs-masdud-lintel",
+        "homs-citadel-shirkuh-tower-inscription-594"
+      ],
+      "focus": "أي رسم أو صورة مبكرة تثبت مكان شعار الباب وهيئته قبل زوال بنيان البوابة؟",
+      "question": "homs-bab-al-sibaa-emblem-and-moat-record-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "emblem",
+          "title": "الشعار في رواية الترميم",
+          "text": "يصف المدخل الموسوعي شعارًا نُقش عند ترميم الباب وينسبه إلى بيبرس. وتحفظ رواية أسماء الأحياء هذا الارتباط، ويبقى مكان الحجر أو نسخة من نقشه مادة للمقابلة.",
+          "grade": "corroborated",
+          "refs": [
+            "encyclopedia-medieval-homs",
+            "zeitoun-homs-quarter-names-bab-al-sibaa"
+          ]
+        },
+        {
+          "id": "setting",
+          "title": "الخندق قرينة مكانية",
+          "text": "يضع الوصف الموسوعي الباب بمحاذاة خندق القلعة. وتتيح هذه العلاقة التحقق من جهة الباب في الرسوم قبل محاولة وضع علامة عند نقطة محددة.",
+          "grade": "single",
+          "refs": [
+            "encyclopedia-medieval-homs"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "اسم الحي على الخريطة",
+          "text": "تطبع خريطة ٢٠٠١ اسم باب السباع شرق القلعة. ويمكن قراءة هذا الشاهد مع وصف الخندق عند البحث عن موضع البوابة التاريخية داخل الحي أو عند حافته.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "encyclopedia-medieval-homs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-ghouta-irrigation-canal-separate-from-orontes-2001",
+      "title": "ساقية الري عند حافة الغوطة في خريطة سنة ٢٠٠١",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "تمييز رسم النهر من رسم الساقية في حي التمدد",
+      "scope": "الغوطة والبساتين باتجاه النهر غربًا",
+      "summary": "ترسم خريطة حمص مجرى العاصي وتسمي خطًا آخر بقناة الري قرب الغوطة، ويمكن استعمال الاسمين لاختبار ما بَقِي من مسارات البساتين.",
+      "related": [
+        "homs-orontes-meanders-and-garden-parcels-may-1945",
+        "homs-mujahidiya-canal-photo-sequence"
+      ],
+      "focus": "هل يحمل جزء الساقية الظاهر قرب الغوطة اسمًا محليًا مثبتًا في كشف توزيع المياه؟",
+      "question": "homs-ghouta-irrigation-canal-separate-from-orontes-2001-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "two",
+          "title": "تسميتا العاصي والساقية",
+          "text": "يظهر اسم العاصي على مجرى منحني داخل البساتين، وتطبَع عبارة Canal (Sakiat al ray) على خط أزرق قرب الغوطة. تُسجل تسمية الخريطة كما هي قبل مطابقتها باسم ساقية محلي.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "irrigation",
+          "title": "خط يجاور طرق السكن",
+          "text": "يرسم جزء من المسار قرب عمران الغوطة إلى جانب مساحات زراعية في الخريطة. وتضيف دراسة بواسيير سياق اعتماد البساتين على فروع الري واتصالها بطرق التوسع.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "boissiere-gardens"
+          ]
+        },
+        {
+          "id": "earlier",
+          "title": "مقارنة مع شبكة تفصيلية أقدم",
+          "text": "تظهر خطوط زرقاء فرعية في رسم ١٩٤٥. ويُجرى اختبار المقابلة عند تقاطعات الطريق مع الخط المائي ثم تُطلب قواعد السقاية التي تسمي المجرى.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "ifpo-gallica-homs-may-1945-city-plan-f1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sewage-treatment-1998-rated-capacity-and-population",
+      "title": "سعة محطة معالجة حمص وأعداد المخدومين في جدولين",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "فصل سعة تصميمية من تقدير السكان وموقع المرفق",
+      "scope": "محطة معالجة الصرف في حوض العاصي",
+      "summary": "يتفق جدول جرد المحطة وجدول التقدير على ١٣٣٬٩٠٠ متر مكعب يوميًا. ويضعان رقمين مختلفين للسكان بحسب غرض كل جدول.",
+      "related": [
+        "homs-outskirts-water-and-sewer-extension-plan-1984",
+        "homs-urban-population-1981-enumeration-and-2003-projection"
+      ],
+      "focus": "ما عدد المشتركين وتدفق المياه المقاس في أول سنة تشغيل كاملة للمحطة؟",
+      "question": "homs-sewage-treatment-1998-rated-capacity-and-population-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "capacity",
+          "title": "سعة المعالجة مع سنة إنجاز",
+          "text": "يسجل جدول الجرد حالة المحطة بوصفها قائمة وسنة إتمام ١٩٩٨، ويظهر فيه رقم ١٣٣٬٩٠٠ متر مكعب في اليوم في حقل السعة.",
+          "grade": "original",
+          "refs": [
+            "jica-homs-treatment-plant-1998-capacity-table43"
+          ]
+        },
+        {
+          "id": "two",
+          "title": "٥٥٠ ألفًا في الجرد و٦٥٥ ألفًا في جدول آخر",
+          "text": "يضع جرد المنشآت ٥٥٠ ألفًا في حقل السكان المخدومين، بينما يورد جدول البنك الدولي ٦٥٥ ألفًا. ويلزم ضبط سنة التقدير وتعريف السكان في كل مصدر قبل تفسير الفرق.",
+          "grade": "corroborated",
+          "refs": [
+            "jica-homs-treatment-plant-1998-capacity-table43",
+            "worldbank-agriculture-water-homs-133900-indicative-capacity"
+          ]
+        },
+        {
+          "id": "position",
+          "title": "مقام المحطة في خريطة حمص",
+          "text": "يشير رسم ٢٠٠١ إلى Purifying Plant بمحاذاة القسم الشمالي من منطقة النهر. وتساعد مقارنة موقعه بتقرير هندسي في تعيين الصلة بين الرمز ومحطة الصرف المذكورة في الجرد.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "jica-homs-treatment-plant-1998-capacity-table43"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-droubi-jundi-covered-market-renewal-stages",
+      "title": "تجديد السوق المسقوف بين دورتي الدروبي والجندي",
+      "axis": "trade",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تمييز تعاقب أعمال السوق من توسيع سوق مجاور",
+      "scope": "أسواق حمص التاريخية في أخبار البلدية",
+      "summary": "تصف سيرة الجندي استكمال ترميم بدأ في عهد الدروبي، وتميز تغيير سقف السوق ومحاله عن توسعة سوق الخفّاف.",
+      "related": [
+        "homs-arab-souk-hisba-gate",
+        "homs-nuri-souk-2001-covered-section",
+        "bahiri-droubi-new-street"
+      ],
+      "focus": "هل يحمل عقد أشغال السوق المسقوف أسماء أصحاب الدكاكين والقطاع الذي تغيّر سقفه؟",
+      "question": "homs-droubi-jundi-covered-market-renewal-stages-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "sequence",
+          "title": "من البدء إلى الاستكمال",
+          "text": "ينص خبر أعمال محمد الجندي على استكمال ترميم السوق المسقوف الذي بدأ في عهد عبد الحميد الدروبي. وتظهر في سيرة الدروبي أعمال توسعة سوق الحسبة، مما يقتضي تمييز المسميين عند قراءة مشروعات البلدية.",
+          "grade": "corroborated",
+          "refs": [
+            "faris-atassi-muhammad-jundi-homs-municipal-works",
+            "abdulhamid-droubi-lexicon"
+          ]
+        },
+        {
+          "id": "roof",
+          "title": "تجديد السقف والمحلات المتهالكة",
+          "text": "يصف خبر الجندي العناية بسقف السوق واستبدال محال متهالكة. وتَرِد أعمال سوق الخفّاف في السياق نفسه، مع تعيين التوسعة والإعمار لهذا السوق على حدة.",
+          "grade": "single",
+          "refs": [
+            "faris-atassi-muhammad-jundi-homs-municipal-works"
+          ]
+        },
+        {
+          "id": "segments",
+          "title": "ما قد يثبته سجل الأشغال",
+          "text": "تسمح قائمة المحاضر والمحال بإسناد مقطع من السقف إلى كل مرحلة. وتوفر أوصاف سوق النوري وقياساته اللاحقة مواضع اختبار عند فحص تاريخ كل قسم.",
+          "grade": "corroborated",
+          "refs": [
+            "faris-atassi-muhammad-jundi-homs-municipal-works",
+            "albayan-homs-nuri-covered-length-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-latakia-seed-potato-distribution-1954-fajr",
+      "title": "من اللاذقية إلى حمص في خبر توزيع بذور البطاطا سنة ١٩٥٤",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "إسناد حركة مورد زراعي إلى خبر توريد وتوزيع",
+      "scope": "حمص واللاذقية في خبر صفحة محلية",
+      "summary": "يذكر خبر في «الفجر» وصول بذور بطاطا مستوردة لحمص إلى مرفأ اللاذقية وتولي مصلحة الزراعة إعداد قوائم الراغبين بالتوزيع.",
+      "related": [
+        "homs-farm-products-central-and-rural-wholesale-markets",
+        "homs-rice-and-fuel-supply-petition-1947"
+      ],
+      "focus": "هل تظهر سجلات توزيع ١٩٥٤ أسماء القرى المستفيدة وكميات البذور لكل واحدة؟",
+      "question": "homs-latakia-seed-potato-distribution-1954-fajr-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "arrival",
+          "title": "توريد البذور إلى حمص",
+          "text": "يرد خبر توزيع بذور البطاطا في ذيل العمود الأيمن، ويذكر مرفأ اللاذقية موضع وصول البذور المستوردة لحمص. ويمكن إسناد وصولها إلى المدينة بتذكرة نقل أو سجل استلام.",
+          "grade": "original",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ]
+        },
+        {
+          "id": "lists",
+          "title": "قوائم طالبي البذور",
+          "text": "ينسب الخبر إلى مصلحة الزراعة إعداد قوائم بأسماء المزارعين وحاجاتهم تمهيدًا للتوزيع. وتحدد القوائم إذا استعيدت أسماء القرى والكميات المخصصة لها.",
+          "grade": "original",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ]
+        },
+        {
+          "id": "trade",
+          "title": "سجل التوزيع ومواضع تجارة المحصول",
+          "text": "يتيح خبر البذور دراسة حركة توريد تسبق الزرع. وتفيد دراسة سوق الجملة في وضع أسئلة لاحقة عن مواضع انتقال الناتج من مزارع المحافظة إلى المدينة.",
+          "grade": "corroborated",
+          "refs": [
+            "fajr-467-homs-advertisements",
+            "ifpo-boissiere-homs-jundi-khudar-markets"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-awqaf-new-building-1954-tender-news",
+      "title": "بناية الأوقاف الجديدة في خبر «الفجر» سنة ١٩٥٤",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط صلة مؤسسة الوقف بمشروع بناء معلن عنه",
+      "scope": "عقارات وقف الجامع الكبير في حمص",
+      "summary": "يسجل خبر محلي رسو مناقصة بناية كانت دائرة الأوقاف قد أعلنتها، ويعين العقارات بأنها من وقف الجامع الكبير.",
+      "related": [
+        "homs-government-house-completion-contract-1949",
+        "nuri-entrance-market"
+      ],
+      "focus": "أي رقم محضر تعطيه مناقصة بناية الأوقاف سنة ١٩٥٤، وأين كانت واجهتها؟",
+      "question": "homs-awqaf-new-building-1954-tender-news-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "record",
+          "title": "إحالة المناقصة في الخبر",
+          "text": "يعرض الخبر في عمود الأخبار المحلية إحالة تشييد بناية أعلن عنها مكتب الأوقاف، ويشير إلى بدء أهم الأعمال في الأيام التالية بحسب توقع الصحيفة.",
+          "grade": "original",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ]
+        },
+        {
+          "id": "waqf",
+          "title": "عقارات الجامع الكبير",
+          "text": "ينسب الخبر العقارات إلى وقف الجامع الكبير. وتتيح دراسات جوار الجامع اختبار الصلة بين عناوين دكاكين السوق وسندات الوقف قبل تحديد قطعة البناء.",
+          "grade": "corroborated",
+          "refs": [
+            "fajr-467-homs-advertisements",
+            "albayan-homs-nuri-covered-length-2001"
+          ]
+        },
+        {
+          "id": "work",
+          "title": "من الإحالة إلى تاريخ التسليم",
+          "text": "يسجل الخبر مرحلة إحالة العمل، ويُطلب دفتر الأوقاف أو عقد المقاول لمعرفة زمن الشروع الفعلي والتسليم ورقم العقار.",
+          "grade": "unresolved",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-visual-artists-union-house-two-floors-and-uses",
+      "title": "مقر الفنانين في شارع الدروبي بين قاعة العرض وتعليم الرسم",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "تاريخ استعمال مبنى عام وتوزيع وظائفه الداخلية",
+      "scope": "مقر فرع اتحاد الفنانين في شارع عبد الحميد الدروبي",
+      "summary": "تصف أخبار سنة ٢٠٠٩ دورَي المقر ووظائفهما، وتورد رواية عن استعمال المبنى في مراحل سبقت عمل اتحاد الفنانين فيه.",
+      "related": [
+        "homs-art-cafe-union-garden-2009",
+        "homs-sobhi-shuayb-art-institute-workshops"
+      ],
+      "focus": "أي قرار يثبت متى تسلّم اتحاد الفنانين المبنى، وأي مخطط يحدد استعمال كل طبقة؟",
+      "question": "homs-visual-artists-union-house-two-floors-and-uses-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "floors",
+          "title": "قاعة ومعهد في طبقتين",
+          "text": "تضع تغطية «الأخبار» صالة العرض المسماة على اسم صبحي شعيب في الطبقة الأولى، وتربط الطبقة الأخرى بتعليم الرسم. يفيد هذا التوزيع في طلب مخطط البناء ومعرفة مداخله.",
+          "grade": "corroborated",
+          "refs": [
+            "alakhbar-homs-art-cafe-2009",
+            "zaman-homs-art-cafe-garden-2009"
+          ]
+        },
+        {
+          "id": "house",
+          "title": "رواية تحوّل المبنى من منزل",
+          "text": "يروي خبر «زمان الوصل» أن البناء استُعمل في الأصل منزلًا، ثم يورد انتقاله بين جهات عامة. تُطلب وثيقة ملكية أو قرار تخصيص لتأريخ الانتقال.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-art-cafe-minister-building-reuse-report"
+          ]
+        },
+        {
+          "id": "circuits",
+          "title": "القاعة في سجل المعارض",
+          "text": "تتكرر تسمية صالة صبحي شعيب في خبر معرض عون الدروبي سنة ٢٠٢٢. يفتح الاسم مسار بحث في سجلات القاعات لتعيين المقر التاريخي والمواضع التي حملت الاسم في أوقات لاحقة.",
+          "grade": "corroborated",
+          "refs": [
+            "alakhbar-homs-art-cafe-2009",
+            "ouruba-aoun-droubi-subhi-shuaib-2022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-road-crushed-stone-tender-1954",
+      "title": "مناقصة الرمل البازلتي لطريق حمص–حماة في «الفجر» سنة ١٩٥٤",
+      "axis": "administration",
+      "also": [],
+      "period": "modern",
+      "topic": "توثيق مادة الطريق ووحدة القياس وإجراء المناقصة",
+      "scope": "طريق حمص–حماة في إعلان مديرية الأشغال",
+      "summary": "نشرت مديرية الأشغال العامة والمواصلات في محافظة حمص إعلان إعادة مناقصة لتقديم ألف متر مكعب من الرمل البازلتي المطحون المطلوب لطريق حمص–حماة.",
+      "related": [
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
+        "homs-hama-irrigation-and-rail-on-regional-map"
+      ],
+      "focus": "إلى أي كيلومتر من طريق حمص–حماة وصلت دفعات الرمل في مناقصة ١٩٥٤؟",
+      "question": "homs-hama-road-crushed-stone-tender-1954-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "scope",
+          "title": "كمية الرمل والجهة المعلنة",
+          "text": "يحدد إعلان الجهة العامة ألف متر مكعب من الرمل البازلتي المطحون ومشروع طريق حمص–حماة. ويضع النص تفاصيل الإحضار ضمن معاملة تعاقد محلية.",
+          "grade": "original",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ]
+        },
+        {
+          "id": "conditions",
+          "title": "مدة العمل ومواعيد الإجراء",
+          "text": "تقيد الصحيفة ستين يومًا مدة للعمل وتذكر موضع تقديم العروض وشروط التأمينات. ويمثل الإعلان مناقصة معادة، وهو وصف يفيد في طلب سجل الجولة السابقة.",
+          "grade": "original",
+          "refs": [
+            "fajr-467-homs-advertisements"
+          ]
+        },
+        {
+          "id": "road",
+          "title": "تعيين المقطع في وثائق الأشغال",
+          "text": "تظهر جهة طريق حماة شمال المدينة في خريطة ٢٠٠١. ويحدد الكشف الفني مع رقم الطريق ما إذا كانت المادة موجهة لمدخل المدينة أو لقطاعات أبعد.",
+          "grade": "corroborated",
+          "refs": [
+            "fajr-467-homs-advertisements",
+            "homsonline-homs-city-map-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-structural-planning-contract-1989-chart-1998-delivery-1999",
+      "title": "مخطط حمص الهيكلي بين عقد ١٩٨٩ ورسم ١٩٩٨ وتسليم ١٩٩٩",
+      "axis": "administration",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط تواريخ التكليف والرسم والتسليم في تاريخ التخطيط",
+      "scope": "البلدية والشركة العامة للدراسات والاستشارات الفنية",
+      "summary": "تسجل قسوحة عقد ١٩٨٩، وتحيل إلى رسم بعنوان المخطط الهيكلي ١٩٩٨، وتذكر تسليم الدراسة مطلع ١٩٩٩.",
+      "related": [
+        "homs-1946-city-figure-and-kojnski-planning-drawing",
+        "homs-doxiadis-1961-slide-population-class"
+      ],
+      "focus": "أي قرار بلدي أقر المخطط بعد تسليم الدراسة، وأي حدود في الشكل دخلت حيز التطبيق؟",
+      "question": "homs-structural-planning-contract-1989-chart-1998-delivery-1999-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "contract",
+          "title": "قرار التكليف في سياق اتساع المدينة",
+          "text": "ترجع الأطروحة إلى سنة ١٩٨٩ في تكليف الشركة العامة للدراسات والاستشارات الفنية بإعداد مخطط هيكلي، وتذكر التعامل مع اتساع البناء والنمو السكاني حتى ٢٠٢٠.",
+          "grade": "original",
+          "refs": [
+            "kassouha-homs-structural-chart-1998-submission-1999"
+          ]
+        },
+        {
+          "id": "figure",
+          "title": "الرسم يحمل سنة ١٩٩٨",
+          "text": "يعطي تعليق الشكل ٦٠ سنة ١٩٩٨ عنوانًا للرسم، ويحيل إلى بركات ٢٠٠٧. أما الفقرة السابقة له فتذكر أن الدراسة قُدمت مطلع ١٩٩٩.",
+          "grade": "original",
+          "refs": [
+            "kassouha-homs-structural-chart-1998-submission-1999"
+          ]
+        },
+        {
+          "id": "adoption",
+          "title": "سند التقديم وسند الاعتماد",
+          "text": "تظهر في خريطة ٢٠٠١ شبكة شوارع وأحياء يمكن اختيار نقاط منها للمقابلة. ويثبت تاريخ العمل التنظيمي بحدود الرسم بعد العثور على قرار الاعتماد وملاحقه.",
+          "grade": "corroborated",
+          "refs": [
+            "kassouha-homs-structural-chart-1998-submission-1999",
+            "homsonline-homs-city-map-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-droubi-cafe-lux-lights-social-space-account",
+      "title": "مصابيح اللوكس عند مقهى الدروبي في رواية رضا صافي",
+      "axis": "daily",
+      "also": [],
+      "period": "ottoman",
+      "topic": "توثيق استعمال الإنارة عند عتبة المقهى وفي المساحة أمامه",
+      "scope": "مقهى الدروبي والسهلة الواقعة أمامه بحسب رواية منشورة",
+      "summary": "ينقل وصف الدومري عن رضا صافي استعمال مصابيح اللوكس في مقهى الدروبي وأمامه قبل استعمال البلدية لها وفق الرواية.",
+      "related": [
+        "abdulhamid-droubi-street-lamps-and-jundi-expansion",
+        "homs-rawda-cafe-saraya-quwatli"
+      ],
+      "focus": "أين يقع المقهى الذي يصفه صافي، وما أقدم وثيقة تجمع اسمه بعنوانه؟",
+      "question": "homs-droubi-cafe-lux-lights-social-space-account-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "memoir",
+          "title": "رواية باسم مؤلفها",
+          "text": "ينسب خالد عواد الأحمد إلى رضا صافي خبر إنارة مقهى الدروبي والسهلة أمامه بمصابيح اللوكس قبل استعمال البلدية هذا النوع. ويتيح تعيين الناقل طلب أصل الفقرة لمعرفة زمن المشاهدة.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-doumari-lux-lamps-and-droubi-cafe"
+          ]
+        },
+        {
+          "id": "outside",
+          "title": "السهلة وامتداد جلوس الرواد",
+          "text": "تدل تسمية السهلة على حيز ملاصق للمقهى في رواية الإنارة. وتثبت صورة أو رخصة إشغال أين ينتهي سطح المقهى وأين يبدأ الحيز المتاح للجلوس خارجه.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-homs-doumari-lux-lamps-and-droubi-cafe"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "تجهيزات لمواضع عامة وأخرى أهلية",
+          "text": "تفرد سيرة الجندي أعمال تعليق مصابيح عامة، بينما تترك رواية المقهى نوع الصلة بين صاحب المحل وأصحاب الاسم الآخرين مفتوحًا. يحتاج تعيين المالك إلى سند التجارة أو الصحافة.",
+          "grade": "corroborated",
+          "refs": [
+            "zaman-homs-doumari-lux-lamps-and-droubi-cafe",
+            "faris-atassi-muhammad-jundi-homs-municipal-works"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mimas-riverside-recreation-from-travel-to-2001-map",
+      "title": "مواضع التنزّه عند طريق الميماس من رحلة البحيري إلى رسم ٢٠٠١",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "قراءة استعمال حافة الماء للتنزّه عبر زمنين",
+      "scope": "العاصي والميماس ومواضع الضيافة على طريق الوعر",
+      "summary": "يصف البحيري نزهةً قرب جسر الميماس. وتظهر في خريطة ٢٠٠١ مواضع مسماة للضيافة عند معبر الميماس، بما يسمح بقراءة تغير استعمال الجوار.",
+      "related": [
+        "bahiri-mimas-and-homs-gardens",
+        "homs-douha-mimas-license-1933"
+      ],
+      "focus": "متى ظهرت المنشآت المسماة عند معبر الميماس، وأي صور تسبق وجودها؟",
+      "question": "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "older",
+          "title": "جسر وبساتين في وصف الرحلة",
+          "text": "يورد البحيري اسم الميماس في خبر التنزّه، ويصف الجسر والنهر وتجمع الماء قرب البساتين. ويعطي الوصف عناصر يمكن طلب صورها في أرشيف المعبر.",
+          "grade": "original",
+          "refs": [
+            "bahiri-homs-arrival-1902"
+          ]
+        },
+        {
+          "id": "later",
+          "title": "منشآت ضيافة عند المعبر",
+          "text": "تسمي خريطة حمص سنة ٢٠٠١ عدة مواضع للضيافة في الوادي، وتضع قرب معبر الميماس تسميتين يمكن مقابلتهما بأدلة المنشآت وصور الطرق.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "duration",
+          "title": "تاريخ نشأة منشآت التنزّه",
+          "text": "تشترك الرحلة والخريطة في وضع أنشطة للزيارة قرب الماء مع فارق طويل بينهما. وتعيّن تراخيص المنشآت وخرائط الجسر المراحل الواقعة بين الشاهدين.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "bahiri-homs-arrival-1902"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-train-and-bus-stations-in-2001-city-map",
+      "title": "محطة القطار ومسميّات كراجات الحافلات في خريطة حمص سنة ٢٠٠١",
+      "axis": "services",
+      "also": [],
+      "period": "modern",
+      "topic": "تمييز مواضع نقل الركاب في القطاعات الغربية والشمالية",
+      "scope": "المحطة القديمة وطريق حماة قرب القصور",
+      "summary": "تضع خريطة ٢٠٠١ محطة السكة إلى الغرب من النواة، وتسجل مواضع للحافلات حول طريق حماة إلى الشمال.",
+      "related": [
+        "homs-baliqa-bus-station-1964-1965",
+        "homs-railway-depot-yard-heritage-record"
+      ],
+      "focus": "أي جدول حافلات قرب سنة ٢٠٠١ يوزع الخطوط على مرافقها المسماة في الخريطة؟",
+      "question": "homs-train-and-bus-stations-in-2001-city-map-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "train",
+          "title": "محطة القطار في حي المحطة",
+          "text": "يظهر رمز محطة القطار عند السكة في حي المحطة. وتفيد مقارنة الرسم بصورة رصيف ماتسون في تعيين الحيز الذي يجب طلب وثائق المحطة عنه.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "loc-matson-homs-station-06174"
+          ]
+        },
+        {
+          "id": "bus",
+          "title": "الفصل بين موضعين للحافلات",
+          "text": "ترسم الخريطة مكانين للحافلات في نطاق طريق حماة. ويظهر اسم كراج الباصات والكرنك في تسمية الموضع الأقرب إلى وسط المدينة.",
+          "grade": "original",
+          "refs": [
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "network",
+          "title": "من العلامة المكانية إلى خطوط الرحلات",
+          "text": "تعطي الخريطة مواضع مرافق الركوب. وتحدد جداول الرحلات أو دلائل الكراج أسماء خطوط المحافظات التي انطلقت من كل مرفق، وتتيح التمييز بينها وبين كراج باليقا الأقدم.",
+          "grade": "corroborated",
+          "refs": [
+            "homsonline-homs-city-map-2001",
+            "baedeker-1906-homs-hama-tracks-and-tripoli-road"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-matson-02147-mosque-and-distant-citadel-view",
+      "title": "المئذنتان في سالب ماتسون ٠٢١٤٧ ومنظر حمص من القلعة",
+      "axis": "memory",
+      "also": [],
+      "period": "ottoman",
+      "topic": "استعمال منظر قريب لاختبار هوية مبنى بعيد",
+      "scope": "مشهد المسجد وساحته ومنظر الأفق من القلعة",
+      "summary": "يظهر في سالب المسجد اقتران مئذنتين بقبة مركزية وقباب أقل علوًا. وتقارن هيئة الكتلة بهيئة بناء بعيد في لوحي القلعة.",
+      "related": [
+        "homs-castle-matson-two-plates-one-stereograph",
+        "khalid-mosque-works-panel"
+      ],
+      "focus": "هل يثبت قياس اتجاه النظر من القلعة إلى الجامع مطابقة البناء البعيد مع السالب ٠٢١٤٧؟",
+      "question": "homs-matson-02147-mosque-and-distant-citadel-view-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "close",
+          "title": "الهيئة في الصورة القريبة",
+          "text": "يظهر في اللوحين القريبين مسجد ذو مئذنتين نحيلتين وقبة كبيرة محاطة بقباب أصغر. وتحفظ الصورة صفوف الشواهد الحجرية في مقدمة المشهد بحسب ما يظهر في اللقطة.",
+          "grade": "original",
+          "refs": [
+            "matson-mosque"
+          ]
+        },
+        {
+          "id": "far",
+          "title": "نقطتان عموديتان وقبة عند الأفق",
+          "text": "يظهر في لوح القلعة الأيمن مبنى ذو مئذنتين وقبة على الأفق. تقوي السمات المشتركة فرضية التطابق، وتضيف مواضع المآذن والمسجد في الخريطة اختبارًا للاتجاه.",
+          "grade": "corroborated",
+          "refs": [
+            "matson-mosque",
+            "loc-matson-homs-castle-right-00153",
+            "homsonline-homs-city-map-2001"
+          ]
+        },
+        {
+          "id": "label",
+          "title": "عنوان المكتبة والاسم المحلي",
+          "text": "يفهرس قيد مكتبة الكونغرس الصورة بعنوان عام لمسجد حمص. وتستمد تسمية جامع خالد بن الوليد من دراسات تقارن الصورة بعمارته، ومن استمرار المعلم على الخرائط.",
+          "grade": "corroborated",
+          "refs": [
+            "matson-mosque",
+            "homsonline-homs-city-map-2001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-awm-triptych-panorama-catalogue-location-conflict",
+      "title": "منظر القلعة الثلاثي في الأرشيف الأسترالي واختلاف وصفه المكاني",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "تحديد جزء مفهرس ومقارنة تسميته بالتركيب الرقمي",
+      "scope": "منظر منسوب إلى حمص في أربع بطاقات مرتبطة",
+      "summary": "يضع قيد اللوح الأيمن المشهد في حمص السورية، ويضم عنوان الجزء الأوسط إشارة إلى البحر. وتربط بطاقة التركيب الأجزاء بالمعرّف B01072P.",
+      "related": [
+        "homs-castle-matson-two-plates-one-stereograph",
+        "homs-gallica-1945-two-views-different-maps"
+      ],
+      "focus": "ما موضع المنظر الثلاثي، وأي قرينة تثبت المدينة في الجزء الأوسط؟",
+      "question": "homs-awm-triptych-panorama-catalogue-location-conflict-evidence",
+      "batch": 11,
+      "edition": 32,
+      "sections": [
+        {
+          "id": "right",
+          "title": "الاسم في حقل مكان التصوير",
+          "text": "يعطي قيد B01072C اسم حمص في شمال سورية، ويصفه بالجزء الأيمن من منظر ثلاثي. يؤخذ تعيين المكان هنا من القيد نفسه.",
+          "grade": "original",
+          "refs": [
+            "awm-homs-citadel-panorama-right-b01072c"
+          ]
+        },
+        {
+          "id": "middle",
+          "title": "عبارة البحر في عنوان الجزء الأوسط",
+          "text": "يحمل عنوان الجزء الأوسط إحالة مزدوجة إلى اسم حمص وإلى النظر نحو البحر. ويستدعي اختلاف الوصف فحص صورة المشهد قبل توثيق مكانه.",
+          "grade": "conflicting",
+          "refs": [
+            "awm-homs-citadel-panorama-right-b01072c",
+            "awm-homs-citadel-panorama-middle-c956194"
+          ]
+        },
+        {
+          "id": "composite",
+          "title": "التركيب الرقمي وقائمة الأجزاء",
+          "text": "يضم قيد B01072P روابط الأجزاء المنفردة. ويمكن مقارنة معالم التركيب مع منظر القلعة في مكتبة الكونغرس عند إتاحة لقطة من التركيب للفحص البصري.",
+          "grade": "unresolved",
+          "refs": [
+            "awm-homs-citadel-panorama-composite-b01072p",
+            "awm-homs-citadel-panorama-right-b01072c",
+            "loc-matson-homs-castle-left-00154"
           ]
         }
       ]
@@ -40957,6 +42425,324 @@
         "abbara-homs-center-panorama-3-post-office",
         "syrmh-homs-askariya-garden-municipality-theatre-1925"
       ]
+    },
+    {
+      "id": "homs-ghouta-and-hamra-streets-on-2001-city-map-evidence",
+      "title": "أي مقطع من شارع الغوطة في خريطة ٢٠٠١ يطابق عنوان إعلان ١٩٥٤؟",
+      "period": "modern",
+      "summary": "تفصل خريطة ٢٠٠١ بين اسم حي الغوطة وخط شارع الغوطة وشارع الحمرا، وتحدد نقاطًا لاختبار الأسماء المنشورة قبلها.",
+      "next": "تُقابل أرقام العقارات أو أسماء المحال المجاورة بالخريطة وشواهد العناوين المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsonline-homs-city-map-2001",
+        "fajr-467-homs-advertisements",
+        "kassouha-homs-municipal-quarters-west-green-belt"
+      ]
+    },
+    {
+      "id": "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence",
+      "title": "أي مقاطع الطريق تبقى ثابتة بين رسم ١٩٤٥ وخريطة ٢٠٠١، وأين تغيّر مدخل المدينة؟",
+      "period": "modern",
+      "summary": "تسمّي ورقة ١٩٤٥ طريق طرابلس قرب السكة، ويبيّن رسم ٢٠٠١ اتجاه الطريق بين الأحياء ثم عبر العاصي، وصولًا إلى مخرج طرابلس وطرطوس.",
+      "next": "تُقابل نقاط عبور العاصي والسكة في خرائط قابلة للقياس وتُراجع تواريخ تنفيذ الوصلات البلدية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-gallica-homs-may-1945-city-plan-f1",
+        "homsonline-homs-city-map-2001",
+        "baedeker-1906-homs-hama-tracks-and-tripoli-road"
+      ]
+    },
+    {
+      "id": "homs-mimas-kornesh-hama-road-connection-2001-evidence",
+      "title": "في أي تاريخ وصل طريق الميماس إلى تقاطع الكورنيش بالمسار الظاهر في خريطة ٢٠٠١؟",
+      "period": "modern",
+      "summary": "تظهر خريطة ٢٠٠١ طريق الميماس عابرًا العاصي إلى اتجاه حي القصور والكورنيش. وتضيف دراسة البساتين شاهدًا لكيفية دخول الطرق في النسيج الزراعي.",
+      "next": "تُراجع مخططات الطرق وصور المعبر المتعاقبة لتثبيت زمن كل مرحلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsonline-homs-city-map-2001",
+        "kassouha-homs-municipal-quarters-west-green-belt",
+        "ifpo-boissiere-homs-waer-road-and-gardens"
+      ]
+    },
+    {
+      "id": "homs-inshaat-tawzee-and-mahatta-urban-grids-2001-evidence",
+      "title": "أي مخطط تقسيم يثبت تاريخ البناء في المنطقة التي سمّتها خريطة ٢٠٠١ التوزيع الإجباري؟",
+      "period": "modern",
+      "summary": "تبيّن الخريطة اتصال ثلاثة قطاعات سكنية عبر شوارع مختلفة الاتجاه، مع بقاء السكة وخط طريق طرابلس معلمين لتوجيه المقارنة.",
+      "next": "تُطلب مخططات الإفراز وترخيص أول شارع في القطاع، ويبدأ البحث بالطرق المشتركة بين الخرائط.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsonline-homs-city-map-2001",
+        "ifpo-gallica-homs-may-1945-city-plan-f1"
+      ]
+    },
+    {
+      "id": "homs-bab-dreib-eastern-extension-jundi-and-later-map-evidence",
+      "title": "أين يبدأ الطريق الذي تنسبه السيرة إلى الجندي وأين يلتقي طرق البابين؟",
+      "period": "ottoman",
+      "summary": "تذكر سيرة محمد الجندي طريقًا وصل بيوتًا ودكاكين خارج السور بداخل المدينة من جهة البابين، وترسم خريطة ٢٠٠١ اسمي الحيين على الجانب الشرقي من البلدة القديمة.",
+      "next": "يُطلب دفتر رصف البلدية وخريطة القطع قبل فتح الطريق، مع مقابلة أسماء المواضع بالخرائط اللاحقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "faris-atassi-muhammad-jundi-homs-municipal-works",
+        "homsonline-homs-city-map-2001",
+        "encyclopedia-medieval-homs"
+      ]
+    },
+    {
+      "id": "homs-1932-old-clock-serail-corner-map-match-evidence",
+      "title": "ما الواجهة التي تعين موضع المصور في تقاطع السرايا سنة ١٩٣٢؟",
+      "period": "mandate",
+      "summary": "يسمي التعليق تقاطع السرايا وساحة الساعة، وتضع ورقة ١٩٤٥ مواضع الساعة والسرايا والشارع على رسم واحد.",
+      "next": "تُقابل هيئة الواجهات وعلامة الساعة بصور أخرى وبمخطط الأبنية المجاورة للساحة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-1932-old-clock-serail-junction-photograph",
+        "ifpo-gallica-homs-may-1945-city-plan-f1",
+        "ouruba-homs-quwatli-street"
+      ]
+    },
+    {
+      "id": "homs-1942-environs-sheet-and-1945-city-map-scale-evidence",
+      "title": "أي موضع في ورقة الضواحي يثبت على رسم ١٩٤٥ بالسكة والمجرى معًا؟",
+      "period": "mandate",
+      "summary": "يحفظ الفهرس الأسترالي ورقة ضواحي حمص بمقياس ١:٥٠٬٠٠٠، وتقيد ورقة أيار ١٩٤٥ أسماء الشوارع وكتل المباني بمقياس ١:١٠٬٠٠٠.",
+      "next": "تُطلب معاينة الورقة كاملة بمقياسها، ويثبت تقاطعان مشتركان قبل نقل أي قراءة لمسافة أو اتجاه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awm-environs-homs-1942-ni3713-4",
+        "ifpo-gallica-homs-may-1945-city-plan-f1"
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-street-lamps-and-jundi-expansion-evidence",
+      "title": "أي سجل يعيّن الشوارع التي حُددت للمصابيح الثلاثمئة وتاريخ تعليق كل مجموعة؟",
+      "period": "ottoman",
+      "summary": "تنسب سيرة عبد الحميد الدروبي ثلاثمئة مصباح إلى دورته البلدية الأولى، وتورد سيرة وريث المنصب رقم مئة وثلاثين مصباحًا إضافيًا.",
+      "next": "تُراجع حاشية المعجم إلى الخبر الصحفي ودفتر البلدية، ثم تُقابل قائمة الفوانيس بأسماء الشوارع المعاصرة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "abdulhamid-droubi-lexicon",
+        "faris-atassi-muhammad-jundi-homs-municipal-works",
+        "zaman-homs-doumari-lux-lamps-and-droubi-cafe"
+      ]
+    },
+    {
+      "id": "aoun-droubi-2024-homs-art-days-and-november-painting-evidence",
+      "title": "ما عنوان اللوحة التي عُرضت في حمص في تشرين الأول، وهل تظهر في فهرس المعرض مع أبعادها؟",
+      "period": "recent",
+      "summary": "تثبت تغطية تشرين الأول مشاركة عون الدروبي في أيام الفن التشكيلي بحمص. وفي تشرين الثاني وصف عملًا زيتيًا شارك به في معرض آخر.",
+      "next": "تُطلب قائمة أعمال فرع اتحاد الفنانين بحمص وقائمة العرض التالي قبل ربط أي لوحة بمعرضي العام.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "thawra-homs-art-days-2024-aoun-droubi",
+        "thawra-aoun-droubi-human-figure-exhibition-november-2024"
+      ]
+    },
+    {
+      "id": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
+      "title": "أين أول سجل للمؤسسة يثبت مباشرة شفيق الأخرس للعمل والصفة التي حملها آنذاك؟",
+      "period": "modern",
+      "summary": "تسمي قصاصة آذار ١٩٧٤ الدكتور شفيق الأخرس في سياق إدارة مؤسسة التمويل العربية المرتقبة. ويثبت تعريف المؤسسة نفسها سنة تأسيسها.",
+      "next": "تُقابل أوراق التأسيس وتقرير السنة الأولى مع خبر آذار، وتُطلب بطاقة تعريف مهنية تقرن مكان الميلاد بالدراسة والوظيفة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fraser-business-week-march-1974-chafic-akhras",
+        "aco-chafic-akhras-paris-thesis-1957",
+        "afc-beirut-official-corporation-history-1974",
+        "lebanon-industrial-survey-1971-akhras-page55"
+      ]
+    },
+    {
+      "id": "homs-dawami-idris-house-courtyard-2016-iccrom-evidence",
+      "title": "هل توجد لوحة رفع لدار إدريس تعين قياس الفناء وتاريخ كل مرحلة من عمارة الواجهة؟",
+      "period": "recent",
+      "summary": "تعين صورة منشورة اسمَي دار واحدة وتظهر الفناء وواجهة مقنطرة حوله. ويحدد تقرير لمى عبود الجهة العامة من البلدة القديمة.",
+      "next": "تُطلب رسومات الرفع ورقم العقار وتُقابل الفتحات الظاهرة في صورة ٢٠١٦ بصور مؤرخة أخرى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "iccrom-lama-abboud-dawami-idris-house-photo-2016",
+        "kassouha-homs-house-plans"
+      ]
+    },
+    {
+      "id": "homs-bab-al-sibaa-emblem-and-moat-record-evidence",
+      "title": "أي رسم أو صورة مبكرة تثبت مكان شعار الباب وهيئته قبل زوال بنيان البوابة؟",
+      "period": "medieval",
+      "summary": "تربط موسوعة الآثار اسم الباب بنقش منسوب إلى بيبرس وتضعه بجانب خندق القلعة. وتعين خريطة ٢٠٠١ الحي الذي ما زال يحمل الاسم.",
+      "next": "تُراجع صور جنوب القلعة وأوصاف الحجر المنحوت ومحاضر نقل الآثار في فهارس المتاحف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "encyclopedia-medieval-homs",
+        "zeitoun-homs-quarter-names-bab-al-sibaa",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-ghouta-irrigation-canal-separate-from-orontes-2001-evidence",
+      "title": "هل يحمل جزء الساقية الظاهر قرب الغوطة اسمًا محليًا مثبتًا في كشف توزيع المياه؟",
+      "period": "modern",
+      "summary": "ترسم خريطة حمص مجرى العاصي وتسمي خطًا آخر بقناة الري قرب الغوطة، ويمكن استعمال الاسمين لاختبار ما بَقِي من مسارات البساتين.",
+      "next": "تُراجع خرائط الري ذات المقياس المفصل ودفاتر السقاية، وتُثبت نقاط التقاطع مع الطرق المعاصرة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsonline-homs-city-map-2001",
+        "boissiere-gardens",
+        "ifpo-gallica-homs-may-1945-city-plan-f1"
+      ]
+    },
+    {
+      "id": "homs-sewage-treatment-1998-rated-capacity-and-population-evidence",
+      "title": "ما عدد المشتركين وتدفق المياه المقاس في أول سنة تشغيل كاملة للمحطة؟",
+      "period": "modern",
+      "summary": "يتفق جدول جرد المحطة وجدول التقدير على ١٣٣٬٩٠٠ متر مكعب يوميًا. ويضعان رقمين مختلفين للسكان بحسب غرض كل جدول.",
+      "next": "تُراجع تقارير التشغيل وفصل نطاق الخدمة عن رقم التصميم وتوضع لهما وحدتا قياس واضحتان.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jica-homs-treatment-plant-1998-capacity-table43",
+        "worldbank-agriculture-water-homs-133900-indicative-capacity",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-droubi-jundi-covered-market-renewal-stages-evidence",
+      "title": "هل يحمل عقد أشغال السوق المسقوف أسماء أصحاب الدكاكين والقطاع الذي تغيّر سقفه؟",
+      "period": "ottoman",
+      "summary": "تصف سيرة الجندي استكمال ترميم بدأ في عهد الدروبي، وتميز تغيير سقف السوق ومحاله عن توسعة سوق الخفّاف.",
+      "next": "يُطلب نص الخبر المعاصر وعقد الأشغال ومقابلات المحال بخرائط الإفراز والوقف وسط المدينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "faris-atassi-muhammad-jundi-homs-municipal-works",
+        "abdulhamid-droubi-lexicon",
+        "albayan-homs-nuri-covered-length-2001"
+      ]
+    },
+    {
+      "id": "homs-latakia-seed-potato-distribution-1954-fajr-evidence",
+      "title": "هل تظهر سجلات توزيع ١٩٥٤ أسماء القرى المستفيدة وكميات البذور لكل واحدة؟",
+      "period": "modern",
+      "summary": "يذكر خبر في «الفجر» وصول بذور بطاطا مستوردة لحمص إلى مرفأ اللاذقية وتولي مصلحة الزراعة إعداد قوائم الراغبين بالتوزيع.",
+      "next": "تُطلب قوائم مصلحة الزراعة والإعلانات التالية في «الفجر»، ويُثبت عدد الأكياس وجهة التوزيع من سند تسليم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fajr-467-homs-advertisements",
+        "ifpo-boissiere-homs-jundi-khudar-markets"
+      ]
+    },
+    {
+      "id": "homs-awqaf-new-building-1954-tender-news-evidence",
+      "title": "أي رقم محضر تعطيه مناقصة بناية الأوقاف سنة ١٩٥٤، وأين كانت واجهتها؟",
+      "period": "modern",
+      "summary": "يسجل خبر محلي رسو مناقصة بناية كانت دائرة الأوقاف قد أعلنتها، ويعين العقارات بأنها من وقف الجامع الكبير.",
+      "next": "تُراجع دفاتر دائرة الأوقاف في الأشهر المحيطة بالخبر وتُقابل أرقام العقار بمخطط الجوار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fajr-467-homs-advertisements",
+        "albayan-homs-nuri-covered-length-2001"
+      ]
+    },
+    {
+      "id": "homs-visual-artists-union-house-two-floors-and-uses-evidence",
+      "title": "أي قرار يثبت متى تسلّم اتحاد الفنانين المبنى، وأي مخطط يحدد استعمال كل طبقة؟",
+      "period": "modern",
+      "summary": "تصف أخبار سنة ٢٠٠٩ دورَي المقر ووظائفهما، وتورد رواية عن استعمال المبنى في مراحل سبقت عمل اتحاد الفنانين فيه.",
+      "next": "تُقابل سجلات تخصيص العقارات العامة بدعوات المعارض ودلائل معهد صبحي شعيب.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alakhbar-homs-art-cafe-2009",
+        "zaman-homs-art-cafe-garden-2009",
+        "zaman-homs-art-cafe-minister-building-reuse-report",
+        "ouruba-aoun-droubi-subhi-shuaib-2022"
+      ]
+    },
+    {
+      "id": "homs-hama-road-crushed-stone-tender-1954-evidence",
+      "title": "إلى أي كيلومتر من طريق حمص–حماة وصلت دفعات الرمل في مناقصة ١٩٥٤؟",
+      "period": "modern",
+      "summary": "نشرت مديرية الأشغال العامة والمواصلات في محافظة حمص إعلان إعادة مناقصة لتقديم ألف متر مكعب من الرمل البازلتي المطحون المطلوب لطريق حمص–حماة.",
+      "next": "تُراجع أوراق جدول الكميات ومحضر الإحالة ومحاضر التسلم، ثم يربط رقم المقطع بخريطة الطريق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fajr-467-homs-advertisements",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-structural-planning-contract-1989-chart-1998-delivery-1999-evidence",
+      "title": "أي قرار بلدي أقر المخطط بعد تسليم الدراسة، وأي حدود في الشكل دخلت حيز التطبيق؟",
+      "period": "modern",
+      "summary": "تسجل قسوحة عقد ١٩٨٩، وتحيل إلى رسم بعنوان المخطط الهيكلي ١٩٩٨، وتذكر تسليم الدراسة مطلع ١٩٩٩.",
+      "next": "تُطلب نسخة المخطط بمقياسها ومحاضر تقديمها واعتمادها، وتُقابل خطوطها مع تواريخ التراخيص في قطاعات التوسع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "kassouha-homs-structural-chart-1998-submission-1999",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-droubi-cafe-lux-lights-social-space-account-evidence",
+      "title": "أين يقع المقهى الذي يصفه صافي، وما أقدم وثيقة تجمع اسمه بعنوانه؟",
+      "period": "ottoman",
+      "summary": "ينقل وصف الدومري عن رضا صافي استعمال مصابيح اللوكس في مقهى الدروبي وأمامه قبل استعمال البلدية لها وفق الرواية.",
+      "next": "تُطلب طبعة النص الذي نقل عنه خبر الدومري ودفاتر الإشغال والعناوين التجارية قبل إسناد الاسم إلى شخص محدد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-doumari-lux-lamps-and-droubi-cafe",
+        "faris-atassi-muhammad-jundi-homs-municipal-works"
+      ]
+    },
+    {
+      "id": "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence",
+      "title": "متى ظهرت المنشآت المسماة عند معبر الميماس، وأي صور تسبق وجودها؟",
+      "period": "modern",
+      "summary": "يصف البحيري نزهةً قرب جسر الميماس. وتظهر في خريطة ٢٠٠١ مواضع مسماة للضيافة عند معبر الميماس، بما يسمح بقراءة تغير استعمال الجوار.",
+      "next": "تُراجع أدلة الضيافة البلدية والصور الجوية عند معبر النهر قبل ربط منشأة معاصرة بموضع في الرحلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "bahiri-homs-arrival-1902",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-train-and-bus-stations-in-2001-city-map-evidence",
+      "title": "أي جدول حافلات قرب سنة ٢٠٠١ يوزع الخطوط على مرافقها المسماة في الخريطة؟",
+      "period": "modern",
+      "summary": "تضع خريطة ٢٠٠١ محطة السكة إلى الغرب من النواة، وتسجل مواضع للحافلات حول طريق حماة إلى الشمال.",
+      "next": "تُراجع أدلة الشركات واللافتات المصورة مع وثائق نقل موقع أي كراج من وسط المدينة إلى أطرافها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homsonline-homs-city-map-2001",
+        "loc-matson-homs-station-06174",
+        "baedeker-1906-homs-hama-tracks-and-tripoli-road"
+      ]
+    },
+    {
+      "id": "homs-matson-02147-mosque-and-distant-citadel-view-evidence",
+      "title": "هل يثبت قياس اتجاه النظر من القلعة إلى الجامع مطابقة البناء البعيد مع السالب ٠٢١٤٧؟",
+      "period": "ottoman",
+      "summary": "يظهر في سالب المسجد اقتران مئذنتين بقبة مركزية وقباب أقل علوًا. وتقارن هيئة الكتلة بهيئة بناء بعيد في لوحي القلعة.",
+      "next": "تُقارن خطوط النظر في خريطة مفصلة مع نسب المئذنتين والقبة في نسخ عالية الوضوح من الصورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "matson-mosque",
+        "loc-matson-homs-castle-right-00153",
+        "homsonline-homs-city-map-2001"
+      ]
+    },
+    {
+      "id": "homs-awm-triptych-panorama-catalogue-location-conflict-evidence",
+      "title": "ما موضع المنظر الثلاثي، وأي قرينة تثبت المدينة في الجزء الأوسط؟",
+      "period": "modern",
+      "summary": "يضع قيد اللوح الأيمن المشهد في حمص السورية، ويضم عنوان الجزء الأوسط إشارة إلى البحر. وتربط بطاقة التركيب الأجزاء بالمعرّف B01072P.",
+      "next": "تُطلب نسخة معاينة للتركيب، ثم تُقابل معالم الأفق في الأجزاء الثلاثة بمشاهد حمص المعروفة قبل تثبيت موضع التصوير.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awm-homs-citadel-panorama-right-b01072c",
+        "awm-homs-citadel-panorama-middle-c956194",
+        "awm-homs-citadel-panorama-composite-b01072p",
+        "loc-matson-homs-castle-left-00154"
+      ]
     }
   ],
   "releases": [
@@ -41114,6 +42900,11 @@
       "edition": 31,
       "count": 25,
       "notes": "صدر النصف الأول من دفعة البلدة القديمة والمحطة والغوطة. قوبلت خريطة أيار ١٩٤٥ بصور ماتسون وأدلة التخطيط، وفُهرست مواضع جديدة في كشف أراضي الدروبي وشواهد نشر اقتصادي باسم شفيق الأخرس. أُلحقت في التحديث 31.0.1 صفحتا قيد أطروحة شفيق الأخرس سنة ١٩٥٧ ونعيه الذي يذكر مولده في حمص."
+    },
+    {
+      "edition": 32,
+      "count": 25,
+      "notes": "اكتملت دفعة البلدة القديمة والمحطة والغوطة. قوبلت خريطتا ١٩٤٥ و٢٠٠١ وشواهد السوق والمياه، ووثقت أخبار إنارة عبد الحميد الدروبي ومعرض عون الدروبي وسجل شفيق الأخرس المهني في لبنان."
     }
   ]
 }

@@ -297,7 +297,15 @@
       "homs-1946-city-figure-and-kojnski-planning-drawing",
       "homs-doxiadis-1961-slide-population-class",
       "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
-      "shafiq-akhras-economic-center-and-weekly-1963"
+      "shafiq-akhras-economic-center-and-weekly-1963",
+      "homs-1942-environs-sheet-and-1945-city-map-scale",
+      "homs-structural-planning-contract-1989-chart-1998-delivery-1999",
+      "homs-droubi-jundi-covered-market-renewal-stages",
+      "homs-latakia-seed-potato-distribution-1954-fajr",
+      "homs-awqaf-new-building-1954-tender-news",
+      "homs-hama-road-crushed-stone-tender-1954",
+      "abdulhamid-droubi-street-lamps-and-jundi-expansion",
+      "homs-matson-02147-mosque-and-distant-citadel-view"
     ],
     "sources": [
       "yaqut-homs",
@@ -688,7 +696,11 @@
       "doxiadis-archive-slide-9340-homs-1961",
       "ifpo-gallica-homs-may-1945-city-plan-f1",
       "ifpo-gallica-homs-1945-associated-sir-ed-danie-sheet",
-      "figaro-chafic-akhras-homs-birth-notice-2012"
+      "figaro-chafic-akhras-homs-birth-notice-2012",
+      "awm-environs-homs-1942-ni3713-4",
+      "kassouha-homs-structural-chart-1998-submission-1999",
+      "faris-atassi-muhammad-jundi-homs-municipal-works",
+      "homsonline-homs-city-map-2001"
     ],
     "questions": [
       "aboud-prints",
@@ -964,7 +976,15 @@
       "homs-1946-city-figure-and-kojnski-planning-drawing-evidence",
       "homs-doxiadis-1961-slide-population-class-evidence",
       "homs-municipal-planning-contracts-1932-1934-and-1945-sheet-evidence",
-      "shafiq-akhras-economic-center-and-weekly-1963-evidence"
+      "shafiq-akhras-economic-center-and-weekly-1963-evidence",
+      "homs-1942-environs-sheet-and-1945-city-map-scale-evidence",
+      "homs-structural-planning-contract-1989-chart-1998-delivery-1999-evidence",
+      "homs-droubi-jundi-covered-market-renewal-stages-evidence",
+      "homs-latakia-seed-potato-distribution-1954-fajr-evidence",
+      "homs-awqaf-new-building-1954-tender-news-evidence",
+      "homs-hama-road-crushed-stone-tender-1954-evidence",
+      "abdulhamid-droubi-street-lamps-and-jundi-expansion-evidence",
+      "homs-matson-02147-mosque-and-distant-citadel-view-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -997,7 +1017,10 @@
       "homs-castle-matson-two-plates-one-stereograph",
       "homs-rooflines-courtyard-openings-matson-castle-view",
       "homs-latin-and-orthodox-church-signs-1945-map",
-      "homs-protestant-college-southeast-of-citadel-1945"
+      "homs-protestant-college-southeast-of-citadel-1945",
+      "homs-bab-al-sibaa-emblem-and-moat-record",
+      "homs-matson-02147-mosque-and-distant-citadel-view",
+      "homs-awm-triptych-panorama-catalogue-location-conflict"
     ],
     "sources": [
       "matson-castle",
@@ -1016,7 +1039,11 @@
       "ifpo-gallica-homs-may-1945-city-plan-f1",
       "loc-matson-homs-castle-left-00154",
       "loc-matson-homs-castle-right-00153",
-      "machreq-nahdat-homs-khalidiya-reservoir-and-evangelical-school"
+      "machreq-nahdat-homs-khalidiya-reservoir-and-evangelical-school",
+      "encyclopedia-medieval-homs",
+      "zeitoun-homs-quarter-names-bab-al-sibaa",
+      "matson-mosque",
+      "awm-homs-citadel-panorama-composite-b01072p"
     ],
     "questions": [
       "castle-direction",
@@ -1034,7 +1061,10 @@
       "homs-castle-matson-two-plates-one-stereograph-evidence",
       "homs-rooflines-courtyard-openings-matson-castle-view-evidence",
       "homs-latin-and-orthodox-church-signs-1945-map-evidence",
-      "homs-protestant-college-southeast-of-citadel-1945-evidence"
+      "homs-protestant-college-southeast-of-citadel-1945-evidence",
+      "homs-bab-al-sibaa-emblem-and-moat-record-evidence",
+      "homs-matson-02147-mosque-and-distant-citadel-view-evidence",
+      "homs-awm-triptych-panorama-catalogue-location-conflict-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1164,7 +1194,12 @@
       "homs-upper-orontes-basalt-survey-cairns-and-fields",
       "homs-orontes-meanders-and-garden-parcels-may-1945",
       "homs-rastan-lake-irrigation-administrative-file-1935-1936",
-      "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries"
+      "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries",
+      "homs-mimas-kornesh-hama-road-connection-2001",
+      "homs-sewage-treatment-1998-rated-capacity-and-population",
+      "homs-tripoli-road-from-rail-crossing-to-western-orontes",
+      "homs-ghouta-irrigation-canal-separate-from-orontes-2001",
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map"
     ],
     "sources": [
       "yaqut-homs",
@@ -1210,7 +1245,9 @@
       "durham-upper-orontes-homs-landscape-survey-2005",
       "ifpo-gallica-homs-may-1945-city-plan-f1",
       "frmae-duraffourd-278-homs-rastan-irrigation-notes",
-      "kassouha-homs-municipal-quarters-west-green-belt"
+      "kassouha-homs-municipal-quarters-west-green-belt",
+      "homsonline-homs-city-map-2001",
+      "jica-homs-treatment-plant-1998-capacity-table43"
     ],
     "questions": [
       "orontes-channels",
@@ -1244,7 +1281,12 @@
       "homs-upper-orontes-basalt-survey-cairns-and-fields-evidence",
       "homs-orontes-meanders-and-garden-parcels-may-1945-evidence",
       "homs-rastan-lake-irrigation-administrative-file-1935-1936-evidence",
-      "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries-evidence"
+      "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries-evidence",
+      "homs-mimas-kornesh-hama-road-connection-2001-evidence",
+      "homs-sewage-treatment-1998-rated-capacity-and-population-evidence",
+      "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence",
+      "homs-ghouta-irrigation-canal-separate-from-orontes-2001-evidence",
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1309,7 +1351,9 @@
       "homs-market-streets-jubayr-battuta",
       "homs-market-copper-figure-muqaddasi",
       "homs-scorpion-stone-and-dome-folklore",
-      "homs-yuhanna-church-quarter-half-in-sources"
+      "homs-yuhanna-church-quarter-half-in-sources",
+      "homs-awqaf-new-building-1954-tender-news",
+      "homs-droubi-jundi-covered-market-renewal-stages"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -1344,7 +1388,9 @@
       "muqaddasi-hims-citadel-rain-market-leiden",
       "umari-hims-urban-water-and-textiles",
       "yaqut-hims-white-stone-scorpion-account",
-      "baladhuri-hims-yuhanna-and-city-compact"
+      "baladhuri-hims-yuhanna-and-city-compact",
+      "fajr-467-homs-advertisements",
+      "faris-atassi-muhammad-jundi-homs-municipal-works"
     ],
     "questions": [
       "nuri-camera-sites",
@@ -1366,7 +1412,9 @@
       "homs-market-streets-jubayr-battuta-evidence",
       "homs-market-copper-figure-muqaddasi-evidence",
       "homs-scorpion-stone-and-dome-folklore-evidence",
-      "homs-yuhanna-church-quarter-half-in-sources-evidence"
+      "homs-yuhanna-church-quarter-half-in-sources-evidence",
+      "homs-awqaf-new-building-1954-tender-news-evidence",
+      "homs-droubi-jundi-covered-market-renewal-stages-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -1396,7 +1444,10 @@
       "homs-sabil-street-and-zantah-near-station-1945",
       "homs-1945-western-plots-and-old-city-fabric",
       "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries",
-      "homs-bab-omar-gap-on-may-1945-map"
+      "homs-bab-omar-gap-on-may-1945-map",
+      "homs-tripoli-road-from-rail-crossing-to-western-orontes",
+      "homs-inshaat-tawzee-and-mahatta-urban-grids-2001",
+      "homs-train-and-bus-stations-in-2001-city-map"
     ],
     "sources": [
       "sha-firdaws",
@@ -1406,7 +1457,8 @@
       "baedeker-1906-homs-station-kattineh-page366",
       "muhammad-ali-rihla-homs-railway-platform",
       "ifpo-gallica-homs-may-1945-city-plan-f1",
-      "kassouha-homs-municipal-quarters-west-green-belt"
+      "kassouha-homs-municipal-quarters-west-green-belt",
+      "homsonline-homs-city-map-2001"
     ],
     "questions": [
       "firdaws-location",
@@ -1418,7 +1470,10 @@
       "homs-sabil-street-and-zantah-near-station-1945-evidence",
       "homs-1945-western-plots-and-old-city-fabric-evidence",
       "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries-evidence",
-      "homs-bab-omar-gap-on-may-1945-map-evidence"
+      "homs-bab-omar-gap-on-may-1945-map-evidence",
+      "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence",
+      "homs-inshaat-tawzee-and-mahatta-urban-grids-2001-evidence",
+      "homs-train-and-bus-stations-in-2001-city-map-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثّل الحيّ في الدليل المعاصر."
@@ -1707,18 +1762,22 @@
       "homs-mukhtars-constitution-1877",
       "homs-old-city-scope-2014",
       "homs-droubi-vaulted-lane",
-      "homs-asiyati-bath-and-household-pipes"
+      "homs-asiyati-bath-and-household-pipes",
+      "homs-bab-dreib-eastern-extension-jundi-and-later-map"
     ],
     "sources": [
       "sana-bab-dreib-walk",
       "encyclopedia-medieval-homs",
       "homs-ottoman-petitions-1877",
       "ouruba-homs-asiyati-bath-and-home-water",
-      "zaman-rabahiya-homs-hammam-al-othmani-2007"
+      "zaman-rabahiya-homs-hammam-al-othmani-2007",
+      "faris-atassi-muhammad-jundi-homs-municipal-works",
+      "homsonline-homs-city-map-2001"
     ],
     "questions": [
       "homs-hud-dreib-place-names",
-      "homs-asiyati-bath-and-household-pipes-evidence"
+      "homs-asiyati-bath-and-household-pipes-evidence",
+      "homs-bab-dreib-eastern-extension-jundi-and-later-map-evidence"
     ]
   },
   {
@@ -1771,7 +1830,8 @@
       "homs-bank-syria-lebanon-near-serail-1945-map",
       "homs-rawda-theatre-askariya-public-evenings",
       "homs-post-telegraph-and-telephone-in-city-centre-panorama",
-      "homs-souq-al-hal-and-zahrat-homs-in-panorama"
+      "homs-souq-al-hal-and-zahrat-homs-in-panorama",
+      "homs-1932-old-clock-serail-corner-map-match"
     ],
     "sources": [
       "ottoman-homs-saraya-plans",
@@ -1779,14 +1839,16 @@
       "ifpo-gallica-homs-may-1945-city-plan-f1",
       "abbara-homs-1950s-panorama-souq-al-hal-and-zahrat-homs",
       "syrmh-homs-askariya-garden-municipality-theatre-1925",
-      "abbara-homs-center-panorama-3-post-office"
+      "abbara-homs-center-panorama-3-post-office",
+      "syrmh-1932-old-clock-serail-junction-photograph"
     ],
     "questions": [
       "homs-saraya-plan-built-match",
       "homs-bank-syria-lebanon-near-serail-1945-map-evidence",
       "homs-rawda-theatre-askariya-public-evenings-evidence",
       "homs-post-telegraph-and-telephone-in-city-centre-panorama-evidence",
-      "homs-souq-al-hal-and-zahrat-homs-in-panorama-evidence"
+      "homs-souq-al-hal-and-zahrat-homs-in-panorama-evidence",
+      "homs-1932-old-clock-serail-corner-map-match-evidence"
     ]
   },
   {
@@ -1868,15 +1930,20 @@
     "precision": "يُحفظ تعريف الحي في خريطة ٢٠١٤ وتعيين الباب التاريخي في الوصف على حدة.",
     "articles": [
       "homs-market-palmyra-gates",
-      "homs-old-city-scope-2014"
+      "homs-old-city-scope-2014",
+      "homs-bab-dreib-eastern-extension-jundi-and-later-map"
     ],
     "sources": [
       "homs-rabahiya-gates",
-      "unhabitat-old-homs-map-2014"
+      "unhabitat-old-homs-map-2014",
+      "faris-atassi-muhammad-jundi-homs-municipal-works",
+      "homsonline-homs-city-map-2001",
+      "encyclopedia-medieval-homs"
     ],
     "questions": [
       "homs-market-palmyra-gate-footprints",
-      "homs-mreijeh-karm-loaz-2014"
+      "homs-mreijeh-karm-loaz-2014",
+      "homs-bab-dreib-eastern-extension-jundi-and-later-map-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -1918,13 +1985,18 @@
     "description": "منظر على العاصي وصفه البحيري في رحلة سنة ١٩٠٢، وفيه جسر وماء مجتمع وجنائن.",
     "precision": "دلالة وصفية إلى جوار العاصي. موضع الجسر الذي عاينه الرحالة قيد التحقيق.",
     "articles": [
-      "bahiri-mimas-and-homs-gardens"
+      "bahiri-mimas-and-homs-gardens",
+      "homs-mimas-kornesh-hama-road-connection-2001",
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map"
     ],
     "sources": [
-      "bahiri-homs-arrival-1902"
+      "bahiri-homs-arrival-1902",
+      "homsonline-homs-city-map-2001"
     ],
     "questions": [
-      "bahiri-mimas-bridge-location"
+      "bahiri-mimas-bridge-location",
+      "homs-mimas-kornesh-hama-road-connection-2001-evidence",
+      "homs-mimas-riverside-recreation-from-travel-to-2001-map-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -2143,7 +2215,8 @@
       "homs-rawda-cafe-saraya-quwatli",
       "homs-farah-cafe-rear-plaque",
       "homs-brazil-cafe-reading-coffee-memory",
-      "homs-rawda-wednesday-evening-biqai"
+      "homs-rawda-wednesday-evening-biqai",
+      "homs-1932-old-clock-serail-corner-map-match"
     ],
     "sources": [
       "syrianhistory-quwatli-homs-photo-1959",
@@ -2152,14 +2225,17 @@
       "ouruba-rawda-cafe-homs-street",
       "zaman-farah-back-facade-plaque",
       "syria-tv-sawah-feryal-toledo-cafes",
-      "jazirah-biqai-rawda-wednesday-evenings"
+      "jazirah-biqai-rawda-wednesday-evenings",
+      "syrmh-1932-old-clock-serail-junction-photograph",
+      "ifpo-gallica-homs-may-1945-city-plan-f1"
     ],
     "questions": [
       "homs-quwatli-street-1959-urban-axis-evidence",
       "homs-rawda-cafe-saraya-quwatli-evidence",
       "homs-farah-cafe-rear-plaque-evidence",
       "homs-brazil-cafe-reading-coffee-memory-evidence",
-      "homs-rawda-wednesday-evening-biqai-evidence"
+      "homs-rawda-wednesday-evening-biqai-evidence",
+      "homs-1932-old-clock-serail-corner-map-match-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -3244,14 +3320,18 @@
     "lat": null,
     "lon": null,
     "articles": [
-      "homs-sobhi-shuayb-art-institute-workshops"
+      "homs-sobhi-shuayb-art-institute-workshops",
+      "homs-visual-artists-union-house-two-floors-and-uses"
     ],
     "sources": [
       "sana-homs-sobhi-shuayb-art-institute-courses",
-      "aljasrah-ghayath-akhras-homs-studios"
+      "aljasrah-ghayath-akhras-homs-studios",
+      "zaman-homs-art-cafe-minister-building-reuse-report",
+      "alakhbar-homs-art-cafe-2009"
     ],
     "questions": [
-      "homs-sobhi-shuayb-art-institute-workshops-evidence"
+      "homs-sobhi-shuayb-art-institute-workshops-evidence",
+      "homs-visual-artists-union-house-two-floors-and-uses-evidence"
     ]
   },
   {
@@ -3584,7 +3664,9 @@
       "homs-2010-sleeper-and-trainset-passenger-day",
       "homs-may-1945-station-and-citadel-on-same-map",
       "homs-sabil-street-and-zantah-near-station-1945",
-      "homs-1945-western-plots-and-old-city-fabric"
+      "homs-1945-western-plots-and-old-city-fabric",
+      "homs-tripoli-road-from-rail-crossing-to-western-orontes",
+      "homs-train-and-bus-stations-in-2001-city-map"
     ],
     "sources": [
       "baedeker-1906-homs-station-kattineh-page366",
@@ -3597,7 +3679,8 @@
       "sadaf-cfs-aleppo-damascus-2010",
       "sadaf-cfs-aleppo-homs-17457-2010",
       "muhammad-ali-droubi-homs-tripoli-carriages-1910",
-      "ifpo-gallica-homs-may-1945-city-plan-f1"
+      "ifpo-gallica-homs-may-1945-city-plan-f1",
+      "homsonline-homs-city-map-2001"
     ],
     "questions": [
       "homs-railway-station-southwest-baedeker-1906-evidence",
@@ -3614,7 +3697,9 @@
       "homs-2010-sleeper-and-trainset-passenger-day-evidence",
       "homs-may-1945-station-and-citadel-on-same-map-evidence",
       "homs-sabil-street-and-zantah-near-station-1945-evidence",
-      "homs-1945-western-plots-and-old-city-fabric-evidence"
+      "homs-1945-western-plots-and-old-city-fabric-evidence",
+      "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence",
+      "homs-train-and-bus-stations-in-2001-city-map-evidence"
     ]
   },
   {
@@ -4067,14 +4152,23 @@
     "precision": "يقيد الأرشيف الحي على أساس حدود الرسم المنشور إلى حين وصلها بخريطة بلدية مفصلة.",
     "articles": [
       "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries",
-      "homs-1954-ghouta-damascus-road-addresses"
+      "homs-1954-ghouta-damascus-road-addresses",
+      "homs-ghouta-and-hamra-streets-on-2001-city-map",
+      "homs-ghouta-irrigation-canal-separate-from-orontes-2001",
+      "homs-mimas-kornesh-hama-road-connection-2001"
     ],
     "sources": [
       "kassouha-homs-municipal-quarters-west-green-belt",
-      "aita-homs-historical-maps"
+      "aita-homs-historical-maps",
+      "homsonline-homs-city-map-2001",
+      "fajr-467-homs-advertisements",
+      "ifpo-gallica-homs-may-1945-city-plan-f1"
     ],
     "questions": [
-      "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries-evidence"
+      "homs-west-green-belt-mahatta-ghouta-neighborhood-boundaries-evidence",
+      "homs-ghouta-and-hamra-streets-on-2001-city-map-evidence",
+      "homs-ghouta-irrigation-canal-separate-from-orontes-2001-evidence",
+      "homs-mimas-kornesh-hama-road-connection-2001-evidence"
     ]
   },
   {
@@ -4098,6 +4192,81 @@
     ],
     "questions": [
       "homs-khalidiya-water-reservoir-1933-250-cubic-metres-evidence"
+    ]
+  },
+  {
+    "id": "homs-dawami-idris-historic-house",
+    "name": "قصر الدوامي ودار إدريس السابقة",
+    "aliases": [
+      "دار إدريس",
+      "قصر الدوامي"
+    ],
+    "kind": "دار تاريخية",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تعرض صورة سنة ٢٠١٦ الفناء والواجهة الداخلية وتقرن اسم القصر باسم الدار السابقة.",
+    "precision": "تحدد دراسة إيكروم نطاق العمل في جنوب شرق البلدة القديمة. يُطلب رقم عقار القصر لتعيين موضعه داخل الحي.",
+    "articles": [
+      "homs-dawami-idris-house-courtyard-2016-iccrom"
+    ],
+    "sources": [
+      "iccrom-lama-abboud-dawami-idris-house-photo-2016"
+    ],
+    "questions": [
+      "homs-dawami-idris-house-courtyard-2016-iccrom-evidence"
+    ]
+  },
+  {
+    "id": "homs-bab-al-sibaa-historic-gate",
+    "name": "باب السباع وحيه",
+    "aliases": [
+      "باب السباع",
+      "السباعية"
+    ],
+    "kind": "باب وحي تاريخيان",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يضع الوصف الأثري الباب بمحاذاة خندق القلعة. يظهر اسم الحي قربها في خريطة حمص سنة ٢٠٠١.",
+    "precision": "يُثبت اسم الحي على الخريطة، ويحتاج موضع حجر الشعار وفتحة الباب إلى وثيقة قياس.",
+    "articles": [
+      "homs-bab-al-sibaa-emblem-and-moat-record"
+    ],
+    "sources": [
+      "encyclopedia-medieval-homs",
+      "zeitoun-homs-quarter-names-bab-al-sibaa",
+      "homsonline-homs-city-map-2001"
+    ],
+    "questions": [
+      "homs-bab-al-sibaa-emblem-and-moat-record-evidence"
+    ]
+  },
+  {
+    "id": "homs-wastewater-treatment-plant-inventory",
+    "name": "محطة معالجة الصرف في حمص",
+    "aliases": [
+      "محطة معالجة حمص"
+    ],
+    "kind": "مرفق مياه",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يعطي جدول الجرد سنة ١٩٩٨ للإنجاز وسعة ١٣٣٬٩٠٠ متر مكعب في اليوم.",
+    "precision": "يستند قيد المحطة إلى جدول حوض العاصي، ويُطلب مخطط يثبت مطابقتها برمز المحطة في رسم ٢٠٠١.",
+    "articles": [
+      "homs-sewage-treatment-1998-rated-capacity-and-population"
+    ],
+    "sources": [
+      "jica-homs-treatment-plant-1998-capacity-table43",
+      "worldbank-agriculture-water-homs-133900-indicative-capacity",
+      "homsonline-homs-city-map-2001"
+    ],
+    "questions": [
+      "homs-sewage-treatment-1998-rated-capacity-and-population-evidence"
     ]
   }
 ]

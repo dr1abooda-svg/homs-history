@@ -453,6 +453,21 @@
         "kind": "record",
         "source": "homs-land-reform-names",
         "info": "يقيد البند ١٧٦ محمد نزيه الدروبي مع أم دولاب، وتكرر اسم الموضع في البنود ١٧٨ و١٩٢ و٢٥٩ مع أسماء أخرى."
+      },
+      {
+        "kind": "record",
+        "source": "abdulhamid-droubi-lexicon",
+        "info": "تعود المادتان بإنارة ثلاثمئة مصباح إلى بلدية عبد الحميد الدروبي، وتذكر سيرة الجندي مئة وثلاثين مصباحًا أضيفت بعده. تُطلب دفاتر الأشغال لتعيين الشوارع."
+      },
+      {
+        "kind": "record",
+        "source": "faris-atassi-muhammad-jundi-homs-municipal-works",
+        "info": "تذكر سيرة الجندي استكمال عمل بدأ في عهد الدروبي في السوق المسقوف، وتفيد مقابلة الخبر بسيرة الدروبي في فحص حدود الأشغال التي يذكرها كل منهما."
+      },
+      {
+        "kind": "record",
+        "source": "thawra-homs-art-days-2024-aoun-droubi",
+        "info": "يظهر عون الدروبي في خبر معرض حمص الجماعي في تشرين الأول ٢٠٢٤، ويصف في خبر تشرين الثاني لوحة زيتية شارك بها في معرض آخر."
       }
     ],
     "articles": [
@@ -509,7 +524,10 @@
       "droubi-name-musharrfa-oral-land-account",
       "abdulbaqi-droubi-alshabiba-1911-press-and-name",
       "abdulhamid-muhyiddin-droubi-plot-localities-1958-list",
-      "muhammad-nazih-droubi-um-dulab-land-list"
+      "muhammad-nazih-droubi-um-dulab-land-list",
+      "abdulhamid-droubi-street-lamps-and-jundi-expansion",
+      "homs-droubi-jundi-covered-market-renewal-stages",
+      "aoun-droubi-2024-homs-art-days-and-november-painting"
     ],
     "see": []
   },
@@ -813,6 +831,16 @@
         "kind": "record",
         "source": "aco-chafic-akhras-paris-thesis-1957",
         "info": "يفهرس ملحق كتاب سنة ١٩٦٥ أطروحة في باريس سنة ١٩٥٧ باسم Akhras, Chafic. يطابق الاسم رسم النعي الحمصي بالفرنسية، وتبقى وثيقة الوصل والفرع العائلي مطلوبتين."
+      },
+      {
+        "kind": "record",
+        "source": "lebanon-industrial-survey-1971-akhras-page55",
+        "info": "يقيد تقرير لورنس باس شفيق الأخرس في ١٩٧١ بصيغتي Chafik وChafic، في خانتي مركز البحوث الاقتصادية وإدارة بنك المشرق للاستثمارات."
+      },
+      {
+        "kind": "record",
+        "source": "fraser-business-week-march-1974-chafic-akhras",
+        "info": "تذكر قصاصة آذار ١٩٧٤ صاحب الاسم مديرًا مرتقبًا لمؤسسة التمويل العربية. وتؤرخ المؤسسة تأسيسها إلى سنة ١٩٧٤. يُطلب سجل تعيينه ومباشرته."
       }
     ],
     "articles": [
@@ -855,7 +883,8 @@
       "tarif-morhaf-akhras-hassia-enterprise-listing",
       "fawaz-akhras-1984-keates-and-london-department",
       "ghayath-akhras-national-museum-student-exhibition-1973",
-      "shafiq-akhras-economic-center-and-weekly-1963"
+      "shafiq-akhras-economic-center-and-weekly-1963",
+      "shafiq-akhras-1974-beirut-finance-corporation-reports"
     ],
     "see": []
   }

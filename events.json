@@ -2361,5 +2361,117 @@
     "places": [],
     "article": "shafiq-akhras-economic-center-and-weekly-1963",
     "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence"
+  },
+  {
+    "id": "homs-city-map-homsonline-2001",
+    "title": "خريطة مدينة حمص المنشورة سنة ٢٠٠١",
+    "date": "٢٠٠١",
+    "iso": "2001",
+    "sort": 2001,
+    "precision": "year",
+    "period": "modern",
+    "axis": "urban",
+    "topic": "تثبيت اسمي الشارعين والحي في رسم مؤرخ",
+    "source": "homsonline-homs-city-map-2001",
+    "where": "حمص",
+    "places": [
+      "homs",
+      "homs-ghouta-quarter",
+      "mahatta"
+    ],
+    "article": "homs-ghouta-and-hamra-streets-on-2001-city-map",
+    "question": "homs-ghouta-and-hamra-streets-on-2001-city-map-evidence",
+    "description": "يظهر بيان السنة مع عنوان الخريطة، وترد تسميتا شارع الغوطة والحمرا في الشبكة."
+  },
+  {
+    "id": "homs-sewerage-plant-1998-completion-in-inventory",
+    "title": "سنة إنجاز محطة معالجة حمص بحسب جدول الجرد",
+    "date": "١٩٩٨",
+    "iso": "1998",
+    "sort": 1998,
+    "precision": "year",
+    "period": "modern",
+    "axis": "water",
+    "topic": "فصل سعة تصميمية من تقدير السكان وموقع المرفق",
+    "source": "jica-homs-treatment-plant-1998-capacity-table43",
+    "where": "حمص",
+    "places": [
+      "homs-wastewater-treatment-plant-inventory"
+    ],
+    "article": "homs-sewage-treatment-1998-rated-capacity-and-population",
+    "question": "homs-sewage-treatment-1998-rated-capacity-and-population-evidence",
+    "description": "يقيد الجدول سعة ١٣٣٬٩٠٠ متر مكعب يوميًا."
+  },
+  {
+    "id": "homs-structural-plan-contract-with-gcec-1989",
+    "title": "تكليف إعداد مخطط حمص الهيكلي",
+    "date": "١٩٨٩ بحسب أطروحة قسوحة",
+    "iso": "1989",
+    "sort": 1989,
+    "precision": "year",
+    "period": "modern",
+    "axis": "administration",
+    "topic": "ضبط تواريخ التكليف والرسم والتسليم في تاريخ التخطيط",
+    "source": "kassouha-homs-structural-chart-1998-submission-1999",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-structural-planning-contract-1989-chart-1998-delivery-1999",
+    "question": "homs-structural-planning-contract-1989-chart-1998-delivery-1999-evidence",
+    "description": "تفصل الأطروحة تاريخ تكليف الدراسة عن تاريخ الرسم وتسليم الدراسة."
+  },
+  {
+    "id": "aoun-droubi-homs-art-days-press-2024-10-15",
+    "title": "ذكر عون الدروبي في تغطية معرض فناني حمص",
+    "date": "١٥ تشرين الأول ٢٠٢٤، يوم نشر الخبر",
+    "iso": "2024-10-15",
+    "sort": 2024,
+    "precision": "day",
+    "period": "recent",
+    "axis": "people",
+    "topic": "فصل المشاركة الجماعية عن العمل ذي الوصف الفني",
+    "source": "thawra-homs-art-days-2024-aoun-droubi",
+    "where": "صالة الاتحاد، حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "aoun-droubi-2024-homs-art-days-and-november-painting",
+    "question": "aoun-droubi-2024-homs-art-days-and-november-painting-evidence",
+    "description": "يسمي الخبر الفنان ضمن المشاركين في المعرض الجماعي."
+  },
+  {
+    "id": "chafic-akhras-industry-survey-lebanon-1971-11-29",
+    "title": "شفيق الأخرس في دليل جهات الاقتصاد والتمويل بلبنان",
+    "date": "٢٩ تشرين الثاني ١٩٧١، تاريخ التقرير",
+    "iso": "1971-11-29",
+    "sort": 1971,
+    "precision": "day",
+    "period": "modern",
+    "axis": "people",
+    "topic": "تمييز خبر المنصب المرتقب من الوثيقة التي تثبت مباشرتَه",
+    "source": "lebanon-industrial-survey-1971-akhras-page55",
+    "where": "بيروت",
+    "places": [],
+    "article": "shafiq-akhras-1974-beirut-finance-corporation-reports",
+    "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
+    "description": "تختلف تهجئة الاسم اللاتيني بين خانتي مركز البحوث والمؤسسة المالية."
+  },
+  {
+    "id": "chafic-akhras-beirut-press-1974-03-16",
+    "title": "خبر إدارة مرتقبة لشفيق الأخرس في بيروت",
+    "date": "١٦ آذار ١٩٧٤، يوم نشر الخبر",
+    "iso": "1974-03-16",
+    "sort": 1974,
+    "precision": "day",
+    "period": "modern",
+    "axis": "people",
+    "topic": "تمييز خبر المنصب المرتقب من الوثيقة التي تثبت مباشرتَه",
+    "source": "fraser-business-week-march-1974-chafic-akhras",
+    "where": "بيروت",
+    "places": [],
+    "article": "shafiq-akhras-1974-beirut-finance-corporation-reports",
+    "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
+    "description": "تعرض القصاصة ترتيبًا إداريًا مرتقبًا في سياق تأسيس مؤسسة التمويل العربية."
   }
 ]

@@ -1048,5 +1048,80 @@
     },
     "synthesis": "تتيح إزاحة الحواف بين اللوحين دراسة حيّز بعض الواجهات وما يجاورها.",
     "followup": "homs-castle-matson-two-plates-one-stereograph-evidence"
+  },
+  {
+    "id": "homs-tripoli-road-1945-and-2001",
+    "title": "طريق طرابلس على رسمَي المدينة في ١٩٤٥ و٢٠٠١",
+    "question": "أي مقاطع الطريق تبقى ثابتة بين رسم ١٩٤٥ وخريطة ٢٠٠١، وأين تغيّر مدخل المدينة؟",
+    "left": {
+      "source": "ifpo-gallica-homs-may-1945-city-plan-f1",
+      "finding": "يسمي الرسم الطريق عند تقاطعه مع السكة شمال المحطة."
+    },
+    "right": {
+      "source": "homsonline-homs-city-map-2001",
+      "finding": "يظهر الطريق من الطرف الغربي للمدينة عبر العاصي إلى مخرج الساحل."
+    },
+    "synthesis": "تُختبر نقاط العبور المشتركة لتعيين ما تغيّر من طريق دخول المدينة.",
+    "followup": "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence"
+  },
+  {
+    "id": "homs-sewage-capacity-same-population-estimates-differ",
+    "title": "سعة محطة معالجة حمص والسكان في جدولين",
+    "question": "ما عدد المشتركين وتدفق المياه المقاس في أول سنة تشغيل كاملة للمحطة؟",
+    "left": {
+      "source": "jica-homs-treatment-plant-1998-capacity-table43",
+      "finding": "تسجل الخانة ٥٥٠ ألفًا للسكان المخدومين وسعة يومية ١٣٣٬٩٠٠ متر مكعب."
+    },
+    "right": {
+      "source": "worldbank-agriculture-water-homs-133900-indicative-capacity",
+      "finding": "يقيد الجدول ٦٥٥ ألفًا ورقم السعة نفسه."
+    },
+    "synthesis": "تتفق السعة في الجدولين. ويُقرأ رقم السكان بحسب تعريف كل جدول وتاريخ إعداده.",
+    "followup": "homs-sewage-treatment-1998-rated-capacity-and-population-evidence"
+  },
+  {
+    "id": "homs-droubi-jundi-lamps-figures",
+    "title": "عدد مصابيح حمص كما ترويه سيرتا الدروبي والجندي",
+    "question": "أي سجل يعيّن الشوارع التي حُددت للمصابيح الثلاثمئة وتاريخ تعليق كل مجموعة؟",
+    "left": {
+      "source": "abdulhamid-droubi-lexicon",
+      "finding": "تنسب المادة ثلاثمئة مصباح إلى الدورة البلدية الأولى للدروبي."
+    },
+    "right": {
+      "source": "faris-atassi-muhammad-jundi-homs-municipal-works",
+      "finding": "تنقل السيرة الثلاثمئة وتزيد مئة وثلاثين تُنسب إلى دورة الجندي."
+    },
+    "synthesis": "يبقى تعيين الشوارع ومواعيد التنفيذ مطلوبًا في دفاتر البلدية.",
+    "followup": "abdulhamid-droubi-street-lamps-and-jundi-expansion-evidence"
+  },
+  {
+    "id": "chafic-akhras-lebanon-1971-role-and-1974-press",
+    "title": "منصب في دليل ١٩٧١ وصفة مرتقبة في خبر ١٩٧٤",
+    "question": "أين أول سجل للمؤسسة يثبت مباشرة شفيق الأخرس للعمل والصفة التي حملها آنذاك؟",
+    "left": {
+      "source": "lebanon-industrial-survey-1971-akhras-page55",
+      "finding": "يتضمن الدليل اسم Chafic Akhras مع صفة مدير عام في بنك المشرق للاستثمارات."
+    },
+    "right": {
+      "source": "fraser-business-week-march-1974-chafic-akhras",
+      "finding": "تسمي القصاصة Chafic Akhras في سياق إدارة مرتقبة لمؤسسة أخرى."
+    },
+    "synthesis": "يثبت كل نص الصفة التي يذكرها في تاريخه. وتشرح وثيقة تعيين الانتقال بين المراحل المهنية.",
+    "followup": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence"
+  },
+  {
+    "id": "homs-australian-panorama-place-field-and-middle-title",
+    "title": "مكان التصوير في قيد الجزء الأيمن ووصف عنوان الجزء الأوسط",
+    "question": "ما موضع المنظر الثلاثي، وأي قرينة تثبت المدينة في الجزء الأوسط؟",
+    "left": {
+      "source": "awm-homs-citadel-panorama-right-b01072c",
+      "finding": "يعطي حقل مكان التصوير حمص في شمال سورية."
+    },
+    "right": {
+      "source": "awm-homs-citadel-panorama-middle-c956194",
+      "finding": "يضيف العنوان عبارة عن النظر إلى البحر، ويكرر الحقل اسم حمص."
+    },
+    "synthesis": "يُحفظ اختلاف العنوان والحقل في القيد الأوسط حتى تتيسر مقابلة المشهد الأصلي.",
+    "followup": "homs-awm-triptych-panorama-catalogue-location-conflict-evidence"
   }
 ]

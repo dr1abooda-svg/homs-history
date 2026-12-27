@@ -1149,5 +1149,42 @@
     "events": [
       "homs-khalidiya-reservoir-built-1933"
     ]
+  },
+  {
+    "id": "homs-wastewater-treatment-facility-1998",
+    "title": "محطة معالجة حمص",
+    "type": "مرفق صرف صحي",
+    "summary": "يربط جدول الجرد المحطة بحوض العاصي ويذكر سنة إنجازها وسعتها.",
+    "places": [
+      "homs-wastewater-treatment-plant-inventory"
+    ],
+    "articles": [
+      "homs-sewage-treatment-1998-rated-capacity-and-population"
+    ],
+    "docs": [
+      "jica-homs-treatment-plant-1998-capacity-table43",
+      "worldbank-agriculture-water-homs-133900-indicative-capacity"
+    ],
+    "people": [],
+    "events": [
+      "homs-sewerage-plant-1998-completion-in-inventory"
+    ]
+  },
+  {
+    "id": "homs-visual-artists-union-droubi-street",
+    "title": "مقر فرع اتحاد الفنانين في شارع الدروبي",
+    "type": "قاعة عرض وتعليم",
+    "summary": "تقيد تقارير ٢٠٠٩ قاعة للعرض وطبقة لتعليم الرسم في المقر، مع وصف انتقال استعمال البناء.",
+    "places": [],
+    "articles": [
+      "homs-visual-artists-union-house-two-floors-and-uses"
+    ],
+    "docs": [
+      "zaman-homs-art-cafe-minister-building-reuse-report",
+      "alakhbar-homs-art-cafe-2009",
+      "zaman-homs-art-cafe-garden-2009"
+    ],
+    "people": [],
+    "events": []
   }
 ]
