@@ -139,7 +139,10 @@
       "diaspora-printing-gift",
       "aboud-and-atallah",
       "nadim-aboud-homs-club-argentina",
-      "issa-asad-homs-history-book"
+      "issa-asad-homs-history-book",
+      "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
+      "homs-sharh-majalla-atassi-volume-three-print-1934",
+      "homs-newspaper-1909-issue-date-editors-harvard-clue"
     ],
     "docs": [
       "jubilee-press-donation",
@@ -147,11 +150,19 @@
       "ottoman-homs-press-permits",
       "jubilee-title",
       "issa-asad-1939-academy-review",
-      "hims-nadim-aboud-front-page-1953"
+      "hims-nadim-aboud-front-page-1953",
+      "aco-manaqib-ibrahimiyya-homs-matbaat-1910-title-page",
+      "qnl-manaqib-ibrahimiyya-homs-1910-loaat-al-shaki",
+      "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934",
+      "aco-atassi-majalla-homs-volumes-1349-1356",
+      "project-jaraid-hums-first-issue-1909-11-13-editors",
+      "arabiclithub-hims-q124973794-editor-kamil-luqa",
+      "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914"
     ],
     "events": [
       "printing-gift-letter",
-      "printing-permits-arrival"
+      "printing-permits-arrival",
+      "homs-manaqib-title-printing-1910"
     ],
     "people": [
       "rizqallah-aboud",
@@ -652,10 +663,13 @@
       "homs"
     ],
     "articles": [
-      "homs-national-library-first-decade"
+      "homs-national-library-first-decade",
+      "homs-library-counts-public-and-private-zaydan-1914"
     ],
     "docs": [
-      "machreq-nahdat-homs-library-1947-1957"
+      "machreq-nahdat-homs-library-1947-1957",
+      "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914",
+      "zaidan-foundation-homs-libraries-print-page-1266"
     ],
     "events": [
       "homs-national-library-establishment-1947"
@@ -1557,6 +1571,97 @@
     "docs": [
       "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
       "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026"
+    ]
+  },
+  {
+    "id": "homs-syriac-orthodox-manuscripts-soah",
+    "title": "خزانة مخطوطات أبرشية السريان الأرثوذكس في حمص",
+    "type": "خزانة كتب",
+    "summary": "تُقابل مواد المشروع SOAH بحسب الفهرس الحالي وبيان إتاحتها سنة ٢٠٢٢، وتُفرد بطاقات للنسخ والهوامش.",
+    "places": [
+      "homs-umm-zunnar-cathedral"
+    ],
+    "articles": [
+      "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022",
+      "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+      "homs-sadad-basilios-harclean-lectionary-1492-1493",
+      "homs-gospel-lectionary-1796-cross-and-barsoum-later-writing",
+      "homs-targuman-eliya-nisibis-three-column-manuscript"
+    ],
+    "people": [],
+    "events": [
+      "homs-soah-reading-room-announcement-2022-02-22"
+    ],
+    "docs": [
+      "hmml-soah-homs-382-digital-surrogates-catalogued",
+      "hmml-mccollum-homs-syrian-orthodox-manuscripts-fall-2012",
+      "hmml-announcement-soah-380-reading-room-feb2022",
+      "aco-tarazi-homs-syriac-library-zaafaran-transfer-and-books",
+      "hmml-homs-lectionary-1796-barsoum-later-folio-2012",
+      "hmml-homs-eliya-nisibis-targuman-three-column-folio"
+    ]
+  },
+  {
+    "id": "homs-orthodox-diocese-library-homs-project",
+    "title": "مكتبة مطرانية الروم الأرثوذكس في حمص",
+    "type": "خزانة كتب",
+    "summary": "ترد في خبر خزائن حمص في ١٩١٤ وقراءة طرازي لسنة ١٩٢٣ وفهرس مخطوطات البلمند ومشروع هيل.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-library-counts-public-and-private-zaydan-1914",
+      "homs-orthodox-library-atallah-volumes-1914-1923",
+      "homs-orthodox-manuscripts-1994-and-2005-homs-lian"
+    ],
+    "people": [],
+    "events": [
+      "homs-orthodox-library-atallah-count-1923"
+    ],
+    "docs": [
+      "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914",
+      "zaidan-foundation-homs-libraries-print-page-1266",
+      "aco-tarazi-homs-orthodox-library-atallah-1600-in-1923",
+      "balamand-iohanes-homs-orthodox-manuscripts-45-and-38-1994",
+      "hmml-homs-greek-orthodox-diocese-53-manuscripts",
+      "hmml-lian-saint-elian-church-homs-43-manuscripts"
+    ]
+  },
+  {
+    "id": "homs-mare-lian-manuscripts-lian-project",
+    "title": "خزانة مخطوطات كنيسة مار إليان في حمص",
+    "type": "خزانة كتب",
+    "summary": "تفرد لها الأبرشية أرقامًا في فهرسها الورقي، وتفرد هيل السجل الرقمي LIAN.",
+    "places": [
+      "homs-mar-elian-church-manuscripts"
+    ],
+    "articles": [
+      "homs-orthodox-manuscripts-1994-and-2005-homs-lian"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "balamand-iohanes-homs-orthodox-manuscripts-45-and-38-1994",
+      "hmml-homs-greek-orthodox-diocese-53-manuscripts",
+      "hmml-lian-saint-elian-church-homs-43-manuscripts"
+    ]
+  },
+  {
+    "id": "homs-culture-childrens-library",
+    "title": "مكتبة الطفل في مديرية ثقافة حمص",
+    "type": "مكتبة عامة",
+    "summary": "يذكر خبر المديرية أعمال الجرد الرقمي وما يقارب ثمانية آلاف كتاب.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-childrens-library-mishkat-digital-inventory-2026"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "homs-media-children-library-mishkat-eight-thousand-cataloguing-2026",
+      "alhurriyah-homs-zanubia-children-books-fair-may2025"
     ]
   }
 ]

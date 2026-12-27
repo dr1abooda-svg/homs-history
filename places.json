@@ -372,7 +372,23 @@
       "emesa-julia-domna-name-and-augusta-title-on-two-coins",
       "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes",
       "homs-cloth-merchant-bueiti-dolas-cretonne-satin",
-      "homs-milan-embroidery-needle-cotton-silk-household-training"
+      "homs-milan-embroidery-needle-cotton-silk-household-training",
+      "homs-library-counts-public-and-private-zaydan-1914",
+      "homs-atassi-jamali-damawi-sibai-house-libraries-1914",
+      "homs-orthodox-manuscripts-1994-and-2005-homs-lian",
+      "homs-orthodox-library-atallah-volumes-1914-1923",
+      "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+      "homs-najib-damah-library-cheikho-acquisition-reference",
+      "homs-newspaper-1909-issue-date-editors-harvard-clue",
+      "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
+      "homs-sharh-majalla-atassi-volume-three-print-1934",
+      "homs-al-andalus-press-ratib-hakimi-ishfaq-and-itibar",
+      "homs-historical-bookshops-old-souks-dublan-juret-shayyah",
+      "homs-children-book-selection-zanubia-fair-2025",
+      "homs-childrens-library-mishkat-digital-inventory-2026",
+      "homs-private-library-preservation-family-2011-2026",
+      "emesa-nemesius-on-human-nature-vatican-and-cotton-witnesses",
+      "dawid-homsi-puniqoyo-chronology-smmj-00132"
     ],
     "sources": [
       "yaqut-homs",
@@ -851,7 +867,32 @@
       "rpc-emesa-87736-julia-augusta-and-shamash-reverse",
       "sptechs-homs-spinning-weaving-dyeing-cotton-fabric-catalogue",
       "alkhabar-homs-ibrahim-bueiti-jamil-tayyib-cloth-trade-dolas-cretonne",
-      "ouruba-homs-samar-dabjan-milan-needle-cotton-silk-training"
+      "ouruba-homs-samar-dabjan-milan-needle-cotton-silk-training",
+      "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914",
+      "zaidan-foundation-homs-libraries-print-page-1266",
+      "balamand-iohanes-homs-orthodox-manuscripts-45-and-38-1994",
+      "hmml-homs-greek-orthodox-diocese-53-manuscripts",
+      "hmml-lian-saint-elian-church-homs-43-manuscripts",
+      "aco-tarazi-homs-orthodox-library-atallah-1600-in-1923",
+      "aco-tarazi-homs-syriac-library-zaafaran-transfer-and-books",
+      "hmml-soah-homs-382-digital-surrogates-catalogued",
+      "atallah-diaries-najib-damah-books-cheikho-journal-homs-year5-16",
+      "project-jaraid-hums-first-issue-1909-11-13-editors",
+      "arabiclithub-hims-q124973794-editor-kamil-luqa",
+      "aco-manaqib-ibrahimiyya-homs-matbaat-1910-title-page",
+      "qnl-manaqib-ibrahimiyya-homs-1910-loaat-al-shaki",
+      "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934",
+      "aco-atassi-majalla-homs-volumes-1349-1356",
+      "aco-kawthari-ishfaq-ratib-hakimi-al-andalus-homs-cover",
+      "aljam3-hazimi-itibar-ratib-hakimi-alandalus-1966-imprint",
+      "duwayri-homs-historic-bookshops-shaykha-tleimat-mutanabbi",
+      "alhurriyah-homs-zanubia-children-books-fair-may2025",
+      "homs-media-children-library-mishkat-eight-thousand-cataloguing-2026",
+      "aljazeera-homs-private-library-preserved-2011-2026-report",
+      "heidelberg-bav-pal-gr370-nemesius-1v-59r",
+      "britishlibrary-cotton-galba-e-iv-nemesius-205r-214r",
+      "gedsh-dawid-puniqoyo-homs-pen-name-syriac-writings",
+      "syriac-smmj-00132-dawid-puniqoyo-chronology-192v"
     ],
     "questions": [
       "aboud-prints",
@@ -1202,7 +1243,23 @@
       "emesa-julia-domna-name-and-augusta-title-on-two-coins-evidence",
       "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes-evidence",
       "homs-cloth-merchant-bueiti-dolas-cretonne-satin-evidence",
-      "homs-milan-embroidery-needle-cotton-silk-household-training-evidence"
+      "homs-milan-embroidery-needle-cotton-silk-household-training-evidence",
+      "homs-library-counts-public-and-private-zaydan-1914-evidence",
+      "homs-atassi-jamali-damawi-sibai-house-libraries-1914-evidence",
+      "homs-orthodox-manuscripts-1994-and-2005-homs-lian-evidence",
+      "homs-orthodox-library-atallah-volumes-1914-1923-evidence",
+      "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum-evidence",
+      "homs-najib-damah-library-cheikho-acquisition-reference-evidence",
+      "homs-newspaper-1909-issue-date-editors-harvard-clue-evidence",
+      "homs-1910-manaqib-book-imprint-bookseller-and-appendix-evidence",
+      "homs-sharh-majalla-atassi-volume-three-print-1934-evidence",
+      "homs-al-andalus-press-ratib-hakimi-ishfaq-and-itibar-evidence",
+      "homs-historical-bookshops-old-souks-dublan-juret-shayyah-evidence",
+      "homs-children-book-selection-zanubia-fair-2025-evidence",
+      "homs-childrens-library-mishkat-digital-inventory-2026-evidence",
+      "homs-private-library-preservation-family-2011-2026-evidence",
+      "emesa-nemesius-on-human-nature-vatican-and-cotton-witnesses-evidence",
+      "dawid-homsi-puniqoyo-chronology-smmj-00132-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1501,7 +1558,9 @@
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
       "muhyiddin-droubi-homs-water-electricity-committee-1927",
       "hassia-treatment-effluent-sampling-rabia-to-orontes-2026",
-      "upper-orontes-millstones-basalt-granite-and-aleppo-supply"
+      "upper-orontes-millstones-basalt-granite-and-aleppo-supply",
+      "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911",
+      "qattina-dam-abulfida-1287-cubits-and-two-towers"
     ],
     "sources": [
       "yaqut-homs",
@@ -1570,7 +1629,10 @@
       "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026",
       "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
       "mcphillips-upper-orontes-mills-survey-and-ayn-sakhneh",
-      "gueno-atassi-six-millstones-qusayr-purchase-1934"
+      "gueno-atassi-six-millstones-qusayr-purchase-1934",
+      "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911",
+      "aco-abulfida-taqwim-paris-1840-lake-qadas-dam-page45",
+      "rafed-ibn-sipahi-awdhah-almasalik-dam-qadas-cubit"
     ],
     "questions": [
       "orontes-channels",
@@ -1625,7 +1687,9 @@
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps-evidence",
       "muhyiddin-droubi-homs-water-electricity-committee-1927-evidence",
       "hassia-treatment-effluent-sampling-rabia-to-orontes-2026-evidence",
-      "upper-orontes-millstones-basalt-granite-and-aleppo-supply-evidence"
+      "upper-orontes-millstones-basalt-granite-and-aleppo-supply-evidence",
+      "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911-evidence",
+      "qattina-dam-abulfida-1287-cubits-and-two-towers-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1917,7 +1981,9 @@
       "qattina-orontes-unido-fertilizer-waste-monitoring-1984",
       "qattina-oblique-ifpo-21561-21563-1933-1936",
       "qattina-submerged-plants-and-water-sediment-gradient-2010",
-      "qattina-homestead-potato-and-drip-irrigation-2024-testimony"
+      "qattina-homestead-potato-and-drip-irrigation-2024-testimony",
+      "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911",
+      "qattina-dam-abulfida-1287-cubits-and-two-towers"
     ],
     "sources": [
       "qattina-dam-ads",
@@ -1953,7 +2019,10 @@
       "ifpo-qattina-21561-oblique-1933-11-22",
       "ifpo-qattina-21563-oblique-1936-08-03",
       "limnologica-hassan-schmieder-bocker-qattieneh-plant-distribution-2010",
-      "lemonde-homs-qattina-potato-fields-drip-irrigation-2024"
+      "lemonde-homs-qattina-potato-fields-drip-irrigation-2024",
+      "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911",
+      "aco-abulfida-taqwim-paris-1840-lake-qadas-dam-page45",
+      "rafed-ibn-sipahi-awdhah-almasalik-dam-qadas-cubit"
     ],
     "questions": [
       "qattina-dam-building-date",
@@ -1982,7 +2051,9 @@
       "qattina-orontes-unido-fertilizer-waste-monitoring-1984-evidence",
       "qattina-oblique-ifpo-21561-21563-1933-1936-evidence",
       "qattina-submerged-plants-and-water-sediment-gradient-2010-evidence",
-      "qattina-homestead-potato-and-drip-irrigation-2024-testimony-evidence"
+      "qattina-homestead-potato-and-drip-irrigation-2024-testimony-evidence",
+      "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911-evidence",
+      "qattina-dam-abulfida-1287-cubits-and-two-towers-evidence"
     ],
     "area": "near",
     "precision": "علامة تقريبية لوسط المسطح المائي في مرجع الأماكن."
@@ -2656,7 +2727,12 @@
       "umm-al-zunnar-underground-room-kaddan-and-passage-measurements",
       "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements",
       "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation",
-      "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels"
+      "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels",
+      "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022",
+      "homs-sadad-basilios-harclean-lectionary-1492-1493",
+      "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+      "homs-targuman-eliya-nisibis-three-column-manuscript",
+      "homs-gospel-lectionary-1796-cross-and-barsoum-later-writing"
     ],
     "sources": [
       "homs-syriac-umm-zunnar-record",
@@ -2670,7 +2746,13 @@
       "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation",
       "enabbaladi-umm-zunnar-bustan-aldiwan-hamidiyah-address",
       "syrhoms-archdiocese-hamidiyah-club-building-address",
-      "commons-dosseman-umm-zunnar-1966-renewal-plaque-3154"
+      "commons-dosseman-umm-zunnar-1966-renewal-plaque-3154",
+      "hmml-soah-homs-382-digital-surrogates-catalogued",
+      "hmml-mccollum-homs-syrian-orthodox-manuscripts-fall-2012",
+      "hmml-announcement-soah-380-reading-room-feb2022",
+      "aco-tarazi-homs-syriac-library-zaafaran-transfer-and-books",
+      "hmml-homs-eliya-nisibis-targuman-three-column-folio",
+      "hmml-homs-lectionary-1796-barsoum-later-folio-2012"
     ],
     "questions": [
       "homs-umm-zunnar-1852-1953-records-evidence",
@@ -2686,7 +2768,12 @@
       "umm-al-zunnar-underground-room-kaddan-and-passage-measurements-evidence",
       "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements-evidence",
       "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation-evidence",
-      "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels-evidence"
+      "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels-evidence",
+      "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022-evidence",
+      "homs-sadad-basilios-harclean-lectionary-1492-1493-evidence",
+      "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum-evidence",
+      "homs-targuman-eliya-nisibis-three-column-manuscript-evidence",
+      "homs-gospel-lectionary-1796-cross-and-barsoum-later-writing-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -2775,7 +2862,8 @@
     "precision": "تعيين نصي للبلدة. بقي موضع الاجتماع في البلدة محتاجًا إلى خريطة أو وصف مؤرّخ.",
     "articles": [
       "badri-muti-akhras-sadad-1946",
-      "sadad-wool-abayas-and-rugs-to-homs-damascus-markets"
+      "sadad-wool-abayas-and-rugs-to-homs-damascus-markets",
+      "homs-sadad-basilios-harclean-lectionary-1492-1493"
     ],
     "sources": [
       "nahda-sadad-may-1946-transcript",
@@ -2783,11 +2871,14 @@
       "homs-municipal-decree-1954",
       "homs-municipal-decree-1934",
       "ostour-hanna-abou-elias-sadad-wool-weaving-testimony-1992",
-      "zmo-hanna-sadad-homs-damascus-handloom-trade-page221"
+      "zmo-hanna-sadad-homs-damascus-handloom-trade-page221",
+      "hmml-mccollum-homs-syrian-orthodox-manuscripts-fall-2012",
+      "hmml-soah-homs-382-digital-surrogates-catalogued"
     ],
     "questions": [
       "badri-muti-akhras-sadad-1946-evidence",
-      "sadad-wool-abayas-and-rugs-to-homs-damascus-markets-evidence"
+      "sadad-wool-abayas-and-rugs-to-homs-damascus-markets-evidence",
+      "homs-sadad-basilios-harclean-lectionary-1492-1493-evidence"
     ],
     "area": "near",
     "lat": null,
@@ -3855,16 +3946,20 @@
     "lon": null,
     "articles": [
       "homs-jesuit-college-secondary-level-1961",
-      "homs-jesuit-monastery-courtyard-and-layout"
+      "homs-jesuit-monastery-courtyard-and-layout",
+      "homs-library-counts-public-and-private-zaydan-1914"
     ],
     "sources": [
       "bc-jesuits-yearbook-homs-berchmans-1962",
       "syriantreasures-homs-jesuit-stone-courtyard",
-      "diva-old-homs-jesuit-monastery-fig24"
+      "diva-old-homs-jesuit-monastery-fig24",
+      "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914",
+      "zaidan-foundation-homs-libraries-print-page-1266"
     ],
     "questions": [
       "homs-jesuit-college-secondary-level-1961-evidence",
-      "homs-jesuit-monastery-courtyard-and-layout-evidence"
+      "homs-jesuit-monastery-courtyard-and-layout-evidence",
+      "homs-library-counts-public-and-private-zaydan-1914-evidence"
     ]
   },
   {
@@ -5271,6 +5366,88 @@
     ],
     "questions": [
       "homs-dye-works-plot-peoples-park-wholesale-market-2008-evidence"
+    ]
+  },
+  {
+    "id": "homs-syriac-catholic-bishops-house-library",
+    "name": "دار الأسقفية السريانية الكاثوليكية في حمص",
+    "aliases": [
+      "مكتبة السريان الكاثوليك بحمص"
+    ],
+    "kind": "دار أسقفية",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يربط طرازي بين تشييد الدار سنة ١٩٣٥ وإنشاء مكتبة المطرانية فيها.",
+    "precision": "يحدّد النص المدينة والدار دون عنوان دقيق لموضع القاعة.",
+    "articles": [
+      "homs-syriac-catholic-diocese-building-library-1935"
+    ],
+    "sources": [
+      "aco-tarazi-homs-syriac-catholic-bishops-house-library-1935"
+    ],
+    "questions": [
+      "homs-syriac-catholic-diocese-building-library-1935-evidence"
+    ]
+  },
+  {
+    "id": "homs-1910-printing-house-book-trade",
+    "name": "مطبعة حمص في شاهد طباعة سنة ١٩١٠",
+    "aliases": [
+      "مطبعة حمص"
+    ],
+    "kind": "مطبعة",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تظهر في بيانات طباعة المناقب الإبراهيمية وتذكار اليوبيل وأجزاء شرح المجلّة.",
+    "precision": "تحتاج مقارنة مواقع عملها في كل سنة إلى عناوين مطبوعة أو رخصة مؤرخة.",
+    "articles": [
+      "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
+      "homs-sharh-majalla-atassi-volume-three-print-1934",
+      "homs-newspaper-1909-issue-date-editors-harvard-clue"
+    ],
+    "sources": [
+      "aco-manaqib-ibrahimiyya-homs-matbaat-1910-title-page",
+      "qnl-manaqib-ibrahimiyya-homs-1910-loaat-al-shaki",
+      "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934",
+      "aco-atassi-majalla-homs-volumes-1349-1356",
+      "project-jaraid-hums-first-issue-1909-11-13-editors",
+      "arabiclithub-hims-q124973794-editor-kamil-luqa",
+      "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914"
+    ],
+    "questions": [
+      "homs-1910-manaqib-book-imprint-bookseller-and-appendix-evidence",
+      "homs-sharh-majalla-atassi-volume-three-print-1934-evidence",
+      "homs-newspaper-1909-issue-date-editors-harvard-clue-evidence"
+    ]
+  },
+  {
+    "id": "homs-mar-elian-church-manuscripts",
+    "name": "كنيسة مار إليان في حمص، موضع خزانتها",
+    "aliases": [
+      "كنيسة مار إليان الحمصية",
+      "LIAN"
+    ],
+    "kind": "كنيسة وخزانة كتب",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يفرد الفهرسان الورقي والرقمي لخزانة مار إليان في المدينة سجلّين يمكن مقابلتهما.",
+    "precision": "يدل الفهرس على الكنيسة بصفتها جهة الحفظ. تُطلب إحالة تعيّن موضع الخزانة داخلها.",
+    "articles": [
+      "homs-orthodox-manuscripts-1994-and-2005-homs-lian"
+    ],
+    "sources": [
+      "balamand-iohanes-homs-orthodox-manuscripts-45-and-38-1994",
+      "hmml-homs-greek-orthodox-diocese-53-manuscripts",
+      "hmml-lian-saint-elian-church-homs-43-manuscripts"
+    ],
+    "questions": [
+      "homs-orthodox-manuscripts-1994-and-2005-homs-lian-evidence"
     ]
   }
 ]

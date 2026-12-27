@@ -1558,5 +1558,65 @@
     },
     "synthesis": "يثبت رقم كل قطعة مقاسها وتقنيات نسجها واقتناءها. وتُطلب تسمية حمصية يثبتها سجل الاقتناء أو الاستعمال لكل منهما.",
     "followup": "homs-head-cloth-t86-0359-tmc-brocade-silk-metal-evidence"
+  },
+  {
+    "id": "homs-orthodox-library-zaydan-600-and-tarazi-1600",
+    "title": "عدّ كتب مطرانية حمص في وصفين مؤرخين",
+    "question": "أي سجل اقتناء أو جرد يشرح تغير عدد مجلدات المطرانية إلى سنة ١٩٢٣؟",
+    "left": {
+      "source": "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914",
+      "finding": "ينقل زيدان نحو ٦٠٠ مجلد في خبر ١٩١٤."
+    },
+    "right": {
+      "source": "aco-tarazi-homs-orthodox-library-atallah-1600-in-1923",
+      "finding": "يورد طرازي ١٦٠٠ مجلد عند وفاة أثناسيوس عطا الله سنة ١٩٢٣."
+    },
+    "synthesis": "يخص كل عدد زمنه. وتُطلب مطابقة سجلات الاقتناء لمعرفة سبب تغير الرصيد وطرق العد.",
+    "followup": "homs-orthodox-library-atallah-volumes-1914-1923-evidence"
+  },
+  {
+    "id": "homs-soah-380-announcement-and-382-current-records",
+    "title": "عدد مجموعة SOAH عند الإتاحة وفي سجل الخزانة",
+    "question": "كيف تقابل أرقام المشروع عبر مراحله، وأي سجلات أضيفت أو جُمعت بعد إعلان ٢٠٢٢؟",
+    "left": {
+      "source": "hmml-announcement-soah-380-reading-room-feb2022",
+      "finding": "أعلن هيل إتاحة ٣٨٠ مخطوطًا في شباط ٢٠٢٢."
+    },
+    "right": {
+      "source": "hmml-soah-homs-382-digital-surrogates-catalogued",
+      "finding": "تظهر ٣٨٢ مادة ونظيرًا رقميًا في بطاقة الخزانة."
+    },
+    "synthesis": "تفيد مقابلة قيد كل رقم في معرفة ما دخل ضمن عدد الإعلان وما استقل في السجل الحالي.",
+    "followup": "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022-evidence"
+  },
+  {
+    "id": "sami-droubi-korolenko-damascus-and-moscow-catalogues",
+    "title": "طبعتا ترجمة الموسيقي الأعمى في قيدَي تونس وموسكو",
+    "question": "أي صفحة طبع تعين سنة إصدار «الموسيقي الأعمى» في دمشق، وما الذي تبدّل في طبعة موسكو؟",
+    "left": {
+      "source": "bnt-korolenko-blind-musician-sami-droubi-damascus-1458170",
+      "finding": "تسجل دار اليقظة بدمشق و١٨٥ صفحة دون سنة."
+    },
+    "right": {
+      "source": "rsl-korolenko-blind-musician-sami-droubi-progress-1980",
+      "finding": "تسجل دار التقدم بموسكو سنة ١٩٨٠ و٢٢٢ صفحة وباسوف رسامًا."
+    },
+    "synthesis": "تتوارد البطاقتان على اسم المترجم. وتُطلب مقابلة الصفحات لاستقصاء الفروق بين النسختين.",
+    "followup": "sami-droubi-korolenko-blind-musician-damascus-moscow-evidence"
+  },
+  {
+    "id": "qattina-abulfida-two-towers-and-kurd-ali-one-1911",
+    "title": "برجا سدّ حمص في طبعة التقويم وملاحظة كرد علي",
+    "question": "أي نقاط من مسح السد تقابل نقطتي القياس المذكورتين في تقويم البلدان وأين كان موضع البرجين؟",
+    "left": {
+      "source": "aco-abulfida-taqwim-paris-1840-lake-qadas-dam-page45",
+      "finding": "يذكر النص برجين في وسط السد."
+    },
+    "right": {
+      "source": "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911",
+      "finding": "يضيف صاحب رحلة ١٩١١ في نقل الفقرة أن برجًا واحدًا شوهد في ذلك الوقت."
+    },
+    "synthesis": "يفصل زمن الكتاب الجغرافي من زمن الزيارة ويُطلب إسناد موضع كل برج بخريطة أو صورة.",
+    "followup": "qattina-dam-abulfida-1287-cubits-and-two-towers-evidence"
   }
 ]

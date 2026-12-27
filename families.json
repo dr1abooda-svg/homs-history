@@ -617,6 +617,16 @@
         "kind": "record",
         "source": "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table",
         "info": "يورد جدول ترجمات منشور طبعة دار الوحدة في بيروت سنة ١٩٨٥ ويسمي سامي الدروبي مترجمًا للأعمال الثلاثة."
+      },
+      {
+        "kind": "record",
+        "source": "bnt-korolenko-blind-musician-sami-droubi-damascus-1458170",
+        "info": "تثبت بطاقة تونس اسم سامي الدروبي في ترجمة «الموسيقي الأعمى»، ودار اليقظة في دمشق و١٨٥ صفحة. لا تعيّن البطاقة سنة الطبع."
+      },
+      {
+        "kind": "record",
+        "source": "rsl-korolenko-blind-musician-sami-droubi-progress-1980",
+        "info": "يذكر فهرس مكتبة الدولة الروسية طبعة دار التقدم في موسكو سنة ١٩٨٠ بترجمة سامي الدروبي ورسوم باسوف في ٢٢٢ صفحة."
       }
     ],
     "articles": [
@@ -705,7 +715,8 @@
       "muhyiddin-droubi-homs-water-electricity-committee-1927",
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
       "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
-      "sami-droubi-dib-collected-editions-talia-and-wahda-beirut"
+      "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
+      "sami-droubi-korolenko-blind-musician-damascus-moscow"
     ],
     "see": []
   },
@@ -1092,6 +1103,16 @@
         "kind": "record",
         "source": "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
         "info": "تسمي ترجمة محلية سهام بنت عبد الساتر الأخرس في خبر مصاهرة مع نعيم الزهراوي سنة ١٩٥٧. ويحتاج الخبر إلى وثيقة ثانية مستقلة."
+      },
+      {
+        "kind": "record",
+        "source": "daf-arab-art-authority-ghayath-akhras-000134-merged-000589",
+        "info": "يضع ملف الاستناد للفن العربي الاسم «غياث الأخرس» في DAF-A-000134 ويذكر ضم المدخل السابق DAF-A-000589."
+      },
+      {
+        "kind": "record",
+        "source": "masa-archive-atassi-gallery-ghayath-akhras-criticism-debates-finding-aid",
+        "info": "يسمي دليل أوراق غاليري أتاسي غياث الأخرس بين المتحدثين في ندوتين. ويحتاج تعيين إحدى قصاصات التغطية إلى التعرف على الصحيفة التي نشرتها."
       }
     ],
     "articles": [
@@ -1153,7 +1174,8 @@
       "maher-mohannad-akhras-homs-textile-and-clothing-directory",
       "farah-akhras-homs-textile-engineering-thesis-2021",
       "homs-akhras-textile-directory-commercial-address-bazarbashi",
-      "homs-naim-zahrawi-textile-management-and-siham-akhras"
+      "homs-naim-zahrawi-textile-management-and-siham-akhras",
+      "ghayath-akhras-authority-name-variants-and-archive-catalogue"
     ],
     "see": []
   },
@@ -1229,6 +1251,21 @@
         "kind": "record",
         "source": "anton-tripoli-biography",
         "info": "يفرد خبر لجنة تموز ١٩٢٧ في ترجمة أنطون طرابلسي موضعين لهاشم الأتاسي ومحمد إبراهيم الأتاسي ويعين الثاني رئيسًا للبلدية في سياق الخبر."
+      },
+      {
+        "kind": "record",
+        "source": "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914",
+        "info": "يعطي جرجي زيدان نحو ألف مجلد لخزانة الأتاسي في وصفه المبني على خبر صحفي من نيسان ١٩١٤. يبقى وصل الخزانة بمكتبة الجامع بحاجة إلى قيود تملك."
+      },
+      {
+        "kind": "record",
+        "source": "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934",
+        "info": "تسمي صفحة عنوان الجزء الثالث محمد خالد الأتاسي مؤلفًا وتثبت إتمام ابنه محمد طاهر ما فات المؤلف نشره. وتؤرخ طباعة الجزء إلى ١٩٣٤."
+      },
+      {
+        "kind": "record",
+        "source": "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911",
+        "info": "يذكر محمد كرد علي وصفي أفندي الأتاسي في خبر زيارة قرية بجوار بحيرة قدس. يبقى تعيين القرية بلفظها الحديث وحدودها قيد التحقيق."
       }
     ],
     "articles": [
@@ -1242,7 +1279,10 @@
       "homs-1912-election-hasim-zayn-and-hasim-atassi",
       "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
       "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s",
-      "muhyiddin-droubi-homs-water-electricity-committee-1927"
+      "muhyiddin-droubi-homs-water-electricity-committee-1927",
+      "homs-atassi-jamali-damawi-sibai-house-libraries-1914",
+      "homs-sharh-majalla-atassi-volume-three-print-1934",
+      "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911"
     ],
     "see": []
   }

@@ -3001,5 +3001,79 @@
     "article": "hassia-textile-sewer-line-industrial-treatment-plant-2021",
     "question": "hassia-textile-sewer-line-industrial-treatment-plant-2021-evidence",
     "description": "يذكر الخبر خط صرف مستقلًا يجمع المنصرفات النسيجية والهندسية والكيميائية."
+  },
+  {
+    "id": "homs-newspaper-first-issue-catalogue-1909-11-13",
+    "title": "صدور جريدة حمص بحسب فهرس الدوريات",
+    "date": "١٣ تشرين الثاني ١٩٠٩",
+    "sort": 1909,
+    "precision": "day",
+    "iso": "1909-11-13",
+    "period": "ottoman",
+    "axis": "administration",
+    "topic": "تعيين تاريخ الصدور وأسماء التحرير والخطوة التي تقود إلى الأعداد المحفوظة",
+    "source": "project-jaraid-hums-first-issue-1909-11-13-editors",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-newspaper-1909-issue-date-editors-harvard-clue",
+    "question": "homs-newspaper-1909-issue-date-editors-harvard-clue-evidence",
+    "description": "يؤرخ الفهرس بدء الصدور ويشير إلى نسخ قليلة محفوظة."
+  },
+  {
+    "id": "homs-manaqib-title-printing-1910",
+    "title": "طباعة المناقب الإبراهيمية في حمص",
+    "date": "١٩١٠",
+    "sort": 1910,
+    "precision": "year",
+    "period": "ottoman",
+    "axis": "trade",
+    "topic": "قراءة صفحة الطبع والبيع وبيان ملحق النسخة",
+    "source": "aco-manaqib-ibrahimiyya-homs-matbaat-1910-title-page",
+    "where": "مطبعة حمص في شاهد طباعة سنة ١٩١٠",
+    "places": [
+      "homs-1910-printing-house-book-trade"
+    ],
+    "article": "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
+    "question": "homs-1910-manaqib-book-imprint-bookseller-and-appendix-evidence",
+    "description": "تعيّن صفحة العنوان المطبعة وسنة الصدور وتذكر محل البيع."
+  },
+  {
+    "id": "homs-orthodox-library-atallah-count-1923",
+    "title": "عدد مجلدات مكتبة المطرانية في سنة وفاة عطا الله",
+    "date": "١٩٢٣",
+    "sort": 1923,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "institutions",
+    "topic": "قراءة عدد المجلدات في وقتين وتعيين أثر العمل في المكتبة",
+    "source": "aco-tarazi-homs-orthodox-library-atallah-1600-in-1923",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-orthodox-library-atallah-volumes-1914-1923",
+    "question": "homs-orthodox-library-atallah-volumes-1914-1923-evidence",
+    "description": "يورد وصف طرازي ١٦٠٠ مجلد في هذه السنة."
+  },
+  {
+    "id": "homs-soah-reading-room-announcement-2022-02-22",
+    "title": "إعلان إتاحة مخطوطات أبرشية حمص السريانية",
+    "date": "٢٢ شباط ٢٠٢٢",
+    "sort": 2022,
+    "precision": "day",
+    "iso": "2022-02-22",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "مقابلة عدد المشروع ومواد إعلان الإتاحة وتقدير الوصف المبكر",
+    "source": "hmml-announcement-soah-380-reading-room-feb2022",
+    "where": "كاتدرائية أم الزنار",
+    "places": [
+      "homs-umm-zunnar-cathedral"
+    ],
+    "article": "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022",
+    "question": "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022-evidence",
+    "description": "يذكر إعلان مكتبة هيل ٣٨٠ مادة عند نشر الخبر."
   }
 ]

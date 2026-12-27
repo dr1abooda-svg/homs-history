@@ -1,6 +1,46 @@
 {
   "visuals": [
     {
+      "id": "qattina-taqwim-paris-1840-page45",
+      "title": "صفحة قياس سدّ بحيرة حمص في تقويم البلدان",
+      "date": "١٨٤٠ للطبعة",
+      "period": "ottoman",
+      "source": "aco-abulfida-taqwim-paris-1840-lake-qadas-dam-page45",
+      "place": "lake-qattina",
+      "article": "qattina-dam-abulfida-1287-cubits-and-two-towers",
+      "kind": "صورة صفحة من مطبوع",
+      "note": "ص ٤٥ من طبعة باريس. ترد فقرة بحيرة قدس في وسط الصفحة مع طول السد وعرضه وذكر البرجين.",
+      "image": {
+        "path": "assets/qattina-taqwim-paris-1840-page45.webp",
+        "width": 961,
+        "height": 1327,
+        "alt": "ص ٤٥ من طبعة باريس. ترد فقرة بحيرة قدس في وسط الصفحة مع طول السد وعرضه وذكر البرجين.",
+        "credit": "الأرشيف الوطني لدولة الإمارات، نسخة uaena_aco000097، المجموعات العربية على الإنترنت. صورة الصفحة من مجموعة الملكية العامة.",
+        "creditUrl": "https://mc.dlib.nyu.edu/files/books/uaena_aco000097/uaena_aco000097_lo.pdf#page=48",
+        "licenseUrl": "https://aco.dlib.nyu.edu/about"
+      }
+    },
+    {
+      "id": "homs-manaqib-1910-title-aub",
+      "title": "صفحة طباعة المناقب الإبراهيمية في حمص",
+      "date": "١٩١٠",
+      "period": "ottoman",
+      "source": "aco-manaqib-ibrahimiyya-homs-matbaat-1910-title-page",
+      "place": "homs-1910-printing-house-book-trade",
+      "article": "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
+      "kind": "صورة صفحة من مطبوع",
+      "note": "صفحة مصفرة داخل إطار مطبوع. في أسفلها بيان طبع الكتاب في مطبعة حمص سنة ١٩١٠، وفوقه خانة محل البيع.",
+      "image": {
+        "path": "assets/homs-manaqib-1910-title-aub.webp",
+        "width": 1010,
+        "height": 1307,
+        "alt": "صفحة مصفرة داخل إطار مطبوع. في أسفلها بيان طبع الكتاب في مطبعة حمص سنة ١٩١٠، وفوقه خانة محل البيع.",
+        "credit": "الجامعة الأميركية في بيروت، نسخة aub_aco001262، المجموعات العربية على الإنترنت. صورة الصفحة من مجموعة الملكية العامة.",
+        "creditUrl": "https://mc.dlib.nyu.edu/files/books/aub_aco001262/aub_aco001262_lo.pdf#page=5",
+        "licenseUrl": "https://aco.dlib.nyu.edu/about"
+      }
+    },
+    {
       "id": "homs-head-cloth-tmc-t86-0359",
       "title": "غطاء رأس حمصي من مجموعة متحف النسيج الكندي",
       "date": "١٩٢٠–١٩٦٠",

@@ -1050,7 +1050,8 @@
       "sami-misbah-droubi-siblings-ghazi-spelling-and-roster",
       "droubi-bayyat-dictation-and-translation-household-work",
       "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
-      "sami-droubi-dib-collected-editions-talia-and-wahda-beirut"
+      "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
+      "sami-droubi-korolenko-blind-musician-damascus-moscow"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -1073,7 +1074,9 @@
       "qnl-mohammad-dib-alhariq-sami-droubi-jamil-saliba-1961",
       "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
       "asjp-dib-droubi-talia-beirut-1967-bibliography",
-      "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table"
+      "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table",
+      "bnt-korolenko-blind-musician-sami-droubi-damascus-1458170",
+      "rsl-korolenko-blind-musician-sami-droubi-progress-1980"
     ],
     "events": [
       "droubi-translation-loom-1961",
@@ -1278,7 +1281,9 @@
     "aliases": [
       "غياث الاخرس",
       "Ghayath Al Akhras",
-      "Ghayath Al Akhrass"
+      "Ghayath Al Akhrass",
+      "Ghiyath Al Akhras",
+      "Ghayath Akhras"
     ],
     "period": "modern",
     "summary": "ولد في حمص سنة ١٩٣٧ بحسب سجلَّي دلول وألف نون، وحفظت مؤسسة دلول عملين من الحفر الطباعي مؤرخين إلى ١٩٦٥. ويؤرخ فهرس أتاسي معرضه إلى ٤ تشرين الأول ١٩٩٣.",
@@ -1306,7 +1311,9 @@
       "alwatan-ghayath-akhras-visual-arts-interview-2016",
       "atassi-syrian-art-education-ghayath-faculty-context",
       "syrian-book-ghassan-sibai-1954-akhras-circle",
-      "atassi-hammad-archive-akhras-with-students-1973"
+      "atassi-hammad-archive-akhras-with-students-1973",
+      "daf-arab-art-authority-ghayath-akhras-000134-merged-000589",
+      "masa-archive-atassi-gallery-ghayath-akhras-criticism-debates-finding-aid"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1320,7 +1327,8 @@
       "ghayath-akhras-national-visual-arts-center",
       "ghayath-akhras-cairo-and-return-to-art-faculty",
       "ghayath-akhras-ghassan-sibai-early-homs-circle",
-      "ghayath-akhras-national-museum-student-exhibition-1973"
+      "ghayath-akhras-national-museum-student-exhibition-1973",
+      "ghayath-akhras-authority-name-variants-and-archive-catalogue"
     ],
     "places": [
       "homs",
@@ -2730,6 +2738,120 @@
     "events": [
       "homs-hatta-union-formation-1947"
     ],
+    "links": []
+  },
+  {
+    "id": "nemesius-of-emesa-de-natura-hominis",
+    "name": "نيميسيوس أسقف إيميسا",
+    "aliases": [
+      "نيميسيوس الحمصي"
+    ],
+    "type": "شخص",
+    "period": "late-antique",
+    "summary": "يحمل مطلع المخطوط اليوناني اسم نيميسيوس وصفته أسقفًا لإيميسا، ويقابله قيد النص اللاتيني باسم المؤلف.",
+    "relation": "يُطلب قيد تملّك أو نسخ لتعيين طريق كل شاهد قبل خزانته الحالية.",
+    "articles": [
+      "emesa-nemesius-on-human-nature-vatican-and-cotton-witnesses"
+    ],
+    "refs": [
+      "heidelberg-bav-pal-gr370-nemesius-1v-59r",
+      "britishlibrary-cotton-galba-e-iv-nemesius-205r-214r"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "dawid-puniqoyo-syriac-author",
+    "name": "داود الحمصي",
+    "aliases": [
+      "Dawid Puniqoyo"
+    ],
+    "type": "شخص",
+    "period": "medieval",
+    "summary": "يصل المدخل السرياني نسبته بإقامته في حمص، ويعين فهرس دير مار مرقس ورقة من نصه في حساب الزمن الكتابي.",
+    "relation": "تُراجع نسخ النص وسجلاتها لتمييز تاريخ التأليف من تاريخ المخطوط المفهرس.",
+    "articles": [
+      "dawid-homsi-puniqoyo-chronology-smmj-00132"
+    ],
+    "refs": [
+      "gedsh-dawid-puniqoyo-homs-pen-name-syriac-writings",
+      "syriac-smmj-00132-dawid-puniqoyo-chronology-192v"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "basilios-homs-sadad-harclean-1492",
+    "name": "باسيلوس، أسقف حمص وصدد",
+    "aliases": [
+      "Basilios"
+    ],
+    "type": "شخص",
+    "period": "medieval",
+    "summary": "يسمي وصف مكولوم باسيلوس في خبر نسخ كتاب قراءات مؤرخ إلى ١٤٩٢–١٤٩٣.",
+    "relation": "يحتاج تعيين موضع النسخ وصيغة اسمه إلى مقابلة الحرد.",
+    "articles": [
+      "homs-sadad-basilios-harclean-lectionary-1492-1493"
+    ],
+    "refs": [
+      "hmml-mccollum-homs-syrian-orthodox-manuscripts-fall-2012"
+    ],
+    "places": [
+      "homs",
+      "sadad"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "muhammad-khalid-atassi-majalla",
+    "name": "محمد خالد الأتاسي",
+    "aliases": [
+      "خالد الأتاسي"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "تضعه صفحة عنوان الجزء الثالث من شرح المجلّة في موضع المؤلف.",
+    "relation": "تُقابل مقدمة الأجزاء بآخر ما حرره المؤلف قبل إتمام ابنه ما بقي.",
+    "articles": [
+      "homs-sharh-majalla-atassi-volume-three-print-1934"
+    ],
+    "refs": [
+      "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "muhammad-tahir-atassi-majalla",
+    "name": "محمد طاهر الأتاسي",
+    "aliases": [
+      "طاهر الأتاسي"
+    ],
+    "type": "شخص",
+    "period": "mandate",
+    "summary": "تسميه صفحة عنوان الجزء الثالث من شرح المجلّة وتبين إتمامه نشر مواد من عمل والده.",
+    "relation": "تحتاج بداية المواد التي أتم شرحها إلى مقابلة مقدمات الأجزاء.",
+    "articles": [
+      "homs-sharh-majalla-atassi-volume-three-print-1934"
+    ],
+    "refs": [
+      "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934",
+      "aco-atassi-majalla-homs-volumes-1349-1356"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
     "links": []
   }
 ]

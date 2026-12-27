@@ -2874,6 +2874,48 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-korolenko-damascus-dar-alyaqaza-185-pages",
+      "section": "history",
+      "profile": "sami-misbah-droubi",
+      "text": "تثبت بطاقة تونس اسم سامي الدروبي في ترجمة «الموسيقي الأعمى»، ودار اليقظة في دمشق و١٨٥ صفحة. لا تعيّن البطاقة سنة الطبع.",
+      "refs": [
+        "bnt-korolenko-blind-musician-sami-droubi-damascus-1458170"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل البطاقتان بنسختي الكتاب وصفحتي العنوان وبيان الرسام وجدول محتويات كل طبعة.",
+        "question": "sami-droubi-korolenko-blind-musician-damascus-moscow-evidence",
+        "witnesses": [
+          {
+            "source": "bnt-korolenko-blind-musician-sami-droubi-damascus-1458170",
+            "type": "text",
+            "locator": "حقول دار النشر والوصف المادي والمدخل الثانوي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-korolenko-moscow-progress-1980-bassov",
+      "section": "history",
+      "profile": "sami-misbah-droubi",
+      "text": "يذكر فهرس مكتبة الدولة الروسية طبعة دار التقدم في موسكو سنة ١٩٨٠ بترجمة سامي الدروبي ورسوم باسوف في ٢٢٢ صفحة.",
+      "refs": [
+        "rsl-korolenko-blind-musician-sami-droubi-progress-1980"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل البطاقتان بنسختي الكتاب وصفحتي العنوان وبيان الرسام وجدول محتويات كل طبعة.",
+        "question": "sami-droubi-korolenko-blind-musician-damascus-moscow-evidence",
+        "witnesses": [
+          {
+            "source": "rsl-korolenko-blind-musician-sami-droubi-progress-1980",
+            "type": "text",
+            "locator": "البيان الموازي بالروسية والعربية وحقول المترجم والرسام والناشر"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -4942,6 +4984,54 @@
           }
         ]
       }
+    },
+    {
+      "id": "akhras-ghayath-aaf-name-records-000134-and-000589",
+      "section": "history",
+      "profile": "ghayath-akhras",
+      "text": "يضع ملف الاستناد للفن العربي الاسم «غياث الأخرس» في DAF-A-000134 ويذكر ضم المدخل السابق DAF-A-000589.",
+      "refs": [
+        "daf-arab-art-authority-ghayath-akhras-000134-merged-000589"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل صيغ الاستناد ببطاقات المعارض المتاحة وقوائم المشاركين وبيانات حفظ القصاصات.",
+        "question": "ghayath-akhras-authority-name-variants-and-archive-catalogue-evidence",
+        "witnesses": [
+          {
+            "source": "daf-arab-art-authority-ghayath-akhras-000134-merged-000589",
+            "type": "text",
+            "locator": "المعرّف DAF-A-000134، مدخل الاسم المفضل بالعربية وبيان Ghiyath Al Akhras"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-ghayath-atassi-gallery-finding-aid-and-press-clip",
+      "section": "history",
+      "profile": "ghayath-akhras",
+      "text": "يسمي دليل أوراق غاليري أتاسي غياث الأخرس بين المتحدثين في ندوتين. ويحتاج تعيين إحدى قصاصات التغطية إلى التعرف على الصحيفة التي نشرتها.",
+      "refs": [
+        "masa-archive-atassi-gallery-ghayath-akhras-criticism-debates-finding-aid",
+        "daf-arab-art-authority-ghayath-akhras-000134-merged-000589"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل صيغ الاستناد ببطاقات المعارض المتاحة وقوائم المشاركين وبيانات حفظ القصاصات.",
+        "question": "ghayath-akhras-authority-name-variants-and-archive-catalogue-evidence",
+        "witnesses": [
+          {
+            "source": "masa-archive-atassi-gallery-ghayath-akhras-criticism-debates-finding-aid",
+            "type": "text",
+            "locator": "فقرات ندوة معرض غياث الأخرس والندوة المصاحبة لمعرض عبد الله مراد"
+          },
+          {
+            "source": "daf-arab-art-authority-ghayath-akhras-000134-merged-000589",
+            "type": "text",
+            "locator": "المعرّف DAF-A-000134، مدخل الاسم المفضل بالعربية وبيان Ghiyath Al Akhras"
+          }
+        ]
+      }
     }
   ],
   "family-atassi": [
@@ -5200,6 +5290,73 @@
             "source": "anton-tripoli-biography",
             "type": "text",
             "locator": "أقسام رئاسة الغرفة وجريدة حمص والحكومة المؤقتة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-private-library-zaydan-april1914-thousand-volumes",
+      "section": "places",
+      "text": "يعطي جرجي زيدان نحو ألف مجلد لخزانة الأتاسي في وصفه المبني على خبر صحفي من نيسان ١٩١٤. يبقى وصل الخزانة بمكتبة الجامع بحاجة إلى قيود تملك.",
+      "refs": [
+        "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع سجلات الوقف والجرد وأختام نسخ محفوظة، ويُثبت رقم المجلد والورقة والصاحب.",
+        "question": "homs-atassi-jamali-damawi-sibai-house-libraries-1914-evidence",
+        "witnesses": [
+          {
+            "source": "hindawi-zaydan-homs-public-and-private-libraries-cites-april-1914",
+            "type": "text",
+            "locator": "باب «المكاتب أو خزائن الكتب»، فقرة «مكاتب حمص»"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-khalid-tahir-homs-sharh-majalla-1934-title-page",
+      "section": "history",
+      "profile": "muhammad-tahir-atassi-majalla",
+      "text": "تسمي صفحة عنوان الجزء الثالث محمد خالد الأتاسي مؤلفًا وتثبت إتمام ابنه محمد طاهر ما فات المؤلف نشره. وتؤرخ طباعة الجزء إلى ١٩٣٤.",
+      "refs": [
+        "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934",
+        "aco-atassi-majalla-homs-volumes-1349-1356"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُقابل مقدمات الأجزاء وصفحات ختمها وتُفحص إحالات الناشر إلى أوراق المؤلف.",
+        "question": "homs-sharh-majalla-atassi-volume-three-print-1934-evidence",
+        "witnesses": [
+          {
+            "source": "aco-atassi-sharh-almajalla-v3-tahir-continuation-1934",
+            "type": "original",
+            "locator": "ص ٥ الرقمية، اسم محمد خالد الأتاسي وبيان إتمام محمد طاهر وموضع الطبع"
+          },
+          {
+            "source": "aco-atassi-majalla-homs-volumes-1349-1356",
+            "type": "text",
+            "locator": "مدخل شرح المجلة وأجزاء ١–٢ و٣ و٤ وبيان مطبعة حمص"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-wasfi-kurd-ali-qadas-lake-1911-visit",
+      "section": "places",
+      "text": "يذكر محمد كرد علي وصفي أفندي الأتاسي في خبر زيارة قرية بجوار بحيرة قدس. يبقى تعيين القرية بلفظها الحديث وحدودها قيد التحقيق.",
+      "refs": [
+        "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل صورة النص المطبوع بخريطة القرى ودفتر العقارات، ثم يضبط خط الوصول وموضع الوصف.",
+        "question": "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911-evidence",
+        "witnesses": [
+          {
+            "source": "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911",
+            "type": "text",
+            "locator": "ص ٧٥٨–٧٥٩، عنوان «يوم في بحيرة قدس» والفقرات التالية"
           }
         ]
       }
