@@ -134,7 +134,11 @@
       "muhammad-ali-rihla-homs-railway-platform",
       "muhammad-ali-droubi-homs-tripoli-carriages-1910",
       "faris-atassi-muhammad-jundi-homs-municipal-works",
-      "syrmh-droubi-mirmiran-firman-muheeb-archive-1901"
+      "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
+      "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+      "hazouri-khalid-mosque-droubi-supervision-and-construction-periods",
+      "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71",
+      "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders"
     ],
     "places": [
       "homs",
@@ -158,7 +162,10 @@
       "abdulhamid-droubi-homs-tripoli-carriage-departure-1910",
       "abdulhamid-droubi-street-lamps-and-jundi-expansion",
       "homs-droubi-jundi-covered-market-renewal-stages",
-      "abdulhamid-droubi-mirmiran-firman-and-name-1901"
+      "abdulhamid-droubi-mirmiran-firman-and-name-1901",
+      "khalid-mosque-droubi-technical-roles-and-foundation-board",
+      "khalid-mosque-building-funding-sulayman-and-foundation",
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -2191,7 +2198,8 @@
     ],
     "events": [],
     "articles": [
-      "droubi-zayn-al-abidin-marriage-and-zaynab-name"
+      "droubi-zayn-al-abidin-marriage-and-zaynab-name",
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision"
     ],
     "links": [
       {
@@ -2214,14 +2222,16 @@
     "relation": "يسميه قيد هاشم أبًا، وتذكره ترجمة الأسرة في قيد الزواج من منيرة الدروبي.",
     "refs": [
       "kalipci-seyyid-hasim-parents-ottoman-personnel-record",
-      "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi"
+      "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+      "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders"
     ],
     "places": [
       "homs"
     ],
     "events": [],
     "articles": [
-      "droubi-zayn-al-abidin-marriage-and-zaynab-name"
+      "droubi-zayn-al-abidin-marriage-and-zaynab-name",
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision"
     ],
     "links": [
       {
@@ -2450,6 +2460,28 @@
     "articles": [
       "homs-najah-saati-pharmacy-and-red-crescent-dispensary",
       "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati"
+    ],
+    "links": []
+  },
+  {
+    "id": "mikhail-akhras-maronite-aleppo",
+    "name": "ميخائيل الأخرس، مطران حلب الماروني",
+    "aliases": [
+      "خليل الأخرس في خبر التسقيف",
+      "Michel Akras"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "يعين الفهرس الأسقفي حلب موضعًا لمولده ويؤرخ تسقيفه في ٨ آذار ١٩١٣. ويورد فردينان توتل خليلًا في القيد المؤرخ باليوم نفسه.",
+    "relation": "تتطلب صلة الاسم بفروع الأخرس في حمص وثيقة نسب أو قيدًا عائليًا يسمي الطرفين.",
+    "refs": [
+      "aco-aleppo-khalil-mikhail-akhras-ordination-and-church-page125",
+      "catholic-hierarchy-michel-akras-aleppo-ordination-1913"
+    ],
+    "places": [],
+    "events": [],
+    "articles": [
+      "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation"
     ],
     "links": []
   }

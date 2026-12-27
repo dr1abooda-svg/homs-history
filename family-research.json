@@ -2389,6 +2389,87 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-droubi-khalid-mosque-municipal-supervision",
+      "section": "history",
+      "profile": "abdulhamid-droubi",
+      "text": "تسمي قراءتا الحزوري والموسوعة عبد الحميد الدروبي مشرفًا على التشييد. وتسمّي الموسوعة علاء الدين عبد الله أولصون مهندسًا للجامع.",
+      "refs": [
+        "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+        "hazouri-khalid-mosque-droubi-supervision-and-construction-periods"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يُقابل نقش باب الحرم بمرسوم التكليف وملف هيئة الإنشاءات لتعيين صيغة كل دور وتاريخ مباشرته.",
+        "question": "khalid-mosque-droubi-technical-roles-and-foundation-board-evidence",
+        "witnesses": [
+          {
+            "source": "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+            "type": "text",
+            "locator": "فقرات الكتابتين على الضريح، واللوحة فوق باب الحرم، وتصميم البناء المتأخر"
+          },
+          {
+            "source": "hazouri-khalid-mosque-droubi-supervision-and-construction-periods",
+            "type": "text",
+            "locator": "فقرتا تكليف الإشراف وتاريخ الأروقة، ووصف القبة والأحمال"
+          }
+        ]
+      }
+    },
+    {
+      "id": "abdulhamid-droubi-khalid-mosque-expenses-witnesses",
+      "section": "history",
+      "profile": "abdulhamid-droubi",
+      "text": "تسند قراءة اللوح إلى عبد الحميد الدروبي الإشراف وتذكر هبة من ستة آلاف ليرة ذهبية. ويذكر محمد سليمان في رواية سماعية اثني عشر ألف جنيه عثماني للكلفة. يبقى دفتر النفقات مطلوبًا لمطابقة النقد وحجم النفقة.",
+      "refs": [
+        "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+        "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُقابل أسماء الهيئة في الوثائق المنشورة بنسخة اللوح ودفتر الحساب إذا تيسر الوصول إليه.",
+        "question": "khalid-mosque-building-funding-sulayman-and-foundation-evidence",
+        "witnesses": [
+          {
+            "source": "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+            "type": "text",
+            "locator": "فقرات الكتابتين على الضريح، واللوحة فوق باب الحرم، وتصميم البناء المتأخر"
+          },
+          {
+            "source": "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71",
+            "type": "text",
+            "locator": "ص ٧١–٧٢ المطبوعة، ص ٧٥–٧٦ الرقمية؛ باب مسجد خالد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "said-zayn-abidin-munira-droubi-khalid-proposal-evidence",
+      "section": "branches",
+      "profile": "said-zayn-al-abidin-bazarbashi-istavroz",
+      "text": "تنسب رواية شيخاني إلى سعيد زين العابدين اقتراح بناء الجامع. وتذكر ترجمة ابنه زواج سعيد من منيرة بنت عبد الحميد الدروبي.",
+      "refs": [
+        "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
+        "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُبحث عن اسم الشيخ وصيغته العثمانية في فهارس المراسلات وتُقابل بالتسلسل البلدي المنشور.",
+        "question": "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision-evidence",
+        "witnesses": [
+          {
+            "source": "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
+            "type": "text",
+            "locator": "فقرتا فكرة التشييد والمواد والحرفيون"
+          },
+          {
+            "source": "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+            "type": "text",
+            "locator": "الفقرات الأولى بعد رأس الترجمة، ثم الفقرة الممهدة لقراءة العريضة"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -4106,6 +4187,33 @@
             "source": "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68",
             "type": "text",
             "locator": "ص ٥٩ و٦٨ المطبوعة، ص ٧٨ و٨٧ الرقميتان؛ اسم الأب وذكر الجد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "khalil-mikhail-akhras-aleppo-distinct-place-witnesses",
+      "section": "branches",
+      "profile": "mikhail-akhras-maronite-aleppo",
+      "text": "يتوافق تاريخ ٨ آذار ١٩١٣ بين قيد خليل الأخرس عند توتل وقيد ميخائيل في الفهرس الأسقفي. ويعين الفهرس حلب موضعًا للمولد. صلته بفروع الأسرة الحمصية موضع تحقيق.",
+      "refs": [
+        "aco-aleppo-khalil-mikhail-akhras-ordination-and-church-page125",
+        "catholic-hierarchy-michel-akras-aleppo-ordination-1913"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُقابل أسماء الحولية بسجل الأبرشية المارونية، وتبقى صلة الاسم بأسرة حمص مسألة مفتوحة.",
+        "question": "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation-evidence",
+        "witnesses": [
+          {
+            "source": "aco-aleppo-khalil-mikhail-akhras-ordination-and-church-page125",
+            "type": "text",
+            "locator": "ص ١٢٥ المطبوعة، ص ١٣٧ الرقمية، أسطر ٨ و١٣ آذار و٧ حزيران؛ الغلاف في ص ٩ الرقمية"
+          },
+          {
+            "source": "catholic-hierarchy-michel-akras-aleppo-ordination-1913",
+            "type": "text",
+            "locator": "جدول Events، خانة Birth Place، وإحالة Les Ordinations Épiscopales لسنة ١٩١٣، الرقم ١٤"
           }
         ]
       }

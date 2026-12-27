@@ -1110,7 +1110,20 @@
       "homs-khalid-northern-suburb-ottoman",
       "homs-aerial-1933-ifpo-21535",
       "homs-old-clock-nuri-khalid-public-axis-2026",
-      "homs-mujahidiya-ditch-levy-and-waqf-decree"
+      "homs-mujahidiya-ditch-levy-and-waqf-decree",
+      "khalid-mosque-baybars-664-wooden-inscriptions",
+      "khalid-mosque-droubi-technical-roles-and-foundation-board",
+      "khalid-shrine-ashraf-khalil-nasir-panels",
+      "khalid-mosque-woodwork-1952-1953-preservation-report",
+      "khalid-mosque-building-funding-sulayman-and-foundation",
+      "khalid-mosque-2018-conservation-site-and-photos",
+      "khalid-mosque-syria-postage-1957-and-1968",
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
+      "khalid-mosque-sibaai-cemetery-public-garden-decision",
+      "khalid-mosque-roof-tiles-and-building-stone-supply",
+      "khalid-mosque-sulayman-photo-northern-street-boundary",
+      "khalid-cenotaph-measured-fabric-and-temporary-base",
+      "homs-khamis-al-mashayikh-khalid-mosque-city-custom"
     ],
     "sources": [
       "matson-mosque",
@@ -1122,14 +1135,40 @@
       "kassouha-homs-expansion-maps",
       "sana-homs-old-clock-public-space-and-waste-plan",
       "ejars-homs-mamluk-inscriptions-irrigation-waqf",
-      "bibalex-homs-mamluk-decrees-catalogue-1870"
+      "bibalex-homs-mamluk-decrees-catalogue-1870",
+      "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork",
+      "troadec-baybars-homs-double-cenotaph-inscription-664",
+      "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+      "hazouri-khalid-mosque-droubi-supervision-and-construction-periods",
+      "icma-alnassan-khalid-mosque-restoration-figures-06-08",
+      "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71",
+      "icomos-abdulac-may2018-homs-three-places-field-visit",
+      "asor-khalid-mosque-heritage-response-18-0148",
+      "syrmh-syria-1957-khalid-homs-definitive-stamps",
+      "scroll-syria-1968-homs-mosque-postage-60-piastres",
+      "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
+      "icma-alnassan-khalid-mosque-al-sibaai-cemetery-to-garden",
+      "sana-homs-khamis-al-mashayikh-heritage-revival"
     ],
     "questions": [
       "mosque-dating",
       "homs-khalid-northern-suburb-ottoman-evidence",
       "homs-aerial-1933-ifpo-21535-evidence",
       "homs-old-clock-nuri-khalid-public-axis-2026-evidence",
-      "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence"
+      "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence",
+      "khalid-mosque-baybars-664-wooden-inscriptions-evidence",
+      "khalid-mosque-droubi-technical-roles-and-foundation-board-evidence",
+      "khalid-shrine-ashraf-khalil-nasir-panels-evidence",
+      "khalid-mosque-woodwork-1952-1953-preservation-report-evidence",
+      "khalid-mosque-building-funding-sulayman-and-foundation-evidence",
+      "khalid-mosque-2018-conservation-site-and-photos-evidence",
+      "khalid-mosque-syria-postage-1957-and-1968-evidence",
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision-evidence",
+      "khalid-mosque-sibaai-cemetery-public-garden-decision-evidence",
+      "khalid-mosque-roof-tiles-and-building-stone-supply-evidence",
+      "khalid-mosque-sulayman-photo-northern-street-boundary-evidence",
+      "khalid-cenotaph-measured-fabric-and-temporary-base-evidence",
+      "homs-khamis-al-mashayikh-khalid-mosque-city-custom-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1385,7 +1424,10 @@
       "homs-scorpion-stone-and-dome-folklore",
       "homs-yuhanna-church-quarter-half-in-sources",
       "homs-awqaf-new-building-1954-tender-news",
-      "homs-droubi-jundi-covered-market-renewal-stages"
+      "homs-droubi-jundi-covered-market-renewal-stages",
+      "nuri-homs-west-side-market-expansion-photo-1950s",
+      "nuri-homs-2014-riwaq-east-photo-and-2018-repair",
+      "nuri-homs-ibn-battuta-pool-and-well-records"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -1422,7 +1464,11 @@
       "yaqut-hims-white-stone-scorpion-account",
       "baladhuri-hims-yuhanna-and-city-compact",
       "fajr-467-homs-advertisements",
-      "faris-atassi-muhammad-jundi-homs-municipal-works"
+      "faris-atassi-muhammad-jundi-homs-municipal-works",
+      "syrmh-khalid-muadh-nuri-west-gate-1950s-caption",
+      "sha-amer-sibai-nuri-courtyard-east-view-69574",
+      "icomos-abdulac-may2018-homs-three-places-field-visit",
+      "homs-ibn-battuta-rihla-part-one-mosque-pool"
     ],
     "questions": [
       "nuri-camera-sites",
@@ -1446,7 +1492,10 @@
       "homs-scorpion-stone-and-dome-folklore-evidence",
       "homs-yuhanna-church-quarter-half-in-sources-evidence",
       "homs-awqaf-new-building-1954-tender-news-evidence",
-      "homs-droubi-jundi-covered-market-renewal-stages-evidence"
+      "homs-droubi-jundi-covered-market-renewal-stages-evidence",
+      "nuri-homs-west-side-market-expansion-photo-1950s-evidence",
+      "nuri-homs-2014-riwaq-east-photo-and-2018-repair-evidence",
+      "nuri-homs-ibn-battuta-pool-and-well-records-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -2208,13 +2257,36 @@
     "description": "يورد تاريخ المطرانية تجديد الكنيسة سنة ١٨٥٢ وفتح المذبح في ١٩٥٣.",
     "precision": "تعيين نصي بالكاتدرائية؛ تبقى مراحل الأجزاء المعمارية قيد التحقيق.",
     "articles": [
-      "homs-umm-zunnar-1852-1953-records"
+      "homs-umm-zunnar-1852-1953-records",
+      "umm-al-zunnar-1953-discovery-and-antiquities-report",
+      "umm-al-zunnar-volume-bell-dome-and-basalt-floor",
+      "ephrem-barsoum-1953-manuscript-and-published-works",
+      "umm-al-zunnar-well-altar-side-black-stone",
+      "umm-al-zunnar-2022-shrine-next-to-cathedral-plan",
+      "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
+      "umm-al-zunnar-restoration-committee-three-churches",
+      "umm-al-zunnar-evening-prayer-and-visitation-august-2022"
     ],
     "sources": [
-      "homs-syriac-umm-zunnar-record"
+      "homs-syriac-umm-zunnar-record",
+      "dss-umm-zunnar-1959-encyclical-april-july-and-august",
+      "almayadeen-zakkour-umm-zunnar-building-bell-pavement-1852-1904",
+      "dss-barsoum-1953-homs-bibliography-and-manuscript-reading",
+      "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+      "syrpatriarchate-homs-new-zunoro-shrine-dedication-2022-08-14",
+      "syrpatriarchate-homs-1933-damascus-1959-seat-history",
+      "icomos-abdulac-may2018-homs-three-places-field-visit"
     ],
     "questions": [
-      "homs-umm-zunnar-1852-1953-records-evidence"
+      "homs-umm-zunnar-1852-1953-records-evidence",
+      "umm-al-zunnar-1953-discovery-and-antiquities-report-evidence",
+      "umm-al-zunnar-volume-bell-dome-and-basalt-floor-evidence",
+      "ephrem-barsoum-1953-manuscript-and-published-works-evidence",
+      "umm-al-zunnar-well-altar-side-black-stone-evidence",
+      "umm-al-zunnar-2022-shrine-next-to-cathedral-plan-evidence",
+      "syriac-patriarchal-seat-homs-1933-to-damascus-1959-evidence",
+      "umm-al-zunnar-restoration-committee-three-churches-evidence",
+      "umm-al-zunnar-evening-prayer-and-visitation-august-2022-evidence"
     ],
     "area": "city",
     "lat": null,

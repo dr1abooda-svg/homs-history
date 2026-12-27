@@ -2661,5 +2661,81 @@
     "article": "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983",
     "question": "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983-evidence",
     "description": "يصف قيد اليوميات السفر قبيل موعد الاحتفال الذي سمّته الدعوة."
+  },
+  {
+    "id": "khalid-mosque-wood-observation-february-1952",
+    "title": "معاينة أخشاب مقام خالد",
+    "date": "٥ شباط ١٩٥٢",
+    "iso": "1952-02-05",
+    "sort": 1952,
+    "precision": "day",
+    "period": "modern",
+    "axis": "services",
+    "topic": "تتبع الانتقال من معاينة الأخشاب إلى صيانة المنبر",
+    "source": "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork",
+    "where": "جامع خالد بن الوليد",
+    "places": [
+      "khalid-mosque"
+    ],
+    "article": "khalid-mosque-woodwork-1952-1953-preservation-report",
+    "question": "khalid-mosque-woodwork-1952-1953-preservation-report-evidence",
+    "description": "يذكر العش تاريخ تقرير رائف الحافظ وشفيق الإمام عن المعاينة."
+  },
+  {
+    "id": "khalid-mosque-asor-november-2018",
+    "title": "سجل صور ترميم جامع خالد في تشرين الثاني",
+    "date": "٢٠ تشرين الثاني ٢٠١٨",
+    "iso": "2018-11-20",
+    "sort": 2018,
+    "precision": "day",
+    "period": "recent",
+    "axis": "services",
+    "topic": "تعيين تاريخ المشاهدة الفنية وتاريخ سجل الصور",
+    "source": "asor-khalid-mosque-heritage-response-18-0148",
+    "where": "جامع خالد بن الوليد",
+    "places": [
+      "khalid-mosque"
+    ],
+    "article": "khalid-mosque-2018-conservation-site-and-photos",
+    "question": "khalid-mosque-2018-conservation-site-and-photos-evidence",
+    "description": "يحمل ملحق ASOR هذا التاريخ في سجل المتابعة 18-0148."
+  },
+  {
+    "id": "umm-al-zunnar-new-shrine-august-2022",
+    "title": "تدشين مقام الزنار الجديد في حمص",
+    "date": "١٤ آب ٢٠٢٢",
+    "iso": "2022-08-14",
+    "sort": 2022,
+    "precision": "day",
+    "period": "recent",
+    "axis": "daily",
+    "topic": "تعيين الممارسة الموثقة في يوم التدشين وما تلاه",
+    "source": "syrpatriarchate-homs-new-zunoro-shrine-dedication-2022-08-14",
+    "where": "كاتدرائية أم الزنار والمقام المجاور",
+    "places": [
+      "homs-umm-zunnar-cathedral"
+    ],
+    "article": "umm-al-zunnar-evening-prayer-and-visitation-august-2022",
+    "question": "umm-al-zunnar-evening-prayer-and-visitation-august-2022-evidence",
+    "description": "يؤرخ الخبر الكنسي صلاة المساء وتدشين المقام في اليوم نفسه."
+  },
+  {
+    "id": "homs-syriac-patriarchate-seat-1933",
+    "title": "انتقال مقر البطريركية السريانية إلى حمص",
+    "date": "١٩٣٣",
+    "iso": "1933",
+    "sort": 1933,
+    "precision": "year",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "ربط تاريخ انتقال المقر بشواهد العمل المؤسسي في حمص",
+    "source": "syrpatriarchate-homs-1933-damascus-1959-seat-history",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
+    "question": "syriac-patriarchal-seat-homs-1933-to-damascus-1959-evidence",
+    "description": "يحدد التاريخ المؤسسي عام انتقال المقر إلى المدينة."
   }
 ]

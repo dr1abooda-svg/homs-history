@@ -537,6 +537,21 @@
         "kind": "record",
         "source": "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
         "info": "يميز الوصف بين عقود المدخل وعقود شرفة الصالون في بيت عبد الحميد الدروبي."
+      },
+      {
+        "kind": "record",
+        "source": "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+        "info": "تسمي قراءتا الحزوري والموسوعة عبد الحميد الدروبي مشرفًا على التشييد. وتسمّي الموسوعة علاء الدين عبد الله أولصون مهندسًا للجامع."
+      },
+      {
+        "kind": "record",
+        "source": "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+        "info": "تسند قراءة اللوح إلى عبد الحميد الدروبي الإشراف وتذكر هبة من ستة آلاف ليرة ذهبية. ويذكر محمد سليمان في رواية سماعية اثني عشر ألف جنيه عثماني للكلفة. يبقى دفتر النفقات مطلوبًا لمطابقة النقد وحجم النفقة."
+      },
+      {
+        "kind": "record",
+        "source": "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
+        "info": "تنسب رواية شيخاني إلى سعيد زين العابدين اقتراح بناء الجامع. وتذكر ترجمة ابنه زواج سعيد من منيرة بنت عبد الحميد الدروبي."
       }
     ],
     "articles": [
@@ -609,7 +624,10 @@
       "subhiya-droubi-baria-husseini-two-family-records",
       "nusayba-qatay-droubi-widow-pension-and-family-name",
       "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha",
-      "bayt-albasha-droubi-portico-balcony-and-fabric"
+      "bayt-albasha-droubi-portico-balcony-and-fabric",
+      "khalid-mosque-droubi-technical-roles-and-foundation-board",
+      "khalid-mosque-building-funding-sulayman-and-foundation",
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision"
     ],
     "see": []
   },
@@ -1011,7 +1029,8 @@
       "shafiq-qariyat-akhras-and-jan-mirna-memoir-lineage",
       "damascus-mar-elian-homs-society-foundation-date-witnesses",
       "sami-and-shafiq-akhras-afc-roles-2004-2011-2013",
-      "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983"
+      "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983",
+      "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation"
     ],
     "see": []
   },

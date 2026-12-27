@@ -10,18 +10,49 @@
     "articles": [
       "mosque-photographs",
       "droubi-palace-and-municipality",
-      "khalid-mosque-works-panel"
+      "khalid-mosque-works-panel",
+      "khalid-mosque-baybars-664-wooden-inscriptions",
+      "khalid-mosque-droubi-technical-roles-and-foundation-board",
+      "khalid-shrine-ashraf-khalil-nasir-panels",
+      "khalid-mosque-woodwork-1952-1953-preservation-report",
+      "khalid-mosque-building-funding-sulayman-and-foundation",
+      "khalid-mosque-2018-conservation-site-and-photos",
+      "khalid-mosque-syria-postage-1957-and-1968",
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
+      "khalid-mosque-sibaai-cemetery-public-garden-decision",
+      "khalid-mosque-roof-tiles-and-building-stone-supply",
+      "khalid-mosque-sulayman-photo-northern-street-boundary",
+      "khalid-cenotaph-measured-fabric-and-temporary-base",
+      "homs-khamis-al-mashayikh-khalid-mosque-city-custom"
     ],
     "docs": [
       "matson-mosque",
       "sha-mosque",
-      "ottoman-khalid-works-panel-1903"
+      "ottoman-khalid-works-panel-1903",
+      "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork",
+      "troadec-baybars-homs-double-cenotaph-inscription-664",
+      "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+      "hazouri-khalid-mosque-droubi-supervision-and-construction-periods",
+      "icma-alnassan-khalid-mosque-restoration-figures-06-08",
+      "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71",
+      "icomos-abdulac-may2018-homs-three-places-field-visit",
+      "asor-khalid-mosque-heritage-response-18-0148",
+      "syrmh-syria-1957-khalid-homs-definitive-stamps",
+      "scroll-syria-1968-homs-mosque-postage-60-piastres",
+      "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
+      "icma-alnassan-khalid-mosque-al-sibaai-cemetery-to-garden",
+      "sana-homs-khamis-al-mashayikh-heritage-revival"
     ],
     "events": [
       "matson-mosque",
-      "bianquis-mosque"
+      "bianquis-mosque",
+      "khalid-mosque-wood-observation-february-1952",
+      "khalid-mosque-asor-november-2018"
     ],
-    "people": []
+    "people": [
+      "abdulhamid-droubi",
+      "said-zayn-al-abidin-bazarbashi-istavroz"
+    ]
   },
   {
     "id": "nuri-mosque",
@@ -35,7 +66,10 @@
       "nuri-entrance-market",
       "homs-yuhanna-church-quarter-half-in-sources",
       "homs-market-copper-figure-muqaddasi",
-      "homs-scorpion-stone-and-dome-folklore"
+      "homs-scorpion-stone-and-dome-folklore",
+      "nuri-homs-west-side-market-expansion-photo-1950s",
+      "nuri-homs-2014-riwaq-east-photo-and-2018-repair",
+      "nuri-homs-ibn-battuta-pool-and-well-records"
     ],
     "docs": [
       "sha-nuri-entry",
@@ -43,7 +77,11 @@
       "baladhuri-hims-yuhanna-and-city-compact",
       "muqaddasi-hims-citadel-rain-market-leiden",
       "umari-hims-urban-water-and-textiles",
-      "yaqut-hims-white-stone-scorpion-account"
+      "yaqut-hims-white-stone-scorpion-account",
+      "syrmh-khalid-muadh-nuri-west-gate-1950s-caption",
+      "sha-amer-sibai-nuri-courtyard-east-view-69574",
+      "icomos-abdulac-may2018-homs-three-places-field-visit",
+      "homs-ibn-battuta-rihla-part-one-mosque-pool"
     ],
     "events": [
       "nuri-door-image"
@@ -399,14 +437,31 @@
       "homs-umm-zunnar-cathedral"
     ],
     "articles": [
-      "homs-umm-zunnar-1852-1953-records"
+      "homs-umm-zunnar-1852-1953-records",
+      "umm-al-zunnar-1953-discovery-and-antiquities-report",
+      "umm-al-zunnar-volume-bell-dome-and-basalt-floor",
+      "ephrem-barsoum-1953-manuscript-and-published-works",
+      "umm-al-zunnar-well-altar-side-black-stone",
+      "umm-al-zunnar-2022-shrine-next-to-cathedral-plan",
+      "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
+      "umm-al-zunnar-restoration-committee-three-churches",
+      "umm-al-zunnar-evening-prayer-and-visitation-august-2022"
     ],
     "docs": [
-      "homs-syriac-umm-zunnar-record"
+      "homs-syriac-umm-zunnar-record",
+      "dss-umm-zunnar-1959-encyclical-april-july-and-august",
+      "almayadeen-zakkour-umm-zunnar-building-bell-pavement-1852-1904",
+      "dss-barsoum-1953-homs-bibliography-and-manuscript-reading",
+      "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+      "syrpatriarchate-homs-new-zunoro-shrine-dedication-2022-08-14",
+      "syrpatriarchate-homs-1933-damascus-1959-seat-history",
+      "icomos-abdulac-may2018-homs-three-places-field-visit"
     ],
     "people": [],
     "events": [
-      "umm-zunnar-altar-1953"
+      "umm-zunnar-altar-1953",
+      "umm-al-zunnar-new-shrine-august-2022",
+      "homs-syriac-patriarchate-seat-1933"
     ]
   },
   {

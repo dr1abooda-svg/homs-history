@@ -1243,5 +1243,65 @@
     },
     "synthesis": "يسبق القيدان ويتلوان ورود الاسم في دليل البيان سنة ٢٠١١. ويحتاج تاريخ الانتقال بين المنصبين إلى إعلان أو تقرير مؤرخ.",
     "followup": "sami-and-shafiq-akhras-afc-roles-2004-2011-2013-evidence"
+  },
+  {
+    "id": "khalid-mosque-two-baybars-wood-inscriptions",
+    "title": "موضع نقشَي بيبرس على خشب مقام خالد",
+    "question": "ما موضع الكتابتين على العنصر الخشبي وأين سجل فهرسته التاريخية؟",
+    "left": {
+      "source": "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork",
+      "finding": "يقيس العش لوح الباب المقوس ولوح جوار التابوت ويطبعهما في صورتين."
+    },
+    "right": {
+      "source": "troadec-baybars-homs-double-cenotaph-inscription-664",
+      "finding": "تقرأ ترواديك تاريخ ذي الحجة ٦٦٤هـ في سياق المرور بحمص."
+    },
+    "synthesis": "تفيد الأبعاد والصورتان في تعيين موضع كل نقش. ويبقى مسار زيارة بيبرس في الروايات موضوع مقابلة.",
+    "followup": "khalid-mosque-baybars-664-wooden-inscriptions-evidence"
+  },
+  {
+    "id": "droubi-khalid-mosque-oral-cost-and-foundation-tablet",
+    "title": "مبلغ إنشاء جامع خالد في رواية سماع وقراءة لوحة",
+    "question": "هل بقي دفتر يحمل مقبوضات هيئة إنشاء جامع خالد ومصروفاتها وأسماء المسؤولين؟",
+    "left": {
+      "source": "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71",
+      "finding": "ينقل الرحالة سماعًا مبلغ اثني عشر ألف جنيه عثماني للكلفة."
+    },
+    "right": {
+      "source": "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+      "finding": "تذكر قراءة اللوح ستة آلاف ليرة ذهبية. وتسمي عبد الحميد الدروبي مشرفًا."
+    },
+    "synthesis": "يحتاج الجمع بين الهبة المنقولة ومجموع الإنفاق إلى كشف حساب يضبط وحدة النقد ووظيفة كل مبلغ.",
+    "followup": "khalid-mosque-building-funding-sulayman-and-foundation-evidence"
+  },
+  {
+    "id": "akhras-aleppo-bkirki-ordination-same-date",
+    "title": "خليل وميخائيل الأخرس في شاهدَي تسقيف مطران حلب",
+    "question": "هل يسمي ملف تسقيف ميخائيل الأخرس والديه واسمَه قبل التسقيف؟",
+    "left": {
+      "source": "aco-aleppo-khalil-mikhail-akhras-ordination-and-church-page125",
+      "finding": "تطبع الحولية خليلًا في التسقيف وميخائيل عند الوصول إلى حلب."
+    },
+    "right": {
+      "source": "catholic-hierarchy-michel-akras-aleppo-ordination-1913",
+      "finding": "يسجل الفهرس تسقيف ميخائيل بتاريخ ٨ آذار ١٩١٣ ويعين حلب موضعًا للمولد."
+    },
+    "synthesis": "يقوي توافق اليوم والأبرشية مطابقة القيدين. وتُطلب أوراق التسقيف لضبط صيغتي الاسم واسم الوالدين.",
+    "followup": "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation-evidence"
+  },
+  {
+    "id": "homs-nuri-pool-and-well-in-two-periods",
+    "title": "ماء صحن النوري في رحلة وشرح صورة",
+    "question": "هل عُثر على مخطط أو صورة تبين البركة والميضأة والبئر وشبكة تغذيتها في صحن النوري؟",
+    "left": {
+      "source": "homs-ibn-battuta-rihla-part-one-mosque-pool",
+      "finding": "يعين ابن بطوطة البركة وسط الجامع."
+    },
+    "right": {
+      "source": "syrmh-khalid-muadh-nuri-west-gate-1950s-caption",
+      "finding": "يسمّي التعليق الميضأة وقبة البئر قرب الجانب الغربي."
+    },
+    "synthesis": "يحفظ لكل عنصر زمن وصفه والموضع الذي يسميه المصدر. ويُطلب رسم يوضح شبكة التغذية.",
+    "followup": "nuri-homs-ibn-battuta-pool-and-well-records-evidence"
   }
 ]
