@@ -2249,5 +2249,100 @@
     ],
     "article": "bab-hud-house-shams-al-din-memory-threshold",
     "question": "bab-hud-house-shams-al-din-memory-threshold-evidence"
+  },
+  {
+    "id": "homs-ffl-urban-map-may-1945",
+    "title": "ورقة حمص بمقياس ١:١٠٬٠٠٠",
+    "date": "أيار ١٩٤٥",
+    "iso": "1945-05",
+    "sort": 1945,
+    "precision": "month",
+    "period": "mandate",
+    "axis": "urban",
+    "topic": "معلمَان ثابتان في قراءة الامتداد العمراني",
+    "description": "يحمل مخطط المدينة تاريخ نشره ومقياسه، ويعطي أسماء المعالم.",
+    "source": "ifpo-gallica-homs-may-1945-city-plan-f1",
+    "where": "حمص",
+    "places": [
+      "citadel",
+      "homs-railway-platform-historical"
+    ],
+    "article": "homs-may-1945-station-and-citadel-on-same-map",
+    "question": "homs-may-1945-station-and-citadel-on-same-map-evidence"
+  },
+  {
+    "id": "homs-planning-duraffourd-file-1932-1934",
+    "title": "ملف اتفاقات بلدية حمص في مجموعة دورافور",
+    "date": "١٩٣٢–١٩٣٤",
+    "iso": "1932",
+    "sort": 1932,
+    "precision": "range",
+    "period": "mandate",
+    "axis": "administration",
+    "topic": "تعيين أنواع السجلات بين عمل البلدية وإنتاج خريطة عامة",
+    "description": "يؤرخ جرد المحفوظات لملف بلدية حمص ويعين مقياسي لوح التجميع وخريطة الضواحي.",
+    "source": "frmae-duraffourd-30-homs-improvement-contracts",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
+    "question": "homs-municipal-planning-contracts-1932-1934-and-1945-sheet-evidence",
+    "until": 1934
+  },
+  {
+    "id": "homs-khalidiya-reservoir-built-1933",
+    "title": "بناء خزان الخالدية بحسب دراسة نهضة حمص",
+    "date": "١٩٣٣",
+    "iso": "1933",
+    "sort": 1933,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "services",
+    "topic": "تأريخ مرفق تخزين الماء ضمن مراحل الخدمة البلدية",
+    "description": "تسجل الدراسة بناء خزان سعته ٢٥٠ مترًا مكعبًا.",
+    "source": "machreq-nahdat-homs-khalidiya-reservoir-and-evangelical-school",
+    "where": "الخالدية، حمص",
+    "places": [
+      "homs-khalidiya-1933-reservoir"
+    ],
+    "article": "homs-khalidiya-water-reservoir-1933-250-cubic-metres",
+    "question": "homs-khalidiya-water-reservoir-1933-250-cubic-metres-evidence"
+  },
+  {
+    "id": "homs-rawda-theatre-building-start-1925",
+    "title": "الشروع في بناء تياترو الروضة بحسب تاريخ الحديقة",
+    "date": "١٩٢٥",
+    "iso": "1925",
+    "sort": 1925,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "daily",
+    "topic": "تعيين موضع قاعة عروض وتوثيق استعمالها",
+    "description": "يذكر المصدر بدء البناء قرب الجانب الجنوبي الغربي من الحديقة.",
+    "source": "syrmh-homs-askariya-garden-municipality-theatre-1925",
+    "where": "حديقة العسكرية، حمص",
+    "places": [
+      "homs-ottoman-saraya"
+    ],
+    "article": "homs-rawda-theatre-askariya-public-evenings",
+    "question": "homs-rawda-theatre-askariya-public-evenings-evidence"
+  },
+  {
+    "id": "shafiq-akhras-arab-economist-weekly-1963",
+    "title": "بدء أسبوعية «الاقتصادي العربي» بحسب الشاهد المطبوع",
+    "date": "مطلع ١٩٦٣",
+    "iso": "1963",
+    "sort": 1963,
+    "precision": "year",
+    "period": "modern",
+    "axis": "people",
+    "topic": "تعيين ناشر دوري اقتصادي عبر شاهد مطبوع وفهرس مكتبي",
+    "description": "يذكر العرض صدور الأسبوعية العربية بإشراف صاحب الاسم شفيق الأخرس.",
+    "source": "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
+    "where": "سورية",
+    "places": [],
+    "article": "shafiq-akhras-economic-center-and-weekly-1963",
+    "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence"
   }
 ]

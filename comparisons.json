@@ -1003,5 +1003,50 @@
     },
     "synthesis": "تثبت الوثيقتان مرحلتين في خدمة المياه وتؤجلان تعيين انتظام الضخ إلى سجل التشغيل.",
     "followup": "tarin-old-well-failure-and-new-well-report-evidence"
+  },
+  {
+    "id": "homs-1945-map-and-sir-ed-danie-associated-image",
+    "title": "وجها التسجيل الرقمي في بطاقة خريطة حمص",
+    "question": "هل حفظ المخطط على ظهر ورقة سير الضنية الملغاة أم جمع الوجهين ترتيب التصوير؟",
+    "left": {
+      "source": "ifpo-gallica-homs-may-1945-city-plan-f1",
+      "finding": "يعرض الوجه الأول حمص سنة ١٩٤٥ بمقياس ١:١٠٬٠٠٠."
+    },
+    "right": {
+      "source": "ifpo-gallica-homs-1945-associated-sir-ed-danie-sheet",
+      "finding": "تحمل الصورة التالية عنوان سير الضنية ومقياس ١:٥٠٬٠٠٠ وعلامة الإلغاء."
+    },
+    "synthesis": "يُعيَّن الشاهد بوجه الورقة وعنوانه. وتتطلب علاقة الورقتين فحص النسخة المحفوظة.",
+    "followup": "homs-gallica-1945-two-views-different-maps-evidence"
+  },
+  {
+    "id": "homs-1930s-municipal-file-and-1945-geographic-map",
+    "title": "ملف بلدي للتوسعة وخريطة حمص المنشورة في ١٩٤٥",
+    "question": "ما الأوراق التي تثبت انتقال عمل المساحة والتوسعة من ملف الثلاثينيات إلى قرار اعتماد مخطط ١٩٤٦؟",
+    "left": {
+      "source": "frmae-duraffourd-30-homs-improvement-contracts",
+      "finding": "يسجل الجرد مراسلات بلدية ولوح تجميع وخريطة ضواحٍ في فترة ١٩٣٢–١٩٣٤."
+    },
+    "right": {
+      "source": "ifpo-gallica-homs-may-1945-city-plan-f1",
+      "finding": "تقيد الورقة الصادرة في أيار ١٩٤٥ معالم قائمة بمقياس ١:١٠٬٠٠٠."
+    },
+    "synthesis": "يُراجع خط اتصال الملف البلدي بالخريطة ثم بخطة التنظيم عبر محاضر التكليف والاعتماد.",
+    "followup": "homs-municipal-planning-contracts-1932-1934-and-1945-sheet-evidence"
+  },
+  {
+    "id": "homs-matson-citadel-stereograph-comparison",
+    "title": "اللوحان أ وب في منظر حمص من القلعة",
+    "question": "ما المباني التي يمكن وصل مواضعها في اللوحين بأسماء ثابتة في خريطة مؤرخة؟",
+    "left": {
+      "source": "loc-matson-homs-castle-right-00153",
+      "finding": "تصف بطاقة المجموعة اللوح أ بالجانب الأيمن."
+    },
+    "right": {
+      "source": "loc-matson-homs-castle-left-00154",
+      "finding": "تصف البطاقة اللوح ب بالجانب الأيسر، وتظهر فيه تفاصيل أرضية متداخلة مع اللوح أ."
+    },
+    "synthesis": "تتيح إزاحة الحواف بين اللوحين دراسة حيّز بعض الواجهات وما يجاورها.",
+    "followup": "homs-castle-matson-two-plates-one-stereograph-evidence"
   }
 ]

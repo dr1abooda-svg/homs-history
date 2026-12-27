@@ -443,6 +443,16 @@
         "kind": "record",
         "source": "tarrazi-homs-alshabiba-abdulbaqi-droubi-1911",
         "info": "تظهر صيغة عبد الباقي الدروبي وشريكه عبد الكريم صباغ في فهرس طرّازي بتاريخ ١ نيسان ١٩١١. يُطلب أصل الترويسة لتعيين الاسم الكامل وصلته بالقيد العقاري."
+      },
+      {
+        "kind": "record",
+        "source": "homs-land-reform-names",
+        "info": "تسمي قائمة الإصلاح الزراعي عبد الحميد محي الدين الدروبي في البند ١٩٥ وتقرنه بستة مواضع، منها عيفير والدمينة الغربية."
+      },
+      {
+        "kind": "record",
+        "source": "homs-land-reform-names",
+        "info": "يقيد البند ١٧٦ محمد نزيه الدروبي مع أم دولاب، وتكرر اسم الموضع في البنود ١٧٨ و١٩٢ و٢٥٩ مع أسماء أخرى."
       }
     ],
     "articles": [
@@ -497,7 +507,9 @@
       "alaeddin-droubi-signed-third-cabinet-notice-1920",
       "ziyad-haydar-sabri-droubi-agrarian-reform-lists",
       "droubi-name-musharrfa-oral-land-account",
-      "abdulbaqi-droubi-alshabiba-1911-press-and-name"
+      "abdulbaqi-droubi-alshabiba-1911-press-and-name",
+      "abdulhamid-muhyiddin-droubi-plot-localities-1958-list",
+      "muhammad-nazih-droubi-um-dulab-land-list"
     ],
     "see": []
   },
@@ -786,6 +798,11 @@
         "kind": "record",
         "source": "atassi-hammad-archive-akhras-with-students-1973",
         "info": "تعرف بطاقة من مجموعة محمود حماد غياث الأخرس مع الطلاب في المعرض الخامس في المتحف الوطني بدمشق في نيسان ١٩٧٣."
+      },
+      {
+        "kind": "record",
+        "source": "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
+        "info": "يسمي شاهد مطبوع شفيق الأخرس عند الحديث عن مركز للدراسات الاقتصادية وأسبوعية «الاقتصادي العربي» منذ مطلع ١٩٦٣."
       }
     ],
     "articles": [
@@ -827,7 +844,8 @@
       "behjat-akhras-first-aid-list-1945-homs",
       "tarif-morhaf-akhras-hassia-enterprise-listing",
       "fawaz-akhras-1984-keates-and-london-department",
-      "ghayath-akhras-national-museum-student-exhibition-1973"
+      "ghayath-akhras-national-museum-student-exhibition-1973",
+      "shafiq-akhras-economic-center-and-weekly-1963"
     ],
     "see": []
   }

@@ -1110,5 +1110,44 @@
     ],
     "people": [],
     "events": []
+  },
+  {
+    "id": "homs-rawda-theatre-askariya",
+    "title": "تياترو الروضة في حمص",
+    "type": "قاعة عروض",
+    "summary": "يؤرخ تاريخ حديقة العسكرية الشروع ببناء القاعة سنة ١٩٢٥ في جانبها الجنوبي الغربي.",
+    "places": [
+      "homs-ottoman-saraya"
+    ],
+    "articles": [
+      "homs-rawda-theatre-askariya-public-evenings"
+    ],
+    "docs": [
+      "syrmh-homs-askariya-garden-municipality-theatre-1925",
+      "ouruba-homs-rawda-theatre-opera-hall"
+    ],
+    "people": [],
+    "events": [
+      "homs-rawda-theatre-building-start-1925"
+    ]
+  },
+  {
+    "id": "homs-khalidiya-reservoir-facility",
+    "title": "خزان الخالدية",
+    "type": "مرفق مياه",
+    "summary": "تورد دراسة نهضة حمص سعة الخزان وسنة بنائه على هضبة الخالدية.",
+    "places": [
+      "homs-khalidiya-1933-reservoir"
+    ],
+    "articles": [
+      "homs-khalidiya-water-reservoir-1933-250-cubic-metres"
+    ],
+    "docs": [
+      "machreq-nahdat-homs-khalidiya-reservoir-and-evangelical-school"
+    ],
+    "people": [],
+    "events": [
+      "homs-khalidiya-reservoir-built-1933"
+    ]
   }
 ]

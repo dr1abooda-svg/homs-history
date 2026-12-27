@@ -1905,6 +1905,66 @@
           }
         ]
       }
+    },
+    {
+      "id": "abdulhamid-muhyiddin-droubi-land-record-record",
+      "section": "people",
+      "profile": "abdulhamid-muhyiddin-droubi-land-record",
+      "text": "تسمي قائمة الإصلاح الزراعي عبد الحميد محي الدين الدروبي في البند ١٩٥ وتقرنه بستة مواضع، منها عيفير والدمينة الغربية.",
+      "refs": [
+        "homs-land-reform-names",
+        "faris-atassi-droubi-muhyiddin-lineage-biography",
+        "syrian-land-reform-law-161-1958"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب أصل الجدول من المجلد الرابع لعبد الله حنّا، ثم تُراجع فهارس محاضر أملاك المواضع الستة.",
+        "question": "abdulhamid-muhyiddin-droubi-plot-localities-1958-list-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          },
+          {
+            "source": "faris-atassi-droubi-muhyiddin-lineage-biography",
+            "type": "text",
+            "locator": "فقرتا والد عبد الحميد وقائمة الأبناء، البند ١"
+          },
+          {
+            "source": "syrian-land-reform-law-161-1958",
+            "type": "text",
+            "locator": "القانون ١٦١، بيانات التشريع والمادة الأولى"
+          }
+        ]
+      }
+    },
+    {
+      "id": "muhammad-nazih-droubi-land-record-record",
+      "section": "people",
+      "profile": "muhammad-nazih-droubi-land-record",
+      "text": "يقيد البند ١٧٦ محمد نزيه الدروبي مع أم دولاب، وتكرر اسم الموضع في البنود ١٧٨ و١٩٢ و٢٥٩ مع أسماء أخرى.",
+      "refs": [
+        "homs-land-reform-names",
+        "syrian-land-reform-law-161-1958"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع صورة الجدول قبل النقل، ويُبحث في محاضر الحصر عن أرقام القطع والأسماء الرباعية.",
+        "question": "muhammad-nazih-droubi-um-dulab-land-list-evidence",
+        "witnesses": [
+          {
+            "source": "homs-land-reform-names",
+            "type": "text",
+            "locator": "البنود ٤٨ و٤٩ و١٣٨–١٥٣ و١٦٥–١٩٥ و٢٥٩ في مواضع ورود اللقبين، والحاشية ١ تحيل إلى عبد الله حنّا، المجلد الرابع"
+          },
+          {
+            "source": "syrian-land-reform-law-161-1958",
+            "type": "text",
+            "locator": "القانون ١٦١، بيانات التشريع والمادة الأولى"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3278,6 +3338,60 @@
             "source": "atassi-hammad-archive-akhras-with-students-1973",
             "type": "text",
             "locator": "صور السبعينيات، المتحف الوطني بدمشق، وصف المعرض الخامس للطلاب أسفل الصورة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-akhras-economic-publishing-record-record",
+      "section": "people",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "يسمي شاهد مطبوع شفيق الأخرس عند الحديث عن مركز للدراسات الاقتصادية وأسبوعية «الاقتصادي العربي» منذ مطلع ١٩٦٣.",
+      "refs": [
+        "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
+        "bnt-tunis-shafiq-akhras-arab-economic-cooperation"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُطلب صورة من عدد مطلع ١٩٦٣، وتُراجع قوائم أعضاء المركز وأدلة الصحافة قبل تثبيت الصلة العائلية.",
+        "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
+        "witnesses": [
+          {
+            "source": "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
+            "type": "original",
+            "locator": "ص ١٣٣ الرقمية، القسم الثالث، فقرة نشر الدوريات الاقتصادية"
+          },
+          {
+            "source": "bnt-tunis-shafiq-akhras-arab-economic-cooperation",
+            "type": "text",
+            "locator": "سجل 5780248، حقل بيان المسؤولية ومدخل شفيق الأخرس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-akhras-bibliographic-identity-pending",
+      "section": "people",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "يتطابق رسم شفيق الأخرس في وصف الأسبوعية مع اسم مساهم في كتاب عن التعاون الاقتصادي. يبقى تعيين الشخص الواحد وصلته بحمص قيد المقابلة.",
+      "refs": [
+        "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
+        "bnt-tunis-shafiq-akhras-arab-economic-cooperation"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُطلب صورة من عدد مطلع ١٩٦٣، وتُراجع قوائم أعضاء المركز وأدلة الصحافة قبل تثبيت الصلة العائلية.",
+        "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
+        "witnesses": [
+          {
+            "source": "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
+            "type": "original",
+            "locator": "ص ١٣٣ الرقمية، القسم الثالث، فقرة نشر الدوريات الاقتصادية"
+          },
+          {
+            "source": "bnt-tunis-shafiq-akhras-arab-economic-cooperation",
+            "type": "text",
+            "locator": "سجل 5780248، حقل بيان المسؤولية ومدخل شفيق الأخرس"
           }
         ]
       }

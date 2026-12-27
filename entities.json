@@ -1841,5 +1841,71 @@
       "homs-alshabiba-journal-1911-04-01"
     ],
     "links": []
+  },
+  {
+    "id": "abdulhamid-muhyiddin-droubi-land-record",
+    "type": "شخص",
+    "name": "عبد الحميد محيي الدين الدروبي",
+    "aliases": [
+      "عبد الحميد محي الدين الدروبي"
+    ],
+    "period": "modern",
+    "summary": "تسمي قائمة الإصلاح الزراعي عبد الحميد محي الدين الدروبي في البند ١٩٥ وتقرنه بستة مواضع، منها عيفير والدمينة الغربية.",
+    "refs": [
+      "homs-land-reform-names",
+      "faris-atassi-droubi-muhyiddin-lineage-biography",
+      "syrian-land-reform-law-161-1958"
+    ],
+    "places": [],
+    "relation": "ترجع سيرة عبد الحميد الباشا باسمه إلى والده سليم آغا. ويُطلب ما يصل صاحب البند بمحيي الدين المعين في السيرة، عبر وثيقة تسمي الأب والجد.",
+    "articles": [
+      "abdulhamid-muhyiddin-droubi-plot-localities-1958-list"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "muhammad-nazih-droubi-land-record",
+    "type": "شخص",
+    "name": "محمد نزيه الدروبي",
+    "aliases": [
+      "محمد نزيه دروبي"
+    ],
+    "period": "modern",
+    "summary": "يقيد البند ١٧٦ محمد نزيه الدروبي مع أم دولاب، وتكرر اسم الموضع في البنود ١٧٨ و١٩٢ و٢٥٩ مع أسماء أخرى.",
+    "refs": [
+      "homs-land-reform-names",
+      "syrian-land-reform-law-161-1958"
+    ],
+    "places": [],
+    "relation": "يفسّر سجل الحصر سبب تكرار اسم الموضع، ويُستعمل لتعيين العقارات والأسماء الأبوية في كل قيد.",
+    "articles": [
+      "muhammad-nazih-droubi-um-dulab-land-list"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "shafiq-akhras-economic-publishing-record",
+    "type": "شخص",
+    "name": "شفيق الأخرس في قيود النشر الاقتصادي",
+    "aliases": [
+      "الدكتور شفيق الأخرس"
+    ],
+    "period": "modern",
+    "summary": "يسمي شاهد مطبوع شفيق الأخرس عند الحديث عن مركز للدراسات الاقتصادية وأسبوعية «الاقتصادي العربي» منذ مطلع ١٩٦٣.",
+    "refs": [
+      "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
+      "bnt-tunis-shafiq-akhras-arab-economic-cooperation"
+    ],
+    "places": [],
+    "relation": "يعرض سجل الأسرة قيد الاسم والنشاط للبحث. يحتاج تعيين الاسم الكامل ومسار صلته بحمص وبفرع الأسرة إلى ترويسة أو قيد مهني يسميهما.",
+    "articles": [
+      "shafiq-akhras-economic-center-and-weekly-1963"
+    ],
+    "events": [
+      "shafiq-akhras-arab-economist-weekly-1963"
+    ],
+    "links": []
   }
 ]

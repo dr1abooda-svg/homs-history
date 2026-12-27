@@ -1,6 +1,46 @@
 {
   "visuals": [
     {
+      "id": "homs-citadel-matson-00154",
+      "title": "اللوح الأيسر لمنظر حمص المجسّم من القلعة",
+      "date": "نحو ١٩٠٠–١٩٢٠ بحسب فهرس المجموعة",
+      "source": "loc-matson-homs-castle-left-00154",
+      "place": "citadel",
+      "kind": "لوح من سالب مجسّم",
+      "period": "ottoman",
+      "note": "يعيّن فهرس مكتبة الكونغرس اللوح ب في زوج يحمل عنوان منظر عام من القلعة. يمكن متابعة تفاصيل الأسطح والواجهات في الدراسة.",
+      "image": {
+        "path": "assets/homs-citadel-matson-00154.jpg",
+        "alt": "اللوح الأيسر من صورة حمص من القلعة. تظهر سطوح البيوت وفتحات الواجهات وتبرز مآذن عند الأفق.",
+        "width": 715,
+        "height": 1024,
+        "credit": "قسم تصوير المستعمرة الأميركية، مجموعة ماتسون، مكتبة الكونغرس. LC-DIG-matpc-00154",
+        "creditUrl": "https://hdl.loc.gov/loc.pnp/matpc.00154",
+        "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats"
+      },
+      "article": "homs-castle-matson-two-plates-one-stereograph"
+    },
+    {
+      "id": "homs-citadel-matson-00153",
+      "title": "اللوح الأيمن لمنظر حمص المجسّم من القلعة",
+      "date": "نحو ١٩٠٠–١٩٢٠ بحسب فهرس المجموعة",
+      "source": "loc-matson-homs-castle-right-00153",
+      "place": "citadel",
+      "kind": "لوح من سالب مجسّم",
+      "period": "ottoman",
+      "note": "يعيّن فهرس مكتبة الكونغرس اللوح أ في زوج يحمل عنوان منظر عام من القلعة. يمكن متابعة تفاصيل الأسطح والواجهات في الدراسة.",
+      "image": {
+        "path": "assets/homs-citadel-matson-00153.jpg",
+        "alt": "اللوح الأيمن من صورة حمص من القلعة. تظهر سطوح البيوت وفتحات الواجهات وتبرز مآذن عند الأفق.",
+        "width": 737,
+        "height": 1024,
+        "credit": "قسم تصوير المستعمرة الأميركية، مجموعة ماتسون، مكتبة الكونغرس. LC-DIG-matpc-00153",
+        "creditUrl": "https://hdl.loc.gov/loc.pnp/matpc.00153",
+        "licenseUrl": "https://hdl.loc.gov/loc.pnp/res.258.mats"
+      },
+      "article": "homs-castle-matson-two-plates-one-stereograph"
+    },
+    {
       "id": "tripoli-homs-matson-train-02130",
       "title": "قطار طرابلس–حمص في سالب ماتسون",
       "date": "نحو ١٩٠٠–١٩٢٠، نطاق الفهرس",
@@ -738,6 +778,24 @@
         }
       ],
       "conclusion": "يقرأ كل رسم بوحدة العد المكتوبة فيه، وتُثبت التعريفات وحدود المحافظة قبل أي مقارنة زمنية."
+    },
+    {
+      "id": "homs-citadel-matson-right-left-plates",
+      "type": "لوحان في صورة مجسمة",
+      "title": "زاويتا منظر حمص في لوحي ماتسون من القلعة",
+      "items": [
+        {
+          "source": "loc-matson-homs-castle-right-00153",
+          "article": "homs-castle-matson-two-plates-one-stereograph",
+          "detail": "اللوح أ في فهرس مكتبة الكونغرس."
+        },
+        {
+          "source": "loc-matson-homs-castle-left-00154",
+          "article": "homs-rooflines-courtyard-openings-matson-castle-view",
+          "detail": "اللوح ب، وتتضح فيه بعض الواجهات القريبة من القلعة."
+        }
+      ],
+      "conclusion": "يُقرأ ترتيب اللوحين من بطاقة الصورة، وتُقابل الأبنية المشتركة قبل توثيق مساقطها وأسمائها."
     }
   ]
 }
