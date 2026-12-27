@@ -2585,5 +2585,81 @@
     "article": "homs-1889-akhras-betrothal-three-mejidies-sign",
     "question": "homs-1889-akhras-betrothal-three-mejidies-sign-evidence",
     "description": "يسمي القيد الخاطب وأبا المخطوبة ويذكر ثلاثة مجيديات وموعد العلامة."
+  },
+  {
+    "id": "homs-hama-ottoman-election-certification-may-1912",
+    "title": "تصديق مضبطة انتخاب حماة وحمص",
+    "date": "٤ أيار ١٩١٢",
+    "iso": "1912-05-04",
+    "sort": 1912,
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "administration",
+    "topic": "تمييز الاسمين من صفوف النتائج ومن وصف المادة ٥٢",
+    "source": "tbmm-1912-hama-homs-election-hasim-candidate-returns",
+    "where": "المضبطة المشتركة لحماة وحمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-1912-election-hasim-zayn-and-hasim-atassi",
+    "question": "homs-1912-election-hasim-zayn-and-hasim-atassi-evidence",
+    "description": "تؤرخ الخاتمة التنظيم والتصديق في اليوم نفسه."
+  },
+  {
+    "id": "homs-sarc-first-dispensary-1949",
+    "title": "افتتاح مستوصف فرع الهلال الأحمر في حمص",
+    "date": "١٩٤٩ بحسب تعريف الفرع",
+    "iso": "1949",
+    "sort": 1949,
+    "precision": "year",
+    "period": "modern",
+    "axis": "services",
+    "topic": "ربط سيرة صيدلانية بقيد مؤسسة إسعافية محلية",
+    "source": "homsonline-sarc-homs-1946-branch-1949-dispensary",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-najah-saati-pharmacy-and-red-crescent-dispensary",
+    "question": "homs-najah-saati-pharmacy-and-red-crescent-dispensary-evidence",
+    "description": "يذكر وصف الفرع افتتاح المستوصف بعد تأسيس الفرع سنة ١٩٤٦."
+  },
+  {
+    "id": "homs-ibn-alwalid-press-trusts-chapter-1955",
+    "title": "صدور «معركة التروستات» في رواية بدايات دار ابن الوليد",
+    "date": "١٩٥٥ بحسب ترجمة نجاح ساعاتي",
+    "iso": "1955",
+    "sort": 1955,
+    "precision": "year",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تمييز دور المترجمة والمشاركين في تأسيس دار نشر",
+    "source": "syrmh-najah-saati-pharmacy-red-crescent-ibn-alwalid-publisher",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati",
+    "question": "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati-evidence",
+    "description": "تسند الترجمة إلى الدار بدء النشر بهذا العنوان."
+  },
+  {
+    "id": "qariyat-akhras-family-journey-at-st-elian-season-1983",
+    "title": "انتقال أسرة ميرنا في موسم احتفال مار إليان",
+    "date": "٤ شباط ١٩٨٣",
+    "iso": "1983-02-04",
+    "sort": 1983,
+    "precision": "day",
+    "period": "modern",
+    "axis": "daily",
+    "topic": "تتبع الزيارة الدورية إلى حمص في يوميات أسرة قرية الأخرس",
+    "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+    "where": "دمشق والمشرفة وحمص",
+    "places": [
+      "homs"
+    ],
+    "article": "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983",
+    "question": "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983-evidence",
+    "description": "يصف قيد اليوميات السفر قبيل موعد الاحتفال الذي سمّته الدعوة."
   }
 ]

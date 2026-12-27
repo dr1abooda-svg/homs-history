@@ -1245,5 +1245,49 @@
     "events": [
       "homs-diocese-reopened-2017-05-27"
     ]
+  },
+  {
+    "id": "homs-ibn-alwalid-publishing-house",
+    "title": "دار ابن الوليد للنشر في حمص",
+    "type": "دار نشر",
+    "summary": "تنسب ترجمة نجاح ساعاتي تأسيس الدار إلى مجموعة منها وفاروق الحسيني وبدر الدين السباعي. ويثبت الفهرس العراقي اسم الناشر في أول عنوان منسوب إليها.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati"
+    ],
+    "docs": [
+      "syrmh-najah-saati-pharmacy-red-crescent-ibn-alwalid-publisher",
+      "iraqnla-60947-maarakat-altrustat-ibn-alwalid-najah"
+    ],
+    "people": [
+      "najah-saati-pharmacy-and-publishing"
+    ],
+    "events": [
+      "homs-ibn-alwalid-press-trusts-chapter-1955"
+    ]
+  },
+  {
+    "id": "homs-red-crescent-branch-historical",
+    "title": "فرع الهلال الأحمر في حمص ومستوصفه الإسعافي",
+    "type": "جمعية ومستوصف",
+    "summary": "يؤرخ تعريف الفرع بدايته إلى ١٩٤٦ وافتتاح مستوصفه إلى ١٩٤٩.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-najah-saati-pharmacy-and-red-crescent-dispensary"
+    ],
+    "docs": [
+      "homsonline-sarc-homs-1946-branch-1949-dispensary",
+      "syrmh-najah-saati-pharmacy-red-crescent-ibn-alwalid-publisher"
+    ],
+    "people": [
+      "najah-saati-pharmacy-and-publishing"
+    ],
+    "events": [
+      "homs-sarc-first-dispensary-1949"
+    ]
   }
 ]

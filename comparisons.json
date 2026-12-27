@@ -1198,5 +1198,50 @@
     },
     "synthesis": "تثبت البنوة من ترتيب الاسم في النعي. وتحتاج مطابقة الاسم المهني إلى بيانات سجل مستقل.",
     "followup": "sami-akhras-in-shafiq-family-notice-and-directory-evidence"
+  },
+  {
+    "id": "homs-munira-droubi-and-zaynab-parentage",
+    "title": "منيرة الدروبي في قيد الزواج وزينب في قيد الأمومة",
+    "question": "ما تاريخ زواج منيرة بنت عبد الحميد الدروبي من محمد سعيد زين العابدين، وأين قيده؟",
+    "left": {
+      "source": "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+      "finding": "تحفظ الترجمة سطرًا للوالدة زينب وسطرًا للزوجة الثانية منيرة بنت عبد الحميد."
+    },
+    "right": {
+      "source": "kalipci-seyyid-hasim-parents-ottoman-personnel-record",
+      "finding": "تسمي دراسة السجل زينب والدةً لهاشم ومحمد سعيد أبًا له."
+    },
+    "synthesis": "تتوافق القراءتان على اسم الأم. ويُسند خبر منيرة للترجمة العربية إلى أن يعاين قيد الزواج.",
+    "followup": "droubi-zayn-al-abidin-marriage-and-zaynab-name-evidence"
+  },
+  {
+    "id": "mar-elian-damascus-1927-and-1937-memoirs",
+    "title": "دار جمعية مار إليان في مذكرتين وسنتان مختلفتان",
+    "question": "أين محضر التأسيس أو الإشهار الذي يثبت تاريخ جمعية مار إليان في دمشق وأسماء مؤسسيها؟",
+    "left": {
+      "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+      "finding": "تضع الرواية بدء الجمعية في ١٩٢٧ وتذكر جدها شفيق."
+    },
+    "right": {
+      "source": "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68",
+      "finding": "تؤرخ الرواية تأسيس الجمعية في دمشق إلى ١٩٣٧ وتذكر مشاركة شفيق."
+    },
+    "synthesis": "تتلاقى الروايتان في اسم شفيق. ويُطلب سجل إشهار الجمعية لتعيين مناسبة كل تاريخ.",
+    "followup": "damascus-mar-elian-homs-society-foundation-date-witnesses-evidence"
+  },
+  {
+    "id": "sami-akhras-afc-professional-roles-2004-and-2013",
+    "title": "صفة سامي الأخرس في قائمتَي ٢٠٠٤ و٢٠١٣",
+    "question": "هل يبين تقرير مجلس إدارة مؤسسة التمويل العربية العام الذي انتقل فيه سامي من الإدارة العامة إلى الرئاسة؟",
+    "left": {
+      "source": "afc-melson-2004-shafiq-chairman-sami-general-manager",
+      "finding": "يذكر التعريف سامي في الإدارة العامة وعضوية المجلس."
+    },
+    "right": {
+      "source": "mfa-network-2013-sami-akhras-afc-chief-executive",
+      "finding": "تذكر قائمة المؤتمر سامي رئيسًا ومديرًا تنفيذيًا."
+    },
+    "synthesis": "يسبق القيدان ويتلوان ورود الاسم في دليل البيان سنة ٢٠١١. ويحتاج تاريخ الانتقال بين المنصبين إلى إعلان أو تقرير مؤرخ.",
+    "followup": "sami-and-shafiq-akhras-afc-roles-2004-2011-2013-evidence"
   }
 ]

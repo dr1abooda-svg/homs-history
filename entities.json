@@ -1026,7 +1026,10 @@
       "sami-misbah-droubi-loom-translation",
       "sami-droubi-dostoevsky-cairo-1967-edition",
       "sami-droubi-teachers-college-and-homs-classrooms",
-      "sami-droubi-jamal-atassi-fanon-1963"
+      "sami-droubi-jamal-atassi-fanon-1963",
+      "droubi-ihsan-sami-household-salma-misbah-layla",
+      "sami-misbah-droubi-siblings-ghazi-spelling-and-roster",
+      "droubi-bayyat-dictation-and-translation-household-work"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -1040,7 +1043,11 @@
       "harding-fanon-arabic-droubi-atassi",
       "droubi-family-ghazi-misbah-and-sami-fraternal-record",
       "syrmh-nasser-condolence-salma-sami-droubi-1967",
-      "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+      "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+      "kolona-souriyoun-84-sami-droubi-children-and-mother",
+      "discover-syria-sami-droubi-six-siblings-samiya",
+      "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
+      "alqiyady-sami-droubi-siblings-name-variants"
     ],
     "events": [
       "droubi-translation-loom-1961",
@@ -1936,7 +1943,9 @@
       "fraser-business-week-march-1974-chafic-akhras",
       "afc-beirut-official-corporation-history-1974",
       "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
-      "bmj-akhras-hospital-affiliation-1985"
+      "bmj-akhras-hospital-affiliation-1985",
+      "afc-melson-2004-shafiq-chairman-sami-general-manager",
+      "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
     ],
     "places": [
       "homs"
@@ -1945,7 +1954,8 @@
     "articles": [
       "shafiq-akhras-economic-center-and-weekly-1963",
       "shafiq-akhras-1974-beirut-finance-corporation-reports",
-      "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records"
+      "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
+      "sami-and-shafiq-akhras-afc-roles-2004-2011-2013"
     ],
     "events": [
       "shafiq-akhras-arab-economist-weekly-1963",
@@ -2003,14 +2013,16 @@
     "refs": [
       "syrmh-nasser-condolence-salma-sami-droubi-1967",
       "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
-      "homs-land-reform-names"
+      "homs-land-reform-names",
+      "kolona-souriyoun-84-sami-droubi-children-and-mother"
     ],
     "places": [],
     "events": [
       "salma-sami-droubi-condolence-pictures-1967"
     ],
     "articles": [
-      "salma-sami-droubi-in-cairo-condolence-1967"
+      "salma-sami-droubi-in-cairo-condolence-1967",
+      "droubi-ihsan-sami-household-salma-misbah-layla"
     ],
     "links": [
       {
@@ -2053,12 +2065,16 @@
     "summary": "يرجع سجل الطبعة عن حياة سامي الدروبي إلى كتاب لإحسان بيات نشرته دار الكرمل في دمشق.",
     "relation": "تصفها القراءة المنشورة بزوجة سامي الدروبي ومؤلفة سيرته.",
     "refs": [
-      "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition"
+      "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
+      "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
+      "worldcat-1262339243-droubi-mudhllun-muhanun"
     ],
     "places": [],
     "events": [],
     "articles": [
-      "ihsan-bayyat-memoir-publication-and-droubi-house-memory"
+      "ihsan-bayyat-memoir-publication-and-droubi-house-memory",
+      "droubi-ihsan-sami-household-salma-misbah-layla",
+      "droubi-bayyat-dictation-and-translation-household-work"
     ],
     "links": [
       {
@@ -2080,12 +2096,15 @@
     "relation": "البنوة مسماة في النعي. يبقى توثيق مطابقة شخص النعي بالقيد المهني قيد التحقيق.",
     "refs": [
       "figaro-chafic-akhras-homs-birth-notice-2012",
-      "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+      "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+      "afc-melson-2004-shafiq-chairman-sami-general-manager",
+      "mfa-network-2013-sami-akhras-afc-chief-executive"
     ],
     "places": [],
     "events": [],
     "articles": [
-      "sami-akhras-in-shafiq-family-notice-and-directory"
+      "sami-akhras-in-shafiq-family-notice-and-directory",
+      "sami-and-shafiq-akhras-afc-roles-2004-2011-2013"
     ],
     "links": [
       {
@@ -2152,5 +2171,286 @@
         "source": "syrmh-ibrahim-atassi-manawwar-marriage-biographical-record"
       }
     ]
+  },
+  {
+    "id": "munira-abd-alhamid-droubi-zayn-al-abidin",
+    "name": "منيرة بنت عبد الحميد الدروبي",
+    "aliases": [
+      "منيرة خانم"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "تعرّف الترجمة المنشورة منيرة بأنها ابنة عبد الحميد الدروبي وزوجة محمد سعيد زين العابدين الثانية.",
+    "relation": "تسمي الترجمة زينب والدة هاشم. يبقى تاريخ زواج منيرة رهن عقد أو قيد معاصر.",
+    "refs": [
+      "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+      "kalipci-seyyid-hasim-parents-ottoman-personnel-record"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "droubi-zayn-al-abidin-marriage-and-zaynab-name"
+    ],
+    "links": [
+      {
+        "to": "said-zayn-al-abidin-bazarbashi-istavroz",
+        "label": "زوجها بحسب الترجمة",
+        "source": "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi"
+      }
+    ]
+  },
+  {
+    "id": "said-zayn-al-abidin-bazarbashi-istavroz",
+    "name": "محمد سعيد زين العابدين",
+    "aliases": [
+      "الشيخ سعيد زين العابدين",
+      "Seyyid Mehmed Said"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "نشأ في حمص ودرس في البازرباشي، وتذكره المصادر في تكية أسكدار.",
+    "relation": "يسميه قيد هاشم أبًا، وتذكره ترجمة الأسرة في قيد الزواج من منيرة الدروبي.",
+    "refs": [
+      "kalipci-seyyid-hasim-parents-ottoman-personnel-record",
+      "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "droubi-zayn-al-abidin-marriage-and-zaynab-name"
+    ],
+    "links": [
+      {
+        "to": "munira-abd-alhamid-droubi-zayn-al-abidin",
+        "label": "زوجته الثانية بحسب الترجمة",
+        "source": "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi"
+      },
+      {
+        "to": "muhammad-hasim-zayn-al-abidin-deputy",
+        "label": "ابنه بحسب قراءة سجل هاشم",
+        "source": "kalipci-seyyid-hasim-parents-ottoman-personnel-record"
+      }
+    ]
+  },
+  {
+    "id": "muhammad-hasim-zayn-al-abidin-deputy",
+    "name": "محمد هاشم زين العابدين",
+    "aliases": [
+      "Seyyid Mehmed Haşim",
+      "زين العابدين زاده هاشم"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "يرد اسمه في صف مستقل في مضبطة ١٩١٢ بوصفه مرشحًا عن حمص وحماة.",
+    "relation": "يسمي قيد الأسرة محمد سعيد أبًا وزينب أمًا. وتنسب إليه الترجمة الزواج من بيرفر.",
+    "refs": [
+      "kalipci-seyyid-hasim-parents-ottoman-personnel-record",
+      "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+      "tbmm-1912-hama-homs-election-hasim-candidate-returns"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "homs-1912-election-hasim-zayn-and-hasim-atassi"
+    ],
+    "links": [
+      {
+        "to": "said-zayn-al-abidin-bazarbashi-istavroz",
+        "label": "والده بحسب قراءة السجل",
+        "source": "kalipci-seyyid-hasim-parents-ottoman-personnel-record"
+      }
+    ]
+  },
+  {
+    "id": "shafiq-qariyat-akhras-mirna-grandfather",
+    "name": "شفيق قرية الأخرس",
+    "aliases": [
+      "شفيق قرية أخرس"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تسميه يوميات ميرنا جدها لأبيها، وتذكر دوره في جمعية مار إليان الحمصي في دمشق.",
+    "relation": "يحفظ قيده بصيغة قرية الأخرس كما في المذكرات. ويظل تعيين صلته بفروع حمص محتاجًا إلى وثيقة تسمّي طرفيها.",
+    "refs": [
+      "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+      "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68"
+    ],
+    "places": [],
+    "events": [],
+    "articles": [
+      "shafiq-qariyat-akhras-and-jan-mirna-memoir-lineage",
+      "damascus-mar-elian-homs-society-foundation-date-witnesses",
+      "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983"
+    ],
+    "links": []
+  },
+  {
+    "id": "jan-qariyat-akhras-mirna-father",
+    "name": "جان قرية الأخرس",
+    "aliases": [
+      "جان قرية أخرس"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تسميه مذكرات نقولا والد ماري المعروفة باسم ميرنا.",
+    "relation": "يعتمد تعيين الأب على صفحة التعريف بالأسرة. وتقع تسمية الجد في شهادة ميرنا.",
+    "refs": [
+      "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68",
+      "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50"
+    ],
+    "places": [],
+    "events": [],
+    "articles": [
+      "shafiq-qariyat-akhras-and-jan-mirna-memoir-lineage"
+    ],
+    "links": []
+  },
+  {
+    "id": "nusayba-ahmad-najib-qatay",
+    "name": "نسيبة بنت أحمد نجيب قاطاي",
+    "aliases": [
+      "نسيبة الدروبي",
+      "نسيبة خانم"
+    ],
+    "type": "شخص",
+    "period": "mandate",
+    "summary": "تسميها بطاقة الصورة زوجة علاء الدين الدروبي وأم صبحي وصبحية.",
+    "relation": "تُطلب ورقة راتب الأرملة لتعيين اسم المستفيدة كما ورد في قيد المالية.",
+    "refs": [
+      "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption",
+      "syrmh-alaa-droubi-widow-july-1922-pension-reading"
+    ],
+    "places": [],
+    "events": [],
+    "articles": [
+      "nusayba-qatay-droubi-widow-pension-and-family-name"
+    ],
+    "links": [
+      {
+        "to": "subhiya-alaa-al-din-droubi",
+        "label": "ابنتها بحسب شرح صورة علاء الدين",
+        "source": "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption"
+      }
+    ]
+  },
+  {
+    "id": "subhiya-alaa-al-din-droubi",
+    "name": "صبحية بنت علاء الدين الدروبي",
+    "aliases": [
+      "صبحية الدروبي"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "ترد في شرح صورة جميل الحسيني بوصفها زوجته وأم بارعة.",
+    "relation": "يوافق تعريفُ أسرة الأتاسي على صلتَي الأمومة في فرع بارعة.",
+    "refs": [
+      "elite-jamil-husseini-subhiya-droubi-baria-caption-1921",
+      "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
+      "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "subhiya-droubi-baria-husseini-two-family-records"
+    ],
+    "links": [
+      {
+        "to": "nusayba-ahmad-najib-qatay",
+        "label": "والدتها بحسب شرح الصورة",
+        "source": "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption"
+      },
+      {
+        "to": "baria-jamil-husseini",
+        "label": "ابنتها بحسب شرح الصورة",
+        "source": "elite-jamil-husseini-subhiya-droubi-baria-caption-1921"
+      }
+    ]
+  },
+  {
+    "id": "baria-jamil-husseini",
+    "name": "بارعة بنت جميل الحسيني",
+    "aliases": [
+      "بارعة الحسيني"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "يسميها شرح الصورة ابنة جميل وصبحية، وتذكرها قائمة الأتاسي والدةً لعاطف.",
+    "relation": "يحفظ القيد أسماء الأب والأم كما يردان في التعريفين.",
+    "refs": [
+      "elite-jamil-husseini-subhiya-droubi-baria-caption-1921",
+      "alatassi-doctors-genealogy-rifat-atif-baria-subhiya"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "subhiya-droubi-baria-husseini-two-family-records"
+    ],
+    "links": [
+      {
+        "to": "subhiya-alaa-al-din-droubi",
+        "label": "والدتها بحسب شرح الصورة",
+        "source": "elite-jamil-husseini-subhiya-droubi-baria-caption-1921"
+      }
+    ]
+  },
+  {
+    "id": "rifat-raghib-atassi-physician",
+    "name": "رفعت بن راغب الأتاسي",
+    "aliases": [
+      "رفعت أفندي الأتاسي",
+      "رفعت بن محمد راغب الأتاسي"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "يدون المصدر شهادة الطب والتعيين طبيبًا لبلدية جبلة في سنة ١٩٠٨.",
+    "relation": "تورد القائمة العائلية صيغة محمد راغب للأب. وتراجع صيغة الاسم مع أصل السجل.",
+    "refs": [
+      "syrmh-ottoman-175-35-rifat-atassi-jableh-municipal-physician",
+      "alatassi-doctors-genealogy-rifat-atif-baria-subhiya"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "rifat-atassi-bab-hood-to-jableh-municipal-practice"
+    ],
+    "links": []
+  },
+  {
+    "id": "najah-saati-pharmacy-and-publishing",
+    "name": "نجاح ساعاتي",
+    "aliases": [
+      "نجاح الساعاتي",
+      "نجاح الساعاتي السباعي"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تعمل في الصيدلة بحسب سيرتها وتسميها بطاقة عراقية مترجمةً لكتاب نشرته دار ابن الوليد.",
+    "relation": "يظهر اسم السباعي في قيد الترجمة، وتذكر السيرة الزواج من بدر الدين السباعي.",
+    "refs": [
+      "syrmh-najah-saati-pharmacy-red-crescent-ibn-alwalid-publisher",
+      "iraqnla-60947-maarakat-altrustat-ibn-alwalid-najah",
+      "homsonline-sarc-homs-1946-branch-1949-dispensary"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "articles": [
+      "homs-najah-saati-pharmacy-and-red-crescent-dispensary",
+      "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati"
+    ],
+    "links": []
   }
 ]

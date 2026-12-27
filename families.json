@@ -102,7 +102,11 @@
       "عفاف صبري الدروبي",
       "هند صبري الدروبي",
       "حسني دروبي",
-      "حسني الدروبي"
+      "حسني الدروبي",
+      "منيرة بنت عبد الحميد الدروبي",
+      "نسيبة قاطاي",
+      "صبحية الدروبي",
+      "منزول آل الدروبي"
     ],
     "evidence": [
       {
@@ -493,6 +497,46 @@
         "kind": "kin",
         "source": "alaraby-ajrami-ihsan-bayyat-sami-droubi-memoir-edition",
         "info": "يصف عرض الكتاب إحسان بيات بأنها زوجة سامي ومؤلفة كتاب عنه نُشر في دمشق سنة ١٩٨٢."
+      },
+      {
+        "kind": "kin",
+        "source": "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+        "info": "تسمي ترجمة هاشم منيرة بنت عبد الحميد الدروبي زوجة ثانيةً لوالده محمد سعيد، وتسمي زينب والدةً لهاشم بما يوافق قراءة ملفه العثماني."
+      },
+      {
+        "kind": "kin",
+        "source": "kolona-souriyoun-84-sami-droubi-children-and-mother",
+        "info": "تسمي قراءتان ليلى ومصباح وسلمى أبناء سامي وإحسان. ويتكرر اسم مصباح في قيد والد سامي وقيد ابنه."
+      },
+      {
+        "kind": "kin",
+        "source": "discover-syria-sami-droubi-six-siblings-samiya",
+        "info": "تورد قائمتان عددين مختلفين لإخوة سامي، وتختلفان في إيراد سمير ورسم غازي. وتسمّي ترجمة غازي العائلية سامي شقيقه."
+      },
+      {
+        "kind": "record",
+        "source": "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
+        "info": "تصف قراءة مذكرات إحسان دورها في تدوين إملاء سامي في أول عمل مشترك وتنسبه إلى «مذلون مهانون»."
+      },
+      {
+        "kind": "kin",
+        "source": "elite-jamil-husseini-subhiya-droubi-baria-caption-1921",
+        "info": "يصف ناشر الصورة صبحية ابنة علاء الدين وزوجة جميل الحسيني وأم بارعة، وتثبت ترجمة عاطف الأتاسي صلتَي الأمومة في قائمة أسرته."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption",
+        "info": "يذكر شرح الصورة نسيبة قاطاي زوجة علاء الدين، ويذكر خبر راتب الأرملة تموز ١٩٢٢. يُطلب أصل قرار المالية لتعيين اسم المستفيدة."
+      },
+      {
+        "kind": "record",
+        "source": "droubi-family-manzoul-juret-al-shayyah-street-label",
+        "info": "تسمي صفحة الأسرة منزول آل الدروبي في شارع المنازيل بجورة الشياح، ويُحفظ موضع بيت الباشا من وصفه المعماري."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+        "info": "يميز الوصف بين عقود المدخل وعقود شرفة الصالون في بيت عبد الحميد الدروبي."
       }
     ],
     "articles": [
@@ -557,7 +601,15 @@
       "ghazi-and-sami-misbah-droubi-fraternal-source",
       "muheeb-droubi-firman-and-family-archive-credit",
       "salma-sami-droubi-in-cairo-condolence-1967",
-      "ihsan-bayyat-memoir-publication-and-droubi-house-memory"
+      "ihsan-bayyat-memoir-publication-and-droubi-house-memory",
+      "droubi-zayn-al-abidin-marriage-and-zaynab-name",
+      "droubi-ihsan-sami-household-salma-misbah-layla",
+      "sami-misbah-droubi-siblings-ghazi-spelling-and-roster",
+      "droubi-bayyat-dictation-and-translation-household-work",
+      "subhiya-droubi-baria-husseini-two-family-records",
+      "nusayba-qatay-droubi-widow-pension-and-family-name",
+      "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha",
+      "bayt-albasha-droubi-portico-balcony-and-fabric"
     ],
     "see": []
   },
@@ -593,7 +645,10 @@
       "بدري الأخرس",
       "مطيع الأخرس",
       "غياث الأخرس",
-      "أنس الأخرس"
+      "أنس الأخرس",
+      "شفيق قرية الأخرس",
+      "جان قرية الأخرس",
+      "قرية الأخرس"
     ],
     "evidence": [
       {
@@ -886,6 +941,26 @@
         "kind": "record",
         "source": "atallah-akhras-betrothal",
         "info": "يسمي قيد ٣٠ كانون الأول ١٨٨٩ جرجس حنا خاطبًا، وميخايل عبد المسيح أبا المخطوبة، ويذكر ثلاث مجيديات وموعدًا للعلامة."
+      },
+      {
+        "kind": "kin",
+        "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+        "info": "تسمي ميرنا شفيق قرية الأخرس جدها لأبيها، وتسمي مذكرات نقولا جان قرية الأخرس والدها وتذكر شفيقًا بالصيغة المركبة."
+      },
+      {
+        "kind": "record",
+        "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+        "info": "تتفق المذكرات على مشاركة شفيق قرية الأخرس في الجمعية وتختلف في تاريخها بين ١٩٢٧ و١٩٣٧."
+      },
+      {
+        "kind": "record",
+        "source": "afc-melson-2004-shafiq-chairman-sami-general-manager",
+        "info": "تذكر قائمة ٢٠٠٤ سامي مديرًا عامًا وشفيق رئيسًا، ويظهر الاسمان سنة ٢٠١١، وتذكر قائمة مؤتمر ٢٠١٣ سامي رئيسًا ومديرًا تنفيذيًا."
+      },
+      {
+        "kind": "record",
+        "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+        "info": "تذكر اليوميات الدعوة إلى عيد مار إليان والانتقال إلى المشرفة وحمص، وتربط المناسبة بذاكرة شفيق قرية الأخرس."
       }
     ],
     "articles": [
@@ -932,7 +1007,11 @@
       "shafiq-akhras-1974-beirut-finance-corporation-reports",
       "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
       "sami-akhras-in-shafiq-family-notice-and-directory",
-      "homs-1889-akhras-betrothal-three-mejidies-sign"
+      "homs-1889-akhras-betrothal-three-mejidies-sign",
+      "shafiq-qariyat-akhras-and-jan-mirna-memoir-lineage",
+      "damascus-mar-elian-homs-society-foundation-date-witnesses",
+      "sami-and-shafiq-akhras-afc-roles-2004-2011-2013",
+      "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983"
     ],
     "see": []
   },
@@ -948,7 +1027,10 @@
       "محمد إبراهيم الأتاسي",
       "منوّر بنت نجم الدين الأتاسي",
       "جامع الأتاسي",
-      "طاحونة الأتاسي في القصير"
+      "طاحونة الأتاسي في القصير",
+      "رفعت بن راغب الأتاسي",
+      "آبل",
+      "بارعة الحسيني"
     ],
     "evidence": [
       {
@@ -970,13 +1052,37 @@
         "kind": "record",
         "source": "gueno-homs-family-mills-private-waqf-makki-folios",
         "info": "تذكر أطروحة غينو الوقف الخاص لطواحين عند الحديث عن عائلات حمصية منها الأتاسي. وتُطلب حجج الوقف لتعيين اسم الواقف والجهة المستفيدة."
+      },
+      {
+        "kind": "kin",
+        "source": "gueno-abel-two-atassi-brothers-land-1886",
+        "info": "تصف قراءة غينو صاحبي دعوى أرض آبل بأنهما أخوان من الأتاسي، وتحيل إلى الوثيقة ١٦ في السجل ١."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-ottoman-175-35-rifat-atassi-jableh-municipal-physician",
+        "info": "يظهر رفعت بن راغب في قراءة تعيين طب بلدية جبلة، وتسمي القائمة العائلية الأب محمد راغب الأتاسي."
+      },
+      {
+        "kind": "kin",
+        "source": "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
+        "info": "تذكر قائمة الأطباء بارعة الحسيني والدة لعاطف بن ماجد، وصبحية الدروبي أمًّا لبارعة. ويوافق شرح صورة الأسرة على اسمي بارعة وصبحية."
+      },
+      {
+        "kind": "record",
+        "source": "tbmm-1912-hama-homs-election-hasim-candidate-returns",
+        "info": "تضع مضبطة ١٩١٢ هاشم الأتاسي وهاشم زين العابدين في بندين، وتورد لكل منهما حصيلة مستقلة."
       }
     ],
     "articles": [
       "manawwar-najm-and-muhammad-ibrahim-atassi-marriage",
       "homs-atassi-qusayr-six-millstones-1934",
       "homs-atassi-waqf-library-reopening-and-family-initiative",
-      "homs-family-mill-waqf-and-collection-records"
+      "homs-family-mill-waqf-and-collection-records",
+      "abel-atassi-brothers-land-court-1886",
+      "rifat-atassi-bab-hood-to-jableh-municipal-practice",
+      "subhiya-droubi-baria-husseini-two-family-records",
+      "homs-1912-election-hasim-zayn-and-hasim-atassi"
     ],
     "see": []
   }

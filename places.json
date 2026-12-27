@@ -310,7 +310,10 @@
       "homs-probate-inventory-torn-header-smbh17-1911",
       "homs-fatima-khidr-inheritance-claim-and-document-dates",
       "emesa-roman-epitaphs-marthoon-azizos-parent-names",
-      "homs-1889-akhras-betrothal-three-mejidies-sign"
+      "homs-1889-akhras-betrothal-three-mejidies-sign",
+      "homs-1912-election-hasim-zayn-and-hasim-atassi",
+      "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati",
+      "homs-najah-saati-pharmacy-and-red-crescent-dispensary"
     ],
     "sources": [
       "yaqut-homs",
@@ -709,7 +712,10 @@
       "syrmh-droubi-mirmiran-firman-muheeb-archive-1901",
       "gueno-homs-1911-probate-inventory-smbh17-doc142",
       "gueno-fatima-khidr-abd-alhadi-land-share-1886",
-      "abdulkarim-roman-emesa-bilingual-parent-names-2023"
+      "abdulkarim-roman-emesa-bilingual-parent-names-2023",
+      "tbmm-1912-hama-homs-election-hasim-candidate-returns",
+      "syrmh-najah-saati-pharmacy-red-crescent-ibn-alwalid-publisher",
+      "homsonline-sarc-homs-1946-branch-1949-dispensary"
     ],
     "questions": [
       "aboud-prints",
@@ -998,7 +1004,10 @@
       "homs-probate-inventory-torn-header-smbh17-1911-evidence",
       "homs-fatima-khidr-inheritance-claim-and-document-dates-evidence",
       "emesa-roman-epitaphs-marthoon-azizos-parent-names-evidence",
-      "homs-1889-akhras-betrothal-three-mejidies-sign-evidence"
+      "homs-1889-akhras-betrothal-three-mejidies-sign-evidence",
+      "homs-1912-election-hasim-zayn-and-hasim-atassi-evidence",
+      "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati-evidence",
+      "homs-najah-saati-pharmacy-and-red-crescent-dispensary-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1619,17 +1628,23 @@
       "bell-droubi-encounter",
       "nebi-mend-bell-route",
       "homs-droubi-vaulted-lane",
-      "bahiri-droubi-new-street"
+      "bahiri-droubi-new-street",
+      "bayt-albasha-droubi-portico-balcony-and-fabric",
+      "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha"
     ],
     "sources": [
       "droubi-palace-visit",
       "droubi-palace-architecture",
       "bell-droubi-autograph",
-      "bell-diary-homs-1905"
+      "bell-diary-homs-1905",
+      "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+      "droubi-family-manzoul-juret-al-shayyah-street-label"
     ],
     "questions": [
       "droubi-palace-records",
-      "bell-droubi-place-spelling"
+      "bell-droubi-place-spelling",
+      "bayt-albasha-droubi-portico-balcony-and-fabric-evidence",
+      "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha-evidence"
     ]
   },
   {
@@ -2076,7 +2091,8 @@
     "articles": [
       "homs-bazarbashi-market-neighbors",
       "homs-goldsmith-souk-textile-bazarbashi-axis",
-      "homs-souk-goldsmith-bath-and-passages-2026"
+      "homs-souk-goldsmith-bath-and-passages-2026",
+      "homs-bazarbashi-mosque-teaching-sites-and-market-lanes"
     ],
     "sources": [
       "bazarbashi-souks-encyclopedia",
@@ -2084,12 +2100,14 @@
       "albayan-homs-gold-tailors-and-silk-2001",
       "sana-homs-old-souks-trade-specialties",
       "syriatv-homs-goldsmith-bath-and-passages-2026",
-      "rebuilding-syria-homs-market-committee-2026"
+      "rebuilding-syria-homs-market-committee-2026",
+      "homs-soufi-muhammad-khidr-jamali-bazarbashi-teaching"
     ],
     "questions": [
       "homs-bazarbashi-shops-map",
       "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
-      "homs-souk-goldsmith-bath-and-passages-2026-evidence"
+      "homs-souk-goldsmith-bath-and-passages-2026-evidence",
+      "homs-bazarbashi-mosque-teaching-sites-and-market-lanes-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -3410,7 +3428,9 @@
       "homs-milk-collectors-from-farms-to-dairy-2019",
       "qusayr-produce-cold-storage-in-escwa-fieldwork",
       "homs-qusayr-rastan-return-conditions-index-2026",
-      "homs-atassi-qusayr-six-millstones-1934"
+      "homs-atassi-qusayr-six-millstones-1934",
+      "abel-atassi-brothers-land-court-1886",
+      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal"
     ],
     "sources": [
       "isam-homs-agriculture-post-and-subdistricts-1308",
@@ -3423,7 +3443,8 @@
       "escwa-qusayr-cold-storage-center-survey",
       "iom-homs-districts-conditions-of-return-round5-2026",
       "gueno-atassi-six-millstones-qusayr-purchase-1934",
-      "gueno-abel-two-atassi-brothers-land-1886"
+      "gueno-abel-two-atassi-brothers-land-1886",
+      "mcphillips-upper-orontes-mills-survey-and-ayn-sakhneh"
     ],
     "questions": [
       "homs-qusayr-subdistrict-1308-to-1950-evidence",
@@ -3434,7 +3455,9 @@
       "homs-milk-collectors-from-farms-to-dairy-2019-evidence",
       "qusayr-produce-cold-storage-in-escwa-fieldwork-evidence",
       "homs-qusayr-rastan-return-conditions-index-2026-evidence",
-      "homs-atassi-qusayr-six-millstones-1934-evidence"
+      "homs-atassi-qusayr-six-millstones-1934-evidence",
+      "abel-atassi-brothers-land-court-1886-evidence",
+      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal-evidence"
     ]
   },
   {
@@ -4451,6 +4474,78 @@
     ],
     "questions": [
       "homs-al-tarjuman-hospital-shifa-name-1952-1979-evidence"
+    ]
+  },
+  {
+    "id": "homs-droubi-manzoul-juret-al-shayyah",
+    "name": "منزول آل الدروبي في جورة الشياح",
+    "aliases": [
+      "منزول الدروبي",
+      "شارع المنازيل"
+    ],
+    "kind": "منزول عائلي",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يسمي موقع آل الدروبي الشارع والحي في سطر تعريف المنزول.",
+    "precision": "يتعين الموضع باسم الحي والشارع في المصدر. رقم القطعة وحدودها بحاجة إلى مخطط.",
+    "articles": [
+      "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha"
+    ],
+    "sources": [
+      "droubi-family-manzoul-juret-al-shayyah-street-label"
+    ],
+    "questions": [
+      "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha-evidence"
+    ]
+  },
+  {
+    "id": "qusayr-ayn-sakhneh-historic-canal",
+    "name": "ساقية عين السخنة وبساتين القصير",
+    "aliases": [
+      "عين السخنة",
+      "قناة عين السخنة"
+    ],
+    "kind": "قناة ري تاريخية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يصف ماكفيليبس مجرى طوله نحو أربعة عشر كيلومترًا من عين السخنة إلى بساتين القصير.",
+    "precision": "يقيد الاسم والمنبع والوجهة على مستوى الناحية. لم تُعين حدود المجرى على خريطة.",
+    "articles": [
+      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal"
+    ],
+    "sources": [
+      "mcphillips-upper-orontes-mills-survey-and-ayn-sakhneh"
+    ],
+    "questions": [
+      "ayn-sakhneh-qusayr-gardens-fourteen-kilometre-canal-evidence"
+    ]
+  },
+  {
+    "id": "abel-homs-atassi-land-register-locality",
+    "name": "آبل في سجل أرض حمص",
+    "aliases": [
+      "آبل",
+      "أبل"
+    ],
+    "kind": "قرية في قيد محكمة",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "تُذكر آبل في وصف الوثيقة ١٦ من سجل المحكمة الأول، ٥ نيسان ١٨٨٦.",
+    "precision": "يتعين اسم القرية. وتُطلب حدود العقار من أصل السجل.",
+    "articles": [
+      "abel-atassi-brothers-land-court-1886"
+    ],
+    "sources": [
+      "gueno-abel-two-atassi-brothers-land-1886"
+    ],
+    "questions": [
+      "abel-atassi-brothers-land-court-1886-evidence"
     ]
   }
 ]

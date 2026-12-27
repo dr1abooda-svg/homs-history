@@ -2169,6 +2169,226 @@
           }
         ]
       }
+    },
+    {
+      "id": "munira-zayn-al-abidin-translation-distinct-from-zaynab",
+      "section": "branches",
+      "profile": "munira-abd-alhamid-droubi-zayn-al-abidin",
+      "text": "تسمي ترجمة هاشم منيرة بنت عبد الحميد الدروبي زوجة ثانيةً لوالده محمد سعيد، وتسمي زينب والدةً لهاشم بما يوافق قراءة ملفه العثماني.",
+      "refs": [
+        "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+        "kalipci-seyyid-hasim-parents-ottoman-personnel-record"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُراجع ملف هاشم في سجل ١٢/٩ لإثبات صيغة الأمومة ويُطلب قيد مستقل لتأريخ زواج منيرة.",
+        "question": "droubi-zayn-al-abidin-marriage-and-zaynab-name-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-hasim-zayn-abidin-zaynab-and-munira-droubi",
+            "type": "text",
+            "locator": "الفقرات الأولى بعد رأس الترجمة، ثم الفقرة الممهدة لقراءة العريضة"
+          },
+          {
+            "source": "kalipci-seyyid-hasim-parents-ottoman-personnel-record",
+            "type": "text",
+            "locator": "ص ٧٩، فقرة الأسرة والهوامش ٣–٥، BOA ŞD.SAİD 12/9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "homs-sami-ihsan-three-children-repeated-misbah",
+      "section": "branches",
+      "profile": "sami-misbah-droubi",
+      "text": "تسمي قراءتان ليلى ومصباح وسلمى أبناء سامي وإحسان. ويتكرر اسم مصباح في قيد والد سامي وقيد ابنه.",
+      "refs": [
+        "kolona-souriyoun-84-sami-droubi-children-and-mother",
+        "ahewar-abdelrahman-ihsan-memoir-family-and-translation"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يُراجع فهرس الطبعة وتُقابل أسماء الأسرة مع المواضع التي يستند إليها البورتريه والقراءة الصحفية.",
+        "question": "droubi-ihsan-sami-household-salma-misbah-layla-evidence",
+        "witnesses": [
+          {
+            "source": "kolona-souriyoun-84-sami-droubi-children-and-mother",
+            "type": "text",
+            "locator": "ص ٨، الفقرة عن حمص وسامية السباعي وفقرة الزواج والأبناء"
+          },
+          {
+            "source": "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
+            "type": "text",
+            "locator": "المادة 663851، فقرتا أبناء إحسان والعمل المشترك في الترجمة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sami-misbah-sibling-register-count-and-ghazi",
+      "section": "branches",
+      "profile": "sami-misbah-droubi",
+      "text": "تورد قائمتان عددين مختلفين لإخوة سامي، وتختلفان في إيراد سمير ورسم غازي. وتسمّي ترجمة غازي العائلية سامي شقيقه.",
+      "refs": [
+        "discover-syria-sami-droubi-six-siblings-samiya",
+        "alqiyady-sami-droubi-siblings-name-variants",
+        "droubi-family-ghazi-misbah-and-sami-fraternal-record"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "تُقابل صفحة النشأة في تراجم سامي وغازي بقيد أسرة أو نعي يصرح بالأسماء الكاملة.",
+        "question": "sami-misbah-droubi-siblings-ghazi-spelling-and-roster-evidence",
+        "witnesses": [
+          {
+            "source": "discover-syria-sami-droubi-six-siblings-samiya",
+            "type": "text",
+            "locator": "فقرتا الولادة والتعليم والخطوبة والزواج في قسم «سيرة حياته»"
+          },
+          {
+            "source": "alqiyady-sami-droubi-siblings-name-variants",
+            "type": "text",
+            "locator": "قسم النشأة والتعليم في المادة 669264"
+          },
+          {
+            "source": "droubi-family-ghazi-misbah-and-sami-fraternal-record",
+            "type": "text",
+            "locator": "عنوان ترجمة غازي وسطر الأخوّة وتفصيل الشهادة الثانوية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ihsan-bayyat-droubi-dictation-participation",
+      "section": "history",
+      "profile": "ihsan-bayyat-droubi-memoir-author",
+      "text": "تصف قراءة مذكرات إحسان دورها في تدوين إملاء سامي في أول عمل مشترك وتنسبه إلى «مذلون مهانون».",
+      "refs": [
+        "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
+        "worldcat-1262339243-droubi-mudhllun-muhanun"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل فقرة العمل المشترك في كتاب إحسان مع صفحة عنوان الطبعة الأولى من الترجمة ومقدمتها.",
+        "question": "droubi-bayyat-dictation-and-translation-household-work-evidence",
+        "witnesses": [
+          {
+            "source": "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
+            "type": "text",
+            "locator": "المادة 663851، فقرتا أبناء إحسان والعمل المشترك في الترجمة"
+          },
+          {
+            "source": "worldcat-1262339243-droubi-mudhllun-muhanun",
+            "type": "text",
+            "locator": "حقلا المؤلفون والناشر في بطاقة الكتاب"
+          }
+        ]
+      }
+    },
+    {
+      "id": "subhiya-baria-alaa-droubi-and-jamil-husseini-kinship",
+      "section": "branches",
+      "profile": "subhiya-alaa-al-din-droubi",
+      "text": "يصف ناشر الصورة صبحية ابنة علاء الدين وزوجة جميل الحسيني وأم بارعة، وتثبت ترجمة عاطف الأتاسي صلتَي الأمومة في قائمة أسرته.",
+      "refs": [
+        "elite-jamil-husseini-subhiya-droubi-baria-caption-1921",
+        "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
+        "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب نسخة مؤرخة من الصورة ويقابل تعريفها بقيد أحوال أو سجل زواج في حمص.",
+        "question": "subhiya-droubi-baria-husseini-two-family-records-evidence",
+        "witnesses": [
+          {
+            "source": "elite-jamil-husseini-subhiya-droubi-baria-caption-1921",
+            "type": "text",
+            "locator": "السطر المسمّي جميلًا وصبحية وبارعة والموضع والسنة"
+          },
+          {
+            "source": "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
+            "type": "text",
+            "locator": "البندان ١ و٢٥، ترجمتا رفعت وعاطف بن ماجد"
+          },
+          {
+            "source": "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption",
+            "type": "text",
+            "locator": "الفقرة التي تبدأ بخبر زواج علاء الدين في نهاية ١٨٩٦"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nusayba-qatay-name-and-widow-allowance-1922",
+      "section": "branches",
+      "profile": "nusayba-ahmad-najib-qatay",
+      "text": "يذكر شرح الصورة نسيبة قاطاي زوجة علاء الدين، ويذكر خبر راتب الأرملة تموز ١٩٢٢. يُطلب أصل قرار المالية لتعيين اسم المستفيدة.",
+      "refs": [
+        "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption",
+        "syrmh-alaa-droubi-widow-july-1922-pension-reading"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع الجريدة الرسمية وقيود المالية عن الشهر المذكور ويُطلب رقم القرار وصورة سطر اسم المستفيدة.",
+        "question": "nusayba-qatay-droubi-widow-pension-and-family-name-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-alaa-droubi-nusayba-qatay-sobhi-subhiya-family-caption",
+            "type": "text",
+            "locator": "الفقرة التي تبدأ بخبر زواج علاء الدين في نهاية ١٨٩٦"
+          },
+          {
+            "source": "syrmh-alaa-droubi-widow-july-1922-pension-reading",
+            "type": "text",
+            "locator": "فقرة التعريف بالزوجة وخاتمة خبر الدية والراتب"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-manzoul-juret-al-shayyah-address-witness",
+      "section": "places",
+      "text": "تسمي صفحة الأسرة منزول آل الدروبي في شارع المنازيل بجورة الشياح، ويُحفظ موضع بيت الباشا من وصفه المعماري.",
+      "refs": [
+        "droubi-family-manzoul-juret-al-shayyah-street-label",
+        "syrmh-bayt-albasha-entrance-arches-and-salon-fabric"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُطلب خريطة بلدية تحمل أسماء شوارع جورة الشياح وتُقارن بخريطة القلعة والغوطة التي يظهر فيها قصر الدروبي.",
+        "question": "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha-evidence",
+        "witnesses": [
+          {
+            "source": "droubi-family-manzoul-juret-al-shayyah-street-label",
+            "type": "text",
+            "locator": "سطر موقع منزول آل الدروبي، جورة الشياح وشارع المنازيل"
+          },
+          {
+            "source": "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+            "type": "text",
+            "locator": "فقرتا تناظر الواجهة وأروقة الشرفة والصالون"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bayt-albasha-entrance-and-veranda-elements",
+      "section": "places",
+      "text": "يميز الوصف بين عقود المدخل وعقود شرفة الصالون في بيت عبد الحميد الدروبي.",
+      "refs": [
+        "syrmh-bayt-albasha-entrance-arches-and-salon-fabric"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُسجل زاوية الصورة وموضعها ويُقابل وصف الشرفة بمقطع بناء أو سجل ترميم مؤرخ.",
+        "question": "bayt-albasha-droubi-portico-balcony-and-fabric-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-bayt-albasha-entrance-arches-and-salon-fabric",
+            "type": "text",
+            "locator": "فقرتا تناظر الواجهة وأروقة الشرفة والصالون"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3775,6 +3995,120 @@
           }
         ]
       }
+    },
+    {
+      "id": "shafiq-qariyat-akhras-mary-mirna-paternal-line",
+      "section": "branches",
+      "profile": "shafiq-qariyat-akhras-mirna-grandfather",
+      "text": "تسمي ميرنا شفيق قرية الأخرس جدها لأبيها، وتسمي مذكرات نقولا جان قرية الأخرس والدها وتذكر شفيقًا بالصيغة المركبة.",
+      "refs": [
+        "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+        "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُقابل المذكرات بقيد تأسيس الجمعية أو بسجل معاصر يورد الاسم المركب واسم الأب.",
+        "question": "shafiq-qariyat-akhras-and-jan-mirna-memoir-lineage-evidence",
+        "witnesses": [
+          {
+            "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+            "type": "text",
+            "locator": "ص ٥٠ المطبوعة، ص ٦٩ الرقمية، فقرة خبر زيارة الأب جريس صليبي"
+          },
+          {
+            "source": "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68",
+            "type": "text",
+            "locator": "ص ٥٩ و٦٨ المطبوعة، ص ٧٨ و٨٧ الرقميتان؛ اسم الأب وذكر الجد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-qariyat-akhras-association-two-dates",
+      "section": "history",
+      "profile": "shafiq-qariyat-akhras-mirna-grandfather",
+      "text": "تتفق المذكرات على مشاركة شفيق قرية الأخرس في الجمعية وتختلف في تاريخها بين ١٩٢٧ و١٩٣٧.",
+      "refs": [
+        "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+        "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "تُراجع قوائم الجمعيات وسجلات الإشهار والمراسلات الكنسية على سنتي ١٩٢٧ و١٩٣٧، وتُربط الأسماء بما يظهر في التوقيعات.",
+        "question": "damascus-mar-elian-homs-society-foundation-date-witnesses-evidence",
+        "witnesses": [
+          {
+            "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+            "type": "text",
+            "locator": "ص ٥٠ المطبوعة، ص ٦٩ الرقمية، فقرة خبر زيارة الأب جريس صليبي"
+          },
+          {
+            "source": "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68",
+            "type": "text",
+            "locator": "ص ٥٩ و٦٨ المطبوعة، ص ٧٨ و٨٧ الرقميتان؛ اسم الأب وذكر الجد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sami-akhras-2004-2011-2013-afc-positions",
+      "section": "history",
+      "profile": "sami-akhras-family-notice-finance-directory",
+      "text": "تذكر قائمة ٢٠٠٤ سامي مديرًا عامًا وشفيق رئيسًا، ويظهر الاسمان سنة ٢٠١١، وتذكر قائمة مؤتمر ٢٠١٣ سامي رئيسًا ومديرًا تنفيذيًا.",
+      "refs": [
+        "afc-melson-2004-shafiq-chairman-sami-general-manager",
+        "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+        "mfa-network-2013-sami-akhras-afc-chief-executive"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تقارن تواريخ الصفات في ٢٠٠٤ و٢٠١١ و٢٠١٣ بمحاضر مجلس الإدارة أو إشعارات التعيين المتاحة.",
+        "question": "sami-and-shafiq-akhras-afc-roles-2004-2011-2013-evidence",
+        "witnesses": [
+          {
+            "source": "afc-melson-2004-shafiq-chairman-sami-general-manager",
+            "type": "text",
+            "locator": "قائمة المسؤولين تحت اسم المؤسسة وفوق سطر ٢٢ كانون الأول ٢٠٠٤"
+          },
+          {
+            "source": "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+            "type": "text",
+            "locator": "ص ٩٥١ المطبوعة، ص ٥٨٥ من ملف العدد ٤٧٠، خانة مؤسسة التمويل العربية وترويسة أسفل الصفحة"
+          },
+          {
+            "source": "mfa-network-2013-sami-akhras-afc-chief-executive",
+            "type": "text",
+            "locator": "ص ٤ الرقمية، صف Sami Akhras في قائمة المندوبين"
+          }
+        ]
+      }
+    },
+    {
+      "id": "qariyat-akhras-elian-1983-journey",
+      "section": "history",
+      "profile": "shafiq-qariyat-akhras-mirna-grandfather",
+      "text": "تذكر اليوميات الدعوة إلى عيد مار إليان والانتقال إلى المشرفة وحمص، وتربط المناسبة بذاكرة شفيق قرية الأخرس.",
+      "refs": [
+        "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+        "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُراجع نشرات الرعية وشهادات المشرفة ويُقابل اسم الأب جريس والموعد في النص المعاصر.",
+        "question": "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983-evidence",
+        "witnesses": [
+          {
+            "source": "soufanieh-mirna-memoir-shafiq-qariyat-akhras-p50",
+            "type": "text",
+            "locator": "ص ٥٠ المطبوعة، ص ٦٩ الرقمية، فقرة خبر زيارة الأب جريس صليبي"
+          },
+          {
+            "source": "soufanieh-nicolas-memoir-shafiq-qariyat-akhras-p59-p68",
+            "type": "text",
+            "locator": "ص ٥٩ و٦٨ المطبوعة، ص ٧٨ و٨٧ الرقميتان؛ اسم الأب وذكر الجد"
+          }
+        ]
+      }
     }
   ],
   "family-atassi": [
@@ -3873,6 +4207,100 @@
             "source": "gueno-homs-family-mills-private-waqf-makki-folios",
             "type": "text",
             "locator": "ص ٢٢١–٢٢٢ المطبوعة، الهامش ٣٦٥؛ يوميات المكّي، الورقتان ١٢٥ و١٤٤ بحسب الإحالة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-abel-brothers-smbh-1886-identity",
+      "section": "branches",
+      "text": "تصف قراءة غينو صاحبي دعوى أرض آبل بأنهما أخوان من الأتاسي، وتحيل إلى الوثيقة ١٦ في السجل ١.",
+      "refs": [
+        "gueno-abel-two-atassi-brothers-land-1886"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقرأ الوثيقة ١٦ من السجل ١ وتُستخرج صيغة الاسمين كما أثبتهما كاتب المحكمة ووصف الأرض.",
+        "question": "abel-atassi-brothers-land-court-1886-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-abel-two-atassi-brothers-land-1886",
+            "type": "text",
+            "locator": "ص ٢٢٢، الهامش ٣٦٧؛ SMBH 1، الوثيقة ١٦"
+          }
+        ]
+      }
+    },
+    {
+      "id": "rifat-raghib-atassi-municipal-medicine-identity",
+      "section": "people",
+      "profile": "rifat-raghib-atassi-physician",
+      "text": "يظهر رفعت بن راغب في قراءة تعيين طب بلدية جبلة، وتسمي القائمة العائلية الأب محمد راغب الأتاسي.",
+      "refs": [
+        "syrmh-ottoman-175-35-rifat-atassi-jableh-municipal-physician",
+        "alatassi-doctors-genealogy-rifat-atif-baria-subhiya"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُعيّن نسخة السجل وموضع الورقتين وتُطلب نسخة منهما لمقابلتهما بكتاب التعيين ودفتر الرواتب.",
+        "question": "rifat-atassi-bab-hood-to-jableh-municipal-practice-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-ottoman-175-35-rifat-atassi-jableh-municipal-physician",
+            "type": "text",
+            "locator": "فقرة الدراسة والتعيين، والهامش ١، السجل العمومي 175/35"
+          },
+          {
+            "source": "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
+            "type": "text",
+            "locator": "البندان ١ و٢٥، ترجمتا رفعت وعاطف بن ماجد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-baria-subhiya-maternal-evidence",
+      "section": "branches",
+      "profile": "baria-jamil-husseini",
+      "text": "تذكر قائمة الأطباء بارعة الحسيني والدة لعاطف بن ماجد، وصبحية الدروبي أمًّا لبارعة. ويوافق شرح صورة الأسرة على اسمي بارعة وصبحية.",
+      "refs": [
+        "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
+        "elite-jamil-husseini-subhiya-droubi-baria-caption-1921"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُطلب نسخة مؤرخة من الصورة ويقابل تعريفها بقيد أحوال أو سجل زواج في حمص.",
+        "question": "subhiya-droubi-baria-husseini-two-family-records-evidence",
+        "witnesses": [
+          {
+            "source": "alatassi-doctors-genealogy-rifat-atif-baria-subhiya",
+            "type": "text",
+            "locator": "البندان ١ و٢٥، ترجمتا رفعت وعاطف بن ماجد"
+          },
+          {
+            "source": "elite-jamil-husseini-subhiya-droubi-baria-caption-1921",
+            "type": "text",
+            "locator": "السطر المسمّي جميلًا وصبحية وبارعة والموضع والسنة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-name-separate-from-zayn-candidate-1912",
+      "section": "people",
+      "text": "تضع مضبطة ١٩١٢ هاشم الأتاسي وهاشم زين العابدين في بندين، وتورد لكل منهما حصيلة مستقلة.",
+      "refs": [
+        "tbmm-1912-hama-homs-election-hasim-candidate-returns"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُطلب رمز الحفظ وصورة المضبطة الكاملة وتُقابل معها صورة العدد الصحفي ونتائج القضائين.",
+        "question": "homs-1912-election-hasim-zayn-and-hasim-atassi-evidence",
+        "witnesses": [
+          {
+            "source": "tbmm-1912-hama-homs-election-hasim-candidate-returns",
+            "type": "text",
+            "locator": "جدول المرشحين، بند المادة ٥٢، والتصديق المؤرخ ٢١ نيسان ١٣٢٨"
           }
         ]
       }
