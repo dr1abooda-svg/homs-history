@@ -2908,5 +2908,62 @@
     "article": "abdulqadir-droubi-jamal-al-din-house-boundary-1886",
     "question": "abdulqadir-droubi-jamal-al-din-house-boundary-1886-evidence",
     "description": "تحيل الحاشية إلى الوثيقة ٣٢ من سجل المحكمة ١، وتضع دار الدروبي عند الحد الغربي."
+  },
+  {
+    "id": "homs-textile-company-decree-1959-09-26",
+    "title": "ترخيص شركة حمص للغزل والنسيج",
+    "date": "٢٦ أيلول ١٩٥٩",
+    "iso": "1959-09-26",
+    "sort": 1959,
+    "precision": "day",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "مقابلة اسم الترخيص وأغراضه مع صيغة الشركة المعروضة بعد تسع سنوات",
+    "source": "uar-gazette-213-1959-homs-spinning-weaving-decree1715",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-spinning-weaving-company-decree-1715-1959-fair-1968",
+    "question": "homs-spinning-weaving-company-decree-1715-1959-fair-1968-evidence",
+    "description": "يحدد القرار ١٧١٥ مقر الشركة في حمص ويعدّد أغراضها الصناعية والتجارية."
+  },
+  {
+    "id": "homs-textile-companies-law-2024-03-13",
+    "title": "صدور قانون الشركة العامة للصناعات النسيجية",
+    "date": "١٣ آذار ٢٠٢٤",
+    "iso": "2024-03-13",
+    "sort": 2024,
+    "precision": "day",
+    "period": "recent",
+    "axis": "administration",
+    "topic": "ضبط الكيانات المسماة في القانون والمراحل التي تتطلب قرار تنفيذ",
+    "source": "syrian-gazette-13-2024-law11-homs-spinning-walid-two-companies",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-walid-spinning-company-names-law11-2024-textile-structure",
+    "question": "homs-walid-spinning-company-names-law11-2024-textile-structure-evidence",
+    "description": "تذكر قائمة المادة الثالثة شركة حمص العامة للغزل والنسيج والصباغة وشركة الوليد للغزل باسمين مستقلين."
+  },
+  {
+    "id": "homs-walid-gin-cotton-reception-2026-09-14",
+    "title": "إعلان استعداد محلج الوليد لاستقبال القطن",
+    "date": "١٤ أيلول ٢٠٢٦",
+    "iso": "2026-09-14",
+    "sort": 2026,
+    "precision": "day",
+    "period": "recent",
+    "axis": "services",
+    "topic": "تأريخ جاهزية الاستلام وطلب الدليل على بدء توريد القطن بعد التوقف",
+    "source": "sana-walid-homs-gin-prepares-for-cotton-season-2026",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-walid-gin-2026-cotton-reception-readiness",
+    "question": "homs-walid-gin-2026-cotton-reception-readiness-evidence",
+    "description": "يؤرخ الخبر اكتمال تجهيز المحلج قبل الاستلام المرتقب في ذلك الموسم."
   }
 ]

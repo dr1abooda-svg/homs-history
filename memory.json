@@ -1,6 +1,26 @@
 {
   "visuals": [
     {
+      "id": "homs-shawl-tmc-t85-0190",
+      "title": "شال حريري بخيط معدني من حمص في متحف النسيج الكندي",
+      "date": "١٩٢٠–١٩٥٠",
+      "source": "tmc-t85-0190-homs-silk-metal-thread-shawl",
+      "place": "homs",
+      "article": "homs-shawl-t85-0190-textile-museum-silk-metal-thread",
+      "kind": "صورة قطعة متحفية",
+      "period": "mandate",
+      "note": "تنسب بطاقة المتحف صنع الشال إلى حمص. وتعرض صورته وفق إذن الاستعمال التعليمي غير التجاري المنشور مع القطعة.",
+      "image": {
+        "path": "assets/homs-shawl-tmc-t85-0190.webp",
+        "width": 1922,
+        "height": 3930,
+        "alt": "شال طويل بدرجات النبيذي والبني الفاتح، تتخلله أشرطة هندسية وتظهر أهداب عند طرفيه.",
+        "credit": "متحف النسيج الكندي، هدية أوين شايم، T85.0190.",
+        "creditUrl": "https://collections.textilemuseum.ca/collection/2618/",
+        "licenseUrl": "https://collections.textilemuseum.ca/collection/2618/#copyright-modal"
+      }
+    },
+    {
       "id": "qattina-ifpo-21561",
       "title": "منظر جوي مائل لسد بحيرة حمص في تشرين الثاني ١٩٣٣",
       "date": "٢٢ تشرين الثاني ١٩٣٣",

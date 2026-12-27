@@ -1048,7 +1048,8 @@
       "sami-droubi-jamal-atassi-fanon-1963",
       "droubi-ihsan-sami-household-salma-misbah-layla",
       "sami-misbah-droubi-siblings-ghazi-spelling-and-roster",
-      "droubi-bayyat-dictation-and-translation-household-work"
+      "droubi-bayyat-dictation-and-translation-household-work",
+      "sami-droubi-dib-atlas-translation-reviewers-1960-1961"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -1066,7 +1067,9 @@
       "kolona-souriyoun-84-sami-droubi-children-and-mother",
       "discover-syria-sami-droubi-six-siblings-samiya",
       "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
-      "alqiyady-sami-droubi-siblings-name-variants"
+      "alqiyady-sami-droubi-siblings-name-variants",
+      "bnt-mohammad-dib-dar-kabira-sami-droubi-atlas-1960",
+      "qnl-mohammad-dib-alhariq-sami-droubi-jamil-saliba-1961"
     ],
     "events": [
       "droubi-translation-loom-1961",
@@ -2585,6 +2588,66 @@
     "events": [
       "homs-abdulqadir-droubi-court-house-1886-10-23"
     ],
+    "links": []
+  },
+  {
+    "id": "maher-akhras-homs-textile-directory",
+    "name": "ماهر الأخرس",
+    "aliases": [],
+    "type": "شخص",
+    "period": "recent",
+    "summary": "يسميه دليل إيبلا في عنوان شركة للنسيج والألبسة في حمص.",
+    "relation": "يُطلب قيد الشركة لتعيين الاسم القانوني والشركاء. وتحتاج صلة الفرع إلى وثيقة تسمّي القرابة.",
+    "refs": [
+      "ebla-homs-maher-mohannad-akhras-textile-clothing-directory"
+    ],
+    "articles": [
+      "maher-mohannad-akhras-homs-textile-and-clothing-directory"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "mohannad-akhras-homs-textile-directory",
+    "name": "مهند الأخرس",
+    "aliases": [],
+    "type": "شخص",
+    "period": "recent",
+    "summary": "يضع دليل إيبلا اسمه مع ماهر الأخرس في عنوان بطاقة منشأة نسيجية بحمص.",
+    "relation": "يُطلب قيد الشركة لتعيين الاسم القانوني والشركاء. وتحتاج صلة الفرع إلى وثيقة تسمّي القرابة.",
+    "refs": [
+      "ebla-homs-maher-mohannad-akhras-textile-clothing-directory"
+    ],
+    "articles": [
+      "maher-mohannad-akhras-homs-textile-and-clothing-directory"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "farah-akhras-homs-textile-thesis",
+    "name": "فرح الأخرس",
+    "aliases": [],
+    "type": "شخص",
+    "period": "recent",
+    "summary": "يسميها فهرس أطلس الجامعات في قيد رسالة عن معالجة الأقمشة الممزوجة في حمص.",
+    "relation": "يُطلب غلاف الرسالة لتثبيت الرسم الأكاديمي الكامل للاسم، وتُحقق صلة فرع الأسرة بوثيقة مستقلة.",
+    "refs": [
+      "atlas-universities-farah-akhras-homs-blended-fabric-thesis-2021"
+    ],
+    "articles": [
+      "farah-akhras-homs-textile-engineering-thesis-2021"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
     "links": []
   }
 ]

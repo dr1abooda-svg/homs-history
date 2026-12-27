@@ -2787,6 +2787,45 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-sami-mohammad-dib-three-atlas-reviewers",
+      "section": "history",
+      "profile": "sami-misbah-droubi",
+      "text": "تسمي بطاقات «الدار الكبيرة» و«الحريق» و«النول» سامي الدروبي مترجمًا. وتنسب مراجعة الطبعات الثلاث إلى عمر شخاشيرو، وجميل صليبا، وبديع الكسم تباعًا.",
+      "refs": [
+        "bnt-mohammad-dib-dar-kabira-sami-droubi-atlas-1960",
+        "qnl-mohammad-dib-alhariq-sami-droubi-jamil-saliba-1961",
+        "princeton-dib-loom-droubi",
+        "bibalex-dib-loom-droubi"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُقابل صفحات العنوان وبيانات الناشر في الطبعات المجموعة ببطاقات الطبعات المنفردة المؤرخة.",
+        "question": "sami-droubi-dib-atlas-translation-reviewers-1960-1961-evidence",
+        "witnesses": [
+          {
+            "source": "bnt-mohammad-dib-dar-kabira-sami-droubi-atlas-1960",
+            "type": "text",
+            "locator": "مسؤولية الترجمة والمراجعة وبيان النشر"
+          },
+          {
+            "source": "qnl-mohammad-dib-alhariq-sami-droubi-jamil-saliba-1961",
+            "type": "text",
+            "locator": "المدخل «الحريق»، Item-ID i16109958، PQ3989.D52 A59 1961"
+          },
+          {
+            "source": "princeton-dib-loom-droubi",
+            "type": "text",
+            "locator": "صفحة العنوان وأسماء المترجم والمراجع؛ طبعة برنستون PQ3989 .D52M412 1961"
+          },
+          {
+            "source": "bibalex-dib-loom-droubi",
+            "type": "text",
+            "locator": "القيد 222330، رقم التصنيف 843 D543"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -4693,6 +4732,90 @@
             "source": "sana-homs-tir-maaleh-five-forest-nurseries-season-2026-2027",
             "type": "text",
             "locator": "مقدمة الخطة وفقرة توزيع العمل على المشاتل الخمسة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-maher-mohannad-homs-textile-company-entry",
+      "section": "history",
+      "profile": "maher-akhras-homs-textile-directory",
+      "text": "يسمي دليل إيبلا ماهر ومهند الأخرس في عنوان شركة بحمص مصنفة في النسيج والألبسة. وتبقى صفتاهما في شركة مسجلة وتاريخها بحاجة إلى أصل القيد.",
+      "refs": [
+        "ebla-homs-maher-mohannad-akhras-textile-clothing-directory"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُبحث بالاسم التجاري في السجل الصناعي المنشور ودليل غرف الصناعة في حمص.",
+        "question": "maher-mohannad-akhras-homs-textile-and-clothing-directory-evidence",
+        "witnesses": [
+          {
+            "source": "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+            "type": "text",
+            "locator": "عنوان البطاقة وخانتا مجال العمل والمحافظة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-mohannad-textile-company-branch-unresolved",
+      "section": "history",
+      "profile": "mohannad-akhras-homs-textile-directory",
+      "text": "يظهر اسم مهند إلى جانب ماهر في عنوان المنشأة. ويحتاج تعيين صلتهما وبقية الفروع إلى سجل يصرّح بها.",
+      "refs": [
+        "ebla-homs-maher-mohannad-akhras-textile-clothing-directory"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "يُبحث بالاسم التجاري في السجل الصناعي المنشور ودليل غرف الصناعة في حمص.",
+        "question": "maher-mohannad-akhras-homs-textile-and-clothing-directory-evidence",
+        "witnesses": [
+          {
+            "source": "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+            "type": "text",
+            "locator": "عنوان البطاقة وخانتا مجال العمل والمحافظة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-farah-homs-blended-fabric-thesis-record",
+      "section": "history",
+      "profile": "farah-akhras-homs-textile-thesis",
+      "text": "ينسب فهرس أطلس الجامعات إلى فرح الأخرس رسالة عن معالجة الأقمشة الممزوجة في اختصاص هندسة الغزل والنسيج بحمص.",
+      "refs": [
+        "atlas-universities-farah-akhras-homs-blended-fabric-thesis-2021"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُبحث بعنوان الرسالة وتاريخ المناقشة في فهرس الجامعة وفي سجلات مكتبة الكلية.",
+        "question": "farah-akhras-homs-textile-engineering-thesis-2021-evidence",
+        "witnesses": [
+          {
+            "source": "atlas-universities-farah-akhras-homs-blended-fabric-thesis-2021",
+            "type": "text",
+            "locator": "عنوان الرسالة، خانتا اسم الباحث والقسم، وتاريخ المناقشة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-farah-homs-academic-record-branch-unresolved",
+      "section": "history",
+      "profile": "farah-akhras-homs-textile-thesis",
+      "text": "يعطي الفهرس اسم الباحثة واختصاصها. ويُطلب شاهد مستقل لتعيين صلتها بفرع حمصي مسمى من آل الأخرس.",
+      "refs": [
+        "atlas-universities-farah-akhras-homs-blended-fabric-thesis-2021"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "يُبحث بعنوان الرسالة وتاريخ المناقشة في فهرس الجامعة وفي سجلات مكتبة الكلية.",
+        "question": "farah-akhras-homs-textile-engineering-thesis-2021-evidence",
+        "witnesses": [
+          {
+            "source": "atlas-universities-farah-akhras-homs-blended-fabric-thesis-2021",
+            "type": "text",
+            "locator": "عنوان الرسالة، خانتا اسم الباحث والقسم، وتاريخ المناقشة"
           }
         ]
       }

@@ -1483,5 +1483,35 @@
     },
     "synthesis": "يرشد التتابع إلى محضري اللجنة والامتياز المطلوبين لتعيين دور الأعضاء وموضع المشروع على العاصي.",
     "followup": "muhyiddin-droubi-homs-water-electricity-committee-1927-evidence"
+  },
+  {
+    "id": "homs-spinning-production-1950-and-licence-1959",
+    "title": "سنة إنتاج من مراجعة الإسكوا وتاريخ ترخيص شركة الغزل",
+    "question": "ما رقم سجل المصنع الذي يحفظ تاريخ التشغيل وتاريخ تأسيس الشركة باسمها المنشور؟",
+    "left": {
+      "source": "escwa-1997-homs-spinning-weaving-dyeing-production-nationalization",
+      "finding": "يضع الجدول ١٩٥٠ لبدء الإنتاج ويورد ١٩٦٥ للتأميم."
+    },
+    "right": {
+      "source": "uar-gazette-213-1959-homs-spinning-weaving-decree1715",
+      "finding": "يظهر القرار ١٧١٥ في الجريدة الرسمية سنة ١٩٥٩."
+    },
+    "synthesis": "تُتبع علاقة المنشأة العاملة بالشركة المرخّصة عبر السجل الصناعي وعقد التأسيس والميزانية الأولى.",
+    "followup": "homs-spinning-company-production-date-1950-1959-nationalization-1965-evidence"
+  },
+  {
+    "id": "homs-loom-count-1902-and-workers-in-1920-handbook",
+    "title": "الأنوال في ١٩٠٢ والنسّاجون في دليل ١٩٢٠",
+    "question": "أين سجلات شحن تميّز منسوجات حمص المرسلة إلى مصر وتركيا قبيل الحرب العالمية الأولى؟",
+    "left": {
+      "source": "gueno-consular-report-damascus-3059-homs-looms-output-1902",
+      "finding": "ينقل المرجع نحو خمسة آلاف نول وتقدير قطع القماش السنوية."
+    },
+    "right": {
+      "source": "foreignoffice-syria-palestine-homs-textiles-egypt-turkey-handbook-1920",
+      "finding": "يورد الدليل نحو عشرة آلاف نسّاج قبل الحرب."
+    },
+    "synthesis": "توضح المقابلة وحدتي القياس والفترة التي يغطيها كل تقدير. وتحتاج نسبة العاملين إلى الأنوال إلى إحصاء واحد يعرف الوحدتين.",
+    "followup": "homs-cloth-trade-egypt-turkey-foreign-office-1920-evidence"
   }
 ]

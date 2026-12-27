@@ -1423,5 +1423,82 @@
     ],
     "people": [],
     "events": []
+  },
+  {
+    "id": "homs-spinning-weaving-dyeing-company",
+    "title": "شركة حمص للغزل والنسيج والصباغة",
+    "type": "شركة صناعية",
+    "summary": "تُحفظ صيغ اسم شركة حمص في ترخيص ١٩٥٩ وعرض ١٩٦٨ وقائمة ٢٠٢٤ مع تواريخ استعمال كل صيغة.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-spinning-weaving-company-decree-1715-1959-fair-1968",
+      "homs-spinning-company-production-date-1950-1959-nationalization-1965",
+      "homs-walid-spinning-company-names-law11-2024-textile-structure",
+      "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes",
+      "homs-central-region-textile-company-factories-decision-2214"
+    ],
+    "docs": [
+      "uar-gazette-213-1959-homs-spinning-weaving-decree1715",
+      "syrmh-aleppo-production-fair-1968-homs-spinning-weaving-dyeing",
+      "escwa-1997-homs-spinning-weaving-dyeing-production-nationalization",
+      "damascus-institute-2025-nationalization-homs-spinning-mills-1965",
+      "syrian-gazette-13-2024-law11-homs-spinning-walid-two-companies",
+      "sptechs-homs-spinning-weaving-dyeing-cotton-fabric-catalogue",
+      "damascus-institute-central-textile-company-homs-reorganization-2025"
+    ],
+    "people": [],
+    "events": [
+      "homs-textile-company-decree-1959-09-26",
+      "homs-textile-companies-law-2024-03-13"
+    ]
+  },
+  {
+    "id": "homs-walid-spinning-company",
+    "title": "شركة الوليد للغزل",
+    "type": "معمل غزل",
+    "summary": "تظهر شركة الوليد في قائمة ٢٠٢٤ وتتلقى قطنًا محلوجًا، ويُفهرس اسمها بجانب دراسة موقع معمل الوليد.",
+    "places": [
+      "homs",
+      "homs-walid-industrial-site"
+    ],
+    "articles": [
+      "homs-walid-spinning-company-names-law11-2024-textile-structure",
+      "hama-assi-gin-cotton-bales-to-homs-walid-2024",
+      "homs-walid-spinning-mill-residential-planning-proposal-2008",
+      "homs-central-region-textile-company-factories-decision-2214"
+    ],
+    "docs": [
+      "syrian-gazette-13-2024-law11-homs-spinning-walid-two-companies",
+      "industrynews-hama-assi-gin-homs-walid-cotton-bales-2024",
+      "zamanalwsl-homs-walid-mill-planning-three-hectares-proposal",
+      "damascus-institute-central-textile-company-homs-reorganization-2025"
+    ],
+    "people": [],
+    "events": [
+      "homs-textile-companies-law-2024-03-13"
+    ]
+  },
+  {
+    "id": "homs-walid-cotton-gin",
+    "title": "محلج الوليد بحمص",
+    "type": "محلج أقطان",
+    "summary": "تسجل تغطية موسم ٢٠١٩–٢٠٢٠ واردات المحلج ومخرجاته، ويؤرخ خبر أيلول ٢٠٢٦ إعلان استعداداته لاستقبال موسم جديد.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-walid-gin-eastern-syrian-cotton-receipts-2019-2020",
+      "homs-walid-gin-2026-cotton-reception-readiness"
+    ],
+    "docs": [
+      "thawra-walid-homs-gin-eastern-provinces-cotton-2019-2020",
+      "sana-walid-homs-gin-prepares-for-cotton-season-2026"
+    ],
+    "people": [],
+    "events": [
+      "homs-walid-gin-cotton-reception-2026-09-14"
+    ]
   }
 ]
