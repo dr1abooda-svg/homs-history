@@ -1049,7 +1049,8 @@
       "droubi-ihsan-sami-household-salma-misbah-layla",
       "sami-misbah-droubi-siblings-ghazi-spelling-and-roster",
       "droubi-bayyat-dictation-and-translation-household-work",
-      "sami-droubi-dib-atlas-translation-reviewers-1960-1961"
+      "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
+      "sami-droubi-dib-collected-editions-talia-and-wahda-beirut"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -1069,7 +1070,10 @@
       "ahewar-abdelrahman-ihsan-memoir-family-and-translation",
       "alqiyady-sami-droubi-siblings-name-variants",
       "bnt-mohammad-dib-dar-kabira-sami-droubi-atlas-1960",
-      "qnl-mohammad-dib-alhariq-sami-droubi-jamil-saliba-1961"
+      "qnl-mohammad-dib-alhariq-sami-droubi-jamil-saliba-1961",
+      "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+      "asjp-dib-droubi-talia-beirut-1967-bibliography",
+      "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table"
     ],
     "events": [
       "droubi-translation-loom-1961",
@@ -2599,13 +2603,16 @@
     "summary": "يسميه دليل إيبلا في عنوان شركة للنسيج والألبسة في حمص.",
     "relation": "يُطلب قيد الشركة لتعيين الاسم القانوني والشركاء. وتحتاج صلة الفرع إلى وثيقة تسمّي القرابة.",
     "refs": [
-      "ebla-homs-maher-mohannad-akhras-textile-clothing-directory"
+      "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+      "twentytwo-homs-covered-market-thirteen-branches-bazarbashi"
     ],
     "articles": [
-      "maher-mohannad-akhras-homs-textile-and-clothing-directory"
+      "maher-mohannad-akhras-homs-textile-and-clothing-directory",
+      "homs-akhras-textile-directory-commercial-address-bazarbashi"
     ],
     "places": [
-      "homs"
+      "homs",
+      "homs-bazarbashi-souks"
     ],
     "events": [],
     "links": []
@@ -2622,10 +2629,12 @@
       "ebla-homs-maher-mohannad-akhras-textile-clothing-directory"
     ],
     "articles": [
-      "maher-mohannad-akhras-homs-textile-and-clothing-directory"
+      "maher-mohannad-akhras-homs-textile-and-clothing-directory",
+      "homs-akhras-textile-directory-commercial-address-bazarbashi"
     ],
     "places": [
-      "homs"
+      "homs",
+      "homs-bazarbashi-souks"
     ],
     "events": [],
     "links": []
@@ -2648,6 +2657,79 @@
       "homs"
     ],
     "events": [],
+    "links": []
+  },
+  {
+    "id": "siham-abdulsater-akhras-zahrawi-biography",
+    "name": "سهام بنت عبد الساتر الأخرس",
+    "aliases": [
+      "سهام الأخرس"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تذكرها ترجمة فالح الزهراوي في خبر الزواج من نعيم الزهراوي سنة ١٩٥٧.",
+    "relation": "تُطلب وثيقة مستقلة لمقابلة صيغة الاسم وتعيين صلتها بفروع الأخرس الأخرى.",
+    "articles": [
+      "homs-naim-zahrawi-textile-management-and-siham-akhras"
+    ],
+    "refs": [
+      "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+      "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "naim-salim-zahrawi-homs-textile-administration",
+    "name": "نعيم سليم الزهراوي",
+    "aliases": [
+      "نعيم الزهراوي"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تذكر ترجمة محلية مدة عمله في إدارة الغزل، وتوثق تغطية ندوة ٢٠٢٦ انتقاله من التعليم والإدارة إلى البحث التاريخي.",
+    "relation": "يحتاج تحديد مدة شغل منصب شركة الغزل إلى كتاب التعيين وقرار نهاية الخدمة.",
+    "articles": [
+      "homs-naim-zahrawi-textile-management-and-siham-akhras"
+    ],
+    "refs": [
+      "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+      "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "zaki-al-naddaf-homs-weavers-union",
+    "name": "زكي النذاف",
+    "aliases": [
+      "زكي النداف"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "يتحدث عن انتقاله من الطباعة إلى العمل على النول في حمص، ويذكر اسمه وصفته في مكتب نقابة الحطّة والزنّار.",
+    "relation": "تُطلب وثيقة مستقلة لتعيين المطبعة التي عمل فيها، وموضع النول واسم صاحبه.",
+    "articles": [
+      "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career",
+      "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952"
+    ],
+    "refs": [
+      "feneks-hanna-zaki-naddaf-printing-loom-career-before-war",
+      "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957"
+    ],
+    "places": [
+      "homs",
+      "homs-hamidiyya-shops"
+    ],
+    "events": [
+      "homs-hatta-union-formation-1947"
+    ],
     "links": []
   }
 ]

@@ -1,6 +1,46 @@
 {
   "visuals": [
     {
+      "id": "homs-head-cloth-tmc-t86-0359",
+      "title": "غطاء رأس حمصي من مجموعة متحف النسيج الكندي",
+      "date": "١٩٢٠–١٩٦٠",
+      "period": "mandate",
+      "source": "tmc-t86-0359-homs-head-cloth-silk-metal-thread",
+      "place": "homs",
+      "article": "homs-head-cloth-t86-0359-tmc-brocade-silk-metal",
+      "kind": "صورة قطعة متحفية",
+      "note": "غطاء رأس فاتح فيه معينات ذهبية متداخلة وزينة صغيرة متكررة وشُرّابات عند الجانبين.",
+      "image": {
+        "path": "assets/tmc-t86-0359.webp",
+        "width": 3620,
+        "height": 2704,
+        "alt": "غطاء رأس فاتح فيه معينات ذهبية متداخلة وزينة صغيرة متكررة وشُرّابات عند الجانبين.",
+        "credit": "متحف النسيج الكندي، هدية الدكتور هاري هاردن، T86.0359. يُعرض تعليميًا دون استعمال تجاري.",
+        "creditUrl": "https://collections.textilemuseum.ca/collection/3700/fd1186a963bd384404b4f8101e564cad",
+        "licenseUrl": "https://collections.textilemuseum.ca/collection/3700/fd1186a963bd384404b4f8101e564cad#copyright-modal"
+      }
+    },
+    {
+      "id": "palmyra-met-01-25-1",
+      "title": "نقش امرأة مع أداتَي غزل من تدمر",
+      "date": "نحو ٥٠–١٥٠م",
+      "period": "ancient",
+      "source": "met-palmyra-limestone-portrait-spindle-distaff-01-25-1",
+      "place": "tadmor-homs-textile-collection",
+      "article": "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen",
+      "kind": "صورة قطعة متحفية",
+      "note": "نقش بارز لامرأة تدمرية ترتدي ثوبًا مطويًا. تظهر أداتا الغزل قرب يدها اليسرى أسفل النقش.",
+      "image": {
+        "path": "assets/met-01.25.1.jpg",
+        "width": 2978,
+        "height": 3722,
+        "alt": "نقش بارز لامرأة تدمرية ترتدي ثوبًا مطويًا. تظهر أداتا الغزل قرب يدها اليسرى أسفل النقش.",
+        "credit": "متحف المتروبوليتان للفنون، شراء ١٩٠١، 01.25.1. الصورة في الملكية العامة.",
+        "creditUrl": "https://www.metmuseum.org/art/collection/search/322367",
+        "licenseUrl": "https://www.metmuseum.org/policies/image-resources"
+      }
+    },
+    {
       "id": "homs-shawl-tmc-t85-0190",
       "title": "شال حريري بخيط معدني من حمص في متحف النسيج الكندي",
       "date": "١٩٢٠–١٩٥٠",

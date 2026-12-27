@@ -1437,7 +1437,10 @@
       "homs-spinning-company-production-date-1950-1959-nationalization-1965",
       "homs-walid-spinning-company-names-law11-2024-textile-structure",
       "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes",
-      "homs-central-region-textile-company-factories-decision-2214"
+      "homs-central-region-textile-company-factories-decision-2214",
+      "homs-dye-works-plot-peoples-park-wholesale-market-2008",
+      "homs-walid-jica-cotton-equipment-spindles-and-looms-1998",
+      "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998"
     ],
     "docs": [
       "uar-gazette-213-1959-homs-spinning-weaving-decree1715",
@@ -1446,7 +1449,10 @@
       "damascus-institute-2025-nationalization-homs-spinning-mills-1965",
       "syrian-gazette-13-2024-law11-homs-spinning-walid-two-companies",
       "sptechs-homs-spinning-weaving-dyeing-cotton-fabric-catalogue",
-      "damascus-institute-central-textile-company-homs-reorganization-2025"
+      "damascus-institute-central-textile-company-homs-reorganization-2025",
+      "zamanalwsl-homs-dye-works-5-76-hectares-peoples-park-2008",
+      "jica-syria-cotton-textile-equipment-homs-walid-spindles-1998",
+      "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998"
     ],
     "people": [],
     "events": [
@@ -1467,13 +1473,19 @@
       "homs-walid-spinning-company-names-law11-2024-textile-structure",
       "hama-assi-gin-cotton-bales-to-homs-walid-2024",
       "homs-walid-spinning-mill-residential-planning-proposal-2008",
-      "homs-central-region-textile-company-factories-decision-2214"
+      "homs-central-region-textile-company-factories-decision-2214",
+      "homs-walid-jica-cotton-equipment-spindles-and-looms-1998",
+      "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998",
+      "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025"
     ],
     "docs": [
       "syrian-gazette-13-2024-law11-homs-spinning-walid-two-companies",
       "industrynews-hama-assi-gin-homs-walid-cotton-bales-2024",
       "zamanalwsl-homs-walid-mill-planning-three-hectares-proposal",
-      "damascus-institute-central-textile-company-homs-reorganization-2025"
+      "damascus-institute-central-textile-company-homs-reorganization-2025",
+      "jica-syria-cotton-textile-equipment-homs-walid-spindles-1998",
+      "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998",
+      "sana-homs-walid-spinning-yarn-20-24-lab-and-production-feb-2025"
     ],
     "people": [],
     "events": [
@@ -1490,7 +1502,8 @@
     ],
     "articles": [
       "homs-walid-gin-eastern-syrian-cotton-receipts-2019-2020",
-      "homs-walid-gin-2026-cotton-reception-readiness"
+      "homs-walid-gin-2026-cotton-reception-readiness",
+      "homs-walid-gin-cotton-bale-warehouse-and-byproducts-2026"
     ],
     "docs": [
       "thawra-walid-homs-gin-eastern-provinces-cotton-2019-2020",
@@ -1499,6 +1512,51 @@
     "people": [],
     "events": [
       "homs-walid-gin-cotton-reception-2026-09-14"
+    ]
+  },
+  {
+    "id": "homs-hatta-belt-weavers-union",
+    "title": "نقابة الحطّة والزنّار في حمص",
+    "type": "نقابة حرفية",
+    "summary": "تسميها شهادتا النذاف ودعبول في سنة ١٩٤٧ وتحددان أسماء من مكتبها الأول، وتختلف روايات تاريخ العودة بعد حلها.",
+    "places": [
+      "homs",
+      "homs-hamidiyya-shops"
+    ],
+    "articles": [
+      "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952",
+      "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career"
+    ],
+    "people": [
+      "zaki-al-naddaf-homs-weavers-union"
+    ],
+    "events": [
+      "homs-hatta-union-formation-1947"
+    ],
+    "docs": [
+      "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957",
+      "feneks-hanna-zaki-naddaf-printing-loom-career-before-war"
+    ]
+  },
+  {
+    "id": "hassia-industrial-wastewater-treatment-plant",
+    "title": "محطة الصرف الصناعي في حسياء",
+    "type": "محطة معالجة",
+    "summary": "ذكرت إدارة حسياء سعة تشغيل وخطين للمعالجة، ويؤرخ خبر لاحق إجراءات الرصد والحجز عند مصب وادي الربيعة.",
+    "places": [
+      "hassia-industrial-city"
+    ],
+    "articles": [
+      "hassia-textile-sewer-line-industrial-treatment-plant-2021",
+      "hassia-treatment-effluent-sampling-rabia-to-orontes-2026"
+    ],
+    "people": [],
+    "events": [
+      "hassia-treatment-plant-put-in-service-2021"
+    ],
+    "docs": [
+      "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
+      "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026"
     ]
   }
 ]

@@ -1513,5 +1513,50 @@
     },
     "synthesis": "توضح المقابلة وحدتي القياس والفترة التي يغطيها كل تقدير. وتحتاج نسبة العاملين إلى الأنوال إلى إحصاء واحد يعرف الوحدتين.",
     "followup": "homs-cloth-trade-egypt-turkey-foreign-office-1920-evidence"
+  },
+  {
+    "id": "sami-droubi-dib-talia-editions-1967-1968",
+    "title": "تأريخ مجلد دار الطليعة بترجمة سامي الدروبي",
+    "question": "هل يعود اختلاف ١٩٦٧ و١٩٦٨ إلى طبعتين لدار الطليعة، وما أسماء المراجعين في المجلدات المجموعة؟",
+    "left": {
+      "source": "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+      "finding": "يقيد الفهرس نسخة من ٥٥٢ صفحة في سنة ١٩٦٨."
+    },
+    "right": {
+      "source": "asjp-dib-droubi-talia-beirut-1967-bibliography",
+      "finding": "تحيل حاشية إلى دار الطليعة سنة ١٩٦٧."
+    },
+    "synthesis": "تُطلب صور بيانات الطبع لمعرفة ما إذا كان الوصفان يعودان إلى مجلد واحد أو طبعتين.",
+    "followup": "sami-droubi-dib-collected-editions-talia-and-wahda-beirut-evidence"
+  },
+  {
+    "id": "homs-hatta-belt-union-election-1950-reorganization-1952",
+    "title": "انتخاب مكتب نقابة الحطّة والزنار وإعادة تشكيلها",
+    "question": "أي محضر يؤرخ لانتخاب المكتب وأي قرار يثبت إعادة تشكيل نقابة الحطّة والزنّار بعد حلها؟",
+    "left": {
+      "source": "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957",
+      "finding": "يؤرخ دعبول الانتخابات إلى ١٩٥٠ ويسمي إلياس أورفلي رئيسًا."
+    },
+    "right": {
+      "source": "kassioun-homs-weaving-unions-retrospective",
+      "finding": "يؤرخ خبر أبو ميشيل إعادة التشكيل إلى ١٩٥٢."
+    },
+    "synthesis": "تحتاج المقابلة إلى محضري الانتخاب وإعادة التشكيل لتعيين الإجراء الذي يشير إليه كل تاريخ.",
+    "followup": "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952-evidence"
+  },
+  {
+    "id": "homs-two-textile-museum-objects-t86-0359-and-t85-0190",
+    "title": "غطاء رأس وشال حمصيان في سجل متحف النسيج",
+    "question": "أي بطاقة اقتناء أو شهادة تسمّي هذا الصنف من غطاء الرأس وتحدد موضع صنعه في حمص؟",
+    "left": {
+      "source": "tmc-t86-0359-homs-head-cloth-silk-metal-thread",
+      "finding": "قطعة ١٣٥ × ١٢٦ سم مصنفة بوصفها غطاء رأس."
+    },
+    "right": {
+      "source": "tmc-t85-0190-homs-silk-metal-thread-shawl",
+      "finding": "قطعة ٢٢٥ × ١٠٦ سم مصنفة بوصفها شالًا."
+    },
+    "synthesis": "يثبت رقم كل قطعة مقاسها وتقنيات نسجها واقتناءها. وتُطلب تسمية حمصية يثبتها سجل الاقتناء أو الاستعمال لكل منهما.",
+    "followup": "homs-head-cloth-t86-0359-tmc-brocade-silk-metal-evidence"
   }
 ]

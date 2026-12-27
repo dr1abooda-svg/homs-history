@@ -607,6 +607,16 @@
         "kind": "record",
         "source": "bnt-mohammad-dib-dar-kabira-sami-droubi-atlas-1960",
         "info": "تسمي بطاقات «الدار الكبيرة» و«الحريق» و«النول» سامي الدروبي مترجمًا. وتنسب مراجعة الطبعات الثلاث إلى عمر شخاشيرو، وجميل صليبا، وبديع الكسم تباعًا."
+      },
+      {
+        "kind": "record",
+        "source": "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+        "info": "يسمي قيد دار التراث سامي الدروبي مترجمًا لمجلد طبعته دار الطليعة، ويؤرخه إلى ١٩٦٨. وتذكر حاشية بحثية ١٩٦٧ لدار الطليعة ببيروت."
+      },
+      {
+        "kind": "record",
+        "source": "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table",
+        "info": "يورد جدول ترجمات منشور طبعة دار الوحدة في بيروت سنة ١٩٨٥ ويسمي سامي الدروبي مترجمًا للأعمال الثلاثة."
       }
     ],
     "articles": [
@@ -694,7 +704,8 @@
       "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s",
       "muhyiddin-droubi-homs-water-electricity-committee-1927",
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
-      "sami-droubi-dib-atlas-translation-reviewers-1960-1961"
+      "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
+      "sami-droubi-dib-collected-editions-talia-and-wahda-beirut"
     ],
     "see": []
   },
@@ -1071,6 +1082,16 @@
         "kind": "record",
         "source": "atlas-universities-farah-akhras-homs-blended-fabric-thesis-2021",
         "info": "ينسب فهرس أطلس الجامعات إلى فرح الأخرس رسالة عن معالجة الأقمشة الممزوجة في اختصاص هندسة الغزل والنسيج بحمص."
+      },
+      {
+        "kind": "record",
+        "source": "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+        "info": "تضع بطاقة المنشأة المسمّاة باسم ماهر ومهند الأخرس عنوانها في بناء المعاز بساحة البازرباشي. وتحتاج وظيفة الموقع وحدود العقار إلى قيد يعيّنهما."
+      },
+      {
+        "kind": "record",
+        "source": "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+        "info": "تسمي ترجمة محلية سهام بنت عبد الساتر الأخرس في خبر مصاهرة مع نعيم الزهراوي سنة ١٩٥٧. ويحتاج الخبر إلى وثيقة ثانية مستقلة."
       }
     ],
     "articles": [
@@ -1130,7 +1151,9 @@
       "tarif-akhras-homs-fruit-packing-decisions-1991-2017",
       "homs-tir-maaleh-nurseries-forestry-production-programme-2026",
       "maher-mohannad-akhras-homs-textile-and-clothing-directory",
-      "farah-akhras-homs-textile-engineering-thesis-2021"
+      "farah-akhras-homs-textile-engineering-thesis-2021",
+      "homs-akhras-textile-directory-commercial-address-bazarbashi",
+      "homs-naim-zahrawi-textile-management-and-siham-akhras"
     ],
     "see": []
   },

@@ -2826,6 +2826,54 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-sami-dib-talia-beirut-1967-1968-edition-variation",
+      "section": "history",
+      "profile": "sami-misbah-droubi",
+      "text": "يسمي قيد دار التراث سامي الدروبي مترجمًا لمجلد طبعته دار الطليعة، ويؤرخه إلى ١٩٦٨. وتذكر حاشية بحثية ١٩٦٧ لدار الطليعة ببيروت.",
+      "refs": [
+        "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+        "asjp-dib-droubi-talia-beirut-1967-bibliography"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "تُقابل صفحة الطبع من نسخة رقم 28222 بصفحة عنوان أي نسخة مؤرخة ١٩٦٧، وتُراجع بطاقة نشر دار الوحدة والمقدمات المطبوعة.",
+        "question": "sami-droubi-dib-collected-editions-talia-and-wahda-beirut-evidence",
+        "witnesses": [
+          {
+            "source": "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+            "type": "text",
+            "locator": "حقول العنوان والمسؤولية والناشر وسنة النشر والصفحات"
+          },
+          {
+            "source": "asjp-dib-droubi-talia-beirut-1967-bibliography",
+            "type": "text",
+            "locator": "ص ١٦ الرقمية، إحالة دار الطليعة ببيروت وصفحتها الخامسة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-sami-dib-wahda-collected-volume-1985",
+      "section": "history",
+      "profile": "sami-misbah-droubi",
+      "text": "يورد جدول ترجمات منشور طبعة دار الوحدة في بيروت سنة ١٩٨٥ ويسمي سامي الدروبي مترجمًا للأعمال الثلاثة.",
+      "refs": [
+        "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل صفحة الطبع من نسخة رقم 28222 بصفحة عنوان أي نسخة مؤرخة ١٩٦٧، وتُراجع بطاقة نشر دار الوحدة والمقدمات المطبوعة.",
+        "question": "sami-droubi-dib-collected-editions-talia-and-wahda-beirut-evidence",
+        "witnesses": [
+          {
+            "source": "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table",
+            "type": "text",
+            "locator": "ص ١١ الرقمية، صف روايات محمد ديب المترجمة"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -4816,6 +4864,81 @@
             "source": "atlas-universities-farah-akhras-homs-blended-fabric-thesis-2021",
             "type": "text",
             "locator": "عنوان الرسالة، خانتا اسم الباحث والقسم، وتاريخ المناقشة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-maher-mohannad-bazarbashi-almaaz-building",
+      "section": "places",
+      "profile": "maher-akhras-homs-textile-directory",
+      "text": "تضع بطاقة المنشأة المسمّاة باسم ماهر ومهند الأخرس عنوانها في بناء المعاز بساحة البازرباشي. وتحتاج وظيفة الموقع وحدود العقار إلى قيد يعيّنهما.",
+      "refs": [
+        "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+        "twentytwo-homs-covered-market-thirteen-branches-bazarbashi"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُقابل خريطة الساحة بلوحة العقارات وتُطلب خانة نوع الموقع في سجل المنشأة.",
+        "question": "homs-akhras-textile-directory-commercial-address-bazarbashi-evidence",
+        "witnesses": [
+          {
+            "source": "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+            "type": "text",
+            "locator": "عنوان البطاقة وخانتا مجال العمل والمحافظة"
+          },
+          {
+            "source": "twentytwo-homs-covered-market-thirteen-branches-bazarbashi",
+            "type": "text",
+            "locator": "الفقرة التي تسمي الأسواق الثلاثة عشر ووصف تقاطع الممرات المقببة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-siham-abdulsater-naim-zahrawi-marriage-1957-report",
+      "section": "history",
+      "profile": "siham-abdulsater-akhras-zahrawi-biography",
+      "text": "تسمي ترجمة محلية سهام بنت عبد الساتر الأخرس في خبر مصاهرة مع نعيم الزهراوي سنة ١٩٥٧. ويحتاج الخبر إلى وثيقة ثانية مستقلة.",
+      "refs": [
+        "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع سجلات إدارة الشركة لسنة ١٩٦٨ والوثائق العائلية المتاحة بإذن أصحابها، مع فصل كل خبر عن الآخر.",
+        "question": "homs-naim-zahrawi-textile-management-and-siham-akhras-evidence",
+        "witnesses": [
+          {
+            "source": "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+            "type": "text",
+            "locator": "فقرة العمل الإداري وفقرة زواجه من سهام بنت عبد الساتر الأخرس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-siham-abdulsater-branch-research",
+      "section": "history",
+      "profile": "siham-abdulsater-akhras-zahrawi-biography",
+      "text": "تجمع الصحافة الثقافية وترجمة المؤرخ شواهد على مسيرة نعيم العامة. ويظل ربط سهام بنت عبد الساتر بفروع الأخرس المعينة قيد التحقيق.",
+      "refs": [
+        "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+        "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُراجع سجلات إدارة الشركة لسنة ١٩٦٨ والوثائق العائلية المتاحة بإذن أصحابها، مع فصل كل خبر عن الآخر.",
+        "question": "homs-naim-zahrawi-textile-management-and-siham-akhras-evidence",
+        "witnesses": [
+          {
+            "source": "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+            "type": "text",
+            "locator": "فقرة العمل الإداري وفقرة زواجه من سهام بنت عبد الساتر الأخرس"
+          },
+          {
+            "source": "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026",
+            "type": "text",
+            "locator": "ختام الخبر عن الميلاد والدراسة والتعليم والإدارة، وفقرة مشاركة سلام نعيم الزهراوي"
           }
         ]
       }

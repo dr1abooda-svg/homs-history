@@ -2965,5 +2965,41 @@
     "article": "homs-walid-gin-2026-cotton-reception-readiness",
     "question": "homs-walid-gin-2026-cotton-reception-readiness-evidence",
     "description": "يؤرخ الخبر اكتمال تجهيز المحلج قبل الاستلام المرتقب في ذلك الموسم."
+  },
+  {
+    "id": "homs-hatta-union-formation-1947",
+    "title": "تأسيس نقابة الحطّة والزنّار في شهادة عضويها",
+    "date": "١٩٤٧",
+    "sort": 1947,
+    "precision": "year",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "توقيت التأسيس والحل وعودة العمل النقابي في روايات المشاركين",
+    "source": "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952",
+    "question": "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952-evidence",
+    "description": "تورد الشهادة اسم النقابة وأسماء أعضاء مكتبها الأول."
+  },
+  {
+    "id": "hassia-treatment-plant-put-in-service-2021",
+    "title": "وضع محطة معالجة مياه حسياء الصناعية في الخدمة",
+    "date": "٢٠٢١",
+    "sort": 2021,
+    "precision": "year",
+    "period": "recent",
+    "axis": "water",
+    "topic": "مسار خط النسيج وسعة المعالجة وفق بيان إدخال المحطة في الخدمة",
+    "source": "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
+    "where": "مدينة حسياء الصناعية",
+    "places": [
+      "hassia-industrial-city"
+    ],
+    "article": "hassia-textile-sewer-line-industrial-treatment-plant-2021",
+    "question": "hassia-textile-sewer-line-industrial-treatment-plant-2021-evidence",
+    "description": "يذكر الخبر خط صرف مستقلًا يجمع المنصرفات النسيجية والهندسية والكيميائية."
   }
 ]

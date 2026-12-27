@@ -1,5 +1,5 @@
 {
-  "version": "39.0.0",
+  "version": "40.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -8901,6 +8901,296 @@
       "locator": "مقدمة الخبر والفقرتان الخاصتان بالتوقف وخدمة المصانع",
       "url": "https://sana.sy/locals/2580576/",
       "note": "يؤرخ اكتمال استعدادات استلام الموسم بعد توقف يقدره التقرير بأربع سنوات، ويصف وظيفة توريد القطن المحلوج إلى مصانع الغزل."
+    },
+    {
+      "id": "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957",
+      "title": "تأسيس نقابة الحطّة والزنّار ومكتبها في شهادتَي النذاف ودعبول",
+      "by": "عبد الله حنا، تفريغ مقابلة زكي النذاف وإبراهيم دعبول، مركز دراسات الشرق الحديث",
+      "year": "١٩٨٩ لتسجيل المقابلة",
+      "type": "شهادة مشاركين في النقابة",
+      "locator": "ص ٢٢١–٢٢٢، فقرات تأسيس النقابة وحلّها وانتخابات مكتبها",
+      "url": "https://www.zmo.de/fileadmin/Inhalte/Publikationen/PDFs/open_access/abdallah_hanna_7_11_2017.pdf#page=221",
+      "note": "يسمي دعبول أعضاء مكتبَين ويؤرخ التأسيس إلى ١٩٤٧، ويذكر النذاف عمله أمينًا للسر وعودته للمشاركة في انتخابات سنة ١٩٥٧."
+    },
+    {
+      "id": "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+      "title": "ثلاثية محمد ديب بترجمة سامي الدروبي في قيد دار الطليعة",
+      "by": "مؤسسة دار التراث، بطاقة رقم التسجيل 28222",
+      "year": "١٩٦٨ بحسب بطاقة المكتبة",
+      "type": "قيد نسخة في مكتبة",
+      "locator": "حقول العنوان والمسؤولية والناشر وسنة النشر والصفحات",
+      "url": "https://www.dar-alturath.org/library/book/28113",
+      "note": "تسجل البطاقة ٥٥٢ صفحة وتعطي بيروت ودار الطليعة وتاريخ ١٩٦٨، وتسمي سامي الدروبي مترجمًا."
+    },
+    {
+      "id": "asjp-dib-droubi-talia-beirut-1967-bibliography",
+      "title": "إحالة بحثية إلى ثلاثية محمد ديب في دار الطليعة بسنة ١٩٦٧",
+      "by": "المنصة الجزائرية للمجلات العلمية ASJP، حاشية دراسة عن الأدب الجزائري",
+      "year": "١٩٦٧ في حاشية توثّق الطبعة",
+      "type": "إحالة ببليوغرافية داخل بحث",
+      "locator": "ص ١٦ الرقمية، إحالة دار الطليعة ببيروت وصفحتها الخامسة",
+      "url": "https://asjp.cerist.dz/en/downArticle/41/14/2/49673#page=16",
+      "note": "تحيل الحاشية إلى طبعة دار الطليعة سنة ١٩٦٧ وتنسب الترجمة إلى سامي الدروبي. تُقابل السنة وصفحة العنوان مع قيد المكتبة المؤرخ ١٩٦٨."
+    },
+    {
+      "id": "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table",
+      "title": "ثلاثية محمد ديب بترجمة سامي الدروبي في جدول طبعات دار الوحدة",
+      "by": "المنصة الجزائرية للمجلات العلمية ASJP، جدول الترجمات",
+      "year": "١٩٨٥ بحسب صف الجدول",
+      "type": "جدول توثيق للنشر والترجمة",
+      "locator": "ص ١١ الرقمية، صف روايات محمد ديب المترجمة",
+      "url": "https://asjp.cerist.dz/en/downArticle/571/1/6/75903#page=11",
+      "note": "ينص الصف على اسم سامي الدروبي ويعين دار الوحدة في بيروت للثلاثية سنة ١٩٨٥."
+    },
+    {
+      "id": "met-palmyra-limestone-portrait-spindle-distaff-01-25-1",
+      "title": "مغزل وملفّ ألياف في نقش جنائزي تدمري من الحجر الكلسي",
+      "by": "متحف المتروبوليتان، قسم فنون غرب آسيا القديمة، رقم 01.25.1",
+      "year": "نحو ٥٠–١٥٠م بحسب المتحف",
+      "type": "بطاقة قطعة متحفية مع صورة في الملكية العامة",
+      "locator": "رقم القطعة ووصف اليد اليسرى والأبعاد وخانة الاقتناء",
+      "url": "https://www.metmuseum.org/art/collection/search/322367",
+      "note": "يعرّف المتحف الأداتين في يد المرأة، ويقيد الحجر الكلسي وتدمر وتاريخ الاقتناء سنة ١٩٠١."
+    },
+    {
+      "id": "met-between-empires-palmyra-two-women-spindle-distaff-cats-117-118",
+      "title": "مقابلة نقشَي تدمر ١١٧ و١١٨ وفيهما أدوات الغزل",
+      "by": "The World between Empires، متحف المتروبوليتان",
+      "year": "٢٠١٩ لنشر الفهرس",
+      "type": "فهرس معرض يتضمن مقارنة تمثيل الأدوات والزي",
+      "locator": "ص ١٦٩ المطبوعة، القطعتان ١١٧ و١١٨",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_World_between_Empires_Art_and_Identity_in_the_Ancient_Middle_East.pdf#page=193",
+      "note": "يعرض الفهرس نقش نيويورك 01.25.1 ونقش كوبنهاغن I.N. 1156 ويشرح دلالة أدوات الغزل في تمثيل المرأتين."
+    },
+    {
+      "id": "tmc-t86-0359-homs-head-cloth-silk-metal-thread",
+      "title": "غطاء الرأس T86.0359 من حمص في متحف النسيج الكندي",
+      "by": "متحف النسيج الكندي، قيد T86.0359، هدية الدكتور هاري هاردن",
+      "year": "١٩٢٠–١٩٦٠ تقدير المتحف",
+      "type": "بطاقة عينة نسيجية وصورة مأذون بعرضها تعليميًا",
+      "locator": "خانات مكان الصنع والخامة والصنعة والقياس ورقم القطعة",
+      "url": "https://collections.textilemuseum.ca/collection/3700/fd1186a963bd384404b4f8101e564cad",
+      "note": "تسند البطاقة القطعة إلى حمص وتذكر الحرير والخيط المعدني وقياس ١٣٥ × ١٢٦ سم ومجموعة تقنيات النسج والزينة."
+    },
+    {
+      "id": "vms-palmyra-kitot-tower-tomb-floral-wool-textile",
+      "title": "قطعة صوف مزخرف من مدفن كيتوت البرجي في تدمر",
+      "by": "المتحف الافتراضي للتراث السوري، بطاقة قطعة من متحف تدمر",
+      "year": "نحو سنة ١٠٠م بحسب البطاقة",
+      "type": "بطاقة أثر محفوظ ومعلومات الحفر",
+      "locator": "خانات Material وDate وItem Dimensions وExcavated from",
+      "url": "https://virtual-museum-syria.org/palmyra/piece-of-fabric-with-floral-designs/",
+      "note": "تذكر ٢٥ × ٣٣ سم وخامة الصوف ومدفن كيتوت البرجي موضعًا للعثور على القطعة."
+    },
+    {
+      "id": "anabasis-zuchowska-palmyra-textile-production-and-trade-2022",
+      "title": "المنسوجات وأدواتها في دراسة تجارة تدمر وصناعتها",
+      "by": "مارتا جوخوفسكا، Anabasis، جامعة جيشوف",
+      "year": "٢٠٢٢ للنشر",
+      "type": "دراسة أثرية وتجارية",
+      "locator": "ص ٢٦٨–٣٠٣، الملخص وخاتمة دراسة أدوات النسيج والمواد",
+      "url": "https://journals.ur.edu.pl/anabasis/article/view/10427",
+      "note": "تقابل الدراسة بقايا المنسوجات بصورها في النحت وأدوات النسج المكتشفة، وتبحث صلة العمل المحلي بمسالك التبادل."
+    },
+    {
+      "id": "sana-homs-walid-spinning-yarn-20-24-lab-and-production-feb-2025",
+      "title": "الغزول الممزوجة وفحوص مختبر معمل الوليد في شباط ٢٠٢٥",
+      "by": "سانا، تقرير من معمل الوليد للغزل وتصريح مديره المهندس علي شنتير",
+      "year": "١٦ شباط ٢٠٢٥",
+      "type": "خبر مؤرخ ينقل بيان تشغيل وفحوص",
+      "locator": "مطلع الخبر وفقرتا قسمي القطن والممزوج والنمر المطلوبة",
+      "url": "https://sana.sy/governorates/homs/2190309/",
+      "note": "يصف قسمي القطن والممزوج، ويذكر نحو عشرين طنًا منذ أول السنة ويعين نمرتَي ٢٠ و٢٤ وفحوص الشد والاستطالة والتشعر."
+    },
+    {
+      "id": "gutenberg-bell-homs-1905-striped-silk-house-looms-guide-rates",
+      "title": "حرير حمص المقلّم والأنوال في طريق غيرترود بيل سنة ١٩٠٥",
+      "by": "غيرترود بيل، «سورية، الصحراء والمزروع»، نص منشور في مشروع غوتنبرغ",
+      "year": "١٩٠٥ للزيارة، ١٩٠٧ للنشر الأول",
+      "type": "رحلة منشورة لصاحبة المشاهدة",
+      "locator": "ص ١٨١ من النص، الفقرة التي تسبق علامة ص ١٨٢ في فصل حمص",
+      "url": "https://www.gutenberg.org/cache/epub/63731/pg63731-images.html",
+      "note": "تفصل بيل ما رأته من الأنوال وخيوط الحرير في الطريق عن أرقام الأجور التي سمعتها من المرافق."
+    },
+    {
+      "id": "alkhabar-homs-ibrahim-bueiti-jamil-tayyib-cloth-trade-dolas-cretonne",
+      "title": "القماش في حديث إبراهيم بعيتي وجميل الطيّب عن حمص",
+      "by": "تلفزيون الخبر، مقابلة حرفي النسيج وتاجر القماش",
+      "year": "٢٥ كانون الثاني ٢٠٢١",
+      "type": "شهادة صحفية منسوبة إلى متحدثين مسمّيين",
+      "locator": "فقرات إبراهيم بعيتي عن الأقمشة ثم فقرة أسماء العباءة عند جميل الطيب",
+      "url": "https://alkhabar-sy.com/archives/106220",
+      "note": "يعرف بعيتي الدولس والكريتون والساتان من منظار البيع، ويربط الطيب أسماء العباءة بحسياء وصدد."
+    },
+    {
+      "id": "ouruba-homs-samar-dabjan-milan-needle-cotton-silk-training",
+      "title": "الميلان الحمصي في شهادة سمر دبجن عن التطريز والتعليم",
+      "by": "صحيفة العروبة، حديث مع نائب رئيس الجمعية الحرفية للأعمال التقليدية والمهن التراثية",
+      "year": "خبر معاصر من حمص",
+      "type": "شهادة حرفية منشورة باسم المتحدثة",
+      "locator": "فقرات خامات الميلان وانتقال المعرفة وتوثيق الخطوات",
+      "url": "https://ouruba.alwehda.gov.sy/?p=157552",
+      "note": "تذكر الإبرة والخيوط القطنية وبريم الحرير، وتصف تعليم التطريز في المنزل وتنظيم ورش لتعليم الحرفة."
+    },
+    {
+      "id": "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+      "title": "مدد إدارة شركة الغزل واسم سهام الأخرس في ترجمة محلية لنعيم الزهراوي",
+      "by": "فالح الزهراوي، ترجمة منشورة مع صورة نعيم الزهراوي",
+      "year": "٢٠٠٩ لنشر البطاقة، و١٩٥٧ و١٩٦٨ و١٩٨٣ للأحداث المذكورة",
+      "type": "ترجمة محلية تفصّل العمل والمصاهرة في رواية منشورة",
+      "locator": "فقرة العمل الإداري وفقرة زواجه من سهام بنت عبد الساتر الأخرس",
+      "url": "https://www.flickr.com/photos/29630435@N04/3317758877/",
+      "note": "تذكر البطاقة تولي إدارة شركة الغزل والنسيج بين ١٩٦٨ و١٩٨٣ وتعيّن سهام بنت عبد الساتر الأخرس في خبر الزواج سنة ١٩٥٧."
+    },
+    {
+      "id": "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026",
+      "title": "مسيرة نعيم الزهراوي في ندوة مديرية ثقافة حمص",
+      "by": "سانا، تقرير عن ندوة وتأطير وثائق تاريخية",
+      "year": "٨ تموز ٢٠٢٦ للنشر",
+      "type": "خبر ثقافي مؤرخ يثبت الاسم والمسار العام",
+      "locator": "ختام الخبر عن الميلاد والدراسة والتعليم والإدارة، وفقرة مشاركة سلام نعيم الزهراوي",
+      "url": "https://sana.sy/culture-and-arts/2522137/",
+      "note": "يعين الاسم نعيم سليم الزهراوي، ومولده ووفاته وعمله في الإدارة قبل تفرغه للتوثيق، ويسمي ابنته سلام في سياق الندوة."
+    },
+    {
+      "id": "twentytwo-homs-covered-market-thirteen-branches-bazarbashi",
+      "title": "البازرباشي والمنسوجات ضمن أسواق حمص المسقوفة",
+      "by": "Twentytwo Architectural Group، مقال «نسيج الحياة من حمص»",
+      "year": "وصف للأسواق قبل ٢٠١١ وتغطية لاحقة لأعمالها",
+      "type": "وصف معماري يورد أسماء الفروع وصلاتها العمرانية",
+      "locator": "الفقرة التي تسمي الأسواق الثلاثة عشر ووصف تقاطع الممرات المقببة",
+      "url": "https://22architecture.org/نسيج-الحياة-من-حمص-السوق-المسقوف/",
+      "note": "يسمي البازرباشي والمنسوجات والصاغة والقيصرية فروعًا للقطاع المسقوف، ويصف الممرات ونقاط التقاطع."
+    },
+    {
+      "id": "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
+      "title": "إدخال محطة حسياء للخدمة وخط الصرف للصناعات النسيجية",
+      "by": "صحيفة الفرات، نقل عن تصريح مدير مدينة حسياء الصناعية",
+      "year": "٢٠٢١ لوضع المحطة في الخدمة",
+      "type": "خبر تشغيل يتضمن السعة وتوزيع الوصلات",
+      "locator": "فقرة مساحة المحطة وسعتها والخطين الداخلين من المدينة الصناعية",
+      "url": "https://furat.alwehda.gov.sy/?p=65061",
+      "note": "يعطي ٥٥٠٠ متر مكعب يوميًا للسعة، ويضع النسيج في خط الصناعات الكيميائية والهندسية والنسيجية."
+    },
+    {
+      "id": "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026",
+      "title": "عينات منصرف محطة حسياء ومسار وادي الربيعة إلى العاصي",
+      "by": "سانا، تصريحات مديري الموارد المائية ومحطة المعالجة في حسياء",
+      "year": "٢٠٢٦",
+      "type": "خبر مؤرخ يتضمن إجراءات رصد وإعادة تأهيل",
+      "locator": "الفقرات الخاصة بنتائج بعض العينات والهطولات ومراقبة المعالجة قبل التصريف",
+      "url": "https://sana.sy/locals/2482083/",
+      "note": "يسجل مخالفة بعض العينات للمعايير بحسب مدير الموارد المائية، ويصف مسار المنصرف من وادي الربيعة نحو العاصي وقت الأمطار."
+    },
+    {
+      "id": "sana-hassia-textile-meeting-cotton-chain-and-transport",
+      "title": "مطالب صنّاع النسيج في اجتماع مدينة حسياء الصناعية",
+      "by": "سانا، خبر عن اجتماع إدارة المدينة الصناعية والصناعيين",
+      "year": "٢٠٢٥",
+      "type": "خبر مؤرخ عن اجتماع قطاعي وما طرح فيه",
+      "locator": "فقرتا سلسلة القطن والمحالج والغزل ومطالب النقل والماء وأعمال الصباغة",
+      "url": "https://sana.sy/governorates/homs/2220275/",
+      "note": "يسمي سلسلة مقترحة من القطن والمحالج إلى المنتج النهائي، وينقل مطلب تشغيل نقل سكة حديد من حمص وتأمين أسواق خارجية."
+    },
+    {
+      "id": "sana-hassia-76-industrial-plots-textile-included-2026",
+      "title": "طرح مقاسم صناعية في حسياء تشمل قطاع النسيج",
+      "by": "سانا، خبر عن طرح المدينة الصناعية مقاسم جديدة وفق بيان وزارة الاقتصاد والصناعة",
+      "year": "٢٠٢٦",
+      "type": "خبر عن إعلان مقاسم صناعية",
+      "locator": "فقرتا العدد الإجمالي والقطاعات الأربعة المشمولة",
+      "url": "https://sana.sy/economy/2450097/",
+      "note": "يحدد الإعلان ٧٦ مقسمًا للقطاعات الغذائية والهندسية والكيميائية والنسيجية مجتمعة."
+    },
+    {
+      "id": "persee-stauffer-palmyra-cashmere-wool-and-roman-textile-trade",
+      "title": "خليط الكشمير وصوف الغنم في قراءة منسوجات تدمر",
+      "by": "آنماري شتاوفر، «Imports and Exports of Textiles in Roman Syria»، Topoi",
+      "year": "٢٠٠٧",
+      "type": "دراسة أثرية للمواد المستعملة وأسواق التبادل",
+      "locator": "ص ٣٥٩، فقرة الكشمير وصوف الغنم وموضع النسج المرجح",
+      "url": "https://www.persee.fr/doc/topoi_1764-0733_2007_act_8_1_2644?pageId=T17_359",
+      "note": "تميّز الدراسة قطعًا من كشمير ناعم عن مواد تجمع الكشمير بصوف الغنم، وتطرح منشأ المادة الخام وموضع النسج على نحو منفصل."
+    },
+    {
+      "id": "uvic-homs-cotton-weavers-dima-count-1932-1933",
+      "title": "أعداد قطع الديما عند نسّاجي القطن في حمص",
+      "by": "Crafts of Syria، مشروع جامعة فيكتوريا، نقلاً عن جورج حكيم",
+      "year": "١٩٣٢–١٩٣٣ للرقمين المذكورين",
+      "type": "فهرس حرف يستند إلى جدول صناعي سابق",
+      "locator": "مدخل Homs: Cotton Weavers والمرجع إلى Economic Organization of Syria",
+      "url": "https://craftsofsyria.uvic.ca/homs-cotton-weavers/",
+      "note": "يعين الديما منتجًا رئيسيًا ويسجل ١٧٤ ألف قطعة في ١٩٣٢ و٢٠٢ ألف قطعة في ١٩٣٣."
+    },
+    {
+      "id": "alkateb-syrian-silk-adil-bitar-hand-spun-yarn-homs-2009",
+      "title": "بيع الحرير المغزول يدويًا إلى نسّاجي حمص في شهادة عادل بيطار",
+      "by": "مايا الكاتب، «الحرير السوري»، المعهد الدنماركي بدمشق، الطبعة الثانية",
+      "year": "١ آب ٢٠٠٩ للمقابلة، ٢٠١١ لمقدمة الطبعة الثانية",
+      "type": "بحث ميداني يذكر طريق تسويق الخيط",
+      "locator": "الملحق الثامن، ص ٦٧ المطبوعة، مقابلة عادل بيطار",
+      "url": "https://permies.com/t/38693/a/33323/Syrian-Silk.pdf?download_attachment=true#page=69",
+      "note": "تذكر بيع خيط الحرير بواسطة جامع إلى نوالة حمص وحماة، وتسمّي الحطّة وثوب القز ضمن المصنوعات."
+    },
+    {
+      "id": "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998",
+      "title": "منتجات غزل حمص والوليد ووحدات الإنتاج في جرد جايكا",
+      "by": "الوكالة اليابانية للتعاون الدولي ووزارة الصناعة، تقرير الصناعات النسيجية",
+      "year": "آذار ١٩٩٨ لنشر التقرير",
+      "type": "جدول ناتج سنوي في مسح شركات القطاع العام",
+      "locator": "جدول 4.3-4، ص 4-74، ص ٩٦ الرقمية من الجزء الثاني",
+      "url": "https://openjicareport.jica.go.jp/pdf/11413481_02.pdf#page=96",
+      "note": "يقيد إنتاجًا بالمتر لفئتي قماش حمص، وإنتاجًا بالطن لخيط الوليد في صف مجاور."
+    },
+    {
+      "id": "jica-syria-cotton-textile-equipment-homs-walid-spindles-1998",
+      "title": "أنوال غزل حمص ومغازل الوليد في جرد جايكا",
+      "by": "الوكالة اليابانية للتعاون الدولي ووزارة الصناعة، تقرير الصناعات النسيجية",
+      "year": "آذار ١٩٩٨ لنشر التقرير",
+      "type": "جرد تجهيزات شركات القطاع العام",
+      "locator": "جدول 4.3-3، ص 4-73، ص ٩٥ الرقمية من الجزء الثاني",
+      "url": "https://openjicareport.jica.go.jp/pdf/11413481_02.pdf#page=95",
+      "note": "يورد ٥٠٤٠ مغزلًا و١٤٠ نولًا في صف غزل حمص و٦٧ ألف مغزل في صف الوليد."
+    },
+    {
+      "id": "zamanalwsl-homs-dye-works-5-76-hectares-peoples-park-2008",
+      "title": "أرض معمل المصابغ قبالة حديقة الشعب في عرض المخطط",
+      "by": "زمان الوصل، عرض دراسة تنظيم المنشآت الصناعية في حمص",
+      "year": "٧ كانون الثاني ٢٠٠٨",
+      "type": "خبر تخطيطي يورد قياس الموقع وحدوده التقريبية",
+      "locator": "بند «نقل شركة حمص للمصابغ»",
+      "url": "https://www.zamanalwsl.net/news/article/2825/",
+      "note": "ينسب ٥٫٧٦ هكتارات لأرض المعمل في جوار سوق الهال، ويشير إلى دراسة أولية لتوسعة السوق."
+    },
+    {
+      "id": "feneks-hanna-zaki-naddaf-printing-loom-career-before-war",
+      "title": "الانتقال من المطبعة إلى النول في حديث زكي النذاف",
+      "by": "غزوان خزام وعبد الله حنا، إعادة نشر تفريغ مقابلة زكي النذاف في فينكس",
+      "year": "١٩٨٩ للمقابلة، ٢٠٢٣ لإعادة النشر",
+      "type": "شهادة عامل عن انتقاله بين مهنتين",
+      "locator": "فاتحة شهادة زكي، فقرات المطبعة والعمل على نول أخيه والعودة إلى حمص",
+      "url": "https://www.feneks.net/study/eco/66713-2023-06-12-21-47-04",
+      "note": "يسمي نسيب الشاهين وماري شقرا في قصة العمل في المطبعة ثم يذكر الانتقال إلى النول عند الأخ الأكبر."
+    },
+    {
+      "id": "sana-hassia-dry-port-rail-branch-khneifis-2025",
+      "title": "مناقشة تفريعة حسياء والمرفأ الجاف على محور حمص–دمشق",
+      "by": "سانا، خبر اجتماع لمؤسسة الخطوط الحديدية وإدارة مدينة حسياء الصناعية",
+      "year": "٢٠٢٥",
+      "type": "خبر متابعة مشروع نقل وشحن",
+      "locator": "فقرة التفريعة ومحطة خنيفيس وشرح التخليص والشحن",
+      "url": "https://sana.sy/governorates/homs/2202305/",
+      "note": "يعين التفريعة والمرفأ ومحطة خنيفيس الجديدة، ويذكر أن تحديد الأعمال المتبقية من أهداف الاجتماع."
+    },
+    {
+      "id": "tiraz-homs-area-sukhnah-black-silk-red-geometric-embroidery",
+      "title": "ثياب السخنة في دليل مناطق المنسوجات لدى مركز طراز",
+      "by": "مركز طراز، دليل منطقة حمص في فهرس الثياب",
+      "year": "بطاقة رقمية، وصف لأزياء تقليدية",
+      "type": "مدخل فهرسة إقليمي للأزياء",
+      "locator": "فقرة مدينة السخنة في صفحة منطقة حمص",
+      "url": "https://app.tirazcentre.org/area/16",
+      "note": "تُعرّف الفقرة ثياب السخنة بخامة حرير سوداء وتطريز هندسي بخيط حريري أحمر."
     }
   ],
   "articles": [
@@ -13504,7 +13794,8 @@
         "homs-goldsmith-souk-textile-bazarbashi-axis",
         "juret-al-shayyah-droubi-manzoul-and-historic-bayt-albasha",
         "homs-bazarbashi-mosque-teaching-sites-and-market-lanes",
-        "nuri-homs-west-side-market-expansion-photo-1950s"
+        "nuri-homs-west-side-market-expansion-photo-1950s",
+        "homs-akhras-textile-directory-commercial-address-bazarbashi"
       ],
       "sections": [
         {
@@ -13563,7 +13854,8 @@
         "sami-droubi-jamal-atassi-fanon-1963",
         "ghazi-and-sami-misbah-droubi-fraternal-source",
         "salma-sami-droubi-in-cairo-condolence-1967",
-        "sami-droubi-dib-atlas-translation-reviewers-1960-1961"
+        "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
+        "sami-droubi-dib-collected-editions-talia-and-wahda-beirut"
       ],
       "batch": 2,
       "question": "sami-misbah-droubi-loom-translation-evidence",
@@ -14897,7 +15189,8 @@
         "nadim-aboud-homs-club-argentina",
         "diaspora-printing-gift",
         "issa-asad-homs-history-book",
-        "homs-national-library-first-decade"
+        "homs-national-library-first-decade",
+        "homs-weavers-nami-jafet-thousand-looms-sao-paulo-1907"
       ],
       "question": "homs-club-sao-paulo-library-jaliah-evidence",
       "sections": [
@@ -17068,7 +17361,9 @@
         "homs-milan-embroidery-and-materials",
         "homs-hatta-counts-silk-weaving-1932-1933",
         "homs-hamidiyya-handloom-room-shop-and-qaysariyya-1989",
-        "homs-hatta-loom-winding-matwaya-mard-and-stone-weights"
+        "homs-hatta-loom-winding-matwaya-mard-and-stone-weights",
+        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952",
+        "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career"
       ],
       "focus": "أين محضر إعادة تشكيل النقابة وما الذي تحدده سجلات الأجور سنة ١٩٥٢؟",
       "question": "homs-headscarf-belt-weavers-oral-history-evidence",
@@ -20509,7 +20804,8 @@
         "homs-tailors-fibriya-khan-name",
         "homs-trade-committees-restoration-2025-2026",
         "homs-souk-goldsmith-bath-and-passages-2026",
-        "homs-coppersmith-engraving-hand-tools"
+        "homs-coppersmith-engraving-hand-tools",
+        "homs-akhras-textile-directory-commercial-address-bazarbashi"
       ],
       "focus": "أين تنتهي محال الصاغة عند البازرباشي في السجلات التجارية المؤرخة؟",
       "question": "homs-goldsmith-souk-textile-bazarbashi-axis-evidence",
@@ -33195,7 +33491,8 @@
       "summary": "يضع خبر مذكرة التفاهم ضاحية للعاملين إلى جانب المنطقة المتخصصة، ويوفر نقطة بدء لمتابعة تغير المساكن في المحور الصناعي.",
       "related": [
         "tarif-akhras-hassia-sugar-refinery-2010",
-        "tarif-morhaf-akhras-hassia-enterprise-listing"
+        "tarif-morhaf-akhras-hassia-enterprise-listing",
+        "hassia-textile-plot-allocation-76-mixed-industry-2026"
       ],
       "focus": "ما أول قسم سكني سيُسلّم للعاملين في مشروع حسياء؟",
       "question": "hassia-industrial-housing-statement-2026-evidence",
@@ -43797,7 +44094,8 @@
         "homs-orontes-meanders-and-garden-parcels-may-1945",
         "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
         "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s",
-        "abdulqadir-droubi-jamal-al-din-house-boundary-1886"
+        "abdulqadir-droubi-jamal-al-din-house-boundary-1886",
+        "homs-naim-zahrawi-textile-management-and-siham-akhras"
       ],
       "focus": "ما صيغة حدود القطعة في الوثيقة ١٠٨ وما منطوق الحكم فيها؟",
       "question": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence",
@@ -45588,7 +45886,8 @@
         "homs-spinning-company-production-date-1950-1959-nationalization-1965",
         "homs-walid-spinning-company-names-law11-2024-textile-structure",
         "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes",
-        "homs-central-region-textile-company-factories-decision-2214"
+        "homs-central-region-textile-company-factories-decision-2214",
+        "homs-naim-zahrawi-textile-management-and-siham-akhras"
       ],
       "focus": "أي قيد يثبت تاريخ ظهور «الصباغة» في اسم الشركة بعد ترخيص ١٩٥٩؟",
       "question": "homs-spinning-weaving-company-decree-1715-1959-fair-1968-evidence",
@@ -45637,7 +45936,8 @@
       "related": [
         "tarif-morhaf-akhras-hassia-enterprise-listing",
         "tarif-akhras-homs-fruit-packing-decisions-1991-2017",
-        "farah-akhras-homs-textile-engineering-thesis-2021"
+        "farah-akhras-homs-textile-engineering-thesis-2021",
+        "homs-akhras-textile-directory-commercial-address-bazarbashi"
       ],
       "focus": "ما رقم قيد منشأة ماهر ومهند الأخرس وتاريخ إنشائها ومجال تصنيعها المحدد؟",
       "question": "maher-mohannad-akhras-homs-textile-and-clothing-directory-evidence",
@@ -45686,7 +45986,10 @@
         "homs-headscarf-belt-weavers-oral-history",
         "homs-silk-qaysariyya-weaving",
         "homs-shawl-t85-0190-textile-museum-silk-metal-thread",
-        "homs-1902-consular-count-of-looms-and-cloth-pieces"
+        "homs-1902-consular-count-of-looms-and-cloth-pieces",
+        "homs-head-cloth-t86-0359-tmc-brocade-silk-metal",
+        "homs-dima-cotton-pieces-1932-1933",
+        "homs-hama-hand-spun-silk-yarn-mediator-dier-mama-2009"
       ],
       "focus": "أين الجدول الذي قيّد إنتاج الحطّة بالقطعة في ١٩٣٢ و١٩٣٣؟",
       "question": "homs-hatta-counts-silk-weaving-1932-1933-evidence",
@@ -45735,7 +46038,8 @@
       "related": [
         "homs-abaya-wool-loom-and-tailoring",
         "homs-dibo-textile-piecework-and-cloth-trade",
-        "sadad-wool-abayas-and-rugs-to-homs-damascus-markets"
+        "sadad-wool-abayas-and-rugs-to-homs-damascus-markets",
+        "homs-cloth-merchant-bueiti-dolas-cretonne-satin"
       ],
       "focus": "أي عينات أو فواتير من سوق حمص تعرّف نوع قماش الخيمة واسم ناسجه وبائعه؟",
       "question": "homs-tent-cloth-strips-and-ribbons-craft-souk-evidence",
@@ -45782,7 +46086,8 @@
       "summary": "يظهر اسم سامي الدروبي مترجمًا في ثلاثة قيود لأعمال محمد ديب. وتختلف أسماء المراجعين في البطاقات بين عمر شخاشيرو وجميل صليبا وبديع الكسم.",
       "related": [
         "sami-misbah-droubi-loom-translation",
-        "sami-droubi-jamal-atassi-fanon-1963"
+        "sami-droubi-jamal-atassi-fanon-1963",
+        "sami-droubi-dib-collected-editions-talia-and-wahda-beirut"
       ],
       "focus": "كيف انتقلت أسماء المراجعين من طبعات أطلس المنفردة إلى الطبعات التي ضمت الأعمال الثلاثة؟",
       "question": "sami-droubi-dib-atlas-translation-reviewers-1960-1961-evidence",
@@ -45833,7 +46138,9 @@
       "related": [
         "homs-hatta-counts-silk-weaving-1932-1933",
         "homs-silk-qaysariyya-weaving",
-        "qatna-royal-tomb-seven-weave-structures-stauffer"
+        "qatna-royal-tomb-seven-weave-structures-stauffer",
+        "homs-head-cloth-t86-0359-tmc-brocade-silk-metal",
+        "homs-hama-hand-spun-silk-yarn-mediator-dier-mama-2009"
       ],
       "focus": "ما المستند الذي عيّن حمص موضعًا لصنع الشال T85.0190، وهل يسمّي مكان اقتنائه الأول؟",
       "question": "homs-shawl-t85-0190-textile-museum-silk-metal-thread-evidence",
@@ -45928,7 +46235,8 @@
       "related": [
         "qatna-granary-heated-wall-3215",
         "tell-nebi-mend-archaeobotanical-charred-sample-chronology",
-        "qatna-royal-tomb-seven-weave-structures-stauffer"
+        "qatna-royal-tomb-seven-weave-structures-stauffer",
+        "palmyra-kitot-tower-tomb-floral-wool-25-by-33"
       ],
       "focus": "أيّ عينات مدفن قطنا تعطي موضعًا لآثار الأرجوان بجانب بقايا نسيج مرقمة؟",
       "question": "qatna-royal-tomb-purple-dye-archaeochemical-record-evidence",
@@ -45976,7 +46284,8 @@
       "summary": "ينقل تقرير قصر قطنا تمييز آن ماري شتاوفر سبع بُنى للنسج. وتشرح دراسة الحفظ الدقيق كيف يمكن لطبعة الخيط أن تبقى في المادة المعدنية بعد اضمحلال الألياف.",
       "related": [
         "qatna-royal-tomb-purple-dye-archaeochemical-record",
-        "homs-shawl-t85-0190-textile-museum-silk-metal-thread"
+        "homs-shawl-t85-0190-textile-museum-silk-metal-thread",
+        "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen"
       ],
       "focus": "كيف ربطت سجلات الحفائر كل بنية نسيجية معروفة برقم العينة وطبقة المدفن؟",
       "question": "qatna-royal-tomb-seven-weave-structures-stauffer-evidence",
@@ -46079,7 +46388,9 @@
         "homs-spinning-company-production-date-1950-1959-nationalization-1965",
         "hama-assi-gin-cotton-bales-to-homs-walid-2024",
         "homs-walid-spinning-mill-residential-planning-proposal-2008",
-        "homs-central-region-textile-company-factories-decision-2214"
+        "homs-central-region-textile-company-factories-decision-2214",
+        "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025",
+        "homs-walid-jica-cotton-equipment-spindles-and-looms-1998"
       ],
       "focus": "أين محاضر الانتقال الإداري لمصنعي حمص والوليد بعد نشر القانون ١١؟",
       "question": "homs-walid-spinning-company-names-law11-2024-textile-structure-evidence",
@@ -46127,7 +46438,9 @@
       "related": [
         "homs-orontes-irrigated-perimeters-sewage-plan-1984",
         "homs-sewerage-municipal-divisions-and-general-company-1984-1990",
-        "homs-rainy-and-dry-sewer-flow-1984-industrial-context"
+        "homs-rainy-and-dry-sewer-flow-1984-industrial-context",
+        "hassia-textile-sewer-line-industrial-treatment-plant-2021",
+        "homs-dye-works-plot-peoples-park-wholesale-market-2008"
       ],
       "focus": "متى رُبط مصرف مصنع الصباغة في حمص بمحطة المعالجة، وما الشاهد الذي يسميه؟",
       "question": "homs-textile-dyeing-factory-sewerage-appraisal-1984-evidence",
@@ -46177,7 +46490,8 @@
         "homs-walid-spinning-company-names-law11-2024-textile-structure",
         "tarif-akhras-homs-fruit-packing-decisions-1991-2017",
         "homs-walid-gin-eastern-syrian-cotton-receipts-2019-2020",
-        "homs-walid-gin-2026-cotton-reception-readiness"
+        "homs-walid-gin-2026-cotton-reception-readiness",
+        "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025"
       ],
       "focus": "ما وزن القطن الذي تسلمه غزل الوليد وحده من شحنة محلج العاصي؟",
       "question": "hama-assi-gin-cotton-bales-to-homs-walid-2024-evidence",
@@ -46224,7 +46538,8 @@
       "summary": "يسمي خبر محلج الوليد المحافظات الثلاث التي وردت منها الأقطان بين تشرين الأول ٢٠١٩ وكانون الثاني ٢٠٢٠. ويورد عدد بالات القطن المحلوج حتى وقت التقرير.",
       "related": [
         "hama-assi-gin-cotton-bales-to-homs-walid-2024",
-        "homs-walid-gin-2026-cotton-reception-readiness"
+        "homs-walid-gin-2026-cotton-reception-readiness",
+        "homs-walid-gin-cotton-bale-warehouse-and-byproducts-2026"
       ],
       "focus": "أي دفتر يثبت جهة وصول بالات الموسم من محلج حمص ووزنها في استلام كل مصنع؟",
       "question": "homs-walid-gin-eastern-syrian-cotton-receipts-2019-2020-evidence",
@@ -46272,7 +46587,9 @@
       "related": [
         "homs-hatta-counts-silk-weaving-1932-1933",
         "homs-textile-improvement-company",
-        "homs-cloth-trade-egypt-turkey-foreign-office-1920"
+        "homs-cloth-trade-egypt-turkey-foreign-office-1920",
+        "homs-bell-1905-striped-silk-houses-and-yarn-in-street",
+        "homs-weavers-nami-jafet-thousand-looms-sao-paulo-1907"
       ],
       "focus": "هل قيّد التقرير رقم ٣٠٥٩ الأنوال حسب الحي والمادة أم أعطى رقمًا واحدًا للمدينة؟",
       "question": "homs-1902-consular-count-of-looms-and-cloth-pieces-evidence",
@@ -46416,7 +46733,9 @@
       "summary": "تعرض بطاقة مصنع حمص أقمشةً قطنيةً بحسب العرض والوزن وطريقة التشطيب. وتسمّي فئات من الأقمشة مثل الكريتون والفانيلا والساتان في وصف القماش المصبوغ.",
       "related": [
         "homs-spinning-weaving-company-decree-1715-1959-fair-1968",
-        "homs-cloth-trade-egypt-turkey-foreign-office-1920"
+        "homs-cloth-trade-egypt-turkey-foreign-office-1920",
+        "homs-cloth-merchant-bueiti-dolas-cretonne-satin",
+        "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998"
       ],
       "focus": "أين دليل منتجات مصنع حمص المؤرخ وعينات القماش الموافقة لخاناته؟",
       "question": "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes-evidence",
@@ -46465,7 +46784,8 @@
       "related": [
         "homs-headscarf-belt-weavers-oral-history",
         "homs-silk-souk-vaults-and-ventilation",
-        "homs-ibrahim-daboul-mattanas-handloom-apprenticeship"
+        "homs-ibrahim-daboul-mattanas-handloom-apprenticeship",
+        "homs-bell-1905-striped-silk-houses-and-yarn-in-street"
       ],
       "focus": "أي سجلات عقارية تعيّن غرف العمل ودكاكين الأنوال في الحميدية بمواقعها؟",
       "question": "homs-hamidiyya-handloom-room-shop-and-qaysariyya-1989-evidence",
@@ -46513,7 +46833,8 @@
       "summary": "يورد خبر برنامج التخطيط مساحة ٣٫٦٨ هكتارات لمعمل الوليد داخل منطقة سكنية. ويذكر تقديرًا لمساحة أرض السكن في دراسة مشتركة لتنظيم موقعه وموقع شركة النفط المجاور.",
       "related": [
         "homs-orchards-defined-planning-area-1946-1966",
-        "homs-walid-spinning-company-names-law11-2024-textile-structure"
+        "homs-walid-spinning-company-names-law11-2024-textile-structure",
+        "homs-dye-works-plot-peoples-park-wholesale-market-2008"
       ],
       "focus": "ما حدود الموقعين في المخطط الأولي وما الذي اعتمد رسميًا منه؟",
       "question": "homs-walid-spinning-mill-residential-planning-proposal-2008-evidence",
@@ -46560,7 +46881,9 @@
       "summary": "يسجل تقييم ١٩٨٤ فرقًا بين جريان الشبكة المشتركة في المطر وجريانها في وقت الجفاف. ويورد متوسط المطر السنوي لكل مدينة في عرض الظروف التي سبقت تصميم الشبكة.",
       "related": [
         "homs-textile-dyeing-factory-sewerage-appraisal-1984",
-        "homs-sewage-treatment-1998-rated-capacity-and-population"
+        "homs-sewage-treatment-1998-rated-capacity-and-population",
+        "hassia-textile-sewer-line-industrial-treatment-plant-2021",
+        "hassia-treatment-effluent-sampling-rabia-to-orontes-2026"
       ],
       "focus": "أي قياسات في ملحق ٤ تفصل بين وقت المطر ووقت الجفاف على المسارات التي تخدم منطقة المصنع؟",
       "question": "homs-rainy-and-dry-sewer-flow-1984-industrial-context-evidence",
@@ -46609,7 +46932,8 @@
       "summary": "تضع دراسة منشورة سنة ٢٠٢٥ مقر شركة الغزل والنسيج في المنطقة الوسطى في حمص، وتعرض أسماء مصانع مرتبطة بها، من بينها الوليد للغزل ومصنع حمص للغزل والنسيج والصباغة.",
       "related": [
         "homs-walid-spinning-company-names-law11-2024-textile-structure",
-        "homs-spinning-weaving-company-decree-1715-1959-fair-1968"
+        "homs-spinning-weaving-company-decree-1715-1959-fair-1968",
+        "hassia-textile-plot-allocation-76-mixed-industry-2026"
       ],
       "focus": "ما الهيكل التنظيمي المرفق بالقرار ٢٢١٤ الذي يعيّن وحدات الغزل التابعة لمقر حمص؟",
       "question": "homs-central-region-textile-company-factories-decision-2214-evidence",
@@ -46657,7 +46981,8 @@
       "summary": "يذكر إبراهيم دعبول أن والدته أوصلته إلى مطانس الحاصباني لتعلّم النول في أوائل الثلاثينيات. ويصف عمل الصانع بالأجر عن القطعة في الفترة التي يتذكرها.",
       "related": [
         "homs-dibo-textile-piecework-and-cloth-trade",
-        "homs-hamidiyya-handloom-room-shop-and-qaysariyya-1989"
+        "homs-hamidiyya-handloom-room-shop-and-qaysariyya-1989",
+        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952"
       ],
       "focus": "أين قيد الحرفة الذي يسمي مطانس الحاصباني وعمال نوله؟",
       "question": "homs-ibrahim-daboul-mattanas-handloom-apprenticeship-evidence",
@@ -46705,7 +47030,9 @@
       "summary": "يفيد تفريغ المقابلة أن الدولاب يلف الخيط على المواسير، وأن القماش الناتج يلف على المطواية. وتحدد الشهادة لفظين لحمل الخيط وشده قبل مروره في النول.",
       "related": [
         "homs-naddaf-handloom-shuttle-and-reed",
-        "homs-headscarf-belt-weavers-oral-history"
+        "homs-headscarf-belt-weavers-oral-history",
+        "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen",
+        "homs-milan-embroidery-needle-cotton-silk-household-training"
       ],
       "focus": "أين تظهر المطواية والمرد والأباليج في نول حمصي محفوظ أو صورة مؤرخة؟",
       "question": "homs-hatta-loom-winding-matwaya-mard-and-stone-weights-evidence",
@@ -46753,7 +47080,8 @@
       "summary": "يؤرخ خبر سانا في ١٤ أيلول ٢٠٢٦ انتهاء تجهيز محلج الوليد لاستقبال القطن بعد توقف دام أربع سنوات بحسب الخبر. ويذكر مسؤولوه وجهة القطن المحلوج في حلقة التصنيع.",
       "related": [
         "homs-walid-gin-eastern-syrian-cotton-receipts-2019-2020",
-        "hama-assi-gin-cotton-bales-to-homs-walid-2024"
+        "hama-assi-gin-cotton-bales-to-homs-walid-2024",
+        "homs-walid-gin-cotton-bale-warehouse-and-byproducts-2026"
       ],
       "focus": "متى قُيدت أول كمية قطن مستلمة بعد إعلان استعداد محلج الوليد في أيلول ٢٠٢٦؟",
       "question": "homs-walid-gin-2026-cotton-reception-readiness-evidence",
@@ -46786,6 +47114,1219 @@
           "grade": "unresolved",
           "refs": [
             "sana-walid-homs-gin-prepares-for-cotton-season-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952",
+      "title": "نقابة الحطّة والزنّار بين تأسيس ١٩٤٧ وروايتَي إعادة التشكيل",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "توقيت التأسيس والحل وعودة العمل النقابي في روايات المشاركين",
+      "scope": "حمص، نقابة الحطّة والزنّار كما يتذكر مكتبها زكي النذاف وإبراهيم دعبول",
+      "summary": "يسمي دعبول عبد الكريم خاتون رئيسًا وزكي النذاف أمين سر في المكتب الأول. وتتباين إحالات العودة بين انتخابات سنة ١٩٥٠ وخبر إعادة تشكيل سنة ١٩٥٢.",
+      "related": [
+        "homs-headscarf-belt-weavers-oral-history",
+        "homs-ibrahim-daboul-mattanas-handloom-apprenticeship",
+        "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career"
+      ],
+      "focus": "أي محضر يؤرخ لانتخاب المكتب وأي قرار يثبت إعادة تشكيل نقابة الحطّة والزنّار بعد حلها؟",
+      "question": "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "first-board",
+          "title": "المكتب الأول في شهادة دعبول",
+          "text": "يحدد دعبول سنة ١٩٤٧ للتأسيس، ويعين عبد الكريم خاتون رئيسًا وزكي النذاف أمين سر ويسمي نفسه مفتشًا. ويذكر النذاف معطيات عضويته وحل النقابة سنة ١٩٤٩.",
+          "grade": "original",
+          "refs": [
+            "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957"
+          ]
+        },
+        {
+          "id": "different-dates",
+          "title": "موعد انتخابات جديدة وموعد إعادة التشكيل",
+          "text": "يروي دعبول انتخاب مكتب برئاسة إلياس أورفلي في سنة ١٩٥٠. وتضع رواية أبي ميشيل التي أوردتها قاسيون إعادة تشكيل النقابة في سنة ١٩٥٢. وتحتاج المقابلة إلى تعيين إجراء كل تاريخ.",
+          "grade": "conflicting",
+          "refs": [
+            "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957",
+            "kassioun-homs-weaving-unions-retrospective"
+          ]
+        },
+        {
+          "id": "registry",
+          "title": "طلب المحاضر لتعيين كل إجراء",
+          "text": "يمكن لسجل الحل وقرارات الاعتراف ومحاضر الاقتراع أن تثبت ما إذا كان التاريخان يعودان إلى انتخاب داخلي وإعادة تشكيل معترف بها، أو إلى تأريخين مختلفين للإجراء نفسه.",
+          "grade": "unresolved",
+          "refs": [
+            "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957",
+            "kassioun-homs-weaving-unions-retrospective"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
+      "title": "ترجمة سامي الدروبي لثلاثية محمد ديب في طبعتَي الطليعة والوحدة",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "تاريخ نشر الأعمال الثلاثة في مجلد واحد ومقابلة وصف النسخ",
+      "scope": "بيروت، قيد دار الطليعة وإحالات دار الوحدة لترجمة الدروبي",
+      "summary": "تفهرس مؤسسة دار التراث مجلد دار الطليعة في سنة ١٩٦٨ وتثبت اسم المترجم. وتذكر إحالة أخرى ١٩٦٧ للناشر نفسه، وتوثق دراسة طبعة دار الوحدة سنة ١٩٨٥.",
+      "related": [
+        "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
+        "sami-misbah-droubi-loom-translation"
+      ],
+      "focus": "هل يعود اختلاف ١٩٦٧ و١٩٦٨ إلى طبعتين لدار الطليعة، وما أسماء المراجعين في المجلدات المجموعة؟",
+      "question": "sami-droubi-dib-collected-editions-talia-and-wahda-beirut-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "talia",
+          "title": "قيد مجلد دار الطليعة",
+          "text": "تجمع بطاقة رقم 28222 عناوين «الدار الكبيرة» و«الحريق» و«النول»، وتصف مجلدًا من ٥٥٢ صفحة نشرته دار الطليعة ببيروت بترجمة سامي الدروبي.",
+          "grade": "single",
+          "refs": [
+            "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968"
+          ]
+        },
+        {
+          "id": "variation",
+          "title": "تأريخان في الإحالات إلى دار الطليعة",
+          "text": "تؤرخ بطاقة المكتبة المجلد إلى ١٩٦٨، وتضع الحاشية البحثية ١٩٦٧ في إحالتها إلى الصفحة الخامسة من ثلاثية الناشر نفسه. يُحفظ الفرق حتى يُقابل وصف النسختين وصفحتا الطبع.",
+          "grade": "conflicting",
+          "refs": [
+            "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+            "asjp-dib-droubi-talia-beirut-1967-bibliography"
+          ]
+        },
+        {
+          "id": "wahda",
+          "title": "صف طبعة دار الوحدة",
+          "text": "يذكر جدول الترجمات دار الوحدة ببيروت وسنة ١٩٨٥، ويسمي سامي الدروبي مترجمًا للروايات الثلاث. ويتيح قيد الطبعة أن يُطلب أصلها لفحص أسماء المراجعين التي ظهرت في الطبعات المنفردة.",
+          "grade": "single",
+          "refs": [
+            "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen",
+      "title": "المغزل وعصا الألياف في نقشين جنائزيين من تدمر",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "ضبط تمثيل أداتَي الغزل في قطعتين معينتين برقم الحفظ",
+      "scope": "تدمر، نقش المتروبوليتان 01.25.1 ونقش كوبنهاغن I.N. 1156",
+      "summary": "ترى على نقش نيويورك أداتا غزل في اليد اليسرى، وتُقابلان بتصويرهما في نقش كوبنهاغن. ويؤرخ فهرس المعرض القطعتين إلى مرحلة متقاربة.",
+      "related": [
+        "qatna-royal-tomb-seven-weave-structures-stauffer",
+        "homs-hatta-loom-winding-matwaya-mard-and-stone-weights",
+        "palmyra-kitot-tower-tomb-floral-wool-25-by-33",
+        "palmyra-cashmere-wool-yarn-local-weaving-stauffer"
+      ],
+      "focus": "أي شواهد أثرية أو كتابية أخرى تصل الأداتين بمواضع عمل النساء في تدمر؟",
+      "question": "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "object",
+          "title": "نقش نيويورك المؤرخ إلى نحو ٥٠–١٥٠م",
+          "text": "تحدد بطاقة المتحف الحجر الكلسي وتدمر موطنًا للقطعة. وتصف المغزل وعصا تثبيت الألياف في اليد اليسرى، مع ثوب مطوي ومشبك عند الكتف.",
+          "grade": "original",
+          "refs": [
+            "met-palmyra-limestone-portrait-spindle-distaff-01-25-1"
+          ]
+        },
+        {
+          "id": "counterpart",
+          "title": "نقش كوبنهاغن المؤرخ إلى نحو ١٢٠م",
+          "text": "تُظهر قطعة كوبنهاغن في فهرس المعرض الأداتين في اليد اليسرى أيضًا، وتختلف عن الأولى في حركة اليد الأخرى والمقابض المنحوتة.",
+          "grade": "corroborated",
+          "refs": [
+            "met-palmyra-limestone-portrait-spindle-distaff-01-25-1",
+            "met-between-empires-palmyra-two-women-spindle-distaff-cats-117-118"
+          ]
+        },
+        {
+          "id": "symbol",
+          "title": "قراءة الأداة في تمثيل صاحبة النقش",
+          "text": "يناقش الفهرس الدلالة الاجتماعية للأداتين في النقوش. ويحتاج إثبات عمل صاحبة نقش بعينها إلى نص يسمّيها ويعين عملها أو سياق أثري لورشة.",
+          "grade": "unresolved",
+          "refs": [
+            "met-between-empires-palmyra-two-women-spindle-distaff-cats-117-118"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-head-cloth-t86-0359-tmc-brocade-silk-metal",
+      "title": "غطاء رأس حمصي من الحرير والخيط المعدني برقم T86.0359",
+      "axis": "memory",
+      "also": [],
+      "period": "mandate",
+      "topic": "تعيين قطعة واسعة قريبة من المربع وقراءة تقنيات زخرفتها",
+      "scope": "متحف النسيج الكندي، بطاقة غطاء الرأس T86.0359",
+      "summary": "تنسب بطاقة المتحف غطاء الرأس إلى حمص وتقدر زمنه بين ١٩٢٠ و١٩٦٠. ويقيس ١٣٥ × ١٢٦ سم، وتعين البطاقة نسجه وزينته القائمة على الحرير والخيط المعدني.",
+      "related": [
+        "homs-shawl-t85-0190-textile-museum-silk-metal-thread",
+        "homs-hatta-counts-silk-weaving-1932-1933",
+        "homs-milan-embroidery-needle-cotton-silk-household-training",
+        "homs-sukhnah-black-silk-red-embroidery-tiraz"
+      ],
+      "focus": "أي بطاقة اقتناء أو شهادة تسمّي هذا الصنف من غطاء الرأس وتحدد موضع صنعه في حمص؟",
+      "question": "homs-head-cloth-t86-0359-tmc-brocade-silk-metal-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "shape",
+          "title": "القياس وتصنيف القطعة",
+          "text": "يقيد المتحف طولًا قدره ١٣٥ سم وعرضًا قدره ١٢٦ سم، تحت تصنيف غطاء الرأس. ويترك اسم الصانع والاسم المحلي دون تعيين.",
+          "grade": "original",
+          "refs": [
+            "tmc-t86-0359-homs-head-cloth-silk-metal-thread"
+          ]
+        },
+        {
+          "id": "material",
+          "title": "النسيج والزينة في البطاقة",
+          "text": "تذكر البطاقة الحرير والخيط المعدني، وتصف نسجًا سادة وزخرفة نسيجية وشُرّابات. ووردت في سجل الاقتناء هدية من الدكتور هاري هاردن.",
+          "grade": "original",
+          "refs": [
+            "tmc-t86-0359-homs-head-cloth-silk-metal-thread"
+          ]
+        },
+        {
+          "id": "local-name",
+          "title": "الاسم الذي استعمله صانعوها ومشتروها",
+          "text": "تحتاج تسمية القطعة محليًا إلى بطاقة اقتناء مفصلة أو صورة استعمال أو وصف حمصي يطابق القياس والحاشية والزخارف.",
+          "grade": "unresolved",
+          "refs": [
+            "tmc-t86-0359-homs-head-cloth-silk-metal-thread",
+            "tmc-t85-0190-homs-silk-metal-thread-shawl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palmyra-kitot-tower-tomb-floral-wool-25-by-33",
+      "title": "قطعة صوف مزخرفة من مدفن كيتوت البرجي في تدمر",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "ضبط ما تقوله بطاقة قطعة منسوجة عن الخامة وموضع العثور عليها",
+      "scope": "تدمر، مدفن كيتوت البرجي ومقتنيات المتحف",
+      "summary": "تنسب بطاقة المتحف الافتراضي قطعة الصوف إلى مدفن كيتوت البرجي، وتعطي مقاسها ٢٥ × ٣٣ سم وتأريخًا إلى نحو سنة ١٠٠م.",
+      "related": [
+        "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen",
+        "qatna-royal-tomb-purple-dye-archaeochemical-record",
+        "palmyra-cashmere-wool-yarn-local-weaving-stauffer"
+      ],
+      "focus": "ما رقم حفظ القطعة الصوفية من مدفن كيتوت، وهل فُحص تركيبها وصبغتها في بطاقة مستقلة؟",
+      "question": "palmyra-kitot-tower-tomb-floral-wool-25-by-33-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "object",
+          "title": "الصوف والقياس والموضع",
+          "text": "تتفق الحقول المنشورة على قراءة القطعة بوصفها أثرًا من الصوف قُيد مع زخرفة نباتية. ويحدد سجل الحفر اسم المدفن البرجي.",
+          "grade": "original",
+          "refs": [
+            "vms-palmyra-kitot-tower-tomb-floral-wool-textile"
+          ]
+        },
+        {
+          "id": "archaeological-context",
+          "title": "سياق الحفظ في مدافن تدمر",
+          "text": "يضع المدخل القطعة ضمن عرض المنسوجات التي نجت في المدافن. وتفسر دراسة تجارة النسيج كيف تقارن القطع المحفوظة بأدوات العمل والصور المنحوتة.",
+          "grade": "single",
+          "refs": [
+            "vms-palmyra-kitot-tower-tomb-floral-wool-textile",
+            "anabasis-zuchowska-palmyra-textile-production-and-trade-2022"
+          ]
+        },
+        {
+          "id": "manufacture",
+          "title": "طلب رقم العينة لتعيين موضع الإنتاج",
+          "text": "يحدد المدفن موضع العثور. ويُطلب رقم الحفظ وتقرير فحص الصوف والصبغة لتعيين ما يمكن إثباته عن مصدر المواد والنسج.",
+          "grade": "unresolved",
+          "refs": [
+            "vms-palmyra-kitot-tower-tomb-floral-wool-textile",
+            "anabasis-zuchowska-palmyra-textile-production-and-trade-2022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025",
+      "title": "الغزول القطنية والممزوجة في مختبر معمل الوليد وسوقه سنة ٢٠٢٥",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "ربط صنف الخيط بطلب السوق وبالفحوص التي تسبق التوريد",
+      "scope": "معمل الوليد للغزل بحمص ومشترو الغزول من معامل النسيج",
+      "summary": "يذكر خبر سانا نحو عشرين طنًا أنتجها المعمل منذ بداية ٢٠٢٥ وحتى تاريخ الخبر في شباط، ويحدد نمرتَي ٢٠ و٢٤ بين الخيوط الأشد طلبًا.",
+      "related": [
+        "hama-assi-gin-cotton-bales-to-homs-walid-2024",
+        "homs-walid-spinning-company-names-law11-2024-textile-structure",
+        "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998",
+        "hassia-textile-freight-rail-branch-and-dry-port-discussions-2025"
+      ],
+      "focus": "ما حجم توريد غزول النمرة ٢٠ و٢٤ من معمل الوليد إلى كل سوق خلال الربع الأول من ٢٠٢٥؟",
+      "question": "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "products",
+          "title": "غزول قطنية وخيوط ممزوجة",
+          "text": "يفصل بيان المعمل قطنًا خالصًا عن خيوط تجمع القطن والبوليستر. ويجمع الرقم المنشور في الخبر إنتاج النوعين خلال الفترة المذكورة.",
+          "grade": "single",
+          "refs": [
+            "sana-homs-walid-spinning-yarn-20-24-lab-and-production-feb-2025"
+          ]
+        },
+        {
+          "id": "testing",
+          "title": "النمرة وفحص الخيط",
+          "text": "يذكر التصريح فحوص الشد والاستطالة والتشعّر، ويعين نمرتَي ٢٠ و٢٤ في وصف طلب شركات القطاع الخاص.",
+          "grade": "single",
+          "refs": [
+            "sana-homs-walid-spinning-yarn-20-24-lab-and-production-feb-2025"
+          ]
+        },
+        {
+          "id": "orders",
+          "title": "طلب بطاقة دفعة إنتاج وإذن توريد",
+          "text": "تحتاج مقارنة النمر المطلوبة بما بيع فعلًا إلى جرد يحدد الكمية والصنف والمشتري وتاريخ تسلم دفعة بعينها.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-homs-walid-spinning-yarn-20-24-lab-and-production-feb-2025"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bell-1905-striped-silk-houses-and-yarn-in-street",
+      "title": "أنوال البيوت ومدّ خيوط الحرير في طريق غيرترود بيل بحمص",
+      "axis": "urban",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ربط العمل داخل الغرفة بطريق مدّ الخيوط خارجها",
+      "scope": "حمص، الطريق الذي وصفته بيل بعد زيارتها دار عبد الوهاب بك",
+      "summary": "تميّز بيل في وصفها سنة ١٩٠٥ بين أنوال شاهدتها في البيوت وخيوط حرير مدت في الطرق. وتحفظ رواية المرافق تقديرًا لأجر العامل على القطعة.",
+      "related": [
+        "homs-hamidiyya-handloom-room-shop-and-qaysariyya-1989",
+        "homs-1902-consular-count-of-looms-and-cloth-pieces"
+      ],
+      "focus": "أي طرق ومحال يمكن وصلها بدار عبد الوهاب بك ودار حسن بك ناعي في ص ١٨١ من وصف بيل؟",
+      "question": "homs-bell-1905-striped-silk-houses-and-yarn-in-street-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "houses",
+          "title": "الأنوال على جهة الطريق",
+          "text": "ترد المشاهدة أثناء الذهاب إلى منزل حسن بك ناعي بعد لقاء عبد الوهاب بك. وتصف بيل صنع الحرير المقلّم على أنوال بيوت مرّت بها، ومدّ خيوط الحرير في الطريق.",
+          "grade": "original",
+          "refs": [
+            "gutenberg-bell-homs-1905-striped-silk-house-looms-guide-rates"
+          ]
+        },
+        {
+          "id": "wages",
+          "title": "خبر الأجر في حديث المرافق",
+          "text": "تسند بيل إلى مرافقها تقديرًا يتراوح بين سبعة واثني عشر قرشًا لليوم، مع أجر يحتسب على القطعة. ويحفظ هذا التقدير في نطاق عمل الحرفيين الذين وصفهم المرافق.",
+          "grade": "single",
+          "refs": [
+            "gutenberg-bell-homs-1905-striped-silk-house-looms-guide-rates"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "تعيين الباب ومسار الزيارة",
+          "text": "تساعد يوميات بيل في مقابلة وقت الطريق بالزيارة. ويحتاج تعيين البيوت التي مرت بها إلى حدود أملاك تربط الأسماء بالطرق.",
+          "grade": "unresolved",
+          "refs": [
+            "gutenberg-bell-homs-1905-striped-silk-house-looms-guide-rates",
+            "bell-diary-homs-1905"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-cloth-merchant-bueiti-dolas-cretonne-satin",
+      "title": "الدولس والكريتون والساتان في رواية تاجر القماش إبراهيم بعيتي",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز أسماء الأقمشة المتداولة بحسب الخامة والاستعمال كما يعرفها بائع",
+      "scope": "حمص، شهادة إبراهيم بعيتي عن أصناف القماش في السوق",
+      "summary": "يصف إبراهيم بعيتي الدولس قطنًا أبيض للاستعمال المنزلي وتجهيز العروس، ويذكر الكريتون والساتان في بيان اختلاف لوازم اللباس والبيت.",
+      "related": [
+        "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes",
+        "homs-tent-cloth-strips-and-ribbons-craft-souk",
+        "homs-dima-cotton-pieces-1932-1933"
+      ],
+      "focus": "أين تحفظ عينات موسومة بالدولس أو الكريتون أو الساتان من دكاكين القماش في حمص؟",
+      "question": "homs-cloth-merchant-bueiti-dolas-cretonne-satin-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "cotton",
+          "title": "الدولس في تجهيز البيت",
+          "text": "يسمي التاجر الدولس قماشًا قطنيًا أبيض. ويصل استعماله بتجهيز العروس وصناعة الملاحف في وصفه لما كان متداولًا.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-homs-ibrahim-bueiti-jamil-tayyib-cloth-trade-dolas-cretonne"
+          ]
+        },
+        {
+          "id": "surfaces",
+          "title": "الكريتون والساتان كما وصفهما البائع",
+          "text": "يربط بعيتي الكريتون بتنوع الاستعمال، ويصف مظهر الساتان الأملس واللامع في ثياب العروس والقمصان. وينضم هذا الوصف إلى اسم التاجر والعينة عند الفهرسة.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-homs-ibrahim-bueiti-jamil-tayyib-cloth-trade-dolas-cretonne"
+          ]
+        },
+        {
+          "id": "origin",
+          "title": "من توصيف الصنف إلى اسم مصنعه",
+          "text": "تحتاج معرفة منشأ قطعة محددة إلى بطاقة لفة أو فاتورة أو عينة محفوظة. ويمكن مقارنة مصطلح السوق بخانات الخام والتشطيب في كتالوج مصنع حمصي.",
+          "grade": "unresolved",
+          "refs": [
+            "alkhabar-homs-ibrahim-bueiti-jamil-tayyib-cloth-trade-dolas-cretonne",
+            "sptechs-homs-spinning-weaving-dyeing-cotton-fabric-catalogue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-milan-embroidery-needle-cotton-silk-household-training",
+      "title": "الميلان الحمصي بين الإبرة وبريم الحرير وتعليم الغرزة في البيت",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "توثيق أدوات التطريز ومسار انتقال الممارسة بين الأجيال",
+      "scope": "حمص، شهادة سمر دبجن من الجمعية الحرفية للأعمال التقليدية والمهن التراثية",
+      "summary": "تصف سمر دبجن استعمال الإبرة وخيوط القطن وبريم الحرير في الميلان، وتذكر تعليم الحرفة داخل البيوت والورش.",
+      "related": [
+        "homs-hatta-loom-winding-matwaya-mard-and-stone-weights",
+        "homs-head-cloth-t86-0359-tmc-brocade-silk-metal",
+        "homs-sukhnah-black-silk-red-embroidery-tiraz"
+      ],
+      "focus": "ما أقدم قطعة ميلان حمصية متاحة للعرض يمكن تثبيت اسم مطرزتها وخيطها وطريقة غرْزها؟",
+      "question": "homs-milan-embroidery-needle-cotton-silk-household-training-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "materials",
+          "title": "عدة التطريز في رواية الحرفية",
+          "text": "تحفظ الشهادة أسماء الإبرة والخيط القطني وبريم الحرير بوصفها عناصر للميلان. وتسمح هذه الخانات ببناء بطاقة لكل عينة تُعرّف فيها الغرزة والقماش والخيط.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-samar-dabjan-milan-needle-cotton-silk-training"
+          ]
+        },
+        {
+          "id": "teaching",
+          "title": "انتقال العمل داخل الأسرة والورش",
+          "text": "تذكر الشهادةُ تعليمَ النساء الأكبر سنًا للفتيات في البيوت، وتشير إلى تنظيم ورش للمستجدين. وتُطلب إفادة مستقلة لتعيين الدورات المنجزة بأسمائها وتواريخها.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-samar-dabjan-milan-needle-cotton-silk-training"
+          ]
+        },
+        {
+          "id": "specimen",
+          "title": "عينة تحدد رسم الغرزة",
+          "text": "يُطلب نموذج مؤرخ عُرفت صانعته وتفاصيل اليد العاملة فيه. وتُحفظ أسماء النقوش كما تستعملها المطرزات في وصف النموذج.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-homs-samar-dabjan-milan-needle-cotton-silk-training"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-naim-zahrawi-textile-management-and-siham-akhras",
+      "title": "نعيم الزهراوي في خبر إدارة شركة الغزل وقيد المصاهرة مع الأخرس",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "التثبت من مسار إداري وصلة أسرية في ترجمة مؤرخ حمص",
+      "scope": "حمص، شركة الغزل والنسيج في ترجمة نعيم سليم الزهراوي",
+      "summary": "تنسب ترجمة فالح الزهراوي إلى نعيم إدارة شركة الغزل والنسيج بين ١٩٦٨ و١٩٨٣، وتذكر زواجه من سهام بنت عبد الساتر الأخرس سنة ١٩٥٧. وتثبت تغطية ندوة ٢٠٢٦ مساره الإداري العام.",
+      "related": [
+        "homs-spinning-weaving-company-decree-1715-1959-fair-1968",
+        "homs-droubi-zahrawi-orontes-irrigated-parcel-1890"
+      ],
+      "focus": "ما أصل قرار تعيين نعيم مديرًا لشركة الغزل وما الشاهد المستقل الذي يعين قيد سهام بنت عبد الساتر الأخرس؟",
+      "question": "homs-naim-zahrawi-textile-management-and-siham-akhras-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "administration",
+          "title": "مدة الإدارة في الترجمة المحلية",
+          "text": "يعطي ناشر الترجمة اسم نعيم الزهراوي ومدتي بدء الإدارة والتقاعد. ويؤكد تقرير الندوة مرور نعيم سليم الزهراوي بالإدارة عمومًا، وتبقى مدة تولي الشركة بحاجة إلى قرار مباشر.",
+          "grade": "single",
+          "refs": [
+            "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+            "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026"
+          ]
+        },
+        {
+          "id": "marriage",
+          "title": "صيغة اسم سهام في خبر المصاهرة",
+          "text": "يُسمّي خبر الترجمة سهام بنت عبد الساتر الأخرس ويؤرخ الزواج إلى ١٩٥٧. ويُحفظ هذا الرسم في نطاق ما نقله الناشر حتى يقابل بوثيقة مستقلة.",
+          "grade": "single",
+          "refs": [
+            "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "وثيقتا التعيين والمصاهرة",
+          "text": "يُرجع إلى محضر مجلس الإدارة وقرار شغل المنصب لتحديد الشركة والفترة بدقة. وتحتاج صلة سهام بفروع الأخرس الأخرى إلى شاهد يصل بينها.",
+          "grade": "unresolved",
+          "refs": [
+            "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+            "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-akhras-textile-directory-commercial-address-bazarbashi",
+      "title": "عنوان منشأة الأخرس للنسيج في سوق التجار والبازرباشي",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة الموضع التجاري في الدليل من اسم الساحة إلى بناء المعاز",
+      "scope": "حمص، حي سوق التجار وساحة البازرباشي في قيد منشأة ماهر ومهند الأخرس",
+      "summary": "يعطي الدليل عنوانًا للمنشأة في بناء المعاز بساحة البازرباشي. ويفيد وصف السوق المسقوف في ضبط جوار الساحة وسوق المنسوجات.",
+      "related": [
+        "maher-mohannad-akhras-homs-textile-and-clothing-directory",
+        "homs-bazarbashi-market-neighbors",
+        "homs-goldsmith-souk-textile-bazarbashi-axis"
+      ],
+      "focus": "أين يقع بناء المعاز في لوحة عقارات البازرباشي، وأي وظيفة يثبتها سجل منشأة الأخرس للعنوان؟",
+      "question": "homs-akhras-textile-directory-commercial-address-bazarbashi-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "directory-place",
+          "title": "عنوان البناء في بطاقة الشركة",
+          "text": "تجمع خانة العنوان بين حي سوق التجار وبناء المعاز وساحة البازرباشي. وتحفظ البطاقة رقم العقار دون تعيين نقطة على خريطتها.",
+          "grade": "single",
+          "refs": [
+            "ebla-homs-maher-mohannad-akhras-textile-clothing-directory"
+          ]
+        },
+        {
+          "id": "market",
+          "title": "جوار الأسواق ذات التسميات المهنية",
+          "text": "يسمي الوصف المعماري البازرباشي والمنسوجات والصاغة ضمن الأسواق المسقوفة. ويشرح فهرس الجامع مواضع البيع المتخصصة في جوار الساحة.",
+          "grade": "corroborated",
+          "refs": [
+            "twentytwo-homs-covered-market-thirteen-branches-bazarbashi",
+            "bazarbashi-souks-encyclopedia"
+          ]
+        },
+        {
+          "id": "parcel",
+          "title": "حدود عنوان الدليل ونوع الموقع",
+          "text": "يحتاج وضع البناء على الأطلس إلى لوحة عقارية تُطابق رقم القيد واسم الساحة. ويُطلب سجل صناعي لمعرفة موضع الإنتاج بالنسبة إلى العنوان التجاري.",
+          "grade": "unresolved",
+          "refs": [
+            "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+            "twentytwo-homs-covered-market-thirteen-branches-bazarbashi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hassia-textile-sewer-line-industrial-treatment-plant-2021",
+      "title": "خط صرف صناعات النسيج عند تشغيل محطة حسياء في ٢٠٢١",
+      "axis": "water",
+      "also": [],
+      "period": "recent",
+      "topic": "مسار خط النسيج وسعة المعالجة وفق بيان إدخال المحطة في الخدمة",
+      "scope": "المدينة الصناعية بحسياء، خطوط الصرف المتصلة بمحطة المعالجة",
+      "summary": "يذكر خبر تشغيل محطة حسياء خطًا للصناعات النسيجية والهندسية والكيميائية، ويحدد سعة المحطة بنحو ٥٥٠٠ متر مكعب يوميًا.",
+      "related": [
+        "homs-textile-dyeing-factory-sewerage-appraisal-1984",
+        "homs-rainy-and-dry-sewer-flow-1984-industrial-context",
+        "hassia-treatment-effluent-sampling-rabia-to-orontes-2026"
+      ],
+      "focus": "ما حصة منشآت النسيج من التدفق الفعلي في خط حسياء الصناعي خلال أول سنة تشغيل؟",
+      "question": "hassia-textile-sewer-line-industrial-treatment-plant-2021-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "separation",
+          "title": "خطان قبل المحطة",
+          "text": "تضم إحدى الوصلتين مياه الصرف الصحي والمطري والصناعات الغذائية، وتجمع الأخرى منصرفات الصناعات النسيجية والكيميائية والهندسية في وصف الإدارة.",
+          "grade": "single",
+          "refs": [
+            "furat-hassia-industrial-wastewater-two-pipelines-5500-2021"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "سعة المحطة في خبر التشغيل",
+          "text": "تورد الإدارة مساحة تقارب تسعين دونمًا وسعة تصل إلى ٥٥٠٠ متر مكعب يوميًا. وتفيد خانات السعة في مقابلة التصميم بأرقام التدفق عند التشغيل الفعلي.",
+          "grade": "single",
+          "refs": [
+            "furat-hassia-industrial-wastewater-two-pipelines-5500-2021"
+          ]
+        },
+        {
+          "id": "flow",
+          "title": "طلب جرد التصريف بحسب القطاع",
+          "text": "يحتاج تقدير حصة معامل النسيج والمصابغ إلى عدادات على خطوطها الفرعية وعينات مرتبطة بالزمن ومعمل المصدر.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
+            "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hassia-treatment-effluent-sampling-rabia-to-orontes-2026",
+      "title": "عينات منصرف حسياء في موسم الهطولات ومساره نحو العاصي",
+      "axis": "water",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة إفادة الرصد مع بيان مسار المصب وعدد خطوط المحطة",
+      "scope": "محطة حسياء الصناعية ووادي الربيعة ونهر العاصي",
+      "summary": "ينقل تقرير ٢٠٢٦ عن مدير الموارد المائية أن بعض عينات منصرف المحطة خالفت المواصفات، ويذكر وصول منصرفات إلى وادي الربيعة في سياق هطولات غزيرة.",
+      "related": [
+        "hassia-textile-sewer-line-industrial-treatment-plant-2021",
+        "homs-rainy-and-dry-sewer-flow-1984-industrial-context"
+      ],
+      "focus": "أي تقارير مخبرية تسمي تواريخ العينات وتركيزاتها قبل حجز المنصرف وبعده؟",
+      "question": "hassia-treatment-effluent-sampling-rabia-to-orontes-2026-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "outlet",
+          "title": "موضع العينة ومسار المجرى",
+          "text": "تصف الإفادة عينات من صبيب المحطة وتذكر أن الهطولات ساهمت مع ازدياد النشاط في جريان منصرفات نحو وادي الربيعة ثم العاصي.",
+          "grade": "single",
+          "refs": [
+            "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026"
+          ]
+        },
+        {
+          "id": "separate-streams",
+          "title": "مواضع العينات التي تميّز الأنشطة",
+          "text": "يبيّن خبر تشغيل المحطة خطين بمصادر مختلفة. ويقتضي إسناد تغير مكوّن بعينه إلى قطاع النسيج فحص الخطوط قبل اختلاطها وربط العينات بمواعيد التصريف.",
+          "grade": "unresolved",
+          "refs": [
+            "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
+            "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026"
+          ]
+        },
+        {
+          "id": "holding",
+          "title": "الحجز والمراقبة في خبر الإدارة",
+          "text": "يسجل التقرير حجز المياه بسواتر ترابية ومراقبة محطات المنشآت. وتُطلب نتائج سلسلة القياسات قبل الإجراءات وبعدها لتقييم أثرها.",
+          "grade": "single",
+          "refs": [
+            "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hassia-textile-plot-allocation-76-mixed-industry-2026",
+      "title": "قطاع النسيج في إعلان مقاسم حسياء الصناعية لسنة ٢٠٢٦",
+      "axis": "administration",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة إعلان التخصيص بحسب القطاع ومرحلة الطلب",
+      "scope": "إدارة المدينة الصناعية في حسياء ومحافظة حمص",
+      "summary": "يشمل طرح ٧٦ مقسمًا في حسياء الصناعات النسيجية ضمن أربعة قطاعات. ويُطلب جدول الإعلان لمعرفة عدد المقاسم الخاصة بالقطاع.",
+      "related": [
+        "hassia-industrial-housing-statement-2026",
+        "homs-central-region-textile-company-factories-decision-2214",
+        "hassia-textile-freight-rail-branch-and-dry-port-discussions-2025"
+      ],
+      "focus": "كم مقسمًا من الإعلان عُيّن للغزل أو الحياكة أو الألبسة أو الصباغة، وما منها الذي خُصص فعليًا؟",
+      "question": "hassia-textile-plot-allocation-76-mixed-industry-2026-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "proposal",
+          "title": "العدد المعلن للقطاعات مجتمعة",
+          "text": "يورد الخبر ٧٦ مقسمًا في قطاعات النسيج والغذاء والهندسة والكيمياء، ويشير إلى تباين المساحات الممكن تخصيصها.",
+          "grade": "single",
+          "refs": [
+            "sana-hassia-76-industrial-plots-textile-included-2026"
+          ]
+        },
+        {
+          "id": "demand",
+          "title": "المطالب التي رفعت إلى إدارة المدينة",
+          "text": "تذكر تغطية اجتماع النسيج حاجة الصناعيين إلى خدمات وسوق ونقل وتكامل مع إنتاج القطن. ويرشد الاجتماع إلى خانات العقد المطلوب فحصها عند تخصيص المقسم.",
+          "grade": "single",
+          "refs": [
+            "sana-hassia-textile-meeting-cotton-chain-and-transport"
+          ]
+        },
+        {
+          "id": "awards",
+          "title": "الطرح والتخصيص الفعلي",
+          "text": "يُطلب جدول المقاسم حسب المنطقة وقرارات التخصيص اللاحقة ورخص التشغيل لمعرفة مواقع خطوط النسيج التي بدأت العمل.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-hassia-76-industrial-plots-textile-included-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palmyra-cashmere-wool-yarn-local-weaving-stauffer",
+      "title": "الكشمير وصوف الغنم في منسوجات تدمر بين منشأ الخيط وموضع النسج",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "تعيين ما تفيده الخامة والزخرفة عن انتقال المادة وموضع العمل",
+      "scope": "تدمر، مقارنة قراءات المنسوجات المزخرفة وطرق جلب المواد",
+      "summary": "تميز دراسة شتاوفر منسوجات من كشمير ناعم وزخارف تجمع الكشمير بصوف الغنم. وترجح لبعض القطع نسجًا محليًا من مادة وصلت عبر التبادل.",
+      "related": [
+        "palmyra-kitot-tower-tomb-floral-wool-25-by-33",
+        "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen"
+      ],
+      "focus": "أي أرقام حفظ تعود للقطع التي جمعت بين الكشمير وصوف الغنم في دراسة شتاوفر؟",
+      "question": "palmyra-cashmere-wool-yarn-local-weaving-stauffer-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "fibres",
+          "title": "قطعة من كشمير وخليط ألياف",
+          "text": "تصف شتاوفر بقايا لباس ذي هيئة فرثية من كشمير ناعم، وتشير بصورة مستقلة إلى زخارف فيها كشمير ممزوج بصوف الغنم.",
+          "grade": "single",
+          "refs": [
+            "persee-stauffer-palmyra-cashmere-wool-and-roman-textile-trade"
+          ]
+        },
+        {
+          "id": "workplace",
+          "title": "ما الذي يُستنتج من زخرفة القطعة؟",
+          "text": "تربط الدراسة بعض الأنماط بملامح تدمرية وترجح موضع نسجها. وتدعو دراسة أخرى إلى مقابلة الشواهد المادية للقطعة بأدوات النسيج في الموقع.",
+          "grade": "single",
+          "refs": [
+            "persee-stauffer-palmyra-cashmere-wool-and-roman-textile-trade",
+            "anabasis-zuchowska-palmyra-textile-production-and-trade-2022"
+          ]
+        },
+        {
+          "id": "samples",
+          "title": "سجل العينة طريقًا لفحص نسبة العمل",
+          "text": "تحتاج مقارنة نوع الصوف ومصدر الصبغة وموضع النسج إلى تقرير عينة يبين طبقات الخيط والمكان الدقيق في المدفن، وإلى قطعة مقارنة من ورشة أو مخزون معلوم.",
+          "grade": "unresolved",
+          "refs": [
+            "persee-stauffer-palmyra-cashmere-wool-and-roman-textile-trade",
+            "anabasis-zuchowska-palmyra-textile-production-and-trade-2022"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-dima-cotton-pieces-1932-1933",
+      "title": "الديما القطنية في جرد إنتاج حمص لعامَي ١٩٣٢ و١٩٣٣",
+      "axis": "trade",
+      "also": [],
+      "period": "mandate",
+      "topic": "تقييد العدد باسم الصنف ووحدة القطعة في مرجع الصناعة",
+      "scope": "حمص، مدخل نسّاجي القطن في فهرس الحرف المنقول عن جورج حكيم",
+      "summary": "ينقل مدخل نسّاجي القطن إنتاج ١٧٤ ألف قطعة من الديما في ١٩٣٢ و٢٠٢ ألف قطعة في ١٩٣٣، ويفرد لصنفها خانة عن سائر القماش.",
+      "related": [
+        "homs-hatta-counts-silk-weaving-1932-1933",
+        "homs-cloth-merchant-bueiti-dolas-cretonne-satin"
+      ],
+      "focus": "ما تعريف قطعة الديما في أصل جرد ١٩٣٢–١٩٣٣ وما طولها، وكيف جُمعت أعداد الإنتاج؟",
+      "question": "homs-dima-cotton-pieces-1932-1933-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "counts",
+          "title": "عدّ القطع عند نسّاجي القطن",
+          "text": "يصف المدخل الديما بأنها المنتج الرئيسي في هذه الفئة، ويعطي عدد القطع لكل سنة.",
+          "grade": "single",
+          "refs": [
+            "uvic-homs-cotton-weavers-dima-count-1932-1933"
+          ]
+        },
+        {
+          "id": "two-products",
+          "title": "تمييز قيد الديما من قيد الحطّة",
+          "text": "تعطي قراءتا فهرس الحرف عددًا لكل صنف باسمه. وتحتاج المقارنة في مساحة القماش أو وزنه إلى بيان مقاس القطعة وطريقتها.",
+          "grade": "single",
+          "refs": [
+            "uvic-homs-cotton-weavers-dima-count-1932-1933",
+            "uvic-crafts-homs-hatta-counts-1932-1933"
+          ]
+        },
+        {
+          "id": "table",
+          "title": "جدول المصنع أو الحرفة",
+          "text": "تحيل البطاقة إلى فصل الصناعة عند جورج حكيم. ويُطلب جدول الفصل لتعيين طريقة جمع الأعداد ونطاق الورش الداخلة فيه.",
+          "grade": "unresolved",
+          "refs": [
+            "uvic-homs-cotton-weavers-dima-count-1932-1933"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-weavers-nami-jafet-thousand-looms-sao-paulo-1907",
+      "title": "نسّاجو حمص في خبر معمل نعمة يافث في ساو باولو سنة ١٩٠٧",
+      "axis": "trade",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تتبع انتقال عامل النول والمتمرس في مهنته إلى مصنع نسيج خارج حمص",
+      "scope": "حمص وساو باولو، صناعة النسيج والهِجرة المهنية",
+      "summary": "تورد دراسة ستايسي فارنتهولد أن معمل نعمة يافث الذي افتتح في ١٩٠٧ ضم نحو ألف نول واعتمد على نسّاجين وعمال متمرّسين قدموا من حمص.",
+      "related": [
+        "homs-club-sao-paulo-library-jaliah",
+        "homs-1902-consular-count-of-looms-and-cloth-pieces"
+      ],
+      "focus": "ما أسماء النسّاجين القادمين من حمص الذين سُجلوا في معمل يافث في أول أعوامه؟",
+      "question": "homs-weavers-nami-jafet-thousand-looms-sao-paulo-1907-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "network",
+          "title": "أصل العمال في دراسة الهجرة",
+          "text": "تربط الدراسة بين صناعة القماش في حمص وعمل بعض نساجيها في مصنع ساو باولو، وتضع حركة العامل داخل شبكة من الإنتاج والتجارة والهِجرة.",
+          "grade": "single",
+          "refs": [
+            "fahrenthold-homs-club-sao-paulo"
+          ]
+        },
+        {
+          "id": "scale",
+          "title": "الألف نول في سياق منشأة بعينها",
+          "text": "يخص العدد الذي يرد في خبر الافتتاح معمل يافث. وتحيل حاشية الدراسة إلى مذكرات أنطونيوس يافث، ص ٢٥–٢٩.",
+          "grade": "single",
+          "refs": [
+            "fahrenthold-homs-club-sao-paulo"
+          ]
+        },
+        {
+          "id": "worker-names",
+          "title": "أسماء العاملين ومواضع تعلّمهم",
+          "text": "يُطلب سجل التوظيف أو مذكرات العمال لتعيين أسماء القادمين من حمص، ومعرفة تخصصاتهم قبل السفر والعمل الذي مارسوه بعدها.",
+          "grade": "unresolved",
+          "refs": [
+            "fahrenthold-homs-club-sao-paulo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-hand-spun-silk-yarn-mediator-dier-mama-2009",
+      "title": "خيط الحرير المغزول باليد من دير ماما إلى نوالة حمص وحماة",
+      "axis": "trade",
+      "also": [],
+      "period": "recent",
+      "topic": "دور جامع الخيط في توريد الحرير للحطّة وثوب القز",
+      "scope": "دير ماما ونسّاجو حمص وحماة في دراسة مايا الكاتب الميدانية",
+      "summary": "تفيد شهادة عادل بيطار بأن وسيطًا كان يجمع الحرير المغزول يدويًا ويبيعه للنوالة في حمص وحماة. وتذكر الدراسة الحطّة وثوب القز في استعمال هذا الخيط.",
+      "related": [
+        "homs-hatta-counts-silk-weaving-1932-1933",
+        "homs-shawl-t85-0190-textile-museum-silk-metal-thread"
+      ],
+      "focus": "من كان يجمع خيط دير ماما، وأي ورش حمصية اشترت منه لصنع الحطّة أو ثوب القز؟",
+      "question": "homs-hama-hand-spun-silk-yarn-mediator-dier-mama-2009-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "route",
+          "title": "قناة البيع إلى نوالة المدينتين",
+          "text": "تصف دراسة الحرير انتقال الخيط من الغزل اليدوي إلى الجامع، ثم بيعه لأصحاب الأنوال. وتحفظ أسماء المدينتين بحسب سياق العينة الميدانية.",
+          "grade": "single",
+          "refs": [
+            "alkateb-syrian-silk-adil-bitar-hand-spun-yarn-homs-2009"
+          ]
+        },
+        {
+          "id": "cloth",
+          "title": "الخيط والحطّة وثوب القز",
+          "text": "تضع المقابلة الحطّة وثوب القز بين استعمالات الخيط المغزول. وتذكر الدراسة أن بعض النسيج كان يخضع لصباغة لاحقة.",
+          "grade": "single",
+          "refs": [
+            "alkateb-syrian-silk-adil-bitar-hand-spun-yarn-homs-2009"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "قيد الوسيط والورشة",
+          "text": "يصلح دفتر تسليم يذكر وزن الخيط وطريقه واسم النسّاج لتعيين حجم التعامل وحصة كل مدينة.",
+          "grade": "unresolved",
+          "refs": [
+            "alkateb-syrian-silk-adil-bitar-hand-spun-yarn-homs-2009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998",
+      "title": "القماش بالمتر والغزول بالطن في جرد غزل حمص والوليد",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط وحدة إنتاج كل منتج في جدول صناعي واحد",
+      "scope": "شركة حمص للغزل والنسيج والوليد في مسح نشرته جايكا سنة ١٩٩٨",
+      "summary": "يقيد الجدول لشركة حمص أربعة ملايين متر من القماش القطني المبيّض والمصبوغ وثمانية ملايين متر من المطبوع. ويقيد ٥٣٠٠ طن من الخيط القطني المسرّح للوليد.",
+      "related": [
+        "homs-spinning-dyeing-cotton-fabric-catalogue-width-and-finishes",
+        "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025",
+        "homs-walid-jica-cotton-equipment-spindles-and-looms-1998"
+      ],
+      "focus": "كم مترًا من القماش وكم طنًا من الغزول دخلت البيع الفعلي من الرقمين المنشورين في جرد ١٩٩٨؟",
+      "question": "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "homs",
+          "title": "قيد القماش المصبوغ والمطبوع",
+          "text": "يفصل تقرير الصناعات النسيجية بين القماش المبيّض والمصبوغ والقماش المطبوع، ويعطي الطول السنوي بالمتر لكل فئة.",
+          "grade": "original",
+          "refs": [
+            "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998"
+          ]
+        },
+        {
+          "id": "walid",
+          "title": "قيد خيط الوليد والنمر",
+          "text": "يُدرج الجدول ٥٣٠٠ طن من الخيط القطني المسرّح، ويعدد النمر ١٢ و٢٠ و٢٤ و٣٠ في صف شركة الوليد.",
+          "grade": "original",
+          "refs": [
+            "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998"
+          ]
+        },
+        {
+          "id": "sales",
+          "title": "قيد إنتاج ومبيعات في ملفين",
+          "text": "تحتاج مقابلة إجمالي الإنتاج بالتسويق إلى فواتير الخروج وجداول مخزون نهاية الفترة. ويحدَّد وزن القماش بعينة ومواصفات قبل المقارنة بالطن.",
+          "grade": "unresolved",
+          "refs": [
+            "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-walid-jica-cotton-equipment-spindles-and-looms-1998",
+      "title": "أنوال شركة حمص ومغازل الوليد في جرد تجهيزات القطاع العام",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "تعريف جرد الآلات بالتجهيز المختلف لكل شركة",
+      "scope": "حمص، شركتا الغزل في جدول 4.3-3 من تقرير نُشر سنة ١٩٩٨",
+      "summary": "يسجل جدول التجهيزات ٥٠٤٠ مغزلًا و١٤٠ نولًا لشركة حمص، و٦٧ ألف مغزل للوليد، مع وصف خط العمل الملحق بشركة حمص.",
+      "related": [
+        "homs-walid-spinning-company-names-law11-2024-textile-structure",
+        "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998"
+      ],
+      "focus": "كم نولًا ومغزلًا كان يعمل فعلًا في كل من الشركتين أثناء مسح التجهيزات؟",
+      "question": "homs-walid-jica-cotton-equipment-spindles-and-looms-1998-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "homs-assets",
+          "title": "الغزل والنسج والمعالجة في صف حمص",
+          "text": "يعد سجل التجهيزات مغازل القطن والأنوال، ويذكر خطًا للتبييض والصباغة والتشطيب والطباعة.",
+          "grade": "original",
+          "refs": [
+            "jica-syria-cotton-textile-equipment-homs-walid-spindles-1998"
+          ]
+        },
+        {
+          "id": "walid-assets",
+          "title": "مغازل الوليد",
+          "text": "يسجل صف الوليد سبعة وستين ألف مغزل في خانة الغزل القطني. وتتحدد طاقة التشغيل بعد معرفة عدد المغازل العاملة وورديات كل خط.",
+          "grade": "original",
+          "refs": [
+            "jica-syria-cotton-textile-equipment-homs-walid-spindles-1998"
+          ]
+        },
+        {
+          "id": "operation",
+          "title": "سجل الصيانة والآلات العاملة",
+          "text": "تُطلب كشوف خطوط الإنتاج التي تعين الآلات الجاهزة والمنقطعة للصيانة. ويتيح الجرد معرفة مكونات الشركة في وقت جمع البيانات.",
+          "grade": "unresolved",
+          "refs": [
+            "jica-syria-cotton-textile-equipment-homs-walid-spindles-1998",
+            "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-dye-works-plot-peoples-park-wholesale-market-2008",
+      "title": "أرض مصابغ حمص قبالة حديقة الشعب في دراسة توسعة سوق الهال",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "ضبط مساحة الأرض وفصلها من مساحة المحال المقترحة في خبر التخطيط",
+      "scope": "حمص، موقع شركة المصابغ ومقابل حديقة الشعب وجوار سوق الهال",
+      "summary": "يضع خبر التخطيط معمل الصباغة قبالة حديقة الشعب، ويذكر مساحة ٥٫٧٦ هكتارات للأرض، ويورد تصورًا لتوسيع سوق الهال في الجوار.",
+      "related": [
+        "homs-walid-spinning-mill-residential-planning-proposal-2008",
+        "homs-textile-dyeing-factory-sewerage-appraisal-1984"
+      ],
+      "focus": "ما حدود أرض المصابغ التي أثبتها المخطط، وما الموضع الذي خُصص للتوسع الفعلي لسوق الهال؟",
+      "question": "homs-dye-works-plot-peoples-park-wholesale-market-2008-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "location",
+          "title": "المعمل في وصف الموضع",
+          "text": "يذكر عرض ٢٠٠٨ أن بناء المعمل قائم منذ ١٩٥١ بحسب تصريحه، ويعين حديقة الشعب والسوق مرجعين للموقع.",
+          "grade": "single",
+          "refs": [
+            "zamanalwsl-homs-dye-works-5-76-hectares-peoples-park-2008"
+          ]
+        },
+        {
+          "id": "areas",
+          "title": "مساحة المعمل وما وصفه المقترح للمحال",
+          "text": "يعطي الخبر ٥٫٧٦ هكتارات لأرض المعمل و٢٠ ألف متر مربع للمحال في دراسة التوسع. يبقى تنفيذ التوسع مرهونًا بقرار تصديق ومخطط تسلم.",
+          "grade": "single",
+          "refs": [
+            "zamanalwsl-homs-dye-works-5-76-hectares-peoples-park-2008"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "صلة موقع المصبغة بالوصف الهندسي",
+          "text": "تُقابل الخريطة التي تسمي شركة المصابغ بوصلات مشروع الصرف الذي يذكر مصنع الصباغة، لتعيين أرضه ومخرج التصريف بدقة.",
+          "grade": "unresolved",
+          "refs": [
+            "zamanalwsl-homs-dye-works-5-76-hectares-peoples-park-2008",
+            "worldbank-homs-1984-textile-dyeing-effluent-sewer-para215"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career",
+      "title": "زكي النذاف بين مطبعة نسيب الشاهين ونول أخيه",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "قراءة مسار العمل من الطباعة إلى الحياكة في رواية العامل",
+      "scope": "حمص، زكي النذاف في شهادة عن عمله قبل الحرب وبعدها",
+      "summary": "يروي زكي النذاف عمله في مطبعة عند نسيب الشاهين وماري شقرا، ثم عمله على النول اليدوي عند أخيه الأكبر، وعودته إلى المهنة بعد الحرب.",
+      "related": [
+        "homs-headscarf-belt-weavers-oral-history",
+        "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952"
+      ],
+      "focus": "أين تقع المطبعة التي عمل فيها زكي وما قيد الورشة التي مارس فيها النسيج مع أخيه؟",
+      "question": "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "printing",
+          "title": "العمل الأول في مطبعة الشاهين",
+          "text": "يسمي زكي في شهادته الصحافي نسيب الشاهين وماري شقرا، ويذكر عملًا بأجر في مطبعة قبل انتقاله إلى النول اليدوي.",
+          "grade": "original",
+          "refs": [
+            "feneks-hanna-zaki-naddaf-printing-loom-career-before-war"
+          ]
+        },
+        {
+          "id": "loom",
+          "title": "الانتقال إلى نول الأخ",
+          "text": "يقول الراوي إنه عمل أجيرًا عند أخيه الأكبر إلى قيام الحرب العالمية الثانية. ويذكر عودته إلى مهنة النول بعد تسريحه في ١٩٤٥.",
+          "grade": "original",
+          "refs": [
+            "feneks-hanna-zaki-naddaf-printing-loom-career-before-war"
+          ]
+        },
+        {
+          "id": "employers",
+          "title": "عنوان المطبعة واسم صاحب النول",
+          "text": "يُطلب قيد مطبعة أو إعلان مهني يثبت عنوان العمل الأول، وشاهد يسمّي الأخ الأكبر الذي شغله على النول.",
+          "grade": "unresolved",
+          "refs": [
+            "feneks-hanna-zaki-naddaf-printing-loom-career-before-war",
+            "zmo-homs-headscarf-belt-weavers-1989"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-walid-gin-cotton-bale-warehouse-and-byproducts-2026",
+      "title": "مستودعات القطن ومخارج القطن المحلوج والبذور في محلج الوليد",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "تمييز سعة التخزين وخط الحلج ووجهة نواتج الخدمة",
+      "scope": "محلج الوليد في حمص ومرافق الغزل والزيوت التي تستلم مخرجاته",
+      "summary": "يورد خبر الاستعدادات في أيلول ٢٠٢٦ سعة تقارب أربعة آلاف طن لمستودعات المحلج، ويحدد وجهتي القطن المحلوج وبذور القطن.",
+      "related": [
+        "homs-walid-gin-2026-cotton-reception-readiness",
+        "homs-walid-gin-eastern-syrian-cotton-receipts-2019-2020"
+      ],
+      "focus": "أي إذن إخراج يعيّن وجهة أول دفعة من البالات والبذور بعد تشغيل موسم ٢٠٢٦؟",
+      "question": "homs-walid-gin-cotton-bale-warehouse-and-byproducts-2026-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "warehouse",
+          "title": "سعة التخزين وفحص التجهيز",
+          "text": "يصف المسؤول الفني سعة المستودعات بنحو أربعة آلاف طن. ويذكر الخبر معاينة مواقع التخزين والتجهيزات قبل بدء الاستلام.",
+          "grade": "single",
+          "refs": [
+            "sana-walid-homs-gin-prepares-for-cotton-season-2026"
+          ]
+        },
+        {
+          "id": "products",
+          "title": "وجهة منتجات الحلج",
+          "text": "تذهب بالات القطن إلى الغزل بحسب وصف الخدمة، فيما تتجه البذور إلى معامل الزيوت. ويذكر الخبر أوجه استعمال لنواتج أخرى للحلج.",
+          "grade": "single",
+          "refs": [
+            "sana-walid-homs-gin-prepares-for-cotton-season-2026"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "التخزين والاستلام في سجلين",
+          "text": "تُدقق كميات القطن المخزنة بمقارنتها ببداية الاستلام والأوزان المسجلة. وتبين أذونات الشحن مقدار الناتج المسلّم إلى كل وجهة.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-walid-homs-gin-prepares-for-cotton-season-2026",
+            "thawra-walid-homs-gin-eastern-provinces-cotton-2019-2020"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hassia-textile-freight-rail-branch-and-dry-port-discussions-2025",
+      "title": "شحن النسيج في نقاش تفريعة حسياء والمرفأ الجاف",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة مطلب الصناعيين مع وضع الخدمة السككية في خبر الاجتماع",
+      "scope": "مدينة حسياء الصناعية على محور حمص–دمشق، المرفأ الجاف ومحطة خنيفيس",
+      "summary": "طلب صنّاع النسيج في حسياء تفعيل القطار. وتذكر تغطية اجتماع مختص مشروع التفريعة ومحطة خنيفيس والأعمال اللازمة لتشغيل المرفأ.",
+      "related": [
+        "hassia-textile-plot-allocation-76-mixed-industry-2026",
+        "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025"
+      ],
+      "focus": "ما أول بوليصة شحن تثبت نقل خامات النسيج أو منتجه عبر تفريعة حسياء؟",
+      "question": "hassia-textile-freight-rail-branch-and-dry-port-discussions-2025-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "demand",
+          "title": "النقل في مطالبة منتجي النسيج",
+          "text": "تسجل تغطية الاجتماع القطاعي مطلب تفعيل القطار وتأمين أسواق خارجية. ويُربط المطلب بسلسلة توريد القطن والخيط والقماش.",
+          "grade": "single",
+          "refs": [
+            "sana-hassia-textile-meeting-cotton-chain-and-transport"
+          ]
+        },
+        {
+          "id": "connection",
+          "title": "التفريعة والمرفأ في خبر المتابعة",
+          "text": "تذكر إفادة السكك تفريعة إلى محطة المدينة الصناعية والمرفأ الجاف ومحطة خنيفيس الجديدة، وتصف أعمالًا متبقية قبل تفعيل الخدمة.",
+          "grade": "single",
+          "refs": [
+            "sana-hassia-dry-port-rail-branch-khneifis-2025"
+          ]
+        },
+        {
+          "id": "waybill",
+          "title": "تعيين أول شحنة من القطاع",
+          "text": "يحتاج تأريخ تشغيل مسار للنسيج إلى بوليصة شحن تسمي محطة التحميل والمحطة الواصلة وصنف البضاعة والجهة التي تسلمتها.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-hassia-dry-port-rail-branch-khneifis-2025",
+            "sana-hassia-textile-meeting-cotton-chain-and-transport"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sukhnah-black-silk-red-embroidery-tiraz",
+      "title": "حرير السخنة الأسود وتطريزه الأحمر في فهرس طراز",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "توثيق تسمية موضع الثوب والخامة ونمط الزخرف في فهرس الأزياء",
+      "scope": "السخنة في محافظة حمص، بطاقة المنطقة لدى مركز طراز",
+      "summary": "يصف فهرس طراز ثوب السخنة بحرير أسود تميزه زخارف هندسية حمراء بخيط الحرير، ويضع السخنة في دليل أزياء منطقة حمص.",
+      "related": [
+        "homs-head-cloth-t86-0359-tmc-brocade-silk-metal",
+        "homs-milan-embroidery-needle-cotton-silk-household-training"
+      ],
+      "focus": "أي قطعة من ثياب السخنة تظهر الزخارف الموصوفة برقم حفظ وتأريخ لعمل المطرزة؟",
+      "question": "homs-sukhnah-black-silk-red-embroidery-tiraz-evidence",
+      "batch": 15,
+      "edition": 40,
+      "sections": [
+        {
+          "id": "origin",
+          "title": "موضع الثوب في دليل المناطق",
+          "text": "يذكر الفهرس السخنة بالاسم في وصف الثياب. ويجمع الوصف بين الخامة السوداء والتطريز الهندسي بخيط أحمر.",
+          "grade": "single",
+          "refs": [
+            "tiraz-homs-area-sukhnah-black-silk-red-geometric-embroidery"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "صفة الثوب ورقم القطعة عند المقابلة",
+          "text": "تختلف طبيعة هذا المدخل الإقليمي عن بطاقة غطاء الرأس التي تعطي رقم قطعة وقياسها. وتحتاج قراءة توزيع الغرز في ثوب السخنة إلى سجل عينة بعينها.",
+          "grade": "unresolved",
+          "refs": [
+            "tiraz-homs-area-sukhnah-black-silk-red-geometric-embroidery",
+            "tmc-t86-0359-homs-head-cloth-silk-metal-thread"
+          ]
+        },
+        {
+          "id": "credit",
+          "title": "إسناد التطريز إلى زمن وصانعة",
+          "text": "يُطلب رقم ثوب محفوظ وصورة مأذون باستعمالها وخبر اقتنائه. وتُربط أسماء الغرز والخيوط بالمطرزة إذا ورد اسمها في قيد موثق.",
+          "grade": "unresolved",
+          "refs": [
+            "tiraz-homs-area-sukhnah-black-silk-red-geometric-embroidery"
           ]
         }
       ]
@@ -55730,6 +57271,303 @@
         "sana-walid-homs-gin-prepares-for-cotton-season-2026",
         "thawra-walid-homs-gin-eastern-provinces-cotton-2019-2020"
       ]
+    },
+    {
+      "id": "homs-hatta-belt-weavers-union-board-and-reorganization-1947-1952-evidence",
+      "title": "أي محضر يؤرخ لانتخاب المكتب وأي قرار يثبت إعادة تشكيل نقابة الحطّة والزنّار بعد حلها؟",
+      "period": "modern",
+      "summary": "يسمي دعبول عبد الكريم خاتون رئيسًا وزكي النذاف أمين سر في المكتب الأول. وتتباين إحالات العودة بين انتخابات سنة ١٩٥٠ وخبر إعادة تشكيل سنة ١٩٥٢.",
+      "next": "تُقابل أسماء المكتب الواردة في ص ٢٢١–٢٢٢ مع محاضر الاتحاد العمالي بحمص وأخبار الصحف بين ١٩٤٩ و١٩٥٢.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zmo-hanna-homs-hatta-weavers-union-board-1947-1950-1957",
+        "kassioun-homs-weaving-unions-retrospective"
+      ]
+    },
+    {
+      "id": "sami-droubi-dib-collected-editions-talia-and-wahda-beirut-evidence",
+      "title": "هل يعود اختلاف ١٩٦٧ و١٩٦٨ إلى طبعتين لدار الطليعة، وما أسماء المراجعين في المجلدات المجموعة؟",
+      "period": "modern",
+      "summary": "تفهرس مؤسسة دار التراث مجلد دار الطليعة في سنة ١٩٦٨ وتثبت اسم المترجم. وتذكر إحالة أخرى ١٩٦٧ للناشر نفسه، وتوثق دراسة طبعة دار الوحدة سنة ١٩٨٥.",
+      "next": "تُقابل صفحة الطبع من نسخة رقم 28222 بصفحة عنوان أي نسخة مؤرخة ١٩٦٧، وتُراجع بطاقة نشر دار الوحدة والمقدمات المطبوعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dar-alturath-dib-sami-droubi-trilogy-talia-beirut-1968",
+        "asjp-dib-droubi-talia-beirut-1967-bibliography",
+        "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table"
+      ]
+    },
+    {
+      "id": "palmyra-spindle-distaff-funerary-portraits-met-and-copenhagen-evidence",
+      "title": "أي شواهد أثرية أو كتابية أخرى تصل الأداتين بمواضع عمل النساء في تدمر؟",
+      "period": "ancient",
+      "summary": "ترى على نقش نيويورك أداتا غزل في اليد اليسرى، وتُقابلان بتصويرهما في نقش كوبنهاغن. ويؤرخ فهرس المعرض القطعتين إلى مرحلة متقاربة.",
+      "next": "تُقابل صور الأدوات في النقشين مع سجل الحفريات وأرقام أدوات الغزل التي عُثر عليها في غرف محددة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "met-palmyra-limestone-portrait-spindle-distaff-01-25-1",
+        "met-between-empires-palmyra-two-women-spindle-distaff-cats-117-118"
+      ]
+    },
+    {
+      "id": "homs-head-cloth-t86-0359-tmc-brocade-silk-metal-evidence",
+      "title": "أي بطاقة اقتناء أو شهادة تسمّي هذا الصنف من غطاء الرأس وتحدد موضع صنعه في حمص؟",
+      "period": "mandate",
+      "summary": "تنسب بطاقة المتحف غطاء الرأس إلى حمص وتقدر زمنه بين ١٩٢٠ و١٩٦٠. ويقيس ١٣٥ × ١٢٦ سم، وتعين البطاقة نسجه وزينته القائمة على الحرير والخيط المعدني.",
+      "next": "تُقابل أبعاد القطعة وحواشيها بألبوم قطع حمصية مسماة سماعًا وبملف اقتناء المتحف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "tmc-t86-0359-homs-head-cloth-silk-metal-thread",
+        "tmc-t85-0190-homs-silk-metal-thread-shawl"
+      ]
+    },
+    {
+      "id": "palmyra-kitot-tower-tomb-floral-wool-25-by-33-evidence",
+      "title": "ما رقم حفظ القطعة الصوفية من مدفن كيتوت، وهل فُحص تركيبها وصبغتها في بطاقة مستقلة؟",
+      "period": "ancient",
+      "summary": "تنسب بطاقة المتحف الافتراضي قطعة الصوف إلى مدفن كيتوت البرجي، وتعطي مقاسها ٢٥ × ٣٣ سم وتأريخًا إلى نحو سنة ١٠٠م.",
+      "next": "يُقابل قياسها في البطاقة الرقمية بقائمة قطع المدفن في تقرير الحفر وفهرس مقتنيات متحف تدمر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "vms-palmyra-kitot-tower-tomb-floral-wool-textile",
+        "anabasis-zuchowska-palmyra-textile-production-and-trade-2022"
+      ]
+    },
+    {
+      "id": "homs-walid-spinning-yarn-numbers-lab-purchase-february-2025-evidence",
+      "title": "ما حجم توريد غزول النمرة ٢٠ و٢٤ من معمل الوليد إلى كل سوق خلال الربع الأول من ٢٠٢٥؟",
+      "period": "recent",
+      "summary": "يذكر خبر سانا نحو عشرين طنًا أنتجها المعمل منذ بداية ٢٠٢٥ وحتى تاريخ الخبر في شباط، ويحدد نمرتَي ٢٠ و٢٤ بين الخيوط الأشد طلبًا.",
+      "next": "تُقابل كشوف طلبات الخيط بتقرير المطابقة المخبرية وإذونات إخراج البضاعة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-walid-spinning-yarn-20-24-lab-and-production-feb-2025"
+      ]
+    },
+    {
+      "id": "homs-bell-1905-striped-silk-houses-and-yarn-in-street-evidence",
+      "title": "أي طرق ومحال يمكن وصلها بدار عبد الوهاب بك ودار حسن بك ناعي في ص ١٨١ من وصف بيل؟",
+      "period": "ottoman",
+      "summary": "تميّز بيل في وصفها سنة ١٩٠٥ بين أنوال شاهدتها في البيوت وخيوط حرير مدت في الطرق. وتحفظ رواية المرافق تقديرًا لأجر العامل على القطعة.",
+      "next": "تُراجع سجلات حدود الدور وفهارس الأحياء حول طريق الزيارة، مع ضبط ورود الاسم في دفتر الرحلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gutenberg-bell-homs-1905-striped-silk-house-looms-guide-rates",
+        "bell-diary-homs-1905"
+      ]
+    },
+    {
+      "id": "homs-cloth-merchant-bueiti-dolas-cretonne-satin-evidence",
+      "title": "أين تحفظ عينات موسومة بالدولس أو الكريتون أو الساتان من دكاكين القماش في حمص؟",
+      "period": "recent",
+      "summary": "يصف إبراهيم بعيتي الدولس قطنًا أبيض للاستعمال المنزلي وتجهيز العروس، ويذكر الكريتون والساتان في بيان اختلاف لوازم اللباس والبيت.",
+      "next": "تُقابل تسميات البائعين مع بطاقات اللفائف وفواتير الموسم، وتُوثق خامة كل عينة وأبعادها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alkhabar-homs-ibrahim-bueiti-jamil-tayyib-cloth-trade-dolas-cretonne",
+        "sptechs-homs-spinning-weaving-dyeing-cotton-fabric-catalogue"
+      ]
+    },
+    {
+      "id": "homs-milan-embroidery-needle-cotton-silk-household-training-evidence",
+      "title": "ما أقدم قطعة ميلان حمصية متاحة للعرض يمكن تثبيت اسم مطرزتها وخيطها وطريقة غرْزها؟",
+      "period": "recent",
+      "summary": "تصف سمر دبجن استعمال الإبرة وخيوط القطن وبريم الحرير في الميلان، وتذكر تعليم الحرفة داخل البيوت والورش.",
+      "next": "تُراجع بطاقات القطع الموروثة وفهارس الجمعية، وتُطلب صورة مأذون بها للوجه والظهر مع وصف الغرز.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-samar-dabjan-milan-needle-cotton-silk-training"
+      ]
+    },
+    {
+      "id": "homs-naim-zahrawi-textile-management-and-siham-akhras-evidence",
+      "title": "ما أصل قرار تعيين نعيم مديرًا لشركة الغزل وما الشاهد المستقل الذي يعين قيد سهام بنت عبد الساتر الأخرس؟",
+      "period": "modern",
+      "summary": "تنسب ترجمة فالح الزهراوي إلى نعيم إدارة شركة الغزل والنسيج بين ١٩٦٨ و١٩٨٣، وتذكر زواجه من سهام بنت عبد الساتر الأخرس سنة ١٩٥٧. وتثبت تغطية ندوة ٢٠٢٦ مساره الإداري العام.",
+      "next": "تُراجع سجلات إدارة الشركة لسنة ١٩٦٨ والوثائق العائلية المتاحة بإذن أصحابها، مع فصل كل خبر عن الآخر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "faleh-zahrawi-naim-zahrawi-textile-management-siham-akhras",
+        "sana-naim-zahrawi-homs-cultural-seminar-textile-biography-2026"
+      ]
+    },
+    {
+      "id": "homs-akhras-textile-directory-commercial-address-bazarbashi-evidence",
+      "title": "أين يقع بناء المعاز في لوحة عقارات البازرباشي، وأي وظيفة يثبتها سجل منشأة الأخرس للعنوان؟",
+      "period": "recent",
+      "summary": "يعطي الدليل عنوانًا للمنشأة في بناء المعاز بساحة البازرباشي. ويفيد وصف السوق المسقوف في ضبط جوار الساحة وسوق المنسوجات.",
+      "next": "تُقابل خريطة الساحة بلوحة العقارات وتُطلب خانة نوع الموقع في سجل المنشأة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ebla-homs-maher-mohannad-akhras-textile-clothing-directory",
+        "twentytwo-homs-covered-market-thirteen-branches-bazarbashi",
+        "bazarbashi-souks-encyclopedia"
+      ]
+    },
+    {
+      "id": "hassia-textile-sewer-line-industrial-treatment-plant-2021-evidence",
+      "title": "ما حصة منشآت النسيج من التدفق الفعلي في خط حسياء الصناعي خلال أول سنة تشغيل؟",
+      "period": "recent",
+      "summary": "يذكر خبر تشغيل محطة حسياء خطًا للصناعات النسيجية والهندسية والكيميائية، ويحدد سعة المحطة بنحو ٥٥٠٠ متر مكعب يوميًا.",
+      "next": "تُراجع قراءات العدادات القطاعية وتواريخ تشغيل وصلات المعامل وتقارير الجودة عند مدخل المحطة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "furat-hassia-industrial-wastewater-two-pipelines-5500-2021",
+        "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026"
+      ]
+    },
+    {
+      "id": "hassia-treatment-effluent-sampling-rabia-to-orontes-2026-evidence",
+      "title": "أي تقارير مخبرية تسمي تواريخ العينات وتركيزاتها قبل حجز المنصرف وبعده؟",
+      "period": "recent",
+      "summary": "ينقل تقرير ٢٠٢٦ عن مدير الموارد المائية أن بعض عينات منصرف المحطة خالفت المواصفات، ويذكر وصول منصرفات إلى وادي الربيعة في سياق هطولات غزيرة.",
+      "next": "تُقابل عينات المدخل والمخرج وعينات ثلاثة مواضع على الوادي بسجلات المطر والتصريف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-hassia-effluent-sampling-wadi-rabia-orontes-2026",
+        "furat-hassia-industrial-wastewater-two-pipelines-5500-2021"
+      ]
+    },
+    {
+      "id": "hassia-textile-plot-allocation-76-mixed-industry-2026-evidence",
+      "title": "كم مقسمًا من الإعلان عُيّن للغزل أو الحياكة أو الألبسة أو الصباغة، وما منها الذي خُصص فعليًا؟",
+      "period": "recent",
+      "summary": "يشمل طرح ٧٦ مقسمًا في حسياء الصناعات النسيجية ضمن أربعة قطاعات. ويُطلب جدول الإعلان لمعرفة عدد المقاسم الخاصة بالقطاع.",
+      "next": "تُقابل لائحة القطع وأرقامها بمحاضر التخصيص ورخص المنشآت التي بدأ تشغيلها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-hassia-76-industrial-plots-textile-included-2026",
+        "sana-hassia-textile-meeting-cotton-chain-and-transport"
+      ]
+    },
+    {
+      "id": "palmyra-cashmere-wool-yarn-local-weaving-stauffer-evidence",
+      "title": "أي أرقام حفظ تعود للقطع التي جمعت بين الكشمير وصوف الغنم في دراسة شتاوفر؟",
+      "period": "ancient",
+      "summary": "تميز دراسة شتاوفر منسوجات من كشمير ناعم وزخارف تجمع الكشمير بصوف الغنم. وترجح لبعض القطع نسجًا محليًا من مادة وصلت عبر التبادل.",
+      "next": "يُستخرج جدول العينات من مرجع المدفن، ويُقابل بكل صورة وتقرير تحليل مرتبط بها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "persee-stauffer-palmyra-cashmere-wool-and-roman-textile-trade",
+        "anabasis-zuchowska-palmyra-textile-production-and-trade-2022"
+      ]
+    },
+    {
+      "id": "homs-dima-cotton-pieces-1932-1933-evidence",
+      "title": "ما تعريف قطعة الديما في أصل جرد ١٩٣٢–١٩٣٣ وما طولها، وكيف جُمعت أعداد الإنتاج؟",
+      "period": "mandate",
+      "summary": "ينقل مدخل نسّاجي القطن إنتاج ١٧٤ ألف قطعة من الديما في ١٩٣٢ و٢٠٢ ألف قطعة في ١٩٣٣، ويفرد لصنفها خانة عن سائر القماش.",
+      "next": "تُقابل فقرة الديما بجدول «التنظيم الاقتصادي في سورية» وبعينة نسيج مؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "uvic-homs-cotton-weavers-dima-count-1932-1933",
+        "uvic-crafts-homs-hatta-counts-1932-1933"
+      ]
+    },
+    {
+      "id": "homs-weavers-nami-jafet-thousand-looms-sao-paulo-1907-evidence",
+      "title": "ما أسماء النسّاجين القادمين من حمص الذين سُجلوا في معمل يافث في أول أعوامه؟",
+      "period": "ottoman",
+      "summary": "تورد دراسة ستايسي فارنتهولد أن معمل نعمة يافث الذي افتتح في ١٩٠٧ ضم نحو ألف نول واعتمد على نسّاجين وعمال متمرّسين قدموا من حمص.",
+      "next": "تُطلب صفحات مذكرات أنطونيوس يافث وتُقابل بدفاتر العمال وسجل الهجرة في ساو باولو.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "fahrenthold-homs-club-sao-paulo"
+      ]
+    },
+    {
+      "id": "homs-hama-hand-spun-silk-yarn-mediator-dier-mama-2009-evidence",
+      "title": "من كان يجمع خيط دير ماما، وأي ورش حمصية اشترت منه لصنع الحطّة أو ثوب القز؟",
+      "period": "recent",
+      "summary": "تفيد شهادة عادل بيطار بأن وسيطًا كان يجمع الحرير المغزول يدويًا ويبيعه للنوالة في حمص وحماة. وتذكر الدراسة الحطّة وثوب القز في استعمال هذا الخيط.",
+      "next": "تُراجع أوراق الاستلام عند جامعي الحرير، وتُقابل عينات الخيط مع بطاقة القطعة أو شهادة صانع محدد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alkateb-syrian-silk-adil-bitar-hand-spun-yarn-homs-2009"
+      ]
+    },
+    {
+      "id": "homs-walid-jica-produced-textiles-metres-and-yarn-tonnes-1998-evidence",
+      "title": "كم مترًا من القماش وكم طنًا من الغزول دخلت البيع الفعلي من الرقمين المنشورين في جرد ١٩٩٨؟",
+      "period": "modern",
+      "summary": "يقيد الجدول لشركة حمص أربعة ملايين متر من القماش القطني المبيّض والمصبوغ وثمانية ملايين متر من المطبوع. ويقيد ٥٣٠٠ طن من الخيط القطني المسرّح للوليد.",
+      "next": "تُراجع دفاتر بيع الشركتين والمخزون في مدة المسح، وتُحفظ وحدتا المتر والطن في الجدول.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998"
+      ]
+    },
+    {
+      "id": "homs-walid-jica-cotton-equipment-spindles-and-looms-1998-evidence",
+      "title": "كم نولًا ومغزلًا كان يعمل فعلًا في كل من الشركتين أثناء مسح التجهيزات؟",
+      "period": "modern",
+      "summary": "يسجل جدول التجهيزات ٥٠٤٠ مغزلًا و١٤٠ نولًا لشركة حمص، و٦٧ ألف مغزل للوليد، مع وصف خط العمل الملحق بشركة حمص.",
+      "next": "تُراجع سجلات التشغيل والصيانة في مدة المسح، وتُقابل بجدول التجهيزات وجدول الناتج.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jica-syria-cotton-textile-equipment-homs-walid-spindles-1998",
+        "jica-syria-textile-public-production-table-4-3-4-homs-walid-1998"
+      ]
+    },
+    {
+      "id": "homs-dye-works-plot-peoples-park-wholesale-market-2008-evidence",
+      "title": "ما حدود أرض المصابغ التي أثبتها المخطط، وما الموضع الذي خُصص للتوسع الفعلي لسوق الهال؟",
+      "period": "recent",
+      "summary": "يضع خبر التخطيط معمل الصباغة قبالة حديقة الشعب، ويذكر مساحة ٥٫٧٦ هكتارات للأرض، ويورد تصورًا لتوسيع سوق الهال في الجوار.",
+      "next": "تُراجع اللوحة المعتمدة والقرار وملف توصيل الصرف، وتُثبت مواضع المرفقين على الخريطة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zamanalwsl-homs-dye-works-5-76-hectares-peoples-park-2008",
+        "worldbank-homs-1984-textile-dyeing-effluent-sewer-para215"
+      ]
+    },
+    {
+      "id": "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career-evidence",
+      "title": "أين تقع المطبعة التي عمل فيها زكي وما قيد الورشة التي مارس فيها النسيج مع أخيه؟",
+      "period": "modern",
+      "summary": "يروي زكي النذاف عمله في مطبعة عند نسيب الشاهين وماري شقرا، ثم عمله على النول اليدوي عند أخيه الأكبر، وعودته إلى المهنة بعد الحرب.",
+      "next": "تُقابل عناوين المطبعة في ترويسات الصحف بذكر النول في الأدلة المهنية والعائلية المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "feneks-hanna-zaki-naddaf-printing-loom-career-before-war",
+        "zmo-homs-headscarf-belt-weavers-1989"
+      ]
+    },
+    {
+      "id": "homs-walid-gin-cotton-bale-warehouse-and-byproducts-2026-evidence",
+      "title": "أي إذن إخراج يعيّن وجهة أول دفعة من البالات والبذور بعد تشغيل موسم ٢٠٢٦؟",
+      "period": "recent",
+      "summary": "يورد خبر الاستعدادات في أيلول ٢٠٢٦ سعة تقارب أربعة آلاف طن لمستودعات المحلج، ويحدد وجهتي القطن المحلوج وبذور القطن.",
+      "next": "تُطلب ورقة الوزن وإذن خروج الناتج من سجل المحلج ويُقابلان بقيد استلام المعمل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-walid-homs-gin-prepares-for-cotton-season-2026",
+        "thawra-walid-homs-gin-eastern-provinces-cotton-2019-2020"
+      ]
+    },
+    {
+      "id": "hassia-textile-freight-rail-branch-and-dry-port-discussions-2025-evidence",
+      "title": "ما أول بوليصة شحن تثبت نقل خامات النسيج أو منتجه عبر تفريعة حسياء؟",
+      "period": "recent",
+      "summary": "طلب صنّاع النسيج في حسياء تفعيل القطار. وتذكر تغطية اجتماع مختص مشروع التفريعة ومحطة خنيفيس والأعمال اللازمة لتشغيل المرفأ.",
+      "next": "تُراجع محاضر تسلّم المشروع والقوائم المؤرخة لحركة البضائع، وتُقابل ببطاقة شحنة من منشأة نسيجية محددة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-hassia-textile-meeting-cotton-chain-and-transport",
+        "sana-hassia-dry-port-rail-branch-khneifis-2025"
+      ]
+    },
+    {
+      "id": "homs-sukhnah-black-silk-red-embroidery-tiraz-evidence",
+      "title": "أي قطعة من ثياب السخنة تظهر الزخارف الموصوفة برقم حفظ وتأريخ لعمل المطرزة؟",
+      "period": "recent",
+      "summary": "يصف فهرس طراز ثوب السخنة بحرير أسود تميزه زخارف هندسية حمراء بخيط الحرير، ويضع السخنة في دليل أزياء منطقة حمص.",
+      "next": "تُراجع فهارس المجموعة بحثًا عن قطعة برقمها وصورتها وسجل اقتنائها، وتُقارن بعينة تحمل اسم صانعتها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "tiraz-homs-area-sukhnah-black-silk-red-geometric-embroidery",
+        "tmc-t86-0359-homs-head-cloth-silk-metal-thread"
+      ]
     }
   ],
   "releases": [
@@ -55927,6 +57765,11 @@
       "edition": 39,
       "count": 25,
       "notes": "بدأت دفعة النسيج والحياكة وتجارة الأقمشة بخمس وعشرين دراسة. قوبل ترخيص شركة حمص سنة ١٩٥٩ بقائمة عرض ١٩٦٨، وفُهرست الأنوال والحطّات والأسواق وشهادات النسّاجين. أضيف شال حمصي من متحف النسيج الكندي بإذن العرض التعليمي، وثلاثة قيود عن مراجعي ترجمات سامي الدروبي، وما يفيده دليل المنشآت وفهرس الرسائل عن ماهر ومهند وفرح الأخرس."
+    },
+    {
+      "edition": 40,
+      "count": 25,
+      "notes": "اكتملت دفعة النسيج والحياكة وتجارة الأقمشة بخمسين دراسة، وبلغت الموسوعة ٧٥٠ دراسة. أضيفت مقارنة طبعات ثلاثية سامي الدروبي، وعنوان منشأة الأخرس في البازرباشي وإحالة مصاهرة في ترجمة نعيم الزهراوي. وقوبل جرد آلات مصانع حمص بالسجلات المنشورة، وأدرج غطاء رأس حمصي ونقش تدمري بصورتين أجاز مصدرهما العرض، مع قراءة نقابة الحطّة والزنّار وصرف حسياء الصناعي."
     }
   ]
 }
