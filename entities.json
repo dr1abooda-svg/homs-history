@@ -619,7 +619,10 @@
       "bmj-akhras-hospital-affiliation-1985",
       "pubmed-akhras-upward-jackson-1985",
       "bhj-akhras-upward-keates-jackson-1984",
-      "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020"
+      "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
+      "pubmed-1672979-akhras-jackson-april1991",
+      "openalex-w2067784269-akhras-jackson-full-author-names",
+      "pubmed-1678817-davies-wannamethee-lancet-comment-1991"
     ],
     "places": [
       "homs"
@@ -629,7 +632,8 @@
       "fawaz-akhras-wembley-meeting-1980-record",
       "fawaz-akhras-coauthor-record-june-1985",
       "fawaz-akhras-1984-keates-and-london-department",
-      "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records"
+      "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
+      "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment"
     ],
     "events": [
       "fawaz-akhras-jstage-paper-1981",
@@ -1558,14 +1562,17 @@
       "aub-abdallah-droubi-water-policy-study",
       "ird-hydromed-acsad-abdallah-droubi-team-list",
       "geoexpertise-orontes-atlas-droubi-shamali-2013-two-citations",
-      "wateralternatives-droubi-shamali-beirut-orontes-water-2013"
+      "wateralternatives-droubi-shamali-beirut-orontes-water-2013",
+      "elsevier-2006-brunel-droubi-palmyra-oasis-field-study",
+      "fao-agris-2006-droubi-palmyra-oasis-publication"
     ],
     "places": [
       "assy-sindyaneh-reservoir"
     ],
     "articles": [
       "abdallah-droubi-sindyaneh-1998",
-      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013"
+      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013",
+      "abdallah-droubi-palmyra-oasis-2006-field-publication"
     ],
     "events": [
       "sindyaneh-lund-hydrology-1998"
@@ -3175,6 +3182,29 @@
       "sana-2480242-muhammad-imad-droubi-homs-dentist-honour-2026",
       "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal",
       "droubident-cv-imad-droubi-5361-identifier"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "mada-muhammad-suhail-droubi",
+    "name": "مدى محمد سهيل الدروبي",
+    "aliases": [
+      "مدى الدروبي"
+    ],
+    "type": "شخص",
+    "period": "recent",
+    "summary": "عضو المكتب التنفيذي المؤقت لمجلس محافظة حمص بموجب قرار ٧٦/ن الصادر في ١٣ تشرين الأول ٢٠٢٦.",
+    "relation": "تعيّن تغطية العروبة قطاع الشؤون الاجتماعية والعمل والشهداء والجرحى في وصف توزيع المهام.",
+    "articles": [
+      "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026"
+    ],
+    "refs": [
+      "official-gazette-42-decision-76n-mada-droubi-homs-2026",
+      "ouruba-155884-mada-droubi-social-affairs-portfolio-2026"
     ],
     "places": [
       "homs"

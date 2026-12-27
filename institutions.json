@@ -1985,5 +1985,59 @@
     ],
     "people": [],
     "events": []
+  },
+  {
+    "id": "homs-ibn-alwaleed-hospital-waer",
+    "title": "مشفى ابن الوليد في الوعر",
+    "type": "مشفى",
+    "summary": "توثق تغطية كانون الأول ٢٠٢٦ افتتاح قسمي النسائية وغسيل الكلى وتعيّن الطابق المخصص لكل قسم.",
+    "places": [
+      "homs-waer-neighborhood-services"
+    ],
+    "articles": [
+      "homs-ibn-al-walid-hospital-two-specialty-departments-dec2026"
+    ],
+    "docs": [
+      "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026",
+      "damasradio-dec2026-homs-east-buwayda-joubar-health-services"
+    ],
+    "people": [],
+    "events": []
+  },
+  {
+    "id": "homs-waer-blood-bank-2026",
+    "title": "بنك الدم في حي الوعر",
+    "type": "مرفق صحي",
+    "summary": "يسمي خبر الافتتاح الوحدات الثابتة والمتنقلة ويصف تجهيزات المخبر. ويظل تعيين موقع بنك الدم الوارد في سجل ٢٠٢٤ مفتوحًا.",
+    "places": [
+      "homs-waer-neighborhood-services"
+    ],
+    "articles": [
+      "homs-waer-blood-bank-fixed-mobile-units-and-2024-record"
+    ],
+    "docs": [
+      "damasradio-dec2026-homs-east-buwayda-joubar-health-services",
+      "ocha-2024-12-16-flash-update-6-homs-blood-bank"
+    ],
+    "people": [],
+    "events": []
+  },
+  {
+    "id": "homs-qaryatayn-health-centre",
+    "title": "المركز الصحي في القريتين",
+    "type": "مركز صحي",
+    "summary": "يفصل خبر آذار مشروع المركز عن أقسام المشفى، ويعين خبر كانون الأول افتتاح المركز.",
+    "places": [
+      "homs-al-qaryatayn-district"
+    ],
+    "articles": [
+      "homs-qaryatayn-health-centre-march-foundation-and-december-opening"
+    ],
+    "docs": [
+      "sana-2424505-qaryatayn-health-centre-foundation-and-hospital-services",
+      "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026"
+    ],
+    "people": [],
+    "events": []
   }
 ]

@@ -692,6 +692,21 @@
         "kind": "record",
         "source": "ifia-2009-bassel-fair-mohamad-imad-droubi-innovation-medal",
         "info": "يسمي تقرير الاتحاد المؤرخ في ٢٧ تموز ٢٠٠٩ محمد عماد الدروبي في بند ميدالية الابتكار لمشروع سوري."
+      },
+      {
+        "kind": "record",
+        "source": "elsevier-2006-brunel-droubi-palmyra-oasis-field-study",
+        "info": "يثبت فهرس المجلة وAGRIS مشاركة عبد الله م. الدروبي في فريق دراسة التبخر والنتح في واحة تدمر المنشورة سنة ٢٠٠٦."
+      },
+      {
+        "kind": "record",
+        "source": "official-gazette-42-decision-76n-mada-droubi-homs-2026",
+        "info": "تعيّن المادة الأولى من القرار ٧٦/ن مدى محمد سهيل الدروبي عضوًا في المكتب التنفيذي المؤقت لمجلس محافظة حمص."
+      },
+      {
+        "kind": "record",
+        "source": "ouruba-155884-mada-droubi-social-affairs-portfolio-2026",
+        "info": "تسند تغطية العروبة في ٢٥ تشرين الأول ٢٠٢٦ قطاع الشؤون الاجتماعية والعمل والشهداء والجرحى إلى مدى الدروبي."
       }
     ],
     "articles": [
@@ -796,7 +811,9 @@
       "aoun-droubi-towards-freedom-exhibition-homs-december-2026",
       "homs-sami-droubi-hall-name-environment-2009-and-heritage-2025",
       "muhammad-imad-droubi-homs-2026-dentist-innovation-ceremony",
-      "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference"
+      "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference",
+      "abdallah-droubi-palmyra-oasis-2006-field-publication",
+      "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026"
     ],
     "see": []
   },
@@ -1258,6 +1275,16 @@
         "kind": "record",
         "source": "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr",
         "info": "يضع الدليل الطبي السوري حسن مصطفى الأخرس في فئة جراحة الفم والفكين بمدينة القصير. تُطلب وثيقة نقابية مؤرخة لتدقيق سنة القيد."
+      },
+      {
+        "kind": "record",
+        "source": "pubmed-1672979-akhras-jackson-april1991",
+        "info": "يسجل فهرس لانسيت فواز الأخرس وغوردون جاكسون مؤلفين في ١٣ نيسان ١٩٩١، مع تسمية قسم أمراض القلب في مستشفيات غاي بلندن في فهرس المقالة."
+      },
+      {
+        "kind": "record",
+        "source": "pubmed-1678817-davies-wannamethee-lancet-comment-1991",
+        "info": "يربط PubMed مادة الأخرس وجاكسون برسالة ديفيز وزملائه في ٣١ آب ١٩٩١، ويعطي للرسالة معرّف نشر مستقلًا وقائمة مؤلفين خاصة بها."
       }
     ],
     "articles": [
@@ -1334,7 +1361,8 @@
       "homs-antoine-akhras-jeweler-roofed-souk-2019",
       "ghayath-akhras-samar-helou-yellow-passage-exhibition-2020",
       "homs-antoine-zaki-akhras-jewelry-directory-and-2019-portrait",
-      "hasan-mustafa-akhras-qusayr-dental-directory-specialty"
+      "hasan-mustafa-akhras-qusayr-dental-directory-specialty",
+      "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment"
     ],
     "see": []
   },

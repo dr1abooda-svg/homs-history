@@ -3338,6 +3338,81 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-abdallah-palmyra-oasis-coauthor-2006",
+      "section": "people",
+      "profile": "abdallah-droubi-water-researcher",
+      "text": "يثبت فهرس المجلة وAGRIS مشاركة عبد الله م. الدروبي في فريق دراسة التبخر والنتح في واحة تدمر المنشورة سنة ٢٠٠٦.",
+      "refs": [
+        "elsevier-2006-brunel-droubi-palmyra-oasis-field-study",
+        "fao-agris-2006-droubi-palmyra-oasis-publication"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "مراجعة فهارس أكساد ومعهد البحوث من أجل التنمية بحثًا عن برنامج العمل وفهرس بيانات الرصد الخاصة بالمشروع.",
+        "question": "abdallah-droubi-palmyra-oasis-2006-field-publication-evidence",
+        "witnesses": [
+          {
+            "source": "elsevier-2006-brunel-droubi-palmyra-oasis-field-study",
+            "type": "text",
+            "locator": "المجلد ٨٤، العدد ٣، الصفحات ٢١٣–٢٢٠، قائمة المؤلفين ووصف موقع الدراسة"
+          },
+          {
+            "source": "fao-agris-2006-droubi-palmyra-oasis-publication",
+            "type": "text",
+            "locator": "سطر المؤلفين وفقرة الرصد والتجهيز الزراعي في الملخص"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-mada-executive-office-appointment-76n-2026",
+      "section": "people",
+      "profile": "mada-muhammad-suhail-droubi",
+      "text": "تعيّن المادة الأولى من القرار ٧٦/ن مدى محمد سهيل الدروبي عضوًا في المكتب التنفيذي المؤقت لمجلس محافظة حمص.",
+      "refs": [
+        "official-gazette-42-decision-76n-mada-droubi-homs-2026"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "مطابقة القرار الوزاري بنسخة من توزيع القطاعات ومحضر أول جلسة معنية.",
+        "question": "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026-evidence",
+        "witnesses": [
+          {
+            "source": "official-gazette-42-decision-76n-mada-droubi-homs-2026",
+            "type": "original",
+            "locator": "العدد ٤٢، المادتان الأولى والثانية، وقائمة الأعضاء في المادة الأولى"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-mada-social-affairs-portfolio-oct2026",
+      "section": "people",
+      "profile": "mada-muhammad-suhail-droubi",
+      "text": "تسند تغطية العروبة في ٢٥ تشرين الأول ٢٠٢٦ قطاع الشؤون الاجتماعية والعمل والشهداء والجرحى إلى مدى الدروبي.",
+      "refs": [
+        "ouruba-155884-mada-droubi-social-affairs-portfolio-2026",
+        "official-gazette-42-decision-76n-mada-droubi-homs-2026"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مطابقة القرار الوزاري بنسخة من توزيع القطاعات ومحضر أول جلسة معنية.",
+        "question": "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026-evidence",
+        "witnesses": [
+          {
+            "source": "ouruba-155884-mada-droubi-social-affairs-portfolio-2026",
+            "type": "text",
+            "locator": "فقرة الشؤون الاجتماعية والعمل والشهداء والجرحى"
+          },
+          {
+            "source": "official-gazette-42-decision-76n-mada-droubi-homs-2026",
+            "type": "text",
+            "locator": "العدد ٤٢، المادتان الأولى والثانية، وقائمة الأعضاء في المادة الأولى"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -5827,6 +5902,60 @@
             "source": "medicalsy-oral-maxillofacial-directory-hasan-mustafa-akhras-qusayr",
             "type": "text",
             "locator": "قسم جراحة الفم والفكين، سطر حسن مصطفى الأخرس وموضع القصير"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-fawaz-jackson-lancet-authorship-1991",
+      "section": "people",
+      "profile": "fawaz-akhras",
+      "text": "يسجل فهرس لانسيت فواز الأخرس وغوردون جاكسون مؤلفين في ١٣ نيسان ١٩٩١، مع تسمية قسم أمراض القلب في مستشفيات غاي بلندن في فهرس المقالة.",
+      "refs": [
+        "pubmed-1672979-akhras-jackson-april1991",
+        "openalex-w2067784269-akhras-jackson-full-author-names"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "مقابلة ترويسات أعداد المجلة بدليل المستشفى وسجل القسم في السنة المعنية.",
+        "question": "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment-evidence",
+        "witnesses": [
+          {
+            "source": "pubmed-1672979-akhras-jackson-april1991",
+            "type": "text",
+            "locator": "المجلد ٣٣٧، العدد ٨٧٤٦، الصفحتان ٨٩٩–٩٠٠، حقول المؤلفين والانتماء المؤسسي"
+          },
+          {
+            "source": "openalex-w2067784269-akhras-jackson-full-author-names",
+            "type": "text",
+            "locator": "معرّفا DOI وPMID وحقلا أسماء المؤلفين"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-fawaz-lancet-davies-linked-letter-1991",
+      "section": "people",
+      "profile": "fawaz-akhras",
+      "text": "يربط PubMed مادة الأخرس وجاكسون برسالة ديفيز وزملائه في ٣١ آب ١٩٩١، ويعطي للرسالة معرّف نشر مستقلًا وقائمة مؤلفين خاصة بها.",
+      "refs": [
+        "pubmed-1678817-davies-wannamethee-lancet-comment-1991",
+        "pubmed-1672979-akhras-jackson-april1991"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "مقابلة ترويسات أعداد المجلة بدليل المستشفى وسجل القسم في السنة المعنية.",
+        "question": "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment-evidence",
+        "witnesses": [
+          {
+            "source": "pubmed-1678817-davies-wannamethee-lancet-comment-1991",
+            "type": "original",
+            "locator": "المجلد ٣٣٨، العدد ٨٧٦٦، الصفحة ٥٦٩، حقلا المؤلفين وعلاقة التعليق بالمقالة"
+          },
+          {
+            "source": "pubmed-1672979-akhras-jackson-april1991",
+            "type": "text",
+            "locator": "المجلد ٣٣٧، العدد ٨٧٤٦، الصفحتان ٨٩٩–٩٠٠، حقول المؤلفين والانتماء المؤسسي"
           }
         ]
       }

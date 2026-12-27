@@ -506,7 +506,14 @@
       "homs-central-health-lab-2023-handover-and-reported-activity",
       "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster",
       "homs-hama-ghajar-line-voltage-1932-report-variant-readings",
-      "homs-zita-ain-tannour-2026-adduction-announcement-to-service"
+      "homs-zita-ain-tannour-2026-adduction-announcement-to-service",
+      "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026",
+      "homs-central-wholesale-market-delivery-windows-and-service-needs-2026",
+      "homs-goldsmiths-assay-branch-and-three-checkpoints-reopening-2026",
+      "homs-karam-zaytoun-transformer-and-network-rehabilitation-2025-2026",
+      "homs-executive-sessions-49-51-sewer-and-street-lighting-decisions",
+      "homs-national-hospital-ent-campaign-operation-rooms-april2026",
+      "homs-environment-water-sampling-distribution-points-and-tankers"
     ],
     "sources": [
       "yaqut-homs",
@@ -1174,7 +1181,17 @@
       "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
       "syrmh-homs-electricity-saraya-office-share-purchase-1951",
       "sana-2557216-homs-water-tannour-august-2026-home-and-network",
-      "sana-2594131-zita-ain-tannour-adduction-operation-sept2026"
+      "sana-2594131-zita-ain-tannour-adduction-operation-sept2026",
+      "official-gazette-42-decision-76n-mada-droubi-homs-2026",
+      "ouruba-155884-mada-droubi-social-affairs-portfolio-2026",
+      "sana-2534568-homs-central-wholesale-market-service-requests",
+      "ouruba-152123-homs-wholesale-market-deliveries-and-cleaning",
+      "sana-2674201-homs-precious-metals-office-reopening-dec2026",
+      "sana-2326787-karam-zaytoun-yahya-ghaith-transformer-nov2025",
+      "sana-2670784-homs-electricity-karam-zaytoun-network-dec2026",
+      "homsmd-executive-sessions-49-50-51-sewer-works-nov2026",
+      "sana-2461946-homs-national-hospital-ent-campaign-april2026",
+      "sana-2517393-homs-water-environment-sampling-programme-2026"
     ],
     "questions": [
       "aboud-prints",
@@ -1659,7 +1676,14 @@
       "homs-central-health-lab-2023-handover-and-reported-activity-evidence",
       "homs-doctor-barakat-hospital-archives-1909-1914-and-mandate-roster-evidence",
       "homs-hama-ghajar-line-voltage-1932-report-variant-readings-evidence",
-      "homs-zita-ain-tannour-2026-adduction-announcement-to-service-evidence"
+      "homs-zita-ain-tannour-2026-adduction-announcement-to-service-evidence",
+      "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026-evidence",
+      "homs-central-wholesale-market-delivery-windows-and-service-needs-2026-evidence",
+      "homs-goldsmiths-assay-branch-and-three-checkpoints-reopening-2026-evidence",
+      "homs-karam-zaytoun-transformer-and-network-rehabilitation-2025-2026-evidence",
+      "homs-executive-sessions-49-51-sewer-and-street-lighting-decisions-evidence",
+      "homs-national-hospital-ent-campaign-operation-rooms-april2026-evidence",
+      "homs-environment-water-sampling-distribution-points-and-tankers-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1988,7 +2012,8 @@
       "homs-mazraa-orontes-bridge-old-mill-and-three-openings",
       "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage",
       "homs-northwest-bath-remains-town-conduit-in-1871-travel-account",
-      "homs-hama-ghajar-line-voltage-1932-report-variant-readings"
+      "homs-hama-ghajar-line-voltage-1932-report-variant-readings",
+      "homs-watermill-1930s-unece-caption-and-location-question"
     ],
     "sources": [
       "yaqut-homs",
@@ -2069,7 +2094,9 @@
       "aco-003539-homs-hama-irrigation-area-and-works-1944-1946",
       "burton-drake-unexplored-syria-1872-homs-baths-and-town-conduit",
       "syrmh-homs-hama-ghajar-company-reports-1931-1932-voltages",
-      "syrmh-homs-electricity-saraya-office-share-purchase-1951"
+      "syrmh-homs-electricity-saraya-office-share-purchase-1951",
+      "unece-2020-orontes-basin-homs-mill-photo-caption",
+      "max-van-berchem-upper-orontes-watermills"
     ],
     "questions": [
       "orontes-channels",
@@ -2132,7 +2159,8 @@
       "homs-mazraa-orontes-bridge-old-mill-and-three-openings-evidence",
       "homs-hama-irrigation-1947-planned-hectares-and-siphon-stage-evidence",
       "homs-northwest-bath-remains-town-conduit-in-1871-travel-account-evidence",
-      "homs-hama-ghajar-line-voltage-1932-report-variant-readings-evidence"
+      "homs-hama-ghajar-line-voltage-1932-report-variant-readings-evidence",
+      "homs-watermill-1930s-unece-caption-and-location-question-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -4628,7 +4656,8 @@
       "qaryatayn-palmyra-unpaved-roads-homs-1950",
       "qaryatayn-1952-head-village-and-admin-dependencies",
       "qaryatayn-orthodox-st-elian-church-1937-and-parish",
-      "wasfi-zakariyya-manatir-villages-and-seasonal-mobility"
+      "wasfi-zakariyya-manatir-villages-and-seasonal-mobility",
+      "homs-qaryatayn-health-centre-march-foundation-and-december-opening"
     ],
     "sources": [
       "syrmh-qaryatayn-jisr-governor-swap-correction-1925",
@@ -4639,7 +4668,9 @@
       "deirmarmusa-mar-elian-qaryatayn-community-feast-2006",
       "aco-homs-qaryatayn-1952-admin-villages-and-dependencies",
       "homs-syriac-orthodox-qaryatayn-1937-parish-church",
-      "aco-wasfi-zakariyya-homs-manatir-settlements-mobility"
+      "aco-wasfi-zakariyya-homs-manatir-settlements-mobility",
+      "sana-2424505-qaryatayn-health-centre-foundation-and-hospital-services",
+      "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026"
     ],
     "questions": [
       "qaryatayn-district-office-swap-1925-1926-evidence",
@@ -4650,7 +4681,8 @@
       "qaryatayn-palmyra-unpaved-roads-homs-1950-evidence",
       "qaryatayn-1952-head-village-and-admin-dependencies-evidence",
       "qaryatayn-orthodox-st-elian-church-1937-and-parish-evidence",
-      "wasfi-zakariyya-manatir-villages-and-seasonal-mobility-evidence"
+      "wasfi-zakariyya-manatir-villages-and-seasonal-mobility-evidence",
+      "homs-qaryatayn-health-centre-march-foundation-and-december-opening-evidence"
     ]
   },
   {
@@ -4837,14 +4869,23 @@
     "description": "يعيّن خبرا الافتتاح اسم الحي وخدمة الأحياء المجاورة.",
     "precision": "تحديد وصفي على مستوى الحي. عنوان العقار يُطلب من سجل المخبز.",
     "articles": [
-      "homs-bayada-automatic-bakery-september-2026"
+      "homs-bayada-automatic-bakery-september-2026",
+      "homs-bayada-teachers-housing-well-drilling-and-delivery-stage",
+      "homs-bayada-sarout-street-low-voltage-400-metres-2026",
+      "homs-bayada-az-zir-market-shops-and-restored-services-oct2026"
     ],
     "sources": [
       "sana-bayada-automatic-bakery-opening",
-      "ouruba-bayada-bakery-september-29-2026"
+      "ouruba-bayada-bakery-september-29-2026",
+      "sana-2592015-bayada-teachers-housing-garden-well-sept2026",
+      "sana-2510914-bayada-sarout-street-electric-extension-june2026",
+      "sana-2596346-bayada-az-zir-market-return-oct2026"
     ],
     "questions": [
-      "homs-bayada-automatic-bakery-september-2026-evidence"
+      "homs-bayada-automatic-bakery-september-2026-evidence",
+      "homs-bayada-teachers-housing-well-drilling-and-delivery-stage-evidence",
+      "homs-bayada-sarout-street-low-voltage-400-metres-2026-evidence",
+      "homs-bayada-az-zir-market-shops-and-restored-services-oct2026-evidence"
     ]
   },
   {
@@ -6125,14 +6166,21 @@
     "description": "سُمي المبنى بصفته مقرًا بديلًا بعد تضرر المركز القديم.",
     "precision": "المبنى معرّف بوظيفته العامة في خبر كانون الأول ٢٠٢٦.",
     "articles": [
-      "rastan-talbisah-cultural-centres-alternative-premises-2026"
+      "rastan-talbisah-cultural-centres-alternative-premises-2026",
+      "homs-talbiseh-kisin-road-fourth-phase-paving-and-completion",
+      "homs-talbiseh-household-heating-allocation-winter-2026"
     ],
     "sources": [
       "ouruba-homs-culture-rastan-site-visit-15-july-2026",
-      "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026"
+      "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026",
+      "homsmd-talbiseh-kisin-road-phase-four-progress-nov2026",
+      "homsmd-talbiseh-kisin-road-phase-four-completion-nov2026",
+      "sana-2636833-homs-talbiseh-household-heating-distribution"
     ],
     "questions": [
-      "rastan-talbisah-cultural-centres-alternative-premises-2026-evidence"
+      "rastan-talbisah-cultural-centres-alternative-premises-2026-evidence",
+      "homs-talbiseh-kisin-road-fourth-phase-paving-and-completion-evidence",
+      "homs-talbiseh-household-heating-allocation-winter-2026-evidence"
     ]
   },
   {
@@ -6248,17 +6296,147 @@
     "precision": "تعيين بحسب اسم الحي. يتطلب تحديد نطاق كل منشأة سجل خدمة مفصلًا.",
     "articles": [
       "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026",
-      "homs-waer-birr-hospital-2024-service-and-2025-reopening"
+      "homs-waer-birr-hospital-2024-service-and-2025-reopening",
+      "homs-waer-blood-bank-fixed-mobile-units-and-2024-record",
+      "homs-ibn-al-walid-hospital-two-specialty-departments-dec2026",
+      "homs-executive-sessions-49-51-sewer-and-street-lighting-decisions"
     ],
     "sources": [
       "sana-2446520-waer-mawasalat-rawafid-well-works-2026",
       "sana-2464281-waer-mawasalat-rawafid-wells-completion-caption",
       "who-health-sector-december-2024-homs-birr-service-roster",
-      "sana-2281140-birr-hospital-waer-reopening-september-2025"
+      "sana-2281140-birr-hospital-waer-reopening-september-2025",
+      "damasradio-dec2026-homs-east-buwayda-joubar-health-services",
+      "ocha-2024-12-16-flash-update-6-homs-blood-bank",
+      "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026",
+      "homsmd-executive-sessions-49-50-51-sewer-works-nov2026"
     ],
     "questions": [
       "homs-waer-mawasalat-rawafid-wells-progress-and-completion-2026-evidence",
-      "homs-waer-birr-hospital-2024-service-and-2025-reopening-evidence"
+      "homs-waer-birr-hospital-2024-service-and-2025-reopening-evidence",
+      "homs-waer-blood-bank-fixed-mobile-units-and-2024-record-evidence",
+      "homs-ibn-al-walid-hospital-two-specialty-departments-dec2026-evidence",
+      "homs-executive-sessions-49-51-sewer-and-street-lighting-decisions-evidence"
+    ]
+  },
+  {
+    "id": "homs-palmyra-efqa-spring",
+    "name": "عين أفقا في تدمر",
+    "aliases": [
+      "إفقا",
+      "نبع أفقا",
+      "Efqa",
+      "Afqa"
+    ],
+    "area": "far",
+    "kind": "عين",
+    "description": "عين في تدمر يمكن تتبع موضعها عبر بطاقة الصورة ووصف المجرى ومعاينة النقوش المكتشفة قربها.",
+    "precision": "التعيين على مستوى العين، ويحتاج تعيين موضع النقش أو زاوية الصورة إلى مخطط.",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "articles": [
+      "palmyra-efqa-spring-grotto-and-rock-cut-water-access",
+      "palmyra-efqa-crowned-altar-pat-1899-and-excavation-record",
+      "palmyra-afqa-historic-bath-harle-photo-71509"
+    ],
+    "sources": [
+      "springer-2024-palmyra-crossroads-efqa-water-supply",
+      "warwick-williams-reed-2018-efqa-spring-rock-cut-installations",
+      "vms-palmyra-plm-0256-crowned-altar-efqa",
+      "syrian-heritage-harle-71509-afqa-bath-photo"
+    ],
+    "questions": [
+      "palmyra-efqa-spring-grotto-and-rock-cut-water-access-evidence",
+      "palmyra-efqa-crowned-altar-pat-1899-and-excavation-record-evidence",
+      "palmyra-afqa-historic-bath-harle-photo-71509-evidence"
+    ]
+  },
+  {
+    "id": "homs-palmyra-orchards-and-irrigation",
+    "name": "بساتين واحة تدمر",
+    "aliases": [
+      "واحة تدمر الزراعية"
+    ],
+    "area": "far",
+    "kind": "واحة",
+    "description": "تظهر البساتين في وصف الدراسة الميدانية المنشورة سنة ٢٠٠٦ ومواد إعادة تأهيل السواقي في ٢٠٢٦.",
+    "precision": "نطاق الواحة في الشواهد. تعيين الأراضي المستفيدة يحتاج إلى سجل قطاعات.",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "articles": [
+      "abdallah-droubi-palmyra-oasis-2006-field-publication",
+      "homs-palmyra-orchard-irrigation-project-november-december-2026",
+      "palmyra-northern-surface-channel-basilica-four-and-tower-tomb-m"
+    ],
+    "sources": [
+      "elsevier-2006-brunel-droubi-palmyra-oasis-field-study",
+      "fao-agris-2006-droubi-palmyra-oasis-publication",
+      "sana-2626284-palmyra-orchards-irrigation-first-phase-nov2026",
+      "sana-2665472-homs-irrigation-networks-progress-dec2026",
+      "juchniewicz-zuchowska-2012-northern-channel-palmyra-survey"
+    ],
+    "questions": [
+      "abdallah-droubi-palmyra-oasis-2006-field-publication-evidence",
+      "homs-palmyra-orchard-irrigation-project-november-december-2026-evidence",
+      "palmyra-northern-surface-channel-basilica-four-and-tower-tomb-m-evidence"
+    ]
+  },
+  {
+    "id": "homs-tissnin-northern-countryside",
+    "name": "تسنين في ريف حمص الشمالي",
+    "aliases": [
+      "قرية تسنين"
+    ],
+    "area": "near",
+    "kind": "قرية",
+    "description": "تسميها شواهد التزويد من البئر والحارات وطريق تلبيسة–كيسين.",
+    "precision": "تعيين باسم القرية. تبقى حدود التوزيع في الحارات قيد المقابلة.",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "articles": [
+      "homs-tissnin-household-water-tankers-and-neighborhood-testimony",
+      "homs-tissnin-burj-qai-solar-well-handover-and-pumping-figures",
+      "homs-talbiseh-kisin-road-fourth-phase-paving-and-completion"
+    ],
+    "sources": [
+      "sana-2584143-tissnin-household-water-report-sept2026",
+      "homsmd-tissnin-solar-well-handover-nov2026",
+      "homsmd-burj-qai-solar-pumping-opening-nov2026",
+      "govserv-homs-water-company-tissnin-burj-qai-specs-nov2026",
+      "homsmd-talbiseh-kisin-road-phase-four-progress-nov2026",
+      "homsmd-talbiseh-kisin-road-phase-four-completion-nov2026"
+    ],
+    "questions": [
+      "homs-tissnin-household-water-tankers-and-neighborhood-testimony-evidence",
+      "homs-tissnin-burj-qai-solar-well-handover-and-pumping-figures-evidence",
+      "homs-talbiseh-kisin-road-fourth-phase-paving-and-completion-evidence"
+    ]
+  },
+  {
+    "id": "homs-deir-foul-and-majdal-pumping-station",
+    "name": "دير فول ومجدل في نطاق محطة الضخ",
+    "aliases": [
+      "دير فول",
+      "مجدل"
+    ],
+    "area": "near",
+    "kind": "محطة مياه",
+    "description": "يسمي بيان التدشين القريتين ضمن نطاق خدمة محطة دير فول ويقدم عدد الاشتراكات لكل منهما.",
+    "precision": "تعيين المحطة والقريتين بحسب البيان. يُطلب سجل يعيّن حدود فرعي الخدمة.",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "articles": [
+      "homs-deir-foul-majdal-pumping-test-and-service-2026"
+    ],
+    "sources": [
+      "homsmd-deir-foul-majdal-pumping-handover-nov2026"
+    ],
+    "questions": [
+      "homs-deir-foul-majdal-pumping-test-and-service-2026-evidence"
     ]
   }
 ]

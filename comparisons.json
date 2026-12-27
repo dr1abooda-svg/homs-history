@@ -1918,5 +1918,65 @@
     },
     "synthesis": "تحتاج مطابقة عنوان الابتكار ورقم البراءة وتاريخها إلى نشرات الجهة المانحة.",
     "followup": "muhammad-imad-droubi-bassel-2009-ifia-medal-and-patent-reference-evidence"
+  },
+  {
+    "id": "homs-tissnin-water-announcement-and-well-handover",
+    "title": "بئر تسنين بين خبر أيلول وتسليم تشرين الثاني",
+    "question": "هل نُشرت محاضر اختبار مستقلة ببئر تسنين وبئر برج قاعي بعد تركيب التجهيزات؟",
+    "left": {
+      "source": "sana-2584143-tissnin-household-water-report-sept2026",
+      "finding": "يذكر التقرير نقص التزويد وخطة إضافة منظومة للطاقة الشمسية."
+    },
+    "right": {
+      "source": "homsmd-tissnin-solar-well-handover-nov2026",
+      "finding": "يعين خبر المديرية تاريخ تسليم البئر بعد الصيانة وتركيب المنظومة."
+    },
+    "synthesis": "تؤرخ المادتان الخطة والتسليم. يمكن ربط النتيجة بالحارات عند العثور على جدول الضخ بعد التسليم.",
+    "followup": "homs-tissnin-burj-qai-solar-well-handover-and-pumping-figures-evidence"
+  },
+  {
+    "id": "homs-qaryatayn-centre-december-opening-after-march-foundation",
+    "title": "مركز القريتين في خبرَي آذار وكانون الأول",
+    "question": "هل يحدد سجل المركز الصحي أول يوم لاستقبال المراجعين بعد افتتاح كانون الأول؟",
+    "left": {
+      "source": "sana-2424505-qaryatayn-health-centre-foundation-and-hospital-services",
+      "finding": "يذكر خبر آذار وضع حجر أساس المركز وخدمة غسيل الكلى في المشفى."
+    },
+    "right": {
+      "source": "sana-2673291-qusayr-clinics-and-homs-facilities-opening-dec2026",
+      "finding": "يورد خبر كانون الأول المركز الصحي في قائمة المنشآت المفتتحة."
+    },
+    "synthesis": "يوثق الخبران مرحلة وضع الأساس ومرحلة الافتتاح. يحتاج تاريخ العمل المنتظم إلى دليل دوام مؤرخ.",
+    "followup": "homs-qaryatayn-health-centre-march-foundation-and-december-opening-evidence"
+  },
+  {
+    "id": "fawaz-akhras-lancet-article-and-davies-comment-1991",
+    "title": "مقالة الأخرس وجاكسون وتعليق ديفيز وزملائه في لانسيت",
+    "question": "أي دليل لمستشفيات غاي يوضح صفة فواز الأخرس الوظيفية وتاريخها حول سنة ١٩٩١؟",
+    "left": {
+      "source": "pubmed-1672979-akhras-jackson-april1991",
+      "finding": "يثبت قيد المقالة المؤلفين وانتماء القسم في نيسان."
+    },
+    "right": {
+      "source": "pubmed-1678817-davies-wannamethee-lancet-comment-1991",
+      "finding": "يثبت سجل آب تأليف الرسالة وصلتها بقيد المقالة."
+    },
+    "synthesis": "تُقرأ المادتان وفق بيانات كل عدد، ويتيح ربطهما متابعة تداول البحث المؤرخ.",
+    "followup": "fawaz-akhras-jackson-lancet-april-1991-and-linked-comment-evidence"
+  },
+  {
+    "id": "mada-droubi-appointment-and-portfolio-2026",
+    "title": "تعيين مدى الدروبي وتوزيع القطاع في شاهدين",
+    "question": "أين نُشر محضر توزيع القطاعات أو تكليف مدى الدروبي بملف الشؤون الاجتماعية؟",
+    "left": {
+      "source": "official-gazette-42-decision-76n-mada-droubi-homs-2026",
+      "finding": "يعين قرار الجريدة الرسمية مدى الدروبي عضوًا ويسجل تاريخ التوقيع."
+    },
+    "right": {
+      "source": "ouruba-155884-mada-droubi-social-affairs-portfolio-2026",
+      "finding": "تسمي تغطية العروبة توليها قطاع الشؤون الاجتماعية والعمل والشهداء والجرحى."
+    },
+    "synthesis": "يثبت القرار التعيين وتوضح التغطية مجال العمل. يفيد محضر المكتب في تحديد تاريخ توزيع الاختصاص.",
+    "followup": "mada-muhammad-suhail-droubi-homs-executive-office-decision-oct2026-evidence"
   }
 ]

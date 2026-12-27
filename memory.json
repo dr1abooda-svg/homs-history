@@ -1,6 +1,26 @@
 {
   "visuals": [
     {
+      "id": "harle-71509-palmyra-afqa-bath",
+      "title": "حمام عين أفقا في صورة يوزف هارله",
+      "date": "١٩٩٠",
+      "period": "modern",
+      "source": "syrian-heritage-harle-71509-afqa-bath-photo",
+      "place": "homs-palmyra-efqa-spring",
+      "article": "palmyra-afqa-historic-bath-harle-photo-71509",
+      "kind": "صورة أرشيفية",
+      "note": "رقم ٧١٥٠٩ في سجل التراث السوري. يظهر الدرج الحجري إلى يمين المجرى.",
+      "image": {
+        "path": "assets/afqa-harle-71509.webp",
+        "width": 1366,
+        "height": 2000,
+        "alt": "مجرى عين أفقا بين الصخور والبناء الحجري، ودرج على اليمين",
+        "credit": "تصوير يوزف هارله، © متحف الفن الإسلامي، متاحف الدولة في برلين، مجموعة يوزف هارله. CC BY-NC-SA.",
+        "creditUrl": "https://syrian-heritage.org/afqa-spring-sulfuric-water-of-the-historic-bath/",
+        "licenseUrl": "https://syrian-heritage.org/afqa-spring-sulfuric-water-of-the-historic-bath/"
+      }
+    },
+    {
       "id": "awm-b01072a-homs-panorama",
       "title": "منظر حمص في اللوح B01072A",
       "date": "نحو ١٩١٨",
