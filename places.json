@@ -1514,17 +1514,24 @@
       "homs-gates-drawn-and-walked",
       "homs-old-city-scope-2014",
       "homs-droubi-vaulted-lane",
-      "homs-scientific-school-bab-hud-petition-site-1912"
+      "homs-scientific-school-bab-hud-petition-site-1912",
+      "homs-salam-bakery-bab-hud-frontage",
+      "homs-salam-bakery-workshop-and-window",
+      "homs-bab-hud-bread-ratl-memory"
     ],
     "sources": [
       "sana-bab-hud-walk",
       "homs-gates-schematic-2017",
       "syrmh-homs-scientific-school-elders-1912",
-      "ottoman-homs-scientific-school-1914"
+      "ottoman-homs-scientific-school-1914",
+      "syria-tv-sawah-bab-hud-salam-bakery"
     ],
     "questions": [
       "homs-hud-dreib-place-names",
-      "homs-scientific-school-bab-hud-petition-site-1912-evidence"
+      "homs-scientific-school-bab-hud-petition-site-1912-evidence",
+      "homs-salam-bakery-bab-hud-frontage-evidence",
+      "homs-salam-bakery-workshop-and-window-evidence",
+      "homs-bab-hud-bread-ratl-memory-evidence"
     ]
   },
   {
@@ -1959,15 +1966,24 @@
     "description": "يظهر اسم الشارع في بطاقة مؤرخة بسنة ١٩٥٩ وتحدد الصحافة امتداده بين الساعتين.",
     "precision": "تعيين نصي بحسب التقارير. زاوية لقطة ١٩٥٩ قيد التحقيق.",
     "articles": [
-      "homs-quwatli-street-1959-urban-axis"
+      "homs-quwatli-street-1959-urban-axis",
+      "homs-rawda-cafe-saraya-quwatli",
+      "homs-farah-cafe-rear-plaque",
+      "homs-brazil-cafe-reading-coffee-memory"
     ],
     "sources": [
       "syrianhistory-quwatli-homs-photo-1959",
       "ouruba-homs-quwatli-street",
-      "oxford-peter-clark-homs-postcards"
+      "oxford-peter-clark-homs-postcards",
+      "ouruba-rawda-cafe-homs-street",
+      "zaman-farah-back-facade-plaque",
+      "syria-tv-sawah-feryal-toledo-cafes"
     ],
     "questions": [
-      "homs-quwatli-street-1959-urban-axis-evidence"
+      "homs-quwatli-street-1959-urban-axis-evidence",
+      "homs-rawda-cafe-saraya-quwatli-evidence",
+      "homs-farah-cafe-rear-plaque-evidence",
+      "homs-brazil-cafe-reading-coffee-memory-evidence"
     ],
     "area": "city",
     "lat": null,

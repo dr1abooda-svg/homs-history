@@ -810,5 +810,66 @@
     "people": [
       "mamdouh-droubi-awqaf-1947"
     ]
+  },
+  {
+    "id": "homs-salam-bakery",
+    "title": "مخبز السلام في باب هود",
+    "type": "مخبز حيّ",
+    "summary": "تعيّن شهادة السوّاح موقعه النسبي وتصف البيع ومراحل العجن.",
+    "places": [
+      "bab-hud-neighborhood"
+    ],
+    "articles": [
+      "homs-salam-bakery-bab-hud-frontage",
+      "homs-salam-bakery-workshop-and-window",
+      "homs-bab-hud-bread-ratl-memory"
+    ],
+    "docs": [
+      "syria-tv-sawah-bab-hud-salam-bakery"
+    ],
+    "events": [],
+    "people": []
+  },
+  {
+    "id": "homs-local-bakery-services",
+    "title": "خدمة المخابز في حمص",
+    "type": "خدمة تموين محلية",
+    "summary": "يربط الفهرس قيد مخبز الوليد بخبر عودة مخبز جب الجندلي إلى الخدمة بعد التأهيل.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-alwalid-bakery-1969-service-record",
+      "homs-jub-jandali-bakery-reopening-2018"
+    ],
+    "docs": [
+      "sana-national-bakery-alwalid-homs",
+      "ouruba-jub-jandali-bakery-reopening"
+    ],
+    "events": [
+      "homs-jub-jandali-bakery-reopening-2018"
+    ],
+    "people": []
+  },
+  {
+    "id": "hassia-middle-east-sugar-factory",
+    "title": "مصانع الشرق الأوسط للسكر في حسياء",
+    "type": "مؤسسة صناعية",
+    "summary": "تقابل البطاقة الإعلان عن موعد متوقع والتصريح ببدء الإنتاج وموجز تعديل النظام الأساسي.",
+    "places": [],
+    "articles": [
+      "tarif-akhras-hassia-sugar-refinery-2010"
+    ],
+    "docs": [
+      "alkhaleej-reuters-akhras-sugar-feb2010",
+      "reuters-akhras-hassia-sugar-output-sep2010",
+      "manhom-hassia-middle-east-sugar-register"
+    ],
+    "events": [
+      "hassia-middle-east-sugar-output-sep-2010"
+    ],
+    "people": [
+      "tarif-akhras-sugar-refinery-2010"
+    ]
   }
 ]

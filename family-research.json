@@ -1615,6 +1615,33 @@
           }
         ]
       }
+    },
+    {
+      "id": "sami-droubi-fanon-beirut-1963-publication",
+      "section": "people",
+      "profile": "sami-misbah-droubi",
+      "text": "تسمي بطاقة نسخة معذبو الأرض سامي الدروبي وجمال الأتاسي مترجمين في طبعة بيروت سنة ١٩٦٣، وتبحث هاردنغ سياق عملهما المشترك.",
+      "refs": [
+        "cinii-fanon-droubi-atassi-1963",
+        "harding-fanon-arabic-droubi-atassi"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تحتاج نسبة أجزاء الترجمة إلى إفادات المترجمين أو نص من ملحقات الطبعة الأولى.",
+        "question": "sami-droubi-jamal-atassi-fanon-1963-evidence",
+        "witnesses": [
+          {
+            "source": "cinii-fanon-droubi-atassi-1963",
+            "type": "text",
+            "locator": "BB06652617، اسم المترجمين، رقم حفظ IV Ar||0||016، ٣٠٣ صفحات"
+          },
+          {
+            "source": "harding-fanon-arabic-droubi-atassi",
+            "type": "text",
+            "locator": "بداية الفصل الرابع عند عرض سنة النشر، وقسم عمل المترجمين المشترك، ص ١٦٤ وما يليها في الكتاب"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2757,6 +2784,39 @@
             "source": "syrmh-homs-food-and-fuel-minister-1947",
             "type": "text",
             "locator": "فقرة زيارة وزير الاقتصاد الوطني ولقاء التجار"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tarif-akhras-hassia-sugar-2010-source-dates",
+      "section": "people",
+      "profile": "tarif-akhras-sugar-refinery-2010",
+      "text": "يسمي خبران طريف الأخرس رئيسًا للمجموعة في إعلان متوقع للتشغيل في شباط ٢٠١٠ وفي تصريح بدء الإنتاج في أيلول من العام نفسه.",
+      "refs": [
+        "alkhaleej-reuters-akhras-sugar-feb2010",
+        "reuters-akhras-hassia-sugar-output-sep2010",
+        "manhom-hassia-middle-east-sugar-register"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يُطلب محضر تشغيل المعمل في حسياء لتثبيت اليوم الأول ووثيقة تأسيس لمقابلة موجز التسجيل.",
+        "question": "tarif-akhras-hassia-sugar-refinery-2010-evidence",
+        "witnesses": [
+          {
+            "source": "alkhaleej-reuters-akhras-sugar-feb2010",
+            "type": "text",
+            "locator": "١١ شباط، قول رئيس المجموعة بشأن تشغيل متوقع في آذار وتعيين الموقع في حسياء"
+          },
+          {
+            "source": "reuters-akhras-hassia-sugar-output-sep2010",
+            "type": "text",
+            "locator": "رابط خبر أيلول ٢٠١٠، الفقرتان الأوليان، وتاريخ تحديث واجهة النشر في ٢٠١٥"
+          },
+          {
+            "source": "manhom-hassia-middle-east-sugar-register",
+            "type": "text",
+            "locator": "عنوان المنشأة، وتاريخ التأسيس المدوّن، وإحالة القرار ٣٥٧ في ١٢ شباط ٢٠١٥"
           }
         ]
       }

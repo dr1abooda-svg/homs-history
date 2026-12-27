@@ -386,6 +386,11 @@
         "place": "homs",
         "source": "syrmh-homs-awqaf-council-1947-election",
         "info": "تسمي قراءة القرار ممدوح الدروبي في ردَفاء مجلس أوقاف حمص سنة ١٩٤٧، ويظهر هذا الاسم في خبر وفد حمص سنة ١٩٦٠."
+      },
+      {
+        "kind": "record",
+        "source": "cinii-fanon-droubi-atassi-1963",
+        "info": "تسمي بطاقة نسخة معذبو الأرض سامي الدروبي وجمال الأتاسي مترجمين في طبعة بيروت سنة ١٩٦٣، وتبحث هاردنغ سياق عملهما المشترك."
       }
     ],
     "articles": [
@@ -430,7 +435,8 @@
       "homs-abdulwahhab-droubi-chamber-1938",
       "homs-said-tahir-droubi-teachers-union",
       "homs-hama-trade-industry-decrees-1935",
-      "homs-mamdouh-droubi-awqaf-1947"
+      "homs-mamdouh-droubi-awqaf-1947",
+      "sami-droubi-jamal-atassi-fanon-1963"
     ],
     "see": []
   },
@@ -672,6 +678,11 @@
         "place": "homs",
         "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
         "info": "يسمي خبر المشتل جميل الأخرس رئيسًا للاقتصاد الوطني في ٢٣ أيلول ١٩٤٧. ويسجل خبر تموين حمص لقاءً آخر في التاريخ نفسه وينسبه إلى وزير الاقتصاد الوطني."
+      },
+      {
+        "kind": "record",
+        "source": "alkhaleej-reuters-akhras-sugar-feb2010",
+        "info": "يسمي خبران طريف الأخرس رئيسًا للمجموعة في إعلان متوقع للتشغيل في شباط ٢٠١٠ وفي تصريح بدء الإنتاج في أيلول من العام نفسه."
       }
     ],
     "articles": [
@@ -704,7 +715,8 @@
       "ghayath-akhras-cairo-and-return-to-art-faculty",
       "homs-raghib-municipal-name-1891-and-1900",
       "homs-mayoral-office-march-april-1954",
-      "homs-halim-akhras-import-licensing"
+      "homs-halim-akhras-import-licensing",
+      "tarif-akhras-hassia-sugar-refinery-2010"
     ],
     "see": []
   }

@@ -718,5 +718,50 @@
     },
     "synthesis": "تشابه الصياغة قرينة على تداول نص سابق. ويحتاج تأريخ معاينة ثانية للرستن إلى مصدر يصرح بها.",
     "followup": "rastan-medieval-ruins-abulfida-evidence"
+  },
+  {
+    "id": "homs-makki-edition-and-manuscript-names",
+    "title": "يوميات المكّي باسمين في الفهرس والإحالة المخطوطية",
+    "question": "ما رقم الورقة التي توافق خبر الفرن في النسخة البيروتية؟",
+    "left": {
+      "source": "sajdi-makki-beirut-manuscript-792",
+      "finding": "مذكرات أحد أبناء حمص، رقم MS 792 كما تذكر سجدي."
+    },
+    "right": {
+      "source": "cinii-makki-homs-diary-1987",
+      "finding": "تاريخ حمص، تحقيق عمر نجيب العمر، طبعة دمشق ١٩٨٧."
+    },
+    "synthesis": "يتيح اسما العمل البحث عن الشاهدين. تُطلب الصفحة المقابلة في الطبعة والورقة المقابلة في المخطوط.",
+    "followup": "homs-makki-aub-manuscript-792-evidence"
+  },
+  {
+    "id": "homs-fanon-1963-catalogue-and-reception",
+    "title": "طبعة بيروت لمعذبو الأرض بين قيد المكتبة وتاريخ الترجمة",
+    "question": "هل تبيّن مقدمة الطبعة الأولى توزيع أجزاء الترجمة بين الدروبي والأتاسي؟",
+    "left": {
+      "source": "cinii-fanon-droubi-atassi-1963",
+      "finding": "يثبت الفهرس أسماء المترجمين والسنة والناشر ورقم الحفظ."
+    },
+    "right": {
+      "source": "harding-fanon-arabic-droubi-atassi",
+      "finding": "تقرأ الدراسة ١٩٦٣ في سياق أعمال الدروبي والأتاسي والطبعات المتعاقبة."
+    },
+    "synthesis": "تلتقي الشهادتان على سنة صدور الطبعة ونسبة الترجمة المشتركة، وتبقى المقدمة موضع تحقيق اقتسام العمل.",
+    "followup": "sami-droubi-jamal-atassi-fanon-1963-evidence"
+  },
+  {
+    "id": "hassia-sugar-two-2010-announcements",
+    "title": "الموعد المتوقع وبدء الإنتاج في خبرَي معمل حسياء",
+    "question": "ما التاريخ الذي يثبته محضر التشغيل الأول لمعمل حسياء؟",
+    "left": {
+      "source": "alkhaleej-reuters-akhras-sugar-feb2010",
+      "finding": "إعلان شباط يعين آذار موعدًا متوقعًا."
+    },
+    "right": {
+      "source": "reuters-akhras-hassia-sugar-output-sep2010",
+      "finding": "تصريح أيلول يعلن بدء الإنتاج في ذلك الأسبوع."
+    },
+    "synthesis": "يُقرأ كل تاريخ مع صيغة الخبر الذي يحمله، ثم يُرجع إلى سجل المعمل لتعيين يوم بدء العمل.",
+    "followup": "tarif-akhras-hassia-sugar-refinery-2010-evidence"
   }
 ]

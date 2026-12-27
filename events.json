@@ -1696,5 +1696,58 @@
     ],
     "article": "homs-government-house-completion-contract-1949",
     "question": "homs-government-house-completion-contract-1949-evidence"
+  },
+  {
+    "id": "homs-droubi-atassi-fanon-beirut-1963",
+    "title": "صدور ترجمة الدروبي والأتاسي لمعذبو الأرض في بيروت",
+    "date": "١٩٦٣",
+    "iso": "1963",
+    "sort": 1963,
+    "precision": "year",
+    "period": "modern",
+    "axis": "people",
+    "topic": "توثيق عمل مشترك لمترجمين من حمص",
+    "description": "يذكر فهرس النسخة المترجمين ودار الطليعة، وينسب صدور الطبعة إلى بيروت.",
+    "source": "cinii-fanon-droubi-atassi-1963",
+    "where": "بيروت",
+    "places": [],
+    "article": "sami-droubi-jamal-atassi-fanon-1963",
+    "question": "sami-droubi-jamal-atassi-fanon-1963-evidence"
+  },
+  {
+    "id": "hassia-middle-east-sugar-output-sep-2010",
+    "title": "الإبلاغ عن بدء إنتاج معمل الشرق الأوسط للسكر",
+    "date": "أيلول ٢٠١٠",
+    "iso": "2010-09",
+    "sort": 2010,
+    "precision": "month",
+    "period": "modern",
+    "axis": "people",
+    "topic": "دور رئيس المجموعة في إعلانين مؤرخين",
+    "description": "ينقل الخبر تصريح رئيس المجموعة ببدء إنتاج المعمل في ذلك الأسبوع. يبقى يوم التشغيل الفعلي قيد التحقيق.",
+    "source": "reuters-akhras-hassia-sugar-output-sep2010",
+    "where": "حسياء الصناعية",
+    "places": [],
+    "article": "tarif-akhras-hassia-sugar-refinery-2010",
+    "question": "tarif-akhras-hassia-sugar-refinery-2010-evidence"
+  },
+  {
+    "id": "homs-jub-jandali-bakery-reopening-2018",
+    "title": "استئناف خدمة مخبز جب الجندلي",
+    "date": "٢٠١٨",
+    "iso": "2018",
+    "sort": 2018,
+    "precision": "year",
+    "period": "recent",
+    "axis": "services",
+    "topic": "عودة خدمة الخبز إلى حي سكني",
+    "description": "يوثق خبر العروبة افتتاح مخبز في الحي بعد التأهيل، ويحدد الطاقة عند الافتتاح.",
+    "source": "ouruba-jub-jandali-bakery-reopening",
+    "where": "جب الجندلي في حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-jub-jandali-bakery-reopening-2018",
+    "question": "homs-jub-jandali-bakery-reopening-2018-evidence"
   }
 ]

@@ -995,7 +995,8 @@
     "articles": [
       "sami-misbah-droubi-loom-translation",
       "sami-droubi-dostoevsky-cairo-1967-edition",
-      "sami-droubi-teachers-college-and-homs-classrooms"
+      "sami-droubi-teachers-college-and-homs-classrooms",
+      "sami-droubi-jamal-atassi-fanon-1963"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -1004,10 +1005,13 @@
       "arab-encyclopedia-sami-droubi",
       "rakhawy-droubi-dostoevsky-edition-file",
       "umc-sami-droubi-dostoevsky-vol-one-1967",
-      "syrianprints-sami-droubi-homs-education-timeline"
+      "syrianprints-sami-droubi-homs-education-timeline",
+      "cinii-fanon-droubi-atassi-1963",
+      "harding-fanon-arabic-droubi-atassi"
     ],
     "events": [
-      "droubi-translation-loom-1961"
+      "droubi-translation-loom-1961",
+      "homs-droubi-atassi-fanon-beirut-1963"
     ],
     "places": [
       "homs"
@@ -1666,6 +1670,31 @@
     "events": [
       "homs-awqaf-election-confirmation-1947"
     ],
+    "links": []
+  },
+  {
+    "id": "tarif-akhras-sugar-refinery-2010",
+    "type": "شخص",
+    "name": "طريف الأخرس",
+    "aliases": [
+      "Tarif Akhras",
+      "طاريف الأخرس"
+    ],
+    "period": "modern",
+    "summary": "رئيس المجموعة التي نسبت إليها رويترز تشغيل معمل تكرير السكر في حسياء سنة ٢٠١٠. عُيّن دوره في خبرين يفصل بينهما أكثر من نصف سنة.",
+    "relation": "يُوثّق نشاطه الصناعي المعلن في حسياء، وتُسند مسائل صلته بأصحاب الأسماء الأقدم إلى قيود مستقلة عند توفرها.",
+    "articles": [
+      "tarif-akhras-hassia-sugar-refinery-2010"
+    ],
+    "refs": [
+      "alkhaleej-reuters-akhras-sugar-feb2010",
+      "reuters-akhras-hassia-sugar-output-sep2010",
+      "manhom-hassia-middle-east-sugar-register"
+    ],
+    "events": [
+      "hassia-middle-east-sugar-output-sep-2010"
+    ],
+    "places": [],
     "links": []
   }
 ]

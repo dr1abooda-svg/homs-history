@@ -1,5 +1,5 @@
 {
-  "version": "24.0.0",
+  "version": "25.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -4829,6 +4829,246 @@
       "locator": "الرقم ٢ أسفل اليمين، وحاشية الحفظ أسفل اليسار، وتسميات الأسماء المكتوبة في أسفل المتن",
       "url": "https://syrmh.com/wp-content/uploads/2020/06/فارس-الأتاسي-المشروطية-1216062020-125-scaled.jpg",
       "note": "تظهر أسماء مكتوبة يدويًا إلى جانب الأختام، منها جرجي طرابلسي. تفيد الورقة في تمييز مجموعة التوقيعات العثمانية عن أختام التجار في الورقة العربية الأولى."
+    },
+    {
+      "id": "cinii-makki-homs-diary-1987",
+      "title": "بطاقة طبعة تاريخ حمص للمكّي سنة ١٩٨٧",
+      "by": "CiNii Books",
+      "year": "١٩٨٧",
+      "type": "فهرسة طبعة",
+      "locator": "BA71289313، العنوان العربي ونقله اللاتيني والعنوان الفرنسي ووصف الصفحات",
+      "url": "https://ci.nii.ac.jp/ncid/BA71289313?l=en",
+      "note": "يعين الفهرس المحقق والناشر ويورد قراءتين لرقم السنة الهجرية الأولى في حقلي العنوان والنقل."
+    },
+    {
+      "id": "sajdi-makki-beirut-manuscript-792",
+      "title": "رقم نسخة يوميات المكّي في الجامعة الأميركية في بيروت",
+      "by": "دانا سجدي، حلاق دمشق",
+      "year": "٢٠١٣",
+      "type": "دراسة مع إحالة مخطوطية",
+      "locator": "حواشي الفصل الثالث، إحالة مذكرات أحد أبناء حمص MS 792، ومرجع مقدمة تحقيق المكّي ص ١٥م",
+      "url": "https://doi.org/10.11126/stanford/9780804785327.001.0001",
+      "note": "تنسب سجدي النسخة إلى مجموعة عيسى إسكندر المعلوف قبل حفظها في الجامعة الأميركية، وتصفها بأنها نسخة منقولة."
+    },
+    {
+      "id": "conermann-seidensticker-makki-court-copy",
+      "title": "صلة محمد المكّي بمحكمة حمص في الدراسات العثمانية",
+      "by": "شتيفان كونرمان وتيلمان زايدنشتكر، مجلة دراسات المماليك",
+      "year": "٢٠٠٧",
+      "type": "دراسة محكّمة",
+      "locator": "المجلد ١١، العدد ٢، ص ١٢٩، فقرة المكّي وحاشيتا ٢١–٢٢، الصورة ١٣٦",
+      "url": "https://knowledge.uchicago.edu/record/751/files/MamlukStudiesReview_XI-2_2007_12MB.pdf#page=136",
+      "note": "يعرض الباحثان استدلال دانا سجدي على صلة عمله بالمحكمة، مع بقاء وظيفته الدقيقة مجهولة."
+    },
+    {
+      "id": "reilly-makki-grain-seizure-193-194",
+      "title": "خبر مصادرة الحبوب في يوميات المكّي كما يورده رايلي",
+      "by": "جيمس أ. رايلي، مجلة الدراسات العثمانية",
+      "year": "٢٠١٤",
+      "type": "دراسة محكّمة تنقل اليوميات",
+      "locator": "ص ٣٤٥، حاشية ٢٧، الإحالة إلى ص ١٩٣–١٩٤ من طبعة اليوميات",
+      "url": "https://osmanliarastirmalari.isam.org.tr/dergi/article/download/306/310/920#page=5",
+      "note": "يعدد رايلي الشعير والقمح المجروش والذرة، ويورد المحال والأسواق والبيوت ضمن مواضع المصادرة."
+    },
+    {
+      "id": "reilly-makki-mujahidiya-season-cycle",
+      "title": "المجاهدية وفصول السنة في قراءة رايلي",
+      "by": "جيمس أ. رايلي، مجلة الدراسات العثمانية",
+      "year": "٢٠١٤",
+      "type": "دراسة محكّمة تنقل اليوميات",
+      "locator": "ص ٣٥٠، فقرة دورة الفصول وموعد فتح القناة",
+      "url": "https://osmanliarastirmalari.isam.org.tr/dergi/article/download/306/310/920#page=10",
+      "note": "يربط رايلي بين انقضاء الشتاء وفتح المجرى، وبين حلول أيار والحصاد في عرضه أخبار المواسم."
+    },
+    {
+      "id": "reilly-makki-funeral-1711-walls",
+      "title": "جنازة ١٧١١ في أخبار المكّي كما يوردها رايلي",
+      "by": "جيمس أ. رايلي، مجلة الدراسات العثمانية",
+      "year": "٢٠١٤",
+      "type": "دراسة محكّمة تنقل اليوميات",
+      "locator": "ص ٣٥٤، حاشية ٩٢، خبر الحضور على الأسوار والتلال وفوق المباني",
+      "url": "https://osmanliarastirmalari.isam.org.tr/dergi/article/download/306/310/920#page=14",
+      "note": "يستشهد رايلي بوصف الحضور في جنازة شيخ حمصي سنة ١٧١١ لقراءة استعمالات المجال العام."
+    },
+    {
+      "id": "reilly-makki-family-burayj-shop",
+      "title": "بريج ودكان جدّ المكّي في دراسة رايلي",
+      "by": "جيمس أ. رايلي، مجلة الدراسات العثمانية",
+      "year": "٢٠١٤",
+      "type": "دراسة محكّمة تحيل إلى مقدمة التحقيق",
+      "locator": "ص ٣٤٣، حاشية ٣، الإحالة إلى ص ١١–١٢ من مقدمة المحقّق بالفرنسية",
+      "url": "https://osmanliarastirmalari.isam.org.tr/dergi/article/download/306/310/920#page=3",
+      "note": "يصل رايلي بين أصل أسرة المكّي في بريج ودكان كان لجده في حمص، مستندًا إلى مقدمة المحقّق."
+    },
+    {
+      "id": "reilly-makki-christian-feast-dates",
+      "title": "الأعياد ومواقيت الفصول في أخبار المكّي",
+      "by": "جيمس أ. رايلي، مجلة الدراسات العثمانية",
+      "year": "٢٠١٤",
+      "type": "دراسة محكّمة تنقل اليوميات",
+      "locator": "ص ٣٥١، حاشية ٦٧، الصفحات ٥٤ و٥٥ و١٢١ و١٣٢ في الطبعة",
+      "url": "https://osmanliarastirmalari.isam.org.tr/dergi/article/download/306/310/920#page=11",
+      "note": "يورد رايلي بدايات الصوم والفصح وعيد الصليب أمثلةً على تأشير الوقائع عبر أزمنة الأعياد."
+    },
+    {
+      "id": "reilly-makki-nabulsi-visit-1693",
+      "title": "زيارة عبد الغني النابلسي إلى حمص في قراءة رايلي",
+      "by": "جيمس أ. رايلي، مجلة الدراسات العثمانية",
+      "year": "٢٠١٤",
+      "type": "دراسة محكّمة تقابل خبرين",
+      "locator": "ص ٣٥٣، فقرة زيارة النابلسي، مع إحالة ص ٣٤٣ إلى الحقيقة والمجاز ص ٣٢–٤٢",
+      "url": "https://osmanliarastirmalari.isam.org.tr/dergi/article/download/306/310/920#page=13",
+      "note": "يعرض رايلي صدى زيارة النابلسي في يوميات المكّي ويقابله بمواضع من رحلة الزائر."
+    },
+    {
+      "id": "cinii-nabulsi-haqiqa-1986",
+      "title": "فهرس طبعة الحقيقة والمجاز للنابلسي",
+      "by": "CiNii Books، طبعة الهيئة المصرية العامة للكتاب",
+      "year": "١٩٨٦",
+      "type": "فهرسة طبعة",
+      "locator": "BA45683894، اسم المؤلف ومعد الطبعة والناشر",
+      "url": "https://ci.nii.ac.jp/ncid/BA45683894",
+      "note": "يثبت الفهرس طبعة القاهرة بإعداد أحمد عبد المجيد هريدي، التي يحيل إليها رايلي في خبر حمص."
+    },
+    {
+      "id": "syria-tv-sawah-bab-hud-salam-bakery",
+      "title": "مخبز السلام في ذاكرة باب هود",
+      "by": "وائل السوّاح، تلفزيون سوريا",
+      "year": "٢٠٢١",
+      "type": "شهادة منشورة",
+      "locator": "من فقرة موقع المخبز حتى رواية دخول الصبي إلى مكان العجن",
+      "url": "https://www.syria.tv/ذاكرة-مدينة-بين-المقبرة-وزقاق-الخمّارات",
+      "note": "يحدد صاحب الذكرى موضعًا نسبيًا للمخبز، ويسمي عبد السلام الجبولي، ويصف شباك البيع وبعض العمل داخل الفرن."
+    },
+    {
+      "id": "syria-tv-sawah-feryal-toledo-cafes",
+      "title": "ذاكرة الفريال والتوليدو ومقاهي حمص",
+      "by": "وائل السوّاح، تلفزيون سوريا",
+      "year": "٢٠٢٠",
+      "type": "شهادة منشورة",
+      "locator": "١٣ تشرين الثاني، فقرات الفريال والبرازيل والتوليدو",
+      "url": "https://www.syria.tv/ذاكرة-مدينة-من-الفريال-إلى-التوليدو-–-تحوّلات-حمص-الكبيرة",
+      "note": "يعرض الكاتب اختلاف المشاهد بين المقاهي من موقع متفرج صغير، ويذكر أن افتتاح البرازيل تقريبي."
+    },
+    {
+      "id": "zaman-farah-cafe-workers-visitors",
+      "title": "الفرح في شهادة عامل المقهى ورواده",
+      "by": "زمان الوصل",
+      "year": "٢٠٠٩",
+      "type": "تقرير وشهادة عامل",
+      "locator": "فقرة العامل بسام حمصة واختلاف إيقاع العمل بين الصباح وبعد الظهر",
+      "url": "https://www.zamanalwsl.net/news/article/10787",
+      "note": "يصف العامل ترتيب وصول أصحاب الحوانيت والموظفين ويشير إلى مكتب المختار في المقهى."
+    },
+    {
+      "id": "alkhabar-farah-backgammon-2020",
+      "title": "طاولة الزهر وروّاد مقهى الفرح",
+      "by": "تلفزيون الخبر",
+      "year": "٢٠٢٠",
+      "type": "مقابلة منشورة",
+      "locator": "٢٤ كانون الأول، إفادة عبد الرحيم مطر عن جلوسه ولعب طاولة الزهر",
+      "url": "https://alkhabar-sy.com/archives/104034",
+      "note": "يتكلم أحد الرواد عن منافسة اللاعبين أمام مشجعين من المقهى، وهي شهادة معاصرة للزيارة الصحفية."
+    },
+    {
+      "id": "zaman-farah-back-facade-plaque",
+      "title": "لوحة الواجهة الخلفية لمقهى الفرح في وصف صحفي",
+      "by": "زمان الوصل، المقاهي الأثرية",
+      "year": "٢٠١٤",
+      "type": "وصف ميداني منشور",
+      "locator": "فقرة الفرح قرب الساعة والقول بوجود لوحة حجرية في واجهته الخلفية",
+      "url": "https://www.zamanalwsl.net/news/article/45633/",
+      "note": "يستند الخبر إلى وجود لوحة في تأريخ المبنى تقريبًا، وتبقى قراءة نصها رهينة صورة مباشرة."
+    },
+    {
+      "id": "ouruba-rawda-cafe-homs-street",
+      "title": "مقهى الروضة في شارع السرايا",
+      "by": "العروبة، معالم من حمص",
+      "year": "٢٠٢٦",
+      "type": "تقرير وشهادات رواد",
+      "locator": "الفقرات الأولى عن سنة ١٩٢٢ وشارع شكري القوتلي، ثم شهادات الرواد",
+      "url": "https://ouruba.alwehda.gov.sy/?p=154630",
+      "note": "يصف الخبر الاسم المتداول للشارع وارتباط المقهى بحركة الوسط التجاري، ويورد ١٩٢٢ سنةً للتأسيس."
+    },
+    {
+      "id": "mawred-homs-seminars-cafes-1950s",
+      "title": "ندوات حمص ومقاهيها في خمسينيات القرن العشرين",
+      "by": "المورد",
+      "year": "دون تاريخ في الفهرسة",
+      "type": "عرض كتاب وذاكرة حضرية",
+      "locator": "فقرات مسار حديقة الروضة ومقاهي جورة الشياح والفرح والمراجل",
+      "url": "https://mawred.eu/ar/content/309",
+      "note": "يتتبع عرض الكتاب مواقع اللقاءات الثقافية ويتناول عروضًا مسرحية في مقهى الفرح ضمن مادته عن الثلاثينيات."
+    },
+    {
+      "id": "sana-national-bakery-alwalid-homs",
+      "title": "مخبز الوليد في تصريح المؤسسة السورية للمخابز",
+      "by": "سانا",
+      "year": "٢٠٢٥",
+      "type": "تصريح مؤسسي في خبر مؤرّخ",
+      "locator": "فقرة مخبز الوليد وتاريخ ١٩٦٩، وفقرة توزيع المخابز العامة والخاصة",
+      "url": "https://sana.sy/economy/2298235/",
+      "note": "يعين التصريح اسم المخبز وسنة مرجعية له، ويورد عددًا مختلف المجال يخص محافظة حمص."
+    },
+    {
+      "id": "ouruba-jub-jandali-bakery-reopening",
+      "title": "إعادة فتح مخبز في جب الجندلي",
+      "by": "العروبة",
+      "year": "٢٠١٨",
+      "type": "خبر افتتاح بعد تأهيل",
+      "locator": "فاتحة الخبر وتصريحا مسؤولَي البرنامج والجمعية عن الأحياء الثلاثة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=789",
+      "note": "يربط الخبر الافتتاح بإعادة تأهيل فرن متوقف، ويذكر الحميدية وعشيرة في إفادة مستقلة عن الموقع الرئيس."
+    },
+    {
+      "id": "cinii-fanon-droubi-atassi-1963",
+      "title": "قيد معذبو الأرض في طبعة دار الطليعة",
+      "by": "CiNii Books، نسخة جامعة كيوتو",
+      "year": "١٩٦٣",
+      "type": "فهرس نسخة مادية",
+      "locator": "BB06652617، اسم المترجمين، رقم حفظ IV Ar||0||016، ٣٠٣ صفحات",
+      "url": "https://ci.nii.ac.jp/ncid/BB06652617?l=ja",
+      "note": "تُنسب الترجمة إلى سامي الدروبي وجمال الأتاسي في القيد الذي يعيّن بيروت والناشر والسلسلة."
+    },
+    {
+      "id": "harding-fanon-arabic-droubi-atassi",
+      "title": "سامي الدروبي وجمال الأتاسي في تاريخ ترجمة فانون",
+      "by": "سو آن هاردنغ، مستودع جامعة كوينز في بلفاست",
+      "year": "٢٠١٧",
+      "type": "فصل بحثي",
+      "locator": "بداية الفصل الرابع عند عرض سنة النشر، وقسم عمل المترجمين المشترك، ص ١٦٤ وما يليها في الكتاب",
+      "url": "https://pure.qub.ac.uk/files/134627249/04_Harding_1.pdf#page=2",
+      "note": "تضع الباحثة ترجمة فانون في سلسلة أعمال مشتركة وتفحص تواريخ الطبعات وما تغير في تقديمها."
+    },
+    {
+      "id": "alkhaleej-reuters-akhras-sugar-feb2010",
+      "title": "إعلان طريف الأخرس عن موعد متوقع لتشغيل معمل السكر في حسياء",
+      "by": "رويترز، صحيفة الخليج",
+      "year": "٢٠١٠",
+      "type": "تصريح سابق للتشغيل",
+      "locator": "١١ شباط، قول رئيس المجموعة بشأن تشغيل متوقع في آذار وتعيين الموقع في حسياء",
+      "url": "https://www.alkhaleej.ae/2010-02-11/معمل-للسكر-في-سوريا-يبدأ-التشغيل-في-مارس/اقتصاد-عربي",
+      "note": "يقدم الإعلان الموعد والطاقة بصيغة التوقع، ويعيّن حسياء قرب حمص موقعًا للمصنع."
+    },
+    {
+      "id": "reuters-akhras-hassia-sugar-output-sep2010",
+      "title": "تصريح بدء الإنتاج في معمل الشرق الأوسط للسكر",
+      "by": "رويترز، ديلي نيوز إيجيبت",
+      "year": "٢٠١٠",
+      "type": "خبر تشغيل وتصريح من الشركة",
+      "locator": "رابط خبر أيلول ٢٠١٠، الفقرتان الأوليان، وتاريخ تحديث واجهة النشر في ٢٠١٥",
+      "url": "https://www.dailynewsegypt.com/2010/09/28/new-private-sugar-refinery-in-syria-starts-output/",
+      "note": "يذكر الخبر بدء الإنتاج في الأسبوع الذي صدر فيه التصريح، مع رقم للطاقة الاسمية مختلف المعنى عن الإنتاج الفعلي."
+    },
+    {
+      "id": "manhom-hassia-middle-east-sugar-register",
+      "title": "موجز تسجيل شركة مصانع الشرق الأوسط للسكر",
+      "by": "من هم، نقل عن قرار الوزارة",
+      "year": "٢٠١٥",
+      "type": "فهرسة اقتصادية ثانوية",
+      "locator": "عنوان المنشأة، وتاريخ التأسيس المدوّن، وإحالة القرار ٣٥٧ في ١٢ شباط ٢٠١٥",
+      "url": "https://manhom.com/شركات/شركة-مصانع-الشرق-الأوسط-للسكر/",
+      "note": "ينقل الموجز أن قرار ٣٥٧ صادق على تعديل النظام الأساسي. يبقى القرار الأصلي مطلوبًا لتوثيق القيد."
     }
   ],
   "articles": [
@@ -5143,7 +5383,17 @@
       "related": [
         "orontes-in-yaqut",
         "castle-view",
-        "homs-halawa-thursday-market-memories"
+        "homs-halawa-thursday-market-memories",
+        "homs-makki-1987-edition-dates",
+        "homs-makki-aub-manuscript-792",
+        "homs-makki-court-writing-role",
+        "homs-muallaqa-oven-relative-location",
+        "homs-ramadan-ibn-abimadi-tab-dak",
+        "homs-abdulghani-maghribi-new-market-cafe",
+        "homs-makki-seized-grains-market-households",
+        "homs-makki-1711-funeral-walls-viewing",
+        "homs-makki-easter-and-cross-calendar",
+        "homs-salam-bakery-bab-hud-frontage"
       ],
       "sections": [
         {
@@ -5172,6 +5422,17 @@
             "lafi-homs-coffee"
           ],
           "grade": "unresolved"
+        },
+        {
+          "id": "manuscript-and-edition",
+          "title": "موضع الطبعة والمخطوط في الفهارس",
+          "text": "يعيّن فهرس CiNii طبعة عمر نجيب العمر سنة ١٩٨٧، وتحيل دانا سجدي إلى نسخة «مذكرات أحد أبناء حمص» في الجامعة الأميركية ببيروت برقم MS 792. ومن مسار العمل مقابلة ص ٧–٨ في خبر رمضان بن أبي الماضي وص ١٣ و٧٤ في خبر الفرن والسوق.",
+          "refs": [
+            "cinii-makki-homs-diary-1987",
+            "sajdi-makki-beirut-manuscript-792",
+            "lafi-homs-coffee"
+          ],
+          "grade": "corroborated"
         }
       ]
     },
@@ -9366,7 +9627,8 @@
         "sami-droubi-dostoevsky-cairo-1967-edition",
         "homs-naddaf-handloom-shuttle-and-reed",
         "sami-droubi-teachers-college-and-homs-classrooms",
-        "homs-cloth-in-al-umari-comparison"
+        "homs-cloth-in-al-umari-comparison",
+        "sami-droubi-jamal-atassi-fanon-1963"
       ],
       "batch": 2,
       "question": "sami-misbah-droubi-loom-translation-evidence",
@@ -15041,7 +15303,8 @@
       "related": [
         "sami-misbah-droubi-loom-translation",
         "homs-national-library-first-decade",
-        "sami-droubi-teachers-college-and-homs-classrooms"
+        "sami-droubi-teachers-college-and-homs-classrooms",
+        "sami-droubi-jamal-atassi-fanon-1963"
       ],
       "focus": "ما تواريخ الإيداع وصفحات العنوان التي توثق نشر كل جزء من ترجمة سامي الدروبي؟",
       "question": "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
@@ -15941,7 +16204,8 @@
         "abdulbasit-akhras-municipal-1954",
         "rastan-water-users-associations-2023",
         "homs-irrigation-works-ten-years-gibert",
-        "homs-rice-and-fuel-supply-petition-1947"
+        "homs-rice-and-fuel-supply-petition-1947",
+        "tarif-akhras-hassia-sugar-refinery-2010"
       ],
       "focus": "أي قيد تعيين أو تقرير يضبط اسم جميل الأخرس وصفته وأسماء المواضع التي شملتها جولة ١٩٤٧؟",
       "question": "jamil-akhras-homs-agriculture-tour-1947-evidence",
@@ -19783,7 +20047,8 @@
         "homs-bab-suq-noria-water-route",
         "khalid-mosque-works-panel",
         "homs-ibn-abi-asrun-schools-waqf-and-city",
-        "homs-awqaf-council-1947-representation"
+        "homs-awqaf-council-1947-representation",
+        "homs-makki-mujahidiya-opening-season"
       ],
       "focus": "أي رقم للحفظ يتيح مقابلة سطر المجاهدية وسنة النقش في صورة هرتسفيلد؟",
       "question": "homs-mujahidiya-ditch-levy-and-waqf-decree-evidence",
@@ -23725,6 +23990,1228 @@
           ]
         }
       ]
+    },
+    {
+      "id": "homs-makki-1987-edition-dates",
+      "title": "سنة بداية يوميات محمد المكّي في فهرس طبعة ١٩٨٧",
+      "axis": "institutions",
+      "also": [],
+      "period": "ottoman",
+      "topic": "وصف طبعة اليوميات",
+      "scope": "دمشق، طبعة عمر نجيب العمر",
+      "summary": "يورد الفهرس ١١١٠هـ في حقل العنوان العربي و١١٠٠هـ في نقله اللاتيني للابتداء نفسه سنة ١٦٨٨م.",
+      "related": [
+        "makki-coffee",
+        "homs-makki-aub-manuscript-792",
+        "homs-makki-grandfather-shop-burayj"
+      ],
+      "focus": "كيف كُتبت سنة بدء اليوميات على صفحة العنوان وفي أول خبر مؤرّخ؟",
+      "question": "homs-makki-1987-edition-dates-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "catalogue",
+          "title": "حقول البطاقة",
+          "text": "يسجل CiNii اسم المحقق عمر نجيب العمر والطبعة الأولى. يظهر الفرق داخل البطاقة نفسها، بينما يحصر العنوان الفرنسي اليوميات في ١٦٨٨–١٧٢٢.",
+          "grade": "conflicting",
+          "refs": [
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "مجال السنوات لدى الدارسين",
+          "text": "يصرّح رايلي بمجال ١٦٨٨–١٧٢٢ في تعريف المتن، ويستعمله في تتبّع الأخبار المتكررة زمنًا مثل فتح المجاهدية. يبقى وجه الرقم الهجري في صفحة العنوان مجال معاينة مستقلة.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-mujahidiya-season-cycle",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "pagination",
+          "title": "ترقيم الأجزاء والفهارس",
+          "text": "يفصل الوصف المادي للطبعة بين ٦٥ و٣٠٦ و١٠ صفحات، مع لوحتين. يُضبط القسم الذي تنتمي إليه الصفحة عند نقل رقمها، خصوصًا في مواضع المقدمة المقروءة إلى جانب المتن.",
+          "grade": "single",
+          "refs": [
+            "cinii-makki-homs-diary-1987"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-makki-aub-manuscript-792",
+      "title": "نسخة يوميات المكّي برقم ٧٩٢ في بيروت",
+      "axis": "memory",
+      "also": [],
+      "period": "ottoman",
+      "topic": "مسار حفظ مخطوط حمصي",
+      "scope": "مجموعة المعلوف والجامعة الأميركية في بيروت",
+      "summary": "تحدد إحالة دانا سجدي نسخة منقولة من يوميات المكّي باسم «مذكرات أحد أبناء حمص» وبرقم حفظ MS 792.",
+      "related": [
+        "makki-coffee",
+        "homs-makki-1987-edition-dates",
+        "homs-makki-court-writing-role",
+        "homs-muallaqa-oven-relative-location",
+        "homs-nabulsi-1693-makki-two-witnesses"
+      ],
+      "focus": "ما رقم الورقة التي توافق خبر الفرن في النسخة البيروتية؟",
+      "question": "homs-makki-aub-manuscript-792-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "shelfmark",
+          "title": "اسم النسخة في إحالة سجدي",
+          "text": "تذكر سجدي رقم ٧٩٢ وتصل النسخة بمجموعة عيسى إسكندر المعلوف، ثم بحفظها في الجامعة الأميركية. يتعين اسمها في الإحالة، وتبقى بيانات أوراقها مفصولة إلى أن تفحص بطاقة المكتبة.",
+          "grade": "single",
+          "refs": [
+            "sajdi-makki-beirut-manuscript-792"
+          ]
+        },
+        {
+          "id": "printed",
+          "title": "اسم الكتاب بعد التحقيق",
+          "text": "عرفت طبعة ١٩٨٧ المتن بعنوان «تاريخ حمص» مع إضافة اسم صاحب اليوميات. يوسّع اختلاف العنوان مجال البحث في فهارس المخطوطات والكتب.",
+          "grade": "corroborated",
+          "refs": [
+            "sajdi-makki-beirut-manuscript-792",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "copy",
+          "title": "وصف النسخة المنقولة",
+          "text": "تصف سجدي المخطوط بأنه منقول وتذكر خبر نسخة أخرى في حمص. كل تعيين بين النسخ يحتاج إلى بداية النص ونهايته وعلامات الاقتناء في الأصل الموصوف.",
+          "grade": "single",
+          "refs": [
+            "sajdi-makki-beirut-manuscript-792"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-makki-court-writing-role",
+      "title": "صلة محمد المكّي بمحكمة حمص وألفاظ اليوميات",
+      "axis": "institutions",
+      "also": [],
+      "period": "ottoman",
+      "topic": "موقع صاحب اليوميات من الكتابة الإدارية",
+      "scope": "حمص في حدود سنة ١٧٠٠",
+      "summary": "يرجّح الدارسون صلة المكّي المهنية بالمحكمة مع بقاء المسمّى الوظيفي قيد التحقيق.",
+      "related": [
+        "homs-makki-aub-manuscript-792",
+        "makki-coffee"
+      ],
+      "focus": "هل يرد اسم محمد المكّي في توقيع يصرح بوظيفته في المحكمة؟",
+      "question": "homs-makki-court-writing-role-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "role",
+          "title": "قرينة الأسلوب",
+          "text": "يعرض كونرمان وزايدنشتكر خلاصة بحث سجدي في قرب الكاتب من عمل المحكمة. تشابه أسلوب التدوين مع عمل الكاتب قرينة مهنية قابلة للمقابلة مع سجل المحكمة.",
+          "grade": "single",
+          "refs": [
+            "conermann-seidensticker-makki-court-copy",
+            "sajdi-makki-beirut-manuscript-792"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "تعيين الوظيفة",
+          "text": "تحتاج صفة صاحب اليوميات إلى قيد تعيين أو توقيع معاصر يسمّي الوظيفة. وتبقى أخبار المقهى والفرن منسوبة إلى يومياته في سياقها السردي.",
+          "grade": "unresolved",
+          "refs": [
+            "conermann-seidensticker-makki-court-copy",
+            "lafi-homs-coffee"
+          ]
+        },
+        {
+          "id": "genre",
+          "title": "كيف يستفاد من لغة المحكمة؟",
+          "text": "ينقل رايلي ألفاظًا مرتبطة بالمكوس وأهل الأسواق والبيوت، وهي مواضع يمكن فيها مقابلة استعمال الكاتب للمفردات الفنية بلغة الأحكام المحلية.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-grain-seizure-193-194"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-muallaqa-oven-relative-location",
+      "title": "الفرن أمام القهوة المعلّقة في نقل نورا لافي",
+      "axis": "urban",
+      "also": [],
+      "period": "ottoman",
+      "topic": "علامة مكانية داخل المدينة",
+      "scope": "الإحالة إلى صفحتي ١٣ و٧٤",
+      "summary": "يُستعمل اسم القهوة المعلّقة في النص المنقول لتعيين مبنى الفرن بالجهة المقابلة.",
+      "related": [
+        "makki-coffee",
+        "homs-makki-aub-manuscript-792",
+        "homs-ramadan-ibn-abimadi-tab-dak",
+        "homs-abdulghani-maghribi-new-market-cafe",
+        "homs-salam-bakery-bab-hud-frontage"
+      ],
+      "focus": "هل يذكر المكّي اسم الحارة أو علامة ثانية بجوار الفرن؟",
+      "question": "homs-muallaqa-oven-relative-location-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "frontage",
+          "title": "الموقع النسبي",
+          "text": "تصف لافي في ص ٣٤٨ مبنى فرن بالقياس إلى معلم معروف عند صاحب اليوميات. المعلومة المكانية الثابتة في النقل هي المقابلة بين الموضعين.",
+          "grade": "single",
+          "refs": [
+            "lafi-homs-coffee"
+          ]
+        },
+        {
+          "id": "pages",
+          "title": "موضع الإحالة",
+          "text": "أُثبتت إحالة الصفحتين كما نشرتها لافي. تعيين اسم الحارة وأسماء المنشآت القريبة يحتاج إلى الفقرتين في أصل الطبعة أو نسخة المخطوط.",
+          "grade": "unresolved",
+          "refs": [
+            "lafi-homs-coffee",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "wording",
+          "title": "صيغة اسم المقهى",
+          "text": "تنقل لافي الاسم بحروف لاتينية وتبقيه دالًا على المعلم في وصفها. تُراجع العبارة العربية لمعرفة موقع الاسم من الجملة، وإمكان استعماله لقبًا متداولًا أو اسمًا ثابتًا.",
+          "grade": "single",
+          "refs": [
+            "lafi-homs-coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-ramadan-ibn-abimadi-tab-dak",
+      "title": "رمضان بن أبي الماضي ولعبة الطاب والدكّ في خبر المقهى",
+      "axis": "daily",
+      "also": [],
+      "period": "ottoman",
+      "topic": "جلسة لعب في يوم الجمعة",
+      "scope": "خبر في ص ٧–٨ من طبعة اليوميات بحسب لافي",
+      "summary": "تنقل لافي خبر وفاة رمضان بن أبي الماضي أثناء اللعب في المقهى يوم جمعة، وتحيل إلى موضع مختلف عن خبر الفرن.",
+      "related": [
+        "makki-coffee",
+        "homs-muallaqa-oven-relative-location",
+        "homs-farah-cafe-morning-afternoon",
+        "homs-farah-backgammon-2020-public"
+      ],
+      "focus": "كيف كُتب اسم اللعبة، وهل عيّن خبر الوفاة اسم المقهى؟",
+      "question": "homs-ramadan-ibn-abimadi-tab-dak-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "player",
+          "title": "اسم اللاعب وزمن الجلسة",
+          "text": "يعيّن النقل الفرنسي اسم رمضان بن أبي الماضي ووقوع الحادث في أثناء اللعبة يوم الجمعة. يُعتمد في العرض الاسم المنقول حتى تقابل صورته العربية.",
+          "grade": "single",
+          "refs": [
+            "lafi-homs-coffee"
+          ]
+        },
+        {
+          "id": "game",
+          "title": "اسم اللعبة ومكانها",
+          "text": "تقرّب لافي اللعبة من أحد ألعاب الألواح. لفظها في الإحالة شاهد على التسمية، وتفاصيل قواعدها وتعيين المقهى تستندان إلى شاهد إضافي.",
+          "grade": "unresolved",
+          "refs": [
+            "lafi-homs-coffee",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "person",
+          "title": "اسم يرد في واقعة مؤرخة",
+          "text": "يفتح خبر الوفاة طريقًا للبحث عن رمضان في سجلات الوفيات والقسمة. تبقى صلته بأشخاص يحملون اسم أبي الماضي مرتبطة بقيد يعين اسمه الأبوي.",
+          "grade": "unresolved",
+          "refs": [
+            "lafi-homs-coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-abdulghani-maghribi-new-market-cafe",
+      "title": "السوق الجديد والقهوة في خبر الشيخ عبد الغني المغربي",
+      "axis": "trade",
+      "also": [],
+      "period": "ottoman",
+      "topic": "اقتران منشأتين في خبر الإتمام",
+      "scope": "ص ٧٤ كما تحيل إليها لافي",
+      "summary": "ينسب النقل إتمام مبنى السوق الجديد والقهوة إلى الشيخ عبد الغني المغربي في يوم واحد.",
+      "related": [
+        "makki-coffee",
+        "homs-muallaqa-oven-relative-location",
+        "homs-makki-seized-grains-market-households",
+        "homs-makki-grandfather-shop-burayj"
+      ],
+      "focus": "هل تحدد الصفحة صفة الشيخ واسم السوق أو تذكر حجة من حججه؟",
+      "question": "homs-abdulghani-maghribi-new-market-cafe-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "completion",
+          "title": "صيغة خبر البناء",
+          "text": "يرد السوق الجديد والقهوة في جملة خبر واحدة عن إتمام العمل. تقيد الدراسة الحدث بوصفه إتمامًا لتشييد المنشأتين كما وصل عبر الترجمة.",
+          "grade": "single",
+          "refs": [
+            "lafi-homs-coffee"
+          ]
+        },
+        {
+          "id": "ownership",
+          "title": "صفة الشيخ والمنشأتين",
+          "text": "يحتاج وصف إشراف الشيخ وحدود الملك أو الوقف إلى متن الخبر وحجة منشأة. اشتراك رقم الصفحة مع إحدى إحالات الفرن قرينة بحث عن السياق.",
+          "grade": "unresolved",
+          "refs": [
+            "lafi-homs-coffee",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "معنى «الجديد» في الخبر",
+          "text": "يُحفظ وصف السوق بالجديد بحسب الخبر المنقول. يفيد ضبط التركيب العربي في تمييز تسمية للسوق من وصف مرحلة البناء.",
+          "grade": "unresolved",
+          "refs": [
+            "lafi-homs-coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-makki-seized-grains-market-households",
+      "title": "مصادرة الحبوب من السوق والبيوت في يوميات المكّي",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "جباية الحبوب وحدود الخبر",
+      "scope": "الصفحتان ١٩٣–١٩٤ في إحالة رايلي",
+      "summary": "يعرض رايلي خبر احتجاج المكّي على مصادرة حبوب من الأسواق والمتاجر والبيوت.",
+      "related": [
+        "makki-coffee",
+        "homs-abdulghani-maghribi-new-market-cafe",
+        "homs-makki-mujahidiya-opening-season",
+        "homs-bab-hud-bread-ratl-memory"
+      ],
+      "focus": "ما التاريخ والألفاظ التي سمّى بها المكّي أصحاب المصادرة والحبوب؟",
+      "question": "homs-makki-seized-grains-market-households-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "commodities",
+          "title": "الحبوب والمواضع",
+          "text": "تتضمن قراءة رايلي الشعير والقمح المجروش ونوعًا يسميه دورّا. يذكر دخولهم المحال والأسواق والبيوت، فيتصل الخبر بتداول المؤن في أكثر من موضع.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-grain-seizure-193-194"
+          ]
+        },
+        {
+          "id": "fiscal",
+          "title": "من نفذ المصادرة؟",
+          "text": "تصف الدراسة الفاعلين بأنهم أعوان للجبي. يُطلب ضبط ألفاظ المكّي وصفاتهم قبل إسناد الإجراء إلى جهة محلية معيّنة.",
+          "grade": "unresolved",
+          "refs": [
+            "reilly-makki-grain-seizure-193-194",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "passage",
+          "title": "موضع المصادرة في حجاج الكاتب",
+          "text": "يسوق رايلي الخبر في قراءته لمفهوم الجور عند المكّي، ويضع شكاوى أهل المدينة في سياق الحديث عن عمل الحكام والجباية. تحدد هذه القرينة الجهة التي يصف منها الكاتب الواقعة.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-grain-seizure-193-194"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-makki-mujahidiya-opening-season",
+      "title": "فتح قناة المجاهدية في آخر الشتاء في أخبار المكّي",
+      "axis": "water",
+      "also": [],
+      "period": "ottoman",
+      "topic": "مواقيت فتح مجرى الري",
+      "scope": "دورة الفصول كما يقرأها رايلي",
+      "summary": "يضع رايلي فتح المجاهدية عند انقضاء الشتاء، ويقرأ شكر المكّي عند تسجيل هذا الحدث بوصفه علامة معيشية متكررة.",
+      "related": [
+        "homs-mujahidiya-ditch-levy-and-waqf-decree",
+        "homs-makki-seized-grains-market-households",
+        "homs-makki-1711-funeral-walls-viewing",
+        "homs-makki-easter-and-cross-calendar"
+      ],
+      "focus": "ما تواريخ فتح المجاهدية التي نص عليها المكّي في كل سنة؟",
+      "question": "homs-makki-mujahidiya-opening-season-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "season",
+          "title": "فتح القناة والحصاد",
+          "text": "يذكر رايلي فتح القناة بين العلامات المتكررة في السنة، ثم يذكر الحصاد في أيار. تصل هذه القراءة أخبار المؤن بالموعد الموسمي للماء.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-mujahidiya-season-cycle"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "التواريخ والأنصبة",
+          "text": "يبقى يوم الفتح في كل سنة ونصيب المواضع من المياه تابعين لقيودهما. تسجل الدراسة ما يرويه المكّي عن انتظام الحدث عبر نقل رايلي.",
+          "grade": "unresolved",
+          "refs": [
+            "reilly-makki-mujahidiya-season-cycle",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "harvest",
+          "title": "الحصاد في وصف رايلي",
+          "text": "يأتي الحصاد في أيار في قراءة فصلية تتضمن كذلك مواقيت مرور الحجاج. يُستفاد من ترتيب العلامات في فهم السنة كما يرويها المكّي.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-mujahidiya-season-cycle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-makki-1711-funeral-walls-viewing",
+      "title": "أسوار حمص والتلال في خبر جنازة سنة ١٧١١",
+      "axis": "urban",
+      "also": [],
+      "period": "ottoman",
+      "topic": "مواضع المشاهدة في مشهد عام",
+      "scope": "خبر عام ١٧١١ في يوميات المكّي",
+      "summary": "يسجل خبر ينقله رايلي اجتماع الناس على الأسوار والتلال وفوق المباني لمشاهدة جنازة شيخ.",
+      "related": [
+        "homs-makki-mujahidiya-opening-season",
+        "makki-coffee"
+      ],
+      "focus": "أين وقع الموكب بالنسبة إلى السور وأحياء المدينة؟",
+      "question": "homs-makki-1711-funeral-walls-viewing-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "viewers",
+          "title": "أماكن وقوف الناس",
+          "text": "يسوق رايلي الرواية لبيان اتساع دائرة من يشملهم لفظ أهل المدينة. وفي الرواية علامة مكانية إضافية هي تنوّع مواضع الوقوف المرتفعة.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-funeral-1711-walls"
+          ]
+        },
+        {
+          "id": "walls",
+          "title": "موضع الموكب",
+          "text": "تُقرأ ألفاظ السور والبيوت بحسب حادثة بعينها. يُطلب تعيين مسار المشيعين وأي باب قريب في متن اليوميات والمصادر المكانية المعاصرة.",
+          "grade": "unresolved",
+          "refs": [
+            "reilly-makki-funeral-1711-walls",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "population",
+          "title": "أهل البلدة في صياغة الخبر",
+          "text": "يلاحظ رايلي شمول العبارة أعمارًا وأوضاعًا اجتماعية متعددة في وصف الجمهور. تُحفظ هذه الدلالة من الخبر إلى جانب أسماء المواضع الواردة فيه.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-funeral-1711-walls"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-makki-grandfather-shop-burayj",
+      "title": "بريج ودكان جدّ المكّي في حمص",
+      "axis": "trade",
+      "also": [],
+      "period": "ottoman",
+      "topic": "قرينة صلة أسرة بالمدينة والقرية",
+      "scope": "المقدمة الفرنسية للطبعة كما يقرؤها رايلي",
+      "summary": "يقرأ رايلي في مقدمة تحقيق اليوميات أن للمكّي أصلًا أسريًا في بريج وأن جده كان صاحب دكان في حمص.",
+      "related": [
+        "homs-makki-1987-edition-dates",
+        "homs-abdulghani-maghribi-new-market-cafe"
+      ],
+      "focus": "هل ذكر المحقّق حجة تبيّن موضع دكان جدّ المكّي أو صنعة صاحبه؟",
+      "question": "homs-makki-grandfather-shop-burayj-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "shop",
+          "title": "الدكان في رواية المحقّق",
+          "text": "يورد رايلي الدكان شاهدًا على معرفة الأسرة بحمص عبر جيلين على الأقل. ويضع صلة بريج في سياق تنقل أفرادها بين القرية والمدينة.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-family-burayj-shop"
+          ]
+        },
+        {
+          "id": "deed",
+          "title": "موضع الدكان وصفته",
+          "text": "تُطلب إحالة المحقق إلى أصل القيد وموضع الدكان ومجال العمل فيه. وتُحفظ صلة بريج إلى أن يُعرف القيد الذي أبرزها.",
+          "grade": "unresolved",
+          "refs": [
+            "reilly-makki-family-burayj-shop",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "kin",
+          "title": "اتصال القرية بالمدينة",
+          "text": "يدعم خبر الدكان صلة معيشية تمتد إلى جيل الجد. يستلزم تحديد مكان ولادة أفراد الأسرة أو مقامهم في سنة بعينها شاهدًا مؤرخًا لكل منهم.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-family-burayj-shop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-makki-easter-and-cross-calendar",
+      "title": "الفصح وعيد الصليب علامتان للزمن عند المكّي",
+      "axis": "daily",
+      "also": [],
+      "period": "ottoman",
+      "topic": "التأريخ بالمواسم والأعياد",
+      "scope": "مواضع متفرقة من اليوميات",
+      "summary": "يشير رايلي إلى استعمال المكّي أعيادًا مسيحية في تنظيم زمن الوقائع، ويعيّن أربع صفحات لمقابلتها.",
+      "related": [
+        "homs-makki-mujahidiya-opening-season",
+        "makki-coffee",
+        "homs-nabulsi-1693-makki-two-witnesses"
+      ],
+      "focus": "ما الوقائع الحمصية التي عيّن المكّي تواريخها بأسماء هذه الأعياد؟",
+      "question": "homs-makki-easter-and-cross-calendar-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "examples",
+          "title": "مواضع القراءة",
+          "text": "تحصر حاشية رايلي أمثلة في بدء الصوم والفصح وعيد الصليب. تكشف الإحالات عناصر تقويمية استعملها الكاتب إلى جانب التاريخ الهجري وأخبار المواسم.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-christian-feast-dates"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "ضبط اليوم في كل خبر",
+          "text": "تحتاج كل إشارة إلى ضبط كتابتها وتاريخها الهجري المرافق في متن اليوميات. ثم يُفحص ارتباطها بخبر محلي مجاور.",
+          "grade": "unresolved",
+          "refs": [
+            "reilly-makki-christian-feast-dates",
+            "cinii-makki-homs-diary-1987"
+          ]
+        },
+        {
+          "id": "language",
+          "title": "التأشير ووجهة الراوي",
+          "text": "يفصل رايلي بين الحضور التقويمي للأعياد والموقف الذي يعبّر عنه صاحب اليوميات في سياق ذكرها. يساعد ضبط العبارتين على تعيين ما يخص التاريخ وما يخص لغة الكاتب.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-christian-feast-dates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-nabulsi-1693-makki-two-witnesses",
+      "title": "زيارة النابلسي سنة ١٦٩٣ في الرحلة ويوميات المكّي",
+      "axis": "memory",
+      "also": [],
+      "period": "ottoman",
+      "topic": "اختلاف موقع الراوي من الزيارة",
+      "scope": "حمص في رحلة عبد الغني النابلسي",
+      "summary": "يقرأ رايلي خبر الزيارة في يوميات حمص إلى جانب رحلة الزائر، ويعيّن صفحات الرحلة في طبعة القاهرة.",
+      "related": [
+        "homs-makki-aub-manuscript-792",
+        "homs-makki-easter-and-cross-calendar"
+      ],
+      "focus": "ما أسماء أصحاب المجالس التي أثبتها كل من المكّي والنابلسي؟",
+      "question": "homs-nabulsi-1693-makki-two-witnesses-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "two-witnesses",
+          "title": "الزائر وصاحب اليوميات",
+          "text": "تحمل رحلة النابلسي خبر زائر يصف ما رآه في حمص، ويأتي ذكر الزيارة في يوميات رجل من المدينة. يشير رايلي إلى اختلاف موضعهما من الحدث وتداخل أسماء من لقيهم النابلسي مع أخبار المحليين.",
+          "grade": "single",
+          "refs": [
+            "reilly-makki-nabulsi-visit-1693"
+          ]
+        },
+        {
+          "id": "edition",
+          "title": "إحالة الرحلة",
+          "text": "تثبت بطاقة CiNii اسم معد طبعة القاهرة وبياناتها. الصفحات ٣٢–٤٢ من هذه الطبعة هي موضع المقابلة الذي عيّنه رايلي.",
+          "grade": "corroborated",
+          "refs": [
+            "cinii-nabulsi-haqiqa-1986",
+            "reilly-makki-nabulsi-visit-1693"
+          ]
+        },
+        {
+          "id": "landmarks",
+          "title": "المشاهد والزيارات",
+          "text": "تصل قراءة رايلي زيارة النابلسي بمشاهد حمص ومجالس علمائها. تُراجع صفة كل مكان في الرحلة قبل إحالة اسم منه إلى موضع معروف اليوم.",
+          "grade": "unresolved",
+          "refs": [
+            "reilly-makki-nabulsi-visit-1693"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-salam-bakery-bab-hud-frontage",
+      "title": "مخبز السلام بين دكاكين شارع باب هود",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "موضع فرن في جغرافية الشارع",
+      "scope": "الطرف الشرقي من شارع باب هود في شهادة وائل السوّاح",
+      "summary": "يضع وائل السوّاح مخبز السلام بين بائع الحليب واللحّام في الطرف الشرقي من الشارع.",
+      "related": [
+        "homs-muallaqa-oven-relative-location",
+        "makki-coffee",
+        "homs-salam-bakery-workshop-and-window",
+        "homs-jub-jandali-bakery-reopening-2018"
+      ],
+      "focus": "هل تحفظ رخصة مخبز السلام رقم عقاره أو عنوانه في باب هود؟",
+      "question": "homs-salam-bakery-bab-hud-frontage-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "neighbors",
+          "title": "الدكانان المجاوران",
+          "text": "يعيد صاحب الذكرى بناء ترتيب واجهات يعرفها من تردده على الشارع في الصغر. يعيّن موضع المخبز بالنسبة إلى محلين تنهض بهما صيغة الخبر.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "الموقع في سجل البلدية",
+          "text": "تحتاج النقطة العقارية إلى عنوان وثيقة أو صورة واجهات. يضم الفهرس الوصف النسبي إلى أن يُعرف رقم العقار ومدخل البيع.",
+          "grade": "unresolved",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        },
+        {
+          "id": "boundary",
+          "title": "الطرف الشرقي في الذاكرة",
+          "text": "يحدد الشاهد جهة من الشارع إضافة إلى الجوار المباشر. تتيح الجهتان البحث عن المكان في الصور المتتابعة للشارع قبل تعيين واجهة مفردة.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-salam-bakery-workshop-and-window",
+      "title": "شباك الخبز ومراحل الصنع داخل مخبز السلام",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "العمل خلف واجهة الفرن",
+      "scope": "ذاكرة منشورة لزيارة المخبز في الصغر",
+      "summary": "يصف السوّاح طابور الشباك وعمل العجّانة وآلات تقسيم العجين وترقيقه، ويذكر عبد السلام الجبولي في وقائع البيع.",
+      "related": [
+        "homs-salam-bakery-bab-hud-frontage",
+        "homs-bab-hud-bread-ratl-memory",
+        "homs-alwalid-bakery-1969-service-record"
+      ],
+      "focus": "ما تاريخ تجهيز مخبز السلام بالآلات التي تصفها الشهادة؟",
+      "question": "homs-salam-bakery-workshop-and-window-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "window",
+          "title": "الشباك ومسار الدخول",
+          "text": "يروي السوّاح أن عبد السلام الجبولي أتاح له الدخول من الداخل بعدما رآه في زحام الشباك. معرفة أسرته بالجبولي جزء من تفسير الواقعة في الذكرى.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        },
+        {
+          "id": "work",
+          "title": "ما عاينه في مكان العجن",
+          "text": "يفصّل الشاهد في العجن الآلي وتشكيل القطع وترقيقها قبل دخولها الفرن. تضبط الدراسة هذا التسلسل بوصفه معاينة صبي لعمل مخبز بعينه.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        },
+        {
+          "id": "handoff",
+          "title": "دور اليد بين الآلة والفرن",
+          "text": "يلاحظ صاحب الذكرى أن فرد العجين الرقيق استمر باليد بعد خروجه من آلة التمديد، وأن فردًا آخر تولى إدخاله الفرن. يسجل ذلك توزيع العمل الذي يصفه الشاهد داخل الورشة.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bab-hud-bread-ratl-memory",
+      "title": "الرطل في شراء الخبز من مخبز السلام",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "وحدة بيع في رواية محلية",
+      "scope": "باب هود كما يتذكره وائل السوّاح",
+      "summary": "يذكر السوّاح طلب الخبز بالرطل في مخبز السلام، ويعطي في روايته ما يعادل ثلاثة كيلوغرامات للرطل الحمصي.",
+      "related": [
+        "homs-salam-bakery-workshop-and-window",
+        "homs-makki-seized-grains-market-households",
+        "tarif-akhras-hassia-sugar-refinery-2010"
+      ],
+      "focus": "كيف عُرّف الرطل في قوائم أسعار الخبز الحمصية في زمن الشهادة؟",
+      "question": "homs-bab-hud-bread-ratl-memory-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "measure",
+          "title": "الرطل في الشاهد",
+          "text": "تأتي الوحدة في وصف كمية الخبز المطلوبة من الشباك. ويسجل المؤلف ما يعرفه عن وزن الرطل الحمصي ضمن تفسيره لعادات الشراء.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        },
+        {
+          "id": "standard",
+          "title": "مقدار الوحدة في قيد يومي",
+          "text": "يُحفظ الرقم بوصفه قولًا في ذكرى محلية. يُطلب ما يعيّن المقدار في بطاقة تسعير أو سجل رقابة على أوزان الخبز في الحي.",
+          "grade": "unresolved",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        },
+        {
+          "id": "terms",
+          "title": "الرطل والأوقية في الذكرى",
+          "text": "يرد ذكر الأوقية أيضًا في السياق الذي يستدعي فيه المؤلف مقاييس حمص. يتطلب ضبط العلاقة بين الوحدتين في بيع الخبز جدولًا محليًا أو رواية تحدد مقدار كل واحدة منهما.",
+          "grade": "unresolved",
+          "refs": [
+            "syria-tv-sawah-bab-hud-salam-bakery"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-farah-cafe-morning-afternoon",
+      "title": "الصباح وبعد الظهر في شهادة عامل مقهى الفرح",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "ساعات حضور أصحاب المهن والموظفين",
+      "scope": "ذاكرة عامل في تقرير ٢٠٠٩",
+      "summary": "يصل بسام حمصة بين الصباح وأصحاب المهن والحوانيت وبين بعد الظهر وموظفي الدولة.",
+      "related": [
+        "homs-ramadan-ibn-abimadi-tab-dak",
+        "homs-farah-backgammon-2020-public",
+        "homs-farah-cafe-rear-plaque",
+        "homs-brazil-cafe-reading-coffee-memory",
+        "homs-farah-cafe-theatre-published-memory"
+      ],
+      "focus": "في أي سنوات اجتمع مكتب المختار وخدمة المقهى في الموضع نفسه؟",
+      "question": "homs-farah-cafe-morning-afternoon-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "schedule",
+          "title": "إيقاع الجلوس في يوم العمل",
+          "text": "يستعيد العامل زبونًا مبكرًا وتردد أصحاب المحال قبل العمل، ويضع حضور الموظفين في وقت تالٍ. يوضح ترتيب الشهادة كيف يرتبط الجلوس بمواعيد العمل.",
+          "grade": "single",
+          "refs": [
+            "zaman-farah-cafe-workers-visitors"
+          ]
+        },
+        {
+          "id": "office",
+          "title": "المختار ضمن الذاكرة اليومية",
+          "text": "يذكر الشاهد أيضًا موضعًا للمختار داخل المقهى. تحتاج مدة استعماله وحدود ما كان يجري فيه إلى وثيقة بلدية أو إفادة ثانية.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-farah-cafe-workers-visitors"
+          ]
+        },
+        {
+          "id": "admission",
+          "title": "مظهر الزبون في رواية العامل",
+          "text": "يستعيد العامل حضور الطربوش في زمن سابق وتردد صغار السن في الدخول. توضح شهادته كيف يقترن وصف الرواد بمن يعتقد الشاهد أنهم اعتادوا المكان.",
+          "grade": "single",
+          "refs": [
+            "zaman-farah-cafe-workers-visitors"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-farah-backgammon-2020-public",
+      "title": "لعب طاولة الزهر أمام روّاد الفرح سنة ٢٠٢٠",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "منافسة يشاهدها الجالسون",
+      "scope": "شهادة مصاحبة لزيارة صحفية في ٢٤ كانون الأول",
+      "summary": "يصف عبد الرحيم مطر تشجيع روّاد الفرح أثناء لعبه طاولة الزهر في المقهى.",
+      "related": [
+        "homs-farah-cafe-morning-afternoon",
+        "homs-ramadan-ibn-abimadi-tab-dak",
+        "homs-farah-cafe-rear-plaque"
+      ],
+      "focus": "هل توثّق صورة مأذون بها ترتيب الجالسين حول طاولة الزهر في المقهى؟",
+      "question": "homs-farah-backgammon-2020-public-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "game",
+          "title": "اللعب والمشاهدة",
+          "text": "تأتي الرواية من زائر يسمي لعبته ويصف حضور المشجعين. ويذكر التقرير روادًا آخرين يربطون المقهى بعاداتهم المتكررة.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-farah-backgammon-2020"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "الفرق بين لفظي اللعبتين",
+          "text": "يسمي تقرير الفرح طاولة الزهر، ويسمي نقل لافي الطاب والدكّ في خبر قديم. تنفع المقابلة في تعيين حضور اللعب في المقهى في كل شاهد، مع استقلال وصف اللعبتين.",
+          "grade": "corroborated",
+          "refs": [
+            "alkhabar-farah-backgammon-2020",
+            "lafi-homs-coffee"
+          ]
+        },
+        {
+          "id": "habit",
+          "title": "عودة الرواد إلى الجلسة",
+          "text": "يصف رواد آخرون انتظام زيارتهم للمقهى إلى حد معرفة أسرهم أو معارفهم مكانهم المتوقع. يضع هذا المشهد مباراة الزهر في مجال جلسات يتكرر حضور أصحابها.",
+          "grade": "single",
+          "refs": [
+            "alkhabar-farah-backgammon-2020"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-farah-cafe-rear-plaque",
+      "title": "اللوحة الحجرية المنسوبة إلى الواجهة الخلفية لمقهى الفرح",
+      "axis": "archaeology",
+      "also": [],
+      "period": "modern",
+      "topic": "شاهد مادي منسوب إلى واجهة المقهى",
+      "scope": "تقارير المكان بين ٢٠٠٩ و٢٠٢٠",
+      "summary": "يذكر تقرير المقاهي الأثرية لوحة حجرية خلفية، ويورد تقرير لاحق تقديرًا شفويًا لعمر المبنى.",
+      "related": [
+        "homs-farah-backgammon-2020-public",
+        "homs-farah-cafe-morning-afternoon",
+        "homs-rawda-cafe-saraya-quwatli",
+        "homs-farah-cafe-theatre-published-memory"
+      ],
+      "focus": "ماذا تعيّن كتابة اللوحة، سنة البناء أم واقعة تخص منشأة أخرى؟",
+      "question": "homs-farah-cafe-rear-plaque-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "plaque",
+          "title": "ما وصفه الخبر",
+          "text": "يستعمل تقرير زمان الوصل وجود اللوحة لإسناد بناء المقهى إلى أوائل القرن العشرين. يحتاج نصها إلى صورة واضحة تبيّن موضع الكتابة.",
+          "grade": "single",
+          "refs": [
+            "zaman-farah-back-facade-plaque"
+          ]
+        },
+        {
+          "id": "age",
+          "title": "عمر المبنى في مقابلة لاحقة",
+          "text": "يرد تقدير يقارب مئة وعشرين سنة في تقرير ٢٠٢٠. يُقابل التقدير بعبارة اللوحة ويُطلب تاريخ الرخصة لتعيين وقت استعمال المبنى مقهى.",
+          "grade": "unresolved",
+          "refs": [
+            "alkhabar-farah-backgammon-2020",
+            "zaman-farah-back-facade-plaque"
+          ]
+        },
+        {
+          "id": "test",
+          "title": "وجه اللوحة ومكانها",
+          "text": "يجمع توثيق الشاهد الحجري بين تقرّبٍ يبيّن رسم الحروف وصورةٍ تعرف الواجهة التي حملته. تُراجع الحواف ومادة التثبيت للتمييز بين جزء معماري ولوحة أضيفت في وقت لاحق.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-farah-back-facade-plaque"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rawda-cafe-saraya-quwatli",
+      "title": "مقهى الروضة في شارع السرايا وشارع شكري القوتلي",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "اسم الطريق في ذاكرة المقهى",
+      "scope": "وسط المدينة التجاري",
+      "summary": "تسمي العروبة شارع شكري القوتلي موضعًا للمقهى وتذكر استعمال شارع السرايا في كلام أهل المدينة.",
+      "related": [
+        "homs-farah-cafe-rear-plaque",
+        "homs-brazil-cafe-reading-coffee-memory"
+      ],
+      "focus": "ما الاسم المكتوب للشارع في أقدم قيد معروف لمقهى الروضة؟",
+      "question": "homs-rawda-cafe-saraya-quwatli-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "route",
+          "title": "الاسمان في خبر واحد",
+          "text": "يجمع التقرير الاسمين في وصف المكان نفسه، ويربطه بالأسواق وحركة وسط المدينة. وتظهر صلة الروضة بمقهى الفرح في تقرير آخر عن المقاهي القديمة.",
+          "grade": "corroborated",
+          "refs": [
+            "ouruba-rawda-cafe-homs-street",
+            "zaman-farah-back-facade-plaque"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "سنة التأسيس",
+          "text": "تورد العروبة ١٩٢٢ سنة تأسيس. يُطلب سجل الرخصة ويُحدد نطاق كل اسم للشارع في زمن الوثيقة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-rawda-cafe-homs-street"
+          ]
+        },
+        {
+          "id": "route-use",
+          "title": "المقهى محطة في مجرى اليوم",
+          "text": "يعرض التقرير زبونًا يمر بالمقهى في بداية مشاويره ويصحب أفرادًا من أسرته إليه. يمكّن وصف التردّد من وصل الاسم المتداول للشارع باستعمال زائريه له.",
+          "grade": "single",
+          "refs": [
+            "ouruba-rawda-cafe-homs-street"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-brazil-cafe-reading-coffee-memory",
+      "title": "القهوة وقراءة الصحف في ذاكرة مقهى البرازيل",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "مشهد من خارج المقهى",
+      "scope": "مقاهي القوتلي في شهادة السوّاح",
+      "summary": "يصف وائل السوّاح روادًا يقرؤون الصحف ويشربون القهوة في مشهد رآه من الشارع، ويقدّر زمن افتتاح المقهى.",
+      "related": [
+        "homs-rawda-cafe-saraya-quwatli",
+        "homs-farah-cafe-morning-afternoon"
+      ],
+      "focus": "ما أقدم إعلان مؤرّخ يظهر اسم البرازيل الحمصي؟",
+      "question": "homs-brazil-cafe-reading-coffee-memory-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "street-view",
+          "title": "حدود ما شاهده الصبي",
+          "text": "يذكر السوّاح أنه كان يمر ويراقب بعض المقاهي من الخارج. ويعيّن في وصفه طاولات صغيرة وروادًا فرادى أو مثنى.",
+          "grade": "single",
+          "refs": [
+            "syria-tv-sawah-feryal-toledo-cafes"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "موعد تقريبي",
+          "text": "يورد الكاتب أواخر الخمسينيات على سبيل الترجيح في حديثه عن البرازيل. وتحتاج ظروف التسمية وسنة بدء الخدمة إلى إعلان أو دليل محال.",
+          "grade": "unresolved",
+          "refs": [
+            "syria-tv-sawah-feryal-toledo-cafes"
+          ]
+        },
+        {
+          "id": "name",
+          "title": "قرائن التسمية التي يسوقها الكاتب",
+          "text": "يذكر السوّاح احتمال صلة الاسم بالبن أو بذاكرة المغتربين في أميركا اللاتينية، ويبقي الأمر في صيغة السؤال. يحتاج ترجيح أي احتمال إلى إعلان وافق التسمية أو كلام صاحب المقهى.",
+          "grade": "unresolved",
+          "refs": [
+            "syria-tv-sawah-feryal-toledo-cafes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-farah-cafe-theatre-published-memory",
+      "title": "العروض المسرحية في الفرح كما حفظتها ذاكرة المقاهي",
+      "axis": "memory",
+      "also": [],
+      "period": "mandate",
+      "topic": "عرض مسرحي في مقهى",
+      "scope": "أخبار عن ثلاثينيات القرن العشرين",
+      "summary": "يذكر عرض منشور عن ذاكرة حمص أن مقهى الفرح استضاف عروضًا مسرحية تاريخية في الثلاثينيات.",
+      "related": [
+        "homs-farah-cafe-rear-plaque",
+        "homs-farah-cafe-morning-afternoon"
+      ],
+      "focus": "ما اليوم والفرقة المختصة بأحد العروض المسرحية في الفرح؟",
+      "question": "homs-farah-cafe-theatre-published-memory-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "plays",
+          "title": "العناوين في عرض الكتاب",
+          "text": "تسمي مادة المورد عروضًا تدور حول عبد الرحمن الداخل وطارق بن زياد وأبي فراس الحمداني. تحيل هذه العناوين إلى نطاق أدائي أوسع من الجلوس اليومي في المكان.",
+          "grade": "single",
+          "refs": [
+            "mawred-homs-seminars-cafes-1950s"
+          ]
+        },
+        {
+          "id": "calendar",
+          "title": "تاريخ العروض وقاعة التمثيل",
+          "text": "تتصل المسألة بكيفية تهيئة المقهى للعرض وبالمواعيد وفرق التمثيل. يحتاج كل عرض إلى إعلان معاصر أو أصل من الصحافة أو محفوظات الفرقة.",
+          "grade": "unresolved",
+          "refs": [
+            "mawred-homs-seminars-cafes-1950s",
+            "zaman-farah-back-facade-plaque"
+          ]
+        },
+        {
+          "id": "regulation",
+          "title": "الرقابة في رواية العرض",
+          "text": "يعرض المورد خبر مراقبة النصوص وإغلاق العروض في ظل الانتداب. تُسند هذه التفاصيل إلى العرض حتى يظهر قرار إغلاق أو مراسلة معاصرة تعيّن تاريخ الواقعة.",
+          "grade": "unresolved",
+          "refs": [
+            "mawred-homs-seminars-cafes-1950s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-alwalid-bakery-1969-service-record",
+      "title": "مخبز الوليد وسنة ١٩٦٩ في سجل الخدمة المنشور",
+      "axis": "services",
+      "also": [],
+      "period": "modern",
+      "topic": "استمرار خدمة مخبز عام",
+      "scope": "مدينة حمص كما يصفها تقرير المؤسسة السورية للمخابز",
+      "summary": "يرجع ممثل مؤسسة المخابز تاريخ مخبز الوليد في حمص إلى ١٩٦٩ ضمن تقرير يتناول الترميم واستمرار التشغيل.",
+      "related": [
+        "homs-salam-bakery-workshop-and-window",
+        "homs-jub-jandali-bakery-reopening-2018"
+      ],
+      "focus": "هل تمثل سنة ١٩٦٩ إنشاء مبنى مخبز الوليد أم تشغيل خطه الأول؟",
+      "question": "homs-alwalid-bakery-1969-service-record-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "year",
+          "title": "تاريخ المخبز في التصريح",
+          "text": "يسمي التقرير المخبز ويورد سنة ١٩٦٩ حين يتحدث عن قدم تجهيزه ومقترح استبداله. ويعطي التصريح عددًا لمحافظة حمص ضمن توزيع شامل.",
+          "grade": "single",
+          "refs": [
+            "sana-national-bakery-alwalid-homs"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "وثائق الخدمة عبر الزمن",
+          "text": "يُطلب سجل تشغيل يوضح مدلول سنة ١٩٦٩ ويعيّن الترميمات. يُقرأ تعداد المحافظة ضمن نطاقه المؤرخ في الخبر.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-national-bakery-alwalid-homs"
+          ]
+        },
+        {
+          "id": "operations",
+          "title": "نطاق أعداد المؤسسة",
+          "text": "يعدّد التصريح المخابز التي تعمل بنظام الإدارة والإشراف والأفران الخاصة على مستوى المحافظة. يختلف هذا النطاق عن النطاق العمراني لبطاقة مخبز الوليد.",
+          "grade": "single",
+          "refs": [
+            "sana-national-bakery-alwalid-homs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-jub-jandali-bakery-reopening-2018",
+      "title": "استئناف عمل مخبز جب الجندلي بعد التأهيل",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "عودة خدمة الخبز إلى حي سكني",
+      "scope": "خبر منشور سنة ٢٠١٨ عن أحد المخابز المتوقفة",
+      "summary": "يعرض خبر العروبة افتتاح مخبز في جب الجندلي بعد تأهيله، ويسجل طاقة معلنة قدرها ٦٤٠ ربطة يوميًا.",
+      "related": [
+        "homs-alwalid-bakery-1969-service-record",
+        "homs-salam-bakery-bab-hud-frontage"
+      ],
+      "focus": "أي خط إنتاج استؤنف في جب الجندلي، وكم بلغت خدمة الفرن بعد الافتتاح؟",
+      "question": "homs-jub-jandali-bakery-reopening-2018-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "reopening",
+          "title": "مرحلة عودة الفرن إلى العمل",
+          "text": "يدل سياق الخبر على عودة خدمة كانت قائمة في الموضع ثم توقفت. ويورد اسمين آخرين لأحياء شهدت تدخلًا مشابهًا هما الحميدية وعشيرة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-jub-jandali-bakery-reopening"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "الرقم في يوم الافتتاح",
+          "text": "يعرض الخبر الرقم بوصفه طاقة للمخبز عند التأهيل. تحتاج كمية البيع الفعلية والطريق الذي وصلت عبره الربطات إلى بيانات تشغيل مؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-jub-jandali-bakery-reopening"
+          ]
+        },
+        {
+          "id": "district",
+          "title": "موقع الخبر في سجل الحي",
+          "text": "يعين افتتاح الفرن خدمة عادت إلى جب الجندلي، ويتيح تتبعها في أخبار الحي. يُطلب عنوان المبنى وتاريخ توقف الفرن لتثبيت تسلسل الخدمة.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-jub-jandali-bakery-reopening"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sami-droubi-jamal-atassi-fanon-1963",
+      "title": "سامي الدروبي وجمال الأتاسي في طبعة «معذبو الأرض» سنة ١٩٦٣",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "توثيق عمل مشترك لمترجمين من حمص",
+      "scope": "دار الطليعة في بيروت، قيد نسخة جامعة كيوتو",
+      "summary": "يسمّي فهرس النسخة سامي الدروبي وجمال الأتاسي مترجمين، وتبحث سو آن هاردنغ تاريخ هذه الترجمة وطبعاتها.",
+      "related": [
+        "sami-misbah-droubi-loom-translation",
+        "sami-droubi-dostoevsky-cairo-1967-edition"
+      ],
+      "focus": "هل تبيّن مقدمة الطبعة الأولى توزيع أجزاء الترجمة بين الدروبي والأتاسي؟",
+      "question": "sami-droubi-jamal-atassi-fanon-1963-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "imprint",
+          "title": "قيد الطبعة",
+          "text": "يعيّن فهرس كيوتو بيروت ودار الطليعة وسنة ١٩٦٣ وسلسلة السياسة والمجتمع. ويورد ٣٠٣ صفحات ورقمًا للنسخة يتيح طلب صفحة العنوان.",
+          "grade": "single",
+          "refs": [
+            "cinii-fanon-droubi-atassi-1963"
+          ]
+        },
+        {
+          "id": "collaboration",
+          "title": "صلة العمل بالترجمات المشتركة",
+          "text": "ترد هذه الطبعة لدى هاردنغ في سياق أعمال ترجمها الدروبي والأتاسي معًا. ويحتاج توزيع العمل داخل الكتاب إلى شهادة من المترجمين أو مقدماتهما.",
+          "grade": "corroborated",
+          "refs": [
+            "cinii-fanon-droubi-atassi-1963",
+            "harding-fanon-arabic-droubi-atassi"
+          ]
+        },
+        {
+          "id": "series",
+          "title": "سلسلة الناشر ومراحل إعادة الطبع",
+          "text": "يتيح ثبوت اسم السلسلة في الفهرس ربط الطبعة ببرنامج دار الطليعة. وتوضح دراسة هاردنغ أن مواد تقديم الكتاب تحولت بين طبعاته، لذلك تُنسب كل مقدمة إلى نسختها.",
+          "grade": "corroborated",
+          "refs": [
+            "cinii-fanon-droubi-atassi-1963",
+            "harding-fanon-arabic-droubi-atassi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tarif-akhras-hassia-sugar-refinery-2010",
+      "title": "طريف الأخرس وموعد تشغيل معمل السكر في حسياء",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "دور رئيس المجموعة في إعلانين مؤرخين",
+      "scope": "حسياء الصناعية، عام ٢٠١٠",
+      "summary": "تعيّن تقارير رويترز طريف الأخرس رئيسًا للمجموعة في خبر يتوقع بدء التشغيل وآخر يعلن بدء إنتاج المعمل.",
+      "related": [
+        "jamil-akhras-homs-agriculture-tour-1947",
+        "homs-bab-hud-bread-ratl-memory"
+      ],
+      "focus": "ما التاريخ الذي يثبته محضر التشغيل الأول لمعمل حسياء؟",
+      "question": "tarif-akhras-hassia-sugar-refinery-2010-evidence",
+      "batch": 8,
+      "edition": 25,
+      "sections": [
+        {
+          "id": "forecast",
+          "title": "الموعد المعلن في شباط",
+          "text": "ينقل خبر شباط عن الأخرس توقعًا ببدء التشغيل في آذار وتوسّع الطاقة لاحقًا، ويحدد المنطقة الصناعية في حسياء قرب حمص.",
+          "grade": "single",
+          "refs": [
+            "alkhaleej-reuters-akhras-sugar-feb2010"
+          ]
+        },
+        {
+          "id": "start",
+          "title": "تصريح بدء الإنتاج في أيلول",
+          "text": "ينسب الخبر المؤرّخ في رابط أيلول إلى الأخرس إعلان انطلاق الإنتاج في ذلك الأسبوع. وتحيل فهرسة الشركة إلى قرار تعديل نظامها في ٢٠١٥، وهو تاريخ إداري لاحق.",
+          "grade": "corroborated",
+          "refs": [
+            "reuters-akhras-hassia-sugar-output-sep2010",
+            "manhom-hassia-middle-east-sugar-register"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "ما الذي تقيسه الطاقة المعلنة؟",
+          "text": "تحمل أخبار شباط وأيلول رقم الطاقة السنوية الاسمية في سياق توقع أو تصريح من الإدارة. يحتاج إنتاج السنة الأولى إلى تقرير تشغيل يحصر ما خرج من المصنع فعليًا.",
+          "grade": "corroborated",
+          "refs": [
+            "alkhaleej-reuters-akhras-sugar-feb2010",
+            "reuters-akhras-hassia-sugar-output-sep2010"
+          ]
+        }
+      ]
     }
   ],
   "questions": [
@@ -23802,12 +25289,14 @@
     {
       "id": "makki-edition",
       "title": "أين ورد خبر المقهى في طبعة يوميّات المكّي؟",
-      "next": "قابل ص ١٣ وص ٧٤ من طبعة ١٩٨٧ لتثبيت نصّ الإحالة وتاريخ كل خبر.",
+      "next": "تُقابل ص ٧–٨ وص ١٣ وص ٧٤ من طبعة ١٩٨٧ وتُراجع مقابلاتها في MS 792 لتثبيت نصّ كل خبر وتاريخه.",
       "period": "ottoman",
       "summary": "قابل ص ١٣ وص ٧٤ من طبعة ١٩٨٧ لتثبيت نصّ الإحالة وتاريخ كل خبر.",
       "status": "قيد التحقيق",
       "refs": [
-        "lafi-homs-coffee"
+        "lafi-homs-coffee",
+        "cinii-makki-homs-diary-1987",
+        "sajdi-makki-beirut-manuscript-792"
       ]
     },
     {
@@ -28086,6 +29575,302 @@
         "ibn-jubayr-hims-walls-khan-and-qara",
         "sheikho-jubayr-hims-seville-comparison"
       ]
+    },
+    {
+      "id": "homs-makki-1987-edition-dates-evidence",
+      "title": "كيف كُتبت سنة بدء اليوميات على صفحة العنوان وفي أول خبر مؤرّخ؟",
+      "period": "ottoman",
+      "summary": "يورد الفهرس ١١١٠هـ في حقل العنوان العربي و١١٠٠هـ في نقله اللاتيني للابتداء نفسه سنة ١٦٨٨م.",
+      "next": "تُقابل صورة صفحة العنوان واستهلال المتن مع حقلي العنوان في الفهرس.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "cinii-makki-homs-diary-1987",
+        "reilly-makki-mujahidiya-season-cycle"
+      ]
+    },
+    {
+      "id": "homs-makki-aub-manuscript-792-evidence",
+      "title": "ما رقم الورقة التي توافق خبر الفرن في النسخة البيروتية؟",
+      "period": "ottoman",
+      "summary": "تحدد إحالة دانا سجدي نسخة منقولة من يوميات المكّي باسم «مذكرات أحد أبناء حمص» وبرقم حفظ MS 792.",
+      "next": "تراجع بطاقة المخطوط وترقيم أوراقه، ثم تقابل بداية الخبر مع طبعة ١٩٨٧.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sajdi-makki-beirut-manuscript-792",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-makki-court-writing-role-evidence",
+      "title": "هل يرد اسم محمد المكّي في توقيع يصرح بوظيفته في المحكمة؟",
+      "period": "ottoman",
+      "summary": "يرجّح الدارسون صلة المكّي المهنية بالمحكمة مع بقاء المسمّى الوظيفي قيد التحقيق.",
+      "next": "تراجع مقدمات دفاتر المحكمة والتواقيع والحواشي العثمانية في السنوات الموافقة لليوميات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "conermann-seidensticker-makki-court-copy",
+        "sajdi-makki-beirut-manuscript-792",
+        "lafi-homs-coffee",
+        "reilly-makki-grain-seizure-193-194"
+      ]
+    },
+    {
+      "id": "homs-muallaqa-oven-relative-location-evidence",
+      "title": "هل يذكر المكّي اسم الحارة أو علامة ثانية بجوار الفرن؟",
+      "period": "ottoman",
+      "summary": "يُستعمل اسم القهوة المعلّقة في النص المنقول لتعيين مبنى الفرن بالجهة المقابلة.",
+      "next": "تُستخرج أسماء الجوار من سياق الصفحتين قبل تعيين أي نقطة على الأطلس.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "lafi-homs-coffee",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-ramadan-ibn-abimadi-tab-dak-evidence",
+      "title": "كيف كُتب اسم اللعبة، وهل عيّن خبر الوفاة اسم المقهى؟",
+      "period": "ottoman",
+      "summary": "تنقل لافي خبر وفاة رمضان بن أبي الماضي أثناء اللعب في المقهى يوم جمعة، وتحيل إلى موضع مختلف عن خبر الفرن.",
+      "next": "تقابل ص ٧–٨ وضبط المحقّق، وتقرأ الأخبار قبل الخبر وبعده لتعيين الجمعة في تسلسل الحوادث.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "lafi-homs-coffee",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-abdulghani-maghribi-new-market-cafe-evidence",
+      "title": "هل تحدد الصفحة صفة الشيخ واسم السوق أو تذكر حجة من حججه؟",
+      "period": "ottoman",
+      "summary": "ينسب النقل إتمام مبنى السوق الجديد والقهوة إلى الشيخ عبد الغني المغربي في يوم واحد.",
+      "next": "تقابل الحاشية ١١ بصفحة ٧٤ وتُطلب وقفية أو حجة تعرّف المنشأتين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "lafi-homs-coffee",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-makki-seized-grains-market-households-evidence",
+      "title": "ما التاريخ والألفاظ التي سمّى بها المكّي أصحاب المصادرة والحبوب؟",
+      "period": "ottoman",
+      "summary": "يعرض رايلي خبر احتجاج المكّي على مصادرة حبوب من الأسواق والمتاجر والبيوت.",
+      "next": "تُقابل ص ١٩٣–١٩٤ وتراجع الأحداث المجاورة للخبر والقيود المالية التي توافق تاريخه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "reilly-makki-grain-seizure-193-194",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-makki-mujahidiya-opening-season-evidence",
+      "title": "ما تواريخ فتح المجاهدية التي نص عليها المكّي في كل سنة؟",
+      "period": "ottoman",
+      "summary": "يضع رايلي فتح المجاهدية عند انقضاء الشتاء، ويقرأ شكر المكّي عند تسجيل هذا الحدث بوصفه علامة معيشية متكررة.",
+      "next": "تُستخرج جميع أخبار الفتح وتقابل بسجلات التنظيف والسقي المؤرّخة حيث توجد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "reilly-makki-mujahidiya-season-cycle",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-makki-1711-funeral-walls-viewing-evidence",
+      "title": "أين وقع الموكب بالنسبة إلى السور وأحياء المدينة؟",
+      "period": "ottoman",
+      "summary": "يسجل خبر ينقله رايلي اجتماع الناس على الأسوار والتلال وفوق المباني لمشاهدة جنازة شيخ.",
+      "next": "تُقابل الحاشية ٩٢ بمتن الخبر ثم تربط أي علامة مسماة بالخريطة التاريخية الموافقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "reilly-makki-funeral-1711-walls",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-makki-grandfather-shop-burayj-evidence",
+      "title": "هل ذكر المحقّق حجة تبيّن موضع دكان جدّ المكّي أو صنعة صاحبه؟",
+      "period": "ottoman",
+      "summary": "يقرأ رايلي في مقدمة تحقيق اليوميات أن للمكّي أصلًا أسريًا في بريج وأن جده كان صاحب دكان في حمص.",
+      "next": "تُراجع مقدمة الطبعة بالفرنسية ص ١١–١٢ وما تحيل إليه من صفحات اليوميات.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "reilly-makki-family-burayj-shop",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-makki-easter-and-cross-calendar-evidence",
+      "title": "ما الوقائع الحمصية التي عيّن المكّي تواريخها بأسماء هذه الأعياد؟",
+      "period": "ottoman",
+      "summary": "يشير رايلي إلى استعمال المكّي أعيادًا مسيحية في تنظيم زمن الوقائع، ويعيّن أربع صفحات لمقابلتها.",
+      "next": "تُقابل الصفحات ٥٤ و٥٥ و١٢١ و١٣٢ على ترتيبها ويُحفظ التاريخ كما جاء في كل موضع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "reilly-makki-christian-feast-dates",
+        "cinii-makki-homs-diary-1987"
+      ]
+    },
+    {
+      "id": "homs-nabulsi-1693-makki-two-witnesses-evidence",
+      "title": "ما أسماء أصحاب المجالس التي أثبتها كل من المكّي والنابلسي؟",
+      "period": "ottoman",
+      "summary": "يقرأ رايلي خبر الزيارة في يوميات حمص إلى جانب رحلة الزائر، ويعيّن صفحات الرحلة في طبعة القاهرة.",
+      "next": "تقابل صفحات الرحلة المقصودة بخبر المكّي قبل نشر قائمة بالأسماء أو مواضع المجالس.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "reilly-makki-nabulsi-visit-1693",
+        "cinii-nabulsi-haqiqa-1986"
+      ]
+    },
+    {
+      "id": "homs-salam-bakery-bab-hud-frontage-evidence",
+      "title": "هل تحفظ رخصة مخبز السلام رقم عقاره أو عنوانه في باب هود؟",
+      "period": "modern",
+      "summary": "يضع وائل السوّاح مخبز السلام بين بائع الحليب واللحّام في الطرف الشرقي من الشارع.",
+      "next": "يُطلب دليل محال باب هود أو رخصة المخبز وصورة متصلة للواجهات المذكورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syria-tv-sawah-bab-hud-salam-bakery"
+      ]
+    },
+    {
+      "id": "homs-salam-bakery-workshop-and-window-evidence",
+      "title": "ما تاريخ تجهيز مخبز السلام بالآلات التي تصفها الشهادة؟",
+      "period": "modern",
+      "summary": "يصف السوّاح طابور الشباك وعمل العجّانة وآلات تقسيم العجين وترقيقه، ويذكر عبد السلام الجبولي في وقائع البيع.",
+      "next": "تُطلب رخص التشغيل وقوائم الآلات وتفريغ شهادة مؤرخة عند توفرها بإذن صاحبها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syria-tv-sawah-bab-hud-salam-bakery"
+      ]
+    },
+    {
+      "id": "homs-bab-hud-bread-ratl-memory-evidence",
+      "title": "كيف عُرّف الرطل في قوائم أسعار الخبز الحمصية في زمن الشهادة؟",
+      "period": "modern",
+      "summary": "يذكر السوّاح طلب الخبز بالرطل في مخبز السلام، ويعطي في روايته ما يعادل ثلاثة كيلوغرامات للرطل الحمصي.",
+      "next": "تُقارن أخبار التسعير وآثار الموازين المحلية مع تعريف الوحدة الذي أورده السوّاح.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syria-tv-sawah-bab-hud-salam-bakery"
+      ]
+    },
+    {
+      "id": "homs-farah-cafe-morning-afternoon-evidence",
+      "title": "في أي سنوات اجتمع مكتب المختار وخدمة المقهى في الموضع نفسه؟",
+      "period": "modern",
+      "summary": "يصل بسام حمصة بين الصباح وأصحاب المهن والحوانيت وبين بعد الظهر وموظفي الدولة.",
+      "next": "تراجع سجلات المخاتير وعناوينهم في جورة الشياح وتُضبط الفترة التي يتذكرها العامل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-farah-cafe-workers-visitors"
+      ]
+    },
+    {
+      "id": "homs-farah-backgammon-2020-public-evidence",
+      "title": "هل توثّق صورة مأذون بها ترتيب الجالسين حول طاولة الزهر في المقهى؟",
+      "period": "recent",
+      "summary": "يصف عبد الرحيم مطر تشجيع روّاد الفرح أثناء لعبه طاولة الزهر في المقهى.",
+      "next": "يُقابل وصف الجولة بصور مؤرخة ومأذون بعرضها أو بشهادة ثانية تحدد المكان.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alkhabar-farah-backgammon-2020",
+        "lafi-homs-coffee"
+      ]
+    },
+    {
+      "id": "homs-farah-cafe-rear-plaque-evidence",
+      "title": "ماذا تعيّن كتابة اللوحة، سنة البناء أم واقعة تخص منشأة أخرى؟",
+      "period": "modern",
+      "summary": "يذكر تقرير المقاهي الأثرية لوحة حجرية خلفية، ويورد تقرير لاحق تقديرًا شفويًا لعمر المبنى.",
+      "next": "تُطلب صورة مباشرة مؤرخة للوحة مع لقطة عامة للواجهة وتُقابل بيانات أول رخصة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-farah-back-facade-plaque",
+        "alkhabar-farah-backgammon-2020"
+      ]
+    },
+    {
+      "id": "homs-rawda-cafe-saraya-quwatli-evidence",
+      "title": "ما الاسم المكتوب للشارع في أقدم قيد معروف لمقهى الروضة؟",
+      "period": "modern",
+      "summary": "تسمي العروبة شارع شكري القوتلي موضعًا للمقهى وتذكر استعمال شارع السرايا في كلام أهل المدينة.",
+      "next": "يُبحث في الرخص وأدلة المحال وخرائط السرايا لإثبات التاريخ والاسم المتزامنين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-rawda-cafe-homs-street",
+        "zaman-farah-back-facade-plaque"
+      ]
+    },
+    {
+      "id": "homs-brazil-cafe-reading-coffee-memory-evidence",
+      "title": "ما أقدم إعلان مؤرّخ يظهر اسم البرازيل الحمصي؟",
+      "period": "modern",
+      "summary": "يصف وائل السوّاح روادًا يقرؤون الصحف ويشربون القهوة في مشهد رآه من الشارع، ويقدّر زمن افتتاح المقهى.",
+      "next": "تراجع الإعلانات التجارية ودلائل شارع القوتلي وتثبّت صفة كل مشهد في الذكرى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syria-tv-sawah-feryal-toledo-cafes"
+      ]
+    },
+    {
+      "id": "homs-farah-cafe-theatre-published-memory-evidence",
+      "title": "ما اليوم والفرقة المختصة بأحد العروض المسرحية في الفرح؟",
+      "period": "mandate",
+      "summary": "يذكر عرض منشور عن ذاكرة حمص أن مقهى الفرح استضاف عروضًا مسرحية تاريخية في الثلاثينيات.",
+      "next": "يُطلب برنامج عرض أو إعلان من صحافة الثلاثينيات يذكر الفرح بالاسم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "mawred-homs-seminars-cafes-1950s",
+        "zaman-farah-back-facade-plaque"
+      ]
+    },
+    {
+      "id": "homs-alwalid-bakery-1969-service-record-evidence",
+      "title": "هل تمثل سنة ١٩٦٩ إنشاء مبنى مخبز الوليد أم تشغيل خطه الأول؟",
+      "period": "modern",
+      "summary": "يرجع ممثل مؤسسة المخابز تاريخ مخبز الوليد في حمص إلى ١٩٦٩ ضمن تقرير يتناول الترميم واستمرار التشغيل.",
+      "next": "تُراجع محاضر التسليم والاستلام وسجل الخطوط لدى فرع المؤسسة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-national-bakery-alwalid-homs"
+      ]
+    },
+    {
+      "id": "homs-jub-jandali-bakery-reopening-2018-evidence",
+      "title": "أي خط إنتاج استؤنف في جب الجندلي، وكم بلغت خدمة الفرن بعد الافتتاح؟",
+      "period": "recent",
+      "summary": "يعرض خبر العروبة افتتاح مخبز في جب الجندلي بعد تأهيله، ويسجل طاقة معلنة قدرها ٦٤٠ ربطة يوميًا.",
+      "next": "تُقابل إفادة الافتتاح بسجل التشغيل قبل التوقف وبعد التأهيل وإحصاء التوزيع على الحي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-jub-jandali-bakery-reopening"
+      ]
+    },
+    {
+      "id": "sami-droubi-jamal-atassi-fanon-1963-evidence",
+      "title": "هل تبيّن مقدمة الطبعة الأولى توزيع أجزاء الترجمة بين الدروبي والأتاسي؟",
+      "period": "modern",
+      "summary": "يسمّي فهرس النسخة سامي الدروبي وجمال الأتاسي مترجمين، وتبحث سو آن هاردنغ تاريخ هذه الترجمة وطبعاتها.",
+      "next": "تُقابل مقدمة نسخة دار الطليعة بصفحة العنوان وبيانات الطبعات اللاحقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "cinii-fanon-droubi-atassi-1963",
+        "harding-fanon-arabic-droubi-atassi"
+      ]
+    },
+    {
+      "id": "tarif-akhras-hassia-sugar-refinery-2010-evidence",
+      "title": "ما التاريخ الذي يثبته محضر التشغيل الأول لمعمل حسياء؟",
+      "period": "modern",
+      "summary": "تعيّن تقارير رويترز طريف الأخرس رئيسًا للمجموعة في خبر يتوقع بدء التشغيل وآخر يعلن بدء إنتاج المعمل.",
+      "next": "يُطلب سجل المنشأة وقرار ٣٥٧ وتُراجع أخبار أيلول لتثبيت يوم بدء الإنتاج والتمييز بين طاقة التشغيل والناتج.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alkhaleej-reuters-akhras-sugar-feb2010",
+        "reuters-akhras-hassia-sugar-output-sep2010",
+        "manhom-hassia-middle-east-sugar-register"
+      ]
     }
   ],
   "releases": [
@@ -28208,6 +29993,11 @@
       "edition": 24,
       "count": 24,
       "notes": "اكتملت دفعة كتب البلدان وسجلات الإدارة بخمسين دراسة. قوبلت روايات السور والسوق والماء بنصوص الرحلات، وروجعت قيود غرفة التجارة والأوقاف وشواهد الدروبي والأخرس."
+    },
+    {
+      "edition": 25,
+      "count": 25,
+      "notes": "بدأت دفعة المقهى والفرن في أخبار حمص. أضيفت إحالات يوميات المكّي وأخبار المقهى والخبز من العهد العثماني إلى القرن الحادي والعشرين، ووثقت دراستا الدروبي والأخرس بطبعة منتسبة وتقرير تشغيل مؤرخ."
     }
   ]
 }
