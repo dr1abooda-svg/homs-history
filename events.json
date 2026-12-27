@@ -2737,5 +2737,43 @@
     "article": "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
     "question": "syriac-patriarchal-seat-homs-1933-to-damascus-1959-evidence",
     "description": "يحدد التاريخ المؤسسي عام انتقال المقر إلى المدينة."
+  },
+  {
+    "id": "homs-patriarchal-council-election-jacob-1957-10-14",
+    "title": "انتخاب يعقوب الثالث في حمص",
+    "date": "١٤ تشرين الأول ١٩٥٧",
+    "iso": "1957-10-14",
+    "sort": 1957,
+    "precision": "day",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تعيين موقع الاجتماع وموقع التنصيب ومصدر التاريخين",
+    "source": "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation",
+    "where": "دار البطريركية في حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957",
+    "question": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957-evidence",
+    "description": "يسمي المنشور الدار موضع انعقاد المجمع ويؤرخ الانتخاب في ١٤ تشرين الأول."
+  },
+  {
+    "id": "umm-al-zunnar-installation-jacob-1957-10-27",
+    "title": "تنصيب يعقوب الثالث في أم الزنار",
+    "date": "٢٧ تشرين الأول ١٩٥٧",
+    "iso": "1957-10-27",
+    "sort": 1957,
+    "precision": "day",
+    "period": "modern",
+    "axis": "institutions",
+    "topic": "تعيين موقع الاجتماع وموقع التنصيب ومصدر التاريخين",
+    "source": "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation",
+    "where": "كاتدرائية أم الزنار",
+    "places": [
+      "homs-umm-zunnar-cathedral"
+    ],
+    "article": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957",
+    "question": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957-evidence",
+    "description": "يضع المنشور التنصيب في الكاتدرائية بعد انتخاب المجمع."
   }
 ]

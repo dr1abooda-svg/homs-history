@@ -138,7 +138,9 @@
       "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
       "hazouri-khalid-mosque-droubi-supervision-and-construction-periods",
       "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71",
-      "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders"
+      "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
+      "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+      "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving"
     ],
     "places": [
       "homs",
@@ -165,7 +167,9 @@
       "abdulhamid-droubi-mirmiran-firman-and-name-1901",
       "khalid-mosque-droubi-technical-roles-and-foundation-board",
       "khalid-mosque-building-funding-sulayman-and-foundation",
-      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision"
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
+      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -1952,7 +1956,11 @@
       "aawsat-hamidi-shafiq-and-fawaz-cousin-report-2020",
       "bmj-akhras-hospital-affiliation-1985",
       "afc-melson-2004-shafiq-chairman-sami-general-manager",
-      "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+      "al-bayan-financial-directory-chafic-and-sami-akhras-entry",
+      "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+      "pappers-chafic-akhras-afc-and-investment-finance-references",
+      "lemonde-1974-chafic-akhras-investment-promotion-group",
+      "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman"
     ],
     "places": [
       "homs"
@@ -1962,7 +1970,9 @@
       "shafiq-akhras-economic-center-and-weekly-1963",
       "shafiq-akhras-1974-beirut-finance-corporation-reports",
       "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
-      "sami-and-shafiq-akhras-afc-roles-2004-2011-2013"
+      "sami-and-shafiq-akhras-afc-roles-2004-2011-2013",
+      "shafiq-and-mohamad-akhras-french-company-register-name-forms",
+      "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair"
     ],
     "events": [
       "shafiq-akhras-arab-economist-weekly-1963",
@@ -2483,6 +2493,30 @@
     "articles": [
       "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation"
     ],
+    "links": []
+  },
+  {
+    "id": "huseyin-nazim-pasha-syria-khalid-mosque",
+    "name": "حسين ناظم باشا",
+    "aliases": [
+      "ناظم باشا والي سورية"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "تنسب ترجمة خالد الأتاسي إلى الوالي برقية إلى قصر يلدز بعد زيارة جامع خالد في أيار ١٩٠٣.",
+    "relation": "يذكر الخبر إشراف عبد الحميد الدروبي لاحقًا. وتُطلب البرقية والإرادة لتعيين رقم التكليف وتاريخه.",
+    "refs": [
+      "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+      "syrmh-nazim-pasha-syria-governor-arrival-december-1908"
+    ],
+    "articles": [
+      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight"
+    ],
+    "places": [
+      "homs",
+      "khalid-mosque"
+    ],
+    "events": [],
     "links": []
   }
 ]

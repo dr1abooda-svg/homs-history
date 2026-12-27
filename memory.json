@@ -1,6 +1,46 @@
 {
   "visuals": [
     {
+      "id": "homs-umm-zunnar-plaque-dosseman-3154",
+      "title": "لوحة تجديد أم الزنار سنة ١٩٦٦ في صورة دوسمان",
+      "date": "١٤ أيلول ٢٠٠٨ لتاريخ الصورة بحسب قيد الملف",
+      "source": "commons-dosseman-umm-zunnar-1966-renewal-plaque-3154",
+      "place": "homs-umm-zunnar-cathedral",
+      "article": "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels",
+      "kind": "صورة مرخّصة",
+      "period": "recent",
+      "note": "تظهر سنة تجديد ١٩٦٦ على جانبي لوحة المدخل بالعربية والفرنسية.",
+      "image": {
+        "path": "assets/umm-zunnar-dosseman-3154.jpg",
+        "width": 4256,
+        "height": 2832,
+        "alt": "لوحة أم الزنار أسفل صليب، وعليها اسم الكنيسة بالعربية والسريانية والفرنسية وتاريخ التجديد ١٩٦٦.",
+        "credit": "دوسمان، ويكيميديا كومنز. نسخة منشورة من دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Homs_Norte_Dame_de_la_ceinture_3154.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
+      "id": "homs-khalid-facade-dosseman-3073",
+      "title": "واجهة جامع خالد في صورة دوسمان رقم 3073",
+      "date": "٢٠٠٨–٢٠٠٩ بحسب وصف المصور وبيانات الكاميرا",
+      "source": "commons-dosseman-khalid-mosque-facade-3073",
+      "place": "khalid-mosque",
+      "article": "khalid-mosque-courtyard-assembly-1910-1942-phases",
+      "kind": "صورة مرخّصة",
+      "period": "modern",
+      "note": "تظهر الواجهة الخارجية والمدخل الأخضر وأقواس الرواق إلى اليسار.",
+      "image": {
+        "path": "assets/khalid-mosque-dosseman-3073.jpg",
+        "width": 1600,
+        "height": 1065,
+        "alt": "واجهة جامع خالد الحجرية مع القباب والمئذنتين ومدخل أخضر مقوس عند طرف الرواق.",
+        "credit": "دوسمان، ويكيميديا كومنز. نسخة منشورة من دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Homs_Khalid_Ibn_al-Walid_Mosque_3073.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    {
       "id": "homs-mosque-matson-02147-double-negative",
       "title": "السالب المجسم لمسجد حمص في مجموعة ماتسون",
       "date": "نحو ١٩٠٠–١٩٢٠",

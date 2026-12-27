@@ -313,7 +313,9 @@
       "homs-1889-akhras-betrothal-three-mejidies-sign",
       "homs-1912-election-hasim-zayn-and-hasim-atassi",
       "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati",
-      "homs-najah-saati-pharmacy-and-red-crescent-dispensary"
+      "homs-najah-saati-pharmacy-and-red-crescent-dispensary",
+      "homs-dervishiyya-waterwheel-herzfeld-5125-5126",
+      "homs-herzfeld-general-views-3067-3811-3812"
     ],
     "sources": [
       "yaqut-homs",
@@ -715,7 +717,10 @@
       "abdulkarim-roman-emesa-bilingual-parent-names-2023",
       "tbmm-1912-hama-homs-election-hasim-candidate-returns",
       "syrmh-najah-saati-pharmacy-red-crescent-ibn-alwalid-publisher",
-      "homsonline-sarc-homs-1946-branch-1949-dispensary"
+      "homsonline-sarc-homs-1946-branch-1949-dispensary",
+      "smithsonian-herzfeld-hims-waterwheels-darvishiyya-prints-30",
+      "smithsonian-herzfeld-hims-general-views-neg3067-3811-3812",
+      "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
     ],
     "questions": [
       "aboud-prints",
@@ -1007,7 +1012,9 @@
       "homs-1889-akhras-betrothal-three-mejidies-sign-evidence",
       "homs-1912-election-hasim-zayn-and-hasim-atassi-evidence",
       "homs-dar-ibn-alwalid-farouk-husseini-and-najah-saati-evidence",
-      "homs-najah-saati-pharmacy-and-red-crescent-dispensary-evidence"
+      "homs-najah-saati-pharmacy-and-red-crescent-dispensary-evidence",
+      "homs-dervishiyya-waterwheel-herzfeld-5125-5126-evidence",
+      "homs-herzfeld-general-views-3067-3811-3812-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1123,7 +1130,16 @@
       "khalid-mosque-roof-tiles-and-building-stone-supply",
       "khalid-mosque-sulayman-photo-northern-street-boundary",
       "khalid-cenotaph-measured-fabric-and-temporary-base",
-      "homs-khamis-al-mashayikh-khalid-mosque-city-custom"
+      "homs-khamis-al-mashayikh-khalid-mosque-city-custom",
+      "khalid-shrine-herzfeld-gn3802-building-state",
+      "khalid-wood-door-and-window-negatives-and-prints",
+      "khalid-old-mosque-painted-mihrab-wood-129-40",
+      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
+      "khalid-shrine-faram-endowment-and-rcea-4593-marble",
+      "khalid-old-mosque-water-surface-figure06",
+      "khalid-mosque-courtyard-assembly-1910-1942-phases",
+      "khalid-mosque-1882-wall-repair-and-hussein-shaykh-zayn",
+      "khalid-homs-square-memorial-figure10-image-dates"
     ],
     "sources": [
       "matson-mosque",
@@ -1148,7 +1164,18 @@
       "scroll-syria-1968-homs-mosque-postage-60-piastres",
       "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
       "icma-alnassan-khalid-mosque-al-sibaai-cemetery-to-garden",
-      "sana-homs-khamis-al-mashayikh-heritage-revival"
+      "sana-homs-khamis-al-mashayikh-heritage-revival",
+      "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building",
+      "smithsonian-herzfeld-gn3722-khalid-shrine-door-panel",
+      "smithsonian-herzfeld-gn3797-khalid-shrine-restored-window-panel",
+      "smithsonian-herzfeld-wood-prints-36-37-homs-numbers",
+      "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+      "syrmh-nazim-pasha-syria-governor-arrival-december-1908",
+      "troadec-hims-baybars-faram-waqf-rcea-4593",
+      "icma-alnassan-khalid-pre-ottoman-courtyard-water-surface-figure06",
+      "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases",
+      "commons-dosseman-khalid-mosque-facade-3073",
+      "icma-alnassan-khalid-memorial-photograph-figure10"
     ],
     "questions": [
       "mosque-dating",
@@ -1168,7 +1195,16 @@
       "khalid-mosque-roof-tiles-and-building-stone-supply-evidence",
       "khalid-mosque-sulayman-photo-northern-street-boundary-evidence",
       "khalid-cenotaph-measured-fabric-and-temporary-base-evidence",
-      "homs-khamis-al-mashayikh-khalid-mosque-city-custom-evidence"
+      "homs-khamis-al-mashayikh-khalid-mosque-city-custom-evidence",
+      "khalid-shrine-herzfeld-gn3802-building-state-evidence",
+      "khalid-wood-door-and-window-negatives-and-prints-evidence",
+      "khalid-old-mosque-painted-mihrab-wood-129-40-evidence",
+      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight-evidence",
+      "khalid-shrine-faram-endowment-and-rcea-4593-marble-evidence",
+      "khalid-old-mosque-water-surface-figure06-evidence",
+      "khalid-mosque-courtyard-assembly-1910-1942-phases-evidence",
+      "khalid-mosque-1882-wall-repair-and-hussein-shaykh-zayn-evidence",
+      "khalid-homs-square-memorial-figure10-image-dates-evidence"
     ],
     "area": "city",
     "precision": "إحداثية تمثيليّة من الدليل المعاصر"
@@ -1427,7 +1463,14 @@
       "homs-droubi-jundi-covered-market-renewal-stages",
       "nuri-homs-west-side-market-expansion-photo-1950s",
       "nuri-homs-2014-riwaq-east-photo-and-2018-repair",
-      "nuri-homs-ibn-battuta-pool-and-well-records"
+      "nuri-homs-ibn-battuta-pool-and-well-records",
+      "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726",
+      "nuri-homs-courtyard-sigma-marble-reused-as-mihrab",
+      "nuri-homs-herzfeld-inscribed-column-3718-3302-3303",
+      "nuri-homs-herzfeld-capital-5128-5131-two-views",
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
+      "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses",
+      "homs-maqtuma-minaret-and-nuri-minaret-stone-records"
     ],
     "sources": [
       "sha-nuri-entry",
@@ -1468,7 +1511,17 @@
       "syrmh-khalid-muadh-nuri-west-gate-1950s-caption",
       "sha-amer-sibai-nuri-courtyard-east-view-69574",
       "icomos-abdulac-may2018-homs-three-places-field-visit",
-      "homs-ibn-battuta-rihla-part-one-mosque-pool"
+      "homs-ibn-battuta-rihla-part-one-mosque-pool",
+      "nyu-flood-hims-mosaic-mihrab-creswell-5905",
+      "smithsonian-herzfeld-gn3726-homs-nuri-mihrab-mosaic",
+      "nyu-flood-hims-nuri-courtyard-reused-stone-catalogue-13",
+      "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives",
+      "smithsonian-herzfeld-hims-nuri-antique-capital-5128-5131",
+      "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+      "alkhabar-homs-nuri-sulhafah-textile-trader-interview",
+      "arabency-homs-bakjur-and-mujahid-minaret-chronology",
+      "smithsonian-herzfeld-homs-maqtuma-inscription-in-photo-files",
+      "syrmh-oppenheim-homs-1899-maqtuma-built-setting"
     ],
     "questions": [
       "nuri-camera-sites",
@@ -1495,7 +1548,14 @@
       "homs-droubi-jundi-covered-market-renewal-stages-evidence",
       "nuri-homs-west-side-market-expansion-photo-1950s-evidence",
       "nuri-homs-2014-riwaq-east-photo-and-2018-repair-evidence",
-      "nuri-homs-ibn-battuta-pool-and-well-records-evidence"
+      "nuri-homs-ibn-battuta-pool-and-well-records-evidence",
+      "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726-evidence",
+      "nuri-homs-courtyard-sigma-marble-reused-as-mihrab-evidence",
+      "nuri-homs-herzfeld-inscribed-column-3718-3302-3303-evidence",
+      "nuri-homs-herzfeld-capital-5128-5131-two-views-evidence",
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods-evidence",
+      "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses-evidence",
+      "homs-maqtuma-minaret-and-nuri-minaret-stone-records-evidence"
     ],
     "area": "city",
     "precision": "موضع الجامع، وتبقى نقطتا التصوير في التحقيق."
@@ -2265,7 +2325,12 @@
       "umm-al-zunnar-2022-shrine-next-to-cathedral-plan",
       "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
       "umm-al-zunnar-restoration-committee-three-churches",
-      "umm-al-zunnar-evening-prayer-and-visitation-august-2022"
+      "umm-al-zunnar-evening-prayer-and-visitation-august-2022",
+      "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957",
+      "umm-al-zunnar-underground-room-kaddan-and-passage-measurements",
+      "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements",
+      "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation",
+      "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels"
     ],
     "sources": [
       "homs-syriac-umm-zunnar-record",
@@ -2275,7 +2340,11 @@
       "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
       "syrpatriarchate-homs-new-zunoro-shrine-dedication-2022-08-14",
       "syrpatriarchate-homs-1933-damascus-1959-seat-history",
-      "icomos-abdulac-may2018-homs-three-places-field-visit"
+      "icomos-abdulac-may2018-homs-three-places-field-visit",
+      "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation",
+      "enabbaladi-umm-zunnar-bustan-aldiwan-hamidiyah-address",
+      "syrhoms-archdiocese-hamidiyah-club-building-address",
+      "commons-dosseman-umm-zunnar-1966-renewal-plaque-3154"
     ],
     "questions": [
       "homs-umm-zunnar-1852-1953-records-evidence",
@@ -2286,7 +2355,12 @@
       "umm-al-zunnar-2022-shrine-next-to-cathedral-plan-evidence",
       "syriac-patriarchal-seat-homs-1933-to-damascus-1959-evidence",
       "umm-al-zunnar-restoration-committee-three-churches-evidence",
-      "umm-al-zunnar-evening-prayer-and-visitation-august-2022-evidence"
+      "umm-al-zunnar-evening-prayer-and-visitation-august-2022-evidence",
+      "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957-evidence",
+      "umm-al-zunnar-underground-room-kaddan-and-passage-measurements-evidence",
+      "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements-evidence",
+      "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation-evidence",
+      "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -3003,7 +3077,9 @@
       "homs-silk-souk-vaults-and-ventilation",
       "homs-milan-embroidery-and-materials",
       "homs-naddaf-handloom-shuttle-and-reed",
-      "homs-dibo-textile-piecework-and-cloth-trade"
+      "homs-dibo-textile-piecework-and-cloth-trade",
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
+      "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses"
     ],
     "sources": [
       "albayan-homs-nuri-covered-length-2001",
@@ -3016,7 +3092,9 @@
       "ouruba-homs-milan-embroidery-2026",
       "ouruba-homs-naddaf-handloom-2026",
       "zmo-homs-headscarf-belt-weavers-1989",
-      "feneks-homs-dibo-textile-trade-interview"
+      "feneks-homs-dibo-textile-trade-interview",
+      "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+      "alkhabar-homs-nuri-sulhafah-textile-trader-interview"
     ],
     "questions": [
       "homs-nuri-souk-2001-covered-section-evidence",
@@ -3026,7 +3104,9 @@
       "homs-silk-souk-vaults-and-ventilation-evidence",
       "homs-milan-embroidery-and-materials-evidence",
       "homs-naddaf-handloom-shuttle-and-reed-evidence",
-      "homs-dibo-textile-piecework-and-cloth-trade-evidence"
+      "homs-dibo-textile-piecework-and-cloth-trade-evidence",
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods-evidence",
+      "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses-evidence"
     ],
     "lat": null,
     "lon": null

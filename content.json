@@ -1,5 +1,5 @@
 {
-  "version": "35.0.0",
+  "version": "36.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -7701,6 +7701,316 @@
       "locator": "متن تقرير خميس المشايخ، مواضع ذكر حمص وعودة المناسبة",
       "url": "https://sana.sy/culture-and-arts/2460541/",
       "note": "يصف التقرير الاحتفال بوصفه عادة محلية ويعرض إحياء المناسبة وروايات عن قيمتها الاجتماعية."
+    },
+    {
+      "id": "nyu-flood-hims-mosaic-mihrab-creswell-5905",
+      "title": "فسيفساء محراب جامع حمص في الشكل ١٧ من دراسة فينبار فلود",
+      "by": "فينبار باري فلود، «Umayyad Survivals and Mamluk Revivals»، معهد الفنون الجميلة في جامعة نيويورك",
+      "year": "١٩٩٧، سنة المقال في Muqarnas ١٤",
+      "type": "دراسة أثرية تتضمن صورة مفهرسة",
+      "locator": "ص ٦٨، الشكل ١٧، والهامش ٩٠، وصورة كريزويل 5905",
+      "url": "https://www.ifa.nyu.edu/assets/pdfs/faculty/flood_PDFs/Umayyad%20survivals.pdf#page=13",
+      "note": "يثبت الشرح رقم صورة المحراب. ويصف النص البلاطات الفسيفسائية الزجاجية ويقترح تأريخًا مملوكيًا بأسلوب المقارنة."
+    },
+    {
+      "id": "smithsonian-herzfeld-gn3726-homs-nuri-mihrab-mosaic",
+      "title": "سالب هرتسفلد 3726 لفسيفساء محراب النوري بحمص",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، المتحف الوطني للفن الآسيوي",
+      "year": "مدى أرشيفي ضمن أعمال هرتسفلد",
+      "type": "سالب زجاجي وقيد فهرسي",
+      "locator": "FSA A.6 04.GN.3726 واسم المحراب في العنوان",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=363",
+      "note": "يسمي الفهرس الموقع حمص ويعين المحراب ذا الفسيفساء الزجاجية في جامع نور الدين."
+    },
+    {
+      "id": "nyu-flood-hims-nuri-courtyard-reused-stone-catalogue-13",
+      "title": "لوح محراب الصحن في فهرس فلود للألواح المعاد استعمالها",
+      "by": "فينبار باري فلود، «The Medieval Trophy as an Art Historical Trope: Coptic and Byzantine ‘Altars’ in Islamic Contexts»، Muqarnas ١٨",
+      "year": "٢٠٠١، سنة المقال",
+      "type": "دراسة أثرية مصورة وفهرس قطع",
+      "locator": "ص ٥٢، الشكل ١٩. ص ٦٤، بند حمص رقم ١٣",
+      "url": "https://www.ifa.nyu.edu/assets/pdfs/faculty/flood_PDFs/Medieval%20Trophy.pdf#page=13",
+      "note": "يسمي البند الموضع صحن جامع حمص ويصف اللوح السميك ومحرابه اللاحق، ويترك تاريخ إعادة استعماله محل نظر."
+    },
+    {
+      "id": "arabency-homs-bakjur-and-mujahid-minaret-chronology",
+      "title": "مئذنة بكجور وتجديد مئذنة النوري في تاريخ عمران حمص",
+      "by": "منذر الحايك، موسوعة الآثار في سورية، مدخل حمص",
+      "year": "طبعة المجلد السادس، ٢٠٢٠",
+      "type": "مدخل أثري وتاريخ عمراني",
+      "locator": "فقرتا العصر الحمداني وعمارته والعصر الأيوبي وتجديد المئذنة سنة ٦١٥هـ",
+      "url": "https://arab-ency.com.sy/archeology/details/166891",
+      "note": "يسمي المدخل بكجور عند المئذنة المقطومة، ويذكر تجديد المجاهد كامل مئذنة الجامع في ٦١٥هـ. ويحتاج الجمع بين النسبتين إلى مقابلة مواضع النقوش."
+    },
+    {
+      "id": "smithsonian-herzfeld-homs-maqtuma-inscription-in-photo-files",
+      "title": "قيدا نقشي المئذنة المقطومة في فهرس صور هرتسفلد",
+      "by": "معهد سميثسونيان، فهرس أوراق إرنست هرتسفلد، سلسلة الصور ٤",
+      "year": "مدى المجموعة، أوائل القرن العشرين",
+      "type": "دليل مجموعة صور تاريخية",
+      "locator": "ص ٣٦٣ الرقمية، عنوانان متتابعان للمئذنة المقطومة",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=363",
+      "note": "يفرد دليل الفهرس نقش أبي الفوارس ونقشًا ثانيًا تحت اسم المنارة نفسه."
+    },
+    {
+      "id": "syrmh-oppenheim-homs-1899-maqtuma-built-setting",
+      "title": "المئذنة المقطومة في وصف مشهد أوبنهايم لحمص سنة ١٨٩٩",
+      "by": "التاريخ السوري المعاصر؛ سلسلة صور ماكس فون أوبنهايم عن حمص",
+      "year": "١٨٩٩ بحسب بطاقة المشهد",
+      "type": "صورة تاريخية مع تعيين مواضع",
+      "locator": "تعليق المئذنة المقطومة والشارع وتاريخ الهدم المقدر",
+      "url": "https://syrmh.com/2017/12/13/مدينة-حمص-سنة-1899-من-تصوير-ماكس-فون-أوبنها-2/",
+      "note": "يسمي الناشر المئذنة المقطومة ويحدد قرب موضعها من شارع أبي الهول ويضع للهدم مدى زمنيًا."
+    },
+    {
+      "id": "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building",
+      "title": "سالب هرتسفلد 3802 لمبنى مقام خالد في حالة تدهور",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، المتحف الوطني للفن الآسيوي",
+      "year": "١٩٠٣–١٩٣٠ مدى القيد",
+      "type": "سالب زجاجي وقيد فهرسي",
+      "locator": "FSA A.6 04.GN.3802، عنوان المنظر وقيد التاريخ",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=364",
+      "note": "يسمي الفهرس مقام خالد في حمص ويصف حالة المبنى ويعطي تأريخًا أرشيفيًا واسعًا للسالب."
+    },
+    {
+      "id": "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation",
+      "title": "انتخاب يعقوب الثالث وتنصيبه في منشور حمص في ٢١ تشرين الثاني ١٩٥٧",
+      "by": "إغناطيوس يعقوب الثالث، منشور تسلم السدة البطرسية، دائرة الدراسات السريانية",
+      "year": "٢١ تشرين الثاني ١٩٥٧",
+      "type": "منشور مؤسسي صادر من حمص",
+      "locator": "فقرات التأم المجمع والانتخاب والتنصيب وتذييل المنشور",
+      "url": "https://dss-syriacpatriarchate.org/1957-بمناسبة-تسلم-قداسته-السدة-البطرسية/",
+      "note": "يميّز المنشور الانتخاب في ١٤ تشرين الأول والتنصيب في أم الزنار في ٢٧ منه، ويسمي دار البطريركية في حمص موضع اجتماع المجمع."
+    },
+    {
+      "id": "smithsonian-herzfeld-gn3722-khalid-shrine-door-panel",
+      "title": "قيد السالب 3722 للوح الباب في أرشيف هرتسفلد",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، المتحف الوطني للفن الآسيوي",
+      "year": "١٩٠٣–١٩٣٠ بحسب بطاقة السالب",
+      "type": "سالب زجاجي وقيد قطعه",
+      "locator": "FSA A.6 04.GN.3722، خانة العثور على باب المدخل",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=364",
+      "note": "يحدد القيد باب المدخل موضع العثور على اللوح الخشبي ذي الكتابة العربية ويعطي رقم السالب في المجموعة."
+    },
+    {
+      "id": "smithsonian-herzfeld-gn3797-khalid-shrine-restored-window-panel",
+      "title": "قيد السالب 3797 لقسمَي لوح تجديد الشباك",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، المتحف الوطني للفن الآسيوي",
+      "year": "١٩٠٣–١٩٣٠ بحسب بطاقة السالب",
+      "type": "سالب زجاجي وقيد قطعه",
+      "locator": "FSA A.6 04.GN.3797، عنوان القيد الذي يصف القسمين وتجديد الشباك",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=364",
+      "note": "يصف القيد صورة القسمين العلوي والسفلي من اللوح المكتوب لتجديد شباك المقام."
+    },
+    {
+      "id": "smithsonian-herzfeld-wood-prints-36-37-homs-numbers",
+      "title": "مطبوعة لوح الباب ومطبوعة لوح الشباك في فهرس هرتسفلد",
+      "by": "معهد سميثسونيان، فهرس أوراق إرنست هرتسفلد",
+      "year": "الفهرس المنشور لمطبوعات مسح أوائل القرن العشرين",
+      "type": "فهرس مطبوعات متصل بأرقام السوالب",
+      "locator": "مطبوعتا حمص ٣٦ و٣٧ في دليل السلسلة، والسالبان 3797 و3722",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=364",
+      "note": "يقرن قسم المطبوعات كل مطبوعة بسالبها، ويميز في الاسم بين خشب الشباك ولوح بيبرس."
+    },
+    {
+      "id": "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+      "title": "شفيق ومحمد الأخرس في عرض قيد مؤسسة التمويل العربية في فرنسا",
+      "by": "Pappers، عرض بيانات قيد شركة ARAB FINANCE CORPORATION SAL",
+      "year": "القيد الفرنسي 308 053 693",
+      "type": "عرض تجاري لبيانات السجل",
+      "locator": "قائمة Dirigeants et représentants والرقم SIREN",
+      "url": "https://www.pappers.fr/entreprise/arab-finance-corporation-sal-308053693",
+      "note": "يعرض الفهرس بندين باسمي Chafic وMohamad Akhras. ويحتاج ربطهما أو فصلهما إلى أصل القيد."
+    },
+    {
+      "id": "pappers-chafic-akhras-afc-and-investment-finance-references",
+      "title": "إحالات شفيق الأخرس إلى مؤسستين في الفهرس التجاري الفرنسي",
+      "by": "Pappers، بطاقة Chafic Akhras، مقتطف بيانات القيد التجاري",
+      "year": "عرض حديث لقيود تاريخية",
+      "type": "فهرس أسماء في سجلات مهنية",
+      "locator": "فقرة المؤسستين والصف المشترك مع Mohamad Akhras",
+      "url": "https://www.pappers.fr/dirigeant/chafic_akhras_1929-07",
+      "note": "يصل العرض إلى مؤسسة التمويل العربية وإلى Investment & Finance. ويورد صفًا آخر باسم Mohamad من خلال علاقات الإدارة."
+    },
+    {
+      "id": "lemonde-1974-chafic-akhras-investment-promotion-group",
+      "title": "شفيق الأخرس ومجموعة Investment Promotion في خبر بيروت سنة ١٩٧٤",
+      "by": "لوموند، أرشيف الصحيفة",
+      "year": "٢٨ كانون الثاني ١٩٧٤",
+      "type": "خبر صحفي معاصر عن إنشاء مؤسسة مالية",
+      "locator": "المقدمة وفقرة الجهة المنشئة لمجموعة Investment Promotion",
+      "url": "https://www.lemonde.fr/archives/article/1974/01/28/trois-banques-francaise-americaine-et-japonaise-participent-a-la-creation-d-une-nouvelle-institution-financiere-a-beyrouth_3087221_1819218.html",
+      "note": "ينسب الخبر إلى شفيق تأسيس مجموعة Investment Promotion ويضعها بين المشاركين في إنشاء مؤسسة التمويل العربية."
+    },
+    {
+      "id": "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman",
+      "title": "شفيق الأخرس في خبر رئاسة Saudi Bank بباريس سنة ١٩٨٨",
+      "by": "لوموند، أرشيف الصحيفة",
+      "year": "٤ تشرين الأول ١٩٨٨",
+      "type": "خبر صحفي عن مؤسسة مصرفية",
+      "locator": "الفقرة الأولى، صفتا الرئيس والمدير التنفيذي السابق",
+      "url": "https://www.lemonde.fr/archives/article/1988/10/04/la-banque-de-france-recherche-une-solution-pour-le-sauvetage-de-la-saudi-bank_4090928_1819218.html",
+      "note": "تسمي الفقرة شفيق الأخرس رئيسًا وتذكر برونو موشيتو مديرًا بين ١٩٨٣ و١٩٨٧."
+    },
+    {
+      "id": "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives",
+      "title": "العمود المنقوش في ثلاثة سوالب من فهرس هرتسفلد",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، سلسلة المطبوعات ٤",
+      "year": "مجموعة صور من أوائل القرن العشرين",
+      "type": "فهرس صور تاريخية ومعرّفات سوالب",
+      "locator": "ص ٣٦٣ الرقمية، المطبوعات ١٦ و١٧ و١٨ والسوالب 3718 و3302 و3303",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=363",
+      "note": "يسمي الفهرس الجامع الكبير بحمص ويقرن وصف العمود المنقوش بلقطتين أخريين للعنصر نفسه."
+    },
+    {
+      "id": "smithsonian-herzfeld-hims-waterwheels-darvishiyya-prints-30",
+      "title": "ناعورتان في دليل صور حمص وربط إحداهما بالدرويشية",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، سلسلة المطبوعات ٤",
+      "year": "أوائل القرن العشرين، مدى المجموعة",
+      "type": "فهرس صور مع كشاف سوالب",
+      "locator": "ص ٣٢٤ الرقمية، المطبوعتان 30–2 و30–3 والسالبان 5125 و5126",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=324",
+      "note": "يسمي القيد الأول ناعورة بحمص، ويضيف الثاني الدرويشية، ويقرن كل مطبوعة بسالب محدد."
+    },
+    {
+      "id": "smithsonian-herzfeld-hims-nuri-antique-capital-5128-5131",
+      "title": "تاج عمود الجامع الكبير بحمص في مطبوعتين متقابلتين",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، سلسلة المطبوعات ٤",
+      "year": "أوائل القرن العشرين، مدى المجموعة",
+      "type": "فهرس مصوّر وأرقام سوالب",
+      "locator": "ص ٣٢٤ الرقمية، المطبوعتان 29–3 و29–4 والسالبان 5128 و5131",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=324",
+      "note": "يعين الفهرس تاجًا قديمًا في الجامع الكبير بحمص ويقرن اللقطتين بأصلين سلبيين."
+    },
+    {
+      "id": "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+      "title": "برقية ناظم باشا ويلدز وهيئة الإعمار في ترجمة خالد الأتاسي",
+      "by": "فارس الأتاسي، التاريخ السوري المعاصر، ترجمة خالد الأتاسي",
+      "year": "٢ تشرين الثاني ٢٠١٩ للنشر؛ أيار ١٩٠٣ للبرقية المنقولة",
+      "type": "ترجمة تاريخية تنقل وصف المراسلة",
+      "locator": "قسم بناء مسجد خالد بن الوليد، فقرات ١٨٨٢ وأيار ١٩٠٣ وحزيران ١٩٠٣ وإشراف الرئيس البلدي",
+      "url": "https://syrmh.com/2019/11/02/خالد-الأتاسي/",
+      "note": "يفرد الخبر برقية الوالي إلى قصر يلدز وتشكيل الهيئة، ثم يضع إشراف عبد الحميد الدروبي في حدود ١٩٠٥."
+    },
+    {
+      "id": "syrmh-nazim-pasha-syria-governor-arrival-december-1908",
+      "title": "حسين ناظم باشا في خبر تسلم ولاية سورية أواخر ١٩٠٨",
+      "by": "التاريخ السوري المعاصر، نشر نص كلمة الوالي في حفل الاستقبال",
+      "year": "٣١ كانون الأول ١٩٠٨ في صدر النشر",
+      "type": "خبر استقبال ونص كلمة منقول",
+      "locator": "المقدمة التي تعين تاريخ الوصول واسم الوالي الذي سلّمه المهام",
+      "url": "https://syrmh.com/2019/06/13/نص-كلمة-حسين-ناظم-باشا-والي-دمشق-الجدي/",
+      "note": "يسمي الخبر حسين ناظم باشا واليًا لسورية في ٣١ كانون الأول ١٩٠٨ بعد شكري باشا."
+    },
+    {
+      "id": "troadec-hims-baybars-faram-waqf-rcea-4593",
+      "title": "وقف فرعم على مقام خالد ورقم نقش الرخام 4593",
+      "by": "آن ترواديك، مراجعة الدراسات المملوكية، مستودع جامعة شيكاغو",
+      "year": "ربيع الأول ٦٦٦هـ للنقش بحسب الدراسة",
+      "type": "دراسة تاريخية تتضمن إحالة نقشية",
+      "locator": "ص ١٣٩، فقرة قرية فرعم، والهوامش ١٤٣–١٤٦",
+      "url": "https://knowledge.uchicago.edu/records/8c95m-ynh81/files/MSR_XVIII_2014-15_Troadec.pdf?download=1#page=27",
+      "note": "تربط الدراسة قرية فرعم بوقف المقام في حمص، وتفرد للوح الرخام المؤرخ في ٦٦٦هـ رقم 4593 في المدوّنة النقشية."
+    },
+    {
+      "id": "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+      "title": "سوق القوافة والسلحفة وبلاط الدروبي عند الباب الجنوبي للنوري",
+      "by": "زمان الوصل، «أسواق حمص القديمة.. التاريخ فيها يعانق الجغرافيا»",
+      "year": "مادة منشورة عن تاريخ أسواق حمص",
+      "type": "وصف تاريخي لأسماء السوق وحرفه وعمارته",
+      "locator": "فقرة السوق النوري بعد وصف الأسواق القديمة، القوافة والزرابلية والفاخورة",
+      "url": "https://web.archive.org/web/20230726010328/https://zamanalwsl.net/news/article/45348",
+      "note": "يذكر سقف التوتياء وصناعة الأحذية والمقاهي وتبديل الرصف المنسوب إلى زمن عبد الحميد الدروبي."
+    },
+    {
+      "id": "alkhabar-homs-nuri-sulhafah-textile-trader-interview",
+      "title": "سقف السلحفة وحرفة الخيط في حديث تاجر من السوق النوري",
+      "by": "تلفزيون الخبر، مادة أسواق حمص القديمة، حديث مع تاجر في سوق النوري",
+      "year": "نشر في القرن الحادي والعشرين",
+      "type": "شهادة شفوية في تقرير مصور",
+      "locator": "مطلع المادة، الحديث عن الشالات والخيوط والدبابيس ووصف الأرضية والسقف",
+      "url": "https://alkhabar-sy.com/archives/107204",
+      "note": "يسرد التقرير أصنافًا يعرضها التاجر، ويصل اسم السلحفة بهيئة السقف في روايته."
+    },
+    {
+      "id": "icma-alnassan-khalid-pre-ottoman-courtyard-water-surface-figure06",
+      "title": "سطح الماء أمام أروقة الجامع القديم في الشكل ٠٦",
+      "by": "عبد الرحمن النعسان، أعمال المؤتمر الدولي الرابع لعمارة المساجد",
+      "year": "٢٠٢٥ سنة المؤتمر",
+      "type": "صورة أرشيفية في دراسة معمارية",
+      "locator": "ص ٥١٧، الشكل ٠٦، صورة الجامع المملوكي وتعليقها",
+      "url": "https://icmamosques.org/wp-content/uploads/2026/01/ICMA_4TH_VOLUME1-0501.pdf#page=517",
+      "note": "يعزو التعليق الصورة إلى وزارة الأوقاف السورية. يظهر أمام الرواق سطح عاكس محاط بحافة منخفضة يمكن مقابلته بخريطة الماء."
+    },
+    {
+      "id": "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases",
+      "title": "ست مراحل لتشكل صحن جامع خالد وأروقته في الشكل ٠٨",
+      "by": "عبد الرحمن النعسان، أعمال المؤتمر الدولي الرابع لعمارة المساجد",
+      "year": "٢٠٢٥ سنة المؤتمر",
+      "type": "تصورات معمارية للأطوار",
+      "locator": "ص ٥١٦–٥١٧، الجدول ٠١ والشكل ٠٨ بسنوات ١٩١٠ و١٩١٢ و١٩٢٠ و١٩٢٦ و١٩٤٢ و٢٠١٨",
+      "url": "https://icmamosques.org/wp-content/uploads/2026/01/ICMA_4TH_VOLUME1-0501.pdf#page=517",
+      "note": "يعرض الرسم ست مراحل للهيكل المعماري ويظهر تغير المساحة أمام حرم الصلاة وتكون الأروقة المحيطة بالصحن."
+    },
+    {
+      "id": "enabbaladi-umm-zunnar-bustan-aldiwan-hamidiyah-address",
+      "title": "كنيسة أم الزنار في بستان الديوان بمنطقة الحميدية",
+      "by": "عنب بلدي، خبر ميداني عن كنيسة أم الزنار في حمص",
+      "year": "حزيران ٢٠٢٥",
+      "type": "خبر محلي يحدد موضع المعلم",
+      "locator": "الفقرة التي تسمي حي بستان الديوان ومنطقة الحميدية",
+      "url": "https://web.archive.org/web/20251017165623/https://www.enabbaladi.net/758609/حمص-تحقيق-بالاعتداء-على-كنيسة-أم-الزنا/?amp=1",
+      "note": "يعين الخبر موضع الكنيسة باسم بستان الديوان داخل نطاق الحميدية في وصفه المكاني."
+    },
+    {
+      "id": "syrhoms-archdiocese-hamidiyah-club-building-address",
+      "title": "شارع الحميدية وبناء النادي في دليل أبرشية السريان",
+      "by": "أبرشية حمص وحماة وطرطوس للسريان الأرثوذكس، قسم المطرانية",
+      "year": "دليل الأبرشية المنشور",
+      "type": "بيان مؤسسي عن مواقع خدمات الأبرشية",
+      "locator": "فقرة مركز الإغاثة التي تسمي شارع الحميدية وبناء النادي السرياني",
+      "url": "https://syriacorthodoxofhoms.org/ar/المطرانية/",
+      "note": "يورد عنوانًا محددًا لمركز تابع للأبرشية في بناء النادي على شارع الحميدية."
+    },
+    {
+      "id": "smithsonian-herzfeld-hims-general-views-neg3067-3811-3812",
+      "title": "ثلاثة قيود لمنظر حمص العام في مطبوعات هرتسفلد",
+      "by": "معهد سميثسونيان، أوراق إرنست هرتسفلد، سلسلة المطبوعات ٤",
+      "year": "أوائل القرن العشرين في مدى المجموعة",
+      "type": "فهرس صور أرشيفية",
+      "locator": "ص ٣٦٣ الرقمية، المطبوعات ١١ و٢١ و٢٢ في مجلد صور حمص",
+      "url": "https://archive.asia.si.edu/research/finding-aids/herzfeld.pdf#page=363",
+      "note": "يصل الفهرس مشاهد حمص العامة بالسوالب 3067 و3811 و3812، وينبه إلى منظر إضافي يحمل اللاحقة 3812a."
+    },
+    {
+      "id": "icma-alnassan-khalid-memorial-photograph-figure10",
+      "title": "صورة نصب خالد التذكاري في ساحة الجامع في الشكل ١٠",
+      "by": "عبد الرحمن النعسان، أعمال المؤتمر الدولي الرابع لعمارة المساجد",
+      "year": "٢٠٢٥ سنة المؤتمر؛ التعليق يورد ٢٠١٥ ومرجعًا باسم Bo Yaser في ٢٠٠٩",
+      "type": "صورة مع فهرسة بحثية لنصب تذكاري",
+      "locator": "ص ٥١٩، الشكل ١٠ وفقرة الأهمية الرمزية للجامع",
+      "url": "https://icmamosques.org/wp-content/uploads/2026/01/ICMA_4TH_VOLUME1-0501.pdf#page=519",
+      "note": "يذكر التعليق ساحة الجامع ويعرض وجه النصب المكتوب، ويورد في سطرين تاريخين يلزم مقابلة أصل الصورة لتعيين مدلولهما."
+    },
+    {
+      "id": "commons-dosseman-khalid-mosque-facade-3073",
+      "title": "واجهة جامع خالد في صورة دوسمان رقم 3073",
+      "by": "دوسمان، ويكيميديا كومنز، CC BY-SA 4.0",
+      "year": "٢٠٠٨ في بيانات الكاميرا و٢٠٠٩ في تعليق المصور",
+      "type": "صورة ميدانية مرخّصة",
+      "locator": "إصدار الصورة المرفوع في ٥ شباط ٢٠٢١، الواجهة الحجرية والأبواب والمآذن",
+      "url": "https://commons.wikimedia.org/wiki/File:Homs_Khalid_Ibn_al-Walid_Mosque_3073.jpg",
+      "note": "تظهر الواجهة والقباب والمدخل المقوس. ويطلب عند تأريخ اللقطة مراعاة اختلاف ساعة الكاميرا مع وصف دوسمان."
+    },
+    {
+      "id": "commons-dosseman-umm-zunnar-1966-renewal-plaque-3154",
+      "title": "لوحة تجديد أم الزنار سنة ١٩٦٦ في صورة دوسمان",
+      "by": "دوسمان، ويكيميديا كومنز، CC BY-SA 4.0",
+      "year": "١٤ أيلول ٢٠٠٨ لتاريخ الصورة في وصف الملف",
+      "type": "صورة مرخّصة تُظهر كتابة معمارية",
+      "locator": "الصورة 3154، يمين اللوحة بالعربية ويسارها بالفرنسية، والسنة ١٩٦٦",
+      "url": "https://commons.wikimedia.org/wiki/File:Homs_Norte_Dame_de_la_ceinture_3154.jpg",
+      "note": "يظهر اسم الكنيسة وذكر تجديد ١٩٦٦ مكتوبًا بالعربية والفرنسية على المدخل. ويُطلب سجل الأعمال لتحديد نطاق التجديد."
     }
   ],
   "articles": [
@@ -8147,7 +8457,8 @@
         "homs-goldsmith-souk-textile-bazarbashi-axis",
         "homs-nuri-courtyard-dosseman-2010-photograph",
         "homs-nuri-prayer-hall-basalt-and-column-fabric",
-        "homs-awqaf-new-building-1954-tender-news"
+        "homs-awqaf-new-building-1954-tender-news",
+        "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods"
       ],
       "sections": [
         {
@@ -10371,7 +10682,8 @@
         "khalid-mosque-droubi-technical-roles-and-foundation-board",
         "khalid-shrine-ashraf-khalil-nasir-panels",
         "khalid-mosque-building-funding-sulayman-and-foundation",
-        "khalid-mosque-sibaai-cemetery-public-garden-decision"
+        "khalid-mosque-sibaai-cemetery-public-garden-decision",
+        "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight"
       ],
       "sections": [
         {
@@ -13020,7 +13332,8 @@
         "emesa-late-antique-family-monastery-inscriptions",
         "umm-al-zunnar-1953-discovery-and-antiquities-report",
         "umm-al-zunnar-volume-bell-dome-and-basalt-floor",
-        "ephrem-barsoum-1953-manuscript-and-published-works"
+        "ephrem-barsoum-1953-manuscript-and-published-works",
+        "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation"
       ],
       "batch": 2,
       "question": "homs-umm-zunnar-1852-1953-records-evidence",
@@ -19076,7 +19389,8 @@
         "homs-bab-suq-noria-water-route",
         "homs-old-clock-nuri-khalid-public-axis-2026",
         "homs-nuri-courtyard-dosseman-2010-photograph",
-        "homs-droubi-jundi-covered-market-renewal-stages"
+        "homs-droubi-jundi-covered-market-renewal-stages",
+        "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods"
       ],
       "focus": "أين تبدأ وتنتهي المسافة المغطاة البالغة ٧٥ مترًا في وصف سوق النوري سنة ٢٠٠١؟",
       "question": "homs-nuri-souk-2001-covered-section-evidence",
@@ -20992,7 +21306,8 @@
         "homs-public-water-fountains-market-types",
         "homs-mujahidiya-ditch-levy-and-waqf-decree",
         "homs-inshaat-well-neighborhood-water-service-2025",
-        "nuri-homs-ibn-battuta-pool-and-well-records"
+        "nuri-homs-ibn-battuta-pool-and-well-records",
+        "homs-dervishiyya-waterwheel-herzfeld-5125-5126"
       ],
       "focus": "أي مخطط يبين قطاع القناة ومسار الماء عند باب السوق؟",
       "question": "homs-bab-suq-noria-water-route-evidence",
@@ -21684,7 +21999,8 @@
         "homs-aerial-1933-ifpo-21535",
         "homs-nuri-prayer-hall-basalt-and-column-fabric",
         "nuri-homs-west-side-market-expansion-photo-1950s",
-        "nuri-homs-2014-riwaq-east-photo-and-2018-repair"
+        "nuri-homs-2014-riwaq-east-photo-and-2018-repair",
+        "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726"
       ],
       "focus": "من أي نقطة في الصحن التُقطت الصورة، وكيف يصل مسارها إلى جهة السوق؟",
       "question": "homs-nuri-courtyard-dosseman-2010-photograph-evidence",
@@ -36043,7 +36359,9 @@
         "homs-halim-akhras-import-licensing",
         "shafiq-and-fawaz-akhras-cousin-claim-with-independent-records",
         "sami-akhras-in-shafiq-family-notice-and-directory",
-        "sami-and-shafiq-akhras-afc-roles-2004-2011-2013"
+        "sami-and-shafiq-akhras-afc-roles-2004-2011-2013",
+        "shafiq-and-mohamad-akhras-french-company-register-name-forms",
+        "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair"
       ],
       "focus": "أين أول سجل للمؤسسة يثبت مباشرة شفيق الأخرس للعمل والصفة التي حملها آنذاك؟",
       "question": "shafiq-akhras-1974-beirut-finance-corporation-reports-evidence",
@@ -36737,7 +37055,8 @@
       "related": [
         "homs-castle-matson-two-plates-one-stereograph",
         "khalid-mosque-works-panel",
-        "khalid-mosque-sulayman-photo-northern-street-boundary"
+        "khalid-mosque-sulayman-photo-northern-street-boundary",
+        "homs-herzfeld-general-views-3067-3811-3812"
       ],
       "focus": "هل يثبت قياس اتجاه النظر من القلعة إلى الجامع مطابقة البناء البعيد مع السالب ٠٢١٤٧؟",
       "question": "homs-matson-02147-mosque-and-distant-citadel-view-evidence",
@@ -38736,7 +39055,8 @@
       "summary": "يسمي تعريف كانون الأول ٢٠٠٤ شفيق رئيسًا وسامي عضوًا ومديرًا عامًا. ويثبت دليل ٢٠١١ حضور الاسمين، ثم تسجل قائمة مؤتمر ٢٠١٣ سامي رئيسًا ومديرًا تنفيذيًا.",
       "related": [
         "sami-akhras-in-shafiq-family-notice-and-directory",
-        "shafiq-akhras-1974-beirut-finance-corporation-reports"
+        "shafiq-akhras-1974-beirut-finance-corporation-reports",
+        "shafiq-and-mohamad-akhras-french-company-register-name-forms"
       ],
       "focus": "هل يبين تقرير مجلس إدارة مؤسسة التمويل العربية العام الذي انتقل فيه سامي من الإدارة العامة إلى الرئاسة؟",
       "question": "sami-and-shafiq-akhras-afc-roles-2004-2011-2013-evidence",
@@ -39336,7 +39656,9 @@
         "mosque-photographs",
         "khalid-shrine-ashraf-khalil-nasir-panels",
         "khalid-mosque-woodwork-1952-1953-preservation-report",
-        "khalid-cenotaph-measured-fabric-and-temporary-base"
+        "khalid-cenotaph-measured-fabric-and-temporary-base",
+        "khalid-wood-door-and-window-negatives-and-prints",
+        "khalid-shrine-faram-endowment-and-rcea-4593-marble"
       ],
       "focus": "ما موضع الكتابتين على العنصر الخشبي وأين سجل فهرسته التاريخية؟",
       "question": "khalid-mosque-baybars-664-wooden-inscriptions-evidence",
@@ -39390,7 +39712,10 @@
         "khalid-mosque-building-funding-sulayman-and-foundation",
         "khalid-mosque-2018-conservation-site-and-photos",
         "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
-        "khalid-mosque-roof-tiles-and-building-stone-supply"
+        "khalid-mosque-roof-tiles-and-building-stone-supply",
+        "khalid-shrine-herzfeld-gn3802-building-state",
+        "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
+        "khalid-mosque-courtyard-assembly-1910-1942-phases"
       ],
       "focus": "أين نص التكليف وصورة لوحة التأسيس وما صفة الدروبي والمهندس في كل شاهد؟",
       "question": "khalid-mosque-droubi-technical-roles-and-foundation-board-evidence",
@@ -39441,7 +39766,10 @@
         "homs-nuri-courtyard-dosseman-2010-photograph",
         "homs-bazarbashi-market-neighbors",
         "nuri-homs-2014-riwaq-east-photo-and-2018-repair",
-        "nuri-homs-ibn-battuta-pool-and-well-records"
+        "nuri-homs-ibn-battuta-pool-and-well-records",
+        "homs-maqtuma-minaret-and-nuri-minaret-stone-records",
+        "nuri-homs-herzfeld-capital-5128-5131-two-views",
+        "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses"
       ],
       "focus": "هل بقي محضر توسعة باب السوق أو مخطط يثبت موقع البوابة وقبة البئر في ١٩٥٠–١٩٥٩؟",
       "question": "nuri-homs-west-side-market-expansion-photo-1950s-evidence",
@@ -39495,7 +39823,8 @@
         "umm-al-zunnar-well-altar-side-black-stone",
         "umm-al-zunnar-2022-shrine-next-to-cathedral-plan",
         "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
-        "umm-al-zunnar-evening-prayer-and-visitation-august-2022"
+        "umm-al-zunnar-evening-prayer-and-visitation-august-2022",
+        "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements"
       ],
       "focus": "أين تحفظ مديرية الآثار صورة تقرير ١٦ آب ١٩٥٣ ومرفقاته عن أم الزنار؟",
       "question": "umm-al-zunnar-1953-discovery-and-antiquities-report-evidence",
@@ -39546,7 +39875,8 @@
         "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation",
         "umm-al-zunnar-well-altar-side-black-stone",
         "umm-al-zunnar-2022-shrine-next-to-cathedral-plan",
-        "umm-al-zunnar-restoration-committee-three-churches"
+        "umm-al-zunnar-restoration-committee-three-churches",
+        "umm-al-zunnar-underground-room-kaddan-and-passage-measurements"
       ],
       "focus": "هل يوجد دفتر عمارة يثبت تاريخ قبة الجرس أو رصف البازلت على نحو مستقل؟",
       "question": "umm-al-zunnar-volume-bell-dome-and-basalt-floor-evidence",
@@ -39596,7 +39926,9 @@
       "related": [
         "khalid-mosque-baybars-664-wooden-inscriptions",
         "khalid-mosque-works-panel",
-        "khalid-mosque-woodwork-1952-1953-preservation-report"
+        "khalid-mosque-woodwork-1952-1953-preservation-report",
+        "khalid-wood-door-and-window-negatives-and-prints",
+        "khalid-old-mosque-painted-mihrab-wood-129-40"
       ],
       "focus": "ما أرقام الحفظ الحالية للوح الشباك ولوح الناصر وأين صُوّرا قبل الفك؟",
       "question": "khalid-shrine-ashraf-khalil-nasir-panels-evidence",
@@ -39693,7 +40025,8 @@
       "related": [
         "khalid-mosque-droubi-technical-roles-and-foundation-board",
         "khalid-mosque-works-panel",
-        "khalid-mosque-roof-tiles-and-building-stone-supply"
+        "khalid-mosque-roof-tiles-and-building-stone-supply",
+        "khalid-shrine-faram-endowment-and-rcea-4593-marble"
       ],
       "focus": "هل بقي دفتر يحمل مقبوضات هيئة إنشاء جامع خالد ومصروفاتها وأسماء المسؤولين؟",
       "question": "khalid-mosque-building-funding-sulayman-and-foundation-evidence",
@@ -39742,7 +40075,8 @@
       "related": [
         "khalid-mosque-droubi-technical-roles-and-foundation-board",
         "mosque-photographs",
-        "homs-khamis-al-mashayikh-khalid-mosque-city-custom"
+        "homs-khamis-al-mashayikh-khalid-mosque-city-custom",
+        "khalid-mosque-1882-wall-repair-and-hussein-shaykh-zayn"
       ],
       "focus": "أين سجل صوَر إيمان الأحمد المؤرخة ومواضع التصوير في مراحل إصلاح الجامع؟",
       "question": "khalid-mosque-2018-conservation-site-and-photos-evidence",
@@ -39791,7 +40125,8 @@
       "summary": "تحدد صورة عامر السباعي اتجاه النظر إلى الشرق والرواق الشمالي إلى يسار اللقطة. وتذكر زيارة لاحقة بدء أعمال الترميم في الجامع.",
       "related": [
         "nuri-homs-west-side-market-expansion-photo-1950s",
-        "homs-nuri-courtyard-dosseman-2010-photograph"
+        "homs-nuri-courtyard-dosseman-2010-photograph",
+        "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726"
       ],
       "focus": "هل توجد صورة بعد الترميم تقابل الصورة ٦٩٥٧٤ من الحيز ٠٧ والاتجاه نفسه؟",
       "question": "nuri-homs-2014-riwaq-east-photo-and-2018-repair-evidence",
@@ -39840,7 +40175,8 @@
       "summary": "تسجل مجموعة البريد السوري الجامع على طوابع بريد عادي في ١٩٥٧، ويرد المعلم في فئة ٦٠ قرشًا من إصدار الآثار القديمة في ١٩٦٨.",
       "related": [
         "mosque-photographs",
-        "homs-khalid-sports-club-origins"
+        "homs-khalid-sports-club-origins",
+        "khalid-homs-square-memorial-figure10-image-dates"
       ],
       "focus": "أين بيان إدارة البريد الذي يعين المصمم وقيم إصداري ١٩٥٧ و١٩٦٨؟",
       "question": "khalid-mosque-syria-postage-1957-and-1968-evidence",
@@ -39888,7 +40224,8 @@
       "summary": "تنتقل الحولية من اسم خليل في خبر تسقيف مطران حلب إلى ميخائيل في خبر وصوله. ويميز تعيين مونليجون في حلب هذا القيد عند البحث في أسماء الأخرس ووثائق حميدية حمص.",
       "related": [
         "umm-al-zunnar-volume-bell-dome-and-basalt-floor",
-        "shafiq-qariyat-akhras-and-jan-mirna-memoir-lineage"
+        "shafiq-qariyat-akhras-and-jan-mirna-memoir-lineage",
+        "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels"
       ],
       "focus": "هل يسمي ملف تسقيف ميخائيل الأخرس والديه واسمَه قبل التسقيف؟",
       "question": "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation-evidence",
@@ -39989,7 +40326,8 @@
       "related": [
         "umm-al-zunnar-1953-discovery-and-antiquities-report",
         "homs-umm-zunnar-1852-1953-records",
-        "syriac-patriarchal-seat-homs-1933-to-damascus-1959"
+        "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
+        "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957"
       ],
       "focus": "أين تحفظ نسخة بيان حمص ١٩٥٣ والمجلد الذي قرأ أفرام برصوم أوراقه؟",
       "question": "ephrem-barsoum-1953-manuscript-and-published-works-evidence",
@@ -40039,7 +40377,8 @@
         "khalid-mosque-works-panel",
         "homs-khalid-northern-suburb-ottoman",
         "khalid-mosque-sulayman-photo-northern-street-boundary",
-        "homs-khamis-al-mashayikh-khalid-mosque-city-custom"
+        "homs-khamis-al-mashayikh-khalid-mosque-city-custom",
+        "khalid-homs-square-memorial-figure10-image-dates"
       ],
       "focus": "ما رقم القرار البلدي الذي خصص موضع مقبرة السباعي حديقة عامة وأين مخططه؟",
       "question": "khalid-mosque-sibaai-cemetery-public-garden-decision-evidence",
@@ -40087,7 +40426,10 @@
       "summary": "يرد في نقل رحلة ابن بطوطة ذكر بركة وسط جامع حمص. ويسمي شرح صورة القرن العشرين ميضأة وقبة بئر في الجانب الغربي، بما يفتح سؤال توزيع الماء وتغيره.",
       "related": [
         "nuri-homs-west-side-market-expansion-photo-1950s",
-        "homs-bab-suq-noria-water-route"
+        "homs-bab-suq-noria-water-route",
+        "nuri-homs-courtyard-sigma-marble-reused-as-mihrab",
+        "homs-dervishiyya-waterwheel-herzfeld-5125-5126",
+        "khalid-old-mosque-water-surface-figure06"
       ],
       "focus": "هل عُثر على مخطط أو صورة تبين البركة والميضأة والبئر وشبكة تغذيتها في صحن النوري؟",
       "question": "nuri-homs-ibn-battuta-pool-and-well-records-evidence",
@@ -40136,7 +40478,9 @@
       "summary": "تصف أبرشية حمص بئرًا للشرب عند المذبح، وتذكر تبطينه بالحجر الأسود وعمقًا لا يتجاوز عشرين مترًا بحسب بطاقتها.",
       "related": [
         "umm-al-zunnar-volume-bell-dome-and-basalt-floor",
-        "umm-al-zunnar-1953-discovery-and-antiquities-report"
+        "umm-al-zunnar-1953-discovery-and-antiquities-report",
+        "umm-al-zunnar-underground-room-kaddan-and-passage-measurements",
+        "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements"
       ],
       "focus": "هل سجلت أعمال الترميم عمق بئر أم الزنار وتغير منسوب مائه وطبقات تبطينه؟",
       "question": "umm-al-zunnar-well-altar-side-black-stone-evidence",
@@ -40235,7 +40579,9 @@
       "related": [
         "homs-khalid-northern-suburb-ottoman",
         "homs-matson-02147-mosque-and-distant-citadel-view",
-        "khalid-mosque-sibaai-cemetery-public-garden-decision"
+        "khalid-mosque-sibaai-cemetery-public-garden-decision",
+        "khalid-shrine-herzfeld-gn3802-building-state",
+        "khalid-mosque-courtyard-assembly-1910-1942-phases"
       ],
       "focus": "هل توجد طبعة مصورة أو بطاقة سابقة تعرف مصور لوحة جامع خالد المنشورة في رحلة محمد سليمان؟",
       "question": "khalid-mosque-sulayman-photo-northern-street-boundary-evidence",
@@ -40286,7 +40632,8 @@
         "umm-al-zunnar-volume-bell-dome-and-basalt-floor",
         "umm-al-zunnar-1953-discovery-and-antiquities-report",
         "umm-al-zunnar-restoration-committee-three-churches",
-        "umm-al-zunnar-evening-prayer-and-visitation-august-2022"
+        "umm-al-zunnar-evening-prayer-and-visitation-august-2022",
+        "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels"
       ],
       "focus": "هل يتاح رسم يبين مداخل الكاتدرائية والمقام الجديد ومعبر الزائرين بينهما؟",
       "question": "umm-al-zunnar-2022-shrine-next-to-cathedral-plan-evidence",
@@ -40382,7 +40729,8 @@
       "summary": "يؤرخ تاريخ البطريركية اعتماد حمص مقرًا في ١٩٣٣ وانتقال المقر إلى دمشق في ١٩٥٩. وتوثّق منشورات أم الزنار جانبًا من عمل البطريركية خلال إقامة المقر في حمص.",
       "related": [
         "umm-al-zunnar-1953-discovery-and-antiquities-report",
-        "ephrem-barsoum-1953-manuscript-and-published-works"
+        "ephrem-barsoum-1953-manuscript-and-published-works",
+        "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957"
       ],
       "focus": "ما عنوان دار البطريركية في حمص كما يرد على الرسائل المؤرخة قبل ١٩٥٩؟",
       "question": "syriac-patriarchal-seat-homs-1933-to-damascus-1959-evidence",
@@ -40560,6 +40908,1254 @@
           "refs": [
             "syrpatriarchate-homs-new-zunoro-shrine-dedication-2022-08-14",
             "syrhoms-archdiocese-umm-zunnar-well-and-restoration"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726",
+      "title": "فسيفساء محراب النوري بين صورة كريزويل وسالب هرتسفلد",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "تعيين الشاهد المصور للمحراب وتأريخ طبقة الفسيفساء",
+      "scope": "محراب الفسيفساء الزجاجية في الجامع النوري بحمص",
+      "summary": "تعيّن دراسة فينبار فلود صورة كريزويل 5905 للمحراب، ويقيد سميثسونيان سالب هرتسفلد 3726 للفسيفساء الزجاجية. يقترح فلود تأريخ الزخرفة بالمقارنة مع أمثلة مملوكية.",
+      "related": [
+        "nuri-homs-2014-riwaq-east-photo-and-2018-repair",
+        "homs-nuri-courtyard-dosseman-2010-photograph",
+        "nuri-homs-courtyard-sigma-marble-reused-as-mihrab",
+        "homs-maqtuma-minaret-and-nuri-minaret-stone-records",
+        "nuri-homs-herzfeld-inscribed-column-3718-3302-3303"
+      ],
+      "focus": "أين صور ترميم فسيفساء محراب النوري التي تعين حدود الرقع في صورة كريزويل وسالب هرتسفلد؟",
+      "question": "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "records",
+          "title": "رقمان لصورتين في فهرسين",
+          "text": "يتخذ الشكل ١٧ من دراسة فلود صورة كريزويل المحفوظة في الأشموليان برقم 5905. ويقيد سميثسونيان السالب الزجاجي GN.3726 بوصفه مشهد المحراب ذي الفسيفساء الزجاجية.",
+          "grade": "corroborated",
+          "refs": [
+            "nyu-flood-hims-mosaic-mihrab-creswell-5905",
+            "smithsonian-herzfeld-gn3726-homs-nuri-mihrab-mosaic"
+          ]
+        },
+        {
+          "id": "style",
+          "title": "اقتراح التأريخ من نظائر زمن تنكز",
+          "text": "يصف فلود تعرض المحراب لترميم واسع ويجد شبهًا أسلوبيًا بمحراب الفسيفساء في عمائر اتصلت بتنـكز. ويطرح من هذا الشبه احتمال إضافة الزخرفة زمن إحياء الفسيفساء في العهد القلاووني.",
+          "grade": "single",
+          "refs": [
+            "nyu-flood-hims-mosaic-mihrab-creswell-5905"
+          ]
+        },
+        {
+          "id": "layers",
+          "title": "سجل الإصلاح ومقارنة مواضع القطع",
+          "text": "تتيح مضاهاة الصورتين رصد اختلافات ظاهرة في نقاط التصوير. ويحتاج تأريخ كل رقعة إلى مقارنة صور ذات تواريخ معلومة وتقرير مواد يكشف حدود الإصلاح.",
+          "grade": "unresolved",
+          "refs": [
+            "nyu-flood-hims-mosaic-mihrab-creswell-5905",
+            "smithsonian-herzfeld-gn3726-homs-nuri-mihrab-mosaic"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuri-homs-courtyard-sigma-marble-reused-as-mihrab",
+      "title": "لوح الصحن المنحني واستعماله محرابًا في الجامع النوري",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "تمييز وصف اللوح ووظيفته اللاحقة عن تأريخ استعماله الأول",
+      "scope": "محراب صحن الجامع النوري في تصوير فينبار فلود",
+      "summary": "يصف فلود لوحًا منحنيًا مستعملًا محرابًا في الصحن، ويسجل عليه نقشًا مملوكيًا ويرجع في وصفه إلى توثيق سوبرنهايم.",
+      "related": [
+        "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726",
+        "nuri-homs-ibn-battuta-pool-and-well-records",
+        "nuri-homs-herzfeld-inscribed-column-3718-3302-3303"
+      ],
+      "focus": "ما قراءة الكتابة على لوح محراب الصحن، وهل توجد صورة تحدد موضع تثبيته قبل تغير الصحن؟",
+      "question": "nuri-homs-courtyard-sigma-marble-reused-as-mihrab-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "form",
+          "title": "التقوّس والسماكة في بند حمص",
+          "text": "يدرج الباحث القطعة في الفهرس رقم ١٣ ويسميها لوحًا ذا هيئة سيغما. ويصفها بأنها أثقل وأسمك من أمثلة سورية يقارنها بها.",
+          "grade": "original",
+          "refs": [
+            "nyu-flood-hims-nuri-courtyard-reused-stone-catalogue-13"
+          ]
+        },
+        {
+          "id": "setting",
+          "title": "موضع الصحن في الشكل ١٩",
+          "text": "يعنون الشكل ١٩ الصورة بوصفها لوحًا رخاميًا أعيد استعماله محرابًا في الصحن، مع علامة استفهام عند تصنيف اللوح. وتذكر بطاقة المقال كتابة مملوكية على القطعة.",
+          "grade": "single",
+          "refs": [
+            "nyu-flood-hims-nuri-courtyard-reused-stone-catalogue-13"
+          ]
+        },
+        {
+          "id": "reuse",
+          "title": "تأريخ إعادة التوظيف",
+          "text": "يترك بند الفهرس التأريخ مفتوحًا ويرجح اختلاف وظيفة اللوح الأولى عن نظائره الشائعة. وتطلب قراءة مستقلة للنقش وقياس للقطعة لتعيين مرحلة تركيبها.",
+          "grade": "unresolved",
+          "refs": [
+            "nyu-flood-hims-nuri-courtyard-reused-stone-catalogue-13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-maqtuma-minaret-and-nuri-minaret-stone-records",
+      "title": "المئذنة المقطومة ومئذنة النوري في القيود والصور",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "تقييد النسبتين وفصل معرّفات اللقى قبل تعيين صلة المئذنتين",
+      "scope": "مئذنتا المقطومة والنوري في حمص",
+      "summary": "تسمي موسوعة الآثار مئذنة بكجور المقطومة، وتورد تجديدًا أيوبيًا لمئذنة الجامع. ويحفظ فهرس هرتسفلد نقشين بالاسم الأول.",
+      "related": [
+        "nuri-homs-west-side-market-expansion-photo-1950s",
+        "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726"
+      ],
+      "focus": "ما نص النقشين المفهرسين للمقطومة، وأي موضع تحمله صورة نقش ٦١٥هـ في النوري؟",
+      "question": "homs-maqtuma-minaret-and-nuri-minaret-stone-records-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "chronology",
+          "title": "بكجور وقيد السنة ٦١٥هـ",
+          "text": "يضع تاريخ العمارة مئذنة بكجور في السياق الحمداني ويذكر تجديد المجاهد كامل للمئذنة سنة ٦١٥هـ. ويحتاج تعيين كل وصف إلى ضبط موضع النقش الذي استند إليه المدخل.",
+          "grade": "single",
+          "refs": [
+            "arabency-homs-bakjur-and-mujahid-minaret-chronology"
+          ]
+        },
+        {
+          "id": "negatives",
+          "title": "نقشان للمقطومة في فهرس الصور",
+          "text": "يقيد الفهرس نقش أبي الفوارس في المقطومة ويليه قيد نقش ثان بالاسم نفسه. وتساعد مطابقة السالبين في تعيين واجهة الحجر وموقعه.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-herzfeld-homs-maqtuma-inscription-in-photo-files"
+          ]
+        },
+        {
+          "id": "maps",
+          "title": "موضع الشارع في شرح منظر أوبنهايم",
+          "text": "يعين شرح الصورة المقطومة عند شارع أبي الهول ويقدر زمن الهدم بين ١٩١١ و١٩١٣. تبقى المطابقة النهائية مع موضع المئذنة القائمة بحاجة إلى خريطة وصورة مستقلة لنقش ٦١٥هـ.",
+          "grade": "unresolved",
+          "refs": [
+            "arabency-homs-bakjur-and-mujahid-minaret-chronology",
+            "smithsonian-herzfeld-homs-maqtuma-inscription-in-photo-files",
+            "syrmh-oppenheim-homs-1899-maqtuma-built-setting"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-shrine-herzfeld-gn3802-building-state",
+      "title": "هيئة مبنى مقام خالد في السالب الزجاجي 3802",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تعيين سجل الصورة وما يمكن أن يثبته عن مراحل المبنى",
+      "scope": "جامع ومقام خالد بن الوليد بحمص في أرشيف هرتسفلد",
+      "summary": "يقيد سميثسونيان السالب الزجاجي GN.3802 بوصفه منظرًا لمبنى المقام في حالة تدهور، ويضع له مدى تأريخ أرشيفيًا بين ١٩٠٣ و١٩٣٠.",
+      "related": [
+        "khalid-mosque-sulayman-photo-northern-street-boundary",
+        "khalid-mosque-droubi-technical-roles-and-foundation-board",
+        "khalid-old-mosque-water-surface-figure06",
+        "homs-herzfeld-general-views-3067-3811-3812"
+      ],
+      "focus": "هل يقابل السالب 3802 تاريخ في دفتر جولة هرتسفلد أو في طبعة ورقية تحمل تعليقًا أدق؟",
+      "question": "khalid-shrine-herzfeld-gn3802-building-state-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "entry",
+          "title": "معرّف ثابت ووصف للحالة",
+          "text": "تربط بطاقة القيد الرقم GN.3802 بمقام خالد في حمص. وتقيد الحالة في عنوانها، وتضع التأريخ ضمن نطاق عمل هرتسفلد في المجموعة.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+          ]
+        },
+        {
+          "id": "phases",
+          "title": "القراءة مع نماذج مراحل جامع خالد",
+          "text": "تعرض دراسة النعسان صورًا ونماذج لتتابع الحرم والأروقة. ويمكن بتعيين زاوية السالب تمييز واجهة المقام والكتل المحيطة بالجامع.",
+          "grade": "single",
+          "refs": [
+            "icma-alnassan-khalid-mosque-restoration-figures-06-08",
+            "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تضييق مدى تاريخ السالب",
+          "text": "يحتاج تاريخ الالتقاط إلى رقم دفتر ميداني أو قيد شطر زجاجي متصل. وتبقى علاقة الصورة بتاريخ التكليف البلدي رهن هذا التعيين.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957",
+      "title": "دار البطريركية وأم الزنار في انتخاب يعقوب الثالث وتنصيبه سنة ١٩٥٧",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "تعيين موقع الاجتماع وموقع التنصيب ومصدر التاريخين",
+      "scope": "دار البطريركية وكنيسة أم الزنار في حمص",
+      "summary": "يذكر منشور يعقوب الثالث أن المجمع انعقد في دار البطريركية بحمص، وأن الانتخاب كان في ١٤ تشرين الأول ١٩٥٧، وتلاه التنصيب في أم الزنار في ٢٧ منه.",
+      "related": [
+        "syriac-patriarchal-seat-homs-1933-to-damascus-1959",
+        "ephrem-barsoum-1953-manuscript-and-published-works"
+      ],
+      "focus": "أين محضر المجمع في ١٤ تشرين الأول ١٩٥٧، وهل تحمل نسخة الدستور ترويسة تعين دار البطريركية في حمص؟",
+      "question": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "assembly",
+          "title": "دار البطريركية وموعد الاقتراع",
+          "text": "يعين المنشور دار البطريركية موضع الاجتماع. ويذكر وضع دستور للكنيسة خلال الاجتماع قبل انتخاب يعقوب في ١٤ تشرين الأول.",
+          "grade": "original",
+          "refs": [
+            "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation"
+          ]
+        },
+        {
+          "id": "installation",
+          "title": "تنصيب في الكاتدرائية وإبلاغ من القلاية",
+          "text": "يؤرخ المنشور التنصيب في كنيسة أم الزنار في ٢٧ تشرين الأول. وتثبت خاتمة المنشور تاريخ صدوره من القلاية البطريركية بحمص في ٢١ تشرين الثاني.",
+          "grade": "original",
+          "refs": [
+            "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation"
+          ]
+        },
+        {
+          "id": "location",
+          "title": "عناوين الدور والوثائق المرافقة",
+          "text": "يؤطر التاريخ الرسمي مرحلة المقر في حمص. وتحتاج معرفة عنوان الدار والطرق بين مواضع المراسم إلى ترويسة أو مخطط أو قيد حضور.",
+          "grade": "unresolved",
+          "refs": [
+            "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation",
+            "syrpatriarchate-homs-1933-damascus-1959-seat-history"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-wood-door-and-window-negatives-and-prints",
+      "title": "سالبا لوح الباب ولوح الشباك في سجل صور مقام خالد",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ربط أرقام السوالب بالمطبوعات ووصف القطعتين",
+      "scope": "أخشاب مقام خالد في مجموعة الصور التاريخية لإرنست هرتسفلد",
+      "summary": "تسمي بطاقتا السالبين 3722 و3797 لوح الباب ولوح تجديد الشباك. ويقرن فهرس المطبوعات كل صورة برقم السالب المقابل لها.",
+      "related": [
+        "khalid-mosque-baybars-664-wooden-inscriptions",
+        "khalid-shrine-ashraf-khalil-nasir-panels",
+        "khalid-old-mosque-painted-mihrab-wood-129-40"
+      ],
+      "focus": "ما أرقام جرد اللوحين الماديين اللذين تصفهما البطاقتان GN.3722 وGN.3797؟",
+      "question": "khalid-wood-door-and-window-negatives-and-prints-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "door",
+          "title": "رقم السالب وموضع العثور على لوح الباب",
+          "text": "تضع البطاقة اللوح الخشبي المكتوب عند باب المدخل وتثبته باسم المقام ورقم GN.3722. ويصف العش اللوح المقوّس في مسحه المقاس.",
+          "grade": "corroborated",
+          "refs": [
+            "smithsonian-herzfeld-gn3722-khalid-shrine-door-panel",
+            "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork"
+          ]
+        },
+        {
+          "id": "window",
+          "title": "رقم السالب وتقسيم صورة لوح الشباك",
+          "text": "تحفظ البطاقة رقم GN.3797 للقسمين العلوي والسفلي من لوحة الشباك. ويصل فهرس المطبوعات هذه الصورة بالسالب ذي الرقم نفسه.",
+          "grade": "corroborated",
+          "refs": [
+            "smithsonian-herzfeld-gn3797-khalid-shrine-restored-window-panel",
+            "smithsonian-herzfeld-wood-prints-36-37-homs-numbers"
+          ]
+        },
+        {
+          "id": "custody",
+          "title": "رقم حفظ الأصل المادي في سجل تالٍ",
+          "text": "تقيد الأرقام موضع الصور في الأرشيف. وتُطلب أرقام حفظ اللوحين الماديين وتواريخ النقل لتتبّع الأصلين منذ التصوير.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-gn3722-khalid-shrine-door-panel",
+            "smithsonian-herzfeld-gn3797-khalid-shrine-restored-window-panel",
+            "smithsonian-herzfeld-wood-prints-36-37-homs-numbers"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shafiq-and-mohamad-akhras-french-company-register-name-forms",
+      "title": "شفيق ومحمد الأخرس في عرض السجل التجاري لمؤسسة التمويل العربية",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "التثبت من صيغتي الاسم في قيد الشركة قبل ربطهما بملف الأسرة",
+      "scope": "عرض القيد الفرنسي لمؤسسة التمويل العربية المسجلة برقم 308 053 693",
+      "summary": "يورد العرض التجاري اسمَي Chafic وMohamad Akhras في قائمة واحدة. ويذكر دليل «البيان» شفيقًا وسامي في قيد مهني باسم المؤسسة. يُطلب أصل القيد لتفسير صيغتي شفيق ومحمد.",
+      "related": [
+        "sami-and-shafiq-akhras-afc-roles-2004-2011-2013",
+        "shafiq-akhras-1974-beirut-finance-corporation-reports",
+        "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair"
+      ],
+      "focus": "هل تسمي نسخة القيد الفرنسي أو قرار تعيين الممثل شفيقًا ومحمدًا بصيغتين لشخص واحد أو لشخصين؟",
+      "question": "shafiq-and-mohamad-akhras-french-company-register-name-forms-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "entries",
+          "title": "اسمَا شفيق ومحمد في عرض القائمة",
+          "text": "يرد الاسمان في العرض التجاري الفرنسي ضمن متولي الإدارة أو تمثيل المؤسسة. وتُحفظ تهجئة كل بند والرقم المشترك للشركة عند طلب أصل السجل.",
+          "grade": "single",
+          "refs": [
+            "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+            "pappers-chafic-akhras-afc-and-investment-finance-references"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "شفيق وسامي في دليل مهني آخر",
+          "text": "يورد دليل البيان شفيقًا وسامي في التعريف بمؤسسة التمويل العربية. ويثبت قيد الدليل حضور الاسمين بصيغتيهما في صفحة مستقلة مؤرخة.",
+          "grade": "original",
+          "refs": [
+            "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "الحاجة إلى صيغ الأسماء في التوكيل",
+          "text": "قد يعكس تعدد البنود تكرار قيد الشخص أو ورود أشخاص مختلفين. يفيد مستند التعيين أو التوكيل بالاسم الكامل في تحديد ما يطابق أيًا من قراءات الأسماء.",
+          "grade": "unresolved",
+          "refs": [
+            "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+            "pappers-chafic-akhras-afc-and-investment-finance-references"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair",
+      "title": "شفيق الأخرس بين مجموعة الاستثمار في بيروت ورئاسة مصرف في باريس",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "تمييز المواقع المؤسسية في خبرين مؤرخين عن شفيق الأخرس",
+      "scope": "بيروت في ١٩٧٤ وباريس في ١٩٨٨ في أرشيف لوموند",
+      "summary": "ينسب خبر ١٩٧٤ تأسيس مجموعة Investment Promotion إلى شفيق الأخرس. ويصفه خبر ١٩٨٨ رئيسًا لمصرف في باريس، ويعين شخصًا آخر لسنوات إدارته التنفيذية.",
+      "related": [
+        "shafiq-akhras-1974-beirut-finance-corporation-reports",
+        "shafiq-and-mohamad-akhras-french-company-register-name-forms"
+      ],
+      "focus": "أين محضر إنشاء مجموعة الاستثمار أو قرار تعيين شفيق الأخرس في رئاسة المصرف بباريس؟",
+      "question": "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "promotion",
+          "title": "مجموعة الاستثمار في خبر كانون الثاني ١٩٧٤",
+          "text": "يعد خبر المؤسسة البيروتية Investment Promotion Group ضمن الجهات المشاركة، وينسب تأسيسها إلى شفيق الأخرس قبل نشر الخبر بنحو سنتين.",
+          "grade": "original",
+          "refs": [
+            "lemonde-1974-chafic-akhras-investment-promotion-group"
+          ]
+        },
+        {
+          "id": "chair",
+          "title": "رئاسة مصرف في باريس في خبر تشرين الأول ١٩٨٨",
+          "text": "يذكر المصدر اسم Chafic Akhras في قيد الرئاسة، ويعين برونو موشيتو لإدارة المصرف في ١٩٨٣–١٩٨٧. تُقيد كل صفة باسم المؤسسة وفترة الخبر.",
+          "grade": "original",
+          "refs": [
+            "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman"
+          ]
+        },
+        {
+          "id": "sequence",
+          "title": "إثبات الاستمرارية بين المؤسسات",
+          "text": "يفيد تواتر صيغة الاسم في الصحيفة في البحث عن السجل. ويظل توثيق مدد التكليف وربطها بالمسيرة البيروتية محتاجًا إلى محاضر مجالس الإدارة أو قرار تعيين معاصر.",
+          "grade": "unresolved",
+          "refs": [
+            "lemonde-1974-chafic-akhras-investment-promotion-group",
+            "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman",
+            "pappers-afc-308053693-chafic-mohamad-akhras-register-display"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-underground-room-kaddan-and-passage-measurements",
+      "title": "حجرة أم الزنار الصخرية وقياسات ممرها في وصف الأبرشية",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "تقييد العلاقات والقياسات المعمارية في القبو تحت الكاتدرائية",
+      "scope": "الجهة الجنوبية الشرقية تحت كاتدرائية أم الزنار بحمص",
+      "summary": "تصف الأبرشية سلمًا وممرًا طوله نحو عشرة أمتار يوصلان إلى قاعة منحوتة في حجر الكدّان، ويبلغ قطرها في وصف الأبرشية خمسة عشر مترًا.",
+      "related": [
+        "umm-al-zunnar-volume-bell-dome-and-basalt-floor",
+        "umm-al-zunnar-well-altar-side-black-stone"
+      ],
+      "focus": "أين مخطط المقطع الذي يعين درجات الممر وقطر قاعة الكدّان تحت أم الزنار؟",
+      "question": "umm-al-zunnar-underground-room-kaddan-and-passage-measurements-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "entry",
+          "title": "السلم ومحور الممر تحت الكنيسة",
+          "text": "يضع التعريف الحجرة تحت القسم الجنوبي الشرقي من الكاتدرائية، ويصف درجًا يعقبه ممر يبلغ طوله نحو ١٠ أمتار وعلوه نحو مترين وعرضه ٨٠ سنتيمترًا.",
+          "grade": "single",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration"
+          ]
+        },
+        {
+          "id": "room",
+          "title": "قاعة منحوتة في حجر الكدّان",
+          "text": "ينسب الوصف مادة القاعة إلى حجر الكدّان ويذكر قطرًا مقداره ١٥ مترًا. ويظل المخطط الميداني لازمًا لتعيين كيفية أخذ القطر وشكل المحيط.",
+          "grade": "single",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration"
+          ]
+        },
+        {
+          "id": "layers",
+          "title": "العلاقة بين السقف الصخري وأرضية الكاتدرائية",
+          "text": "تسمح مقابلة المقطع بقيد رصف الكنيسة سنة ١٩٠٤ بتعيين طبقات البناء. ويُطلب مسح يحدد نقطة اتصال الممر بالحجرة وعلوها تحت بلاط الصحن.",
+          "grade": "unresolved",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+            "almayadeen-zakkour-umm-zunnar-building-bell-pavement-1852-1904"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements",
+      "title": "الجرن البركاني وقرص النحاس في سجل لقى مذبح أم الزنار",
+      "axis": "archaeology",
+      "also": [],
+      "period": "modern",
+      "topic": "توثيق قياسات العناصر التي عُثر عليها في تجويف المذبح",
+      "scope": "مائدة التقديس في أم الزنار ومعاينة تموز ١٩٥٣",
+      "summary": "يصف فهرس الأبرشية جرنًا من الحجر البركاني ارتفاعه ١٢ سم وقرصًا نحاسيًا قطره ١٥ سم. ويضعهما منشور البطريركية ضمن سياق معاينة المذبح.",
+      "related": [
+        "umm-al-zunnar-1953-discovery-and-antiquities-report",
+        "umm-al-zunnar-well-altar-side-black-stone",
+        "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation"
+      ],
+      "focus": "هل توجد أرقام جرد وصور مقيّسة للجرن البركاني وقرص النحاس في ملحق تقرير الآثار لعام ١٩٥٣؟",
+      "question": "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "basin",
+          "title": "قاعدة الجرن وفوهته وتجويفه",
+          "text": "يسجل الوصف ارتفاعًا قدره ١٢ سم، وقياسًا قدره ٢٤ سم للجانب العلوي و٢٩ سم للقاعدة. ويعطي قطرًا تقريبيًا قدره ١٦ سم للتجويف البيضوي.",
+          "grade": "single",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration"
+          ]
+        },
+        {
+          "id": "disc",
+          "title": "القرص والوعاء الداخلي في سجل القطع",
+          "text": "يصف الفهرس القرص النحاسي بقطر ١٥ سم وزخرفة دائرية، ويورد وعاءً معدنيًا مؤكسدًا داخل الجرن. ويعرض المنشور الكنسي ترتيب القطع في رواية الفتح.",
+          "grade": "corroborated",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+            "dss-umm-zunnar-1959-encyclical-april-july-and-august"
+          ]
+        },
+        {
+          "id": "handling",
+          "title": "أرقام الجرد وتواريخ المعالجة",
+          "text": "يساعد رقم مستقل لكل قطعة في تتبع مكان العرض والحفظ. ويحتاج تأريخ الجرن إلى مقابلة أصل تقرير الآثار وسجل المعاينة العيانية.",
+          "grade": "unresolved",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+            "dss-umm-zunnar-1959-encyclical-april-july-and-august"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation",
+      "title": "رقيم أم الزنار الكرشوني وقياساته في بطاقة الأبرشية",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تمييز تاريخ العمل الإنشائي والكتابة عن تأريخ الكنيسة في متن الرقيم",
+      "scope": "الرقيم الحجري المستخرج من مذبح كنيسة أم الزنار",
+      "summary": "تقيس بطاقة الأبرشية الرقيم ٤٦ × ٤٤ × ٢ سم وتصف الكتابة الكرشونية. وتقرأ فيه سنة التجديد ١٨٥٢ وخبرًا عن تأسيس أقدم.",
+      "related": [
+        "homs-umm-zunnar-1852-1953-records",
+        "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements"
+      ],
+      "focus": "أين صورة رقيم أم الزنار الكرشوني بوضوح يتيح قراءة سنته ومواضع الأسماء؟",
+      "question": "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "object",
+          "title": "الحجر والقياسات الثلاثة",
+          "text": "يعطي فهرس الأبرشية طولًا قدره ٤٦ سم وعرضًا قدره ٤٤ سم وسماكة مقدارها سنتيمتران. ويسمي الكرشونية في وصف الكتابة.",
+          "grade": "single",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "تجديد ١٨٥٢ والخبر المنقول في اللوح",
+          "text": "تضع البطاقة سنة ١٨٥٢ في سياق التجديد في عهد المطران يوليوس بطرس وتذكر أسماء مواضع المتبرعين. وتقيد رقم ٥٩ في الخبر الذي يورده النص عن بناء أقدم.",
+          "grade": "single",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "مقابلة الرسم الأصلي بالقيد الرقمي",
+          "text": "تُطلب صورة للسطح الكامل تظهر ترتيب الأسطر وتخطيط الأرقام، وتُقابل بالمنشور الكنسي وأصل التقرير المؤرخ في آب ١٩٥٣.",
+          "grade": "unresolved",
+          "refs": [
+            "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+            "dss-umm-zunnar-1959-encyclical-april-july-and-august"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuri-homs-herzfeld-inscribed-column-3718-3302-3303",
+      "title": "العمود المنقوش في الجامع النوري بثلاث لقطات لهرتسفلد",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "تعيين المطبوعات التي تتصل بالعنصر نفسه قبل قراءة الكتابة",
+      "scope": "الجامع الكبير في حمص في سجل أوراق هرتسفلد",
+      "summary": "يصف الفهرس المطبوعة ١٦ بالعمود المنقوش ويصلها بالسالب 3718. ويثبت للمطبوعتين اللاحقتين لقطتين أخريين مرتبطتين بالعمود نفسه.",
+      "related": [
+        "nuri-homs-courtyard-sigma-marble-reused-as-mihrab",
+        "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726",
+        "nuri-homs-herzfeld-capital-5128-5131-two-views"
+      ],
+      "focus": "أين يقع العمود المصور بالأرقام 3718 و3302 و3303 في مخطط النوري، وما نص كتابته؟",
+      "question": "nuri-homs-herzfeld-inscribed-column-3718-3302-3303-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "sequence",
+          "title": "مواضع اللقطات في دليل المطبوعات",
+          "text": "يربط الفهرس المطبوعة ١٦ بالسالب 3718، ويصل المطبوعة ١٧ بالسالب 3302 والمطبوعة ١٨ بالسالب 3303. وتُحفظ معرّفات كل لقطة ضمن مجموعة واحدة.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives"
+          ]
+        },
+        {
+          "id": "label",
+          "title": "تعيين موضوع الكتابة من الصور",
+          "text": "يفرد الفهرس موضوعًا بعنوان «نقش» قبيل قيد العمود، ويحفظ له السالب 3719. تفيد العناوين في المضاهاة الأولية وتحتاج حدود التطابق إلى معاينة موضع النقش على الصورة.",
+          "grade": "single",
+          "refs": [
+            "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "تعريف موضع العمود داخل النوري",
+          "text": "تطلب قراءة الخط وتعيين العمود في قاعة الصلاة أو الصحن صورًا تربط جوانبه بخرائط الحرم. ويمكن عندئذ وصل القيد بمسار انتقال الحجر إلى الجامع.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nuri-homs-herzfeld-capital-5128-5131-two-views",
+      "title": "تاج عمود الجامع الكبير في سالبَي هرتسفلد 5128 و5131",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "ربط وجهي التاج بمعرّفي الصورة قبل تأريخ إعادة وضعه",
+      "scope": "الجامع الكبير في حمص، قيدا المطبوعة 29–3 والمطبوعة 29–4",
+      "summary": "يفرد فهرس هرتسفلد صورتين لتاج قديم في الجامع الكبير بحمص. ويصل الأولى بالسالب 5128 والثانية بالسالب 5131.",
+      "related": [
+        "nuri-homs-herzfeld-inscribed-column-3718-3302-3303",
+        "nuri-homs-west-side-market-expansion-photo-1950s"
+      ],
+      "focus": "هل تظهر حواف التاج المصور بالسالبين 5128 و5131 في صور الجامع القابلة للتأريخ؟",
+      "question": "nuri-homs-herzfeld-capital-5128-5131-two-views-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "first",
+          "title": "العنوان في قيد 29–3",
+          "text": "يحدد القيد الجامع الكبير بحمص ويسمي الموضوع تاج عمود قديمًا. ويحفظ رقم السالب 5128 لتعيين الصورة وتحميل نسختها عند إتاحتها.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-herzfeld-hims-nuri-antique-capital-5128-5131"
+          ]
+        },
+        {
+          "id": "facing",
+          "title": "زاوية ثانية في قيد 29–4",
+          "text": "يصف الفهرس المطبوعة التالية بأنها منظر آخر للعنصر السابق ويربطها بالسالب 5131. ويفيد تثبيت التسلسل في مطابقة الزخرفة والحواف.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-herzfeld-hims-nuri-antique-capital-5128-5131"
+          ]
+        },
+        {
+          "id": "provenance",
+          "title": "تاريخ إعادة استعمال التاج",
+          "text": "يحتاج تعيين موقع التاج النهائي إلى صورة تربطه بقائم أو جدار من الحرم. ويحتاج التأريخ إلى مطابقة الناحية المعمارية التي حملته قبل الترميم وبعده.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-hims-nuri-antique-capital-5128-5131",
+            "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-old-mosque-painted-mihrab-wood-129-40",
+      "title": "لوح محراب جامع خالد القديم بقياس ١٢٩ × ٤٠ سم",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "تسجيل قطعة محراب مصوّرة ونقلها وقت تغيير المبنى",
+      "scope": "أخشاب جامع خالد القديمة في مسح أبي الفرج العش",
+      "summary": "يقيس العش قطعة خشبية ملونة كانت مثبتة على محراب الجامع القديم، ويصف كتابة ثلث في ثلاثة أسطر عليها.",
+      "related": [
+        "khalid-shrine-ashraf-khalil-nasir-panels",
+        "khalid-wood-door-and-window-negatives-and-prints"
+      ],
+      "focus": "أين قيد حفظ لوح محراب جامع خالد الذي نشره العش في اللوحة الثانية، الصورة ٥؟",
+      "question": "khalid-old-mosque-painted-mihrab-wood-129-40-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "shape",
+          "title": "شكل اللوح وأبعاده وعدد أسطره",
+          "text": "يصف العش لوحًا مستطيلًا بطول ١٢٩ سم وعرض ٤٠ سم، ويعين موضعه القديم في المحراب ويقيد كتابته في ثلاثة أسطر.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork"
+          ]
+        },
+        {
+          "id": "move",
+          "title": "نقل القطعة مع أخشاب الجامع",
+          "text": "يسجل البحث نقل اللوح وحفظه مع الأخشاب أثناء عمارة الجامع اللاحق. وتتيح صور المجموعة تمييز رسم القطعة بحسب القياس والنقش.",
+          "grade": "single",
+          "refs": [
+            "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork"
+          ]
+        },
+        {
+          "id": "provenance",
+          "title": "قيد الإيداع ومعبر النقل",
+          "text": "يظل تاريخ النقل الدقيق بحاجة إلى دفتر إيداع يعيّن الموضع السابق والموضع اللاحق، أو صورة للمحراب تبين كيفية تثبيت اللوح.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork",
+            "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-dervishiyya-waterwheel-herzfeld-5125-5126",
+      "title": "ناعورة الدرويشية وقرينتها المجهولة في سوالب هرتسفلد",
+      "axis": "water",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تمييز المشهد المسمى من قرينه لإعادة اختبار طريق ماء الجامع",
+      "scope": "حمص بين موضع الدرويشية ومجرى الساقية التاريخي",
+      "summary": "يسمي الفهرس ناعورة عند الدرويشية في السالب 5126 ويقيد ناعورة أخرى في السالب 5125 من غير تعيين موضعها في عنوان الصورة.",
+      "related": [
+        "homs-bab-suq-noria-water-route",
+        "nuri-homs-ibn-battuta-pool-and-well-records"
+      ],
+      "focus": "ما موضع الناعورة المصورة بالسالب 5125، وأين يتصل موضع الدرويشية بمجرى ماء حمص؟",
+      "question": "homs-dervishiyya-waterwheel-herzfeld-5125-5126-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "labels",
+          "title": "تعيين الدرويشية في السالب 5126",
+          "text": "يضع الفهرس اسم الدرويشية على المطبوعة 30–3، ويربطها بالسالب 5126. ويسمي المطبوعة 30–2 ناعورة بحمص ويحفظ للسالب رقم 5125.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-herzfeld-hims-waterwheels-darvishiyya-prints-30"
+          ]
+        },
+        {
+          "id": "path",
+          "title": "مقابلة الصورة بأخبار مجرى المدينة",
+          "text": "تذكر رواية ناعورة حمص طريق الماء عند باب السوق. ويتيح شاهد الدرويشية طلب خريطة تتم عليها مقابلة الموضعين ومسار الماء داخل البلدة.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-hims-waterwheels-darvishiyya-prints-30",
+            "ouruba-homs-noria-route-bab-suq"
+          ]
+        },
+        {
+          "id": "test",
+          "title": "الاتصال المائي في الخريطة والسجل",
+          "text": "يحتاج إثبات الالتقاء بين الطريقين إلى خريطة للمناسيب أو قيد يذكر مصدر الماء والمواضع التي يبلغها. ويساعد تطابق زوايا الصور في الحد من الخلط بين المشهدين.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-hims-waterwheels-darvishiyya-prints-30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
+      "title": "ناظم باشا وبرقية يلدز في مشروع جامع خالد وإشراف الدروبي",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تعيين دور الوالي في الإحالة السلطانية وزمن الإشراف البلدي",
+      "scope": "ولاية سورية وبلدية حمص في طورين من إطلاق أعمال جامع خالد",
+      "summary": "تنسب ترجمة خالد الأتاسي إلى حسين ناظم باشا برقية من أيار ١٩٠٣ استتبعت قرارًا بشأن التجديد. وتقيد إشراف عبد الحميد الدروبي في حدود ١٩٠٥.",
+      "related": [
+        "khalid-mosque-works-panel",
+        "khalid-mosque-droubi-technical-roles-and-foundation-board",
+        "khalid-mosque-1882-wall-repair-and-hussein-shaykh-zayn"
+      ],
+      "focus": "ما رقم برقية ناظم باشا سنة ١٩٠٣ وإحالة تسلم عبد الحميد الدروبي الإشراف؟",
+      "question": "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "telegram",
+          "title": "تاريخ مرور الوالي ومراجعة قصر يلدز",
+          "text": "يضع الخبر المرور بحمص في أيار ١٩٠٣، وينسب إلى الوالي عرض حالة المبنى وطلب إرادة بالبناء. وتربط قراءة أخرى اسم ناظم بمرحلة إعادة عمارة الحرم.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+            "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect"
+          ]
+        },
+        {
+          "id": "oversight",
+          "title": "الإشراف البلدي بعد تشكيل الهيئة",
+          "text": "تورد ترجمة خالد خبر الهيئة وتكريم أعضائها في حزيران ١٩٠٣. وتضع تسلم عبد الحميد الدروبي الإشراف في حدود سنة ١٩٠٥، خلال دورة يسميها المعجم دورة البلدية الثانية.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+            "abdulhamid-droubi-lexicon"
+          ]
+        },
+        {
+          "id": "appointments",
+          "title": "ضبط الولاية من أخبار التعيين",
+          "text": "يسمي خبر الوصول إلى دمشق حسين ناظم باشا واليًا أواخر ١٩٠٨. ويطلب ملف تكليف الجامع لتعيين رقم البرقية والإرادة واختصاص كل موقّع.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+            "syrmh-nazim-pasha-syria-governor-arrival-december-1908"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-shrine-faram-endowment-and-rcea-4593-marble",
+      "title": "وقف قرية فرعم على مقام خالد ونقش الرخام رقم 4593",
+      "axis": "administration",
+      "also": [],
+      "period": "medieval",
+      "topic": "ربط نص الوقف بإحالة اللوح الرخامي وقيد القرية",
+      "scope": "مقام خالد بحمص وقرية فرعم في توثيق وقفيات بيبرس",
+      "summary": "تربط آن ترواديك ريع قرية فرعم قرب صفد بمقام خالد في حمص، وتذكر لوحًا رخاميًا مؤرخًا في ربيع الأول ٦٦٦هـ في المدونة النقشية.",
+      "related": [
+        "khalid-mosque-baybars-664-wooden-inscriptions",
+        "khalid-mosque-building-funding-sulayman-and-foundation"
+      ],
+      "focus": "أين صورة لوح الوقف رقم 4593، وهل تسمي قراءته متولي الوقف أو حدود ريع فرعم؟",
+      "question": "khalid-shrine-faram-endowment-and-rcea-4593-marble-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "asset",
+          "title": "موضع فرعم وجهة تخصيصها",
+          "text": "تضع الدراسة القرية شمال شرقي صفد وتقيد ريعها لمقام حمص. وتحيل في وصف القرار إلى ابن عبد الظاهر، وفي تعيين موضع القرية إلى خريطة دوسو.",
+          "grade": "single",
+          "refs": [
+            "troadec-hims-baybars-faram-waqf-rcea-4593"
+          ]
+        },
+        {
+          "id": "tablet",
+          "title": "رقم اللوح وتاريخ تحريره",
+          "text": "تؤرخ الدراسة لوح الرخام في ربيع الأول ٦٦٦هـ وتعين رقم 4593. وتورد في هامش تالٍ رقمَي الكتابتين الخشبيتين اللتين تؤرخان لطور سنة ٦٦٤هـ.",
+          "grade": "single",
+          "refs": [
+            "troadec-hims-baybars-faram-waqf-rcea-4593",
+            "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork"
+          ]
+        },
+        {
+          "id": "administration",
+          "title": "مسار تسجيل الغلة بأصل الوقفية",
+          "text": "يتطلب تعيين يد المتولي وحدود القرية وأوجه الصرف قراءة مدونة النقوش ووثيقة وقف أصلية أو صورة متاحة منها.",
+          "grade": "unresolved",
+          "refs": [
+            "troadec-hims-baybars-faram-waqf-rcea-4593"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-old-mosque-water-surface-figure06",
+      "title": "سطح الماء في صورة صحن جامع خالد قبل العمارة العثمانية",
+      "axis": "water",
+      "also": [],
+      "period": "medieval",
+      "topic": "تحديد موضع السطح العاكس في صورة المبنى القديم قبل تعيين وظيفة الحوض",
+      "scope": "صحن المبنى الأقدم لمقام خالد في الشكل ٠٦ من دراسة النعسان",
+      "summary": "تظهر صورة المبنى القديم المنشورة عند النعسان سطحًا عاكسًا منخفض الحافة قبالة الرواق. يساعد شكل الحافة وانعكاس الأقواس في البحث عن منشأة الماء.",
+      "related": [
+        "khalid-shrine-herzfeld-gn3802-building-state",
+        "nuri-homs-ibn-battuta-pool-and-well-records"
+      ],
+      "focus": "هل وصف دليل عمارة جامع خالد القديم وظيفة الحوض الظاهر في صورة الشكل ٠٦؟",
+      "question": "khalid-old-mosque-water-surface-figure06-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "surface",
+          "title": "الحافة والانعكاس في قيد الصورة",
+          "text": "يعنون التعليق الصورة بجامع خالد المملوكي ويعزوها إلى وزارة الأوقاف السورية. يظهر أمام الرواق حيز أفقي ينعكس عليه جانب من المبنى.",
+          "grade": "original",
+          "refs": [
+            "icma-alnassan-khalid-pre-ottoman-courtyard-water-surface-figure06"
+          ]
+        },
+        {
+          "id": "extent",
+          "title": "حدود الحوض المحتملة",
+          "text": "يتيح تكبير الصورة اختبار استمرار الحافة الحجرية. ويحتاج تعيين الحيز ميضأةً أو منشأة أخرى إلى وصف أرشيفي يذكر وظيفته أو مخطط أرضية.",
+          "grade": "unresolved",
+          "refs": [
+            "icma-alnassan-khalid-pre-ottoman-courtyard-water-surface-figure06"
+          ]
+        },
+        {
+          "id": "continuity",
+          "title": "شبكة الماء قبل توسعة الحرم",
+          "text": "تمهد المقابلة بين الصورة ومخطط الموقع الحديث للبحث عن نقطة دخول الماء ومخرجه. وتتبع الاستمرارية يتطلب خريطة سابقة لتغيير الصحن.",
+          "grade": "unresolved",
+          "refs": [
+            "icma-alnassan-khalid-pre-ottoman-courtyard-water-surface-figure06",
+            "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
+      "title": "القوّافة والخيوط في سوق النوري المسقوف بحمص",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "ترتيب الشواهد على تغير أصناف التجارة في السوق الملاصق للجامع",
+      "scope": "السوق النوري المعروف بالقوافة والسلحفة عند باب الجامع الجنوبي",
+      "summary": "تنسب رواية محلية تسمية القوافة إلى صناعة الأحذية الحمراء. ويرصد تقرير أحدث بيع الخيوط والشالات ولوازم الخياطة في السوق نفسه.",
+      "related": [
+        "homs-nuri-souk-2001-covered-section",
+        "nuri-entrance-market",
+        "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses"
+      ],
+      "focus": "هل تحدد دفاتر رخص سوق النوري عدد محلات صناعة الأحذية والخياطة في سنوات قابلة للمقارنة؟",
+      "question": "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "shoes",
+          "title": "القوافة وصناعة الصرامي الحمراء",
+          "text": "يصل وصف السوق اسم القوافة بالحرفيين الذين صنعوا الأحذية الحمراء في دكاكينه. ويحفظ اسم السلحفة لهيئة سقفه.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving"
+          ]
+        },
+        {
+          "id": "notions",
+          "title": "أصناف معروضة في شهادة تاجر",
+          "text": "يسجل التقرير الحديث خيوطًا وكُلَفًا ودبابيس وشالات في متجر مجاور للجامع. وهو وصف لمحل شوهد في وقت التقرير.",
+          "grade": "original",
+          "refs": [
+            "alkhabar-homs-nuri-sulhafah-textile-trader-interview"
+          ]
+        },
+        {
+          "id": "paving",
+          "title": "رصف ممر العمل في عهد عبد الحميد الدروبي",
+          "text": "ينسب وصف السوق استبدال الكتل الحجرية الخشنة ببلاط مشذب إلى زمن عبد الحميد الدروبي. توثق الأوصاف موضع الادعاء، ويعين تاريخ العمل ورقم المشروع محضر البلدية.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving"
+          ]
+        },
+        {
+          "id": "change",
+          "title": "قوائم الدكاكين لتأريخ تغير الحرف",
+          "text": "يُستفاد من سجل رخص الحرفة والعقود في عدّ محلات الأحذية والخياطة ومقابلة أزمنة ظهورها، مع ضبط حدود كل سوق مسقوف.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+            "alkhabar-homs-nuri-sulhafah-textile-trader-interview"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-mosque-courtyard-assembly-1910-1942-phases",
+      "title": "تكوّن صحن جامع خالد وأروقته في ستة تصورات معمارية",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "ترتيب توسع المجموعة بين الحرم والصحن والرواق ضمن حدود البناء",
+      "scope": "محيط حرم جامع خالد بين ١٩١٠ وما بعد ١٩٤٢",
+      "summary": "يعرض الشكل ٠٨ ستة تصورات تبدأ بحرم قائم سنة ١٩١٠ وتنتهي بصورة المرحلة في ٢٠١٨. وتظهر الأروقة المحيطة بالصحن في التصور المعنون ١٩٤٢.",
+      "related": [
+        "khalid-mosque-sulayman-photo-northern-street-boundary",
+        "khalid-mosque-droubi-technical-roles-and-foundation-board"
+      ],
+      "focus": "ما المخطط الأقدم الذي يبين متى أُحيط صحن جامع خالد بأروقته والمداخل التي فُتحت فيه؟",
+      "question": "khalid-mosque-courtyard-assembly-1910-1942-phases-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "scale",
+          "title": "امتداد المباني بمحاذاة الحرم",
+          "text": "تظهر رسوم ١٩١٠ و١٩١٢ و١٩٢٠ إضافات متتابعة إلى كتلة الحرم. وفي تصور ١٩٢٦ يتضح نطاق الساحة أمامه.",
+          "grade": "original",
+          "refs": [
+            "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases"
+          ]
+        },
+        {
+          "id": "riwaq",
+          "title": "الأروقة المؤطرة للصحن",
+          "text": "يعرض الرسم المؤرخ ١٩٤٢ أروقة تحيط بالساحة. ويضع جدول المقال استكمال الملحقات في صف ١٩٤٣. يترك القيد لكل منهما وصف العملية التي يذكرها.",
+          "grade": "single",
+          "refs": [
+            "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases"
+          ]
+        },
+        {
+          "id": "facade",
+          "title": "صورة الواجهة والمدخل المجاور للرواق",
+          "text": "تظهر صورة دوسمان المدخل الأخضر في طرف الواجهة وإلى جانبه بعض أقواس الرواق. يسجل الفهرس اختلاف سنة الكاميرا عن السنة التي يذكرها المصور.",
+          "grade": "original",
+          "refs": [
+            "commons-dosseman-khalid-mosque-facade-3073"
+          ]
+        },
+        {
+          "id": "proof",
+          "title": "مقابلة تصورات الباحث بحدود العقار",
+          "text": "يُطلب مخطط ملكية مؤرخ وصورة ترسم اتصال الرواق بالشارع. ويمكن حينئذ ضبط ممرات الدخول في كل طور مبني.",
+          "grade": "unresolved",
+          "refs": [
+            "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases",
+            "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels",
+      "title": "بستان الديوان والحميدية في عناوين أم الزنار ومباني الأبرشية",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "ضبط مستوى الحي والمنطقة والشارع في العناوين قبل وصل المعالم",
+      "scope": "محيط أم الزنار والحميدية في البلدة القديمة بحمص",
+      "summary": "يعين خبر محلي أم الزنار في بستان الديوان بمنطقة الحميدية، ويورد تعريف الأبرشية عنوانًا لمركزها في شارع الحميدية عند مبنى النادي السرياني.",
+      "related": [
+        "umm-al-zunnar-2022-shrine-next-to-cathedral-plan",
+        "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation"
+      ],
+      "focus": "هل يبين مخطط البلدة القديمة حدود بستان الديوان والحميدية وربطهما بشارع النادي؟",
+      "question": "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "church",
+          "title": "بستان الديوان في وصف موضع الكنيسة",
+          "text": "يحدد الخبر بستان الديوان موضعًا للكنيسة ويذكر الحميدية نطاقًا أوسع بحسب صياغته. وتحفظ بطاقة المكان الاسمين مع مصدرهما.",
+          "grade": "single",
+          "refs": [
+            "enabbaladi-umm-zunnar-bustan-aldiwan-hamidiyah-address"
+          ]
+        },
+        {
+          "id": "street",
+          "title": "عنوان مركز الأبرشية في شارع الحميدية",
+          "text": "يعين تعريف الأبرشية مركزًا تابعًا لها في بناء النادي السرياني على شارع الحميدية. تُسجل تسمية الشارع في موضعها الخاص.",
+          "grade": "original",
+          "refs": [
+            "syrhoms-archdiocese-hamidiyah-club-building-address"
+          ]
+        },
+        {
+          "id": "plaque",
+          "title": "لوحة المدخل وتجديد سنة ١٩٦٦",
+          "text": "تظهر في صورة دوسمان لوحة عند المدخل تعرّف أم الزنار بالعربية والسريانية والفرنسية. ويسجل جانبا اللوحة تجديد سنة ١٩٦٦. ويبقى تعيين نطاق العمل رهن دفتر الترميم.",
+          "grade": "original",
+          "refs": [
+            "commons-dosseman-umm-zunnar-1966-renewal-plaque-3154"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "الحاجة إلى حدود البلدية ومسميات الأزقة",
+          "text": "يفيد المخطط البلدي في تعيين خطوط التماس بين التسميات، وإعادة رسم طريق المشاة بين الكاتدرائية والمباني التابعة للأبرشية.",
+          "grade": "unresolved",
+          "refs": [
+            "enabbaladi-umm-zunnar-bustan-aldiwan-hamidiyah-address",
+            "syrhoms-archdiocese-hamidiyah-club-building-address"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses",
+      "title": "الزرابلية والفاخورة في ذاكرة مقاهي السوق النوري",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "حفظ اسمَي مقهيين وموضعهما النسبي لتتبع الاستعمال الاجتماعي للسوق",
+      "scope": "سوق النوري أمام باب الجامع الجنوبي بحسب الوصف المنشور",
+      "summary": "تسمي رواية عن أسواق حمص مقهيَي الزرابلية والفاخورة بين محال السوق النوري الكبيرة. وتذكر في وصف السوق دور الحرفيين وجوار باب الجامع الجنوبي.",
+      "related": [
+        "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
+        "nuri-homs-west-side-market-expansion-photo-1950s"
+      ],
+      "focus": "ما أرقام محلي الزرابلية والفاخورة في سوق النوري، وهل تظهر لافتتاهما في صورة قديمة؟",
+      "question": "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "names",
+          "title": "موضع الاسمين داخل وصف السوق",
+          "text": "يورد تقرير تاريخ السوق مقهيَي الزرابلية والفاخورة بوصفهما مثالين على شغل المحال الكبيرة. ويحفظ الرسم المنشور للاسمين.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving"
+          ]
+        },
+        {
+          "id": "approach",
+          "title": "اللقاء عند الصلة بين السوق والجامع",
+          "text": "يعيّن التقرير السوق بجوار الباب الجنوبي ويذكر حرف القوافة بين مستخدمي المحال. ويُطلب شاهد يجمع اسم المقهى بوقت العمل ومن كانوا يرتادونه.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "دلائل تحسم تاريخ تبدل الوظيفة",
+          "text": "قد تعين الرخص القديمة عنوان كل مقهى واسم صاحب الرخصة. وتقابل صور السوق المؤرخة بذلك العنوان قبل إسناد المبنى الظاهر إلى المقهى.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+            "alkhabar-homs-nuri-sulhafah-textile-trader-interview"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-mosque-1882-wall-repair-and-hussein-shaykh-zayn",
+      "title": "ترميم جدار جامع خالد في ١٨٨٢ ومتولي الوقف حسين الشيخ زين",
+      "axis": "services",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تعيين عمل الصيانة السابق للتجديد الشامل ومرجع رواية إصلاح الجدار",
+      "scope": "جامع خالد قبل مشروع الإعمار العثماني المتأخر",
+      "summary": "تنسب ترجمة خالد الأتاسي عمل ترميم سنة ١٨٨٢ إلى عهد القائمقام إحسان بك وبمسعى المتولي حسين الشيخ زين. وتورد إعادة بناء أحد الجدران بعد خلل في أساسه.",
+      "related": [
+        "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
+        "khalid-mosque-2018-conservation-site-and-photos"
+      ],
+      "focus": "هل بقي محضر يعين جدار جامع خالد الذي أعيد بناؤه وأساسه وموعد تنفيذ الإصلاح؟",
+      "question": "khalid-mosque-1882-wall-repair-and-hussein-shaykh-zayn-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "repair",
+          "title": "المتولي وأعمال ١٨٨٢ في خبر الترميم",
+          "text": "تسمي الترجمة حسين الشيخ زين ضمن القيمين على الشروع بالعمل في عهد القائمقام إحسان. وتضع العمل ضمن أعمال متفرقة سبقت المشروع الأكبر.",
+          "grade": "single",
+          "refs": [
+            "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905"
+          ]
+        },
+        {
+          "id": "wall",
+          "title": "إعادة الجدار في سياق فحص الأساس",
+          "text": "تسند القراءة إلى الإدارة إعادة جدار رئيسي لخلل في الأساس. ويذكر الجدول المعماري أمر إصلاح الحرم في صف ١٢٩٩هـ ويطبع أمامه ١٨٨١م.",
+          "grade": "single",
+          "refs": [
+            "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+            "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases"
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "الأمر والتنفيذ والمحضر الفني",
+          "text": "يحتاج ضبط زمن كل خطوة إلى تاريخ أمر الإصلاح ومحضر مباشرة العمل وإعادة الجدار. ويُطلب ما يعين الجهة ومقدار العمل دون تعميم الخبر على جميع الحرم.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+            "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-herzfeld-general-views-3067-3811-3812",
+      "title": "ثلاثة مناظر عامة لحمص في مطبوعات هرتسفلد",
+      "axis": "memory",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ربط المناظر العامة بأصولها قبل تعيين زاوية التصوير وتاريخها",
+      "scope": "حمص في دليل الصور التاريخية لمعهد سميثسونيان",
+      "summary": "يحفظ فهرس هرتسفلد ثلاثة قيود تحمل عنوان المنظر العام لحمص ويصلها بالسوالب 3067 و3811 و3812، مع إحالة إلى منظر آخر في 3812a.",
+      "related": [
+        "khalid-shrine-herzfeld-gn3802-building-state",
+        "homs-matson-02147-mosque-and-distant-citadel-view"
+      ],
+      "focus": "هل تحمل مطبوعات مناظر حمص ١١ و٢١ و٢٢ أسماء الأماكن أو يوم التصوير على ظهرها؟",
+      "question": "homs-herzfeld-general-views-3067-3811-3812-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "index",
+          "title": "المطبوعات ١١ و٢١ و٢٢",
+          "text": "يربط الدليل كل منظر برقم سالب مختلف ويضيف في عنوان المطبوعة الأخيرة منظرًا آخر في السالب 3812a. ويعطي هذا التسلسل نقطة انطلاق للمقابلة.",
+          "grade": "original",
+          "refs": [
+            "smithsonian-herzfeld-hims-general-views-neg3067-3811-3812"
+          ]
+        },
+        {
+          "id": "skyline",
+          "title": "علامات الأفق في صور قابلة للمضاهاة",
+          "text": "تساعد صور القلعة والمآذن في تعيين الاتجاه عند العثور على اللقطات. ويحتاج فصل كل منظر إلى مطابقة شكل الأبنية وخط الجبال في أكثر من مصدر.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-hims-general-views-neg3067-3811-3812",
+            "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "تضييق مدى تاريخ التصوير",
+          "text": "تُطلب التعليقات على ظهر المطبوعات وأوراق تصنيف السوالب. وقد تُثبت رقم الرحلة أو موضع المصوّر وتعين ما يربط هذه الصور بغيرها.",
+          "grade": "unresolved",
+          "refs": [
+            "smithsonian-herzfeld-hims-general-views-neg3067-3811-3812"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "khalid-homs-square-memorial-figure10-image-dates",
+      "title": "نصب ساحة جامع خالد في صورة دراسة النعسان وتأريخها",
+      "axis": "memory",
+      "also": [],
+      "period": "recent",
+      "topic": "تعيين آلة التذكر في الساحة والفرق بين التاريخين في تعليق صورتها",
+      "scope": "النصب التذكاري في ساحة جامع خالد بن الوليد بحمص",
+      "summary": "يعرض الشكل ١٠ وجه النصب المكتوب في ساحة الجامع. ويورد التعليق ٢٠١٥ عند الصورة وإحالة مؤرخة بسنة ٢٠٠٩ في سطر المصدر.",
+      "related": [
+        "khalid-mosque-sibaai-cemetery-public-garden-decision",
+        "khalid-mosque-syria-postage-1957-and-1968"
+      ],
+      "focus": "أين قرار إقامة النصب وأصل الصورة المنشورة في الشكل ١٠؟",
+      "question": "khalid-homs-square-memorial-figure10-image-dates-evidence",
+      "batch": 13,
+      "edition": 36,
+      "sections": [
+        {
+          "id": "inscribed",
+          "title": "موضع النصب في تعليق الشكل",
+          "text": "يضع التعليق النصب في ساحة جامع خالد ويظهر وجهًا حجريًا مكتوبًا. وتصل فقرة الأهمية الرمزية النصب بصورة المعلم في الذاكرة العامة.",
+          "grade": "original",
+          "refs": [
+            "icma-alnassan-khalid-memorial-photograph-figure10"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "سنتان تحتاجان إلى تضييق المعنى",
+          "text": "يطبع التعليق ٢٠١٥ وتسمية Bo Yaser في إحالة مؤرخة بسنة ٢٠٠٩. وتُحفظ القراءتان إلى حين تحديد تاريخ التصوير والرفع وأثرهما في وصف النصب.",
+          "grade": "unresolved",
+          "refs": [
+            "icma-alnassan-khalid-memorial-photograph-figure10"
+          ]
+        },
+        {
+          "id": "records",
+          "title": "سجل الساحة وصورة الوجه الكامل",
+          "text": "يُطلب قرار نصب المعلم وصورة للكتابة بهوامشها. ويفيد تاريخ القرار في تمييز حدث إقامة النصب من زمن اللقطة المستخدمة في البحث.",
+          "grade": "unresolved",
+          "refs": [
+            "icma-alnassan-khalid-memorial-photograph-figure10",
+            "icma-alnassan-khalid-mosque-al-sibaai-cemetery-to-garden"
           ]
         }
       ]
@@ -48315,6 +49911,313 @@
         "syrpatriarchate-homs-new-zunoro-shrine-dedication-2022-08-14",
         "syrhoms-archdiocese-umm-zunnar-well-and-restoration"
       ]
+    },
+    {
+      "id": "nuri-homs-glass-mosaic-mihrab-creswell-5905-and-gn3726-evidence",
+      "title": "أين صور ترميم فسيفساء محراب النوري التي تعين حدود الرقع في صورة كريزويل وسالب هرتسفلد؟",
+      "period": "medieval",
+      "summary": "تعيّن دراسة فينبار فلود صورة كريزويل 5905 للمحراب، ويقيد سميثسونيان سالب هرتسفلد 3726 للفسيفساء الزجاجية. يقترح فلود تأريخ الزخرفة بالمقارنة مع أمثلة مملوكية.",
+      "next": "تتبع أرقام الصور المحفوظة ويُطلب تقرير مواد يحدد مواضع الرقع وتاريخ معالجتها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nyu-flood-hims-mosaic-mihrab-creswell-5905",
+        "smithsonian-herzfeld-gn3726-homs-nuri-mihrab-mosaic"
+      ]
+    },
+    {
+      "id": "nuri-homs-courtyard-sigma-marble-reused-as-mihrab-evidence",
+      "title": "ما قراءة الكتابة على لوح محراب الصحن، وهل توجد صورة تحدد موضع تثبيته قبل تغير الصحن؟",
+      "period": "medieval",
+      "summary": "يصف فلود لوحًا منحنيًا مستعملًا محرابًا في الصحن، ويسجل عليه نقشًا مملوكيًا ويرجع في وصفه إلى توثيق سوبرنهايم.",
+      "next": "تُراجع إحالة سوبرنهايم ويُطلب مخطط وصورة مؤرخة لسطح اللوح وحوافه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "nyu-flood-hims-nuri-courtyard-reused-stone-catalogue-13"
+      ]
+    },
+    {
+      "id": "homs-maqtuma-minaret-and-nuri-minaret-stone-records-evidence",
+      "title": "ما نص النقشين المفهرسين للمقطومة، وأي موضع تحمله صورة نقش ٦١٥هـ في النوري؟",
+      "period": "medieval",
+      "summary": "تسمي موسوعة الآثار مئذنة بكجور المقطومة، وتورد تجديدًا أيوبيًا لمئذنة الجامع. ويحفظ فهرس هرتسفلد نقشين بالاسم الأول.",
+      "next": "تُطلب صور النقوش مع أرقام السوالب ثم تعين كل واجهة على مخطط تاريخي للجامع وشارع أبي الهول.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "arabency-homs-bakjur-and-mujahid-minaret-chronology",
+        "smithsonian-herzfeld-homs-maqtuma-inscription-in-photo-files",
+        "syrmh-oppenheim-homs-1899-maqtuma-built-setting"
+      ]
+    },
+    {
+      "id": "khalid-shrine-herzfeld-gn3802-building-state-evidence",
+      "title": "هل يقابل السالب 3802 تاريخ في دفتر جولة هرتسفلد أو في طبعة ورقية تحمل تعليقًا أدق؟",
+      "period": "ottoman",
+      "summary": "يقيد سميثسونيان السالب الزجاجي GN.3802 بوصفه منظرًا لمبنى المقام في حالة تدهور، ويضع له مدى تأريخ أرشيفيًا بين ١٩٠٣ و١٩٣٠.",
+      "next": "تُطابق أرقام السالب ومطبوعاته بتسلسل صور حمص ويُقابل منظر المبنى بوصف مراحل التشييد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building",
+        "icma-alnassan-khalid-mosque-restoration-figures-06-08"
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-jacob-iii-election-installation-and-november-letter-1957-evidence",
+      "title": "أين محضر المجمع في ١٤ تشرين الأول ١٩٥٧، وهل تحمل نسخة الدستور ترويسة تعين دار البطريركية في حمص؟",
+      "period": "modern",
+      "summary": "يذكر منشور يعقوب الثالث أن المجمع انعقد في دار البطريركية بحمص، وأن الانتخاب كان في ١٤ تشرين الأول ١٩٥٧، وتلاه التنصيب في أم الزنار في ٢٧ منه.",
+      "next": "تُقابل رسالة التنصيب بأصل المحضر وصورة الدستور وأختام الدار لتوثيق المكان والتاريخ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dss-jacob-iii-homs-patriarchal-seat-1957-election-and-installation",
+        "syrpatriarchate-homs-1933-damascus-1959-seat-history"
+      ]
+    },
+    {
+      "id": "khalid-wood-door-and-window-negatives-and-prints-evidence",
+      "title": "ما أرقام جرد اللوحين الماديين اللذين تصفهما البطاقتان GN.3722 وGN.3797؟",
+      "period": "ottoman",
+      "summary": "تسمي بطاقتا السالبين 3722 و3797 لوح الباب ولوح تجديد الشباك. ويقرن فهرس المطبوعات كل صورة برقم السالب المقابل لها.",
+      "next": "تُطابق المطبوعات بقياسات العش ويُطلب رقم استلام اللوحين من سجل المتحف أو مديرية الآثار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "smithsonian-herzfeld-gn3722-khalid-shrine-door-panel",
+        "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork",
+        "smithsonian-herzfeld-gn3797-khalid-shrine-restored-window-panel",
+        "smithsonian-herzfeld-wood-prints-36-37-homs-numbers"
+      ]
+    },
+    {
+      "id": "shafiq-and-mohamad-akhras-french-company-register-name-forms-evidence",
+      "title": "هل تسمي نسخة القيد الفرنسي أو قرار تعيين الممثل شفيقًا ومحمدًا بصيغتين لشخص واحد أو لشخصين؟",
+      "period": "recent",
+      "summary": "يورد العرض التجاري اسمَي Chafic وMohamad Akhras في قائمة واحدة. ويذكر دليل «البيان» شفيقًا وسامي في قيد مهني باسم المؤسسة. يُطلب أصل القيد لتفسير صيغتي شفيق ومحمد.",
+      "next": "يُطلب أصل القيد برقم الشركة ويُقابل الاسم الكامل بمحضر التعيين في مؤسسة التمويل العربية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+        "pappers-chafic-akhras-afc-and-investment-finance-references",
+        "al-bayan-financial-directory-chafic-and-sami-akhras-entry"
+      ]
+    },
+    {
+      "id": "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair-evidence",
+      "title": "أين محضر إنشاء مجموعة الاستثمار أو قرار تعيين شفيق الأخرس في رئاسة المصرف بباريس؟",
+      "period": "modern",
+      "summary": "ينسب خبر ١٩٧٤ تأسيس مجموعة Investment Promotion إلى شفيق الأخرس. ويصفه خبر ١٩٨٨ رئيسًا لمصرف في باريس، ويعين شخصًا آخر لسنوات إدارته التنفيذية.",
+      "next": "تُطلب أسماء المؤسسات الرسمية وأرقام قيدها وتُقابل بتاريخ النشر واسم صاحب المنصب في كل محضر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "lemonde-1974-chafic-akhras-investment-promotion-group",
+        "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman",
+        "pappers-afc-308053693-chafic-mohamad-akhras-register-display"
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-underground-room-kaddan-and-passage-measurements-evidence",
+      "title": "أين مخطط المقطع الذي يعين درجات الممر وقطر قاعة الكدّان تحت أم الزنار؟",
+      "period": "ancient",
+      "summary": "تصف الأبرشية سلمًا وممرًا طوله نحو عشرة أمتار يوصلان إلى قاعة منحوتة في حجر الكدّان، ويبلغ قطرها في وصف الأبرشية خمسة عشر مترًا.",
+      "next": "تُقابل الأبعاد المنشورة بقياس مساحي مؤرّخ ويربط المقطع القبو بأرضية الكنيسة فوقه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+        "almayadeen-zakkour-umm-zunnar-building-bell-pavement-1852-1904"
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-volcanic-basin-and-copper-disc-measurements-evidence",
+      "title": "هل توجد أرقام جرد وصور مقيّسة للجرن البركاني وقرص النحاس في ملحق تقرير الآثار لعام ١٩٥٣؟",
+      "period": "modern",
+      "summary": "يصف فهرس الأبرشية جرنًا من الحجر البركاني ارتفاعه ١٢ سم وقرصًا نحاسيًا قطره ١٥ سم. ويضعهما منشور البطريركية ضمن سياق معاينة المذبح.",
+      "next": "تُطلب صور القطع بقرب مسطرة وبيان مادة كل جزء وعلاقته ببقية اللقى.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+        "dss-umm-zunnar-1959-encyclical-april-july-and-august"
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-karshuni-stone-tablet-dimensions-and-renovation-evidence",
+      "title": "أين صورة رقيم أم الزنار الكرشوني بوضوح يتيح قراءة سنته ومواضع الأسماء؟",
+      "period": "ottoman",
+      "summary": "تقيس بطاقة الأبرشية الرقيم ٤٦ × ٤٤ × ٢ سم وتصف الكتابة الكرشونية. وتقرأ فيه سنة التجديد ١٨٥٢ وخبرًا عن تأسيس أقدم.",
+      "next": "تُراجع قراءة الرقمين من صورة مؤرخة ويُعطى لكل سطر رقم ثابت في التفريغ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrhoms-archdiocese-umm-zunnar-well-and-restoration",
+        "dss-umm-zunnar-1959-encyclical-april-july-and-august"
+      ]
+    },
+    {
+      "id": "nuri-homs-herzfeld-inscribed-column-3718-3302-3303-evidence",
+      "title": "أين يقع العمود المصور بالأرقام 3718 و3302 و3303 في مخطط النوري، وما نص كتابته؟",
+      "period": "ancient",
+      "summary": "يصف الفهرس المطبوعة ١٦ بالعمود المنقوش ويصلها بالسالب 3718. ويثبت للمطبوعتين اللاحقتين لقطتين أخريين مرتبطتين بالعمود نفسه.",
+      "next": "تُطابق الصور بتفاصيل العمود والكتابة ثم تُطلب قراءة مختصة ومخطط مؤرّخ لموقعه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives"
+      ]
+    },
+    {
+      "id": "nuri-homs-herzfeld-capital-5128-5131-two-views-evidence",
+      "title": "هل تظهر حواف التاج المصور بالسالبين 5128 و5131 في صور الجامع القابلة للتأريخ؟",
+      "period": "ancient",
+      "summary": "يفرد فهرس هرتسفلد صورتين لتاج قديم في الجامع الكبير بحمص. ويصل الأولى بالسالب 5128 والثانية بالسالب 5131.",
+      "next": "تُقابل زخرفة وجهيه وصور مواضع التيجان في الحرم لتعيين القطعة ومكانها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "smithsonian-herzfeld-hims-nuri-antique-capital-5128-5131",
+        "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives"
+      ]
+    },
+    {
+      "id": "khalid-old-mosque-painted-mihrab-wood-129-40-evidence",
+      "title": "أين قيد حفظ لوح محراب جامع خالد الذي نشره العش في اللوحة الثانية، الصورة ٥؟",
+      "period": "medieval",
+      "summary": "يقيس العش قطعة خشبية ملونة كانت مثبتة على محراب الجامع القديم، ويصف كتابة ثلث في ثلاثة أسطر عليها.",
+      "next": "تُقابل قياسات القطعة وموضع تثبيتها بأرقام سجل المتحف ورحلة انتقال الأخشاب.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork",
+        "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+      ]
+    },
+    {
+      "id": "homs-dervishiyya-waterwheel-herzfeld-5125-5126-evidence",
+      "title": "ما موضع الناعورة المصورة بالسالب 5125، وأين يتصل موضع الدرويشية بمجرى ماء حمص؟",
+      "period": "ottoman",
+      "summary": "يسمي الفهرس ناعورة عند الدرويشية في السالب 5126 ويقيد ناعورة أخرى في السالب 5125 من غير تعيين موضعها في عنوان الصورة.",
+      "next": "تُطلب صور السالبين والوجه الخلفي للمطبوعتين لتعيين الموضع، ويُقابل باسم الحي ومخطط الساقية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "smithsonian-herzfeld-hims-waterwheels-darvishiyya-prints-30",
+        "ouruba-homs-noria-route-bab-suq"
+      ]
+    },
+    {
+      "id": "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight-evidence",
+      "title": "ما رقم برقية ناظم باشا سنة ١٩٠٣ وإحالة تسلم عبد الحميد الدروبي الإشراف؟",
+      "period": "ottoman",
+      "summary": "تنسب ترجمة خالد الأتاسي إلى حسين ناظم باشا برقية من أيار ١٩٠٣ استتبعت قرارًا بشأن التجديد. وتقيد إشراف عبد الحميد الدروبي في حدود ١٩٠٥.",
+      "next": "تُقابل أسماء الوالي والرئيس البلدي في أوراق يلدز والداخلية بنشر التكريم وتواريخ البلدية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+        "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+        "abdulhamid-droubi-lexicon",
+        "syrmh-nazim-pasha-syria-governor-arrival-december-1908"
+      ]
+    },
+    {
+      "id": "khalid-shrine-faram-endowment-and-rcea-4593-marble-evidence",
+      "title": "أين صورة لوح الوقف رقم 4593، وهل تسمي قراءته متولي الوقف أو حدود ريع فرعم؟",
+      "period": "medieval",
+      "summary": "تربط آن ترواديك ريع قرية فرعم قرب صفد بمقام خالد في حمص، وتذكر لوحًا رخاميًا مؤرخًا في ربيع الأول ٦٦٦هـ في المدونة النقشية.",
+      "next": "تُطلب صورة اللوح ويقابل نصه بقيد ابن عبد الظاهر وخريطة موضع القرية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "troadec-hims-baybars-faram-waqf-rcea-4593",
+        "smithsonian-ars-orientalis-5-al-ush-khalid-woodwork"
+      ]
+    },
+    {
+      "id": "khalid-old-mosque-water-surface-figure06-evidence",
+      "title": "هل وصف دليل عمارة جامع خالد القديم وظيفة الحوض الظاهر في صورة الشكل ٠٦؟",
+      "period": "medieval",
+      "summary": "تظهر صورة المبنى القديم المنشورة عند النعسان سطحًا عاكسًا منخفض الحافة قبالة الرواق. يساعد شكل الحافة وانعكاس الأقواس في البحث عن منشأة الماء.",
+      "next": "يُطلب أصل الصورة وتعليقها في أرشيف الأوقاف ويُقابل بمخطط الماء والأقواس.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "icma-alnassan-khalid-pre-ottoman-courtyard-water-surface-figure06",
+        "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases"
+      ]
+    },
+    {
+      "id": "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods-evidence",
+      "title": "هل تحدد دفاتر رخص سوق النوري عدد محلات صناعة الأحذية والخياطة في سنوات قابلة للمقارنة؟",
+      "period": "modern",
+      "summary": "تنسب رواية محلية تسمية القوافة إلى صناعة الأحذية الحمراء. ويرصد تقرير أحدث بيع الخيوط والشالات ولوازم الخياطة في السوق نفسه.",
+      "next": "تُراجع سجلات المهن بحسب اسم السوق وموقع كل مدخل ثم تقابل بشهادة التاجر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+        "alkhabar-homs-nuri-sulhafah-textile-trader-interview"
+      ]
+    },
+    {
+      "id": "khalid-mosque-courtyard-assembly-1910-1942-phases-evidence",
+      "title": "ما المخطط الأقدم الذي يبين متى أُحيط صحن جامع خالد بأروقته والمداخل التي فُتحت فيه؟",
+      "period": "modern",
+      "summary": "يعرض الشكل ٠٨ ستة تصورات تبدأ بحرم قائم سنة ١٩١٠ وتنتهي بصورة المرحلة في ٢٠١٨. وتظهر الأروقة المحيطة بالصحن في التصور المعنون ١٩٤٢.",
+      "next": "تُراجع التصورات الستة مع الخرائط البلدية وإحداثيات الواجهات الظاهرة في الصور.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases",
+        "commons-dosseman-khalid-mosque-facade-3073",
+        "aco-muhammad-sulayman-sidi-khaled-photo-and-funding-page71"
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-bustan-aldiwan-and-hamidiyah-address-levels-evidence",
+      "title": "هل يبين مخطط البلدة القديمة حدود بستان الديوان والحميدية وربطهما بشارع النادي؟",
+      "period": "recent",
+      "summary": "يعين خبر محلي أم الزنار في بستان الديوان بمنطقة الحميدية، ويورد تعريف الأبرشية عنوانًا لمركزها في شارع الحميدية عند مبنى النادي السرياني.",
+      "next": "يُطلب مخطط أسماء وتُقابل العناوين المنشورة بلافتات المواقع ورقم كل عقار.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "enabbaladi-umm-zunnar-bustan-aldiwan-hamidiyah-address",
+        "syrhoms-archdiocese-hamidiyah-club-building-address",
+        "commons-dosseman-umm-zunnar-1966-renewal-plaque-3154"
+      ]
+    },
+    {
+      "id": "homs-nuri-souk-zarabliyya-and-fakhura-coffeehouses-evidence",
+      "title": "ما أرقام محلي الزرابلية والفاخورة في سوق النوري، وهل تظهر لافتتاهما في صورة قديمة؟",
+      "period": "modern",
+      "summary": "تسمي رواية عن أسواق حمص مقهيَي الزرابلية والفاخورة بين محال السوق النوري الكبيرة. وتذكر في وصف السوق دور الحرفيين وجوار باب الجامع الجنوبي.",
+      "next": "تُراجع سجلات المقاهي والأدلة التجارية قبل وصل الاسم بواجهة معينة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+        "alkhabar-homs-nuri-sulhafah-textile-trader-interview"
+      ]
+    },
+    {
+      "id": "khalid-mosque-1882-wall-repair-and-hussein-shaykh-zayn-evidence",
+      "title": "هل بقي محضر يعين جدار جامع خالد الذي أعيد بناؤه وأساسه وموعد تنفيذ الإصلاح؟",
+      "period": "ottoman",
+      "summary": "تنسب ترجمة خالد الأتاسي عمل ترميم سنة ١٨٨٢ إلى عهد القائمقام إحسان بك وبمسعى المتولي حسين الشيخ زين. وتورد إعادة بناء أحد الجدران بعد خلل في أساسه.",
+      "next": "تُقابل ترجمة خالد الأتاسي بملف الأوقاف ومحاضر الإدارة وأوراق الفحص الفني.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+        "icma-alnassan-khalid-mosque-fig08-perimeter-courtyard-phases"
+      ]
+    },
+    {
+      "id": "homs-herzfeld-general-views-3067-3811-3812-evidence",
+      "title": "هل تحمل مطبوعات مناظر حمص ١١ و٢١ و٢٢ أسماء الأماكن أو يوم التصوير على ظهرها؟",
+      "period": "ottoman",
+      "summary": "يحفظ فهرس هرتسفلد ثلاثة قيود تحمل عنوان المنظر العام لحمص ويصلها بالسوالب 3067 و3811 و3812، مع إحالة إلى منظر آخر في 3812a.",
+      "next": "تُطلب وجوه الطبع وظهورها وتقابل الصور بخريطة ولقطة معلومة التاريخ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "smithsonian-herzfeld-hims-general-views-neg3067-3811-3812",
+        "smithsonian-herzfeld-gn3802-homs-khalid-shrine-old-building"
+      ]
+    },
+    {
+      "id": "khalid-homs-square-memorial-figure10-image-dates-evidence",
+      "title": "أين قرار إقامة النصب وأصل الصورة المنشورة في الشكل ١٠؟",
+      "period": "recent",
+      "summary": "يعرض الشكل ١٠ وجه النصب المكتوب في ساحة الجامع. ويورد التعليق ٢٠١٥ عند الصورة وإحالة مؤرخة بسنة ٢٠٠٩ في سطر المصدر.",
+      "next": "تُقابل أرقام التعليق ببيانات الملف الأصلي ويُطلب محضر تدشين النصب أو سجل أعمال الساحة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "icma-alnassan-khalid-memorial-photograph-figure10",
+        "icma-alnassan-khalid-mosque-al-sibaai-cemetery-to-garden"
+      ]
     }
   ],
   "releases": [
@@ -48492,6 +50395,11 @@
       "edition": 35,
       "count": 25,
       "notes": "نُشر النصف الأول من دفعة جامع خالد والجامع النوري وأم الزنار. تشمل الدراسات نقوش المقام وأعمال صيانته وإشراف عبد الحميد الدروبي، وماء صحن النوري وصوره، ومقر البطريركية في حمص وبئر الكاتدرائية. وأضيفت مقابلة اسم الأخرس في وثائق حلب ببحث الأسماء الحمصية."
+    },
+    {
+      "edition": 36,
+      "count": 25,
+      "notes": "اكتملت دفعة جامع خالد والجامع النوري وأم الزنار بخمسين دراسة. دُققت أرقام السوالب والنقوش وقياسات المذبح، وتُتبع وقف فرعم ومراحل صحن جامع خالد وانتخاب يعقوب الثالث. وقوبلت أوراق إشراف الدروبي بروايات الرصف، وعُيّنت قيود مهنية جديدة في ملف شفيق الأخرس."
     }
   ]
 }

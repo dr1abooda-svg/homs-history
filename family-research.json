@@ -2470,6 +2470,54 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-khalid-mosque-later-than-nazim-yildiz-telegram",
+      "section": "history",
+      "profile": "abdulhamid-droubi",
+      "text": "تورد ترجمة خالد الأتاسي مرور ناظم باشا وبرقية يلدز في أيار ١٩٠٣، وتضع تسلم عبد الحميد الدروبي الإشراف في حدود ١٩٠٥. ويؤرخ المعجم ولايته البلدية الثانية مطلع هذه المرحلة.",
+      "refs": [
+        "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+        "abdulhamid-droubi-lexicon"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُقابل أسماء الوالي والرئيس البلدي في أوراق يلدز والداخلية بنشر التكريم وتواريخ البلدية.",
+        "question": "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+            "type": "text",
+            "locator": "قسم بناء مسجد خالد بن الوليد، فقرات ١٨٨٢ وأيار ١٩٠٣ وحزيران ١٩٠٣ وإشراف الرئيس البلدي"
+          },
+          {
+            "source": "abdulhamid-droubi-lexicon",
+            "type": "text",
+            "locator": "الموجز، تعييناته، خلافه مع قائمقام حمص، فترات البلدية، والحواشي ١–٢١"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-nuri-qawafa-market-paving-local-account",
+      "section": "places",
+      "profile": "abdulhamid-droubi",
+      "text": "تنسب رواية السوق تبديل رصف ممر سوق القوافة في جوار النوري إلى زمن عبد الحميد الدروبي. وتحتاج النسبة إلى اسم المشروع في محضر البلدية.",
+      "refs": [
+        "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع سجلات المهن بحسب اسم السوق وموقع كل مدخل ثم تقابل بشهادة التاجر.",
+        "question": "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods-evidence",
+        "witnesses": [
+          {
+            "source": "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+            "type": "text",
+            "locator": "فقرة السوق النوري بعد وصف الأسواق القديمة، القوافة والزرابلية والفاخورة"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -4217,6 +4265,60 @@
           }
         ]
       }
+    },
+    {
+      "id": "akhras-chafic-mohamad-308053693-forms-open",
+      "section": "people",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "يعرض الفهرس التجاري الفرنسي صيغة Chafic وصيغة Mohamad في قائمة الشركة 308 053 693. بقي تعيين صاحب كل قيد رهين أصل التوكيل أو محضر تعيين الممثل.",
+      "refs": [
+        "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+        "pappers-chafic-akhras-afc-and-investment-finance-references"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "يُطلب أصل القيد برقم الشركة ويُقابل الاسم الكامل بمحضر التعيين في مؤسسة التمويل العربية.",
+        "question": "shafiq-and-mohamad-akhras-french-company-register-name-forms-evidence",
+        "witnesses": [
+          {
+            "source": "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+            "type": "text",
+            "locator": "قائمة Dirigeants et représentants والرقم SIREN"
+          },
+          {
+            "source": "pappers-chafic-akhras-afc-and-investment-finance-references",
+            "type": "text",
+            "locator": "فقرة المؤسستين والصف المشترك مع Mohamad Akhras"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-1974-investment-promotion-1988-bank-chair-press",
+      "section": "history",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "تنسب لوموند سنة ١٩٧٤ تأسيس مجموعة Investment Promotion إلى شفيق الأخرس. ويسمي خبر سنة ١٩٨٨ صاحب الاسم رئيسًا لمصرف في باريس. تُطلب وثائق التعيين لتعيين مدد المنصب ودقة المطابقة.",
+      "refs": [
+        "lemonde-1974-chafic-akhras-investment-promotion-group",
+        "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُطلب أسماء المؤسسات الرسمية وأرقام قيدها وتُقابل بتاريخ النشر واسم صاحب المنصب في كل محضر.",
+        "question": "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair-evidence",
+        "witnesses": [
+          {
+            "source": "lemonde-1974-chafic-akhras-investment-promotion-group",
+            "type": "text",
+            "locator": "المقدمة وفقرة الجهة المنشئة لمجموعة Investment Promotion"
+          },
+          {
+            "source": "lemonde-1988-chafic-akhras-saudi-bank-paris-chairman",
+            "type": "text",
+            "locator": "الفقرة الأولى، صفتا الرئيس والمدير التنفيذي السابق"
+          }
+        ]
+      }
     }
   ],
   "family-atassi": [
@@ -4409,6 +4511,32 @@
             "source": "tbmm-1912-hama-homs-election-hasim-candidate-returns",
             "type": "text",
             "locator": "جدول المرشحين، بند المادة ٥٢، والتصديق المؤرخ ٢١ نيسان ١٣٢٨"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-khalid-committee-1903-then-municipal-supervision",
+      "section": "history",
+      "text": "تضع ترجمة خالد الأتاسي رئاسته للهيئة بعد مبادرة الوالي في أيار ١٩٠٣، وتنقل المراسلة تكريمه وأعضاء الهيئة في حزيران. تلي ذلك مرحلة الإشراف البلدي في رواية البناء.",
+      "refs": [
+        "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+        "ottoman-khalid-works-panel-1903"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُقابل أسماء الوالي والرئيس البلدي في أوراق يلدز والداخلية بنشر التكريم وتواريخ البلدية.",
+        "question": "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+            "type": "text",
+            "locator": "قسم بناء مسجد خالد بن الوليد، فقرات ١٨٨٢ وأيار ١٩٠٣ وحزيران ١٩٠٣ وإشراف الرئيس البلدي"
+          },
+          {
+            "source": "ottoman-khalid-works-panel-1903",
+            "type": "text",
+            "locator": "قلم الداخلية · وصف هيئة إنشاءات المسجد والمرقد وتوزيع رتب النيشان"
           }
         ]
       }

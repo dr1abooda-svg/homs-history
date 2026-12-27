@@ -1303,5 +1303,65 @@
     },
     "synthesis": "يحفظ لكل عنصر زمن وصفه والموضع الذي يسميه المصدر. ويُطلب رسم يوضح شبكة التغذية.",
     "followup": "nuri-homs-ibn-battuta-pool-and-well-records-evidence"
+  },
+  {
+    "id": "homs-khalid-nazim-yildiz-and-municipal-supervision",
+    "title": "برقية ناظم وإشراف الدروبي في طورين من التجديد",
+    "question": "ما رقم برقية ناظم باشا سنة ١٩٠٣ وإحالة تسلم عبد الحميد الدروبي الإشراف؟",
+    "left": {
+      "source": "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+      "finding": "تصف الترجمة مرور الوالي وبرقية يلدز في ١٩٠٣ ثم الإشراف في حدود ١٩٠٥."
+    },
+    "right": {
+      "source": "arabency-khalid-mosque-woodwork-foundation-and-ottoman-architect",
+      "finding": "يربط الوصف قرار الإنشاء بولاية ناظم ويسمي الدروبي للإشراف."
+    },
+    "synthesis": "يعين ترتيب المصادر مرحلة القرار ومرحلة الإشراف، ويُطلب ملف المراسلة ليضبط التاريخ والصفة.",
+    "followup": "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight-evidence"
+  },
+  {
+    "id": "homs-nuri-qawafa-historical-and-recent-goods",
+    "title": "حرفة القوافة وأصناف الخياطة في وصفين للسوق",
+    "question": "هل تحدد دفاتر رخص سوق النوري عدد محلات صناعة الأحذية والخياطة في سنوات قابلة للمقارنة؟",
+    "left": {
+      "source": "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+      "finding": "يربط الوصف اسم القوافة بحرفيي الأحذية، ويذكر تغير رصف طريق السوق."
+    },
+    "right": {
+      "source": "alkhabar-homs-nuri-sulhafah-textile-trader-interview",
+      "finding": "يسمي التقرير الخيوط والكلف والدبابيس بين ما يعرض في محل زاره."
+    },
+    "synthesis": "يعيّن كل مصدر أصنافًا في مرحلته ويحتاج تتبع الانتقال إلى رخص المحلات بسنوات واضحة.",
+    "followup": "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods-evidence"
+  },
+  {
+    "id": "homs-nuri-archival-column-and-capital-catalogues",
+    "title": "معرّفات العمود المنقوش وتاج العمود في فهرس الصور",
+    "question": "أين يقع العمود المصور بالأرقام 3718 و3302 و3303 في مخطط النوري، وما نص كتابته؟",
+    "left": {
+      "source": "smithsonian-herzfeld-hims-nuri-inscribed-column-three-negatives",
+      "finding": "يقيد الفهرس ثلاثة سوالب للعمود المنقوش."
+    },
+    "right": {
+      "source": "smithsonian-herzfeld-hims-nuri-antique-capital-5128-5131",
+      "finding": "يستعمل قيد التاج رقمين مستقلين ويصف زاويتين."
+    },
+    "synthesis": "تُراجع أرقام الصور ومواضعها في مخطط الجامع قبل إسناد التاج إلى العمود المنقوش.",
+    "followup": "nuri-homs-herzfeld-inscribed-column-3718-3302-3303-evidence"
+  },
+  {
+    "id": "shafiq-akhras-chafic-mohamad-french-raw-and-aggregated-names",
+    "title": "صيغتا شفيق ومحمد في بيانات قيد فرنسي",
+    "question": "هل تسمي نسخة القيد الفرنسي أو قرار تعيين الممثل شفيقًا ومحمدًا بصيغتين لشخص واحد أو لشخصين؟",
+    "left": {
+      "source": "pappers-afc-308053693-chafic-mohamad-akhras-register-display",
+      "finding": "تظهر الصيغتان في قائمة المؤسسة."
+    },
+    "right": {
+      "source": "pappers-chafic-akhras-afc-and-investment-finance-references",
+      "finding": "يجمع الفهرس علاقات الإدارة تحت صفحة شفيق ويذكر اسم محمد في قيد متصل."
+    },
+    "synthesis": "يعيد الفهرس عرض بيانات مترابطة. ويُطلب أصل القيد لتحديد صاحب كل صيغة.",
+    "followup": "shafiq-and-mohamad-akhras-french-company-register-name-forms-evidence"
   }
 ]

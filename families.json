@@ -552,6 +552,16 @@
         "kind": "record",
         "source": "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
         "info": "تنسب رواية شيخاني إلى سعيد زين العابدين اقتراح بناء الجامع. وتذكر ترجمة ابنه زواج سعيد من منيرة بنت عبد الحميد الدروبي."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+        "info": "تورد ترجمة خالد الأتاسي مرور ناظم باشا وبرقية يلدز في أيار ١٩٠٣، وتضع تسلم عبد الحميد الدروبي الإشراف في حدود ١٩٠٥. ويؤرخ المعجم ولايته البلدية الثانية مطلع هذه المرحلة."
+      },
+      {
+        "kind": "record",
+        "source": "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
+        "info": "تنسب رواية السوق تبديل رصف ممر سوق القوافة في جوار النوري إلى زمن عبد الحميد الدروبي. وتحتاج النسبة إلى اسم المشروع في محضر البلدية."
       }
     ],
     "articles": [
@@ -627,7 +637,9 @@
       "bayt-albasha-droubi-portico-balcony-and-fabric",
       "khalid-mosque-droubi-technical-roles-and-foundation-board",
       "khalid-mosque-building-funding-sulayman-and-foundation",
-      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision"
+      "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
+      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
+      "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods"
     ],
     "see": []
   },
@@ -1030,7 +1042,9 @@
       "damascus-mar-elian-homs-society-foundation-date-witnesses",
       "sami-and-shafiq-akhras-afc-roles-2004-2011-2013",
       "shafiq-qariyat-akhras-mirna-elian-visit-homs-1983",
-      "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation"
+      "mikhail-khalil-akhras-aleppo-hamidiyah-place-disambiguation",
+      "shafiq-and-mohamad-akhras-french-company-register-name-forms",
+      "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair"
     ],
     "see": []
   },
@@ -1091,6 +1105,11 @@
         "kind": "record",
         "source": "tbmm-1912-hama-homs-election-hasim-candidate-returns",
         "info": "تضع مضبطة ١٩١٢ هاشم الأتاسي وهاشم زين العابدين في بندين، وتورد لكل منهما حصيلة مستقلة."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
+        "info": "تضع ترجمة خالد الأتاسي رئاسته للهيئة بعد مبادرة الوالي في أيار ١٩٠٣، وتنقل المراسلة تكريمه وأعضاء الهيئة في حزيران. تلي ذلك مرحلة الإشراف البلدي في رواية البناء."
       }
     ],
     "articles": [
@@ -1101,7 +1120,8 @@
       "abel-atassi-brothers-land-court-1886",
       "rifat-atassi-bab-hood-to-jableh-municipal-practice",
       "subhiya-droubi-baria-husseini-two-family-records",
-      "homs-1912-election-hasim-zayn-and-hasim-atassi"
+      "homs-1912-election-hasim-zayn-and-hasim-atassi",
+      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight"
     ],
     "see": []
   }
