@@ -574,7 +574,7 @@
           {
             "source": "homs-municipal-decree-1934",
             "type": "original",
-            "locator": "المادة الأولى، قائمة رئيس اللجنة وأعضائها، وتاريخ التوقيع"
+            "locator": "ديباجة المرسوم والمادتان الأولى والثانية وخاتمة التوقيع"
           }
         ],
         "gap": "تُطلب صيغة الاسم الكامل في محضر البلدية لمقابلتها بقيد الرشدية.",
@@ -2596,13 +2596,13 @@
       ],
       "assessment": {
         "grade": "single",
-        "gap": "يُطلب سند كل إحالة وتُراجع صيغ الاسم والصفة والموضع قبل ربط الاسمين في سجل الأشخاص.",
+        "gap": "تُعاين الوثيقتان ٧٩ و١٢٦ من السجل ٥ والوثيقة ٢ من السجل ٤. وتُراجع صيغ الأسماء والمواضع والتواريخ قبل وصل نجيب المذكور في كنيسة بوالد عبد الله في قيد ١٩٠٠.",
         "question": "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900-evidence",
         "witnesses": [
           {
             "source": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
             "type": "text",
-            "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣؛ SMBH 4 وثيقة ٢ ص ٥–٦، وSMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢"
+            "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣، وقارن ص ٢٨٦ حاشية ١٩١؛ SMBH 4 وثيقة ٢، ص ٥–٦ لعبد الله"
           }
         ]
       }
@@ -2610,21 +2610,23 @@
     {
       "id": "droubi-najib-1890-court-1892-village-1900-matching",
       "section": "people",
-      "text": "ترد صيغة نجيب أفندي في يوميات عطالله وفي إحالة أرض سنة ١٨٩٠ وإحالة قرية سنة ١٨٩٢. ويحتاج وصل ذلك بالأب المسمى نجيب في قيد ١٩٠٠ إلى نص يعرفه صراحة.",
+      "text": "ترد صيغة نجيب أفندي في يوميات عطالله وإحالة الأرض سنة ١٨٩٠. وفي خبر كنيسة سنة ١٨٩٢ تتعارض أرقام الإحالة. وربط أيّ من هذه القيود بالأب المسمى في قيد ١٩٠٠ يحتاج إلى وصف يعيّنه صراحة.",
       "refs": [
         "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
         "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
-        "atallah-droubi-najib-1890"
+        "atallah-droubi-najib-1890",
+        "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+        "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286"
       ],
       "assessment": {
         "grade": "unresolved",
-        "gap": "يُطلب سند كل إحالة وتُراجع صيغ الاسم والصفة والموضع قبل ربط الاسمين في سجل الأشخاص.",
+        "gap": "تُعاين الوثيقتان ٧٩ و١٢٦ من السجل ٥ والوثيقة ٢ من السجل ٤. وتُراجع صيغ الأسماء والمواضع والتواريخ قبل وصل نجيب المذكور في كنيسة بوالد عبد الله في قيد ١٩٠٠.",
         "question": "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900-evidence",
         "witnesses": [
           {
             "source": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
             "type": "text",
-            "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣؛ SMBH 4 وثيقة ٢ ص ٥–٦، وSMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢"
+            "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣، وقارن ص ٢٨٦ حاشية ١٩١؛ SMBH 4 وثيقة ٢، ص ٥–٦ لعبد الله"
           },
           {
             "source": "gueno-homs-court-smbh2-108-droubi-irrigated-parcel-1890",
@@ -2635,6 +2637,16 @@
             "source": "atallah-droubi-najib-1890",
             "type": "text",
             "locator": "ص ١٩٨ المطبوعة، القيد ٣٢٢، ص ١٩٠ الرقمية"
+          },
+          {
+            "source": "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+            "type": "text",
+            "locator": "ص ٢٨٦، الحاشية ١٩١، SMBH 5 وثيقة ٧٩ ص ٧٣–٧٤"
+          },
+          {
+            "source": "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286",
+            "type": "text",
+            "locator": "ص ٢٨٦، الحاشية ١٩١، SMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢"
           }
         ]
       }
@@ -2964,6 +2976,80 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-najib-kanisa-smbh5-two-citations",
+      "section": "people",
+      "text": "تضع غينو نجيب أفندي الدروبي في كنيسة بإحالة إلى الوثيقة ٧٩ في ص ٢٨٦ وإلى الوثيقة ١٢٦ في ص ٢٩٠. في ص ٢٨٦ تسند الوثيقة ١٢٦ لمحمد رشيد الجمالي في قطينة.",
+      "refs": [
+        "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+        "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+        "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "مقابلة أصلَي القيدين ٧٩ و١٢٦، وتسجيل التواريخ والرسم العربي لاسم القرية من الوثيقة التي تحمل الاسم.",
+        "question": "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+            "type": "text",
+            "locator": "ص ٢٨٦، الحاشية ١٩١، SMBH 5 وثيقة ٧٩ ص ٧٣–٧٤"
+          },
+          {
+            "source": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+            "type": "text",
+            "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣، وقارن ص ٢٨٦ حاشية ١٩١؛ SMBH 4 وثيقة ٢، ص ٥–٦ لعبد الله"
+          },
+          {
+            "source": "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286",
+            "type": "text",
+            "locator": "ص ٢٨٦، الحاشية ١٩١، SMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-abdulhamid-sharia-court-repair-1894-note",
+      "section": "history",
+      "profile": "abdulhamid-droubi",
+      "text": "تذكر ترجمة فارس الأتاسي إسهام عبد الحميد الدروبي في إعمار مبنى المحكمة الشرعية سنة ١٨٩٤.",
+      "refs": [
+        "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تعيين الأصل المشار إليه في الحاشية ٩، ومقابلة وصف الإصلاح بمحاضر المحكمة وخريطة المدينة إذا أُتيحَت.",
+        "question": "abdulhamid-droubi-homs-sharia-court-building-repair-1894-evidence",
+        "witnesses": [
+          {
+            "source": "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
+            "type": "text",
+            "locator": "فقرة نيله الباشوية، خبر الإعمار والإحالة ٩"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-sabri-2008-procedure-1934",
+      "section": "history",
+      "profile": "sabri-droubi-municipal-1934",
+      "text": "يظهر صبري الدروبي في المادة الأولى من المرسوم ٢٠٠٨ الذي حلّ اللجنة ثم سمّى لجنة جديدة. وتطلب المادة الثانية إذاعة المرسوم وتبليغه.",
+      "refs": [
+        "homs-municipal-decree-1934"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "مقابلة تاريخ المرسوم بقيد الوارد في بلدية حمص، ثم تعيين أول محضر وأسماء الحاضرين فيه.",
+        "question": "homs-municipal-decree-2008-legal-basis-and-notification-1934-evidence",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1934",
+            "type": "original",
+            "locator": "ديباجة المرسوم والمادتان الأولى والثانية وخاتمة التوقيع"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -3063,7 +3149,7 @@
     {
       "section": "people",
       "id": "teacher-report",
-      "text": "يسمي قيد ١٣ نيسان ١٨٩٠ عبد الوهاب الأخرس في شكوى نقلها المطران. يُفهرس الشخص بالصيغة الواردة في القيد.",
+      "text": "يسمي قيد ١٣ نيسان ١٨٩٠ عبد الوهاب الأخرس في شكوى معلّم مار ليان، ويذكر تعهّد حبيب أفندي مرهج بزيارة المعلّم. يُفهرس الشخص بالصيغة الواردة في القيد.",
       "refs": [
         "atallah-akhras-abdulwahhab"
       ],
@@ -3338,7 +3424,7 @@
           {
             "source": "homs-municipal-decree-1934",
             "type": "original",
-            "locator": "المادة الأولى، قائمة رئيس اللجنة وأعضائها، وتاريخ التوقيع"
+            "locator": "ديباجة المرسوم والمادتان الأولى والثانية وخاتمة التوقيع"
           }
         ],
         "gap": "بقي تعيين اسم الأب وصلته بأصحاب اللقب في العريضة والقيود الأخرى مطلوبًا.",
@@ -5149,6 +5235,69 @@
             "source": "masa-karkutli-postcard-ghayath-akhras-20288",
             "type": "text",
             "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20288"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-shukri-2008-procedure-1934",
+      "section": "history",
+      "profile": "shukri-akhras-1934",
+      "text": "يسمي المرسوم ٢٠٠٨ شكري أخرس عضوًا في اللجنة الجديدة، ويأمر بإذاعة التشكيل وتبليغه. يُطلب محضر الجلسة الأولى لمعرفة تاريخ مباشرته العمل.",
+      "refs": [
+        "homs-municipal-decree-1934"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "مقابلة تاريخ المرسوم بقيد الوارد في بلدية حمص، ثم تعيين أول محضر وأسماء الحاضرين فيه.",
+        "question": "homs-municipal-decree-2008-legal-basis-and-notification-1934-evidence",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1934",
+            "type": "original",
+            "locator": "ديباجة المرسوم والمادتان الأولى والثانية وخاتمة التوقيع"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-omar-student-counts-in-1912-petition",
+      "section": "history",
+      "profile": "omar-akhras-1912",
+      "text": "يرد عمر الأخرس بين التجار في تفريغ عريضة تصف ضيق مقر المدرسة العلمية وفيه ٢٥٠ طالبًا، منهم ٨٥ في القسم الداخلي.",
+      "refs": [
+        "syrmh-homs-scientific-school-elders-1912"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مطابقة كل عدد مع دفتر القيد أو جدول الأقسام والمقيمين، وفحص شمول الطلاب المسجلين أو الحاضرين فعليًا.",
+        "question": "homs-scientific-school-day-boarder-counts-1912-1914-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-homs-scientific-school-elders-1912",
+            "type": "text",
+            "locator": "فقرة باب هود وشارع الخندق، وقائمة التجار في آخر التفريغ"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-abdulwahhab-mar-elian-complaint-followup",
+      "section": "history",
+      "profile": "abdulwahhab-akhras-1890",
+      "text": "ترد تسمية عبد الوهاب الأخرس في عبارة شكوى المعلّم. وتذكر اليوميات تعهّد حبيب أفندي مرهج بزيارته، ويحتاج مآل الزيارة إلى شاهد آخر.",
+      "refs": [
+        "atallah-akhras-abdulwahhab"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "البحث عن مراسلة أو ضبط بعد القيد ٣٠٨ يعيّن اسم المعلّم وتاريخ الزيارة والصفة التي ورد معها اسم عبد الوهاب.",
+        "question": "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890-evidence",
+        "witnesses": [
+          {
+            "source": "atallah-akhras-abdulwahhab",
+            "type": "original",
+            "locator": "ص ١٨٧–١٨٨، القيد ٣٠٨، الصفحة الرقمية ١٨٠ لموضع الاسم"
           }
         ]
       }

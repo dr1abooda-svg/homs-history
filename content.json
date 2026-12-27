@@ -1,5 +1,5 @@
 {
-  "version": "42.0.0",
+  "version": "43.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -558,7 +558,7 @@
       "type": "يوميات معاصرة في طبعة محققة",
       "locator": "ص ١٨٧–١٨٨، القيد ٣٠٨، الصفحة الرقمية ١٨٠ لموضع الاسم",
       "url": "https://img1.wsimg.com/blobby/go/908008bc-dbce-4b0c-9d76-812e5c534d9a/Bishop%20Athanasious%20Atallah%20Book-compressed%20onl.pdf#page=180",
-      "note": "يرد الاسم في شكوى نقلها المطران عن معلّم. تفيد الصيغة في البحث عن الشخص، ويفتقر الفصل في الشكوى إلى سجل آخر.",
+      "note": "يسند القيد الشكوى إلى معلّم مار ليان ويذكر عبد الوهاب الأخرس مع الجيران في عبارتها. تعهّد حبيب أفندي مرهج بزيارة المعلّم. يحتاج مآل الشكوى إلى سجل مستقل.",
       "workTitle": "من يوميات مطران حمص للروم الأرثوذكس 1888 - 1891"
     },
     {
@@ -1231,9 +1231,9 @@
       "by": "محمد علي العابد وحقي العظم، نشر التاريخ السوري المعاصر",
       "year": "٦ كانون الثاني ١٩٣٤",
       "type": "معاينة صورة مرسوم ونقله",
-      "locator": "المادة الأولى، قائمة رئيس اللجنة وأعضائها، وتاريخ التوقيع",
+      "locator": "ديباجة المرسوم والمادتان الأولى والثانية وخاتمة التوقيع",
       "url": "https://syrmh.com/2019/02/10/%D8%AA%D8%B4%D9%83%D9%8A%D9%84-%D8%A8%D9%84%D8%AF%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-%D8%AD%D9%85%D8%B5-1934/",
-      "note": "تظهر في صورة المادة الأولى صيغتا «صبري الدروبي» و«شكري اخرس» بين أعضاء اللجنة، وتُسمّي فيضي الأتاسي رئيسًا. يحمل أسفل الصورة تاريخ ٦ كانون الثاني ١٩٣٤."
+      "note": "تحدد الديباجة الأساس القانوني واقتراح وزارة الداخلية. تظهر في المادة الأولى صيغتا «صبري الدروبي» و«شكري اخرس» واسم فيضي الأتاسي رئيسًا. تطلب المادة الثانية الإذاعة والتبليغ."
     },
     {
       "id": "homs-municipal-decree-1954",
@@ -8194,13 +8194,13 @@
     },
     {
       "id": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
-      "title": "نجيب وعبد الله بن نجيب الدروبي في إحالتين إلى سجلات الالتزام",
+      "title": "نجيب وعبد الله بن نجيب الدروبي في عرض غينو لقيود الالتزام",
       "by": "فانيسا غينو، أطروحة علاقات المدينة والريف في حمص أواخر العهد العثماني",
-      "year": "١١ تشرين الثاني ١٨٩٢ و٢٦ حزيران ١٩٠٠",
-      "type": "نقل أكاديمي عن قيدين من محكمة حمص",
-      "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣؛ SMBH 4 وثيقة ٢ ص ٥–٦، وSMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢",
+      "year": "١٨٩٢ و٢٦ حزيران ١٩٠٠ بحسب العرض",
+      "type": "مقابلة إحالات أطروحة إلى سجلات محكمة حمص",
+      "locator": "ص ٢٩٠، الحاشيتان ٢١٢–٢١٣، وقارن ص ٢٨٦ حاشية ١٩١؛ SMBH 4 وثيقة ٢، ص ٥–٦ لعبد الله",
       "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
-      "note": "تسند قراءة غينو قريتين لعبد الله أفندي بن نجيب، وقرية ترد برسم Kanīsa لنجيب أفندي، في سياق الالتزام."
+      "note": "تختلف الإحالة إلى قيد نجيب في كنيسة بين ص ٢٨٦ و٢٩٠. الوثيقة ٢ في السجل ٤ إحالة عبد الله بن نجيب في حاشية ٢١٢."
     },
     {
       "id": "gueno-duraffourd-1926-bab-hud-section1-canal-street",
@@ -10021,6 +10021,256 @@
       "locator": "المجلد ٧٠، العددان ٧٠–١ و٧٠–٢ ذوا المعرّفين ١٤٨ و١٤٩",
       "url": "https://sahafa.sy/newspapers/7/volumes/15/issues",
       "note": "يعرض السجل سنة ١٩٦١ للعددين التجريبيين اللذين قوبلا في الفهرس."
+    },
+    {
+      "id": "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896",
+      "title": "تأريخ افتتاح سجل المحكمة الشرعية في حمص وأول تدوين وآخره",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة سجل في أطروحة",
+      "locator": "ص ٦٧–٦٨، وصف صفحة الغلاف وأول قيد وآخر قيد",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تصف غينو غلافًا مؤرخًا بالمالية العثمانية ونطاق تدوين مؤرخًا بالهجرية يختلف عنه."
+    },
+    {
+      "id": "gueno-homs-bidaya-register-14-civil-1901-penal-1909",
+      "title": "سجلا القسم المدني والجزائي ضمن قيد البداية رقم ١٤",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "فهرس سجلات محكمة في أطروحة",
+      "locator": "ص ٧٢ و٧٥ وملحق ٥، قيدا ١٤–١ و١٤–٢",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "يفصل فهرس الملحق بين السجل المدني لعام ١٩٠١ والسجل الجزائي لعام ١٩٠٩."
+    },
+    {
+      "id": "gueno-homs-bidaya-register-1-seal-198-and-loose-sheet-199",
+      "title": "ختم محكمة بداية حمص وعدد أوراق دفترها الأول",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة سجل في أطروحة",
+      "locator": "ص ٧٣–٧٥، وصف السجل رقم ١ وأوراقه الأخيرة",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تورد غينو ١٩٨ صفحة في المصادقة، و١٩٩ صفحة في الفهرس السابق، وتصف اختلاف تاريخين في قيدين لقضية واحدة."
+    },
+    {
+      "id": "gueno-smbh6-doc25-fatima-ibrahim-land-referral-december-1891",
+      "title": "إحالة نزاع فاطمة بنت إبراهيم في الأرض من الجزائي إلى المدني",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة محضر في أطروحة",
+      "locator": "ص ٣٢٨–٣٢٩، SMBH 6، الوثيقة ٢٥، ص ٧ في السجل، ١ كانون الأول ١٨٩١",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "يربط عرض المحضر بين منازعة ملك الأرض وإنهاء المسار الجزائي والإحالة إلى المدني."
+    },
+    {
+      "id": "gueno-homs-qada-villages-volumes-31-32-annuaire-annex4",
+      "title": "قرى قضاء حمص بين دفعتين من سالنامة ولاية سورية",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "مقابلة جداول إدارية في أطروحة",
+      "locator": "ص ١٣٨–١٤١، شكلان وملحق ٤ ص ٣٦٧–٣٧٠",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تقابل غينو الدفعتين ٣١ و٣٢ وتعيد بناء توزيع ١٣١ قرية بين القصبة والنواحي."
+    },
+    {
+      "id": "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
+      "title": "خبر عبد الحميد الدروبي وإعمار مبنى محكمة حمص الشرعية سنة ١٨٩٤",
+      "by": "فارس الأتاسي · الموسوعة العربية لأعلام تاريخ ومجتمعات الوطن العربي",
+      "year": "٢٠٢٦",
+      "type": "ترجمة علم بإحالات",
+      "locator": "فقرة نيله الباشوية، خبر الإعمار والإحالة ٩",
+      "url": "https://arabica.dohainstitute.org/Pages/abdul-hamid-pasha-droubi.aspx",
+      "note": "تنسب الترجمة للدروبي مساهمة مالية شخصية في إعمار وتجديد مبنى المحكمة الشرعية سنة ١٨٩٤ بعد أن تدهورت حاله."
+    },
+    {
+      "id": "gueno-smbh15-homs-appeal-register-formula-and-inventory",
+      "title": "دفتر الاستئناف رقم ١٥ وصيغة افتتاح قيد الطعن في حمص",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة سجلات قضائية",
+      "locator": "ص ٧٦–٧٧، السجل ١٥، مع ملحق ٥ وص ٣٧٥ في قائمة المصادر",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تصف غينو السجل رقم ١٥ بأنه مخصص لقضايا الاستئناف وتذكر صيغة افتتاح العريضة، وتورد المدة بطريقتين في العرض وقائمة الجرد."
+    },
+    {
+      "id": "gueno-homs-court-fonds-register-3-gaza-and-8-1-damascus",
+      "title": "مواد من غزة ودمشق في فهرس السجلات المنسوب إلى حمص",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "وصف فهرس قضائي",
+      "locator": "ص ٧٢، حاشية ١٨٤؛ ص ١٦٠، حاشية ٦٠؛ ص ٣٧٥",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تعيّن الدراسة سجل رقم ٣ لقضاء غزة وتصف المادة ٨–١ بأنها صادرة عن محكمة تجارة دمشق في الجرد الذي قابلته."
+    },
+    {
+      "id": "gueno-homs-zahrawi-palace-court-corpus-arabic-and-ottoman",
+      "title": "لغات سجلات البداية المحفوظة في قصر الزهراوي ودمشق",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "جرد سجلات قضائية",
+      "locator": "ص ٧٧ وملحق ٥، ص ٣٧٣، مداخل SMBHQZ وSMBH",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "يعيّن الجرد دفترين عثمانيين في مجموعة القصر وعدة سجلات في مجموعة دمشق تجمع العربية والعثمانية."
+    },
+    {
+      "id": "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+      "title": "موضع نجيب الدروبي وقرية كنيسة في عرض دعوى العُشر",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة محضر في أطروحة",
+      "locator": "ص ٢٨٦، الحاشية ١٩١، SMBH 5 وثيقة ٧٩ ص ٧٣–٧٤",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "يربط موضع سرد الدعوى نجيب الدروبي بالقيد الأول من الحاشية، ويخص القيد الثاني بقطينة في هذا العرض."
+    },
+    {
+      "id": "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286",
+      "title": "محمد رشيد الجمالي وقطينة في ثاني دعويَي العُشر",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة محضر في أطروحة",
+      "locator": "ص ٢٨٦، الحاشية ١٩١، SMBH 5 وثيقة ١٢٦ ص ١٠١–١٠٢",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "يربط سرد ص ٢٨٦ الدعوى الثانية بقطينة ومحمد رشيد الجمالي ويؤرخ الإحالة إلى ١٩ كانون الثاني ١٨٩٣."
+    },
+    {
+      "id": "gueno-homs-waqf-al-fadail-tlaymat-1893-sijill86",
+      "title": "ذكر متولي وقف جامع الفضائل في قيد الشرع رقم ٨٦",
+      "by": "فانيسا غينو، نقلًا عن السجل ونبيه سالم الزهراوي",
+      "year": "٢٠٠٨",
+      "type": "قراءة قيد ومرجع محلي",
+      "locator": "ص ١٦١، حاشية الجامع وقيد ٨٦، ١ ربيع الآخر ١٣١١",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "يسمي الوصف محمد ناصر طليمات متوليًا، ويربط القيد في دراسة غينو بوقف موصوف في مصدر محلي."
+    },
+    {
+      "id": "gueno-smbh5-201-homs-woman-orchard-gardener-1893",
+      "title": "صاحبة بستان وبستانيها في قيد قطع شجر سنة ١٨٩٣",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة محضر في أطروحة",
+      "locator": "ص ٣٢٧ الحاشية ٩٧، SMBH 5، الوثيقة ٢٠١ ص ١٥٢",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تذكر الباحثة موضوع قطع شجر في خصومة صاحبة بستان والبستاني، وتؤرخ القيد إلى ١٥ تموز ١٨٩٣."
+    },
+    {
+      "id": "gueno-smbh5-49-smbh8-53-homs-garden-irrigation-conflicts",
+      "title": "قيدان قضائيان في خلافات أقنية ري البساتين",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨",
+      "type": "قراءة محضرين في أطروحة",
+      "locator": "ص ٣٣٠، الحواشي ١٠٦–١٠٧، SMBH 5 وثيقة ٤٩ وSMBH 8 وثيقة ٥٣",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تعرض غينو القيدين في سياق توقف السقي والخلاف على الانتفاع بماء القنوات."
+    },
+    {
+      "id": "gueno-duraffourd-homs-bab-sebaa-bab-dreibe-sections-1926",
+      "title": "لوحات مساحية لقرارات القاضي العقاري في باب السباع وباب الدريب",
+      "by": "كاميل دورافور، قيود الخرائط في ببليوغرافيا فانيسا غينو",
+      "year": "١٩٢٦",
+      "type": "قيد مجموعة خرائط",
+      "locator": "ص ٤٠٢–٤٠٤، لوحات باب السباع وباب الدريب وجمال الدين، ١٥ آذار، مقياس ١ إلى ٥٠٠",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تربط عناوين اللوحات بين التقسيم إلى دوائر وأقسام وقرارات القاضي العقاري، مع اسمَي دوريه وبلوتشينسكي في بيان الاستلام."
+    },
+    {
+      "id": "eastview-lisan-alhal-1914-07-02-homs-municipal-reference",
+      "title": "لسان الحال، عدد ٢ تموز ١٩١٤ في فهرس الأعداد المصورة",
+      "by": "لسان الحال · مشروع أرشيف الصحافة العالمية ومركز مكتبات البحوث",
+      "year": "١٩١٤",
+      "type": "قيد عدد مصوّر",
+      "locator": "معرّف laah19140702-01، العدد الذي تشير إليه حواشي أخبار البلدية",
+      "url": "https://gpa.eastview.com/crl/mena/?a=d&d=laah19140702-01",
+      "note": "يعيّن الفهرس معرّف العدد وتاريخه، وتحيل دراسة فارس الأتاسي إلى هذا اليوم في أخبار الكلس والمتنزه والمياه."
+    },
+    {
+      "id": "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates",
+      "title": "مشروعا ماء حمص وكهربائها في عهد رئيس البلدية عمر الأتاسي",
+      "by": "فارس الأتاسي",
+      "year": "٢٠٢١",
+      "type": "نقل عن الصحافة التاريخية",
+      "locator": "الحاشية ١٧، إحالة إلى لسان الحال في ٢ تموز ١٩١٤",
+      "url": "https://syrmh.com/2021/11/19/آل-الأتاسي-ورئاسة-بلدية-حمص-عمر-بن-يحي/",
+      "note": "يميز العرض بين تقدير رسم مشروع الماء وتقدير الكهرباء وخطاب طلب الامتياز إلى وصفي الأتاسي."
+    },
+    {
+      "id": "atassi-lisan-1914-omar-municipality-lime-juret-shayyah",
+      "title": "عريضة الكلس في جورة الشياح وتدخّل بلدية حمص في التسعير",
+      "by": "فارس الأتاسي",
+      "year": "٢٠٢١",
+      "type": "نقل عن الصحافة التاريخية",
+      "locator": "الحاشية ١٦، إحالة إلى لسان الحال في ٢ تموز ١٩١٤",
+      "url": "https://syrmh.com/2021/11/19/آل-الأتاسي-ورئاسة-بلدية-حمص-عمر-بن-يحي/",
+      "note": "يصف المصدر عريضة الأهالي وحرق البلدية الكلس ويورد القنطار وحدة للبيع."
+    },
+    {
+      "id": "atassi-lisan-1914-two-parcels-east-of-homs-serail-public-garden",
+      "title": "قطعتا الأرض شرقي السرايا في خبر إقامة متنزه عام",
+      "by": "فارس الأتاسي",
+      "year": "٢٠٢١",
+      "type": "نقل عن الصحافة التاريخية",
+      "locator": "الحاشية ١٤، لسان الحال في ٢ تموز ١٩١٤، فقرة القطعتين وغرس الأشجار",
+      "url": "https://syrmh.com/2021/11/19/آل-الأتاسي-ورئاسة-بلدية-حمص-عمر-بن-يحي/",
+      "note": "يعين النقل موضع القطعتين شرق السرايا الجديدة وإجراءات تهيئة متنزه وتمويل شراء الأرض."
+    },
+    {
+      "id": "atassi-hussein-agha-attarin-souk-stone-inscription-1333",
+      "title": "لوحة سوق العطّارين المنقوشة باسم عمر الأتاسي وسنة ١٣٣٣",
+      "by": "محمد غازي حسين آغا، صورة وقراءة، في دراسة فارس الأتاسي",
+      "year": "١٣٣٣هـ على اللوحة",
+      "type": "نقش مصوّر ومنقول",
+      "locator": "الحاشية ١٥، صورة اللوحة فوق المدخل، السطر المؤرخ في الأسفل",
+      "url": "https://syrmh.com/2021/11/19/آل-الأتاسي-ورئاسة-بلدية-حمص-عمر-بن-يحي/",
+      "note": "تظهر لوحة فاتحة محاطة بحجر داكن، وفي أسفلها رقم السنة. يورد النص المصاحب أبيات النقش واسم عمر الأتاسي."
+    },
+    {
+      "id": "syrmh-omar-yahya-atassi-municipal-signature-1914-crop",
+      "title": "صورة توقيع موسوم بتوقيع رئيس بلدية حمص عمر الأتاسي سنة ١٩١٤",
+      "by": "التاريخ السوري المعاصر",
+      "year": "١٩١٤ بحسب الوصف",
+      "type": "صورة مقتطف من وثيقة",
+      "locator": "عنوان السجل والصورة المقتطعة وفيها عبارة بلديه رئيسي بالعثمانية",
+      "url": "https://syrmh.com/2023/03/28/توقيع-رئيس-بلدية-حمص-عمر-الأتاسي-عام-1914م/",
+      "note": "يظهر لقب رئيس البلدية بخط اليد فوق التوقيع، ويحدد عنوان النشر الاسم والسنة."
+    },
+    {
+      "id": "atassi-homs-municipal-hospital-fuel-depot-1914-lisan",
+      "title": "محل الكازخانة ومشروع المشفى البلدي في حمص سنة ١٩١٤",
+      "by": "فارس الأتاسي",
+      "year": "٢٠٢١",
+      "type": "نقل عن الصحافة التاريخية",
+      "locator": "الحاشية ١٩، فقرة الكازخانة ومشروع بناء المشفى البلدي",
+      "url": "https://syrmh.com/2021/11/19/آل-الأتاسي-ورئاسة-بلدية-حمص-عمر-بن-يحي/",
+      "note": "يفصل النص بين استعمال مستودع الوقود للمشفى واقتراح تشييد مبنى بلدي جديد."
+    },
+    {
+      "id": "atassi-homs-girls-rushdiye-plan-lisan-alhal-june1914",
+      "title": "استقدام معلمات لرشدية الإناث في حمص في خبر حزيران ١٩١٤",
+      "by": "فارس الأتاسي",
+      "year": "٢٠٢١",
+      "type": "نقل عن الصحافة التاريخية",
+      "locator": "الحاشية ١٨، إحالة إلى لسان الحال يوم ١٢ حزيران ١٩١٤",
+      "url": "https://syrmh.com/2021/11/19/آل-الأتاسي-ورئاسة-بلدية-حمص-عمر-بن-يحي/",
+      "note": "يحفظ النقل اسم القائمقام ومجلس المعارف ومؤسسات التدريب التي يُنتظر قدوم معلمات منها."
+    },
+    {
+      "id": "eastview-lisan-alhal-1914-06-12-girls-school-reference",
+      "title": "لسان الحال، عدد ١٢ حزيران ١٩١٤ في فهرس الأعداد المصورة",
+      "by": "لسان الحال · مشروع أرشيف الصحافة العالمية ومركز مكتبات البحوث",
+      "year": "١٩١٤",
+      "type": "قيد عدد مصوّر",
+      "locator": "معرّف laah19140612-01، إحالة دراسة البلدية في فقرة رشدية الإناث",
+      "url": "https://gpa.eastview.com/crl/mena/?a=d&d=laah19140612-01",
+      "note": "يتطابق تاريخ العدد في الفهرس مع التاريخ الوارد في إحالة دراسة البلدية."
+    },
+    {
+      "id": "ifpo-homs-vertical-21544-10-july-1930",
+      "title": "لقطة عمودية لقلعة حمص والمدينة في ١٠ تموز ١٩٣٠",
+      "by": "جيش المشرق · محفوظات المعهد الفرنسي للشرق الأدنى ومشروع ALIPH",
+      "year": "١٠ تموز ١٩٣٠",
+      "type": "صورة جوية أرشيفية برخصة مفتوحة",
+      "locator": "Ifpo 21544، hal-02503012؛ لوح ١٨ × ٢٤ سم",
+      "url": "https://commons.wikimedia.org/wiki/File:Ifpo_21544_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_verticale.jpg",
+      "note": "تميّز اللقطة العمودية تل القلعة عند اتصال كتل المدينة الكثيفة بالأراضي المفتوحة. وتفهرس البطاقة تاريخها ورقم اللوح والرخصة المفتوحة ١٫٠."
     }
   ],
   "articles": [
@@ -11067,7 +11317,8 @@
         "homs-citadel-area-c-vaulting",
         "homs-citadel-shirkuh-tower-inscription-594",
         "emesa-jundi-bath-drains-and-rescue-1991",
-        "homs-citadel-silhouette-muqaddasi-jubayr"
+        "homs-citadel-silhouette-muqaddasi-jubayr",
+        "homs-juret-shayyah-lime-kilns-municipal-sale-1914"
       ],
       "sections": [
         {
@@ -11286,7 +11537,8 @@
         "anas-akhras-homs-september-2013",
         "homs-ramadan-qanaqat-droubi-akhras",
         "shukrallah-akhras-1901-autograph-location",
-        "homs-1889-akhras-betrothal-three-mejidies-sign"
+        "homs-1889-akhras-betrothal-three-mejidies-sign",
+        "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890"
       ],
       "sections": [
         {
@@ -11320,7 +11572,7 @@
         {
           "id": "abdulwahhab",
           "title": "شكوى في نيسان",
-          "text": "في قيد ١٣ نيسان ١٨٩٠ ورد عبد الوهاب الأخرس في شكوى رواها معلّم مار ليان ونقلها المطران. هذا شاهد مبكر على الاسم، وتبقى رواية الشكوى معلّقة على العثور على محضر مستقل. ويحتاج الربط بعبد الوهاب راغب الأخرس الوارد في قائمة الإصلاح الزراعي إلى دليل يتجاوز الاسم والفاصل الزمني.",
+          "text": "يروي قيد ١٣ نيسان ١٨٩٠ شكوى معلّم مار ليان ويضع اسم عبد الوهاب الأخرس مع الجيران في عبارتها. ويذكر تعهّد حبيب أفندي مرهج بزيارة المعلّم. يبقى مآل الشكوى وصلة صاحب القيد بعبد الوهاب راغب الأخرس قيد التحقيق.",
           "refs": [
             "atallah-akhras-abdulwahhab",
             "homs-land-reform-names"
@@ -12230,7 +12482,8 @@
         "emesa-epitaph-2336-basalt-damascius",
         "homs-city-stone-paving-istakhri",
         "homs-government-house-completion-contract-1949",
-        "homs-bank-syria-lebanon-near-serail-1945-map"
+        "homs-bank-syria-lebanon-near-serail-1945-map",
+        "homs-saraya-east-municipal-park-two-parcels-1914"
       ],
       "sections": [
         {
@@ -12646,7 +12899,8 @@
         "homs-dhu-kalaa-examination-signoffs-1913",
         "omar-akhras-scientific-school-petition-1912",
         "homs-namli-scientific-school-rent-and-income",
-        "homs-scientific-school-bab-hud-petition-site-1912"
+        "homs-scientific-school-bab-hud-petition-site-1912",
+        "homs-scientific-school-day-boarder-counts-1912-1914"
       ],
       "sections": [
         {
@@ -13818,7 +14072,8 @@
         "homs-municipal-medal-haraki-1937",
         "husni-droubi-chamber-1935",
         "homs-mayoral-office-march-april-1954",
-        "homs-mamdouh-droubi-awqaf-1947"
+        "homs-mamdouh-droubi-awqaf-1947",
+        "homs-municipal-decree-2008-legal-basis-and-notification-1934"
       ],
       "sections": [
         {
@@ -18087,7 +18342,10 @@
       "related": [
         "homs-mukhtars-constitution-1877",
         "homs-hamidiyya-six-mortgaged-shops",
-        "droubi-credit-and-kin"
+        "droubi-credit-and-kin",
+        "homs-sharia-court-register-cover-and-entry-dates-1884-1896",
+        "homs-bidaya-register-14-civil-and-penal-parts",
+        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral"
       ],
       "focus": "هل بقيت الشعبتان في محكمة حمص حين انتقلت السالنامة إلى عمود واحد؟",
       "question": "homs-bidaya-court-yearbook-layout-evidence",
@@ -18625,7 +18883,8 @@
       "summary": "تتعقب الدراسة قيام الهيئة العامة وإعادة تأهيل كتلة في المشفى، وتفصل بين بداية التجربة وافتتاح الخدمة.",
       "related": [
         "anas-akhras-homs-september-2013",
-        "homs-governorate-decree-1936"
+        "homs-governorate-decree-1936",
+        "homs-kazkhane-municipal-hospital-temporary-site-1914"
       ],
       "focus": "أين نص المرسوم ٣٤٠ ومحضر استلام كتلة المشفى؟",
       "question": "homs-national-hospital-reopening-2018-2023-evidence",
@@ -18849,7 +19108,8 @@
         "homs-kharkhar-mill-wheat-plots-1886",
         "homs-garden-land-tenancy-boissiere",
         "rastan-tekke-hospitality-evliya",
-        "homs-family-mill-waqf-and-collection-records"
+        "homs-family-mill-waqf-and-collection-records",
+        "homs-al-fadail-mosque-waqf-tlaymat-trustee-1893"
       ],
       "focus": "أي ساقية كانت تسقي بستان الفهم وكيف صيغ حقها في الوثيقة؟",
       "question": "homs-al-fahm-waqf-garden-water-1810-evidence",
@@ -19276,7 +19536,8 @@
         "muhyiddin-droubi-municipal-service",
         "rastan-fajr-waterfall-power-history",
         "homs-khalidiya-water-reservoir-1933-250-cubic-metres",
-        "homs-west-quarter-water-share-boissiere-weulersse-300-lps"
+        "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
+        "homs-omar-atassi-water-concession-estimate-1914"
       ],
       "focus": "أين محضر الساقية ومخطط جلب الماء وأمر تشكيل لجنة سنة ١٩٢٧؟",
       "question": "abdulhamid-droubi-canal-maintenance-and-water-plan-evidence",
@@ -22365,7 +22626,8 @@
         "droubi-credit-and-kin",
         "husni-droubi-chamber-1935",
         "homs-commercial-court-and-municipal-register-headings",
-        "said-droubi-commerce-agriculture-salname-1318"
+        "said-droubi-commerce-agriculture-salname-1318",
+        "abdulhamid-droubi-homs-sharia-court-building-repair-1894"
       ],
       "focus": "أي قرار تعيين أو محضر جلسة يورد أسماء عبد الحميد والحاج سليم كاملة إلى جانب صيغها المختصرة في السالنامة؟",
       "question": "droubi-homs-trade-court-salname-1294-1296-evidence",
@@ -22421,7 +22683,8 @@
         "droubi-homs-trade-court-salname-1294-1296",
         "droubi-merchants-and-chamber",
         "muhyiddin-droubi-municipal-service",
-        "homs-municipal-council-salname-1318"
+        "homs-municipal-council-salname-1318",
+        "homs-court-catalogue-register-3-and-8-1-provenance"
       ],
       "focus": "أين حُفظت محاضر مجلس البلدية ومحكمة التجارة التي تقابل قوائم سالنامتَي حمص؟",
       "question": "homs-commercial-court-and-municipal-register-headings-evidence",
@@ -22588,7 +22851,9 @@
         "homs-administrative-council-salname-1308",
         "homs-education-branch-officers-1891",
         "homs-raghib-municipal-name-1891-and-1900",
-        "homs-public-premises-closing-hours-1929"
+        "homs-public-premises-closing-hours-1929",
+        "homs-qada-village-rosters-annuaire-31-32-1899-1901",
+        "homs-municipal-decree-2008-legal-basis-and-notification-1934"
       ],
       "focus": "هل بقي محضر بلدي يكمل أسماء أعضاء مجلس حمص في سنة ١٣١٨هـ؟",
       "question": "homs-municipal-council-salname-1318-evidence",
@@ -22750,7 +23015,8 @@
         "homs-topographic-maps-1934-1942",
         "homs-beyond-wall-to-1946",
         "homs-old-clock-nuri-khalid-public-axis-2026",
-        "homs-nuri-courtyard-dosseman-2010-photograph"
+        "homs-nuri-courtyard-dosseman-2010-photograph",
+        "homs-citadel-urban-edge-ifpo-21544-1930"
       ],
       "focus": "أي مخطط وصورة أرضية يؤكدان اسم جامع لقطة Ifpo-21535 واتجاه التصوير؟",
       "question": "homs-aerial-1933-ifpo-21535-evidence",
@@ -23877,7 +24143,8 @@
         "homs-coppersmith-engraving-hand-tools",
         "homs-textile-souk-south-gate-branches",
         "homs-tailors-fibriya-khan-name",
-        "homs-holiday-market-shopping-dablan-and-maqbi"
+        "homs-holiday-market-shopping-dablan-and-maqbi",
+        "homs-attarin-market-omar-atassi-renewal-inscription-1333"
       ],
       "focus": "أي قيد يسمي سوق العطارين ويحدد موضعه قبل التوسعات المتأخرة؟",
       "question": "homs-attarin-trade-goods-and-crossings-evidence",
@@ -24314,7 +24581,8 @@
         "homs-school-desks-and-second-shifts-2026",
         "homs-girls-boarding-school-presbyterian-catalogues",
         "homs-girls-schools-public-names-1935-1938",
-        "homs-household-study-when-textbooks-were-missing"
+        "homs-household-study-when-textbooks-were-missing",
+        "homs-municipality-girls-rushdiye-teacher-plan-1914"
       ],
       "focus": "هل توجد سجلات تسمّي معلمتي مكتب الإناث كاملًا وتحدد تاريخ افتتاحه؟",
       "question": "homs-girls-school-two-teachers-1318-evidence",
@@ -24542,7 +24810,9 @@
         "shukrallah-akhras-1901-autograph-location",
         "homs-scientific-school-land",
         "ahmad-akhras-merchants-1877",
-        "homs-scientific-school-bab-hud-petition-site-1912"
+        "homs-scientific-school-bab-hud-petition-site-1912",
+        "homs-scientific-school-day-boarder-counts-1912-1914",
+        "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890"
       ],
       "focus": "أين تقع بصمة عمر الأخرس في أصل عريضة ١٩١٢، وهل يذكر سجل تجارة اسمه الأبوي؟",
       "question": "omar-akhras-scientific-school-petition-1912-evidence",
@@ -24605,7 +24875,8 @@
       "related": [
         "homs-scientific-school-land",
         "homs-ittihad-scientific-school-merger-1915-1916",
-        "homs-sharh-majalla-atassi-volume-three-print-1934"
+        "homs-sharh-majalla-atassi-volume-three-print-1934",
+        "homs-scientific-school-day-boarder-counts-1912-1914"
       ],
       "focus": "هل يحمل ملف MF.İBT.317/64 ردًا يحدد ما صُرف فعلاً للمدرسة؟",
       "question": "homs-namli-scientific-school-rent-and-income-evidence",
@@ -25648,7 +25919,8 @@
       "related": [
         "homs-girls-school-two-teachers-1318",
         "homs-girls-boarding-school-presbyterian-catalogues",
-        "homs-hashimiya-school-staff-1925"
+        "homs-hashimiya-school-staff-1925",
+        "homs-municipality-girls-rushdiye-teacher-plan-1914"
       ],
       "focus": "أي قرار رسمي يقابل أسماء المروانية والقرشية والعمرية بترقيمها السابق؟",
       "question": "homs-girls-schools-public-names-1935-1938-evidence",
@@ -29091,7 +29363,8 @@
       "summary": "يضع ابن حوقل حمص على يومين سيرًا نحو ثغر أنطرطوس ويوم نحو سلمية في طرف البادية.",
       "related": [
         "homs-journey-days-istakhri-yaqubi",
-        "homs-jund-four-coastal-towns-and-antartus"
+        "homs-jund-four-coastal-towns-and-antartus",
+        "homs-qada-village-rosters-annuaire-31-32-1899-1901"
       ],
       "focus": "ما المحطات الوسيطة التي كان يمر بها المسافر بين طرطوس وحمص وسلمية؟",
       "question": "homs-tartus-salamiya-east-west-route-ibn-hawqal-evidence",
@@ -29388,7 +29661,8 @@
       "summary": "يرجّح الدارسون صلة المكّي المهنية بالمحكمة مع بقاء المسمّى الوظيفي قيد التحقيق.",
       "related": [
         "homs-makki-aub-manuscript-792",
-        "makki-coffee"
+        "makki-coffee",
+        "homs-sharia-court-register-cover-and-entry-dates-1884-1896"
       ],
       "focus": "هل يرد اسم محمد المكّي في توقيع يصرح بوظيفته في المحكمة؟",
       "question": "homs-makki-court-writing-role-evidence",
@@ -37836,7 +38110,8 @@
         "homs-topographic-maps-1934-1942",
         "homs-beyond-wall-to-1946",
         "homs-hama-road-crushed-stone-tender-1954",
-        "homs-probate-inventory-torn-header-smbh17-1911"
+        "homs-probate-inventory-torn-header-smbh17-1911",
+        "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926"
       ],
       "focus": "ما الأوراق التي تثبت انتقال عمل المساحة والتوسعة من ملف الثلاثينيات إلى قرار اعتماد مخطط ١٩٤٦؟",
       "question": "homs-municipal-planning-contracts-1932-1934-and-1945-sheet-evidence",
@@ -37935,7 +38210,8 @@
       "related": [
         "muhyiddin-droubi-municipal-service",
         "abdulhamid-droubi-canal-maintenance-and-water-plan",
-        "manawwar-najm-and-muhammad-ibrahim-atassi-marriage"
+        "manawwar-najm-and-muhammad-ibrahim-atassi-marriage",
+        "homs-omar-atassi-water-concession-estimate-1914"
       ],
       "focus": "أين عقد بناء خزان الخالدية ومحضر تشغيله، وما مسارات الأنابيب المبيّنة في الرسم؟",
       "question": "homs-khalidiya-water-reservoir-1933-250-cubic-metres-evidence",
@@ -38278,7 +38554,9 @@
       "summary": "يسمي التعليق تقاطع السرايا وساحة الساعة، وتضع ورقة ١٩٤٥ مواضع الساعة والسرايا والشارع على رسم واحد.",
       "related": [
         "clock-square-memory",
-        "homs-quwatli-street-1959-urban-axis"
+        "homs-quwatli-street-1959-urban-axis",
+        "homs-saraya-east-municipal-park-two-parcels-1914",
+        "homs-citadel-urban-edge-ifpo-21544-1930"
       ],
       "focus": "ما الواجهة التي تعين موضع المصور في تقاطع السرايا سنة ١٩٣٢؟",
       "question": "homs-1932-old-clock-serail-corner-map-match-evidence",
@@ -38737,7 +39015,8 @@
       "related": [
         "homs-arab-souk-hisba-gate",
         "homs-nuri-souk-2001-covered-section",
-        "bahiri-droubi-new-street"
+        "bahiri-droubi-new-street",
+        "homs-attarin-market-omar-atassi-renewal-inscription-1333"
       ],
       "focus": "هل يحمل عقد أشغال السوق المسقوف أسماء أصحاب الدكاكين والقطاع الذي تغيّر سقفه؟",
       "question": "homs-droubi-jundi-covered-market-renewal-stages-evidence",
@@ -39689,7 +39968,9 @@
         "rasul-al-hamad-five-heirs-and-mamun-hanafi-proxy",
         "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
         "homs-fatima-khidr-inheritance-claim-and-document-dates",
-        "north-homs-civil-and-land-record-documentation-2017"
+        "north-homs-civil-and-land-record-documentation-2017",
+        "homs-bidaya-register-14-civil-and-penal-parts",
+        "homs-bidaya-register-1-sealed-count-and-loose-page"
       ],
       "focus": "هل ذكر سجل مقابل اسم المتوفى ووصي القاصرين في قضية التركة رقم ١٤٢؟",
       "question": "homs-probate-inventory-torn-header-smbh17-1911-evidence",
@@ -39737,7 +40018,8 @@
       "related": [
         "homs-probate-inventory-torn-header-smbh17-1911",
         "homs-hamidiyya-six-mortgaged-shops",
-        "homs-khalid-zaydal-land-register-1886-spatial-scope"
+        "homs-khalid-zaydal-land-register-1886-spatial-scope",
+        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral"
       ],
       "focus": "هل يسمي أصل القضية كل وارث بصفته، وأي تاريخ يعود إلى رفع الدعوى وأيهما إلى الحكم؟",
       "question": "homs-fatima-khidr-inheritance-claim-and-document-dates-evidence",
@@ -44458,7 +44740,8 @@
         "samman-school-and-qattina",
         "qattina-1932-shore-aerial-survey-ifpo-21546-21554",
         "homs-droubi-zahrawi-orontes-irrigated-parcel-1890",
-        "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900"
+        "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
+        "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote"
       ],
       "focus": "أين مراسلة أهل قطّينة التي ذكرها المطران في ٢٧ نيسان ١٨٩٠، وما صفة نجيب أفندي دروبي فيها؟",
       "question": "qattina-najib-droubi-nasrallah-atallah-route-april-1890-evidence",
@@ -44956,7 +45239,8 @@
         "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
         "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s",
         "abdulqadir-droubi-jamal-al-din-house-boundary-1886",
-        "homs-naim-zahrawi-textile-management-and-siham-akhras"
+        "homs-naim-zahrawi-textile-management-and-siham-akhras",
+        "homs-orchard-owner-gardener-tree-dispute-1893"
       ],
       "focus": "ما صيغة حدود القطعة في الوثيقة ١٠٨ وما منطوق الحكم فيها؟",
       "question": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence",
@@ -44994,30 +45278,33 @@
     },
     {
       "id": "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
-      "title": "نجيب وعبد الله الدروبي في قيود الالتزام بثلاث قرى",
+      "title": "نجيب وعبد الله الدروبي في إحالات سجلات الالتزام بثلاث قرى",
       "axis": "administration",
       "also": [],
       "period": "ottoman",
       "topic": "ضبط الصفة الإدارية والاسم الأبوي وفق كل إحالة قضائية",
       "scope": "محكمة حمص وعلاقة المدينة بريفها أواخر العهد العثماني",
-      "summary": "تقرأ غينو قيدين من محكمة حمص في سياق الالتزام. الأول يسمي نجيب أفندي الدروبي، والثاني يسمي عبد الله أفندي بن نجيب الدروبي.",
+      "summary": "تسمي غينو نجيب أفندي الدروبي في بحث الالتزام بكنيسة بإحالتين مختلفتين، وتحيل إلى الوثيقة ٢ في السجل ٤ لعبد الله أفندي بن نجيب الدروبي.",
       "related": [
         "qattina-najib-droubi-nasrallah-atallah-route-april-1890",
         "homs-droubi-zahrawi-orontes-irrigated-parcel-1890",
-        "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s"
+        "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s",
+        "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote"
       ],
-      "focus": "كيف يكتب قيدا ١٨٩٢ و١٩٠٠ اسمي القريتين وصفة نجيب وعبد الله؟",
+      "focus": "ما القيد الصحيح لنجيب في كنيسة، وكيف ترد صيغة اسم عبد الله في وثيقة سنة ١٩٠٠؟",
       "question": "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900-evidence",
       "batch": 14,
       "edition": 37,
       "sections": [
         {
           "id": "najib",
-          "title": "سجل ٥ سنة ١٨٩٢",
-          "text": "تحيل غينو إلى الوثيقة ١٢٦ من السجل ٥ لذكر نجيب أفندي الدروبي ملتزمًا لقرية ترد في ضبطها Kanīsa. يحتاج الرسم العربي للقرية إلى معاينة القيد.",
-          "grade": "single",
+          "title": "إحالتان إلى السجل ٥ عن سنة ١٨٩٢",
+          "text": "تصل ص ٢٨٦ بين نجيب أفندي الدروبي وقرية Kanīsa والوثيقة ٧٩، وتضع الوثيقة ١٢٦ مع محمد رشيد الجمالي في قطينة. تحيل ص ٢٩٠ إلى الوثيقة ١٢٦ في سياق نجيب وKanīsa. بقي رقم القيد وتاريخه الدقيق قيد التحقق من الدفتر.",
+          "grade": "conflicting",
           "refs": [
-            "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam"
+            "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+            "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+            "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286"
           ]
         },
         {
@@ -45032,11 +45319,12 @@
         {
           "id": "kinship",
           "title": "تعيين نجيب في القيدين",
-          "text": "تثبت صيغة النقل اسم والد عبد الله داخل قيد ١٩٠٠. وتحتاج مطابقة هذا الأب بنجيب المذكور في قيد ١٨٩٢ وبيوميات عطالله إلى تعريف يرد في الوثيقة نفسها أو قيد زمني متصل.",
+          "text": "تثبت صيغة النقل اسم والد عبد الله داخل قيد ١٩٠٠. وتحتاج مطابقة الأب بنجيب المذكور في بحث التزام كنيسة ويوميات عطالله إلى وصف يعيّنه في الوثيقة نفسها أو في قيد آخر.",
           "grade": "unresolved",
           "refs": [
             "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
-            "atallah-droubi-najib-1890"
+            "atallah-droubi-najib-1890",
+            "gueno-smbh5-79-najib-droubi-kanisa-1892-page286"
           ]
         }
       ]
@@ -45053,7 +45341,8 @@
       "related": [
         "droubi-palace-and-municipality",
         "homs-1945-western-plots-and-old-city-fabric",
-        "abdulqadir-droubi-jamal-al-din-house-boundary-1886"
+        "abdulqadir-droubi-jamal-al-din-house-boundary-1886",
+        "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926"
       ],
       "focus": "ما رقم العقار الذي تظهر عنده دار عبد الحميد الدروبي، وأين ينقطع خط القناة في مخطط ١٩٢٦؟",
       "question": "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi-evidence",
@@ -45103,7 +45392,8 @@
         "homs-gardeners-irrigation-professional-organization",
         "homs-hama-main-irrigation-canal",
         "homs-secondary-canal-work-meals-seeds-boissiere",
-        "homs-west-quarter-water-share-boissiere-weulersse-300-lps"
+        "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
+        "homs-garden-canal-use-disputes-1892-1895"
       ],
       "focus": "أين أوامر البلدية التي عيّنت تاريخ وقف ماء القناة الكبرى وعودة الجريان؟",
       "question": "homs-main-canal-spring-maintenance-municipal-permission-evidence",
@@ -45541,7 +45831,8 @@
       "summary": "يعرض بواسيير دورًا نظريًا مدته سبعة أيام. ويورد عن نعمان ٢٤ ساعة لوحدة الاستغلال و١٢ لنصفها وستًا لربعها في المتوسط، مع تدفق مختلف بحسب المأخذ.",
       "related": [
         "homs-orontes-left-bank-wariyya-ghamayya-maaddas",
-        "homs-gardeners-irrigation-professional-organization"
+        "homs-gardeners-irrigation-professional-organization",
+        "homs-garden-canal-use-disputes-1892-1895"
       ],
       "focus": "أين جدول دور ماء مؤرخ يثبت اسم الوحدة وساعاتها واسم المأخذ؟",
       "question": "homs-bustans-weekly-water-turn-24-12-6-hours-evidence",
@@ -50069,7 +50360,8 @@
       "summary": "يصل رامي الدويري مكتبة الشيخة بالأسواق القديمة، ومكتبة طليمات بجورة الشياح، ويؤرخ وجود مكتبة المتنبي في شارع الدبلان إلى ١٩٦٩ في روايته.",
       "related": [
         "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
-        "homs-droubi-cafe-lux-lights-social-space-account"
+        "homs-droubi-cafe-lux-lights-social-space-account",
+        "homs-juret-shayyah-lime-kilns-municipal-sale-1914"
       ],
       "focus": "أي أدلة محال أو إعلانات تثبت عناوين المكتبات الثلاث وتاريخ بدء العمل في مواقعها؟",
       "question": "homs-historical-bookshops-old-souks-dublan-juret-shayyah-evidence",
@@ -51489,7 +51781,8 @@
       "summary": "تتابع ثلاثة أخبار استعمال دار مفيد الأمين المقترح أو المخصص للبحث والتوثيق ومراحل إعادة التأهيل التي أُعلن عنها.",
       "related": [
         "homs-zahrawi-palace-study",
-        "rastan-talbisah-cultural-centres-alternative-premises-2026"
+        "rastan-talbisah-cultural-centres-alternative-premises-2026",
+        "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic"
       ],
       "focus": "أي غرف دار مفيد الأمين خُصصت للوثائق أو الاطلاع عليها؟",
       "question": "homs-mufid-al-amin-house-documentation-centre-reuse-evidence",
@@ -51670,6 +51963,1206 @@
           "refs": [
             "sahafa-homs-al-qafila-volume-1-1951-guest-596-and-597",
             "sahafa-homs-newspaper-volume-70-1961-guest-148-and-149"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sharia-court-register-cover-and-entry-dates-1884-1896",
+      "title": "غلاف سجل الشرع الحمصي وتواريخ القيود بين ١٨٩٣ و١٨٩٦",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تأريخ دفاتر القضاء",
+      "scope": "محكمة حمص الشرعية",
+      "summary": "يضع وصف غينو تاريخًا ماليًا في غلاف الدفتر وتواريخ هجرية للقيود. يغيّر الفصل بينهما الفترة التي يصلح السجل شاهدًا عليها.",
+      "related": [
+        "homs-bidaya-court-yearbook-layout",
+        "homs-makki-court-writing-role",
+        "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
+        "homs-al-fadail-mosque-waqf-tlaymat-trustee-1893"
+      ],
+      "focus": "هل يوضح الغلاف أو أثر التجليد مراحل استعمال الدفتر قبل أول قيد؟",
+      "question": "homs-sharia-court-register-cover-and-entry-dates-1884-1896-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "cover",
+          "title": "تاريخ الغلاف",
+          "text": "قرأت الباحثة على صفحة الغلاف ٣١ تموز ١٣٠٠ في التقويم المالي العثماني، ووافقت به ١٢ آب ١٨٨٤. تذكر أن الختم الرسمي ظاهر مع هذا التأريخ.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896"
+          ]
+        },
+        {
+          "id": "bounds",
+          "title": "أول قيد وآخر قيد",
+          "text": "تضع بداية التدوين المقروء في محرم ١٣١١ الموافق لآب ١٨٩٣، وآخره في شوال ١٣١٣ الموافق لآذار ١٨٩٦. وتؤرخ القيود في الدفتر بالهجري فيما يؤرخ الغلاف بالمالي.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896"
+          ]
+        },
+        {
+          "id": "gap",
+          "title": "الفترة التي تسبق أول تدوين",
+          "text": "يحتاج تفسير الفاصل إلى معاينة الأوراق الأولى والختم، والتحقق من استعمالها وترتيبها. وتثبت إحالة كل قضية تاريخها كما يظهر في قيدها.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bidaya-register-14-civil-and-penal-parts",
+      "title": "دفتر البداية رقم ١٤ وقسماه المدني والجزائي",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "ترتيب دفاتر المحكمة",
+      "scope": "محكمة بداية حمص · فهرس السجلات القضائية",
+      "summary": "تفصل دراسة غينو دفترًا مدنيًا مؤرخًا بسنة ١٩٠١ عن سجل جزائي مؤرخ بسنة ١٩٠٩ داخل مادة مفهرسة تحت الرقم ١٤.",
+      "related": [
+        "homs-bidaya-court-yearbook-layout",
+        "homs-probate-inventory-torn-header-smbh17-1911",
+        "homs-bidaya-register-1-sealed-count-and-loose-page",
+        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral",
+        "homs-smbh15-appeal-register-and-opening-formula",
+        "homs-court-catalogue-register-3-and-8-1-provenance",
+        "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic"
+      ],
+      "focus": "هل تظهر الحدود المادية بين القسمين في التجليد والختم وترقيم الصفحات؟",
+      "question": "homs-bidaya-register-14-civil-and-penal-parts-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "civil",
+          "title": "القيد المدني ١٤–١",
+          "text": "يعطي الملحق للقسم المدني مدة سنة ١٩٠١ و٥٥ صفحة. يتيح هذا التعريف إحالة مستقلة عند نقل محضر من هذا القسم.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-bidaya-register-14-civil-1901-penal-1909"
+          ]
+        },
+        {
+          "id": "penal",
+          "title": "القيد الجزائي ١٤–٢",
+          "text": "يسجل الملحق للقسم الجزائي سنة ١٩٠٩ و٣٠٣ صفحات. وتذكر الباحثة تكرار المصادقة وترقيم السجلين داخل الكراسة.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-bidaya-register-14-civil-1901-penal-1909"
+          ]
+        },
+        {
+          "id": "ref",
+          "title": "ما الذي يعيّنه رقم ١٤؟",
+          "text": "رقم الفهرس يجمع سجلين تختلف وظيفتهما ومدتهما. يحدد رقم القسم وصفحته محل الاستشهاد ويتيح مقارنة شكل المصادقة بينهما.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-bidaya-register-14-civil-1901-penal-1909"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bidaya-register-1-sealed-count-and-loose-page",
+      "title": "الصفحة الملحقة وعدد صفحات سجل بداية حمص الأول",
+      "axis": "memory",
+      "also": [],
+      "period": "ottoman",
+      "topic": "مادية دفتر المحكمة",
+      "scope": "محكمة بداية حمص · السجل ١",
+      "summary": "تقابل غينو العدد الوارد تحت ختم رئيس المحكمة بعدد أوراق السجل المفهرس وتبحث في صلة ملحقه بآخر قيد منظور.",
+      "related": [
+        "homs-bidaya-register-14-civil-and-penal-parts",
+        "homs-probate-inventory-torn-header-smbh17-1911",
+        "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic"
+      ],
+      "focus": "هل أضيفت الورقة بعد المصادقة على عدد صفحات الدفتر؟",
+      "question": "homs-bidaya-register-1-sealed-count-and-loose-page-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "count",
+          "title": "العدد في المصادقة والفهرس",
+          "text": "تذكر الباحثة أن المصادقة تشير إلى ١٩٨ صفحة في الدفتر الأول، وأن فهرس مارينو وأوكاوارا يورد ١٩٩ صفحة. وتصف ورقة مثبتة في آخره.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-bidaya-register-1-seal-198-and-loose-sheet-199"
+          ]
+        },
+        {
+          "id": "case",
+          "title": "قيدان لقضية واحدة",
+          "text": "تقدم الباحثة الورقة الأخيرة بوصفها إعادة قيد لقضية سُجلت قبلها. وتفرق بين بيان يوم توقيع الوثيقة في أحد الموضعين وبيان تاريخ المصاريف في الموضع الملحق.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-bidaya-register-1-seal-198-and-loose-sheet-199"
+          ]
+        },
+        {
+          "id": "register",
+          "title": "المصادقة والورقة المضافة",
+          "text": "يحتاج عدّ الأوراق ومضاهاة القيدين إلى صورة الختم وصفحتيهما. تُفصل الإحالة إلى القضية الواحدة عن عدد مواضع تقييدها.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-homs-bidaya-register-1-seal-198-and-loose-sheet-199"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral",
+      "title": "نزاع أرض فاطمة بنت إبراهيم وإحالته إلى القسم المدني سنة ١٨٩١",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "الاختصاص القضائي والملكية",
+      "scope": "محكمة بداية حمص · السجل ٦",
+      "summary": "تكشف قراءة المحضر رقم ٢٥ أن قرار القسم الجزائي تناول مسار الدعوى، وأحال نزاع الملك إلى القسم المدني.",
+      "related": [
+        "homs-bidaya-court-yearbook-layout",
+        "homs-fatima-khidr-inheritance-claim-and-document-dates",
+        "homs-bidaya-register-14-civil-and-penal-parts",
+        "homs-smbh15-appeal-register-and-opening-formula",
+        "homs-orchard-owner-gardener-tree-dispute-1893"
+      ],
+      "focus": "هل بقي قيد مدني للنزاع يعين نتيجة المطالبة بالملك؟",
+      "question": "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "minute",
+          "title": "السجل والوثيقة والتاريخ",
+          "text": "تعين غينو الوثيقة ٢٥ في الصفحة ٧ من الدفتر ٦ وتؤرخها إلى ١٩ تشرين الثاني ١٣٠٧ مالي الموافق ١ كانون الأول ١٨٩١.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh6-doc25-fatima-ibrahim-land-referral-december-1891"
+          ]
+        },
+        {
+          "id": "sections",
+          "title": "انتقال مسار الدعوى",
+          "text": "تربط القراءة إغلاق المسار الجزائي بالمادة ١٢٣ من أصول المحاكمة الجزائية وتثبت إحالة مسألة الملك إلى المدني. يمنح القرار طريقًا لمتابعة النزاع في سجل منفصل.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh6-doc25-fatima-ibrahim-land-referral-december-1891"
+          ]
+        },
+        {
+          "id": "outcome",
+          "title": "ما بقي للفصل في الملك",
+          "text": "تثبت الإحالة اختصاص نظر النزاع في هذه المرحلة. ويُطلب محضر المدني أو الصلح الموثق لمعرفة نتيجة التنازع وما قدَّمه الخصوم من أوراق.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-smbh6-doc25-fatima-ibrahim-land-referral-december-1891"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-qada-village-rosters-annuaire-31-32-1899-1901",
+      "title": "قرى قضاء حمص بين القصبة والنواحي في سالنامتَي ١٨٩٩–١٩٠١",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تبدل توزيع النواحي",
+      "scope": "قضاء حمص وقراه",
+      "summary": "تعرض المقارنة توزيع ١٣١ قرية في دفعتين متتاليتين. يتغير موضع إسناد القرى إلى القصبة أو الناحية في الجدول التالي.",
+      "related": [
+        "homs-municipal-council-salname-1318",
+        "homs-tartus-salamiya-east-west-route-ibn-hawqal"
+      ],
+      "focus": "ما المرسوم أو سجل الدائرة الذي يوافق إعادة توزيع القرى في السالنامة الثانية؟",
+      "question": "homs-qada-village-rosters-annuaire-31-32-1899-1901-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "first",
+          "title": "القصبة في الدفعة ٣١",
+          "text": "يضع الرسم في أطروحة غينو ٩٢ قرية تحت قصبة حمص في قراءة دفعة ١٨٩٩–١٩٠٠، وتظهر في بقية التوزيع ناحيتان.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-qada-villages-volumes-31-32-annuaire-annex4"
+          ]
+        },
+        {
+          "id": "second",
+          "title": "خمس نواح في الدفعة ٣٢",
+          "text": "تعطي الدفعة اللاحقة وفق المقابلة ١٣١ قرية موزعة على خمس نواح. وتظهر القصبة في هذه القراءة موضعًا لمركز القضاء، مع نقل القرى المقيدة مباشرة تحتها إلى النواحي.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-qada-villages-volumes-31-32-annuaire-annex4"
+          ]
+        },
+        {
+          "id": "names",
+          "title": "تعيين القرى بين القيد والخريطة",
+          "text": "يرصد الملحق اختلاف كتابة أسماء مواضع بين السالنامتين. ويبقى توثيق حدود النواحي وما كان نافذًا محليًا بحاجة إلى مقابلة النص الإداري بالخريطة وسجلات الدوائر.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-homs-qada-villages-volumes-31-32-annuaire-annex4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
+      "title": "عبد الحميد الدروبي وخبر تجديد مبنى محكمة حمص الشرعية سنة ١٨٩٤",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "أعيان حمص وعمران القضاء",
+      "scope": "محكمة حمص الشرعية · ملف الدروبي",
+      "summary": "تحيل ترجمة عبد الحميد الدروبي إلى خبر مساهمته في إصلاح مبنى المحكمة الشرعية سنة ١٨٩٤. ويُقرأ الخبر بجانب قيد تشغيل المحكمة في تسعينيات القرن التاسع عشر.",
+      "related": [
+        "droubi-homs-trade-court-salname-1294-1296",
+        "homs-sharia-court-register-cover-and-entry-dates-1884-1896"
+      ],
+      "focus": "أي جزء من مبنى المحكمة الشرعية شمله العمل سنة ١٨٩٤؟",
+      "question": "abdulhamid-droubi-homs-sharia-court-building-repair-1894-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "repair",
+          "title": "عمل في المبنى",
+          "text": "يربط فارس الأتاسي اسم الدروبي بخبر إعمار وتجديد مبنى المحكمة عندما تدهورت حاله. ويؤرخ الخبر بعام ١٨٩٤ في سياق ترجمته.",
+          "grade": "single",
+          "refs": [
+            "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9"
+          ]
+        },
+        {
+          "id": "duties",
+          "title": "خبر ترميم ومحكمة تعمل في الفترة نفسها",
+          "text": "تذكر ترجمة الدروبي رئاسة محكمة التجارة في مرحلة أسبق. ويأتي خبر سنة ١٨٩٤ في سياق عمارة المحكمة الشرعية. ويرصد وصف آخر قيود سنة ١٨٩٣ إلى سنة ١٨٩٦ في دفتر الشرع الحمصي.",
+          "grade": "single",
+          "refs": [
+            "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
+            "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896"
+          ]
+        },
+        {
+          "id": "site",
+          "title": "التحقق من موضع العمل",
+          "text": "يسند خبر التجديد اسم المشاركة وسنة العمل. يُطلب أصل الإحالة لمعرفة وصف المبنى ومقدار ما شمله من إصلاح وإمكانية ربطه بموضع قائم.",
+          "grade": "unresolved",
+          "refs": [
+            "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-smbh15-appeal-register-and-opening-formula",
+      "title": "سجل البداية ١٥ وصيغة قيد الطعن في حمص",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "الاستئناف وتحرير المحاضر",
+      "scope": "محكمة بداية حمص · السجل ١٥",
+      "summary": "يظهر في جرد سجلات حمص دفتر خصص للاستئناف. وتعين غينو افتتاحًا مألوفًا لطلبات الطعن وتعرض فترة الدفتر في موضعين.",
+      "related": [
+        "homs-bidaya-register-14-civil-and-penal-parts",
+        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral"
+      ],
+      "focus": "ما تاريخ بدء دفتر الاستئناف رقم ١٥ في أول محضر مصدّق؟",
+      "question": "homs-smbh15-appeal-register-and-opening-formula-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "formula",
+          "title": "الصيغة التي تعيّن الدائرة",
+          "text": "تتعرف الباحثة إلى العريضة الاستئنافية في أول السطر عند ذكر دائرة الاستئناف وتقديم الاستدعاء. تساعد هذه الصيغة عند فهرسة القضايا داخل الدفاتر المختلطة.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh15-homs-appeal-register-formula-and-inventory"
+          ]
+        },
+        {
+          "id": "span",
+          "title": "مدة السجل في العرض والجرد",
+          "text": "يضع عرض الفصل نشاط الدفتر في ١٩٠٣–١٩٠٤، وتورد قائمة المصادر ١٩٠٢–١٩٠٤ لدفتر يحمل الرقم نفسه. يحتاج ضبط المدة إلى تاريخَي أول محضر وآخره.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-smbh15-homs-appeal-register-formula-and-inventory"
+          ]
+        },
+        {
+          "id": "jurisdiction",
+          "title": "تمييز الطعن من أول نظر",
+          "text": "يتصل وصف الدفتر بالعروض الاستئنافية في القسم الجزائي. ويُطلب نص القيد لتعيين المحكمة التي نظرت أولًا ومحل القرار عند المراجعة.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh15-homs-appeal-register-formula-and-inventory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-court-catalogue-register-3-and-8-1-provenance",
+      "title": "قيدا غزة ودمشق في الفهرس المنسوب إلى محكمة حمص",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "نسبة الدفاتر إلى المحاكم",
+      "scope": "فهرس الحفظ · حمص ودمشق وغزة",
+      "summary": "تشير مقارنة فهرس الحفظ بالمحتوى إلى اختلاف جهة الإنشاء عن الاسم العام للمجموعة في مادتين على الأقل.",
+      "related": [
+        "homs-bidaya-register-14-civil-and-penal-parts",
+        "homs-commercial-court-and-municipal-register-headings"
+      ],
+      "focus": "متى اجتمعت هذه الدفاتر في الفهرس الذي حمل اسم حمص؟",
+      "question": "homs-court-catalogue-register-3-and-8-1-provenance-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "three",
+          "title": "القيد رقم ٣",
+          "text": "تعلل غينو تجاوز رقم ٣ في جرد محكمة بداية حمص بأن الدفتر المعنون في الحفظ مع مواد حمص صادر عن محكمة البداية في غزة.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-court-fonds-register-3-gaza-and-8-1-damascus"
+          ]
+        },
+        {
+          "id": "eight",
+          "title": "المادة ٨–١",
+          "text": "يذكر موضع مقارنة الجرد المركب أن المادة ٨–١ تنتمي إلى محكمة تجارة دمشق. يثبت الرقم الموروث حيث يُحتاج إليه لاسترداد المادة، ويدون اسم المحكمة التي أصدرتها في حقل مستقل.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-court-fonds-register-3-gaza-and-8-1-damascus"
+          ]
+        },
+        {
+          "id": "linked",
+          "title": "انتقال الوحدة بين الخزائن",
+          "text": "لا يشرح هذا الوصف متى ألحق الدفتران بقائمة حمص أو من نقلها. يمكن لمحضر ضمّ المجموعة أو سجل موادها القديم أن يحدد كيفية الانتقال.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-homs-court-fonds-register-3-gaza-and-8-1-damascus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic",
+      "title": "لغة دفاتر البداية بين قصر الزهراوي ومجموعة دمشق",
+      "axis": "institutions",
+      "also": [],
+      "period": "ottoman",
+      "topic": "خزائن سجلات المحاكم",
+      "scope": "قصر الزهراوي · مركز الوثائق التاريخية",
+      "summary": "يفصل جرد غينو بين جهات الحفظ ويعين لغة الدفاتر على مستوى كل وحدة، بما يفيد في التخطيط لقراءة الأوراق والصيغ.",
+      "related": [
+        "homs-bidaya-register-1-sealed-count-and-loose-page",
+        "homs-bidaya-register-14-civil-and-penal-parts",
+        "homs-mufid-al-amin-house-documentation-centre-reuse"
+      ],
+      "focus": "ما المواضع التي يتغير فيها لسان التدوين داخل الدفاتر الثنائية؟",
+      "question": "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "palace",
+          "title": "السجلان ٢ و٤ في مخزن القصر",
+          "text": "تضع غينو السجلين ٢ و٤ في المجموعة التي عاينتها في القصر، وتعطيهما العثمانية لغةً للتدوين. وتقيد الرقمين بين معقوفين بوصفهما ترتيب العرض في البحث.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-zahrawi-palace-court-corpus-arabic-and-ottoman"
+          ]
+        },
+        {
+          "id": "damascus",
+          "title": "ثلاثة دفاتر بلغتين",
+          "text": "يشير الجرد إلى الجمع بين العربية والعثمانية في الأرقام ١٧ و١٩ و٢٠ في المجموعة المحفوظة في دمشق وقت الفهرسة. تُستعمل هذه الأرقام مع اسم مجموعة الحفظ تفاديًا لدمج القيدين ٢ أو ٤ بين المجموعتين.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-zahrawi-palace-court-corpus-arabic-and-ottoman"
+          ]
+        },
+        {
+          "id": "folio",
+          "title": "اللغة على مستوى القيد",
+          "text": "تصف قائمة الملحق الدفتر كله، ويبقى تعيين لغة كل ورقة أو موضع انتقال اللغة مهمة عند إجراء الجرد التفصيلي.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-homs-zahrawi-palace-court-corpus-arabic-and-ottoman"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote",
+      "title": "قيد نجيب الدروبي في كنيسة وإحالتا العُشر في قطينة",
+      "axis": "trade",
+      "also": [],
+      "period": "ottoman",
+      "topic": "نزاعات العُشر وتعيين المحاضر",
+      "scope": "قرية كنيسة في قراءة غينو · قطينة · محكمة حمص",
+      "summary": "يذكر وصف الدعويين نجيب الدروبي في قرية تقرأ Kanīsa ومحمد رشيد الجمالي في قطينة. تختلف إحالة خبر نجيب بين موضعين من الأطروحة نفسها.",
+      "related": [
+        "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
+        "qattina-najib-droubi-nasrallah-atallah-route-april-1890"
+      ],
+      "focus": "أي القيدين يذكر نجيب الدروبي وقرية Kanīsa داخل المتن؟",
+      "question": "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "kanisa",
+          "title": "نجيب الدروبي في عرض الدعوى الأولى",
+          "text": "تربط ص ٢٨٦ قصة نجيب أفندي باعتراض على عدم أداء العُشر في Kanīsa، وتحيل في ترتيبها إلى القيد ٧٩ المؤرخ في ١٠ تشرين الثاني ١٨٩٢.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh5-79-najib-droubi-kanisa-1892-page286"
+          ]
+        },
+        {
+          "id": "qattina",
+          "title": "محمد رشيد الجمالي في الدعوى الثانية",
+          "text": "تضع الحاشية في الموضع نفسه وثيقة ١٢٦ في ١٩ كانون الثاني ١٨٩٣، وتربط سردها بمنازعة تخص قطينة ومحمد رشيد الجمالي.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286"
+          ]
+        },
+        {
+          "id": "footnote",
+          "title": "اختلاف موضع الحاشية",
+          "text": "تعيد الحاشية ٢١٣ في ص ٢٩٠ وصل قصة نجيب والقرية بالرقم ١٢٦ وتورد يومًا آخر من تشرين الثاني ١٨٩٢. يقتضي توثيق الاسم الزراعي ورقم القيد معاينة ص ٧٣–٧٤ وص ١٠١–١٠٢ من السجل ٥.",
+          "grade": "conflicting",
+          "refs": [
+            "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+            "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286",
+            "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-al-fadail-mosque-waqf-tlaymat-trustee-1893",
+      "title": "محمد ناصر طليمات في قيد تولية وقف جامع الفضائل",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "تولية الوقف أمام المحكمة",
+      "scope": "جامع الفضائل · حمص · السجل الشرعي",
+      "summary": "تُحيل قراءة للسجل الشرعي إلى قيد يسمي محمد ناصر طليمات متوليًا على وقف جامع الفضائل عام ١٨٩٣.",
+      "related": [
+        "homs-al-fahm-waqf-garden-water-1810",
+        "homs-sharia-court-register-cover-and-entry-dates-1884-1896"
+      ],
+      "focus": "ما الوقفية التي أحال إليها القيد الشرعي عند تسمية المتولي؟",
+      "question": "homs-al-fadail-mosque-waqf-tlaymat-trustee-1893-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "court",
+          "title": "قيد الإعلام في السجل",
+          "text": "يعرف الوصف المادة بإعلام محمد ناصر طليمات المتولي على وقف الجامع، ويضعها في القيد ٨٦ بتاريخ أول ربيع الآخر ١٣١١. ويصل عرض غينو القيد بالإحالة التي أوردها الزهراوي.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-waqf-al-fadail-tlaymat-1893-sijill86"
+          ]
+        },
+        {
+          "id": "function",
+          "title": "المتولي والجهة المنتفعة",
+          "text": "تعيّن عبارة التولية اسم المسؤول، وتعين اسم الجامع في تعريف الوقف. تحتاج تفاصيل شروط التولية وجهات الصرف إلى الوقفية أو الإعلام الكامل.",
+          "grade": "single",
+          "refs": [
+            "gueno-homs-waqf-al-fadail-tlaymat-1893-sijill86"
+          ]
+        },
+        {
+          "id": "duration",
+          "title": "تعاقب إدارة الوقف",
+          "text": "يؤرّخ القيد مرحلة إدارة موثقة في تسعينيات القرن التاسع عشر. ويمكن لمقابلة وقفية التأسيس وقيود متولين آخرين أن تبين ما تغير في إجراءات الإدارة.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-homs-waqf-al-fadail-tlaymat-1893-sijill86"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-orchard-owner-gardener-tree-dispute-1893",
+      "title": "صاحبة بستان وبستانيها في قيد قطع الشجر لعام ١٨٩٣",
+      "axis": "daily",
+      "also": [],
+      "period": "ottoman",
+      "topic": "العمل اليومي في البساتين",
+      "scope": "محكمة حمص · بساتين المدينة",
+      "summary": "يحتفظ قيد قضائي مؤرخ في ١٥ تموز ١٨٩٣ بأثر نزاع بين صاحبة بستان والبستاني حول قطع شجرة.",
+      "related": [
+        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral",
+        "homs-droubi-zahrawi-orontes-irrigated-parcel-1890"
+      ],
+      "focus": "ماذا دوّن الكاتب عن إذن قطع الشجر وتبعاته على العمل؟",
+      "question": "homs-orchard-owner-gardener-tree-dispute-1893-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "record",
+          "title": "تقييد نزاع صغير",
+          "text": "تحيل غينو إلى القيد ٢٠١ من دفتر محكمة البداية ٥، ص ١٥٢. وتذكر صاحبة البستان في طرف والبستاني في الطرف الآخر، وسبب الخصومة المتصل بقطع شجر.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh5-201-homs-woman-orchard-gardener-1893"
+          ]
+        },
+        {
+          "id": "work",
+          "title": "ملكية الشجر وعمل البستاني",
+          "text": "يتيح ذكر الطرفين استقصاء حدود العمل في البستان. ويحتاج بيان حق العامل في القطع أو في الناتج إلى نص العلاقة وشهادة الطرفين في المحضر.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-smbh5-201-homs-woman-orchard-gardener-1893"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تاريخ الإثبات",
+          "text": "يقيد المرجع التاريخين ٣ تموز ١٣٠٩ مالي و١٥ تموز ١٨٩٣. يتعلق ذلك بتاريخ القيد المشار إليه، وتُستكمل منه قرينة زمن العمل موضع الخصومة بعد معاينة الأصل.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh5-201-homs-woman-orchard-gardener-1893"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-garden-canal-use-disputes-1892-1895",
+      "title": "انتفاع البساتين بماء القنوات في محضرين من محكمة حمص",
+      "axis": "water",
+      "also": [],
+      "period": "ottoman",
+      "topic": "خلافات الري أمام القضاء",
+      "scope": "بساتين حمص · أقنية العاصي",
+      "summary": "تجمع دراسة غينو إحالتين من ١٨٩٢ و١٨٩٥ ضمن قضايا تخص انتفاع البساتين بماء القنوات وتوقف السقي.",
+      "related": [
+        "homs-bustans-weekly-water-turn-24-12-6-hours",
+        "homs-main-canal-spring-maintenance-municipal-permission"
+      ],
+      "focus": "هل يسمّي أحد المحضرين مجرى الماء أو دارته الزمنية؟",
+      "question": "homs-garden-canal-use-disputes-1892-1895-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "cases",
+          "title": "القيدان وتاريخاهما",
+          "text": "تورد الدراسة الوثيقة ٤٩ من السجل ٥، ص ٣٦–٣٧، وتؤرخها إلى ٣ تموز ١٨٩٢، والوثيقة ٥٣ من السجل ٨، ص ٥٠–٥١، وتؤرخها إلى ١٠ أيلول ١٨٩٥.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh5-49-smbh8-53-homs-garden-irrigation-conflicts"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "حق الماء كما يظهر في الخلاف",
+          "text": "تقدم الباحثة القيدين ضمن حديثها عن شكاوى الانتفاع بالقنوات. ويتعين من الأصل وحده أكان الاعتراض على إغلاق مجرى أو قطع دور ماء أو على منشأة بعينها.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-smbh5-49-smbh8-53-homs-garden-irrigation-conflicts"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "وصل الشكوى إلى الموضع",
+          "text": "يحتاج تعيين امتداد القناة وأسماء المنتفعين فيها إلى قراءة حدود البستان وألفاظ المأخذ والوصف المكاني إن وجدت في المتن.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-smbh5-49-smbh8-53-homs-garden-irrigation-conflicts"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926",
+      "title": "من قرارات القاضي العقاري إلى لوحات باب السباع وباب الدريب",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "قراءة تقسيمات المسح العقاري",
+      "scope": "باب السباع · باب الدريب · جمال الدين",
+      "summary": "يميّز جرد الخرائط بين دائرة باب السباع ودائرة باب الدريب، ويعين أقسامًا لكل حي في لوحات موسومة باسم القاضي العقاري.",
+      "related": [
+        "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet"
+      ],
+      "focus": "ما رقم القرار الذي يوافق الحد المرسوم في كل قسم من اللوحة؟",
+      "question": "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "districts",
+          "title": "دوائر وأقسام في فهرس المسح",
+          "text": "ترد لوحتا باب السباع في الدائرة الثانية، وترد أقسام باب الدريب وجمال الدين تحت الثالثة. يميز القيد بين رقم الدائرة واسم الحي ورقم القسم عند الاستشهاد بالخريطة.",
+          "grade": "single",
+          "refs": [
+            "gueno-duraffourd-homs-bab-sebaa-bab-dreibe-sections-1926"
+          ]
+        },
+        {
+          "id": "receipt",
+          "title": "تسلم اللوحات والمقياس",
+          "text": "تسجل أوصاف العينة مقياس ١ إلى ٥٠٠، وتاريخ التسلم ١٥ آذار ١٩٢٦ واسمَي دوريه وبلوتشينسكي. وتربط عنوان اللوحة بقرارات القاضي العقاري.",
+          "grade": "single",
+          "refs": [
+            "gueno-duraffourd-homs-bab-sebaa-bab-dreibe-sections-1926"
+          ]
+        },
+        {
+          "id": "street",
+          "title": "أثر القرار في خطوط الرسم",
+          "text": "تتطلب معرفة القطعة المقصودة بقرار معين مقارنة اللوحتين المتجاورتين ومحضر القرار، وتعيين ما تدل عليه خطوط الرسم في مفتاح كل خريطة.",
+          "grade": "unresolved",
+          "refs": [
+            "gueno-duraffourd-homs-bab-sebaa-bab-dreibe-sections-1926"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-omar-atassi-water-concession-estimate-1914",
+      "title": "امتياز جرّ الماء إلى حمص في مراسلة بلدية ١٩١٤",
+      "axis": "water",
+      "also": [],
+      "period": "mandate",
+      "topic": "تدبير المياه والامتياز البلدي",
+      "scope": "مدينة حمص · البلدية · مجلس المبعوثان",
+      "summary": "يحفظ خبر تموز ١٩١٤ مرحلةً من متابعة مشروع الماء العائد إلى عهد عبد الحميد الدروبي، ويجعل لكل من الماء والكهرباء تقديرًا مستقلًا.",
+      "related": [
+        "abdulhamid-droubi-canal-maintenance-and-water-plan",
+        "homs-khalidiya-water-reservoir-1933-250-cubic-metres",
+        "omar-yahya-atassi-homs-municipal-title-signature-1914"
+      ],
+      "focus": "هل بقيت الرسوم التي أعدها المهندس لمشروع الماء عام ١٩١٤؟",
+      "question": "homs-omar-atassi-water-concession-estimate-1914-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "plan",
+          "title": "متابعة مشروع جرّ الماء",
+          "text": "يذكر النقل أن رئيس البلدية عمر الأتاسي تابع مشروع الدروبي لجرّ الماء النقي، مستعينًا بمهندس إنكليزي لإعداد الرسوم.",
+          "grade": "single",
+          "refs": [
+            "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates"
+          ]
+        },
+        {
+          "id": "costs",
+          "title": "تقديران في الخبر",
+          "text": "ينقل العرض تقدير ٥٨ ألف ليرة إنكليزية للماء و٤٠ ألفًا للكهرباء. يحدد كل تقدير وجهة منفصلة في مرحلة إعداد المشروع.",
+          "grade": "single",
+          "refs": [
+            "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates",
+            "eastview-lisan-alhal-1914-07-02-homs-municipal-reference"
+          ]
+        },
+        {
+          "id": "concession",
+          "title": "المراسلة والامتياز",
+          "text": "يذكر النقل سعي وصفي الأتاسي في مسألة الامتياز. يبقى إقرار الامتياز وتنفيذ الأشغال بحاجة إلى قرار أو وثيقة هندسية تنتمي إلى المرحلة التالية.",
+          "grade": "unresolved",
+          "refs": [
+            "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-juret-shayyah-lime-kilns-municipal-sale-1914",
+      "title": "كلس جورة الشياح وتدخل البلدية في بيع القنطار",
+      "axis": "trade",
+      "also": [],
+      "period": "mandate",
+      "topic": "أسعار مواد البناء",
+      "scope": "جورة الشياح · أسواق حمص",
+      "summary": "يذكر خبر منسوب إلى عدد تموز ١٩١٤ أن عريضة أهلية حول أسعار الكلس أعقبها حرق البلدية كميات لحاجتها وللبيع.",
+      "related": [
+        "homs-historical-bookshops-old-souks-dublan-juret-shayyah",
+        "homs-citadel-basalt-and-limestone"
+      ],
+      "focus": "كيف قيّدت البلدية إنتاج الكلس وبيعه بالقنطار في حساباتها؟",
+      "question": "homs-juret-shayyah-lime-kilns-municipal-sale-1914-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "material",
+          "title": "حرق الكلس في أطراف حمص",
+          "text": "يعين النقل جورة الشياح موضعًا لحرق الكلس، ويذكر عريضة رفعت إلى رئيس البلدية عمر الأتاسي بشأن الغلاء.",
+          "grade": "single",
+          "refs": [
+            "atassi-lisan-1914-omar-municipality-lime-juret-shayyah"
+          ]
+        },
+        {
+          "id": "municipal-sale",
+          "title": "القنطار وحدة المعاملة",
+          "text": "يورد الخبر أن البلدية أخذت مقدار حاجتها وباعت القنطار بنصف السعر الذي شكاه الأهالي. يبقى القدر النقدي الدقيق والكمية الكلية بحاجة إلى كشف البيع أو نص الخبر الكامل.",
+          "grade": "single",
+          "refs": [
+            "atassi-lisan-1914-omar-municipality-lime-juret-shayyah",
+            "eastview-lisan-alhal-1914-07-02-homs-municipal-reference"
+          ]
+        },
+        {
+          "id": "site",
+          "title": "الأفران وموضع البيع",
+          "text": "يدل ظهور اسم جورة الشياح في سياق الإنتاج على نطاق مكاني. وتحتاج مواضع الأفران وتاريخ استمرارها إلى إذن حرق أو سجل عقاري أو وصف مستقل للحي.",
+          "grade": "unresolved",
+          "refs": [
+            "atassi-lisan-1914-omar-municipality-lime-juret-shayyah"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-saraya-east-municipal-park-two-parcels-1914",
+      "title": "قطعتا الأرض شرقي السرايا ومشروع متنزه حمص سنة ١٩١٤",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "الأرض البلدية والفضاء العام",
+      "scope": "شرقي السرايا · حمص",
+      "summary": "تذكر رواية صحفية شراء قطعتين شرقي دار الحكومة وغرس الأشجار فيهما لتهيئة متنزه، وتورد تدبير سداد القيمة في أثناء العمل.",
+      "related": [
+        "homs-saraya-plans-and-city",
+        "homs-1932-old-clock-serail-corner-map-match",
+        "homs-kazkhane-municipal-hospital-temporary-site-1914"
+      ],
+      "focus": "أين تظهر القطعتان في خرائط المسح التالية لعهد الانتداب؟",
+      "question": "homs-saraya-east-municipal-park-two-parcels-1914-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "parcels",
+          "title": "أرضان شرقي دار الحكومة",
+          "text": "يعين النقل شراء قطعتين من الإدارة العسكرية شرقي السرايا الجديدة، ووصفهما بأنهما باعثتان للغبار في محيط الشوارع.",
+          "grade": "single",
+          "refs": [
+            "atassi-lisan-1914-two-parcels-east-of-homs-serail-public-garden"
+          ]
+        },
+        {
+          "id": "planting",
+          "title": "غرس الأشجار قبل استكمال الإجراءات",
+          "text": "يذكر خبر تموز مباشرة غرس الأشجار مع ورود مهلة لسداد قيمة الأرض. يعين ذلك مرحلة من تهيئة المتنزه، فيما تحتاج مساحة المتنزه وتمام تجهيزه إلى شاهد آخر.",
+          "grade": "single",
+          "refs": [
+            "atassi-lisan-1914-two-parcels-east-of-homs-serail-public-garden",
+            "eastview-lisan-alhal-1914-07-02-homs-municipal-reference"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "تثبيت موضع القطعتين",
+          "text": "يشير الخبر إلى الجهة الشرقية من السرايا التي كانت قائمة في ذلك العهد. وتحتاج مطابقة القطعتين بخرائط تالية إلى أرقام أرض أو أبعاد سُجلت عند البيع.",
+          "grade": "unresolved",
+          "refs": [
+            "atassi-lisan-1914-two-parcels-east-of-homs-serail-public-garden"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-attarin-market-omar-atassi-renewal-inscription-1333",
+      "title": "لوحة سنة ١٣٣٣هـ فوق مدخل سوق العطّارين بحمص",
+      "axis": "archaeology",
+      "also": [],
+      "period": "mandate",
+      "topic": "نقش عمراني على مدخل السوق",
+      "scope": "سوق العطّارين · حمص القديمة",
+      "summary": "تربط اللوحة الحجرية تجديد السوق باسم عمر الأتاسي، وتحفظ أبيات التأريخ ورقم السنة في أسفلها.",
+      "related": [
+        "homs-attarin-trade-goods-and-crossings",
+        "homs-droubi-jundi-covered-market-renewal-stages",
+        "omar-yahya-atassi-homs-municipal-title-signature-1914"
+      ],
+      "focus": "ما موضع اللوحة في تسلسل عُقود السوق وأي جزء أُعيد بناؤه؟",
+      "question": "homs-attarin-market-omar-atassi-renewal-inscription-1333-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "image",
+          "title": "اللوحة بين حجارة المدخل",
+          "text": "تظهر في الصورة لوحة فاتحة محاطة بحجارة أغمق، تحمل سطورًا في شطرين وموضعًا سفليًا للرقم. وتقع فوق مدخل سوق العطّارين وفق وصف من صوّرها.",
+          "grade": "original",
+          "refs": [
+            "atassi-hussein-agha-attarin-souk-stone-inscription-1333"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "التأريخ المنقوش",
+          "text": "ينقل حسين آغا اسم عمر الأتاسي من الأبيات، وتظهر سنة ١٣٣٣ في الأسفل. تقرن الدراسة السنة الهجرية بسنة ١٩١٤ في عرضها لتاريخ التجديد.",
+          "grade": "single",
+          "refs": [
+            "atassi-hussein-agha-attarin-souk-stone-inscription-1333"
+          ]
+        },
+        {
+          "id": "extent",
+          "title": "حدود التجديد في الحجر",
+          "text": "يتيح النقش إسناد عمل في السوق وتحديد موضع اللوحة. ويُطلب كشف الأشغال لتعيين العَقْد والأجزاء التي تناولها العمل إن سجلت مستقلة عن عموم السوق.",
+          "grade": "unresolved",
+          "refs": [
+            "atassi-hussein-agha-attarin-souk-stone-inscription-1333"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omar-yahya-atassi-homs-municipal-title-signature-1914",
+      "title": "لقب رئيس بلدية حمص في صورة توقيع عمر الأتاسي",
+      "axis": "people",
+      "also": [],
+      "period": "mandate",
+      "topic": "التوقيع وقرينة الصفة في الوثيقة",
+      "scope": "حمص · عمر بن يحيى الأتاسي",
+      "summary": "تظهر في المقتطف المصوّر عبارة رئيس البلدية بالعثمانية فوق التوقيع، ويعيّن خبر النشر عمر الأتاسي وسنة ١٩١٤.",
+      "related": [
+        "homs-attarin-market-omar-atassi-renewal-inscription-1333",
+        "homs-omar-atassi-water-concession-estimate-1914"
+      ],
+      "focus": "ما موضوع الوثيقة التي نُقل منها توقيع رئيس البلدية؟",
+      "question": "omar-yahya-atassi-homs-municipal-title-signature-1914-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "title",
+          "title": "قراءة اللقب في المقتطف",
+          "text": "في أعلى الصورة عبارة «بلديه رئيسي» بخط اليد، وتحتها رسم التوقيع. يربط عنوان الخبر هذه الصورة برئيس بلدية حمص عمر الأتاسي سنة ١٩١٤.",
+          "grade": "original",
+          "refs": [
+            "syrmh-omar-yahya-atassi-municipal-signature-1914-crop"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "شاهد من عمل البلدية",
+          "text": "يوافق تاريخ الخبر فترة رئاسة عمر بن يحيى التي يذكرها فارس الأتاسي. وتعين أخبار الفترة مشاركته بصفته البلدية في أعمال الأسواق والمرافق.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-omar-yahya-atassi-municipal-signature-1914-crop",
+            "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates"
+          ]
+        },
+        {
+          "id": "context",
+          "title": "الكشف عن الورقة الكاملة",
+          "text": "يؤدي المقتطف وظيفة التعرف إلى الصفة ورسم التوقيع. ويظل موضوع المكاتبة والجهة التي استلمتها مرتبطين بكامل الورقة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-omar-yahya-atassi-municipal-signature-1914-crop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-kazkhane-municipal-hospital-temporary-site-1914",
+      "title": "الكازخانة ومشروع مبنى المشفى البلدي بحمص",
+      "axis": "services",
+      "also": [],
+      "period": "mandate",
+      "topic": "تدبير مباني العلاج البلدي",
+      "scope": "حمص · مستودع الوقود والمشفى البلدي",
+      "summary": "تصف رواية بلدية استعمال مستودع الوقود للمشفى، ثم تميّز عنه خطة بناء مشفى بلدي بالتعاون مع الإدارة المحلية.",
+      "related": [
+        "homs-national-hospital-reopening-2018-2023",
+        "homs-saraya-east-municipal-park-two-parcels-1914"
+      ],
+      "focus": "ما الخدمات التي باشرت عملها في المبنى المحوّل من مستودع الوقود؟",
+      "question": "homs-kazkhane-municipal-hospital-temporary-site-1914-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "store",
+          "title": "استعمال الكازخانة",
+          "text": "يسمي النقل الكازخانة مستودعًا للوقود، ويذكر تحويل مبناها إلى مشفى بلدي في عهد عمر الأتاسي.",
+          "grade": "single",
+          "refs": [
+            "atassi-homs-municipal-hospital-fuel-depot-1914-lisan"
+          ]
+        },
+        {
+          "id": "building",
+          "title": "مشروع المبنى المستقل",
+          "text": "يفصل العرض محاولة تشييد مشفى جديد عن تخصيص مبنى قائم للعلاج. ويربط توقف المشاريع الجديدة ببدء الحرب العالمية الأولى.",
+          "grade": "single",
+          "refs": [
+            "atassi-homs-municipal-hospital-fuel-depot-1914-lisan"
+          ]
+        },
+        {
+          "id": "service",
+          "title": "الغرف والخدمة المتاحة",
+          "text": "يُطلب كشف المرافق أو تعيين الأطباء والخدمات أو وصف للاستعمال اليومي، لمعرفة ما أتيح في المبنى الذي سمي مشفى بلديًا.",
+          "grade": "unresolved",
+          "refs": [
+            "atassi-homs-municipal-hospital-fuel-depot-1914-lisan"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-municipality-girls-rushdiye-teacher-plan-1914",
+      "title": "مشروع رشدية الإناث ومعلماتها في بلدية حمص سنة ١٩١٤",
+      "axis": "services",
+      "also": [],
+      "period": "mandate",
+      "topic": "تخطيط التعليم العام",
+      "scope": "حمص · البلدية ومجلس المعارف",
+      "summary": "يشير خبر حزيران ١٩١٤ إلى اتفاق لفتح رشدية للإناث واستقدام معلمات. ويُقابل ما ورد فيه بأخبار مدارس البنات التي فتحت في مدد أخرى.",
+      "related": [
+        "homs-girls-school-two-teachers-1318",
+        "homs-girls-schools-public-names-1935-1938"
+      ],
+      "focus": "هل تعين وثيقة في المعارف أسماء المعلمات أو تاريخ مباشرة التدريس؟",
+      "question": "homs-municipality-girls-rushdiye-teacher-plan-1914-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "proposal",
+          "title": "المجلس والبلدية والقائمقام",
+          "text": "يذكر النقل مشاركة عمر الأتاسي والقائمقام فؤاد بك ومجلس المعارف برئاسة نجم الدين الأتاسي في تدبير فتح رشدية الإناث.",
+          "grade": "single",
+          "refs": [
+            "atassi-homs-girls-rushdiye-plan-lisan-alhal-june1914",
+            "eastview-lisan-alhal-1914-06-12-girls-school-reference"
+          ]
+        },
+        {
+          "id": "teachers",
+          "title": "تدبير الإدارة والتدريس",
+          "text": "يشير خبر إعداد المدرسة إلى الاتصال بخريجة المدرسة الأميركية في بيروت، ومعها خريجة رشدية صيدا وتعيين معلمة للفرنسية. ترد الأدوار قبل خبر مباشرة الدروس.",
+          "grade": "single",
+          "refs": [
+            "atassi-homs-girls-rushdiye-plan-lisan-alhal-june1914"
+          ]
+        },
+        {
+          "id": "opening",
+          "title": "الفرق بين إعداد الطاقم وفتح الصف",
+          "text": "يصف العرض المشروع ضمن أعمال توقفت مع الحرب. ويحتاج الحسم بشأن أي صف أو طاقم بدأ إلى سجل حضور أو إعلان افتتاح مستقل.",
+          "grade": "unresolved",
+          "refs": [
+            "atassi-homs-girls-rushdiye-plan-lisan-alhal-june1914"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+      "title": "كيف أعاد المرسوم ٢٠٠٨ تشكيل لجنة بلدية حمص؟",
+      "axis": "institutions",
+      "also": [],
+      "period": "mandate",
+      "topic": "تشكيل اللجنة البلدية ونفاذ قرارها",
+      "scope": "بلدية حمص · ٦ كانون الثاني ١٩٣٤",
+      "summary": "يوثّق المرسوم أساس القرار وحل اللجنة وتعيين تسعة أعضاء برئاسة فيضي الأتاسي، ويطلب إذاعة النص وتبليغه.",
+      "related": [
+        "homs-sabri-shukri-municipal-1934",
+        "homs-municipal-council-salname-1318"
+      ],
+      "focus": "متى تسلّمت اللجنة قرار تشكيلها وعقدت أول جلسة؟",
+      "question": "homs-municipal-decree-2008-legal-basis-and-notification-1934-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "basis",
+          "title": "السند في صدر المرسوم",
+          "text": "تسوق الديباجة الدستور المنشور في ١٤ أيار ١٩٣٠ والمادتين ١٢ و٢٢ من القرار ١٦٠ مكرر المؤرخ في ١٠ حزيران ١٩٢٥ بشأن بلديات المدن الكبرى. وتصرّح بأن الاقتراح صدر عن وزير الداخلية.",
+          "grade": "original",
+          "refs": [
+            "homs-municipal-decree-1934"
+          ]
+        },
+        {
+          "id": "members",
+          "title": "حل اللجنة وتعيين الأعضاء",
+          "text": "تجمع المادة الأولى بين حل اللجنة وتعيين أخرى. وتعطي رئاستها لفيضي الأتاسي وتدرج صبري الدروبي وشكري أخرس ضمن تسعة أعضاء. وتظهر في أسفل النص تسميتا محمد علي العابد وحقي العظم.",
+          "grade": "original",
+          "refs": [
+            "homs-municipal-decree-1934"
+          ]
+        },
+        {
+          "id": "effect",
+          "title": "التبليغ وبداية الجلسات",
+          "text": "تطلب المادة الثانية إذاعة المرسوم وإبلاغه لمن يلزم. ولتأريخ مباشرة اللجنة أعمالها يُطلب دفتر التبليغ ومحضر جلسة تلي يوم صدور المرسوم في دمشق.",
+          "grade": "unresolved",
+          "refs": [
+            "homs-municipal-decree-1934"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-scientific-school-day-boarder-counts-1912-1914",
+      "title": "طلاب النهار والقسم الداخلي في المدرسة العلمية بحمص بين ١٩١٢ و١٩١٤",
+      "axis": "institutions",
+      "also": [],
+      "period": "ottoman",
+      "topic": "أعداد الطلاب في مراسلات المعارف",
+      "scope": "المدرسة العلمية · حمص",
+      "summary": "تبيّن عريضتان كيف عُرض عدد الطلاب عند طلب الأرض ودعم البناء. يظهر عمر الأخرس بين التجار في العريضة الأولى.",
+      "related": [
+        "homs-scientific-school-land",
+        "omar-akhras-scientific-school-petition-1912",
+        "homs-namli-scientific-school-rent-and-income"
+      ],
+      "focus": "ما تاريخ التعداد وأسماء الطلاب الداخلين في كل إحصاء؟",
+      "question": "homs-scientific-school-day-boarder-counts-1912-1914-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "petition",
+          "title": "القسم الداخلي من مجموع الطلاب سنة ١٩١٢",
+          "text": "تذكر ترجمة عريضة ٤ تشرين الثاني ١٩١٢ أن بين ٢٥٠ طالبًا ٨٥ في القسم الداخلي. وتستدل بضيق المبنى وتوافد الطلاب لطلب إنشاء مقر. ويظهر اسم عمر الأخرس في لائحة التجار المؤيدين.",
+          "grade": "single",
+          "refs": [
+            "syrmh-homs-scientific-school-elders-1912"
+          ]
+        },
+        {
+          "id": "letter",
+          "title": "رقمان منفصلان في كتاب سنة ١٩١٤",
+          "text": "تعطي ترجمة كتاب المدير المؤرخ في ٥ مايس ١٣٣٠ ماليًا ٣٥٠ طالبًا نهاريًا و٨٠ ليليًا. ويوجه المدير طلبًا إلى المعارف لمتابعة البناء وتخصيص دعم للمدرسة.",
+          "grade": "single",
+          "refs": [
+            "ottoman-homs-scientific-school-1914"
+          ]
+        },
+        {
+          "id": "counts",
+          "title": "قراءة الفرق بين العريضتين",
+          "text": "تضم الأولى المقيمين إلى المجموع. وتذكر الثانية النهاريين والمقيمين في خانتين منفصلتين يبلغ مجموعهما الحسابي ٤٣٠. يُطلب دفتر التسجيل لتعيين العام الدراسي وطريقة العد في كل كتاب.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-scientific-school-elders-1912",
+            "ottoman-homs-scientific-school-1914"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-citadel-urban-edge-ifpo-21544-1930",
+      "title": "قلعة حمص وحدّ العمران في اللقطة العمودية المؤرخة في ١٩٣٠",
+      "axis": "archaeology",
+      "also": [],
+      "period": "mandate",
+      "topic": "مقابلة القلعة بنسيج المدينة في التصوير الجوي",
+      "scope": "تل القلعة · حمص",
+      "summary": "تظهر القلعة في صورة مؤرخة، بين رقع المباني المتلاصقة ومساحات مفتوحة وطرقات تفصلها عن كتل أحدث انتظامًا.",
+      "related": [
+        "homs-aerial-1933-ifpo-21535",
+        "homs-1932-old-clock-serail-corner-map-match"
+      ],
+      "focus": "كيف يظهر محيط التل في خريطة مساحة معاصرة لهذه اللقطة؟",
+      "question": "homs-citadel-urban-edge-ifpo-21544-1930-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "plate",
+          "title": "اللوح وتاريخ التصوير",
+          "text": "تسجل البطاقة Ifpo 21544 وHAL رقم hal-02503012 وتؤرخ التصوير في ١٠ تموز ١٩٣٠. وتصف وسيط الحفظ بلوح مقاسه ١٨ × ٢٤ سم. يظهر التاريخ نفسه بالأرقام على حافة اللقطة.",
+          "grade": "original",
+          "refs": [
+            "ifpo-homs-vertical-21544-10-july-1930"
+          ]
+        },
+        {
+          "id": "terrace",
+          "title": "شكل التل والطرق المحيطة",
+          "text": "تبرز في الربع السفلي الأيمن كتلة التل المرتفعة ذات المحيط شبه الدائري. وتلاصقها من أعلى اللقطة كتلة مبان متقاربة، فيما تُرى نحو الأسفل رقع مكشوفة وطرق تتصل بأحياء أكثر انتظامًا.",
+          "grade": "original",
+          "refs": [
+            "ifpo-homs-vertical-21544-10-july-1930"
+          ]
+        },
+        {
+          "id": "limit",
+          "title": "تعيين الحدود على خريطة موازية",
+          "text": "تفيد اللقطة في تتبّع المسالك الظاهرة وانتقال الكتل الكثيفة إلى الأرض المفتوحة. ويتطلب ربط كل طريق باسم تاريخي وحدود كل عقار بخانة مساحة مطابقة اللقطة بلوحة مساحية مؤرخة.",
+          "grade": "unresolved",
+          "refs": [
+            "ifpo-homs-vertical-21544-10-july-1930"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890",
+      "title": "عبد الوهاب الأخرس وشكوى معلّم مار ليان في يوميات نيسان ١٨٩٠",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "الأسماء ومسار الشكوى المدرسية في اليوميات",
+      "scope": "حمص · مقر المطرانية ومدرسة مار ليان",
+      "summary": "تعيّن الصفحة ١٨٨ موضع اسم عبد الوهاب الأخرس في رواية المعلّم، وتذكر تعهّد حبيب أفندي مرهج بزيارته.",
+      "related": [
+        "akhras-atallah-registers",
+        "omar-akhras-scientific-school-petition-1912"
+      ],
+      "focus": "هل بقي محضر في المعارف أو سجل مجلس الملّة يتابع خبر معلّم مار ليان؟",
+      "question": "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890-evidence",
+      "batch": 17,
+      "edition": 43,
+      "sections": [
+        {
+          "id": "report",
+          "title": "القائل والاسم الوارد في الرواية",
+          "text": "يعطي متن القيد فعل الشكوى لمعلّم مار ليان، ويعطف اسم عبد الوهاب الأخرس على الجيران في العبارة عن التعدّي المبلّغ عنه. خلا السطر من اسم والد عبد الوهاب ومن تفصيل عمل بعينه ينسب إليه.",
+          "grade": "original",
+          "refs": [
+            "atallah-akhras-abdulwahhab"
+          ]
+        },
+        {
+          "id": "meeting",
+          "title": "لقاء المعلّمين والمتابعة",
+          "text": "يضع عطالله الخبر بعد لقاء المطَران ووكلاء المعلّمين في مقر المطرانية. ويذكر أن حبيب أفندي مرهج تعهّد أن يزور المعلّم. استمرّ بعد ذلك اجتماع أربعة من مجلس الملّة وفق سرد القيد.",
+          "grade": "original",
+          "refs": [
+            "atallah-akhras-abdulwahhab"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "المحضر الذي قد يوضح الواقعة",
+          "text": "تحفظ اليوميات اسم عبد الوهاب وصلة ذكره بقول المعلّم. يحتاج تعيين هويته وتفاصيل الواقعة ومآل المتابعة إلى محضر أو مراسلة تعرّف الأشخاص وتبيّن ما جرى.",
+          "grade": "unresolved",
+          "refs": [
+            "atallah-akhras-abdulwahhab"
           ]
         }
       ]
@@ -59901,14 +61394,16 @@
     },
     {
       "id": "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900-evidence",
-      "title": "كيف يكتب قيدا ١٨٩٢ و١٩٠٠ اسمي القريتين وصفة نجيب وعبد الله؟",
+      "title": "ما القيد الصحيح لنجيب في كنيسة، وكيف ترد صيغة اسم عبد الله في وثيقة سنة ١٩٠٠؟",
       "period": "ottoman",
-      "summary": "تقرأ غينو قيدين من محكمة حمص في سياق الالتزام. الأول يسمي نجيب أفندي الدروبي، والثاني يسمي عبد الله أفندي بن نجيب الدروبي.",
-      "next": "يُطلب سند كل إحالة وتُراجع صيغ الاسم والصفة والموضع قبل ربط الاسمين في سجل الأشخاص.",
+      "summary": "تسمي غينو نجيب أفندي الدروبي في بحث الالتزام بكنيسة بإحالتين مختلفتين، وتحيل إلى الوثيقة ٢ في السجل ٤ لعبد الله أفندي بن نجيب الدروبي.",
+      "next": "تُعاين الوثيقتان ٧٩ و١٢٦ من السجل ٥ والوثيقة ٢ من السجل ٤. وتُراجع صيغ الأسماء والمواضع والتواريخ قبل وصل نجيب المذكور في كنيسة بوالد عبد الله في قيد ١٩٠٠.",
       "status": "قيد التحقيق",
       "refs": [
         "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
-        "atallah-droubi-najib-1890"
+        "atallah-droubi-najib-1890",
+        "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+        "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286"
       ]
     },
     {
@@ -61511,6 +63006,290 @@
         "sahafa-homs-al-qafila-volume-1-1951-guest-596-and-597",
         "sahafa-homs-newspaper-volume-70-1961-guest-148-and-149"
       ]
+    },
+    {
+      "id": "homs-sharia-court-register-cover-and-entry-dates-1884-1896-evidence",
+      "title": "هل يوضح الغلاف أو أثر التجليد مراحل استعمال الدفتر قبل أول قيد؟",
+      "period": "ottoman",
+      "summary": "يضع وصف غينو تاريخًا ماليًا في غلاف الدفتر وتواريخ هجرية للقيود. يغيّر الفصل بينهما الفترة التي يصلح السجل شاهدًا عليها.",
+      "next": "مقابلة صفحة الغلاف مع أول قيد وآخر قيد إذا أتيحت صورة أو إتاحة بحثية معتمدة عن طريق جهة الحفظ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896"
+      ]
+    },
+    {
+      "id": "homs-bidaya-register-14-civil-and-penal-parts-evidence",
+      "title": "هل تظهر الحدود المادية بين القسمين في التجليد والختم وترقيم الصفحات؟",
+      "period": "ottoman",
+      "summary": "تفصل دراسة غينو دفترًا مدنيًا مؤرخًا بسنة ١٩٠١ عن سجل جزائي مؤرخ بسنة ١٩٠٩ داخل مادة مفهرسة تحت الرقم ١٤.",
+      "next": "معاينة فاتحتَي الجزأين ووصف المصادقتين ومقابلة أرقام الإحالة مع صفحة السجل التي تنقل عنها الدراسة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-bidaya-register-14-civil-1901-penal-1909"
+      ]
+    },
+    {
+      "id": "homs-bidaya-register-1-sealed-count-and-loose-page-evidence",
+      "title": "هل أضيفت الورقة بعد المصادقة على عدد صفحات الدفتر؟",
+      "period": "ottoman",
+      "summary": "تقابل غينو العدد الوارد تحت ختم رئيس المحكمة بعدد أوراق السجل المفهرس وتبحث في صلة ملحقه بآخر قيد منظور.",
+      "next": "مضاهاة آخر قيد مثبت في المتن بالورقة الملحقة وتدوين رقم الصفحة وتاريخ كل عمل ورد فيهما.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-bidaya-register-1-seal-198-and-loose-sheet-199"
+      ]
+    },
+    {
+      "id": "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral-evidence",
+      "title": "هل بقي قيد مدني للنزاع يعين نتيجة المطالبة بالملك؟",
+      "period": "ottoman",
+      "summary": "تكشف قراءة المحضر رقم ٢٥ أن قرار القسم الجزائي تناول مسار الدعوى، وأحال نزاع الملك إلى القسم المدني.",
+      "next": "تتبّع اسم فاطمة بنت إبراهيم وموضوع الأرض في الدفاتر المدنية دون خلطه بقضايا أشخاص آخرين يحملون الاسم نفسه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-smbh6-doc25-fatima-ibrahim-land-referral-december-1891"
+      ]
+    },
+    {
+      "id": "homs-qada-village-rosters-annuaire-31-32-1899-1901-evidence",
+      "title": "ما المرسوم أو سجل الدائرة الذي يوافق إعادة توزيع القرى في السالنامة الثانية؟",
+      "period": "ottoman",
+      "summary": "تعرض المقارنة توزيع ١٣١ قرية في دفعتين متتاليتين. يتغير موضع إسناد القرى إلى القصبة أو الناحية في الجدول التالي.",
+      "next": "مقابلة جدولَي الدفعتين مع أصلَي السالنامة ومطابقة رسم الأسماء قبل بناء طبقة جغرافية للنواحي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-qada-villages-volumes-31-32-annuaire-annex4"
+      ]
+    },
+    {
+      "id": "abdulhamid-droubi-homs-sharia-court-building-repair-1894-evidence",
+      "title": "أي جزء من مبنى المحكمة الشرعية شمله العمل سنة ١٨٩٤؟",
+      "period": "ottoman",
+      "summary": "تحيل ترجمة عبد الحميد الدروبي إلى خبر مساهمته في إصلاح مبنى المحكمة الشرعية سنة ١٨٩٤. ويُقرأ الخبر بجانب قيد تشغيل المحكمة في تسعينيات القرن التاسع عشر.",
+      "next": "تعيين الأصل المشار إليه في الحاشية ٩، ومقابلة وصف الإصلاح بمحاضر المحكمة وخريطة المدينة إذا أُتيحَت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
+        "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896"
+      ]
+    },
+    {
+      "id": "homs-smbh15-appeal-register-and-opening-formula-evidence",
+      "title": "ما تاريخ بدء دفتر الاستئناف رقم ١٥ في أول محضر مصدّق؟",
+      "period": "ottoman",
+      "summary": "يظهر في جرد سجلات حمص دفتر خصص للاستئناف. وتعين غينو افتتاحًا مألوفًا لطلبات الطعن وتعرض فترة الدفتر في موضعين.",
+      "next": "مقابلة رأس المحضر الأول وآخر تقييد بعنوان الدفتر والمدة الواردة في الجرد الأكاديمي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-smbh15-homs-appeal-register-formula-and-inventory"
+      ]
+    },
+    {
+      "id": "homs-court-catalogue-register-3-and-8-1-provenance-evidence",
+      "title": "متى اجتمعت هذه الدفاتر في الفهرس الذي حمل اسم حمص؟",
+      "period": "ottoman",
+      "summary": "تشير مقارنة فهرس الحفظ بالمحتوى إلى اختلاف جهة الإنشاء عن الاسم العام للمجموعة في مادتين على الأقل.",
+      "next": "فحص رؤوس الدفاتر والأختام ومقابلة سجل إدخال المجموعة مع الفهرس البحثي وأرقام الحفظ التي يوردها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-court-fonds-register-3-gaza-and-8-1-damascus"
+      ]
+    },
+    {
+      "id": "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic-evidence",
+      "title": "ما المواضع التي يتغير فيها لسان التدوين داخل الدفاتر الثنائية؟",
+      "period": "ottoman",
+      "summary": "يفصل جرد غينو بين جهات الحفظ ويعين لغة الدفاتر على مستوى كل وحدة، بما يفيد في التخطيط لقراءة الأوراق والصيغ.",
+      "next": "قيد لغة الرأس والمتن والمصادقة على مستوى عينة من الأوراق، وتسجيل جهة الحفظ ورقم الدفتر قبل الاستشهاد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-zahrawi-palace-court-corpus-arabic-and-ottoman"
+      ]
+    },
+    {
+      "id": "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote-evidence",
+      "title": "أي القيدين يذكر نجيب الدروبي وقرية Kanīsa داخل المتن؟",
+      "period": "ottoman",
+      "summary": "يذكر وصف الدعويين نجيب الدروبي في قرية تقرأ Kanīsa ومحمد رشيد الجمالي في قطينة. تختلف إحالة خبر نجيب بين موضعين من الأطروحة نفسها.",
+      "next": "مقابلة أصلَي القيدين ٧٩ و١٢٦، وتسجيل التواريخ والرسم العربي لاسم القرية من الوثيقة التي تحمل الاسم.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+        "gueno-smbh5-126-muhammad-rashid-jamali-qattina-page286",
+        "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam"
+      ]
+    },
+    {
+      "id": "homs-al-fadail-mosque-waqf-tlaymat-trustee-1893-evidence",
+      "title": "ما الوقفية التي أحال إليها القيد الشرعي عند تسمية المتولي؟",
+      "period": "ottoman",
+      "summary": "تُحيل قراءة للسجل الشرعي إلى قيد يسمي محمد ناصر طليمات متوليًا على وقف جامع الفضائل عام ١٨٩٣.",
+      "next": "تسجيل رقمها وأسماء القائمين على الوقف والأعيان التي تخصه بعد مقابلة نص الإعلام الكامل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-homs-waqf-al-fadail-tlaymat-1893-sijill86"
+      ]
+    },
+    {
+      "id": "homs-orchard-owner-gardener-tree-dispute-1893-evidence",
+      "title": "ماذا دوّن الكاتب عن إذن قطع الشجر وتبعاته على العمل؟",
+      "period": "ottoman",
+      "summary": "يحتفظ قيد قضائي مؤرخ في ١٥ تموز ١٨٩٣ بأثر نزاع بين صاحبة بستان والبستاني حول قطع شجرة.",
+      "next": "طلب صورة ص ١٥٢ ومقابلة أقوال الطرفين بحكم المحكمة ووصف البستان إذا تعين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-smbh5-201-homs-woman-orchard-gardener-1893"
+      ]
+    },
+    {
+      "id": "homs-garden-canal-use-disputes-1892-1895-evidence",
+      "title": "هل يسمّي أحد المحضرين مجرى الماء أو دارته الزمنية؟",
+      "period": "ottoman",
+      "summary": "تجمع دراسة غينو إحالتين من ١٨٩٢ و١٨٩٥ ضمن قضايا تخص انتفاع البساتين بماء القنوات وتوقف السقي.",
+      "next": "مقابلة وثيقتَي ٤٩ و٥٣ مع جداول أدوار المياه وأسماء البساتين، وتحديد ما يخص كل نزاع منهما.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-smbh5-49-smbh8-53-homs-garden-irrigation-conflicts"
+      ]
+    },
+    {
+      "id": "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926-evidence",
+      "title": "ما رقم القرار الذي يوافق الحد المرسوم في كل قسم من اللوحة؟",
+      "period": "mandate",
+      "summary": "يميّز جرد الخرائط بين دائرة باب السباع ودائرة باب الدريب، ويعين أقسامًا لكل حي في لوحات موسومة باسم القاضي العقاري.",
+      "next": "طلب اللوحات الأصلية أو نسخها المفتوحة ومقابلة أرقام القطع مع أحكام القاضي العقاري قبل توحيد طبقات الخريطة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-duraffourd-homs-bab-sebaa-bab-dreibe-sections-1926"
+      ]
+    },
+    {
+      "id": "homs-omar-atassi-water-concession-estimate-1914-evidence",
+      "title": "هل بقيت الرسوم التي أعدها المهندس لمشروع الماء عام ١٩١٤؟",
+      "period": "mandate",
+      "summary": "يحفظ خبر تموز ١٩١٤ مرحلةً من متابعة مشروع الماء العائد إلى عهد عبد الحميد الدروبي، ويجعل لكل من الماء والكهرباء تقديرًا مستقلًا.",
+      "next": "مقابلة الخبر بخطاب طلب الامتياز والبحث عن رسم يحمل اسم المهندس ومسار جرّ الماء ومواقع منشآته.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates",
+        "eastview-lisan-alhal-1914-07-02-homs-municipal-reference"
+      ]
+    },
+    {
+      "id": "homs-juret-shayyah-lime-kilns-municipal-sale-1914-evidence",
+      "title": "كيف قيّدت البلدية إنتاج الكلس وبيعه بالقنطار في حساباتها؟",
+      "period": "mandate",
+      "summary": "يذكر خبر منسوب إلى عدد تموز ١٩١٤ أن عريضة أهلية حول أسعار الكلس أعقبها حرق البلدية كميات لحاجتها وللبيع.",
+      "next": "البحث عن محضر العريضة وإعلان السعر أو دفتر بيع البلدية لمطابقة الوحدة مع استعمالها في السوق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-lisan-1914-omar-municipality-lime-juret-shayyah",
+        "eastview-lisan-alhal-1914-07-02-homs-municipal-reference"
+      ]
+    },
+    {
+      "id": "homs-saraya-east-municipal-park-two-parcels-1914-evidence",
+      "title": "أين تظهر القطعتان في خرائط المسح التالية لعهد الانتداب؟",
+      "period": "mandate",
+      "summary": "تذكر رواية صحفية شراء قطعتين شرقي دار الحكومة وغرس الأشجار فيهما لتهيئة متنزه، وتورد تدبير سداد القيمة في أثناء العمل.",
+      "next": "ربط وصف الشراء بخريطة موقع السرايا، والبحث عن اسم ملاصق أو رقم قطعة في تثبيت البيع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-lisan-1914-two-parcels-east-of-homs-serail-public-garden",
+        "eastview-lisan-alhal-1914-07-02-homs-municipal-reference"
+      ]
+    },
+    {
+      "id": "homs-attarin-market-omar-atassi-renewal-inscription-1333-evidence",
+      "title": "ما موضع اللوحة في تسلسل عُقود السوق وأي جزء أُعيد بناؤه؟",
+      "period": "mandate",
+      "summary": "تربط اللوحة الحجرية تجديد السوق باسم عمر الأتاسي، وتحفظ أبيات التأريخ ورقم السنة في أسفلها.",
+      "next": "مقارنة وضعها في صورة مأذونة ووصف المساحة مع كشف الترميم أو مخطط السوق المؤرخ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-hussein-agha-attarin-souk-stone-inscription-1333"
+      ]
+    },
+    {
+      "id": "omar-yahya-atassi-homs-municipal-title-signature-1914-evidence",
+      "title": "ما موضوع الوثيقة التي نُقل منها توقيع رئيس البلدية؟",
+      "period": "mandate",
+      "summary": "تظهر في المقتطف المصوّر عبارة رئيس البلدية بالعثمانية فوق التوقيع، ويعيّن خبر النشر عمر الأتاسي وسنة ١٩١٤.",
+      "next": "البحث عن صورة الورقة الكاملة مع رأسها وتاريخها وأي ختم مرافق، وبيان مكان حفظها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-omar-yahya-atassi-municipal-signature-1914-crop",
+        "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates"
+      ]
+    },
+    {
+      "id": "homs-kazkhane-municipal-hospital-temporary-site-1914-evidence",
+      "title": "ما الخدمات التي باشرت عملها في المبنى المحوّل من مستودع الوقود؟",
+      "period": "mandate",
+      "summary": "تصف رواية بلدية استعمال مستودع الوقود للمشفى، ثم تميّز عنه خطة بناء مشفى بلدي بالتعاون مع الإدارة المحلية.",
+      "next": "البحث عن افتتاح مؤرخ أو كشف العاملين والمرافق. فحص خريطة تبين موضع الكازخانة إذا أمكن الوصول إليها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-homs-municipal-hospital-fuel-depot-1914-lisan"
+      ]
+    },
+    {
+      "id": "homs-municipality-girls-rushdiye-teacher-plan-1914-evidence",
+      "title": "هل تعين وثيقة في المعارف أسماء المعلمات أو تاريخ مباشرة التدريس؟",
+      "period": "mandate",
+      "summary": "يشير خبر حزيران ١٩١٤ إلى اتفاق لفتح رشدية للإناث واستقدام معلمات. ويُقابل ما ورد فيه بأخبار مدارس البنات التي فتحت في مدد أخرى.",
+      "next": "مقابلة العدد المؤرخ في ١٢ حزيران ١٩١٤ بما تتيحه الحوليات وسجلات تعيين المعلمات من معلومات تسمّي المدرسة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atassi-homs-girls-rushdiye-plan-lisan-alhal-june1914",
+        "eastview-lisan-alhal-1914-06-12-girls-school-reference"
+      ]
+    },
+    {
+      "id": "homs-municipal-decree-2008-legal-basis-and-notification-1934-evidence",
+      "title": "متى تسلّمت اللجنة قرار تشكيلها وعقدت أول جلسة؟",
+      "period": "mandate",
+      "summary": "يوثّق المرسوم أساس القرار وحل اللجنة وتعيين تسعة أعضاء برئاسة فيضي الأتاسي، ويطلب إذاعة النص وتبليغه.",
+      "next": "مقابلة تاريخ المرسوم بقيد الوارد في بلدية حمص، ثم تعيين أول محضر وأسماء الحاضرين فيه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-municipal-decree-1934"
+      ]
+    },
+    {
+      "id": "homs-scientific-school-day-boarder-counts-1912-1914-evidence",
+      "title": "ما تاريخ التعداد وأسماء الطلاب الداخلين في كل إحصاء؟",
+      "period": "ottoman",
+      "summary": "تبيّن عريضتان كيف عُرض عدد الطلاب عند طلب الأرض ودعم البناء. يظهر عمر الأخرس بين التجار في العريضة الأولى.",
+      "next": "مطابقة كل عدد مع دفتر القيد أو جدول الأقسام والمقيمين، وفحص شمول الطلاب المسجلين أو الحاضرين فعليًا.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-homs-scientific-school-elders-1912",
+        "ottoman-homs-scientific-school-1914"
+      ]
+    },
+    {
+      "id": "homs-citadel-urban-edge-ifpo-21544-1930-evidence",
+      "title": "كيف يظهر محيط التل في خريطة مساحة معاصرة لهذه اللقطة؟",
+      "period": "mandate",
+      "summary": "تظهر القلعة في صورة مؤرخة، بين رقع المباني المتلاصقة ومساحات مفتوحة وطرقات تفصلها عن كتل أحدث انتظامًا.",
+      "next": "مقابلة ثلاثة معالم ثابتة على الأقل في اللوح وخريطة المساحة قبل رد أسماء الطرق وحدود القطع إلى الصورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-homs-vertical-21544-10-july-1930"
+      ]
+    },
+    {
+      "id": "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890-evidence",
+      "title": "هل بقي محضر في المعارف أو سجل مجلس الملّة يتابع خبر معلّم مار ليان؟",
+      "period": "ottoman",
+      "summary": "تعيّن الصفحة ١٨٨ موضع اسم عبد الوهاب الأخرس في رواية المعلّم، وتذكر تعهّد حبيب أفندي مرهج بزيارته.",
+      "next": "البحث عن مراسلة أو ضبط بعد القيد ٣٠٨ يعيّن اسم المعلّم وتاريخ الزيارة والصفة التي ورد معها اسم عبد الوهاب.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "atallah-akhras-abdulwahhab"
+      ]
     }
   ],
   "releases": [
@@ -61723,6 +63502,11 @@
       "edition": 42,
       "count": 25,
       "notes": "اكتملت دفعة «كتب حمص وخزائنها» بخمسين دراسة. أضيفت سبع بطاقات من غياث الأخرس إلى برهان كركوتلي، وقوبلت ثلاثة سجلات لترجمة سامي الدروبي رواية «الزوج الأبدي». وعُيّنت أوراق طبعة عدنان الأتاسي، وصفحات طباعة تاريخ كلية حمص وتصويبه، وقيود نسخ وهبات من الفهرس البطريركي. وتتبعت الدراسات عودة قاعات المطالعة ورقمنة الصحف في حمص وريفها."
+    },
+    {
+      "edition": 43,
+      "count": 25,
+      "notes": "بدأت دفعة «القضاء والبلدية في العهد العثماني والانتداب» بخمس وعشرين دراسة. تقابل الدفعة مواضع الإحالة في قضية نجيب الدروبي، وتراجع ذكر عبد الوهاب الأخرس في يوميات عطالله. وتقرأ سجلات محكمة البداية ومرسوم اللجنة البلدية ودور أهل حمص في المدرسة العلمية، وتضيف صورة جوية مؤرخة للقلعة."
     }
   ]
 }

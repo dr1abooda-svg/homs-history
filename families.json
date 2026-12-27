@@ -632,6 +632,16 @@
         "kind": "record",
         "source": "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345",
         "info": "تفرد مكتبة الإسكندرية لترجمة سامي الدروبي قيدًا في روائع الهلال برقم ٣٤٥ وتضع سنة ١٩٧٧ بين معقوفين."
+      },
+      {
+        "kind": "record",
+        "source": "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
+        "info": "تذكر ترجمة فارس الأتاسي إسهام عبد الحميد الدروبي في إعمار مبنى المحكمة الشرعية سنة ١٨٩٤."
+      },
+      {
+        "kind": "record",
+        "source": "homs-municipal-decree-1934",
+        "info": "يظهر صبري الدروبي في المادة الأولى من المرسوم ٢٠٠٨ الذي حلّ اللجنة ثم سمّى لجنة جديدة. وتطلب المادة الثانية إذاعة المرسوم وتبليغه."
       }
     ],
     "articles": [
@@ -722,7 +732,10 @@
       "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
       "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
       "sami-droubi-korolenko-blind-musician-damascus-moscow",
-      "sami-droubi-eternal-husband-three-edition-records-1958-1977"
+      "sami-droubi-eternal-husband-three-edition-records-1958-1977",
+      "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote",
+      "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
+      "homs-municipal-decree-2008-legal-basis-and-notification-1934"
     ],
     "see": []
   },
@@ -1124,6 +1137,21 @@
         "kind": "record",
         "source": "masa-karkutli-postcard-ghayath-akhras-20091",
         "info": "تضع أربعة قيود من مجموعة كركوتلي غياث الأخرس في موضع المرسل بين ٢٧ آذار و١٤ حزيران ١٩٦٠."
+      },
+      {
+        "kind": "record",
+        "source": "homs-municipal-decree-1934",
+        "info": "يسمي المرسوم ٢٠٠٨ شكري أخرس عضوًا في اللجنة الجديدة، ويأمر بإذاعة التشكيل وتبليغه. يُطلب محضر الجلسة الأولى لمعرفة تاريخ مباشرته العمل."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-homs-scientific-school-elders-1912",
+        "info": "يرد عمر الأخرس بين التجار في تفريغ عريضة تصف ضيق مقر المدرسة العلمية وفيه ٢٥٠ طالبًا، منهم ٨٥ في القسم الداخلي."
+      },
+      {
+        "kind": "record",
+        "source": "atallah-akhras-abdulwahhab",
+        "info": "ترد تسمية عبد الوهاب الأخرس في عبارة شكوى المعلّم. وتذكر اليوميات تعهّد حبيب أفندي مرهج بزيارته، ويحتاج مآل الزيارة إلى شاهد آخر."
       }
     ],
     "articles": [
@@ -1187,7 +1215,10 @@
       "homs-akhras-textile-directory-commercial-address-bazarbashi",
       "homs-naim-zahrawi-textile-management-and-siham-akhras",
       "ghayath-akhras-authority-name-variants-and-archive-catalogue",
-      "ghayath-akhras-burhan-karkutli-seven-postcards-1960"
+      "ghayath-akhras-burhan-karkutli-seven-postcards-1960",
+      "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+      "homs-scientific-school-day-boarder-counts-1912-1914",
+      "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890"
     ],
     "see": []
   },
@@ -1300,7 +1331,11 @@
       "homs-atassi-jamali-damawi-sibai-house-libraries-1914",
       "homs-sharh-majalla-atassi-volume-three-print-1934",
       "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911",
-      "adnan-atassi-azmat-alhukm-homs-two-copies-1954"
+      "adnan-atassi-azmat-alhukm-homs-two-copies-1954",
+      "omar-yahya-atassi-homs-municipal-title-signature-1914",
+      "homs-omar-atassi-water-concession-estimate-1914",
+      "homs-saraya-east-municipal-park-two-parcels-1914",
+      "homs-attarin-market-omar-atassi-renewal-inscription-1333"
     ],
     "see": []
   }

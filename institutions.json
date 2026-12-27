@@ -221,13 +221,29 @@
       "droubi-palace-and-municipality",
       "droubi-and-homs-election",
       "muhyiddin-droubi-municipal-service",
-      "homs-raghib-municipal-name-1891-and-1900"
+      "homs-raghib-municipal-name-1891-and-1900",
+      "homs-saraya-east-municipal-park-two-parcels-1914",
+      "homs-attarin-market-omar-atassi-renewal-inscription-1333",
+      "omar-yahya-atassi-homs-municipal-title-signature-1914",
+      "homs-omar-atassi-water-concession-estimate-1914",
+      "homs-kazkhane-municipal-hospital-temporary-site-1914",
+      "homs-municipality-girls-rushdiye-teacher-plan-1914",
+      "homs-juret-shayyah-lime-kilns-municipal-sale-1914"
     ],
     "docs": [
       "homs-petition-election-1912",
       "droubi-palace-visit",
       "isam-homs-municipal-and-education-salname-1308",
-      "isam-homs-municipal-education-salname-1312"
+      "isam-homs-municipal-education-salname-1312",
+      "atassi-lisan-1914-two-parcels-east-of-homs-serail-public-garden",
+      "eastview-lisan-alhal-1914-07-02-homs-municipal-reference",
+      "atassi-hussein-agha-attarin-souk-stone-inscription-1333",
+      "syrmh-omar-yahya-atassi-municipal-signature-1914-crop",
+      "atassi-lisan-1914-omar-municipality-water-and-electricity-estimates",
+      "atassi-homs-municipal-hospital-fuel-depot-1914-lisan",
+      "atassi-homs-girls-rushdiye-plan-lisan-alhal-june1914",
+      "eastview-lisan-alhal-1914-06-12-girls-school-reference",
+      "atassi-lisan-1914-omar-municipality-lime-juret-shayyah"
     ],
     "events": [],
     "people": [
@@ -272,10 +288,12 @@
       "homs"
     ],
     "articles": [
-      "homs-scientific-school-land"
+      "homs-scientific-school-land",
+      "homs-scientific-school-day-boarder-counts-1912-1914"
     ],
     "docs": [
-      "ottoman-homs-scientific-school-1914"
+      "ottoman-homs-scientific-school-1914",
+      "syrmh-homs-scientific-school-elders-1912"
     ],
     "events": [
       "homs-school-letter-1914"
@@ -375,7 +393,8 @@
     "articles": [
       "homs-sabri-shukri-municipal-1934",
       "abdulbasit-akhras-municipal-1954",
-      "homs-mayoral-office-march-april-1954"
+      "homs-mayoral-office-march-april-1954",
+      "homs-municipal-decree-2008-legal-basis-and-notification-1934"
     ],
     "docs": [
       "homs-municipal-decree-1934",
@@ -1826,6 +1845,40 @@
     "docs": [
       "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
       "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+    ]
+  },
+  {
+    "id": "homs-ottoman-courts-and-registers",
+    "title": "محاكم حمص العثمانية وسجلاتها",
+    "type": "مؤسسات قضائية",
+    "summary": "تحفظ الإحالات دفاتر المحكمة الشرعية وأقسام محكمة البداية وصيغ قيد الاستئناف. وتعين الدراسات طبيعة كل سجل قبل رد القضايا إليه.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-sharia-court-register-cover-and-entry-dates-1884-1896",
+      "homs-bidaya-register-14-civil-and-penal-parts",
+      "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral",
+      "homs-smbh15-appeal-register-and-opening-formula",
+      "homs-court-catalogue-register-3-and-8-1-provenance",
+      "homs-al-fadail-mosque-waqf-tlaymat-trustee-1893",
+      "homs-bidaya-register-1-sealed-count-and-loose-page",
+      "abdulhamid-droubi-homs-sharia-court-building-repair-1894"
+    ],
+    "people": [
+      "abdulhamid-droubi",
+      "abdallah-bin-najib-droubi-1900-iltizam"
+    ],
+    "events": [],
+    "docs": [
+      "gueno-homs-sharia-court-cover-maliyya-1884-entries-1893-1896",
+      "gueno-homs-bidaya-register-14-civil-1901-penal-1909",
+      "gueno-smbh6-doc25-fatima-ibrahim-land-referral-december-1891",
+      "gueno-smbh15-homs-appeal-register-formula-and-inventory",
+      "gueno-homs-court-fonds-register-3-gaza-and-8-1-damascus",
+      "gueno-homs-waqf-al-fadail-tlaymat-1893-sijill86",
+      "gueno-homs-bidaya-register-1-seal-198-and-loose-sheet-199",
+      "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9"
     ]
   }
 ]

@@ -1663,5 +1663,50 @@
     },
     "synthesis": "يعضد توافق صفحتي العنوان تعريف الطبعة الحمصية التي تتعلق بها الدراسة.",
     "followup": "adnan-atassi-azmat-alhukm-homs-two-copies-1954-evidence"
+  },
+  {
+    "id": "homs-najib-droubi-smbh5-footnotes-191-and-213",
+    "title": "الوثيقتان ٧٩ و١٢٦ في إحالات الالتزام",
+    "question": "أي القيدين يذكر نجيب الدروبي وقرية Kanīsa داخل المتن؟",
+    "left": {
+      "source": "gueno-smbh5-79-najib-droubi-kanisa-1892-page286",
+      "finding": "في الحاشية ١٩١ تربط الوثيقة ٧٩ نجيب الدروبي بكنيسة."
+    },
+    "right": {
+      "source": "gueno-homs-smbh4-2-smbh5-126-droubi-village-iltizam",
+      "finding": "تحيل الحاشية ٢١٣ إلى الوثيقة ١٢٦ في خبر نجيب. وتربط الحاشية ١٩١ الوثيقة نفسها بالجمالي في قطينة."
+    },
+    "synthesis": "تُقابل أرقام الوثائق بالتاريخ والاسم والموضع في صفحات الدفتر قبل اعتماد الإحالة.",
+    "followup": "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote-evidence"
+  },
+  {
+    "id": "homs-scientific-school-enrollment-petition-and-letter",
+    "title": "أعداد المدرسة العلمية في العريضة وكتاب المدير",
+    "question": "ما تاريخ التعداد وأسماء الطلاب الداخلين في كل إحصاء؟",
+    "left": {
+      "source": "syrmh-homs-scientific-school-elders-1912",
+      "finding": "٢٥٠ طالبًا، فيهم ٨٥ طالبًا داخليًا."
+    },
+    "right": {
+      "source": "ottoman-homs-scientific-school-1914",
+      "finding": "٣٥٠ طالبًا نهاريًا و٨٠ طالبًا ليليًا في كتاب المدير."
+    },
+    "synthesis": "يقارن الأرشيف العدد بحسب فئة التسجيل المكتوبة في كل وثيقة وينتظر سجل المدرسة لتأكيد تاريخ الإحصاء وتعريف فئاته.",
+    "followup": "homs-scientific-school-day-boarder-counts-1912-1914-evidence"
+  },
+  {
+    "id": "homs-citadel-vertical-and-oblique-ifpo-1930-1933",
+    "title": "قلعة حمص بين لقطة عمودية وصورة مائلة",
+    "question": "كيف يظهر محيط التل في خريطة مساحة معاصرة لهذه اللقطة؟",
+    "left": {
+      "source": "ifpo-homs-vertical-21544-10-july-1930",
+      "finding": "تظهر خطوط الطرق وكتل السكن حول محيط التل في اللقطة العمودية."
+    },
+    "right": {
+      "source": "commons-ifpo-homs-aerial-21535-1933",
+      "finding": "يُرى تبدل الارتفاع وعلاقة الكتل المجاورة في اللقطة المائلة."
+    },
+    "synthesis": "يساعد اختلاف زاويتي التصوير على تعيين أطراف التل، وتبقى أسماء الطرق التاريخية بحاجة إلى خريطة مؤرخة.",
+    "followup": "homs-citadel-urban-edge-ifpo-21544-1930-evidence"
   }
 ]

@@ -3168,5 +3168,25 @@
     "article": "talkalakh-cultural-centre-reading-library-halls-1978-2026",
     "question": "talkalakh-cultural-centre-reading-library-halls-1978-2026-evidence",
     "description": "وردت المطالعة ضمن وظائف القاعات في المركز."
+  },
+  {
+    "id": "homs-ifpo-21544-aerial-1930",
+    "title": "تصوير تل قلعة حمص والمدينة من الجو",
+    "date": "١٠ تموز ١٩٣٠",
+    "sort": 1930,
+    "precision": "day",
+    "iso": "1930-07-10",
+    "period": "mandate",
+    "axis": "archaeology",
+    "topic": "مقابلة القلعة بنسيج المدينة في التصوير الجوي",
+    "source": "ifpo-homs-vertical-21544-10-july-1930",
+    "where": "قلعة حمص",
+    "places": [
+      "citadel",
+      "homs"
+    ],
+    "article": "homs-citadel-urban-edge-ifpo-21544-1930",
+    "question": "homs-citadel-urban-edge-ifpo-21544-1930-evidence",
+    "description": "اللوح ٢١٥٤٤ لقطة عمودية من مجموعة صور جيش المشرق، وتظهر فيه القلعة والنسيج العمراني المحيط."
   }
 ]
