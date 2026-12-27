@@ -1,5 +1,5 @@
 {
-  "version": "43.0.0",
+  "version": "44.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -10271,6 +10271,346 @@
       "locator": "Ifpo 21544، hal-02503012؛ لوح ١٨ × ٢٤ سم",
       "url": "https://commons.wikimedia.org/wiki/File:Ifpo_21544_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_verticale.jpg",
       "note": "تميّز اللقطة العمودية تل القلعة عند اتصال كتل المدينة الكثيفة بالأراضي المفتوحة. وتفهرس البطاقة تاريخها ورقم اللوح والرخصة المفتوحة ١٫٠."
+    },
+    {
+      "id": "syrmh-damascus-special-municipal-commission-1927-article13-decree160bis",
+      "title": "استبدال لجنة بلدية دمشق الخاصة وتاريخ نفاذ القرار",
+      "by": "أحمد نامي · نشر التاريخ السوري المعاصر",
+      "year": "آب ١٩٢٧",
+      "type": "نقل قرار إداري",
+      "locator": "الديباجة والمادتان الأولى والثالثة، والخاتمة التي تحمل رقم تصديق ٥٠٤",
+      "url": "https://syrmh.com/2025/08/30/قرار-تعيين-لجنة-بلدية-جديدة-في-دمشق-عام/",
+      "note": "تحيل الديباجة إلى المادة ١٣ من القرار ١٦٠ مكرر. وتحدد المادة الثالثة ٢٠ آب ١٩٢٧ موعدًا لوضع القرار موضع التنفيذ."
+    },
+    {
+      "id": "syrmh-deir-ezzor-municipal-commission-decree26-1939",
+      "title": "المرسوم ٢٦ لإعادة تأليف لجنة بلدية دير الزور المؤقتة",
+      "by": "هاشم الأتاسي · الجريدة الرسمية، نقل التاريخ السوري المعاصر",
+      "year": "١١ كانون الثاني ١٩٣٩",
+      "type": "نقل عن الجريدة الرسمية",
+      "locator": "المواد ١–٣، العدد الخامس من الجريدة الرسمية، ٩ شباط ١٩٣٩",
+      "url": "https://syrmh.com/2019/11/13/مرسوم-تأليف-لجنة-أعضاء-بلدية-دير-الزور/",
+      "note": "يذكر النقل القرار ١٦٠ مكرر في الديباجة ويعهد برئاسة اللجنة إلى محافظة الفرات. رسم أرقام المادة في التفريغ ملتبس ويحتاج إلى مراجعة العدد المصوّر."
+    },
+    {
+      "id": "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+      "title": "مأمون صنوفي ووالده في بلدية حمص ومحكمة التجارة",
+      "by": "فارس الأتاسي",
+      "year": "٢٠٢٣، نشر الترجمة",
+      "type": "ترجمة عائلية منشورة بإحالات",
+      "locator": "العنوان والفقرة التي تسمي الأب والجدّ والعمّ وصفاتهم",
+      "url": "https://syrmh.com/2023/04/02/سيف-الدين-المأمون-صنوفي/",
+      "note": "تسمي الترجمة والد سيف الدين أمين سر البلدية وكاتب الأراضي السنية تحت رئاسة عبد الحميد الدروبي، وتسمي جده الكاتب الأول لمحكمة التجارة."
+    },
+    {
+      "id": "syrmh-abdul-hamid-droubi-municipality-and-imperial-land-roles",
+      "title": "مراحل رئاسة عبد الحميد الدروبي للبلدية وعمله في الأراضي السنيّة",
+      "by": "فارس الأتاسي · التاريخ السوري المعاصر",
+      "year": "٢٠١٩، نشر الترجمة",
+      "type": "ترجمة بإحالات",
+      "locator": "فقرات تولي البلدية وتعيينه مأمورًا فخريًا ثم رسميًا للأراضي السنية",
+      "url": "https://syrmh.com/2019/02/10/عبد-الحميد-الدروبي/",
+      "note": "يذكر العرض رئاسة البلدية في مدد متعاقبة وتعيينه في إدارة الأراضي السنية. يدل على طبيعة الجهتين في رواية عمل مأمون أفندي."
+    },
+    {
+      "id": "syrmh-ahmad-nami-decision389-seif-al-din-mamun-montpellier-1926",
+      "title": "اختيار سيف الدين المأمون لدراسة الحقوق في مونبلييه",
+      "by": "أحمد نامي · نشر التاريخ السوري المعاصر",
+      "year": "١٤ تشرين الأول ١٩٢٦",
+      "type": "نقل قرار ابتعاث",
+      "locator": "القرار ٣٨٩، صدر المادة الأولى والخاتمة ذات رقم تصديق ٧٣٤",
+      "url": "https://syrmh.com/2021/09/02/قرار-اختيار-طلاب-لارسالهم-إلى-الجامعا/",
+      "note": "يعين النص مقصد البعثة ودراسة الدكتوراه في الحقوق والمخصص السنوي والوزارتين المكلفتين بالتنفيذ."
+    },
+    {
+      "id": "gueno-smbh1-21-zaybaq-two-farms-cadastral-titles-1886",
+      "title": "قيد محكمة حمص لحجج الطابو في نزاع مزارع الزيبق سنة ١٨٨٦",
+      "by": "فانيسا غينو",
+      "year": "٢٠٠٨، نشر الأطروحة",
+      "type": "قراءة محضر محكمة",
+      "locator": "ص ٢٧٠–٢٧٦، الحاشية ١٣٤؛ SMBH 1، الوثيقة ٢١، ص ٢٣–٢٥",
+      "url": "https://www.academia.edu/67239317/Homs_durant_les_derni%C3%A8res_d%C3%A9cennies_ottomanes_les_relations_ville_campagne_%C3%A0_travers_les_archives_locales",
+      "note": "تعين الأطروحة حجج الطرفين في نزاع بدل إيجار مزرعتين ووصف الأرض وحدود التصرف بها، ومآل القضية في عرض المحضر."
+    },
+    {
+      "id": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
+      "title": "بطاقة صورة مدرسة الزهراوي في ٢٤ شباط ١٩٧١ وأسماء الصفين",
+      "by": "أرشيف نشوان عبد الإله الأتاسي · نشر فارس الأتاسي",
+      "year": "٢٤ شباط ١٩٧١، تاريخ الصورة في البطاقة",
+      "type": "بطاقة صورة منشورة",
+      "locator": "العنوان وتاريخ الصورة، وشرح ترتيب الصفين من اليمين إلى اليسار",
+      "url": "https://syrmh.com/2022/05/10/صورة-جماعية-على-سطح-مدرسة-الزهراوي-بحمص/",
+      "note": "يضع الشرح عون الدروبي وحسان الأخرس في الصف الخلفي وحامد الأخرس في الصف الأمامي. وتعيّن البطاقة موضع الصورة على سطح المدرسة."
+    },
+    {
+      "id": "aco-sader-volume3-decree160bis-articles12-13-1925",
+      "title": "المادتان ١٢ و١٣ من القرار ١٦٠ مكرر بشأن حل المجالس وتشكيل اللجان",
+      "by": "رئيس الدولة السورية · جمع يوسف صادر · نسخة الجامعة الأميركية في بيروت",
+      "year": "١٠ حزيران ١٩٢٥",
+      "type": "معاينة صفحات مجموعة مقررات حكومية",
+      "locator": "مجموعة مقررات حكومة سوريا، الجزء الثالث، ص ٤٢–٤٤ المطبوعة، ص ٤٤–٤٦ الرقمية",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003972/aub_aco003972_lo.pdf#page=44",
+      "note": "تضع المادة ١٢ حالات الحل والجهات المختصة، وتنقل المادة ١٣ وظائف المجلس المنحل إلى لجنة خاصة. يظهر تحتها تعديل يتعلق بالحد الأعلى للأعضاء."
+    },
+    {
+      "id": "aco-sader-volume3-decree160bis-articles22-23-public-statements",
+      "title": "نطاق بيانات المجلس البلدي في المادتين ٢٢ و٢٣",
+      "by": "رئيس الدولة السورية · جمع يوسف صادر · نسخة الجامعة الأميركية في بيروت",
+      "year": "١٠ حزيران ١٩٢٥",
+      "type": "معاينة صفحة مجموعة مقررات حكومية",
+      "locator": "مجموعة مقررات حكومة سوريا، الجزء الثالث، ص ٤٧ المطبوعة، ص ٤٩ الرقمية",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003972/aub_aco003972_lo.pdf#page=49",
+      "note": "تحدد المادة ٢٢ موضوعات البيانات والنشرات التي تحظر على المجلس. وتعد المادة ٢٣ المذكرات المخالفة للمادة ٢٢ لاغية."
+    },
+    {
+      "id": "aco-sader-volume3-decree160bis-articles8-9-16-minutes",
+      "title": "كتابة محاضر البلدية وتوقيعها وإرسالها في قرار ١٩٢٥",
+      "by": "رئيس الدولة السورية · جمع يوسف صادر · نسخة الجامعة الأميركية في بيروت",
+      "year": "١٠ حزيران ١٩٢٥",
+      "type": "معاينة صفحات مجموعة مقررات حكومية",
+      "locator": "مجموعة مقررات حكومة سوريا، الجزء الثالث، ص ٤٢ و٤٤؛ المواد ٨ و٩ و١٦",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003972/aub_aco003972_lo.pdf#page=44",
+      "note": "تصف الصفحتان كتابة محضر الجلسة وتدوينه في سجل مرقم وتوقيعه، وتعين المادة ١٦ إرسال نسختين في ثلاثة أيام."
+    },
+    {
+      "id": "syrmh-ahmad-nami-decision712-municipal-minutes-1927",
+      "title": "تعديل مسار تصديق محاضر البلديات بالقرار ٧١٢ سنة ١٩٢٧",
+      "by": "أحمد نامي · نشر التاريخ السوري المعاصر",
+      "year": "٢٥ تموز ١٩٢٧",
+      "type": "نقل قرار إداري",
+      "locator": "القرار ٧١٢، المادتان ٣ و٤، بشأن تعديل المادتين ١٦ و١٧ من القرار ١٦٠ مكرر",
+      "url": "https://syrmh.com/2022/12/31/قرار-تعديل-تشكيل-البلديات-الكبرى-في-سو/",
+      "note": "يشير التعديل إلى مسارين لإرسال نسخ المحضر بحسب الموضوع، ويذكر موازنات حمص ودمشق وحلب وحماة ضمن معاملات وزارة الداخلية."
+    },
+    {
+      "id": "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016",
+      "title": "جوزف الأخرس ومتجر الحميدية في تحقيق إيلي حنا",
+      "by": "إيلي حنا · جريدة الأخبار",
+      "year": "١٣ نيسان ٢٠١٦",
+      "type": "تحقيق صحفي وشهادة عائلية منشورة",
+      "locator": "العدد ٢٨٦١، ص ١٢، أول عمود تحقيق حمص وما بعد العنوان الفرعي عن الحميدية",
+      "url": "https://media.al-akhbar.com/PDF_Files/2861/alakhbar20160413.pdf#page=12",
+      "note": "يسمي النص أيمن أخرس في متجر ورثه عن أبيه، ويذكر سنة ١٩٣٤ لتأسيس المتجر ويصف لافتة تحمل اسم جوزف الأخرس."
+    },
+    {
+      "id": "syrmh-alayech-homs-cemetery-wall-one-piastre-stamp-1937",
+      "title": "سهم القرش لتسوير مقابر مدينة حمص",
+      "by": "مطبوع حملة محلية · نشر بسام العايش",
+      "year": "١٩٣٧، بحسب بطاقة النشر",
+      "type": "معاينة صورة سهم للتبرع",
+      "locator": "العنوان والسطر السفلي واختصارا القيمة على جانبي الرسم",
+      "url": "https://syrmh.com/2024/01/08/إيصال-مالي-للتبرع-لصالح-مقابر-مدينة-حم/",
+      "note": "يقرأ العنوان مشروع القرش لتسوير مقابر مدينة حمص. تظهر قيمة قرش واحد ورسم قبر وشجرة وسور، وتظهر حافة مثقبة."
+    },
+    {
+      "id": "frmae-1sl500-472-474-homs-lake-hama-canal-network",
+      "title": "مخططات قناة الري من بحيرة حمص إلى حماة وتفرعاتها",
+      "by": "الأرشيف الدبلوماسي الفرنسي · فهرس الخدمات الفنية 1SL/500",
+      "year": "عهد الانتداب، وفق نطاق الصندوق",
+      "type": "معاينة فهرس حفظ رسمي",
+      "locator": "ص ٢٦–٢٧ في الفهرس، قيود الحفظ ٤٧٢–٤٧٤",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/271e5097-6990-48ff-a139-a37de191b12c.pdf#page=28",
+      "note": "يفرد الفهرس مخططات القناة الرئيسة في ٤٧٢، والأقنية الفرعية في ٤٧٣، ثم شبكة الري من المستوى الثالث في ٤٧٤."
+    },
+    {
+      "id": "frmae-1sl500-470-471-tell-bisseh-drainage-and-orontes",
+      "title": "مشروعات رفع سد بحيرة حمص وتجفيف مستنقعات قرب تلبيسة",
+      "by": "الأرشيف الدبلوماسي الفرنسي · فهرس الخدمات الفنية 1SL/500",
+      "year": "١٩٣١ و١٩٣٣–١٩٤٠، بحسب مداخل الحفظ",
+      "type": "معاينة فهرس حفظ رسمي",
+      "locator": "ص ٢٦ في الفهرس، القيدان ٤٧٠ و٤٧١ ضمن العاصي",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/271e5097-6990-48ff-a139-a37de191b12c.pdf#page=27",
+      "note": "يربط القيد ٤٧٠ بين مشروعات ري المرتفعات ورفع السد، ويضم ٤٧١ أعمال ري حمص وحماة وملف تجفيف المستنقعات المجاورة لتلبيسة."
+    },
+    {
+      "id": "frmae-1sl500-305-306-homs-hama-electricity-reports",
+      "title": "أعمال الكهرباء وتقارير الشركات في حمص وحماة",
+      "by": "الأرشيف الدبلوماسي الفرنسي · فهرس الخدمات الفنية 1SL/500",
+      "year": "١٩٢٤–١٩٤٥ و١٩٣٣–١٩٣٩ بحسب المدخلين",
+      "type": "معاينة فهرس حفظ رسمي",
+      "locator": "ص ١٧ في الفهرس، الرقمان ٣٠٥ و٣٠٦",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/271e5097-6990-48ff-a139-a37de191b12c.pdf#page=18",
+      "note": "يسمي الفهرس كهرباء حمص وحماة ضمن ملفات إقليمية ويفرد تقارير شركات الكهرباء وميزانياتها في مدخل مجاور."
+    },
+    {
+      "id": "syrmh-homs-hama-electricity-receipt-january1953-c50584",
+      "title": "إيصال شركة كهرباء حمص وحماة عن كانون الثاني ١٩٥٣",
+      "by": "شركة كهرباء حمص وحماة · نشر التاريخ السوري المعاصر",
+      "year": "كانون الثاني ١٩٥٣، بحسب بطاقة النشر",
+      "type": "معاينة صورة إيصال",
+      "locator": "ترويسة الشركة، الرقم المطبوع، وجدول قراءات العداد والمبالغ",
+      "url": "https://syrmh.com/2023/09/14/إيصال-تسديد-مالي-لشركة-كهرباء-حمص-وحما/",
+      "note": "تظهر قراءة العداد ووحدة الاستهلاك والتعرفة وأجرة الربط والضرائب والطوابع في حقول منفصلة. تتصل صيغة المشترك في النشر بحماة."
+    },
+    {
+      "id": "ifpo-homs-vertical-21543-built-fields-10-july1930",
+      "title": "اللوح الجوي ٢١٥٤٣ لأطراف العمران والحقول في حمص",
+      "by": "جيش المشرق · محفوظات المعهد الفرنسي للشرق الأدنى ومشروع ALIPH",
+      "year": "١٠ تموز ١٩٣٠",
+      "type": "صورة جوية أرشيفية برخصة مفتوحة",
+      "locator": "Ifpo 21543، hal-02502996؛ اللوح ١٠٢٦ في كتابة الحافة",
+      "url": "https://commons.wikimedia.org/wiki/File:Ifpo_21543_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_verticale.jpg",
+      "note": "تظهر مجموعات مبانٍ تفصلها طرق متقاطعة ورقع زراعية. ويتكرر جزء من العمران في اللوح ٢١٥٤٤ من اليوم نفسه."
+    },
+    {
+      "id": "ifpo-homs-vertical-21545-southern-urban-edge-10-july1930",
+      "title": "اللوح الجوي ٢١٥٤٥ جنوب حافة تل القلعة",
+      "by": "جيش المشرق · محفوظات المعهد الفرنسي للشرق الأدنى ومشروع ALIPH",
+      "year": "١٠ تموز ١٩٣٠",
+      "type": "صورة جوية أرشيفية برخصة مفتوحة",
+      "locator": "Ifpo 21545، hal-02503017؛ اللوح ١٠٢٤ في كتابة الحافة",
+      "url": "https://commons.wikimedia.org/wiki/File:Ifpo_21545_Syrie,_gouvernorat_de_Homs,_Homs,_vue_a%C3%A9rienne_verticale.jpg",
+      "note": "تتضح كتل بناء عند حافة التل ومحاور مفتوحة ومبانٍ ممتدة بمحاذاة خطوط متوازية يمكن مقارنتها بخرائط المحطة."
+    },
+    {
+      "id": "syrmh-rafiq-husayni-sabri-droubi-homs-charity-founders-1921",
+      "title": "صبري الدروبي بين مؤسسي الجمعية الخيرية في ترجمة رفيق الحسيني",
+      "by": "فارس الأتاسي · التاريخ السوري المعاصر",
+      "year": "أواخر ١٩٢١ في الترجمة",
+      "type": "ترجمة منشورة",
+      "locator": "فقرة الأعضاء المؤسسين ورئاسة حسن الجندلي الرفاعي ونيابة عاطف الأتاسي",
+      "url": "https://syrmh.com/2023/11/16/رفيق-الحسيني/",
+      "note": "تسمّي الترجمة صبري بك الدروبي ضمن المؤسسين المذكورين في رواية رفيق الحسيني."
+    },
+    {
+      "id": "droubi-family-sabri-abdulhamid-biography-municipal-date",
+      "title": "رواية الأسرة عن صبري بن عبد الحميد وتاريخ عضوية البلدية",
+      "by": "موقع آل الدروبي",
+      "year": "٢٠٢٥، نشر الترجمة",
+      "type": "ترجمة عائلية",
+      "locator": "عنوان الترجمة والسطر الذي يجمع ١٩٤٣ والمرسوم ٢٠٠٨ المؤرخ سنة ١٩٣٤",
+      "url": "https://www.droubi-family.com/صبري-بك-الدروبي/",
+      "note": "تعيّن الترجمة اسم الأب، وتذكر ١٩٤٣ عند العضوية ثم تنسبها إلى مرسوم صدر في ٦ كانون الثاني ١٩٣٤."
+    },
+    {
+      "id": "ouruba-homs-commercial-registration-35531-tarif-abdulbasit-akhras-2020",
+      "title": "صيغة اسم طريف عبد الباسط الأخرس في إعلان السجل التجاري بحمص",
+      "by": "أمين السجل التجاري بحمص · نشر صحيفة العروبة",
+      "year": "١ حزيران ٢٠٢٠",
+      "type": "إعلان سجل تجاري في صحيفة",
+      "locator": "إعلان عقد إيجار متجر، الرقم ٣٥٥٣١، سطر اسم المؤجر",
+      "url": "https://ouruba.alwehda.gov.sy/?p=19930",
+      "note": "ينشر الإعلان الصيغة الثلاثية «طريف عبد الباسط الاخرس» في اسم المؤجر، ويعيّن أمين السجل التجاري جهة نشر الإعلان."
+    },
+    {
+      "id": "syrmh-official-gazette-1937-no5-page82-homs-school-decree58",
+      "title": "مرسوم قبول طلاب الخيرية الإسلامية في تجهيز حمص",
+      "by": "هاشم الأتاسي · الجريدة الرسمية، نقل التاريخ السوري المعاصر",
+      "year": "٢٠ كانون الثاني ١٩٣٧",
+      "type": "نقل مرسوم من الجريدة الرسمية",
+      "locator": "العدد ٥، ص ٨٢؛ المرسوم ٥٨، المادتان الأولى والثانية",
+      "url": "https://syrmh.com/2023/08/27/مرسوم-قبول-طلاب-من-المدرسة-الخيرية-الإ/",
+      "note": "يسمح النص بقبول طلاب القسم الثانوي الملغى في التجهيز ويحدد عشرين كرسيًا تامًا وثمانية نصفيةً للطلاب الذين كانوا معفيين من الرسوم."
+    },
+    {
+      "id": "syrmh-muhib-droubi-family-gathering-mimas-1934-caption",
+      "title": "بطاقة اجتماع آل الدروبي في نادي دوحة الميماس سنة ١٩٣٤",
+      "by": "أرشيف مهيب الدروبي · توثيق نادي أصدقاء مدينة حمص",
+      "year": "١٩٣٤ بحسب البطاقة",
+      "type": "بطاقة صورة تاريخية",
+      "locator": "عنوان الصورة ونسبة الأرشيف في تعليق الناشر",
+      "url": "https://syrmh.com/2025/07/02/الاجتماع-العائلي-لآل-الدروبي-في-نادي-د/",
+      "note": "تسمي البطاقة الاجتماع العائلي والنادي وسنة الصورة، وتنسب الأصل المحفوظ إلى أرشيف مهيب الدروبي."
+    },
+    {
+      "id": "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption",
+      "title": "اسم ناظم الدروبي في بطاقة حفلة دوحة الميماس سنة ١٩٥٢",
+      "by": "أرشيف فؤاد الداغستاني · توثيق نادي أصدقاء مدينة حمص",
+      "year": "١٩٥٢ بحسب البطاقة",
+      "type": "بطاقة صورة تاريخية",
+      "locator": "تعريف اسمي الواقفين والجلوس، والاسم الأخير في قائمة الواقفين",
+      "url": "https://syrmh.com/2025/07/02/احدى-حفلات-نادي-دوحة-الميماس-في-حمص-عام/",
+      "note": "تعرف البطاقة الصورة بأنها من حفلة للنادي، وتضع ناظم الدروبي بين الواقفين، وتنسب الصورة إلى أرشيف فؤاد الداغستاني."
+    },
+    {
+      "id": "aco-rizqallah-aboud-khoury-homs-court-certificates-1900-1902",
+      "title": "شهادتا محكمة حمص ومجلس الإدارة عن سليمان أفندي الخوري",
+      "by": "رزق الله نعمة الله عبود · نسخة برنستون، المجموعات العربية على الإنترنت",
+      "year": "١٩٠٤، تاريخ الطبعة",
+      "type": "معاينة تعريب شهادتين في كتاب مُعاصر",
+      "locator": "«أثر حسن لفقيد الوطن»، ص ٢٦–٢٧ المطبوعة وص ٣٤–٣٥ الرقمية",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco003654/princeton_aco003654_lo.pdf#page=34",
+      "note": "تنقل الطبعة شهادة المحكمة التي تذكر العضوية والاستنطاق وتورد شهادة مجلس الإدارة رقم ٥٨ وتواريخها كما وردت في التعريب."
+    },
+    {
+      "id": "aco-istiqlal-arabi-decree33-homs-1941-peace-and-sharia-tables",
+      "title": "صفّا حمص في جدولَي محاكم الصلح والمحاكم الشرعية",
+      "by": "رئاسة مجلس المديرين العامين · مجموعة القوانين والقرارات الإدارية · نسخة الجامعة الأميركية في بيروت",
+      "year": "١٩٤١، عام تنظيم الملاك الوارد في المرسوم",
+      "type": "معاينة جدولين مطبوعين",
+      "locator": "الجزء السابع، المرسوم الاشتراعي ٣٣، ص ١٤٣ و١٤٥ المطبوعة، ص ١٤٧ و١٤٩ الرقمية",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003984/aub_aco003984_lo.pdf#page=147",
+      "note": "يورد الجدول في حمص حاكمَي صلح وخمسة كتّاب ضبط ومحضرين اثنين. ويورد في المحكمة الشرعية قاضيًا وثلاثة كتّاب ومحضرًا."
+    },
+    {
+      "id": "aco-sader-238-1928-articles49-52-first-instance-judges-secretaries",
+      "title": "تأليف محاكم البداية وأحكامها في قرار التنظيم القضائي ٢٣٨",
+      "by": "مجموعة مقررات حكومة سوريا · جمع يوسف صادر · نسخة الجامعة الأميركية في بيروت",
+      "year": "٢٠ حزيران ١٩٢٨",
+      "type": "معاينة صفحة مجموعة مقررات حكومية",
+      "locator": "الجزء الخامس، ص ٣٢ المطبوعة، ص ٣٠ الرقمية؛ المواد ٤٩–٥٢",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco003974/aub_aco003974_lo.pdf#page=30",
+      "note": "تحدد المواد هيئة المحكمة وأعضائها، وعدد القضاة الذين يصدرون الحكم، وملاك رؤساء الكتّاب والمترجمين ومأموري التنفيذ والمحضرين."
+    },
+    {
+      "id": "frmae-1ae118-345-homs-346-rastan-leveling-fascicles",
+      "title": "ملفا التسوية المباشرة لبلدية حمص وللمجال بين حمص والرستن",
+      "by": "الأرشيف الدبلوماسي الفرنسي · أوراق كاميل دورافور 1AE/118",
+      "year": "١٩٣٠–١٩٣١ و١٥ حزيران ١٩٣٥",
+      "type": "معاينة فهرس حفظ رسمي",
+      "locator": "ص ٣٠ الرقمية، القيدان ٣٤٥ و٣٤٦ تحت التسوية بحسب النطاق",
+      "url": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/908e0803-e2c2-4964-b723-0eef15001707.pdf#page=30",
+      "note": "يبيّن الفهرس مقدار صفحات الكراستين والرسوم والخرائط المرفقة ومقاييسها، ويفصل بلدية حمص عن المسار نحو الرستن."
+    },
+    {
+      "id": "bnf-ifpo-environs-homs-cb44588916b-survey1930-printed1931",
+      "title": "بطاقة «ضواحي حمص» من رفع سنة ١٩٣٠ وطباعة سنة ١٩٣١",
+      "by": "المصلحة الجغرافية للجيش · المكتبة الوطنية الفرنسية والمعهد الفرنسي للشرق الأدنى",
+      "year": "١٩٣٠ للرفع الميداني، ١٩٣١ للرسم والطباعة المذكورة على الخريطة",
+      "type": "بطاقة خريطة في فهرس حفظ",
+      "locator": "الرقم cb44588916b، خانتا العنوان والإصدار، النسخة PO-1-16",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb44588916b",
+      "note": "يفصل العنوان بين الرفع الميداني وإعداد الخريطة. تسجل البطاقة أيضًا نشرًا لاحقًا مؤرخًا تقديريًا في الأربعينيات."
+    },
+    {
+      "id": "ifpo-emesa-tomb10-excavation-02785",
+      "title": "اللقطة العمودية للمدفن العاشر في جبانة إيميسا",
+      "by": "المعهد الفرنسي للشرق الأدنى · MédiHAL",
+      "year": "نحو ١٩٣٦ بحسب بطاقة الحفظ",
+      "type": "صورة أرشيفية برخصة مفتوحة",
+      "locator": "Ifpo 02785، medihal-01827342v1، مدفن ١٠، حامل ٩ × ١٤ سم",
+      "url": "https://commons.wikimedia.org/wiki/File:Emesa_necropolis_-_tomb_10_-_excavation_02785.jpg",
+      "note": "يظهر شخص عند طرف ألواح الحجر. وتتردد بطاقة الحفظ بين دانيال شلومبرجيه وهنري سيريغ في تعريفه."
+    },
+    {
+      "id": "ifpo-emesa-tomb10-excavation-02786",
+      "title": "اللقطة الأفقية لحفرة المدفن العاشر في إيميسا",
+      "by": "المعهد الفرنسي للشرق الأدنى · MédiHAL",
+      "year": "نحو ١٩٣٦ بحسب بطاقة الحفظ",
+      "type": "صورة أرشيفية برخصة مفتوحة",
+      "locator": "Ifpo 02786، مدفن ١٠؛ العلامة على الحافة اليمنى",
+      "url": "https://commons.wikimedia.org/wiki/File:Emesa_necropolis_-_tomb_10_-_excavation_02786.jpg",
+      "note": "تبرز اللقطة هيئة حفرة الكشف والكتل الحجرية المتتابعة فيها."
+    },
+    {
+      "id": "baraze-ap132-emesa-tomb10-coffin-handle-syria-inhumation",
+      "title": "مقابض التابوت في المدفن العاشر في دراسة ممارسات الدفن",
+      "by": "دراسة منشورة في Anthropologica et Praehistorica",
+      "year": "٢٠٢٤، بحسب الفهرس",
+      "type": "دراسة مقارنة للقى الدفن",
+      "locator": "المجلد ١٣٢، ص ٤١ المطبوعة، ص ٧ الرقمية",
+      "url": "https://biblio.naturalsciences.be/associated_publications/anthropologica-prehistorica/anthropologica-et-praehistorica/ap-132/ap132_035-052_baraze.pdf#page=7",
+      "note": "تذكر الدراسة مقابض برونزية على هيئة رؤوس أسود تحمل حلقات حديدية، وتضع المدفن ١٠ من جبانة حمص ضمن أمثلتها."
+    },
+    {
+      "id": "persee-seyrig-emesa-road-rail-crossing-tell-abu-saboun-1952",
+      "title": "علامات طريق طرابلس والسكة وتل أبي صابون في وصف جبانة إيميسا",
+      "by": "هنري سيريغ · مجلة Syria",
+      "year": "١٩٥٢",
+      "type": "نص تقرير تنقيب منشور",
+      "locator": "المجلد ٢٩، ص ٢٠٤–٢٠٥؛ مطلع وصف جبانة إيميسا ومسافة موضع الضريح عن السكة",
+      "url": "https://www.persee.fr/doc/syria_0039-7946_1952_num_29_3_4788",
+      "note": "يحدد سيريغ موضع الضريح على الجانب الشمالي من طريق طرابلس بنحو مئة متر قبل عبور السكة ويذكر تل أبي صابون والضفة في وصف الامتداد."
     }
   ],
   "articles": [
@@ -11538,7 +11878,8 @@
         "homs-ramadan-qanaqat-droubi-akhras",
         "shukrallah-akhras-1901-autograph-location",
         "homs-1889-akhras-betrothal-three-mejidies-sign",
-        "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890"
+        "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890",
+        "homs-zahrawi-school-1971-droubi-akhras-photo-caption"
       ],
       "sections": [
         {
@@ -14073,7 +14414,9 @@
         "husni-droubi-chamber-1935",
         "homs-mayoral-office-march-april-1954",
         "homs-mamdouh-droubi-awqaf-1947",
-        "homs-municipal-decree-2008-legal-basis-and-notification-1934"
+        "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+        "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
+        "sabri-droubi-1921-charity-roster-and-1934-municipal-date"
       ],
       "sections": [
         {
@@ -14131,7 +14474,8 @@
         "jamil-akhras-homs-agriculture-tour-1947",
         "homs-municipal-council-salname-1318",
         "homs-mayoral-office-march-april-1954",
-        "homs-halim-akhras-import-licensing"
+        "homs-halim-akhras-import-licensing",
+        "abdulbasit-akhras-1954-municipal-name-and-2020-patronym"
       ],
       "sections": [
         {
@@ -15111,7 +15455,9 @@
         "homs-old-city-scope-2014",
         "emesa-helmet-first-tomb",
         "emesa-tomb-five-antioch-tetradrachm",
-        "emesa-hamidiyya-five-stelae"
+        "emesa-hamidiyya-five-stelae",
+        "emesa-tomb10-two-angles-and-coffin-fittings-1936",
+        "emesa-necropolis-seyrig-road-crossing-abu-saboun-landmarks"
       ],
       "batch": 2,
       "question": "emesa-sampsigeramus-mausoleum-evidence",
@@ -16446,7 +16792,8 @@
         "emesa-hamidiyya-five-stelae",
         "emesa-gold-funerary-mask-7602",
         "emesa-tomb-eleven-silver-and-gold",
-        "emesa-tomb-14-excavation-film-02787"
+        "emesa-tomb-14-excavation-film-02787",
+        "emesa-tomb10-two-angles-and-coffin-fittings-1936"
       ],
       "question": "emesa-tomb-five-antioch-tetradrachm-evidence",
       "sections": [
@@ -18345,7 +18692,9 @@
         "droubi-credit-and-kin",
         "homs-sharia-court-register-cover-and-entry-dates-1884-1896",
         "homs-bidaya-register-14-civil-and-penal-parts",
-        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral"
+        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral",
+        "homs-sulayman-khoury-court-examiner-two-certificates",
+        "homs-1941-court-staff-peace-and-sharia-comparison"
       ],
       "focus": "هل بقيت الشعبتان في محكمة حمص حين انتقلت السالنامة إلى عمود واحد؟",
       "question": "homs-bidaya-court-yearbook-layout-evidence",
@@ -22627,7 +22976,8 @@
         "husni-droubi-chamber-1935",
         "homs-commercial-court-and-municipal-register-headings",
         "said-droubi-commerce-agriculture-salname-1318",
-        "abdulhamid-droubi-homs-sharia-court-building-repair-1894"
+        "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
+        "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat"
       ],
       "focus": "أي قرار تعيين أو محضر جلسة يورد أسماء عبد الحميد والحاج سليم كاملة إلى جانب صيغها المختصرة في السالنامة؟",
       "question": "droubi-homs-trade-court-salname-1294-1296-evidence",
@@ -24144,7 +24494,8 @@
         "homs-textile-souk-south-gate-branches",
         "homs-tailors-fibriya-khan-name",
         "homs-holiday-market-shopping-dablan-and-maqbi",
-        "homs-attarin-market-omar-atassi-renewal-inscription-1333"
+        "homs-attarin-market-omar-atassi-renewal-inscription-1333",
+        "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign"
       ],
       "focus": "أي قيد يسمي سوق العطارين ويحدد موضعه قبل التوسعات المتأخرة؟",
       "question": "homs-attarin-trade-goods-and-crossings-evidence",
@@ -24812,7 +25163,8 @@
         "ahmad-akhras-merchants-1877",
         "homs-scientific-school-bab-hud-petition-site-1912",
         "homs-scientific-school-day-boarder-counts-1912-1914",
-        "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890"
+        "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890",
+        "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign"
       ],
       "focus": "أين تقع بصمة عمر الأخرس في أصل عريضة ١٩١٢، وهل يذكر سجل تجارة اسمه الأبوي؟",
       "question": "omar-akhras-scientific-school-petition-1912-evidence",
@@ -26080,7 +26432,8 @@
       "summary": "تضع رواية تاريخ المدرسة سنة ١٩١٩ في طور التجهيز و١٩٥٨ في طور التسمية باسم عبد الحميد الزهراوي.",
       "related": [
         "homs-zahrawi-school-courts-and-room-layout",
-        "homs-ittihad-scientific-school-merger-1915-1916"
+        "homs-ittihad-scientific-school-merger-1915-1916",
+        "homs-charity-secondary-student-transfer-and-exemptions-1937"
       ],
       "focus": "ما رقم وتاريخ القرار الذي اعتمد اسم عبد الحميد الزهراوي للتجهيز الأولى؟",
       "question": "homs-zahrawi-name-decision-and-transfer-evidence",
@@ -29662,7 +30015,8 @@
       "related": [
         "homs-makki-aub-manuscript-792",
         "makki-coffee",
-        "homs-sharia-court-register-cover-and-entry-dates-1884-1896"
+        "homs-sharia-court-register-cover-and-entry-dates-1884-1896",
+        "homs-sulayman-khoury-court-examiner-two-certificates"
       ],
       "focus": "هل يرد اسم محمد المكّي في توقيع يصرح بوظيفته في المحكمة؟",
       "question": "homs-makki-court-writing-role-evidence",
@@ -31016,7 +31370,8 @@
         "homs-farah-cafe-theatre-published-memory",
         "sami-droubi-jamal-atassi-fanon-1963",
         "homs-art-cafe-union-garden-2009",
-        "aoun-droubi-2024-homs-art-days-and-november-painting"
+        "aoun-droubi-2024-homs-art-days-and-november-painting",
+        "homs-zahrawi-school-1971-droubi-akhras-photo-caption"
       ],
       "focus": "ما الأعمال المؤرخة التي ترد في قائمة كل معرض؟",
       "question": "aoun-droubi-homs-exhibitions-2022-2026-evidence",
@@ -32049,7 +32404,8 @@
         "tripoli-mina-homs-rail-and-port-urban-edge",
         "homs-ii-diesel-workshop-design-and-yard",
         "homs-baalba-baba-amr-former-villages-city-growth",
-        "homs-may-1945-station-and-citadel-on-same-map"
+        "homs-may-1945-station-and-citadel-on-same-map",
+        "homs-rail-approach-and-open-ground-ifpo-21545-1930"
       ],
       "focus": "من أي نقطة في عمران حمص كان يقاس الميل الذي يفصل المدينة عن المحطة؟",
       "question": "homs-railway-station-southwest-baedeker-1906-evidence",
@@ -32207,7 +32563,8 @@
         "homs-electric-transfer-tartous-october-2016",
         "homs-ii-diesel-workshop-design-and-yard",
         "homs-baba-amr-rail-workers-memory-depot",
-        "homs-train-and-bus-stations-in-2001-city-map"
+        "homs-train-and-bus-stations-in-2001-city-map",
+        "homs-rail-approach-and-open-ground-ifpo-21545-1930"
       ],
       "focus": "ما تاريخ إنشاء مستودع حمص، وكيف نُظّمت ساحته بالنسبة إلى محطة الركاب؟",
       "question": "homs-railway-depot-yard-heritage-record-evidence",
@@ -34125,7 +34482,9 @@
         "homs-irrigated-crops-wells-surface-water-escwa",
         "homs-gallica-1945-two-views-different-maps",
         "homs-rastan-lake-irrigation-administrative-file-1935-1936",
-        "homs-hama-road-crushed-stone-tender-1954"
+        "homs-hama-road-crushed-stone-tender-1954",
+        "homs-lake-hama-irrigation-three-network-levels-french-index",
+        "talbiseh-marsh-drainage-in-orontes-works-index-1933-1940"
       ],
       "focus": "أين تعبر السكة مجاري الري التاريخية في سهل حمص–حماة؟",
       "question": "homs-hama-irrigation-and-rail-on-regional-map-evidence",
@@ -38111,7 +38470,11 @@
         "homs-beyond-wall-to-1946",
         "homs-hama-road-crushed-stone-tender-1954",
         "homs-probate-inventory-torn-header-smbh17-1911",
-        "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926"
+        "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926",
+        "homs-municipal-minutes-two-copies-and-confirmation-1925-1927",
+        "homs-field-and-road-edges-ifpo-21543-1930",
+        "homs-municipal-leveling-and-rastan-sheet-scales-1930-1935",
+        "homs-street-market-and-cemetery-plans-approval-1927"
       ],
       "focus": "ما الأوراق التي تثبت انتقال عمل المساحة والتوسعة من ملف الثلاثينيات إلى قرار اعتماد مخطط ١٩٤٦؟",
       "question": "homs-municipal-planning-contracts-1932-1934-and-1945-sheet-evidence",
@@ -38357,7 +38720,8 @@
       "summary": "تسمّي ورقة ١٩٤٥ طريق طرابلس قرب السكة، ويبيّن رسم ٢٠٠١ اتجاه الطريق بين الأحياء ثم عبر العاصي، وصولًا إلى مخرج طرابلس وطرطوس.",
       "related": [
         "homs-may-1945-station-and-citadel-on-same-map",
-        "homs-tripoli-carriage-road-1906-before-rail-link"
+        "homs-tripoli-carriage-road-1906-before-rail-link",
+        "emesa-necropolis-seyrig-road-crossing-abu-saboun-landmarks"
       ],
       "focus": "أي مقاطع الطريق تبقى ثابتة بين رسم ١٩٤٥ وخريطة ٢٠٠١، وأين تغيّر مدخل المدينة؟",
       "question": "homs-tripoli-road-from-rail-crossing-to-western-orontes-evidence",
@@ -46171,7 +46535,8 @@
       "summary": "تسمي ترجمة أنطون طرابلسي محيي الدين الدروبي ضمن لجنة تشكلت في تموز ١٩٢٧ لدراسة استكمال مشروع الماء والكهرباء. ويعين فهرس الأرشيف الدبلوماسي طلب امتياز على العاصي في ملف مؤرخ سنة ١٩٢٨.",
       "related": [
         "muhyiddin-droubi-municipal-service",
-        "homs-hama-electric-company-notice-1954"
+        "homs-hama-electric-company-notice-1954",
+        "homs-hama-electricity-company-archives-and-1953-bill"
       ],
       "focus": "أي محضر يسمي محيي الدين الدروبي ويضبط صفته ومشاركته في لجنة تموز ١٩٢٧؟",
       "question": "muhyiddin-droubi-homs-water-electricity-committee-1927-evidence",
@@ -52080,7 +52445,8 @@
       "related": [
         "homs-bidaya-register-14-civil-and-penal-parts",
         "homs-probate-inventory-torn-header-smbh17-1911",
-        "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic"
+        "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic",
+        "homs-zaybaq-two-farms-competing-cadastral-titles-1886"
       ],
       "focus": "هل أضيفت الورقة بعد المصادقة على عدد صفحات الدفتر؟",
       "question": "homs-bidaya-register-1-sealed-count-and-loose-page-evidence",
@@ -52130,7 +52496,8 @@
         "homs-fatima-khidr-inheritance-claim-and-document-dates",
         "homs-bidaya-register-14-civil-and-penal-parts",
         "homs-smbh15-appeal-register-and-opening-formula",
-        "homs-orchard-owner-gardener-tree-dispute-1893"
+        "homs-orchard-owner-gardener-tree-dispute-1893",
+        "homs-zaybaq-two-farms-competing-cadastral-titles-1886"
       ],
       "focus": "هل بقي قيد مدني للنزاع يعين نتيجة المطالبة بالملك؟",
       "question": "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral-evidence",
@@ -52224,7 +52591,8 @@
       "summary": "تحيل ترجمة عبد الحميد الدروبي إلى خبر مساهمته في إصلاح مبنى المحكمة الشرعية سنة ١٨٩٤. ويُقرأ الخبر بجانب قيد تشغيل المحكمة في تسعينيات القرن التاسع عشر.",
       "related": [
         "droubi-homs-trade-court-salname-1294-1296",
-        "homs-sharia-court-register-cover-and-entry-dates-1884-1896"
+        "homs-sharia-court-register-cover-and-entry-dates-1884-1896",
+        "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat"
       ],
       "focus": "أي جزء من مبنى المحكمة الشرعية شمله العمل سنة ١٨٩٤؟",
       "question": "abdulhamid-droubi-homs-sharia-court-building-repair-1894-evidence",
@@ -52367,7 +52735,8 @@
       "related": [
         "homs-bidaya-register-1-sealed-count-and-loose-page",
         "homs-bidaya-register-14-civil-and-penal-parts",
-        "homs-mufid-al-amin-house-documentation-centre-reuse"
+        "homs-mufid-al-amin-house-documentation-centre-reuse",
+        "homs-1941-court-staff-peace-and-sharia-comparison"
       ],
       "focus": "ما المواضع التي يتغير فيها لسان التدوين داخل الدفاتر الثنائية؟",
       "question": "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic-evidence",
@@ -52557,7 +52926,8 @@
       "summary": "تجمع دراسة غينو إحالتين من ١٨٩٢ و١٨٩٥ ضمن قضايا تخص انتفاع البساتين بماء القنوات وتوقف السقي.",
       "related": [
         "homs-bustans-weekly-water-turn-24-12-6-hours",
-        "homs-main-canal-spring-maintenance-municipal-permission"
+        "homs-main-canal-spring-maintenance-municipal-permission",
+        "homs-lake-hama-irrigation-three-network-levels-french-index"
       ],
       "focus": "هل يسمّي أحد المحضرين مجرى الماء أو دارته الزمنية؟",
       "question": "homs-garden-canal-use-disputes-1892-1895-evidence",
@@ -52604,7 +52974,8 @@
       "summary": "يميّز جرد الخرائط بين دائرة باب السباع ودائرة باب الدريب، ويعين أقسامًا لكل حي في لوحات موسومة باسم القاضي العقاري.",
       "related": [
         "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
-        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet"
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
+        "homs-municipal-leveling-and-rastan-sheet-scales-1930-1935"
       ],
       "focus": "ما رقم القرار الذي يوافق الحد المرسوم في كل قسم من اللوحة؟",
       "question": "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926-evidence",
@@ -52652,7 +53023,8 @@
       "related": [
         "abdulhamid-droubi-canal-maintenance-and-water-plan",
         "homs-khalidiya-water-reservoir-1933-250-cubic-metres",
-        "omar-yahya-atassi-homs-municipal-title-signature-1914"
+        "omar-yahya-atassi-homs-municipal-title-signature-1914",
+        "homs-hama-electricity-company-archives-and-1953-bill"
       ],
       "focus": "هل بقيت الرسوم التي أعدها المهندس لمشروع الماء عام ١٩١٤؟",
       "question": "homs-omar-atassi-water-concession-estimate-1914-evidence",
@@ -52988,7 +53360,10 @@
       "summary": "يوثّق المرسوم أساس القرار وحل اللجنة وتعيين تسعة أعضاء برئاسة فيضي الأتاسي، ويطلب إذاعة النص وتبليغه.",
       "related": [
         "homs-sabri-shukri-municipal-1934",
-        "homs-municipal-council-salname-1318"
+        "homs-municipal-council-salname-1318",
+        "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
+        "homs-municipal-decree-1934-and-decree160bis-articles-12-13-22",
+        "homs-municipal-minutes-two-copies-and-confirmation-1925-1927"
       ],
       "focus": "متى تسلّمت اللجنة قرار تشكيلها وعقدت أول جلسة؟",
       "question": "homs-municipal-decree-2008-legal-basis-and-notification-1934-evidence",
@@ -53036,7 +53411,9 @@
       "related": [
         "homs-scientific-school-land",
         "omar-akhras-scientific-school-petition-1912",
-        "homs-namli-scientific-school-rent-and-income"
+        "homs-namli-scientific-school-rent-and-income",
+        "homs-seif-al-din-mamun-law-scholarship-decision389-1926",
+        "homs-charity-secondary-student-transfer-and-exemptions-1937"
       ],
       "focus": "ما تاريخ التعداد وأسماء الطلاب الداخلين في كل إحصاء؟",
       "question": "homs-scientific-school-day-boarder-counts-1912-1914-evidence",
@@ -53084,7 +53461,10 @@
       "summary": "تظهر القلعة في صورة مؤرخة، بين رقع المباني المتلاصقة ومساحات مفتوحة وطرقات تفصلها عن كتل أحدث انتظامًا.",
       "related": [
         "homs-aerial-1933-ifpo-21535",
-        "homs-1932-old-clock-serail-corner-map-match"
+        "homs-1932-old-clock-serail-corner-map-match",
+        "homs-1937-cemetery-wall-one-piastre-contribution-token",
+        "homs-field-and-road-edges-ifpo-21543-1930",
+        "homs-rail-approach-and-open-ground-ifpo-21545-1930"
       ],
       "focus": "كيف يظهر محيط التل في خريطة مساحة معاصرة لهذه اللقطة؟",
       "question": "homs-citadel-urban-edge-ifpo-21544-1930-evidence",
@@ -53163,6 +53543,1218 @@
           "grade": "unresolved",
           "refs": [
             "atallah-akhras-abdulwahhab"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
+      "title": "إعادة تشكيل اللجان البلدية في حمص ودمشق ودير الزور بين ١٩٢٧ و١٩٣٩",
+      "axis": "institutions",
+      "also": [],
+      "period": "mandate",
+      "topic": "مقارنة الوثائق البلدية بين المدن",
+      "scope": "حمص · دمشق · دير الزور",
+      "summary": "تعود نصوص المدن الثلاث إلى القرار ١٦٠ مكرر. وتختلف طريقة تسمية الرئيس وتحديد التنفيذ بين كل وثيقة وأخرى.",
+      "related": [
+        "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+        "homs-sabri-shukri-municipal-1934",
+        "homs-municipal-decree-1934-and-decree160bis-articles-12-13-22"
+      ],
+      "focus": "متى انعقدت أول جلسة في كل مدينة بحسب المحاضر المحلية؟",
+      "question": "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "damascus",
+          "title": "نفاذ قرار دمشق في يوم معيّن",
+          "text": "يستند قرار اللّجنة الخاصة في دمشق إلى المادة ١٣ من القرار ١٦٠ مكرر. يحدد ٢٠ آب ١٩٢٧ يومًا للتنفيذ ويكلف وزير الداخلية به. ويظهر في ختام النقل رقم التصديق ٥٠٤ وتاريخه.",
+          "grade": "single",
+          "refs": [
+            "syrmh-damascus-special-municipal-commission-1927-article13-decree160bis"
+          ]
+        },
+        {
+          "id": "homs",
+          "title": "تسمية رئيس لجنة حمص",
+          "text": "يستند مرسوم حمص إلى المادتين ١٢ و٢٢، ويسمي فيضي الأتاسي رئيسًا وصبري الدروبي وشكري أخرس بين الأعضاء. وتطلب مادته الثانية الإذاعة والتبليغ.",
+          "grade": "original",
+          "refs": [
+            "homs-municipal-decree-1934"
+          ]
+        },
+        {
+          "id": "deir",
+          "title": "رئاسة تعهد إلى محافظة الفرات",
+          "text": "يستند مرسوم دير الزور إلى القرار ١٦٠ مكرر مع قرارات أخرى، ويعهد برئاسة اللجنة المؤقتة إلى محافظة الفرات ويطلب نشره وتبليغه. وتبقى أرقام المواد التي اندمج رسمها في النقل بحاجة إلى صورة العدد الخامس.",
+          "grade": "single",
+          "refs": [
+            "syrmh-deir-ezzor-municipal-commission-decree26-1939"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat",
+      "title": "مأمون صنوفي وأمانة سر البلدية في عهد عبد الحميد الدروبي",
+      "axis": "people",
+      "also": [],
+      "period": "ottoman",
+      "topic": "كتّاب البلدية والأراضي السنيّة ومحكمة التجارة",
+      "scope": "حمص · أسرة صنوفي · ملف الدروبي",
+      "summary": "تربط ترجمة سيف الدين المأمون اسم والده بكتابة البلدية والأراضي السنية أيام عبد الحميد الدروبي، وتذكر وظيفة جدّه في محكمة التجارة.",
+      "related": [
+        "droubi-homs-trade-court-salname-1294-1296",
+        "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
+        "homs-seif-al-din-mamun-law-scholarship-decision389-1926"
+      ],
+      "focus": "في أيّ مدد رئاسة عبد الحميد الدروبي يظهر توقيع مأمون صنوفي في محاضر البلدية؟",
+      "question": "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "father",
+          "title": "مأمون أفندي في ديوان البلدية",
+          "text": "تصف الترجمة مأمون أفندي، والد سيف الدين، بأمين سر البلدية في فترة رئاسة عبد الحميد الدروبي. وتذكر عمله كاتبًا للأراضي السنية في إشراف الدروبي أيضًا.",
+          "grade": "single",
+          "refs": [
+            "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+          ]
+        },
+        {
+          "id": "grandfather",
+          "title": "اسم مماثل وجيل أسبق في المحكمة",
+          "text": "تضع الترجمة الشيخ مأمون جدًّا لسيف الدين، وتسمّيه الكاتب الأول لمحكمة حمص التجارية. يثبت ترتيب الاسمين في الرواية موضع البحث في سجلات كل جيل ودائرته.",
+          "grade": "single",
+          "refs": [
+            "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "تاريخ العمل في كل ديوان",
+          "text": "تعرض ترجمة عبد الحميد مددًا مختلفة للرئاسة وتذكر إسناد الأراضي السنية إليه. يتطلب ضبط مدة مشاركة مأمون أفندي قرار تعيين أو رأس محضر مؤرخًا باسم الكاتب.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+            "syrmh-abdul-hamid-droubi-municipality-and-imperial-land-roles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-seif-al-din-mamun-law-scholarship-decision389-1926",
+      "title": "سيف الدين المأمون من حمص إلى بعثة الحقوق في قرار سنة ١٩٢٦",
+      "axis": "services",
+      "also": [],
+      "period": "mandate",
+      "topic": "دراسة الحقوق وإجراءات الابتعاث",
+      "scope": "حمص · دمشق · مونبلييه",
+      "summary": "يسمّي القرار ٣٨٩ سيف الدين المأمون للدكتوراه في الحقوق بمونبلييه. ويصل عرض سيرته القرار بمسار تعليمه في حمص ودمشق.",
+      "related": [
+        "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat",
+        "homs-scientific-school-day-boarder-counts-1912-1914"
+      ],
+      "focus": "متى سُجل سيف الدين المأمون في مونبلييه، وما عنوان بحثه في الحقوق؟",
+      "question": "homs-seif-al-din-mamun-law-scholarship-decision389-1926-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "destination",
+          "title": "الاسم والمعهد في أول المادة",
+          "text": "يضع القرار سيف الدين المأمون أولًا في قائمة المختارين، ويذكر دراسة الدكتوراه في معهد الحقوق في مونبلييه ومخصصًا سنويًا مقداره ٤٠٠ ليرة سورية.",
+          "grade": "single",
+          "refs": [
+            "syrmh-ahmad-nami-decision389-seif-al-din-mamun-montpellier-1926"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "التنفيذ الإداري للابتعاث",
+          "text": "يربط القرار الاختيار بامتحان وشروط قرار سابق رقم ٢٠٧. ويقيد تنفيذ أحكامه بوزارتَي المالية والمعارف، ويحمل نقل الخاتمة رقم تصديق ٧٣٤.",
+          "grade": "single",
+          "refs": [
+            "syrmh-ahmad-nami-decision389-seif-al-din-mamun-montpellier-1926"
+          ]
+        },
+        {
+          "id": "trajectory",
+          "title": "من الدراسة إلى مزاولة المحاماة",
+          "text": "تذكر الترجمة أن سيف الدين درس في ثانوية الاتحاد الوطني بحمص ثم درس الحقوق في دمشق، وتنسب إليه الدكتوراه ومزاولة المحاماة. يتيح رقم قرار البعثة بدء البحث في سجل التسجيل وعنوان الأطروحة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+            "syrmh-ahmad-nami-decision389-seif-al-din-mamun-montpellier-1926"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-zaybaq-two-farms-competing-cadastral-titles-1886",
+      "title": "حجج الطابو في نزاع مزرعتَي الزيبق أمام محكمة حمص سنة ١٨٨٦",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "الإيجار ووثائق الطابو في محكمة البداية",
+      "scope": "قرية الزيبق شمال غرب حمص بحسب عرض الأطروحة",
+      "summary": "تجمع القراءة بين دعوى إيجار لسنة كاملة وبين اعتراض أهل الزيبق وتقديم حجج متعارضة في وصف الأرض والتصرف بها.",
+      "related": [
+        "homs-bidaya-register-1-sealed-count-and-loose-page",
+        "homs-fatima-ibrahim-1891-land-criminal-to-civil-referral"
+      ],
+      "focus": "كيف وصف كل سند حدود المزرعتين وأي صيغة سجلها الحكم؟",
+      "question": "homs-zaybaq-two-farms-competing-cadastral-titles-1886-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "suit",
+          "title": "طلب الإيجار في محضر ٣١ تموز",
+          "text": "تحيل غينو إلى الوثيقة ٢١ من سجل البداية ١. تعرض مطالبة صاحبَي الشأن من دمشق أربعةً من أهل الزيبق بإيجار سنة عن مزرعتين. وكان مختار القرية درويش كافي حاضرًا وفق عرضها.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh1-21-zaybaq-two-farms-cadastral-titles-1886"
+          ]
+        },
+        {
+          "id": "titles",
+          "title": "حجج متعارضة أمام المحكمة",
+          "text": "ينسب نقل المرافعة إلى أهل القرية التمسك بالتصرف المشترك وبقيود للأراضي الأميرية، ويذكر أن رجالًا من دمشق قدموا وثائق تؤيد ادعاء التملك وطلب الإيجار. وتصف الباحثة ورود علامة السلطان على أوراق قدمها الطرفان.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh1-21-zaybaq-two-farms-cadastral-titles-1886"
+          ]
+        },
+        {
+          "id": "outcome",
+          "title": "مآل الحكم والقطع المقصودة",
+          "text": "تذكر القراءة تأجيل الجلسة ثم تأييد المحكمة ملكية صاحبي الطلب. يظل تعيين حدود المزرعتين ومضاهاة سندَي الطابو موضوعًا مستقلًا للتحقيق في صفحات المحضر.",
+          "grade": "single",
+          "refs": [
+            "gueno-smbh1-21-zaybaq-two-farms-cadastral-titles-1886"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
+      "title": "عون الدروبي وحسان وحامد الأخرس في بطاقة صورة مدرسة الزهراوي سنة ١٩٧١",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "تعريف الأسماء في الصور المدرسية",
+      "scope": "مدرسة الزهراوي · حمص",
+      "summary": "ترد أسماء من الأسرتين في شرح صورة مؤرخة على سطح مدرسة الزهراوي. يمكن اختبار الهويات والصفات من كشف المدرسة أو صورة تحمل تعليقًا معاصرًا.",
+      "related": [
+        "aoun-droubi-homs-exhibitions-2022-2026",
+        "akhras-atallah-registers",
+        "homs-droubi-mimas-family-and-troupe-captions-1934-1952"
+      ],
+      "focus": "هل تحمل نسخة أصلية من الصورة وصف المناسبة أو أسماء وصفات المشاركين؟",
+      "question": "homs-zahrawi-school-1971-droubi-akhras-photo-caption-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "rear",
+          "title": "الصف الخلفي في الشرح المنشور",
+          "text": "يضع التعليق عون الدروبي أول الصف الخلفي من اليمين وحسان الأخرس ثانيه. كما يعيّن أيمن بندقي مديرًا للمدرسة، ويصف موضع الصورة على السطح وتاريخها في ٢٤ شباط ١٩٧١.",
+          "grade": "single",
+          "refs": [
+            "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+          ]
+        },
+        {
+          "id": "front",
+          "title": "حامد الأخرس في الصف الأمامي",
+          "text": "يضعه التعليق ثانيًا من اليمين. يظل ذكر حسان وحامد في الصورة شاهدًا على ورود الاسمين فيها. وتُطلب سجلات تسمّي الأب وتثبت صفة الحضور لكلٍّ منهما.",
+          "grade": "single",
+          "refs": [
+            "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+          ]
+        },
+        {
+          "id": "match",
+          "title": "مطابقة الأسماء بسجل الأشخاص",
+          "text": "يتكرر اسم عون الدروبي في تغطيات الفن في حمص. ويحتاج إلحاق اسم البطاقة بملفه إلى مرجع يصل بين المدرسة والفنان، ويحتاج تحقيق صلة حسان بحامد إلى شاهد يسمّيهما صراحة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-municipal-decree-1934-and-decree160bis-articles-12-13-22",
+      "title": "مواد حلّ المجلس والبيانات البلدية في سند مرسوم حمص سنة ١٩٣٤",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "ربط ديباجة المرسوم بنص المواد",
+      "scope": "بلدية حمص · القرار ١٦٠ مكرر",
+      "summary": "تحيل ديباجة مرسوم حمص إلى مادتين يمكن معاينتهما في الجزء الثالث من مجموعة يوسف صادر. تشرح إحداهما شروط الحل وتحدد الأخرى حدود البيانات العامة للمجلس.",
+      "related": [
+        "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+        "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
+        "sabri-droubi-1921-charity-roster-and-1934-municipal-date"
+      ],
+      "focus": "أي سبب من أسباب الحل ورد في كتاب الداخلية الذي سبق مرسوم حمص؟",
+      "question": "homs-municipal-decree-1934-and-decree160bis-articles-12-13-22-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "dissolution",
+          "title": "المادة ١٢ والجهات المختصة",
+          "text": "تجيز المادة ١٢ لرئيس الدولة حل المجلس البلدي باقتراح من وزير الداخلية وموافقة المفوض السامي ضمن حالات تعددها الصفحة التالية. وتورد المادة ١٣ إسناد الوظائف إلى لجنة خاصة بعد حل المجلس.",
+          "grade": "original",
+          "refs": [
+            "aco-sader-volume3-decree160bis-articles12-13-1925"
+          ]
+        },
+        {
+          "id": "statements",
+          "title": "المادة ٢٢ ومجال بيانات المجلس",
+          "text": "تحظر المادة ٢٢ إصدار بيانات أو نشرات أو خطب ذات صبغة سياسية أو دينية أو متعلقة بالإدارة العامة. وتدرج المادة ٢٣ مخالفة المادة ٢٢ ضمن أسباب إلغاء المذكرات.",
+          "grade": "original",
+          "refs": [
+            "aco-sader-volume3-decree160bis-articles22-23-public-statements"
+          ]
+        },
+        {
+          "id": "homs",
+          "title": "ماذا تعيّن ديباجة مرسوم حمص؟",
+          "text": "يذكر مرسوم ٦ كانون الثاني ١٩٣٤ المادتين ويعيّن اللجنة الجديدة. ويبقى السبب الإجرائي المحدد للحل رهن العثور على مذكرة وزارة الداخلية أو محضر يتناول الخلاف إن ورد في الملف.",
+          "grade": "unresolved",
+          "refs": [
+            "homs-municipal-decree-1934",
+            "aco-sader-volume3-decree160bis-articles12-13-1925",
+            "aco-sader-volume3-decree160bis-articles22-23-public-statements"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-municipal-minutes-two-copies-and-confirmation-1925-1927",
+      "title": "محاضر بلدية حمص بين سجل الجلسة وتصديق القرارات في ١٩٢٥ و١٩٢٧",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "التوقيع في سجل البلدية ومسار نسخ المحضر",
+      "scope": "بلدية حمص · الداخلية · الدوائر المحلية",
+      "summary": "تبيّن النصوص كيف يُكتب المحضر ويُوقّع وكيف تغيّرت جهة تسلّم النسخ. وتعيّن موازنة حمص بين المعاملات التي بقي اعتمادها في الداخلية.",
+      "related": [
+        "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
+        "homs-1937-cemetery-wall-one-piastre-contribution-token",
+        "homs-street-market-and-cemetery-plans-approval-1927"
+      ],
+      "focus": "أين حُفظت نسخة الموازنة السنوية ومحضر اعتمادها في بلدية حمص؟",
+      "question": "homs-municipal-minutes-two-copies-and-confirmation-1925-1927-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "book",
+          "title": "المحضر داخل ديوان البلدية",
+          "text": "تذكر المادتان ٨ و٩ إعداد المحضر وإثبات المذاكرات تباعًا في سجل مرقم. يوقّع أمين السر العام والأعضاء الحاضرون، ويُدوّن سبب غياب التوقيع عند الغياب أو الامتناع.",
+          "grade": "original",
+          "refs": [
+            "aco-sader-volume3-decree160bis-articles8-9-16-minutes"
+          ]
+        },
+        {
+          "id": "copies",
+          "title": "نسختان من المحضر وتعيين الجهة",
+          "text": "تحدد المادة ١٦ من نص سنة ١٩٢٥ مهلة ثلاثة أيام لإرسال نسختين إلى الداخلية. ويفصّل تعديل سنة ١٩٢٧ بين ما يرسل إلى وزير الداخلية وما يرسل إلى الوالي أو المتصرف، ويذكر تسجيل الوصول وإرسال الوصل.",
+          "grade": "corroborated",
+          "refs": [
+            "aco-sader-volume3-decree160bis-articles8-9-16-minutes",
+            "syrmh-ahmad-nami-decision712-municipal-minutes-1927"
+          ]
+        },
+        {
+          "id": "budget",
+          "title": "اعتماد موازنة حمص",
+          "text": "يذكر القرار المعدّل موازنات حمص ودمشق وحلب وحماة ضمن الموضوعات التي يصدقها وزير الداخلية أو يردّها. تُراجع واردات البلدية والمحافظة لتعيين مسار كل ضبط وما انتهى إليه.",
+          "grade": "single",
+          "refs": [
+            "syrmh-ahmad-nami-decision712-municipal-minutes-1927"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign",
+      "title": "اسم جوزف الأخرس على لافتة متجر الحميدية وسنة ١٩٣٤ في رواية الأسرة",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "توارث المتاجر والشهادة على التأسيس",
+      "scope": "حمص القديمة · الحميدية · ملف الأخرس",
+      "summary": "يربط تحقيق نُشر سنة ٢٠١٦ بين متجر في الحميدية واسم جوزف الأخرس، ويورد سنة ١٩٣٤ لتأسيس المحل.",
+      "related": [
+        "omar-akhras-scientific-school-petition-1912",
+        "homs-attarin-trade-goods-and-crossings",
+        "abdulbasit-akhras-1954-municipal-name-and-2020-patronym"
+      ],
+      "focus": "أي سجل تجاري يثبت سنة تأسيس محل الحميدية واسم صاحب رخصته الأولى؟",
+      "question": "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "merchant",
+          "title": "لافتة المحل والانتقال داخل الأسرة",
+          "text": "يسمي التحقيق أيمن أخرس في متجر ورثه عن أبيه، ثم يصف لافتته المكتوب عليها اسم جوزف الأخرس. تثبت هذه الإحالة موضع الاسم في شهادة نُشرت سنة ٢٠١٦.",
+          "grade": "single",
+          "refs": [
+            "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016"
+          ]
+        },
+        {
+          "id": "year",
+          "title": "سنة التأسيس المذكورة",
+          "text": "يرد عام ١٩٣٤ في فقرة تصف تاريخ المتجر. ويذكر الصحفي الشالات التي عرضت أمام المحل عند الزيارة. يحتاج تعيين نوع تجارته عند التأسيس واسم صاحب الرخصة الأولى إلى وثيقة من تلك الفترة.",
+          "grade": "unresolved",
+          "refs": [
+            "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016"
+          ]
+        },
+        {
+          "id": "street",
+          "title": "شاهد على عودة المحل إلى العمل",
+          "text": "يصف التحقيق فتح عدد من المحال في الحميدية في وقت الزيارة، ويعيّن متجر الأخرس ضمنها. وتفيد اللوحة والرواية في مطابقة عنوان تجاري أقدم إذا وُجد في الأدلة أو دفاتر الرسوم.",
+          "grade": "single",
+          "refs": [
+            "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-1937-cemetery-wall-one-piastre-contribution-token",
+      "title": "سهم القرش في حملة تسوير مقابر حمص سنة ١٩٣٧",
+      "axis": "daily",
+      "also": [],
+      "period": "mandate",
+      "topic": "وسيلة توثيق تبرعات الأهالي",
+      "scope": "مدينة حمص · حملة لتسوير المقابر",
+      "summary": "يحفظ مطبوع صغير اسم الحملة وقيمة السهم وصورة رمزية للمقبرة المسوّرة. وينسب وصف النشر السهم إلى سنة ١٩٣٧.",
+      "related": [
+        "homs-municipal-minutes-two-copies-and-confirmation-1925-1927",
+        "homs-citadel-urban-edge-ifpo-21544-1930",
+        "homs-street-market-and-cemetery-plans-approval-1927"
+      ],
+      "focus": "أي دفاتر أو خرائط تعيّن المقابر التي شملها التسوير؟",
+      "question": "homs-1937-cemetery-wall-one-piastre-contribution-token-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "face",
+          "title": "عنوان مطبوع وقيمة موحّدة",
+          "text": "يذكر العنوان مشروع القرش لتسوير مقابر مدينة حمص. وفي السطر السفلي بيان أن قيمة السهم قرش واحد. وتظهر القيمة في مربعين جانبيين مع اختصار عربي وآخر لاتيني.",
+          "grade": "original",
+          "refs": [
+            "syrmh-alayech-homs-cemetery-wall-one-piastre-stamp-1937"
+          ]
+        },
+        {
+          "id": "drawing",
+          "title": "الجدار في الرسم",
+          "text": "يظهر قبر وشجرة في مساحة تحيط بها جدران مبنية في الرسم. ويمكن قراءة هذه الصورة مع اسم الحملة لبيان الغرض الذي قدّمته للمساهمين.",
+          "grade": "original",
+          "refs": [
+            "syrmh-alayech-homs-cemetery-wall-one-piastre-stamp-1937"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "من السهم المفرد إلى دفتر الحملة",
+          "text": "يقارن ناشر الصورة اسم الحملة بمبادرة القرش في دمشق. ويحتاج تعيين المقابر التي شملتها الأشغال وأسماء الجهة المشرفة وتواريخ التنفيذ إلى دفتر التحصيل أو قرار محلي مواكب.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-alayech-homs-cemetery-wall-one-piastre-stamp-1937"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-lake-hama-irrigation-three-network-levels-french-index",
+      "title": "مخططات القناة الرئيسة وفروع الري بين بحيرة حمص وحماة",
+      "axis": "water",
+      "also": [],
+      "period": "mandate",
+      "topic": "تعيين مستويات شبكة الري في فهرس الأشغال",
+      "scope": "بحيرة حمص · العاصي · حماة",
+      "summary": "تسجل ثلاثة مداخل فهرسية المستويات المتتابعة لشبكة الري. تفيد أرقامها في طلب الخرائط ومقابلة امتداداتها.",
+      "related": [
+        "homs-hama-irrigation-and-rail-on-regional-map",
+        "homs-garden-canal-use-disputes-1892-1895",
+        "talbiseh-marsh-drainage-in-orontes-works-index-1933-1940"
+      ],
+      "focus": "أين تبدأ الأقنية الثانوية وأي أراضٍ تظهر في لوحات المستوى الثالث؟",
+      "question": "homs-lake-hama-irrigation-three-network-levels-french-index-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "main",
+          "title": "القناة الممتدة إلى حماة",
+          "text": "يسمي المدخل ٤٧٢ أعمال تنظيم العاصي ويصف وجود مخططات لقناة ري من بحيرة حمص إلى حماة. يحدد القيد وظيفة المخطط والجهتين المذكورتين في عنوانه.",
+          "grade": "original",
+          "refs": [
+            "frmae-1sl500-472-474-homs-lake-hama-canal-network"
+          ]
+        },
+        {
+          "id": "branches",
+          "title": "الأقنية الثانوية والمستوى الثالث",
+          "text": "يفرد الوصف رقم ٤٧٣ لمخططات إنشاء الأقنية الثانوية ورقم ٤٧٤ لشبكة الري من المستوى الثالث. يتيح هذا التقسيم إحالة مستقلة لكل مستوى.",
+          "grade": "original",
+          "refs": [
+            "frmae-1sl500-472-474-homs-lake-hama-canal-network"
+          ]
+        },
+        {
+          "id": "map",
+          "title": "مسار القناة والمآخذ",
+          "text": "يُعتمد وصف الفهرس لتحديد الأوراق التي ينبغي معاينتها. ويُطلب رسم القناة لتعيين المآخذ وحدود التوزيع وفصل خطوط المشروع عن التمديدات التي دخلت الخدمة.",
+          "grade": "unresolved",
+          "refs": [
+            "frmae-1sl500-472-474-homs-lake-hama-canal-network"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talbiseh-marsh-drainage-in-orontes-works-index-1933-1940",
+      "title": "مستنقعات تلبيسة في فهرس أشغال العاصي بين ١٩٣٣ و١٩٤٠",
+      "axis": "water",
+      "also": [],
+      "period": "mandate",
+      "topic": "التصريف المائي وأعمال الري في الأرشيف",
+      "scope": "تلبيسة · بحيرة حمص · حوض العاصي",
+      "summary": "تضع بطاقة الحفظ أعمال تجفيف مستنقعات قرب تلبيسة ضمن سلسلة تعالج الري في مجال حمص وحماة. وتوجد خرائط رفع السد في مدخل مجاور.",
+      "related": [
+        "homs-hama-irrigation-and-rail-on-regional-map",
+        "homs-lake-hama-irrigation-three-network-levels-french-index"
+      ],
+      "focus": "كيف ترسم خرائط الملف حدود المستنقعات ومنافذ التصريف قرب تلبيسة؟",
+      "question": "talbiseh-marsh-drainage-in-orontes-works-index-1933-1940-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "village",
+          "title": "موضع تلبيسة في المدخل ٤٧١",
+          "text": "يعيّن الفهرس قرية تلبيسة ويصف أعمال تجفيف المستنقعات الواقعة قربها. تمتد تواريخ أوراق المدخل في الفهرس من ١٩٣٣ إلى ١٩٤٠.",
+          "grade": "original",
+          "refs": [
+            "frmae-1sl500-470-471-tell-bisseh-drainage-and-orontes"
+          ]
+        },
+        {
+          "id": "dam",
+          "title": "المخططات المتعلقة ببحيرة حمص",
+          "text": "يسبق المدخلَ ملف عن مشروعات ري جهتي أعلى حمص وأسفلها ورفع سد بحيرتها سنة ١٩٣١. وتتيح أرقام الحفظ فصل الوثائق الخاصة بالسد عن ملف التصريف القريب من تلبيسة.",
+          "grade": "original",
+          "refs": [
+            "frmae-1sl500-470-471-tell-bisseh-drainage-and-orontes"
+          ]
+        },
+        {
+          "id": "extent",
+          "title": "المدى الذي يثبته الفهرس",
+          "text": "يحدد الوصف نوع الأشغال وموضعها التقريبي. يحتاج رسم حدود المستنقعات إلى اللوحة الأصلية، ويحتاج التحقق من التنفيذ إلى كشف استلام مؤرخ.",
+          "grade": "unresolved",
+          "refs": [
+            "frmae-1sl500-470-471-tell-bisseh-drainage-and-orontes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hama-electricity-company-archives-and-1953-bill",
+      "title": "شركة كهرباء حمص وحماة بين تقارير الانتداب وإيصال سنة ١٩٥٣",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "فواتير الامتياز والتعرفة وتاريخ الشركة",
+      "scope": "حمص وحماة · وثائق الخدمة الكهربائية",
+      "summary": "تعيّن بطاقة الأرشيف تقارير الكهرباء قبل الاستقلال، وتبرهن صورة إيصال من حماة على صيغة اسم الشركة وكيفية عرض التكلفة سنة ١٩٥٣.",
+      "related": [
+        "muhyiddin-droubi-homs-water-electricity-committee-1927",
+        "homs-omar-atassi-water-concession-estimate-1914"
+      ],
+      "focus": "هل استعملت الشركة التعرفة نفسها لاستهلاك مماثل في حمص وحماة في كانون الثاني ١٩٥٣؟",
+      "question": "homs-hama-electricity-company-archives-and-1953-bill-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "reports",
+          "title": "ملفات أعمال وتقارير الشركات",
+          "text": "يورد المدخل ٣٠٥ حمص وحماة ضمن ملفات الكهرباء، ويسمي المدخل ٣٠٦ تقارير شركات الإضاءة وميزانياتها بين ١٩٣٣ و١٩٣٩. يحتاج تعيين أول عام للجباية إلى معاينة الحسابات.",
+          "grade": "original",
+          "refs": [
+            "frmae-1sl500-305-306-homs-hama-electricity-reports"
+          ]
+        },
+        {
+          "id": "bill",
+          "title": "ترويسة الشركة وخانات الحساب",
+          "text": "تحمل الورقة اسم شركة كهرباء حمص وحماة. وتفصل بين الرقم الحالي والسابق للعداد والاستهلاك بالكيلوواط ساعة، ثم التعرفة وأجرة العداد والربط وضريبة البلدية والطوابع.",
+          "grade": "original",
+          "refs": [
+            "syrmh-homs-hama-electricity-receipt-january1953-c50584"
+          ]
+        },
+        {
+          "id": "rate",
+          "title": "مصدر اختبار التعرفة في المدينتين",
+          "text": "تخص الورقة مشتركًا يربط نشرُها بحماة. يمكن مقارنة جدول رسومها بإيصال محفوظ لمشترك من حمص من الشهر نفسه قبل تعميم أي تعرفة أو رسم.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-homs-hama-electricity-receipt-january1953-c50584",
+            "frmae-1sl500-305-306-homs-hama-electricity-reports"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-field-and-road-edges-ifpo-21543-1930",
+      "title": "طرق تتلاقى عند حدّ الحقول والعمران في اللوح الجوي ٢١٥٤٣",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "تحليل اتصال أحياء المدينة بأراضيها المفتوحة",
+      "scope": "حمص · لوحة من سلسلة التصوير العمودي",
+      "summary": "تغطي اللقطة امتدادًا من الحقول إلى الشوارع والمباني، وتتلاقى مع اللوح ٢١٥٤٤ عند معالم تسمح بتثبيت موضعها النسبي.",
+      "related": [
+        "homs-citadel-urban-edge-ifpo-21544-1930",
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet"
+      ],
+      "focus": "ما أسماء الطرق التي خرجت من أطراف حمص إلى الحقول الظاهرة في اللوح؟",
+      "question": "homs-field-and-road-edges-ifpo-21543-1930-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "edge",
+          "title": "امتداد الطرق بعد نهاية العمران",
+          "text": "تخرج عدة طرق من مجموعات المباني إلى الحقول في النصف العلوي من الصورة. وفي الجزء الأيسر السفلي تظهر رقع منتظمة يتباين لونها وتتصل بها طرق أقصر.",
+          "grade": "original",
+          "refs": [
+            "ifpo-homs-vertical-21543-built-fields-10-july1930"
+          ]
+        },
+        {
+          "id": "overlap",
+          "title": "تقاطع ظاهر في اللوحين المتجاورين",
+          "text": "يتكرر قرب يسار اللوحين تقاطع طرق بجوار كتلة من الحقول تحدها حركة طريق منحنية. ويمكن مضاهاة هذا التقاطع مع الكتل القريبة لتعيين مقدار التداخل من غير افتراض أسماء الشوارع.",
+          "grade": "corroborated",
+          "refs": [
+            "ifpo-homs-vertical-21543-built-fields-10-july1930",
+            "ifpo-homs-vertical-21544-10-july-1930"
+          ]
+        },
+        {
+          "id": "street",
+          "title": "وصل خط الطريق باسمه القديم",
+          "text": "يُطلب مخطط مؤرخ أو دليل تسمية يبيّن اسم المحور ورسمه في سنة قريبة من التصوير قبل إسناد أسماء الأحياء إلى كل كتلة منفردة.",
+          "grade": "unresolved",
+          "refs": [
+            "ifpo-homs-vertical-21543-built-fields-10-july1930"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rail-approach-and-open-ground-ifpo-21545-1930",
+      "title": "خطوط السكة ومساحات جنوب القلعة في اللوح الجوي ٢١٥٤٥",
+      "axis": "archaeology",
+      "also": [],
+      "period": "mandate",
+      "topic": "قراءة آثار الممرات والأبنية في صورة جوية",
+      "scope": "حمص · الأطراف القريبة من المحطة والقلعة",
+      "summary": "يكشف اللوح صف مبان وخطوطًا متوازية في مساحة مفتوحة، ويمكن اختبار صلتها بمحطة حمص من وصف موضع المحطة واللوح المجاور.",
+      "related": [
+        "homs-citadel-urban-edge-ifpo-21544-1930",
+        "homs-railway-station-southwest-baedeker-1906",
+        "homs-railway-depot-yard-heritage-record"
+      ],
+      "focus": "أي المباني والخطوط الظاهرة يمكن مطابقتها بخطة محطة حمص؟",
+      "question": "homs-rail-approach-and-open-ground-ifpo-21545-1930-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "plate",
+          "title": "اللوح وتاريخه",
+          "text": "يشترك اللوحان ٢١٥٤٥ و٢١٥٤٤ في تاريخ ١٠ تموز ١٩٣٠. يظهر طرف تل القلعة في أعلى اللوح الأول، ويظهر محيطه الكامل في اللوح الثاني.",
+          "grade": "corroborated",
+          "refs": [
+            "ifpo-homs-vertical-21545-southern-urban-edge-10-july1930",
+            "ifpo-homs-vertical-21544-10-july-1930"
+          ]
+        },
+        {
+          "id": "tracks",
+          "title": "المباني والخطوط في الأرض المفتوحة",
+          "text": "تظهر إلى يسار اللقطة مبان طويلة متجاورة مع خطوط متوازية عند تقاطع مسارات أخرى. يلائم هذا الشكل فرضية اتصال المشهد بالسكة، وتحتاج مطابقة كل مبنى إلى مخطط المحطة.",
+          "grade": "original",
+          "refs": [
+            "ifpo-homs-vertical-21545-southern-urban-edge-10-july1930"
+          ]
+        },
+        {
+          "id": "marks",
+          "title": "قراءة آثار لا تعطيها التسمية من الصورة",
+          "text": "تظهر في المساحة المفتوحة قرب منتصف اللوح دوائر صغيرة وآثار مستطيلات. يُسجل شكلها وموقعها النسبي للبحث عنها في خطة مسح أو وصف ميداني مؤرخ.",
+          "grade": "unresolved",
+          "refs": [
+            "ifpo-homs-vertical-21545-southern-urban-edge-10-july1930"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sabri-droubi-1921-charity-roster-and-1934-municipal-date",
+      "title": "صبري الدروبي بين خبر الجمعية الخيرية وقيد البلدية",
+      "axis": "people",
+      "also": [],
+      "period": "mandate",
+      "topic": "عضوية الجمعية وضبط تاريخ العضوية البلدية",
+      "scope": "حمص · ملف الدروبي",
+      "summary": "يرد صبري الدروبي في قائمة مؤسسي الجمعية في رواية سنة ١٩٢١. ويضبط مرسوم البلدية تاريخ التعيين في ٦ كانون الثاني ١٩٣٤.",
+      "related": [
+        "homs-sabri-shukri-municipal-1934",
+        "homs-municipal-decree-1934-and-decree160bis-articles-12-13-22",
+        "homs-charity-secondary-student-transfer-and-exemptions-1937",
+        "homs-droubi-mimas-family-and-troupe-captions-1934-1952"
+      ],
+      "focus": "هل يورد محضر الجمعية أو كشف البلدية اسم والد صبري وتاريخ عمله؟",
+      "question": "sabri-droubi-1921-charity-roster-and-1934-municipal-date-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "charity",
+          "title": "الاسم في لائحة المؤسسين",
+          "text": "تورد ترجمة رفيق الحسيني صبري بك الدروبي بين المؤسسين في أواخر ١٩٢١، وتعيّن حسن الجندلي الرفاعي رئيسًا وعاطف الأتاسي نائبًا. بقي اسم والد صبري وصفته في المحضر الأصلي قيد التحقق.",
+          "grade": "single",
+          "refs": [
+            "syrmh-rafiq-husayni-sabri-droubi-homs-charity-founders-1921"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تأريخ المرسوم في الترجمة وصورته",
+          "text": "تذكر صفحة الأسرة عام ١٩٤٣ في جملة عن العضوية وتحيل إلى المرسوم ٢٠٠٨ المؤرخ في ١٩٣٤. وتظهر في صورة المرسوم سنة ١٩٣٤ مع تعيين صبري في اللجنة. يحتاج خبر أي عمل لاحق إلى قيد آخر.",
+          "grade": "conflicting",
+          "refs": [
+            "droubi-family-sabri-abdulhamid-biography-municipal-date",
+            "homs-municipal-decree-1934"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "مواضع طلب الاسم الأبوي",
+          "text": "تعرف الترجمة العائلية صبري بأنه ابن عبد الحميد. ويورد المرسوم الاسم واللقب. تُطلب أوراق العضوية والمحاضر التي قد تسند الاسم الثلاثي وتربط بين نشاط الجمعية واللجنة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-rafiq-husayni-sabri-droubi-homs-charity-founders-1921",
+            "droubi-family-sabri-abdulhamid-biography-municipal-date",
+            "homs-municipal-decree-1934"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abdulbasit-akhras-1954-municipal-name-and-2020-patronym",
+      "title": "عبد الباسط الأخرس بين قيد بلدية سنة ١٩٥٤ واسم أبوي في سجل لاحق",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "تحقيق صيغ الأسماء في البلدية والسجل التجاري",
+      "scope": "حمص · ملف الأخرس",
+      "summary": "يفيد الإعلان التجاري بصيغة اسم طريف عبد الباسط الأخرس، وتبقى مطابقة اسم الأب بعضو لجنة البلدية سنة ١٩٥٤ بحاجة إلى سند يصل بينهما.",
+      "related": [
+        "abdulbasit-akhras-municipal-1954",
+        "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign"
+      ],
+      "focus": "هل يجمع سند مستقل بين اسم الأب وعضوية لجنة البلدية في آذار ١٩٥٤؟",
+      "question": "abdulbasit-akhras-1954-municipal-name-and-2020-patronym-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "committee",
+          "title": "عبد الباسط في قيد البلدية",
+          "text": "يسمي نقل المرسوم ٢٨ عبد الباسط الأخرس بين أعضاء اللجنة الجديدة في آذار ١٩٥٤. تسجل البطاقة صفة العضو كما يثبتها النقل وموقعها في قائمة التعيين.",
+          "grade": "single",
+          "refs": [
+            "homs-municipal-decree-1954"
+          ]
+        },
+        {
+          "id": "notice",
+          "title": "الاسم الثلاثي في إعلان مؤرخ",
+          "text": "يورد إعلان سجل التجارة المنشور في ١ حزيران ٢٠٢٠ اسم طريف عبد الباسط الأخرس بهذه الصيغة. يتيح الاسم الأبوي توجيه البحث إلى قيود تحمل لقبًا مهنيًا أو اسم جدّ.",
+          "grade": "original",
+          "refs": [
+            "ouruba-homs-commercial-registration-35531-tarif-abdulbasit-akhras-2020"
+          ]
+        },
+        {
+          "id": "link",
+          "title": "اختبار مطابقة صاحب الاسم",
+          "text": "يفصل بين القيدين أكثر من نصف قرن وتختلف وظيفتهما. ويحتاج تعيين والد طريف بوصفه عضو اللجنة إلى سجل أو سيرة تصرّح بالصلة والصفة البلدية معًا.",
+          "grade": "unresolved",
+          "refs": [
+            "homs-municipal-decree-1954",
+            "ouruba-homs-commercial-registration-35531-tarif-abdulbasit-akhras-2020"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-charity-secondary-student-transfer-and-exemptions-1937",
+      "title": "انتقال طلاب الخيرية الإسلامية إلى تجهيز حمص سنة ١٩٣٧",
+      "axis": "daily",
+      "also": [],
+      "period": "mandate",
+      "topic": "استمرار دراسة الطلاب بعد إغلاق قسم ثانوي",
+      "scope": "الخيرية الإسلامية · مدرسة التجهيز الرسمية بحمص",
+      "summary": "ينص مرسوم سنة ١٩٣٧ على قبول طلاب القسم الثانوي الملغى في مدرسة التجهيز، ويحدد منَحًا كاملة وجزئية لتيسير الانتقال.",
+      "related": [
+        "homs-zahrawi-name-decision-and-transfer",
+        "homs-scientific-school-day-boarder-counts-1912-1914",
+        "sabri-droubi-1921-charity-roster-and-1934-municipal-date"
+      ],
+      "focus": "كم طالبًا استأنف دراسته في التجهيز بحسب سجل القيد، وفي أي صف؟",
+      "question": "homs-charity-secondary-student-transfer-and-exemptions-1937-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "transfer",
+          "title": "الانتقال إلى المدرسة الرسمية",
+          "text": "تربط الديباجة المرسوم بإلغاء القسم الثانوي من المدرسة الخيرية. وتسمح المادة الأولى بقبول طلابه في تجهيز حمص استثناءً من المادة الثانية من نظام التجهيز.",
+          "grade": "single",
+          "refs": [
+            "syrmh-official-gazette-1937-no5-page82-homs-school-decree58"
+          ]
+        },
+        {
+          "id": "places",
+          "title": "عدد الإعفاءات وصفة كشفها",
+          "text": "تمنح المادة الثانية عشرين كرسيًا تامًا وثمانية نصفية على وجه الاستثناء، ويعتمد توزيعها على كشف تقدمه إدارة المدرسة الخيرية. تقتصر الأعداد على الكراسي المحددة في المرسوم.",
+          "grade": "single",
+          "refs": [
+            "syrmh-official-gazette-1937-no5-page82-homs-school-decree58"
+          ]
+        },
+        {
+          "id": "roster",
+          "title": "التحقق من تسجيل الطلاب فعليًا",
+          "text": "يبيّن القرار وسيلة استمرار الدراسة والجهة التي تعد الكشف. ويتطلب عدّ المنتقلين حسب الصف ومعرفة تاريخ مباشرتهم مقابلة كشف المدرسة بدفتر حضور التجهيز.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-official-gazette-1937-no5-page82-homs-school-decree58"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-droubi-mimas-family-and-troupe-captions-1934-1952",
+      "title": "الدروبي في بطاقتي دوحة الميماس بين اجتماع ١٩٣٤ وحفلة ١٩٥٢",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "تمييز تعريف الأسرة من تسمية الفرد في الصور",
+      "scope": "حمص · نادي دوحة الميماس",
+      "summary": "تسمي بطاقة قديمة اجتماع الدروبي في النادي، وتسمي بطاقة حفلة لاحقة ناظم الدروبي بين الواقفين.",
+      "related": [
+        "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
+        "sabri-droubi-1921-charity-roster-and-1934-municipal-date"
+      ],
+      "focus": "هل يوجد شرح معاصر للاجتماع أو برنامج للحفلة يبيّن الأسماء والصفات؟",
+      "question": "homs-droubi-mimas-family-and-troupe-captions-1934-1952-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "family",
+          "title": "صورة الاجتماع العائلي",
+          "text": "تنسب البطاقة صورة اجتماع الأسرة إلى دوحة الميماس سنة ١٩٣٤ وإلى أرشيف مهيب الدروبي. يستفاد من النص في تأريخ المناسبة وفق البطاقة، ويُطلب تعليق من النسخة العائلية لتعريف الأفراد.",
+          "grade": "single",
+          "refs": [
+            "syrmh-muhib-droubi-family-gathering-mimas-1934-caption"
+          ]
+        },
+        {
+          "id": "troupe",
+          "title": "اسم ناظم الدروبي في صورة حفلة",
+          "text": "تعزو البطاقة الثانية صورة سنة ١٩٥٢ لأرشيف فؤاد الداغستاني، وتذكر ناظم الدروبي في آخر أسماء الواقفين. ويحتاج تعيين مشاركته الفنية في الحفلة إلى برنامجها أو تعليق يحدد دوره.",
+          "grade": "single",
+          "refs": [
+            "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption"
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "مصدر تاريخ الصورة وهوية المشاركين",
+          "text": "يبقى تاريخ كل مناسبة مقيدًا بما تورده بطاقتها، ويتيح الفصل بين مصدرَي الحفظ طلب النسخة ذات الشرح الأول أو البرنامج الذي ذكر أسماء الفرقة.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-muhib-droubi-family-gathering-mimas-1934-caption",
+            "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sulayman-khoury-court-examiner-two-certificates",
+      "title": "عضوية سليمان الخوري ووظيفة الاستنطاق في شهادتين من حمص",
+      "axis": "administration",
+      "also": [],
+      "period": "ottoman",
+      "topic": "شهادات الخدمة القضائية والإدارية",
+      "scope": "محكمة حمص الابتدائية · مجلس إدارة القضاء",
+      "summary": "تعرض طبعة رزق الله عبود شهادة المحكمة عن العضوية والاستنطاق وشهادة لاحقة من مجلس الإدارة. تحفظ الصفحات صيغة التقويم في كل شاهد.",
+      "related": [
+        "homs-bidaya-court-yearbook-layout",
+        "homs-makki-court-writing-role",
+        "homs-first-instance-bench-and-clerks-judicial-decision238-1928"
+      ],
+      "focus": "هل تفصل وثائق المحكمة بين يوم انتخاب الخوري ويوم إعداد شهادته ومباشرة العمل في المجلس؟",
+      "question": "homs-sulayman-khoury-court-examiner-two-certificates-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "court",
+          "title": "مدة الخدمة في شهادة المحكمة",
+          "text": "تذكر الشهادة المعربة في ص ٢٦ أن سليمان أفندي الخوري أمضى نحو عشرين سنة في عضوية محكمة حمص الابتدائية، وتذكر قيامه بوظيفة الاستنطاق. يحمل آخر النص ١١ ربيع الثاني ١٣١٨ و٢٥ تموز ١٣١٦ رومية.",
+          "grade": "original",
+          "refs": [
+            "aco-rizqallah-aboud-khoury-homs-court-certificates-1900-1902"
+          ]
+        },
+        {
+          "id": "council",
+          "title": "الرقم ٥٨ في شهادة مجلس الإدارة",
+          "text": "تسمي الشهادة الثانية مجلس إدارة القضاء، وتتكلم على عمله في المجلس والمحكمة معًا. تحمل في آخرها ١١ محرم ١٣٢٠ و٦ نيسان ١٣١٨. ويُقرأ كل تاريخ على أنه صيغة في النص المعرب.",
+          "grade": "original",
+          "refs": [
+            "aco-rizqallah-aboud-khoury-homs-court-certificates-1900-1902"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "مقابلة سطر التأريخ باسم الجهة",
+          "text": "تضع مقدمة الشهادة الثانية سنة ١٩٠١ عند خبر الاستقالة، ويظهر سطر التاريخ في نص التعريب بصيغتين أخريين. يحتاج تعيين يوم الاستقالة ويوم تحرير الشهادة إلى الأصل ومقابلة التقاويم.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-rizqallah-aboud-khoury-homs-court-certificates-1900-1902"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-1941-court-staff-peace-and-sharia-comparison",
+      "title": "ملاك محكمتَي الصلح والشرع في حمص قبيل الاستقلال",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "جداول وظائف العدلية بحسب الصنف والمدينة",
+      "scope": "حمص · محاكم الصلح والشرع",
+      "summary": "يتيح جدولان مطبوعان في مجموعة القوانين مقابلة أصناف المحاكم وملاك كل منها، ويعطيان مرجعًا لتعيين وظائف كتّاب الضبط والمحضرين.",
+      "related": [
+        "homs-bidaya-court-yearbook-layout",
+        "homs-bidaya-court-register-parts-zahrawi-ottoman-and-arabic",
+        "homs-first-instance-bench-and-clerks-judicial-decision238-1928"
+      ],
+      "focus": "مَن شغل الوظائف المبينة في جدولَي حمص عند نفاذ المرسوم؟",
+      "question": "homs-1941-court-staff-peace-and-sharia-comparison-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "peace",
+          "title": "سطر حمص في جدول الصلح",
+          "text": "يورد الجدول د لحمص حاكمَي صلح وخمسة كتّاب ضبط ومحضرَين، ويضع المحكمة في الصنف الثاني. يضم جدول البداية بحماة سطرًا مماثل الأعداد لحماة وسطرًا مستقلًا للسلمية.",
+          "grade": "original",
+          "refs": [
+            "aco-istiqlal-arabi-decree33-homs-1941-peace-and-sharia-tables"
+          ]
+        },
+        {
+          "id": "sharia",
+          "title": "سطر حمص في جدول المحاكم الشرعية",
+          "text": "يورد الجدول هـ في حمص قاضيًا شرعيًا وثلاثة كتّاب ضبط ومحضرًا، ويصف المحكمة بالصنف الأول. يخص هذا الوصف الجدول الشرعي.",
+          "grade": "original",
+          "refs": [
+            "aco-istiqlal-arabi-decree33-homs-1941-peace-and-sharia-tables"
+          ]
+        },
+        {
+          "id": "appointments",
+          "title": "الملاك المعتمد وأسماء المباشرين",
+          "text": "يتيح الجدول تعيين عدد الوظائف وصنف المحكمة. ويمكن مقابلته بدليل تعيين الموظفين أو محاضر المباشرة لتحديد الأسماء والمدد وحالات الشغور.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-istiqlal-arabi-decree33-homs-1941-peace-and-sharia-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-first-instance-bench-and-clerks-judicial-decision238-1928",
+      "title": "هيئة محكمة البداية وكتّابها في التنظيم القضائي لسنة ١٩٢٨",
+      "axis": "administration",
+      "also": [],
+      "period": "mandate",
+      "topic": "تكوين هيئة النظر ووظائف القلم في المحاكم",
+      "scope": "حمص · القرار ٢٣٨ والتنظيم القضائي",
+      "summary": "تتيح مواد القرار قراءة الصفات الواردة في الأحكام والمحاضر، وتوضح تعيين قاضي الاستنطاق والفرق بين هيئة الحكم وقلمها.",
+      "related": [
+        "homs-sulayman-khoury-court-examiner-two-certificates",
+        "homs-1941-court-staff-peace-and-sharia-comparison"
+      ],
+      "focus": "كيف تظهر وظائف القضاة والكتّاب والمحضرين في رأس حكم حمصي بعد ١٩٢٨؟",
+      "question": "homs-first-instance-bench-and-clerks-judicial-decision238-1928-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "bench",
+          "title": "تأليف محكمة البداية وعضو الاستنطاق",
+          "text": "تذكر المادة ٤٩ رئيسًا وأعضاء ونيابة بحسب الحاجة، وتجيز تكليف عضو بالاستنطاق سنويًا. وتضع إمكان تقسيم المحاكم البدائية إلى دوائر عند الضرورة.",
+          "grade": "original",
+          "refs": [
+            "aco-sader-238-1928-articles49-52-first-instance-judges-secretaries"
+          ]
+        },
+        {
+          "id": "judges",
+          "title": "ثلاثة قضاة لإصدار الحكم",
+          "text": "تجعل المادة ٥٠ إصدار الحكم البدائي من ثلاثة قضاة، بينهم الرئيس. وتوضح المادة ٥٢ بعض المواضع التي تنظر فيها المحكمة أحكام الصلح المستأنفة.",
+          "grade": "original",
+          "refs": [
+            "aco-sader-238-1928-articles49-52-first-instance-judges-secretaries"
+          ]
+        },
+        {
+          "id": "clerks",
+          "title": "رئيس الكتّاب والمساعدون",
+          "text": "تجمع المادة ٥١ وظائف كتابة الضبط والترجمة والتنفيذ والتبليغ بحسب الأعمال. وتبقى تسمية الأفراد الذين شغلوا هذه المهام في حمص مرتبطة بمحاضرها أو كشوف تعيينها.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-sader-238-1928-articles49-52-first-instance-judges-secretaries",
+            "aco-istiqlal-arabi-decree33-homs-1941-peace-and-sharia-tables"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-municipal-leveling-and-rastan-sheet-scales-1930-1935",
+      "title": "كراسة مناسيب بلدية حمص وكراسة الطريق إلى الرستن",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "مسح الارتفاعات ومقاييس لوحات التخطيط",
+      "scope": "بلدية حمص · قضاء حمص · الرستن",
+      "summary": "يفصل الجرد بين كراسة مسح البلدية في ١٩٣٠–١٩٣١ وكراسة للمجال من حمص إلى الرستن مؤرخة في ١٩٣٥.",
+      "related": [
+        "homs-cadastral-judge-maps-bab-sebaa-and-dreibe-1926",
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet"
+      ],
+      "focus": "أي لوحات المسح تمثل شبكة المناسيب داخل البلدية وأيها يغطّي القضاء؟",
+      "question": "homs-municipal-leveling-and-rastan-sheet-scales-1930-1935-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "city",
+          "title": "ملف البلدية في القيد ٣٤٥",
+          "text": "تتألف الكراسة في الجرد من ١٧ صفحة مع رسوم. ويذكر وصفها خريطتين لمدينة حمص بمقياس ١:٥٠٬٠٠٠، وخريطة لقضاء حمص بمقياس ١:٢٠٬٠٠٠. قُيدت القيم بحسب الفهرس بانتظار المعاينة.",
+          "grade": "original",
+          "refs": [
+            "frmae-1ae118-345-homs-346-rastan-leveling-fascicles"
+          ]
+        },
+        {
+          "id": "road",
+          "title": "المسح إلى الرستن في القيد ٣٤٦",
+          "text": "يسجل القيد التالي كراسة من ٢٩ صفحة ورسومًا وخريطة بمقياس ١:٥٠٬٠٠٠. ويعين المجال الممتد بين حمص والرستن ويضع تاريخ ١٥ حزيران ١٩٣٥.",
+          "grade": "original",
+          "refs": [
+            "frmae-1ae118-345-homs-346-rastan-leveling-fascicles"
+          ]
+        },
+        {
+          "id": "edition",
+          "title": "رفع الميدان وطباعة الخريطة",
+          "text": "يعطي فهرس «ضواحي حمص» رفعًا مؤرخًا في ١٩٣٠ ورسمًا وطباعة في ١٩٣١، ويصف إصدار النسخة في خانة مستقلة. يحتاج تعيين ما إذا كانت هذه الخريطة واحدة من مرفقات القيد ٣٤٥ إلى مطابقة عنوان اللوحة ومقياسها.",
+          "grade": "unresolved",
+          "refs": [
+            "frmae-1ae118-345-homs-346-rastan-leveling-fascicles",
+            "bnf-ifpo-environs-homs-cb44588916b-survey1930-printed1931"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-street-market-and-cemetery-plans-approval-1927",
+      "title": "تقويم الشوارع وساحات السوق والمقابر في تنظيم البلديات سنة ١٩٢٧",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "المصادقة على مخططات الشوارع واستعمال الملك البلدي",
+      "scope": "حمص ومدن سورية · مخططات البلدية",
+      "summary": "يفرد تعديل سنة ١٩٢٧ أعمال تحديد الشوارع والساحات والمقابر ضمن موضوعات تصديق الوالي أو المتصرف، ويميزها من موضوعات وزارة الداخلية.",
+      "related": [
+        "homs-municipal-minutes-two-copies-and-confirmation-1925-1927",
+        "homs-1937-cemetery-wall-one-piastre-contribution-token",
+        "homs-municipal-planning-contracts-1932-1934-and-1945-sheet"
+      ],
+      "focus": "أي لوحات شوارع أو ساحات في حمص تحمل ختم تصديق الوالي أو المتصرف؟",
+      "question": "homs-street-market-and-cemetery-plans-approval-1927-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "streets",
+          "title": "استقامة الشارع وعرضه في مخطط الأشغال",
+          "text": "يدرج البند العاشر من المادة الرابعة تقويم الشوارع وتوسيعها وتحديد ساحاتها، ووضع مخططات الطرق البلدية وتعديلها. ويجعل هذه المذكرات في القسم الذي يصدقه الوالي أو المتصرف.",
+          "grade": "single",
+          "refs": [
+            "syrmh-ahmad-nami-decision712-municipal-minutes-1927"
+          ]
+        },
+        {
+          "id": "shared",
+          "title": "المقابر والساحات الموسمية",
+          "text": "يذكر البند إقامة ساحات للأسواق الموسمية وتأسيس المقابر وهجرها. ويظهر أثر هذه المسميات على طريقة فهرسة الموضوعات إذا وجدت في محضر أو رسم ملحق.",
+          "grade": "single",
+          "refs": [
+            "syrmh-ahmad-nami-decision712-municipal-minutes-1927"
+          ]
+        },
+        {
+          "id": "homs",
+          "title": "ربط النص بقرار أشغال داخل حمص",
+          "text": "تعرض ملفات توسيع حمص اتفاقات ومخططات من ثلاثينيات القرن العشرين. ويُطلب وصل تصديق على لوحة بعينها لمعرفة الدائرة التي نظرت فيها، وتبقى حملة المقابر شاهدًا مستقلًا على مقصد التسوير.",
+          "grade": "unresolved",
+          "refs": [
+            "syrmh-ahmad-nami-decision712-municipal-minutes-1927",
+            "frmae-duraffourd-30-homs-improvement-contracts",
+            "syrmh-alayech-homs-cemetery-wall-one-piastre-stamp-1937"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emesa-tomb10-two-angles-and-coffin-fittings-1936",
+      "title": "المدفن العاشر في إيميسا بين صورتَي الحفر ووصف زينة التابوت",
+      "axis": "archaeology",
+      "also": [],
+      "period": "mandate",
+      "topic": "أثر التنقيب في توثيق بناء المدفن واللقى",
+      "scope": "تل أبو صابون · جبانة إيميسا",
+      "summary": "توضح صورتان محفوظتان شكل حفرة المدفن العاشر وألواحها، وتذكر دراسة وصفية آثار مقابض معدنية عُثر عليها في المدفن.",
+      "related": [
+        "emesa-tomb-five-antioch-tetradrachm",
+        "emesa-sampsigeramus-mausoleum"
+      ],
+      "focus": "هل يعيّن دفتر الحملة يوم التصوير وهوية الجالس ومواضع زينة التابوت؟",
+      "question": "emesa-tomb10-two-angles-and-coffin-fittings-1936-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "view",
+          "title": "صف الحجارة في اللقطتين",
+          "text": "تبرز اللقطة العمودية عدة ألواح متتابعة ورجلًا جالسًا في أحد أطرافها. وتبرز اللقطة الأفقية جدار الحفرة والمسافة بينه وبين الحجارة. تعيّن بطاقتا الصورة الرقم ١٠ للمدفن.",
+          "grade": "corroborated",
+          "refs": [
+            "ifpo-emesa-tomb10-excavation-02785",
+            "ifpo-emesa-tomb10-excavation-02786"
+          ]
+        },
+        {
+          "id": "fittings",
+          "title": "وصف مقابض التابوت",
+          "text": "تضع الدراسة المقارنة المدفن العاشر بين الشواهد على مقابض برونزية بهيئة رؤوس أسود تحمل حلقات حديدية. يفيد هذا الوصف في التعرف إلى فئة القطعة عند مقابلتها بجرد اللقى.",
+          "grade": "single",
+          "refs": [
+            "baraze-ap132-emesa-tomb10-coffin-handle-syria-inhumation"
+          ]
+        },
+        {
+          "id": "identity",
+          "title": "هوية الجالس وترتيب التصوير",
+          "text": "تتردد بطاقة اللقطة العمودية بين اسمَي دانيال شلومبرجيه وهنري سيريغ. وتحتاج هوية الشخص وتسلسل العمل في الحفرة إلى كشف صور أو يومية لحملة الحفر.",
+          "grade": "unresolved",
+          "refs": [
+            "ifpo-emesa-tomb10-excavation-02785",
+            "ifpo-emesa-tomb10-excavation-02786"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emesa-necropolis-seyrig-road-crossing-abu-saboun-landmarks",
+      "title": "علامات طريق طرابلس وتل أبي صابون في تعيين جبانة إيميسا",
+      "axis": "archaeology",
+      "also": [],
+      "period": "mandate",
+      "topic": "إعادة قراءة الموضع الأثري من المعالم التاريخية",
+      "scope": "حمص · طريق طرابلس · السكة · تل أبو صابون",
+      "summary": "يبيّن وصف سيريغ علامات ميدانية تمتد من الطريق والسكة إلى التل والعاصي. يفيد هذا الوصف في تحديد نطاق البحث على خرائط معاصرة له.",
+      "related": [
+        "emesa-sampsigeramus-mausoleum",
+        "homs-tripoli-road-from-rail-crossing-to-western-orontes"
+      ],
+      "focus": "هل تظهر العلامات الثلاث معًا في خريطة حمص وقت التنقيب؟",
+      "question": "emesa-necropolis-seyrig-road-crossing-abu-saboun-landmarks-evidence",
+      "batch": 17,
+      "edition": 44,
+      "sections": [
+        {
+          "id": "before",
+          "title": "موضع الضريح بالنسبة إلى الطريق والمعبر",
+          "text": "يضع سيريغ موضع الضريح شمال الطريق الخارج باتجاه طرابلس، ويقدّر المسافة إلى معبر سكة حلب بنحو مئة متر عند الاقتراب منه من جهة المدينة.",
+          "grade": "original",
+          "refs": [
+            "persee-seyrig-emesa-road-rail-crossing-tell-abu-saboun-1952"
+          ]
+        },
+        {
+          "id": "beyond",
+          "title": "التل والعاصي في وصف الامتداد",
+          "text": "يذكر التقرير تل أبي صابون في سياق الطريق بعد المعبر، ويضع العاصي أخفض منه على مسافة. ويتحدث عن امتداد الجبانة إلى ذلك المجال، مما يوسّع نطاق القراءة إلى ما وراء موضع الضريح.",
+          "grade": "original",
+          "refs": [
+            "persee-seyrig-emesa-road-rail-crossing-tell-abu-saboun-1952"
+          ]
+        },
+        {
+          "id": "match",
+          "title": "الطرق التي يمكن مطابقتها بالصور",
+          "text": "تبدو الطرق والحقول على عدد من ألواح ١٩٣٠. وتلزم خريطة تحدد مسار الطريق والسكة في زمن قريب من التقرير قبل تعيين موضع الضريح أو تحويل المسافة التقريبية إلى حدود مرسومة.",
+          "grade": "unresolved",
+          "refs": [
+            "persee-seyrig-emesa-road-rail-crossing-tell-abu-saboun-1952",
+            "ifpo-homs-vertical-21543-built-fields-10-july1930",
+            "bnf-ifpo-environs-homs-cb44588916b-survey1930-printed1931"
           ]
         }
       ]
@@ -63290,6 +64882,303 @@
       "refs": [
         "atallah-akhras-abdulwahhab"
       ]
+    },
+    {
+      "id": "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939-evidence",
+      "title": "متى انعقدت أول جلسة في كل مدينة بحسب المحاضر المحلية؟",
+      "period": "mandate",
+      "summary": "تعود نصوص المدن الثلاث إلى القرار ١٦٠ مكرر. وتختلف طريقة تسمية الرئيس وتحديد التنفيذ بين كل وثيقة وأخرى.",
+      "next": "مقابلة تاريخ التنفيذ أو الإذاعة الوارد في كل نص بسجل اللجنة ودفتر الوارد، وفحص نسخة العدد الخامس من الجريدة الرسمية عن دير الزور.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-damascus-special-municipal-commission-1927-article13-decree160bis",
+        "homs-municipal-decree-1934",
+        "syrmh-deir-ezzor-municipal-commission-decree26-1939"
+      ]
+    },
+    {
+      "id": "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat-evidence",
+      "title": "في أيّ مدد رئاسة عبد الحميد الدروبي يظهر توقيع مأمون صنوفي في محاضر البلدية؟",
+      "period": "ottoman",
+      "summary": "تربط ترجمة سيف الدين المأمون اسم والده بكتابة البلدية والأراضي السنية أيام عبد الحميد الدروبي، وتذكر وظيفة جدّه في محكمة التجارة.",
+      "next": "تتبّع التوقيع أو الختم بجانب بيان وظيفة مأمون أفندي، ومقابلته مع كشوف كتّاب الأراضي السنية وقيد جده في غرفة المحكمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+        "syrmh-abdul-hamid-droubi-municipality-and-imperial-land-roles"
+      ]
+    },
+    {
+      "id": "homs-seif-al-din-mamun-law-scholarship-decision389-1926-evidence",
+      "title": "متى سُجل سيف الدين المأمون في مونبلييه، وما عنوان بحثه في الحقوق؟",
+      "period": "mandate",
+      "summary": "يسمّي القرار ٣٨٩ سيف الدين المأمون للدكتوراه في الحقوق بمونبلييه. ويصل عرض سيرته القرار بمسار تعليمه في حمص ودمشق.",
+      "next": "تتبّع رقم القرار وتاريخه في سجل المعارف وفهرس الرسائل الجامعية، وفحص صيغ اسم المأمون في العربية والفرنسية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-ahmad-nami-decision389-seif-al-din-mamun-montpellier-1926",
+        "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+      ]
+    },
+    {
+      "id": "homs-zaybaq-two-farms-competing-cadastral-titles-1886-evidence",
+      "title": "كيف وصف كل سند حدود المزرعتين وأي صيغة سجلها الحكم؟",
+      "period": "ottoman",
+      "summary": "تجمع القراءة بين دعوى إيجار لسنة كاملة وبين اعتراض أهل الزيبق وتقديم حجج متعارضة في وصف الأرض والتصرف بها.",
+      "next": "مقابلة صفحات ٢٣–٢٥ بقيد الطابو ومفتاح الحدود في كل وثيقة، مع تثبيت رسم اسم القرية والخربة في الأصل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gueno-smbh1-21-zaybaq-two-farms-cadastral-titles-1886"
+      ]
+    },
+    {
+      "id": "homs-zahrawi-school-1971-droubi-akhras-photo-caption-evidence",
+      "title": "هل تحمل نسخة أصلية من الصورة وصف المناسبة أو أسماء وصفات المشاركين؟",
+      "period": "modern",
+      "summary": "ترد أسماء من الأسرتين في شرح صورة مؤرخة على سطح مدرسة الزهراوي. يمكن اختبار الهويات والصفات من كشف المدرسة أو صورة تحمل تعليقًا معاصرًا.",
+      "next": "البحث في سجل مدرسة الزهراوي أو تعليقات الصور المحفوظة عن أصل التعريف، وتثبيت الصفة والاسم الأبوي قبل وصل الأشخاص.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+      ]
+    },
+    {
+      "id": "homs-municipal-decree-1934-and-decree160bis-articles-12-13-22-evidence",
+      "title": "أي سبب من أسباب الحل ورد في كتاب الداخلية الذي سبق مرسوم حمص؟",
+      "period": "mandate",
+      "summary": "تحيل ديباجة مرسوم حمص إلى مادتين يمكن معاينتهما في الجزء الثالث من مجموعة يوسف صادر. تشرح إحداهما شروط الحل وتحدد الأخرى حدود البيانات العامة للمجلس.",
+      "next": "مقابلة تاريخ المرسوم ومواد الإحالة بسجل الاقتراحات أو بمحضر آخر جلسة للجنة السابقة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-sader-volume3-decree160bis-articles12-13-1925",
+        "aco-sader-volume3-decree160bis-articles22-23-public-statements",
+        "homs-municipal-decree-1934"
+      ]
+    },
+    {
+      "id": "homs-municipal-minutes-two-copies-and-confirmation-1925-1927-evidence",
+      "title": "أين حُفظت نسخة الموازنة السنوية ومحضر اعتمادها في بلدية حمص؟",
+      "period": "mandate",
+      "summary": "تبيّن النصوص كيف يُكتب المحضر ويُوقّع وكيف تغيّرت جهة تسلّم النسخ. وتعيّن موازنة حمص بين المعاملات التي بقي اعتمادها في الداخلية.",
+      "next": "تتبّع رقم الوارد في سجلات البلدية ووزارة الداخلية ومقابلته بقائمة الحاضرين والتوقيعات وأي ملاحظات في وصل التصديق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-sader-volume3-decree160bis-articles8-9-16-minutes",
+        "syrmh-ahmad-nami-decision712-municipal-minutes-1927"
+      ]
+    },
+    {
+      "id": "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign-evidence",
+      "title": "أي سجل تجاري يثبت سنة تأسيس محل الحميدية واسم صاحب رخصته الأولى؟",
+      "period": "modern",
+      "summary": "يربط تحقيق نُشر سنة ٢٠١٦ بين متجر في الحميدية واسم جوزف الأخرس، ويورد سنة ١٩٣٤ لتأسيس المحل.",
+      "next": "مقابلة شهادة سنة ٢٠١٦ برخص المهن أو دليل السوق، وتعيين اسم صاحب القيد والعنوان كما يردان فيه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016"
+      ]
+    },
+    {
+      "id": "homs-1937-cemetery-wall-one-piastre-contribution-token-evidence",
+      "title": "أي دفاتر أو خرائط تعيّن المقابر التي شملها التسوير؟",
+      "period": "mandate",
+      "summary": "يحفظ مطبوع صغير اسم الحملة وقيمة السهم وصورة رمزية للمقبرة المسوّرة. وينسب وصف النشر السهم إلى سنة ١٩٣٧.",
+      "next": "البحث عن كشف مصروفات أو قرار أشغال يربط السهم بحساب الحملة وبمواضع المقابر وتواريخ العمل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-alayech-homs-cemetery-wall-one-piastre-stamp-1937"
+      ]
+    },
+    {
+      "id": "homs-lake-hama-irrigation-three-network-levels-french-index-evidence",
+      "title": "أين تبدأ الأقنية الثانوية وأي أراضٍ تظهر في لوحات المستوى الثالث؟",
+      "period": "mandate",
+      "summary": "تسجل ثلاثة مداخل فهرسية المستويات المتتابعة لشبكة الري. تفيد أرقامها في طلب الخرائط ومقابلة امتداداتها.",
+      "next": "مقابلة المخططات ٤٧٢–٤٧٤ تباعًا ومراجعة مفاتيحها مع معاينة أي مخطط للأشغال المنفذة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "frmae-1sl500-472-474-homs-lake-hama-canal-network"
+      ]
+    },
+    {
+      "id": "talbiseh-marsh-drainage-in-orontes-works-index-1933-1940-evidence",
+      "title": "كيف ترسم خرائط الملف حدود المستنقعات ومنافذ التصريف قرب تلبيسة؟",
+      "period": "mandate",
+      "summary": "تضع بطاقة الحفظ أعمال تجفيف مستنقعات قرب تلبيسة ضمن سلسلة تعالج الري في مجال حمص وحماة. وتوجد خرائط رفع السد في مدخل مجاور.",
+      "next": "فحص أوراق المدخل ٤٧١ واستخراج التاريخ والمقياس وأسماء المواضع الظاهرة قبل مقارنتها بخريطة أحدث.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "frmae-1sl500-470-471-tell-bisseh-drainage-and-orontes"
+      ]
+    },
+    {
+      "id": "homs-hama-electricity-company-archives-and-1953-bill-evidence",
+      "title": "هل استعملت الشركة التعرفة نفسها لاستهلاك مماثل في حمص وحماة في كانون الثاني ١٩٥٣؟",
+      "period": "modern",
+      "summary": "تعيّن بطاقة الأرشيف تقارير الكهرباء قبل الاستقلال، وتبرهن صورة إيصال من حماة على صيغة اسم الشركة وكيفية عرض التكلفة سنة ١٩٥٣.",
+      "next": "مقابلة إيصالين مؤرخين من المدينتين مع جدول التعرفة المعتمد وبيان ما إذا كان رسم البلدية محليًا.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "frmae-1sl500-305-306-homs-hama-electricity-reports",
+        "syrmh-homs-hama-electricity-receipt-january1953-c50584"
+      ]
+    },
+    {
+      "id": "homs-field-and-road-edges-ifpo-21543-1930-evidence",
+      "title": "ما أسماء الطرق التي خرجت من أطراف حمص إلى الحقول الظاهرة في اللوح؟",
+      "period": "mandate",
+      "summary": "تغطي اللقطة امتدادًا من الحقول إلى الشوارع والمباني، وتتلاقى مع اللوح ٢١٥٤٤ عند معالم تسمح بتثبيت موضعها النسبي.",
+      "next": "مقابلة التقاطعات والحقول المتكررة بين الألواح الثلاثة فيما يقابلها في الخرائط البلدية المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-homs-vertical-21543-built-fields-10-july1930",
+        "ifpo-homs-vertical-21544-10-july-1930"
+      ]
+    },
+    {
+      "id": "homs-rail-approach-and-open-ground-ifpo-21545-1930-evidence",
+      "title": "أي المباني والخطوط الظاهرة يمكن مطابقتها بخطة محطة حمص؟",
+      "period": "mandate",
+      "summary": "يكشف اللوح صف مبان وخطوطًا متوازية في مساحة مفتوحة، ويمكن اختبار صلتها بمحطة حمص من وصف موضع المحطة واللوح المجاور.",
+      "next": "مطابقة موضع التل ومحاور الطرق والسكة على خريطة قريبة في التاريخ، وتمييز الأبنية المطابقة عن الآثار التي تبقى مجهولة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-homs-vertical-21545-southern-urban-edge-10-july1930",
+        "ifpo-homs-vertical-21544-10-july-1930"
+      ]
+    },
+    {
+      "id": "sabri-droubi-1921-charity-roster-and-1934-municipal-date-evidence",
+      "title": "هل يورد محضر الجمعية أو كشف البلدية اسم والد صبري وتاريخ عمله؟",
+      "period": "mandate",
+      "summary": "يرد صبري الدروبي في قائمة مؤسسي الجمعية في رواية سنة ١٩٢١. ويضبط مرسوم البلدية تاريخ التعيين في ٦ كانون الثاني ١٩٣٤.",
+      "next": "مطابقة الاسم الأبوي في سجل الجمعية أو سجل البلدية قبل وصل الشخصين واستكمال تسلسل العضوية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-rafiq-husayni-sabri-droubi-homs-charity-founders-1921",
+        "droubi-family-sabri-abdulhamid-biography-municipal-date",
+        "homs-municipal-decree-1934"
+      ]
+    },
+    {
+      "id": "abdulbasit-akhras-1954-municipal-name-and-2020-patronym-evidence",
+      "title": "هل يجمع سند مستقل بين اسم الأب وعضوية لجنة البلدية في آذار ١٩٥٤؟",
+      "period": "modern",
+      "summary": "يفيد الإعلان التجاري بصيغة اسم طريف عبد الباسط الأخرس، وتبقى مطابقة اسم الأب بعضو لجنة البلدية سنة ١٩٥٤ بحاجة إلى سند يصل بينهما.",
+      "next": "تتبع الاسم بصفته البلدية في محاضر اللجنة وأدلة المهن، ومقابلة أي اسم أبوي أو وظيفي صريح يظهر فيها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-municipal-decree-1954",
+        "ouruba-homs-commercial-registration-35531-tarif-abdulbasit-akhras-2020"
+      ]
+    },
+    {
+      "id": "homs-charity-secondary-student-transfer-and-exemptions-1937-evidence",
+      "title": "كم طالبًا استأنف دراسته في التجهيز بحسب سجل القيد، وفي أي صف؟",
+      "period": "mandate",
+      "summary": "ينص مرسوم سنة ١٩٣٧ على قبول طلاب القسم الثانوي الملغى في مدرسة التجهيز، ويحدد منَحًا كاملة وجزئية لتيسير الانتقال.",
+      "next": "فحص كشف الخيرية ودفتر الدوام التالي لصدور المرسوم لمقابلة نوع الإعفاء مع الصف وتاريخ تسجيل الطالب.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-official-gazette-1937-no5-page82-homs-school-decree58"
+      ]
+    },
+    {
+      "id": "homs-droubi-mimas-family-and-troupe-captions-1934-1952-evidence",
+      "title": "هل يوجد شرح معاصر للاجتماع أو برنامج للحفلة يبيّن الأسماء والصفات؟",
+      "period": "modern",
+      "summary": "تسمي بطاقة قديمة اجتماع الدروبي في النادي، وتسمي بطاقة حفلة لاحقة ناظم الدروبي بين الواقفين.",
+      "next": "البحث عن نقوش ظهر النسخ وإعلانات الحفلات في الصحف، مع حفظ تاريخ كل مناسبة ومصدر الصورة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-muhib-droubi-family-gathering-mimas-1934-caption",
+        "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption"
+      ]
+    },
+    {
+      "id": "homs-sulayman-khoury-court-examiner-two-certificates-evidence",
+      "title": "هل تفصل وثائق المحكمة بين يوم انتخاب الخوري ويوم إعداد شهادته ومباشرة العمل في المجلس؟",
+      "period": "ottoman",
+      "summary": "تعرض طبعة رزق الله عبود شهادة المحكمة عن العضوية والاستنطاق وشهادة لاحقة من مجلس الإدارة. تحفظ الصفحات صيغة التقويم في كل شاهد.",
+      "next": "مقابلة الشهادتين المعربتين بالأصلين ودفتر مجلس القضاء وإثبات كل تاريخ بالتقويم الذي كُتب فيه.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-rizqallah-aboud-khoury-homs-court-certificates-1900-1902"
+      ]
+    },
+    {
+      "id": "homs-1941-court-staff-peace-and-sharia-comparison-evidence",
+      "title": "مَن شغل الوظائف المبينة في جدولَي حمص عند نفاذ المرسوم؟",
+      "period": "mandate",
+      "summary": "يتيح جدولان مطبوعان في مجموعة القوانين مقابلة أصناف المحاكم وملاك كل منها، ويعطيان مرجعًا لتعيين وظائف كتّاب الضبط والمحضرين.",
+      "next": "مقابلة الملاك بأوامر التعيين والانتداب والمحاضر المؤرخة، مع تعيين اسم المحكمة في كل إحالة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-istiqlal-arabi-decree33-homs-1941-peace-and-sharia-tables"
+      ]
+    },
+    {
+      "id": "homs-first-instance-bench-and-clerks-judicial-decision238-1928-evidence",
+      "title": "كيف تظهر وظائف القضاة والكتّاب والمحضرين في رأس حكم حمصي بعد ١٩٢٨؟",
+      "period": "mandate",
+      "summary": "تتيح مواد القرار قراءة الصفات الواردة في الأحكام والمحاضر، وتوضح تعيين قاضي الاستنطاق والفرق بين هيئة الحكم وقلمها.",
+      "next": "معاينة أول حكم منشور يذكر أسماء هيئة النظر والكاتب، ومقابلته بنص التنظيم وقيد الملاك المطبوع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-sader-238-1928-articles49-52-first-instance-judges-secretaries",
+        "aco-istiqlal-arabi-decree33-homs-1941-peace-and-sharia-tables"
+      ]
+    },
+    {
+      "id": "homs-municipal-leveling-and-rastan-sheet-scales-1930-1935-evidence",
+      "title": "أي لوحات المسح تمثل شبكة المناسيب داخل البلدية وأيها يغطّي القضاء؟",
+      "period": "mandate",
+      "summary": "يفصل الجرد بين كراسة مسح البلدية في ١٩٣٠–١٩٣١ وكراسة للمجال من حمص إلى الرستن مؤرخة في ١٩٣٥.",
+      "next": "مطابقة مفاتيح الخرائط وكشوف الارتفاعات وأرقامها بين كراستَي الحفظ وخريطة الضواحي المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "frmae-1ae118-345-homs-346-rastan-leveling-fascicles",
+        "bnf-ifpo-environs-homs-cb44588916b-survey1930-printed1931"
+      ]
+    },
+    {
+      "id": "homs-street-market-and-cemetery-plans-approval-1927-evidence",
+      "title": "أي لوحات شوارع أو ساحات في حمص تحمل ختم تصديق الوالي أو المتصرف؟",
+      "period": "mandate",
+      "summary": "يفرد تعديل سنة ١٩٢٧ أعمال تحديد الشوارع والساحات والمقابر ضمن موضوعات تصديق الوالي أو المتصرف، ويميزها من موضوعات وزارة الداخلية.",
+      "next": "مقابلة مخطط حديث نسبيًا عن كل إجراء بختم التصديق ومحضر الجلسة والكتاب الذي خرج من البلدية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-ahmad-nami-decision712-municipal-minutes-1927",
+        "frmae-duraffourd-30-homs-improvement-contracts",
+        "syrmh-alayech-homs-cemetery-wall-one-piastre-stamp-1937"
+      ]
+    },
+    {
+      "id": "emesa-tomb10-two-angles-and-coffin-fittings-1936-evidence",
+      "title": "هل يعيّن دفتر الحملة يوم التصوير وهوية الجالس ومواضع زينة التابوت؟",
+      "period": "mandate",
+      "summary": "توضح صورتان محفوظتان شكل حفرة المدفن العاشر وألواحها، وتذكر دراسة وصفية آثار مقابض معدنية عُثر عليها في المدفن.",
+      "next": "ربط الرقمين ٠٢٧٨٥ و٠٢٧٨٦ بتسلسل تصوير المدفن وبجرد القطع الذي يحدد موضع كل لقية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ifpo-emesa-tomb10-excavation-02785",
+        "ifpo-emesa-tomb10-excavation-02786",
+        "baraze-ap132-emesa-tomb10-coffin-handle-syria-inhumation"
+      ]
+    },
+    {
+      "id": "emesa-necropolis-seyrig-road-crossing-abu-saboun-landmarks-evidence",
+      "title": "هل تظهر العلامات الثلاث معًا في خريطة حمص وقت التنقيب؟",
+      "period": "mandate",
+      "summary": "يبيّن وصف سيريغ علامات ميدانية تمتد من الطريق والسكة إلى التل والعاصي. يفيد هذا الوصف في تحديد نطاق البحث على خرائط معاصرة له.",
+      "next": "مقابلة معبر السكة والطريق والتل في خريطة قريبة من تاريخ الكشف، وحفظ المسافة المذكورة بصفة تقدير في التقرير.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "persee-seyrig-emesa-road-rail-crossing-tell-abu-saboun-1952",
+        "ifpo-homs-vertical-21543-built-fields-10-july1930",
+        "bnf-ifpo-environs-homs-cb44588916b-survey1930-printed1931"
+      ]
     }
   ],
   "releases": [
@@ -63507,6 +65396,11 @@
       "edition": 43,
       "count": 25,
       "notes": "بدأت دفعة «القضاء والبلدية في العهد العثماني والانتداب» بخمس وعشرين دراسة. تقابل الدفعة مواضع الإحالة في قضية نجيب الدروبي، وتراجع ذكر عبد الوهاب الأخرس في يوميات عطالله. وتقرأ سجلات محكمة البداية ومرسوم اللجنة البلدية ودور أهل حمص في المدرسة العلمية، وتضيف صورة جوية مؤرخة للقلعة."
+    },
+    {
+      "edition": 44,
+      "count": 25,
+      "notes": "اكتملت دفعة «القضاء والبلدية» بخمسين دراسة. قوبلت إحالات مرسوم حمص ٢٠٠٨ بمواد قرار البلديات وصيغ تعيين لجنتَي دمشق ودير الزور. وتضيف الدفعة شواهد صبري وناظم الدروبي وعبد الباسط وجوزف الأخرس، وجدولَي محاكم حمص ومخططات الري والمناسيب وأربع صور أرشيفية مرخصة."
     }
   ]
 }

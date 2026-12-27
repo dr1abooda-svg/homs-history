@@ -1708,5 +1708,65 @@
     },
     "synthesis": "يساعد اختلاف زاويتي التصوير على تعيين أطراف التل، وتبقى أسماء الطرق التاريخية بحاجة إلى خريطة مؤرخة.",
     "followup": "homs-citadel-urban-edge-ifpo-21544-1930-evidence"
+  },
+  {
+    "id": "homs-1934-damascus-1927-decrees-notification",
+    "title": "تاريخ التنفيذ في قرار دمشق والإذاعة في مرسوم حمص",
+    "question": "متى انعقدت أول جلسة في كل مدينة بحسب المحاضر المحلية؟",
+    "left": {
+      "source": "syrmh-damascus-special-municipal-commission-1927-article13-decree160bis",
+      "finding": "يعيّن القرار ٢٠ آب ١٩٢٧ يومًا للتنفيذ."
+    },
+    "right": {
+      "source": "homs-municipal-decree-1934",
+      "finding": "تشترط المادة الثانية إذاعة المرسوم وتبليغه."
+    },
+    "synthesis": "تُطلب محاضر مباشرة العمل في كل مدينة لتأريخ انعقاد أول جلسة.",
+    "followup": "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939-evidence"
+  },
+  {
+    "id": "sabri-droubi-date-decree-2008-and-family-reading",
+    "title": "تاريخ تعيين صبري في صورة المرسوم وفي ترجمة الأسرة",
+    "question": "هل يورد محضر الجمعية أو كشف البلدية اسم والد صبري وتاريخ عمله؟",
+    "left": {
+      "source": "homs-municipal-decree-1934",
+      "finding": "تظهر في الصورة صيغة المرسوم ٢٠٠٨ وتاريخه في ٦ كانون الثاني ١٩٣٤."
+    },
+    "right": {
+      "source": "droubi-family-sabri-abdulhamid-biography-municipal-date",
+      "finding": "تقول الترجمة سنة ١٩٤٣ في جملة العضوية، وتربطها بمرسوم ١٩٣٤."
+    },
+    "synthesis": "يُعتمد تاريخ الصورة للتعيين، ويلزم شاهد ثانٍ لأي خبر لاحق عن العمل في البلدية.",
+    "followup": "sabri-droubi-1921-charity-roster-and-1934-municipal-date-evidence"
+  },
+  {
+    "id": "homs-mimas-1934-1952-group-and-named-person",
+    "title": "اجتماع أسرة وصورة فرقة في أرشيف دوحة الميماس",
+    "question": "هل يوجد شرح معاصر للاجتماع أو برنامج للحفلة يبيّن الأسماء والصفات؟",
+    "left": {
+      "source": "syrmh-muhib-droubi-family-gathering-mimas-1934-caption",
+      "finding": "تسمي البطاقة اجتماع آل الدروبي سنة ١٩٣٤."
+    },
+    "right": {
+      "source": "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption",
+      "finding": "تسمي بطاقة حفلة ١٩٥٢ ناظم الدروبي في قائمة الواقفين."
+    },
+    "synthesis": "يتعلق كل تعليق بمناسبة محددة. يُطلب برنامج الحفلة وتعريف النسخة العائلية لتعيين الصفات.",
+    "followup": "homs-droubi-mimas-family-and-troupe-captions-1934-1952-evidence"
+  },
+  {
+    "id": "homs-electricity-administrative-index-and-customer-invoice",
+    "title": "فهرس كهرباء حمص وحماة وإيصال شهر واحد",
+    "question": "هل استعملت الشركة التعرفة نفسها لاستهلاك مماثل في حمص وحماة في كانون الثاني ١٩٥٣؟",
+    "left": {
+      "source": "frmae-1sl500-305-306-homs-hama-electricity-reports",
+      "finding": "تظهر ملفات كهرباء حمص وحماة وتقارير الشركات في القيدين ٣٠٥ و٣٠٦."
+    },
+    "right": {
+      "source": "syrmh-homs-hama-electricity-receipt-january1953-c50584",
+      "finding": "يظهر اسم شركة كهرباء حمص وحماة على إيصال كانون الثاني ١٩٥٣."
+    },
+    "synthesis": "يحدد الفهرس الأسانيد التي يمكن مقابلتها ببيان التعرفة والرسوم في الإيصال المصوّر.",
+    "followup": "homs-hama-electricity-company-archives-and-1953-bill-evidence"
   }
 ]

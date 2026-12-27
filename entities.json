@@ -143,7 +143,8 @@
       "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
       "gueno-duraffourd-1926-bab-hud-section1-canal-street",
       "ifpo-boissiere-weulersse-homs-city-canal-300-litres-second",
-      "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9"
+      "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
+      "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
     ],
     "places": [
       "homs",
@@ -175,7 +176,8 @@
       "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
       "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
-      "abdulhamid-droubi-homs-sharia-court-building-repair-1894"
+      "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
+      "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -842,11 +844,13 @@
     "relation": "تنسبه الترجمة إلى عبد الحميد. يطلب الأرشيف قيدًا بلديًا يتضمن اسم الأب لتعيينه في سجل الرشدية.",
     "refs": [
       "homs-municipal-decree-1934",
-      "sabri-droubi-biography"
+      "sabri-droubi-biography",
+      "droubi-family-sabri-abdulhamid-biography-municipal-date"
     ],
     "articles": [
       "homs-sabri-shukri-municipal-1934",
-      "homs-municipal-decree-2008-legal-basis-and-notification-1934"
+      "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+      "sabri-droubi-1921-charity-roster-and-1934-municipal-date"
     ],
     "events": [
       "homs-municipal-committee-1934"
@@ -871,11 +875,13 @@
       "homs-municipal-decree-1954",
       "homs-municipality-chronology",
       "fajr-467-homs-advertisements",
-      "syrmh-homs-qasim-mayor-decree-304-1954"
+      "syrmh-homs-qasim-mayor-decree-304-1954",
+      "ouruba-homs-commercial-registration-35531-tarif-abdulbasit-akhras-2020"
     ],
     "articles": [
       "abdulbasit-akhras-municipal-1954",
-      "homs-mayoral-office-march-april-1954"
+      "homs-mayoral-office-march-april-1954",
+      "abdulbasit-akhras-1954-municipal-name-and-2020-patronym"
     ],
     "events": [
       "homs-municipal-committee-1954"
@@ -2959,5 +2965,158 @@
         "source": "masa-karkutli-postcard-ghayath-akhras-20091"
       }
     ]
+  },
+  {
+    "id": "mamun-sanoufi-homs-municipal-secretary",
+    "name": "مأمون أفندي صنوفي",
+    "aliases": [],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "تسميه ترجمة ابنه أمين سر بلدية حمص وكاتب الأراضي السنية خلال عهد عبد الحميد الدروبي.",
+    "relation": "تعرفه الترجمة بصفته والد سيف الدين. يظل تاريخ بدء عمله في كل ديوان بحاجة إلى سجل تعيين.",
+    "articles": [
+      "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat"
+    ],
+    "refs": [
+      "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": [
+      {
+        "to": "abdulhamid-droubi",
+        "label": "رئاسة البلدية في زمن عمل مأمون وفق الترجمة",
+        "source": "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+      },
+      {
+        "to": "seif-al-din-mamun-law-montpellier",
+        "label": "ابن مأمون كما تسميه ترجمة سيف الدين",
+        "source": "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+      }
+    ]
+  },
+  {
+    "id": "seif-al-din-mamun-law-montpellier",
+    "name": "سيف الدين المأمون صنوفي",
+    "aliases": [],
+    "type": "شخص",
+    "period": "mandate",
+    "summary": "يذكر قرار سنة ١٩٢٦ اختياره لدراسة الحقوق في مونبلييه.",
+    "relation": "تذكر ترجمته الدراسة في الاتحاد الوطني بحمص ثم في دمشق.",
+    "articles": [
+      "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat",
+      "homs-seif-al-din-mamun-law-scholarship-decision389-1926"
+    ],
+    "refs": [
+      "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+      "syrmh-ahmad-nami-decision389-seif-al-din-mamun-montpellier-1926"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "sulayman-khoury-homs-judge-examiner",
+    "name": "سليمان أفندي الخوري",
+    "aliases": [],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "تجمع شهادة محكمة حمص كما عرّبها رزق الله عبود بين عضويته والعمل في الاستنطاق.",
+    "relation": "تُقابل شهادة المحكمة بالشهادة التي أصدرها مجلس إدارة القضاء.",
+    "articles": [
+      "homs-sulayman-khoury-court-examiner-two-certificates"
+    ],
+    "refs": [
+      "aco-rizqallah-aboud-khoury-homs-court-certificates-1900-1902"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "joseph-akhras-hamidiyya-store",
+    "name": "جوزف الأخرس",
+    "aliases": [],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "ينسب تحقيق سنة ٢٠١٦ الاسم إلى لافتة متجر في الحميدية ويذكر انتقال المتجر داخل الأسرة.",
+    "relation": "يرد تاريخ تأسيس المتجر في التقرير، ويظل اسم صاحب الرخصة الأولى قيد التحقيق.",
+    "articles": [
+      "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign"
+    ],
+    "refs": [
+      "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016"
+    ],
+    "places": [
+      "homs-hamidiyya-shops"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "nazim-droubi-mimas-1952",
+    "name": "ناظم الدروبي في صورة دوحة الميماس",
+    "aliases": [],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تدرجه بطاقة صورة حفلة سنة ١٩٥٢ في قائمة الواقفين.",
+    "relation": "تحتاج صفته في الفرقة والاسم الأبوي إلى برنامج أو كشف مستقل.",
+    "articles": [
+      "homs-droubi-mimas-family-and-troupe-captions-1934-1952"
+    ],
+    "refs": [
+      "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption"
+    ],
+    "places": [
+      "homs-mimas-gardens"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "hassan-akhras-zahrawi-1971",
+    "name": "حسان الأخرس في بطاقة الزهراوي",
+    "aliases": [],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تضعه بطاقة صورة سنة ١٩٧١ ثانيًا من اليمين في الصف الخلفي.",
+    "relation": "يحتاج تعيين صفته والاسم الأبوي إلى سجل للمدرسة.",
+    "articles": [
+      "homs-zahrawi-school-1971-droubi-akhras-photo-caption"
+    ],
+    "refs": [
+      "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+    ],
+    "places": [
+      "homs-zahrawi-secondary-school"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "hamid-akhras-zahrawi-1971",
+    "name": "حامد الأخرس في بطاقة الزهراوي",
+    "aliases": [],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تضعه بطاقة صورة سنة ١٩٧١ ثانيًا من اليمين في الصف الأمامي.",
+    "relation": "يحتاج تعيين صفته والاسم الأبوي إلى سجل للمدرسة.",
+    "articles": [
+      "homs-zahrawi-school-1971-droubi-akhras-photo-caption"
+    ],
+    "refs": [
+      "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+    ],
+    "places": [
+      "homs-zahrawi-secondary-school"
+    ],
+    "events": [],
+    "links": []
   }
 ]

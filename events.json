@@ -3188,5 +3188,43 @@
     "article": "homs-citadel-urban-edge-ifpo-21544-1930",
     "question": "homs-citadel-urban-edge-ifpo-21544-1930-evidence",
     "description": "اللوح ٢١٥٤٤ لقطة عمودية من مجموعة صور جيش المشرق، وتظهر فيه القلعة والنسيج العمراني المحيط."
+  },
+  {
+    "id": "homs-1937-school-decree58",
+    "title": "صدور مرسوم انتقال طلاب الخيرية إلى التجهيز",
+    "date": "٢٠ كانون الثاني ١٩٣٧",
+    "sort": 1937,
+    "iso": "1937-01-20",
+    "precision": "day",
+    "period": "mandate",
+    "axis": "daily",
+    "topic": "استمرار دراسة الطلاب بعد إغلاق قسم ثانوي",
+    "source": "syrmh-official-gazette-1937-no5-page82-homs-school-decree58",
+    "where": "ثانوية عبد الحميد الزهراوي",
+    "places": [
+      "homs-zahrawi-secondary-school"
+    ],
+    "article": "homs-charity-secondary-student-transfer-and-exemptions-1937",
+    "question": "homs-charity-secondary-student-transfer-and-exemptions-1937-evidence",
+    "description": "تقيد المادة الثانية عدد المنح الكاملة والنصفية وطريقة توزيعها."
+  },
+  {
+    "id": "homs-zahrawi-rooftop-photo-1971",
+    "title": "صورة جماعية على سطح مدرسة الزهراوي",
+    "date": "٢٤ شباط ١٩٧١ بحسب البطاقة",
+    "sort": 1971,
+    "iso": "1971-02-24",
+    "precision": "day",
+    "period": "modern",
+    "axis": "memory",
+    "topic": "تعريف الأسماء في الصور المدرسية",
+    "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
+    "where": "ثانوية عبد الحميد الزهراوي",
+    "places": [
+      "homs-zahrawi-secondary-school"
+    ],
+    "article": "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
+    "question": "homs-zahrawi-school-1971-droubi-akhras-photo-caption-evidence",
+    "description": "تسمي بطاقة النشر عون الدروبي وحسان الأخرس وحامد الأخرس بين الحضور."
   }
 ]

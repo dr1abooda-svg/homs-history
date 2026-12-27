@@ -3050,6 +3050,135 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-abdulhamid-mamun-municipal-secretary",
+      "section": "history",
+      "profile": "abdulhamid-droubi",
+      "text": "تسمي ترجمة سيف الدين والده مأمون أفندي أمين سر البلدية وكاتب الأراضي السنية أيام رئاسة عبد الحميد الدروبي. تحتاج مدة الخدمة إلى قرار تعيين.",
+      "refs": [
+        "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تتبّع التوقيع أو الختم بجانب بيان وظيفة مأمون أفندي، ومقابلته مع كشوف كتّاب الأراضي السنية وقيد جده في غرفة المحكمة.",
+        "question": "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+            "type": "text",
+            "locator": "العنوان والفقرة التي تسمي الأب والجدّ والعمّ وصفاتهم"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-sabri-charity-founders-1921",
+      "section": "history",
+      "text": "يظهر اسم صبري بك الدروبي في قائمة مؤسسي الجمعية الخيرية الإسلامية في ترجمة رفيق الحسيني. يُطلب محضر التأسيس لقراءة الاسم الأبوي.",
+      "refs": [
+        "syrmh-rafiq-husayni-sabri-droubi-homs-charity-founders-1921"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مطابقة الاسم الأبوي في سجل الجمعية أو سجل البلدية قبل وصل الشخصين واستكمال تسلسل العضوية.",
+        "question": "sabri-droubi-1921-charity-roster-and-1934-municipal-date-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-rafiq-husayni-sabri-droubi-homs-charity-founders-1921",
+            "type": "text",
+            "locator": "فقرة الأعضاء المؤسسين ورئاسة حسن الجندلي الرفاعي ونيابة عاطف الأتاسي"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-sabri-1934-1943-date-check",
+      "section": "history",
+      "profile": "sabri-droubi-municipal-1934",
+      "text": "يؤرّخ نص المرسوم ٢٠٠٨ تعيين صبري في اللجنة إلى ٦ كانون الثاني ١٩٣٤. وتذكر صفحة ترجمته العائلية ١٩٤٣ في جملة العضوية التي تحيل إلى المرسوم نفسه.",
+      "refs": [
+        "homs-municipal-decree-1934",
+        "droubi-family-sabri-abdulhamid-biography-municipal-date"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "مطابقة الاسم الأبوي في سجل الجمعية أو سجل البلدية قبل وصل الشخصين واستكمال تسلسل العضوية.",
+        "question": "sabri-droubi-1921-charity-roster-and-1934-municipal-date-evidence",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1934",
+            "type": "text",
+            "locator": "ديباجة المرسوم والمادتان الأولى والثانية وخاتمة التوقيع"
+          },
+          {
+            "source": "droubi-family-sabri-abdulhamid-biography-municipal-date",
+            "type": "text",
+            "locator": "عنوان الترجمة والسطر الذي يجمع ١٩٤٣ والمرسوم ٢٠٠٨ المؤرخ سنة ١٩٣٤"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-mimas-family-gathering-1934-caption",
+      "section": "history",
+      "text": "تصف بطاقة من أرشيف مهيب الدروبي صورة اجتماع آل الدروبي في دوحة الميماس سنة ١٩٣٤. يُطلب شرح معاصر يصل الأسماء بالأشخاص.",
+      "refs": [
+        "syrmh-muhib-droubi-family-gathering-mimas-1934-caption"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "البحث عن نقوش ظهر النسخ وإعلانات الحفلات في الصحف، مع حفظ تاريخ كل مناسبة ومصدر الصورة.",
+        "question": "homs-droubi-mimas-family-and-troupe-captions-1934-1952-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-muhib-droubi-family-gathering-mimas-1934-caption",
+            "type": "text",
+            "locator": "عنوان الصورة ونسبة الأرشيف في تعليق الناشر"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-nazim-standing-mimas-troupe-1952",
+      "section": "history",
+      "profile": "nazim-droubi-mimas-1952",
+      "text": "يظهر ناظم الدروبي في آخر قائمة الواقفين في شرح صورة حفلة دوحة الميماس سنة ١٩٥٢.",
+      "refs": [
+        "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "البحث عن نقوش ظهر النسخ وإعلانات الحفلات في الصحف، مع حفظ تاريخ كل مناسبة ومصدر الصورة.",
+        "question": "homs-droubi-mimas-family-and-troupe-captions-1934-1952-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption",
+            "type": "text",
+            "locator": "تعريف اسمي الواقفين والجلوس، والاسم الأخير في قائمة الواقفين"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-aoun-name-zahrawi-school-caption-1971",
+      "section": "people",
+      "text": "تضع بطاقة المدرسة عون الدروبي أول الواقفين في الصف الخلفي من اليمين. يحتاج وصله بملف الفنان إلى شاهد يجمع تعريف الصورة وسيرته.",
+      "refs": [
+        "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "البحث في سجل مدرسة الزهراوي أو تعليقات الصور المحفوظة عن أصل التعريف، وتثبيت الصفة والاسم الأبوي قبل وصل الأشخاص.",
+        "question": "homs-zahrawi-school-1971-droubi-akhras-photo-caption-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
+            "type": "text",
+            "locator": "العنوان وتاريخ الصورة، وشرح ترتيب الصفين من اليمين إلى اليسار"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -5298,6 +5427,96 @@
             "source": "atallah-akhras-abdulwahhab",
             "type": "original",
             "locator": "ص ١٨٧–١٨٨، القيد ٣٠٨، الصفحة الرقمية ١٨٠ لموضع الاسم"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-joseph-store-hamidiyya-name-on-sign",
+      "section": "history",
+      "profile": "joseph-akhras-hamidiyya-store",
+      "text": "يسمي التحقيق جوزف الأخرس في سياق لافتة متجر الحميدية الذي ورثه ابنه. وترد سنة ١٩٣٤ كتأريخ للتأسيس في رواية نُشرت سنة ٢٠١٦.",
+      "refs": [
+        "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مقابلة شهادة سنة ٢٠١٦ برخص المهن أو دليل السوق، وتعيين اسم صاحب القيد والعنوان كما يردان فيه.",
+        "question": "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign-evidence",
+        "witnesses": [
+          {
+            "source": "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016",
+            "type": "text",
+            "locator": "العدد ٢٨٦١، ص ١٢، أول عمود تحقيق حمص وما بعد العنوان الفرعي عن الحميدية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-abdulbasit-committee-and-patronym-1954-2020",
+      "section": "people",
+      "profile": "abdulbasit-akhras-1954",
+      "text": "يحمل قيد البلدية اسم عبد الباسط الأخرس، ويحمل إعلان لاحق اسم طريف عبد الباسط الأخرس. ويُطلب شاهد يعيّن والد طريف بصفته عضوًا في لجنة ١٩٥٤.",
+      "refs": [
+        "homs-municipal-decree-1954",
+        "ouruba-homs-commercial-registration-35531-tarif-abdulbasit-akhras-2020"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تتبع الاسم بصفته البلدية في محاضر اللجنة وأدلة المهن، ومقابلة أي اسم أبوي أو وظيفي صريح يظهر فيها.",
+        "question": "abdulbasit-akhras-1954-municipal-name-and-2020-patronym-evidence",
+        "witnesses": [
+          {
+            "source": "homs-municipal-decree-1954",
+            "type": "text",
+            "locator": "الجريدة الرسمية، العدد ١٣، ٢٥ آذار ١٩٥٤؛ ص ١٤٧٠ وفق مدخل البلدية"
+          },
+          {
+            "source": "ouruba-homs-commercial-registration-35531-tarif-abdulbasit-akhras-2020",
+            "type": "text",
+            "locator": "إعلان عقد إيجار متجر، الرقم ٣٥٥٣١، سطر اسم المؤجر"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-hassan-rear-row-zahrawi-1971",
+      "section": "history",
+      "profile": "hassan-akhras-zahrawi-1971",
+      "text": "يضع الشرح حسان الأخرس ثانيًا من اليمين في الصف الخلفي من صورة مدرسة الزهراوي.",
+      "refs": [
+        "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "البحث في سجل مدرسة الزهراوي أو تعليقات الصور المحفوظة عن أصل التعريف، وتثبيت الصفة والاسم الأبوي قبل وصل الأشخاص.",
+        "question": "homs-zahrawi-school-1971-droubi-akhras-photo-caption-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
+            "type": "text",
+            "locator": "العنوان وتاريخ الصورة، وشرح ترتيب الصفين من اليمين إلى اليسار"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-hamid-front-row-zahrawi-1971",
+      "section": "history",
+      "profile": "hamid-akhras-zahrawi-1971",
+      "text": "يضع الشرح حامد الأخرس ثانيًا من اليمين في الصف الأمامي من صورة مدرسة الزهراوي.",
+      "refs": [
+        "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "البحث في سجل مدرسة الزهراوي أو تعليقات الصور المحفوظة عن أصل التعريف، وتثبيت الصفة والاسم الأبوي قبل وصل الأشخاص.",
+        "question": "homs-zahrawi-school-1971-droubi-akhras-photo-caption-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
+            "type": "text",
+            "locator": "العنوان وتاريخ الصورة، وشرح ترتيب الصفين من اليمين إلى اليسار"
           }
         ]
       }

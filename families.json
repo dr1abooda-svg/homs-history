@@ -642,6 +642,26 @@
         "kind": "record",
         "source": "homs-municipal-decree-1934",
         "info": "يظهر صبري الدروبي في المادة الأولى من المرسوم ٢٠٠٨ الذي حلّ اللجنة ثم سمّى لجنة جديدة. وتطلب المادة الثانية إذاعة المرسوم وتبليغه."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+        "info": "تسمي ترجمة سيف الدين والده مأمون أفندي أمين سر البلدية وكاتب الأراضي السنية أيام رئاسة عبد الحميد الدروبي. تحتاج مدة الخدمة إلى قرار تعيين."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-rafiq-husayni-sabri-droubi-homs-charity-founders-1921",
+        "info": "يظهر اسم صبري بك الدروبي في قائمة مؤسسي الجمعية الخيرية الإسلامية في ترجمة رفيق الحسيني. يُطلب محضر التأسيس لقراءة الاسم الأبوي."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-muhib-droubi-family-gathering-mimas-1934-caption",
+        "info": "تصف بطاقة من أرشيف مهيب الدروبي صورة اجتماع آل الدروبي في دوحة الميماس سنة ١٩٣٤. يُطلب شرح معاصر يصل الأسماء بالأشخاص."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption",
+        "info": "يظهر ناظم الدروبي في آخر قائمة الواقفين في شرح صورة حفلة دوحة الميماس سنة ١٩٥٢."
       }
     ],
     "articles": [
@@ -735,7 +755,12 @@
       "sami-droubi-eternal-husband-three-edition-records-1958-1977",
       "homs-najib-droubi-kanisa-and-qattina-iltizam-footnote",
       "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
-      "homs-municipal-decree-2008-legal-basis-and-notification-1934"
+      "homs-municipal-decree-2008-legal-basis-and-notification-1934",
+      "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat",
+      "sabri-droubi-1921-charity-roster-and-1934-municipal-date",
+      "homs-droubi-mimas-family-and-troupe-captions-1934-1952",
+      "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
+      "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939"
     ],
     "see": []
   },
@@ -1152,6 +1177,21 @@
         "kind": "record",
         "source": "atallah-akhras-abdulwahhab",
         "info": "ترد تسمية عبد الوهاب الأخرس في عبارة شكوى المعلّم. وتذكر اليوميات تعهّد حبيب أفندي مرهج بزيارته، ويحتاج مآل الزيارة إلى شاهد آخر."
+      },
+      {
+        "kind": "record",
+        "source": "alakhbar-2861-eli-hanna-joseph-akhras-hamidiyya-store-2016",
+        "info": "يسمي التحقيق جوزف الأخرس في سياق لافتة متجر الحميدية الذي ورثه ابنه. وترد سنة ١٩٣٤ كتأريخ للتأسيس في رواية نُشرت سنة ٢٠١٦."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
+        "info": "يضع الشرح حسان الأخرس ثانيًا من اليمين في الصف الخلفي من صورة مدرسة الزهراوي."
+      },
+      {
+        "kind": "record",
+        "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
+        "info": "يضع الشرح حامد الأخرس ثانيًا من اليمين في الصف الأمامي من صورة مدرسة الزهراوي."
       }
     ],
     "articles": [
@@ -1218,7 +1258,11 @@
       "ghayath-akhras-burhan-karkutli-seven-postcards-1960",
       "homs-municipal-decree-2008-legal-basis-and-notification-1934",
       "homs-scientific-school-day-boarder-counts-1912-1914",
-      "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890"
+      "abdulwahhab-akhras-mar-elian-teacher-complaint-april-1890",
+      "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign",
+      "abdulbasit-akhras-1954-municipal-name-and-2020-patronym",
+      "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
+      "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939"
     ],
     "see": []
   },
