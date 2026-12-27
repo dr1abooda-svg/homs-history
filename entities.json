@@ -1890,21 +1890,27 @@
     "type": "شخص",
     "name": "شفيق الأخرس في قيود النشر الاقتصادي",
     "aliases": [
-      "الدكتور شفيق الأخرس"
+      "الدكتور شفيق الأخرس",
+      "Chafic Akhras"
     ],
     "period": "modern",
-    "summary": "يسمي شاهد مطبوع شفيق الأخرس عند الحديث عن مركز للدراسات الاقتصادية وأسبوعية «الاقتصادي العربي» منذ مطلع ١٩٦٣.",
+    "summary": "تسجل صفحة مطبوعة نشره الاقتصادي بدمشق، ويسجل الملحق أطروحة باسم Chafic Akhras في باريس سنة ١٩٥٧. وتذكر صحيفة «لو فيغارو» مولد صاحب الاسم في حمص.",
     "refs": [
       "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
-      "bnt-tunis-shafiq-akhras-arab-economic-cooperation"
+      "bnt-tunis-shafiq-akhras-arab-economic-cooperation",
+      "aco-chafic-akhras-paris-thesis-1957",
+      "figaro-chafic-akhras-homs-birth-notice-2012"
     ],
-    "places": [],
-    "relation": "يعرض سجل الأسرة قيد الاسم والنشاط للبحث. يحتاج تعيين الاسم الكامل ومسار صلته بحمص وبفرع الأسرة إلى ترويسة أو قيد مهني يسميهما.",
+    "places": [
+      "homs"
+    ],
+    "relation": "تظهر حمص صراحةً في نعي صاحب الاسم. تعزز مطابقة الاسم بالفرنسية وقرائن الزمن الربط بين النعي والباحث، ويحتاج توثيق الفرع العائلي إلى أصل يسمي الأب أو الأسرة المباشرة.",
     "articles": [
       "shafiq-akhras-economic-center-and-weekly-1963"
     ],
     "events": [
-      "shafiq-akhras-arab-economist-weekly-1963"
+      "shafiq-akhras-arab-economist-weekly-1963",
+      "chafic-akhras-paris-thesis-record-1957"
     ],
     "links": []
   }

@@ -3353,13 +3353,13 @@
       ],
       "assessment": {
         "grade": "original",
-        "gap": "تُطلب صورة من عدد مطلع ١٩٦٣، وتُراجع قوائم أعضاء المركز وأدلة الصحافة قبل تثبيت الصلة العائلية.",
+        "gap": "تُراجع بطاقة الأطروحة أو ملفها في باريس، ثم تُقابل بيانات المولد مع تعريف بالمؤلف أو ترويسة أسبوعية دمشق. يُطلب اسم الأب أو قيد مستقل لإثبات فرع الأسرة.",
         "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
         "witnesses": [
           {
             "source": "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
             "type": "original",
-            "locator": "ص ١٣٣ الرقمية، القسم الثالث، فقرة نشر الدوريات الاقتصادية"
+            "locator": "ص ١٢٩–١٣٠ المطبوعة، ص ١٣٣–١٣٤ الرقمية، القسم الثالث «النشرات الموقوتة»؛ ص ٧ الرقمية لصفحة العنوان"
           },
           {
             "source": "bnt-tunis-shafiq-akhras-arab-economic-cooperation",
@@ -3373,25 +3373,73 @@
       "id": "shafiq-akhras-bibliographic-identity-pending",
       "section": "people",
       "profile": "shafiq-akhras-economic-publishing-record",
-      "text": "يتطابق رسم شفيق الأخرس في وصف الأسبوعية مع اسم مساهم في كتاب عن التعاون الاقتصادي. يبقى تعيين الشخص الواحد وصلته بحمص قيد المقابلة.",
+      "text": "يتطابق رسم شفيق الأخرس في وصف الأسبوعية مع اسم مساهم في كتاب عن التعاون الاقتصادي. تتوسع القرائن بقيد باريس ونعي صاحب الاسم، ويظل وصل مساهمة الكتاب بهذه السيرة بحاجة إلى تعريف مؤرخ.",
       "refs": [
         "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
         "bnt-tunis-shafiq-akhras-arab-economic-cooperation"
       ],
       "assessment": {
         "grade": "unresolved",
-        "gap": "تُطلب صورة من عدد مطلع ١٩٦٣، وتُراجع قوائم أعضاء المركز وأدلة الصحافة قبل تثبيت الصلة العائلية.",
+        "gap": "تُراجع بطاقة الأطروحة أو ملفها في باريس، ثم تُقابل بيانات المولد مع تعريف بالمؤلف أو ترويسة أسبوعية دمشق. يُطلب اسم الأب أو قيد مستقل لإثبات فرع الأسرة.",
         "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
         "witnesses": [
           {
             "source": "aco-nyu-shafiq-akhras-arab-economist-weekly-1963",
             "type": "original",
-            "locator": "ص ١٣٣ الرقمية، القسم الثالث، فقرة نشر الدوريات الاقتصادية"
+            "locator": "ص ١٢٩–١٣٠ المطبوعة، ص ١٣٣–١٣٤ الرقمية، القسم الثالث «النشرات الموقوتة»؛ ص ٧ الرقمية لصفحة العنوان"
           },
           {
             "source": "bnt-tunis-shafiq-akhras-arab-economic-cooperation",
             "type": "text",
             "locator": "سجل 5780248، حقل بيان المسؤولية ومدخل شفيق الأخرس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-akhras-homs-birth-reported-by-family",
+      "section": "people",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "ينص نعي منشور في «لو فيغارو» بتاريخ ٢٢ آذار ٢٠١٢ على مولد شفيق الأخرس في حمص. يُنسب هذا البيان إلى الأسرة في النعي.",
+      "refs": [
+        "figaro-chafic-akhras-homs-birth-notice-2012"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُراجع بطاقة الأطروحة أو ملفها في باريس، ثم تُقابل بيانات المولد مع تعريف بالمؤلف أو ترويسة أسبوعية دمشق. يُطلب اسم الأب أو قيد مستقل لإثبات فرع الأسرة.",
+        "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
+        "witnesses": [
+          {
+            "source": "figaro-chafic-akhras-homs-birth-notice-2012",
+            "type": "original",
+            "locator": "الإعلان 33498203، الاسم Chafic AKHRAS والسطر الذي يليه عن مكان المولد"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shafiq-akhras-paris-thesis-and-family-notice-name",
+      "section": "people",
+      "profile": "shafiq-akhras-economic-publishing-record",
+      "text": "يفهرس ملحق كتاب سنة ١٩٦٥ أطروحة في باريس سنة ١٩٥٧ باسم Akhras, Chafic. يطابق الاسم رسم النعي الحمصي بالفرنسية، وتبقى وثيقة الوصل والفرع العائلي مطلوبتين.",
+      "refs": [
+        "aco-chafic-akhras-paris-thesis-1957",
+        "figaro-chafic-akhras-homs-birth-notice-2012"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تُراجع بطاقة الأطروحة أو ملفها في باريس، ثم تُقابل بيانات المولد مع تعريف بالمؤلف أو ترويسة أسبوعية دمشق. يُطلب اسم الأب أو قيد مستقل لإثبات فرع الأسرة.",
+        "question": "shafiq-akhras-economic-center-and-weekly-1963-evidence",
+        "witnesses": [
+          {
+            "source": "aco-chafic-akhras-paris-thesis-1957",
+            "type": "text",
+            "locator": "الملحق الثاني «المؤلفات بلغة أجنبية»، ص ١٤٩ المطبوعة وص ١٥٣ الرقمية، المدخل Akhras, Chafic"
+          },
+          {
+            "source": "figaro-chafic-akhras-homs-birth-notice-2012",
+            "type": "original",
+            "locator": "الإعلان 33498203، الاسم Chafic AKHRAS والسطر الذي يليه عن مكان المولد"
           }
         ]
       }
