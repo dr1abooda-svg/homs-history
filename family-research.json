@@ -3179,6 +3179,48 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-abdulhamid-midday-1910-household-hospitality",
+      "section": "people",
+      "profile": "abdulhamid-droubi",
+      "text": "يذكر الأمير محمد علي أن قائمقام حمص حضر إلى بيت عبد الحميد الدروبي وقت الظهر، وأنه دُعي إلى المائدة. ثم عاد إلى البيت ليستقبل الزائرين بعد مروره بالمدرسة.",
+      "refs": [
+        "shami-journey-homs-noon-meal-and-visits-droubi-1910"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "مقابلة ترتيب الزيارة بصحافة سنة ١٩١٠ ومذكرات المشاركين، وضبط نطاق كل دعوة بحسب ألفاظ الرواية.",
+        "question": "abdulhamid-droubi-homs-noon-meal-and-visit-routine-1910-evidence",
+        "witnesses": [
+          {
+            "source": "shami-journey-homs-noon-meal-and-visits-droubi-1910",
+            "type": "original",
+            "locator": "قسم «مدينة حمص»، ص ٩٠–٩٢ المطبوعة، قبل زيارة المدرسة وبعدها"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-sami-hall-eid-programme-may-2025",
+      "section": "people",
+      "profile": "sami-misbah-droubi",
+      "text": "تحمل القاعة التي استضافت أمسية ذاكرة العيد في أيار ٢٠٢٥ اسم سامي الدروبي في خبر مديرية الثقافة. يُطلب بيان رسمي لتاريخ إطلاق الاسم على القاعة.",
+      "refs": [
+        "sana-homs-2226225-sami-droubi-hall-eid-memory"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مقابلة فقرات التقرير ببرنامج القاعة وتسجيل الإحالة إلى بطاقة كل مادة مأذونة من جهة حفظها.",
+        "question": "homs-sami-droubi-hall-eid-memory-evening-programme-evidence",
+        "witnesses": [
+          {
+            "source": "sana-homs-2226225-sami-droubi-hall-eid-memory",
+            "type": "text",
+            "locator": "فقرة المكان والجهة المشاركة والعرض الحواري والإنشاد"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -5517,6 +5559,69 @@
             "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
             "type": "text",
             "locator": "العنوان وتاريخ الصورة، وشرح ترتيب الصفين من اليمين إلى اليسار"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-ghayath-open-house-hospitality-through-1970",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "يصف غياث الأخرس فتح بيته لعرض المحفورات ولقاء الزائرين في أبي رمانة، ويؤرخ تجربته إلى ثلاث سنوات تنتهي سنة ١٩٧٠ بحسب شهادته.",
+      "refs": [
+        "aljasrah-ghayath-akhras-open-house-printmaking-2016"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مقابلة تاريخ التوقف الذي يذكره الفنان بأوراق المعارض، وفحص بطاقة تدل على عنوان المرسم وتاريخ اللقاء.",
+        "question": "ghayath-akhras-open-house-visitors-and-printmaking-talk-evidence",
+        "witnesses": [
+          {
+            "source": "aljasrah-ghayath-akhras-open-house-printmaking-2016",
+            "type": "text",
+            "locator": "المطلع، فقرتا تجربة أبي رمانة ومقصد المركز الوطني للفنون البصرية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-ghayath-iraq-march-1973-graphics-entry",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "يسجل البند السادس في روزنامة المعارض العراقية معرض غياث الأخرس للكرافيك في أول آذار ١٩٧٣. يُطلب برنامج المعرض لتعيين القاعة وقائمة الأعمال.",
+      "refs": [
+        "maia-fusul-1973-ghayath-akhras-graphics-entry6"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "مطابقة البند مع دعوة أو برنامج مؤرخ، وتسجيل القاعة والأعمال وقراءة صيغ الاسم كما تظهر في الوثيقة.",
+        "question": "ghayath-akhras-iraq-graphics-exhibition-march-1973-evidence",
+        "witnesses": [
+          {
+            "source": "maia-fusul-1973-ghayath-akhras-graphics-entry6",
+            "type": "text",
+            "locator": "الصفحة الرابعة من الملف الرقمي، قائمة ١٩٧٣، البند السادس"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-antoine-jeweler-roofed-souk-2019",
+      "section": "people",
+      "profile": "antoine-akhras-homs-jeweler",
+      "text": "يسمي تحقيق هيام كرم أنطوان الأخرس صائغًا في سياق شهادة عن تعافي حركة سوق حمص القديم. يُطلب دليل مهني يعيّن الاسم الكامل وموضع المحل.",
+      "refs": [
+        "salon-syria-hiam-karm-antoine-akhras-jeweler-2019"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "فحص دليل المحال أو بطاقة صائغ منشورة وقراءة الاسم الكامل والمهنة وعنوان المحل من الوثيقة.",
+        "question": "homs-antoine-akhras-jeweler-roofed-souk-2019-evidence",
+        "witnesses": [
+          {
+            "source": "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
+            "type": "text",
+            "locator": "فقرة أقوال التجار عند بحث العودة إلى السوق المقبّي"
           }
         ]
       }

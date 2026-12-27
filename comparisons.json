@@ -1768,5 +1768,50 @@
     },
     "synthesis": "يحدد الفهرس الأسانيد التي يمكن مقابلتها ببيان التعرفة والرسوم في الإيصال المصوّر.",
     "followup": "homs-hama-electricity-company-archives-and-1953-bill-evidence"
+  },
+  {
+    "id": "homs-yellow-carrot-dish-khalidiya-and-bab-sebaa",
+    "title": "الجزر المحشي في روايتَي الخالدية وباب السباع",
+    "question": "كيف كان أهل الخالدية وباب السباع يؤرخون موسم الجزر ويصفون السكبة في دفاترهم؟",
+    "left": {
+      "source": "ouruba-157294-khalidiya-yellow-carrot-skaba-2026",
+      "finding": "تذكر أم جهاد تبادل الطبق مع الجارات والطحينة في صلصته."
+    },
+    "right": {
+      "source": "sana-homs-ramadan-2195773-bab-sebaa-food-words-2025",
+      "finding": "تذكر أم خالد شراء الجزر محفورًا ودبس الرمان وربّ البندورة في وصف الطبق."
+    },
+    "synthesis": "تتفق الروايتان على الطبق وتوثق كل منهما سياقًا منزليًا محددًا. يُطلب دفتر وصفات مؤرخ لقراءة انتشار الوجهين.",
+    "followup": "homs-khalidiya-bab-sebaa-stuffed-carrot-and-skaba-evidence"
+  },
+  {
+    "id": "ghayath-akhras-iraq-schedule-london-catalogue",
+    "title": "قيد معرض غياث الأخرس في العراق وقيد عمله في لندن",
+    "question": "أين أقيم معرض الأخرس في العراق وما الأعمال التي يسميها برنامجه؟",
+    "left": {
+      "source": "maia-fusul-1973-ghayath-akhras-graphics-entry6",
+      "finding": "تثبت الروزنامة قيد معرض للكرافيك في أول آذار ١٩٧٣."
+    },
+    "right": {
+      "source": "maia-akhras-village-one-1975",
+      "finding": "يثبت فهرس معرض لندن سنة ١٩٧٨ بطاقة عمل مؤرخ في ١٩٧٥."
+    },
+    "synthesis": "تعين المادتان عرضين في سياقين مختلفين. ويظل مرجع أعمال معرض ١٩٧٣ قيد البحث.",
+    "followup": "ghayath-akhras-iraq-graphics-exhibition-march-1973-evidence"
+  },
+  {
+    "id": "homs-roofs-awm-photograph-and-roller-account",
+    "title": "وصف الطين على السطوح وأداة تسويته",
+    "question": "هل تُظهر صورة مؤرخة أسطوانة التسوية على سطح بيت في حمص؟",
+    "left": {
+      "source": "awm-h10684-homs-mud-and-straw-roofs-c1918",
+      "finding": "يذكر فهرس الصورة الطين والقش في سطوح حمص نحو ١٩١٨."
+    },
+    "right": {
+      "source": "aleqt-homs-traditional-crafts-2009",
+      "finding": "يسمي التقرير العامل ويصف الأسطوانة البازلتية التي تسوّي طين السطح."
+    },
+    "synthesis": "تدل المادتان على الطين في إعداد السطح. ينتظر تحديد هيئة الأداة في العمل شاهدًا بصريًا أو وصفًا معاصرًا مستقلًا.",
+    "followup": "homs-mearjalani-roof-roller-and-awm-rooftops-1918-evidence"
   }
 ]

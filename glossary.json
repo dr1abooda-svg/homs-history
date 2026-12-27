@@ -98,5 +98,55 @@
     "example": "يستعمل وصف سوق النوري المنشور سنة ٢٠٠١ لفظ التوتياء عند ذكر جزء من السقف.",
     "path": "article-homs-nuri-souk-2001-covered-section.html#section-length",
     "keywords": "توتياء توتيا صفيح سقف"
+  },
+  {
+    "id": "homs-skaba",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "السكبة",
+    "display": "السَّكْبة",
+    "definition": "نصيب من الطعام يرسله أهل البيت إلى جارهم.",
+    "example": "تذكر أم جهاد السكبة في وصف تعلم أمها طبق الجزر المحشي.",
+    "path": "article-homs-khalidiya-bab-sebaa-stuffed-carrot-and-skaba.html#section-neighbours",
+    "keywords": "سكبة جيرة الخالدية محشي الجزر"
+  },
+  {
+    "id": "homs-buqja",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "البقجة",
+    "display": "البُقْجة",
+    "definition": "لفافة تحمل الثياب أو بعض ما يُنقل من جهاز البيت.",
+    "example": "ترد البقجة مع صندوق الجهاز في وصف العرس.",
+    "path": "article-homs-trousseau-bundles-and-wedding-venue-text24.html#section-bundle",
+    "keywords": "بقجة بقج عرس جهاز الثياب"
+  },
+  {
+    "id": "homs-talbisah",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "التلبيسة",
+    "display": "التَّلْبيسة",
+    "definition": "إلباس العريس في بيت الأسرة أو أحد الأقارب قبل خروج المشاركين في الوصف الحمصي المنشور.",
+    "example": "تسبق التلبيسة خروج العراضة في ترتيب المناسبة عند نجلاء كلاش.",
+    "path": "article-homs-zaghalid-and-arada-names-at-weddings.html#section-movement",
+    "keywords": "تلبيسة عراضة عرس زغاليد"
+  },
+  {
+    "id": "homs-sarbass",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "السربس",
+    "display": "السَّرْبَس",
+    "definition": "آلة لسحب دلو البئر بحبل على بكرة أسطوانية تُدار بذراع.",
+    "example": "يفرق العرض التراثي في طريقة العمل بين السربس والطرمبة.",
+    "path": "article-homs-rural-water-draw-bucket-sarbass-pump.html#section-arms",
+    "keywords": "سربس طرمبة دلو جب بكرة"
+  },
+  {
+    "id": "homs-mikhbat",
+    "category": "ألفاظ البيت والحرفة في حمص",
+    "term": "المخباط",
+    "display": "المِخْباط",
+    "definition": "أداة خشبية لطرق الثياب المبللة أثناء غسلها وفق الوصف الريفي.",
+    "example": "يُذكر المخباط بين نقع الثياب في الشنان ونشرها في باحة الدار.",
+    "path": "article-homs-river-laundry-mikhbat-and-shannan.html#section-tool",
+    "keywords": "مخباط شنان غسيل نهر"
   }
 ]

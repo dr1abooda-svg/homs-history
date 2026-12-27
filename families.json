@@ -662,6 +662,16 @@
         "kind": "record",
         "source": "syrmh-fuad-daghistani-mimas-1952-nazim-droubi-caption",
         "info": "يظهر ناظم الدروبي في آخر قائمة الواقفين في شرح صورة حفلة دوحة الميماس سنة ١٩٥٢."
+      },
+      {
+        "kind": "record",
+        "source": "shami-journey-homs-noon-meal-and-visits-droubi-1910",
+        "info": "يذكر الأمير محمد علي أن قائمقام حمص حضر إلى بيت عبد الحميد الدروبي وقت الظهر، وأنه دُعي إلى المائدة. ثم عاد إلى البيت ليستقبل الزائرين بعد مروره بالمدرسة."
+      },
+      {
+        "kind": "record",
+        "source": "sana-homs-2226225-sami-droubi-hall-eid-memory",
+        "info": "تحمل القاعة التي استضافت أمسية ذاكرة العيد في أيار ٢٠٢٥ اسم سامي الدروبي في خبر مديرية الثقافة. يُطلب بيان رسمي لتاريخ إطلاق الاسم على القاعة."
       }
     ],
     "articles": [
@@ -760,7 +770,9 @@
       "sabri-droubi-1921-charity-roster-and-1934-municipal-date",
       "homs-droubi-mimas-family-and-troupe-captions-1934-1952",
       "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
-      "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939"
+      "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
+      "abdulhamid-droubi-homs-noon-meal-and-visit-routine-1910",
+      "homs-sami-droubi-hall-eid-memory-evening-programme"
     ],
     "see": []
   },
@@ -1192,6 +1204,21 @@
         "kind": "record",
         "source": "syrmh-nashwan-atassi-zahrawi-school-rooftop-homs-1971-caption",
         "info": "يضع الشرح حامد الأخرس ثانيًا من اليمين في الصف الأمامي من صورة مدرسة الزهراوي."
+      },
+      {
+        "kind": "record",
+        "source": "aljasrah-ghayath-akhras-open-house-printmaking-2016",
+        "info": "يصف غياث الأخرس فتح بيته لعرض المحفورات ولقاء الزائرين في أبي رمانة، ويؤرخ تجربته إلى ثلاث سنوات تنتهي سنة ١٩٧٠ بحسب شهادته."
+      },
+      {
+        "kind": "record",
+        "source": "maia-fusul-1973-ghayath-akhras-graphics-entry6",
+        "info": "يسجل البند السادس في روزنامة المعارض العراقية معرض غياث الأخرس للكرافيك في أول آذار ١٩٧٣. يُطلب برنامج المعرض لتعيين القاعة وقائمة الأعمال."
+      },
+      {
+        "kind": "record",
+        "source": "salon-syria-hiam-karm-antoine-akhras-jeweler-2019",
+        "info": "يسمي تحقيق هيام كرم أنطوان الأخرس صائغًا في سياق شهادة عن تعافي حركة سوق حمص القديم. يُطلب دليل مهني يعيّن الاسم الكامل وموضع المحل."
       }
     ],
     "articles": [
@@ -1262,7 +1289,10 @@
       "homs-joseph-akhras-hamidiyya-store-1934-date-and-sign",
       "abdulbasit-akhras-1954-municipal-name-and-2020-patronym",
       "homs-zahrawi-school-1971-droubi-akhras-photo-caption",
-      "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939"
+      "homs-damascus-deir-ezzor-municipal-commissions-decree160bis-1927-1939",
+      "ghayath-akhras-open-house-visitors-and-printmaking-talk",
+      "ghayath-akhras-iraq-graphics-exhibition-march-1973",
+      "homs-antoine-akhras-jeweler-roofed-souk-2019"
     ],
     "see": []
   },

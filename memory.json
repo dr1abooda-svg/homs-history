@@ -1,6 +1,26 @@
 {
   "visuals": [
     {
+      "id": "awm-h10684-homs-rooftops",
+      "title": "سطوح حمص نحو ١٩١٨ في صورة H10684",
+      "date": "نحو ١٩١٨",
+      "period": "mandate",
+      "source": "awm-h10684-homs-mud-and-straw-roofs-c1918",
+      "place": "homs",
+      "article": "homs-mearjalani-roof-roller-and-awm-rooftops-1918",
+      "kind": "صورة أرشيفية",
+      "note": "صورة بالأبيض والأسود لصفوف متقاربة من بيوت حمص، تتخلل سطوحها المستوية باحات وتظهر على بعضها أكوام من مواد البناء.",
+      "image": {
+        "path": "assets/awm-h10684.jpg",
+        "width": 639,
+        "height": 491,
+        "alt": "صورة بالأبيض والأسود لصفوف متقاربة من بيوت حمص، تتخلل سطوحها المستوية باحات وتظهر على بعضها أكوام من مواد البناء.",
+        "credit": "النصب التذكاري الحربي الأسترالي، صورة رسمية بريطانية Q12463. الملك العام.",
+        "creditUrl": "https://www.awm.gov.au/collection/C321268",
+        "licenseUrl": "https://collection.awm.gov.au/C321268"
+      }
+    },
+    {
       "id": "ifpo-21543-homs-urban-fields-1930",
       "title": "امتداد الطرق نحو الحقول في لوح حمص ٢١٥٤٣",
       "date": "١٠ تموز ١٩٣٠",

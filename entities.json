@@ -144,7 +144,8 @@
       "gueno-duraffourd-1926-bab-hud-section1-canal-street",
       "ifpo-boissiere-weulersse-homs-city-canal-300-litres-second",
       "arabica-fares-atassi-droubi-sharia-court-repair-1894-note9",
-      "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court"
+      "syrmh-sanoufi-mamun-municipality-secretariat-droubi-and-commercial-court",
+      "shami-journey-homs-noon-meal-and-visits-droubi-1910"
     ],
     "places": [
       "homs",
@@ -177,7 +178,8 @@
       "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
       "abdulhamid-droubi-homs-sharia-court-building-repair-1894",
-      "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat"
+      "homs-mamun-sanoufi-abdulhamid-droubi-municipal-secretariat",
+      "abdulhamid-droubi-homs-noon-meal-and-visit-routine-1910"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -1063,7 +1065,8 @@
       "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
       "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
       "sami-droubi-korolenko-blind-musician-damascus-moscow",
-      "sami-droubi-eternal-husband-three-edition-records-1958-1977"
+      "sami-droubi-eternal-husband-three-edition-records-1958-1977",
+      "homs-sami-droubi-hall-eid-memory-evening-programme"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -1091,7 +1094,8 @@
       "rsl-korolenko-blind-musician-sami-droubi-progress-1980",
       "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958",
       "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959",
-      "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345"
+      "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345",
+      "sana-homs-2226225-sami-droubi-hall-eid-memory"
     ],
     "events": [
       "droubi-translation-loom-1961",
@@ -1335,7 +1339,9 @@
       "masa-karkutli-postcard-ghayath-akhras-20088",
       "masa-karkutli-postcard-ghayath-akhras-20246",
       "masa-karkutli-postcard-ghayath-akhras-20286",
-      "masa-karkutli-postcard-ghayath-akhras-20288"
+      "masa-karkutli-postcard-ghayath-akhras-20288",
+      "aljasrah-ghayath-akhras-open-house-printmaking-2016",
+      "maia-fusul-1973-ghayath-akhras-graphics-entry6"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1351,7 +1357,9 @@
       "ghayath-akhras-ghassan-sibai-early-homs-circle",
       "ghayath-akhras-national-museum-student-exhibition-1973",
       "ghayath-akhras-authority-name-variants-and-archive-catalogue",
-      "ghayath-akhras-burhan-karkutli-seven-postcards-1960"
+      "ghayath-akhras-burhan-karkutli-seven-postcards-1960",
+      "ghayath-akhras-open-house-visitors-and-printmaking-talk",
+      "ghayath-akhras-iraq-graphics-exhibition-march-1973"
     ],
     "places": [
       "homs",
@@ -3115,6 +3123,28 @@
     ],
     "places": [
       "homs-zahrawi-secondary-school"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "antoine-akhras-homs-jeweler",
+    "name": "أنطوان الأخرس",
+    "aliases": [
+      "Antoine al-Akhras"
+    ],
+    "type": "شخص",
+    "period": "recent",
+    "summary": "ينقل تحقيق سنة ٢٠١٩ عن أنطوان الأخرس رأيه في عودة أصحاب المحال إلى سوق حمص القديم، ويعرّفه صائغًا.",
+    "relation": "اسم مهني في شهادة منشورة. عنوان المحل والاسم الأبوي وصلاته بأصحاب اللقب قيد التحقيق.",
+    "articles": [
+      "homs-antoine-akhras-jeweler-roofed-souk-2019"
+    ],
+    "refs": [
+      "salon-syria-hiam-karm-antoine-akhras-jeweler-2019"
+    ],
+    "places": [
+      "homs"
     ],
     "events": [],
     "links": []
