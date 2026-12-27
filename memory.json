@@ -564,6 +564,24 @@
         }
       ],
       "conclusion": "تحمل الروايتان عنوانًا نسبيًا للفرن في زمنين مختلفين. تُراجع قرائن الحارة والعقار لكل منهما في وثائق زمنه."
+    },
+    {
+      "id": "homs-mill-river-photograph-and-outing",
+      "type": "أثر وممارسة يومية",
+      "title": "البنجكية بين صورة الطاحونة وسيران العائلات",
+      "items": [
+        {
+          "source": "syrmh-banjakiya-nabi-mend-catalogued-photo",
+          "article": "homs-banjakiya-nabi-mend-river-setting",
+          "detail": "يفهرس الأرشيف الطاحونة البنجكية بصفتها معلمًا في قرية تل النبي مندو."
+        },
+        {
+          "source": "ouruba-nebi-mend-banjakiya-orontes",
+          "article": "homs-banjakiya-holiday-river-outings",
+          "detail": "يصف الخبر المعاصر لقاء العائلات قرب النهر والطاحونة والقناطر أيام العطلة."
+        }
+      ],
+      "conclusion": "تجمع الشهادتان موضع المبنى واستعمال الضفة في الزيارات. يبقى تاريخ الصورة وموضع الجلسات بدقة موضوع تحقيق."
     }
   ]
 }

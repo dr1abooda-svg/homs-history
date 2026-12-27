@@ -763,5 +763,50 @@
     },
     "synthesis": "يُقرأ كل تاريخ مع صيغة الخبر الذي يحمله، ثم يُرجع إلى سجل المعمل لتعيين يوم بدء العمل.",
     "followup": "tarif-akhras-hassia-sugar-refinery-2010-evidence"
+  },
+  {
+    "id": "homs-mamdouh-awqaf-and-conference-delegation",
+    "title": "ممدوح الدروبي في سجل الأوقاف ومحضر مؤتمر دمشق",
+    "question": "هل يسمّي سجل غرفة حمص والد ممدوح الدروبي ومهنته عند انتدابه؟",
+    "left": {
+      "source": "syrmh-homs-awqaf-council-1947-election",
+      "finding": "يورد خبر ١٩٤٧ ممدوح الدروبي من ردفاء مجلس أوقاف حمص."
+    },
+    "right": {
+      "source": "aco-arab-chambers-homs-delegate-list-1953",
+      "finding": "يظهر الاسم في السطر الخامس من وفد غرفة تجارة وصناعة حمص سنة ١٩٥٣."
+    },
+    "synthesis": "تختلف الصفة الإدارية بين القيدين وتبقى صلة صاحبَي الاسم مسندة إلى قرينة تحتاج اسم الأب أو دورًا مهنيًا مطابقًا.",
+    "followup": "mamdouh-droubi-damascus-chambers-congress-1953-evidence"
+  },
+  {
+    "id": "homs-origin-certificates-cover-and-annex-2017",
+    "title": "كتاب الإحالة والمرفق الحمصي في منشور رقم ٥٦",
+    "question": "كيف تُقابل القائمة مع محضر انتخاب مجلس الغرفة للفترة نفسها؟",
+    "left": {
+      "source": "egypt-customs-circular-56-2017-cover",
+      "finding": "يؤرخ كتاب الإحالة في ١٩ كانون الأول ٢٠١٧ ويحدد وظيفة المرفقات."
+    },
+    "right": {
+      "source": "egypt-customs-homs-industry-letter-2017",
+      "finding": "يسمي مرفق غرفة صناعة حمص محمد لبيب الإخوان رئيسًا لمجلس الإدارة."
+    },
+    "synthesis": "تثبت كل صفحة جزءًا من سياق الشاهد. يعتمد تعيين الاسم على صورة الصف المطبوع في المرفق.",
+    "followup": "homs-industry-origin-certificates-circular-56-2017-evidence"
+  },
+  {
+    "id": "homs-hammam-cafe-building-date-two-reports",
+    "title": "سنة ١٨٥١ وخبر وجود قهوة الحمام في أوائل القرن التاسع عشر",
+    "question": "أي وثيقة تعيّن تاريخ القنطرة أو بدء استعمال المبنى مقهى؟",
+    "left": {
+      "source": "zaman-homs-hammam-cafe-arcade",
+      "finding": "يربط التقرير تشييد القهوة بسنة ١٨٥١."
+    },
+    "right": {
+      "source": "syrmh-homs-hammam-cafe-sibai-quarter",
+      "finding": "تحيل البطاقة إلى وثيقة تذكر وجود القهوة في بداية القرن التاسع عشر."
+    },
+    "synthesis": "يُطلب نص الوثيقة المبكرة ويُقابل بوصف المبنى لتعيين ما إذا كان كل تاريخ يخص بدء الاستعمال أو طورًا معماريًا.",
+    "followup": "homs-hammam-cafe-basalt-arch-door-evidence"
   }
 ]

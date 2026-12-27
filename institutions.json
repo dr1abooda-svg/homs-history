@@ -227,7 +227,9 @@
       "husni-droubi-chamber-1935",
       "homs-waer-exhibition-city-2003-2017",
       "homs-abdulwahhab-droubi-chamber-1938",
-      "homs-hama-trade-industry-decrees-1935"
+      "homs-hama-trade-industry-decrees-1935",
+      "homs-two-chambers-congress-delegates-1953",
+      "mamdouh-droubi-damascus-chambers-congress-1953"
     ],
     "docs": [
       "homs-chamber-trade-lists",
@@ -237,17 +239,21 @@
       "homschamber-exhibition-city-waer",
       "syrmh-homs-commerce-industry-committee-76-1938",
       "syrmh-commercial-decree-3487-homs-hama",
-      "syrmh-industrial-decree-3486-homs-hama"
+      "syrmh-industrial-decree-3486-homs-hama",
+      "aco-arab-chambers-homs-delegate-list-1953",
+      "aco-arab-chambers-third-conference-title-1953"
     ],
     "events": [
       "homs-commerce-industry-1938-members",
-      "homs-trade-industry-appointments-1935"
+      "homs-trade-industry-appointments-1935",
+      "damascus-arab-chambers-congress-1953-homs"
     ],
     "people": [
       "said-droubi-chamber",
       "anton-jarji-tripoli",
       "abdulwahhab-droubi-1938",
-      "husni-droubi"
+      "husni-droubi",
+      "mamdouh-droubi-awqaf-1947"
     ]
   },
   {
@@ -840,14 +846,20 @@
     ],
     "articles": [
       "homs-alwalid-bakery-1969-service-record",
-      "homs-jub-jandali-bakery-reopening-2018"
+      "homs-jub-jandali-bakery-reopening-2018",
+      "homs-bayada-automatic-bakery-september-2026",
+      "homs-northern-countryside-bakery-licences-2020"
     ],
     "docs": [
       "sana-national-bakery-alwalid-homs",
-      "ouruba-jub-jandali-bakery-reopening"
+      "ouruba-jub-jandali-bakery-reopening",
+      "sana-bayada-automatic-bakery-opening",
+      "ouruba-bayada-bakery-september-29-2026",
+      "syrianprints-enabbaladi-449-homs-private-ovens"
     ],
     "events": [
-      "homs-jub-jandali-bakery-reopening-2018"
+      "homs-jub-jandali-bakery-reopening-2018",
+      "homs-bayada-bakery-inauguration-2026"
     ],
     "people": []
   },
@@ -871,5 +883,45 @@
     "people": [
       "tarif-akhras-sugar-refinery-2010"
     ]
+  },
+  {
+    "id": "homs-industry-chamber-origin-certificates-2017",
+    "title": "غرفة صناعة حمص وشهادات المنشأ في مرفق ٢٠١٧",
+    "type": "هيئة صناعية",
+    "summary": "يظهر كتاب الغرفة في مرفق مصوّر، وتُعيّن فيه صفة رئيس المجلس من السطر الأول وتاريخ تداول المرفق من كتاب الإحالة.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-industry-origin-certificates-circular-56-2017"
+    ],
+    "docs": [
+      "egypt-customs-circular-56-2017-cover",
+      "egypt-customs-homs-industry-letter-2017",
+      "economy2day-homs-halim-akhras-import-2016"
+    ],
+    "people": [],
+    "events": []
+  },
+  {
+    "id": "homs-talbiseh-ovens-and-distribution",
+    "title": "الأفران ومعتمدو الخبز في تلبيسة",
+    "type": "خدمة بلدية ومؤسسات محلية",
+    "summary": "تجمع بطاقة الخدمة ذكر تحديث فرن الصدّي وقائمة المعتمدين الذين وصفهم الكتاب المحلي.",
+    "places": [
+      "homs-talbiseh-bread-and-mills"
+    ],
+    "articles": [
+      "talbiseh-saddi-bakery-modernisation-1989",
+      "talbiseh-bread-agents-neighbourhood-routine",
+      "talbiseh-nawaz-petroleum-mill-1949"
+    ],
+    "docs": [
+      "talbiseh-said-salim-nawaz-grain-mill",
+      "talbiseh-said-ovens-wood-and-modernisation",
+      "talbiseh-said-bread-supply-agent-network"
+    ],
+    "people": [],
+    "events": []
   }
 ]

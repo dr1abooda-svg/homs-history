@@ -1642,6 +1642,72 @@
           }
         ]
       }
+    },
+    {
+      "id": "mamdouh-droubi-congress-delegate-1953",
+      "section": "people",
+      "profile": "mamdouh-droubi-awqaf-1947",
+      "text": "تُثبت ص ٦ المصوّرة أن ممدوح الدروبي خامس مندوبي غرفة تجارة وصناعة حمص إلى مؤتمر دمشق المنعقد في ٧–١٠ أيار ١٩٥٣.",
+      "refs": [
+        "aco-arab-chambers-homs-delegate-list-1953",
+        "aco-arab-chambers-third-conference-title-1953",
+        "syrmh-homs-awqaf-council-1947-election",
+        "mardambey-homs-delegation-mamdouh-droubi"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "تُطلب ورقة الانتداب لتثبيت اسمه الأبوي وصفته في غرفة حمص ومقابلة قيد الأوقاف.",
+        "question": "mamdouh-droubi-damascus-chambers-congress-1953-evidence",
+        "witnesses": [
+          {
+            "source": "aco-arab-chambers-homs-delegate-list-1953",
+            "type": "original",
+            "locator": "ص ٦ مطبوعة، ٨ رقمية، العمود الأيسر تحت عنوانَي غرفتي حمص"
+          },
+          {
+            "source": "aco-arab-chambers-third-conference-title-1953",
+            "type": "original",
+            "locator": "الصورة ٥ في ملف Arabic Collections Online، السطران المؤرخان أسفل العنوان"
+          },
+          {
+            "source": "syrmh-homs-awqaf-council-1947-election",
+            "type": "text",
+            "locator": "قيد ٢٢ أيلول ١٩٤٧: ممثلو الفئات وقائمة الردفاء"
+          },
+          {
+            "source": "mardambey-homs-delegation-mamdouh-droubi",
+            "type": "text",
+            "locator": "فقرة «وفد حمص» ضمن خبر التشييع"
+          }
+        ]
+      }
+    },
+    {
+      "id": "aoun-droubi-homs-two-exhibitions",
+      "section": "people",
+      "profile": "aoun-droubi-painter",
+      "text": "وثقت العروبة معرض عون الدروبي في صالة صبحي شعيب سنة ٢٠٢٢، وسجلت سانا معرضًا له في مديرية ثقافة حمص في ٢٠٢٦.",
+      "refs": [
+        "ouruba-aoun-droubi-subhi-shuaib-2022",
+        "sana-aoun-droubi-culture-directorate-2026"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "تحتاج قائمة اللوحات في كل معرض إلى دعوة أو كتالوج قابل للمقابلة.",
+        "question": "aoun-droubi-homs-exhibitions-2022-2026-evidence",
+        "witnesses": [
+          {
+            "source": "ouruba-aoun-droubi-subhi-shuaib-2022",
+            "type": "text",
+            "locator": "خبر سبع وعشرين لوحة، اسم الصالة ومدة العرض"
+          },
+          {
+            "source": "sana-aoun-droubi-culture-directorate-2026",
+            "type": "text",
+            "locator": "فقرتا افتتاح المعرض وتصريح عون الدروبي عن سنوات إنجاز الأعمال"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -2817,6 +2883,54 @@
             "source": "manhom-hassia-middle-east-sugar-register",
             "type": "text",
             "locator": "عنوان المنشأة، وتاريخ التأسيس المدوّن، وإحالة القرار ٣٥٧ في ١٢ شباط ٢٠١٥"
+          }
+        ]
+      }
+    },
+    {
+      "id": "halim-akhras-imports-october-2007-record",
+      "section": "people",
+      "profile": "halim-akhras-homs-economy",
+      "text": "يسمي خبر ٣٠ تشرين الأول ٢٠٠٧ حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية في حمص، وتظهر الصفة لاحقًا في خبر صادرات سنة ٢٠١٦.",
+      "refs": [
+        "zaman-halim-akhras-homs-imports-2007",
+        "economy2day-homs-halim-akhras-import-2016"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "يبقى قرار التعيين ومدى استمرار عمله في السنوات الفاصلة بحاجة إلى سجل مباشر.",
+        "question": "homs-halim-akhras-imports-october-2007-evidence",
+        "witnesses": [
+          {
+            "source": "zaman-halim-akhras-homs-imports-2007",
+            "type": "text",
+            "locator": "المقالة ١٨٣٩، الفقرتان الأوليان، المواد والمشروعات التي شملها الخبر"
+          },
+          {
+            "source": "economy2day-homs-halim-akhras-import-2016",
+            "type": "text",
+            "locator": "الفقرة المنسوبة إلى حليم الأخرس عن الأشهر الستة الأولى"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ghayath-akhras-ghassan-sibai-early-colleagues",
+      "section": "people",
+      "profile": "ghayath-akhras",
+      "text": "تذكر مقالة ابتسام عيسى غياث الأخرس في زمالة غسان السباعي. تضع الفقرة سنة ١٩٥٤ عند معرض السباعي الجماعي الأول.",
+      "refs": [
+        "syrian-book-ghassan-sibai-1954-akhras-circle"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تحتاج مشاركة غياث في معرض بعينه إلى قائمة المشاركين أو دعوة مؤرخة تسميه صراحة.",
+        "question": "ghayath-akhras-ghassan-sibai-early-homs-circle-evidence",
+        "witnesses": [
+          {
+            "source": "syrian-book-ghassan-sibai-1954-akhras-circle",
+            "type": "text",
+            "locator": "الصورة ٢٩٢، فقرة مشغل غسان السباعي وزملائه ومعرضه الجماعي الأول"
           }
         ]
       }

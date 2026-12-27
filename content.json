@@ -1,5 +1,5 @@
 {
-  "version": "25.0.0",
+  "version": "26.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -5069,6 +5069,306 @@
       "locator": "عنوان المنشأة، وتاريخ التأسيس المدوّن، وإحالة القرار ٣٥٧ في ١٢ شباط ٢٠١٥",
       "url": "https://manhom.com/شركات/شركة-مصانع-الشرق-الأوسط-للسكر/",
       "note": "ينقل الموجز أن قرار ٣٥٧ صادق على تعديل النظام الأساسي. يبقى القرار الأصلي مطلوبًا لتوثيق القيد."
+    },
+    {
+      "id": "aco-arab-chambers-third-conference-title-1953",
+      "title": "صفحة عنوان محاضر المؤتمر الثالث للغرف العربية",
+      "by": "اتحاد غرف التجارة والصناعة والزراعة للبلاد العربية، نسخة الجامعة الأميركية في بيروت",
+      "year": "١٩٥٣",
+      "type": "صفحة عنوان مصوّرة",
+      "locator": "الصورة ٥ في ملف Arabic Collections Online، السطران المؤرخان أسفل العنوان",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004273/aub_aco004273_lo.pdf#page=5",
+      "note": "تسمي الصفحة دمشق وتحدد انعقاد المؤتمر بين ٧ و١٠ أيار ١٩٥٣، ومن ٢٣ إلى ٢٦ شعبان ١٣٧٢ بحسب المطبوع."
+    },
+    {
+      "id": "aco-arab-chambers-homs-delegate-list-1953",
+      "title": "مندوبو غرفتي تجارة وصناعة حمص وزراعة حمص سنة ١٩٥٣",
+      "by": "محاضر المؤتمر الثالث، نسخة الجامعة الأميركية في بيروت ضمن Arabic Collections Online",
+      "year": "١٩٥٣",
+      "type": "قائمة مندوبين مصوّرة",
+      "locator": "ص ٦ مطبوعة، ٨ رقمية، العمود الأيسر تحت عنوانَي غرفتي حمص",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004273/aub_aco004273_lo.pdf#page=8",
+      "note": "يظهر ممدوح الدروبي خامسًا بين مندوبي غرفة تجارة وصناعة حمص. تليهم قائمة غرفة زراعة حمص من اسمين."
+    },
+    {
+      "id": "egypt-customs-circular-56-2017-cover",
+      "title": "منشور الاتفاقيات رقم ٥٦ لسنة ٢٠١٧",
+      "by": "مصلحة الجمارك المصرية، إدارة التعاون الدولي",
+      "year": "٢٠١٧",
+      "type": "منشور إداري مصوّر",
+      "locator": "الصورة ١، متن المنشور وكتاب قطاع الاتفاقات رقم ٤٠٩٤",
+      "url": "https://customs.gov.eg/Upload/ECAAdminace/0a7c2ed2-acbd-475d-9c1f-7d4ac894027b.pdf#page=1",
+      "note": "يصف المنشور وظيفة المرفقات في التصديق على شهادات المنشأ، ويؤرخ كتاب الإحالة في ١٩ كانون الأول ٢٠١٧."
+    },
+    {
+      "id": "egypt-customs-homs-industry-letter-2017",
+      "title": "مرفق غرفة صناعة حمص في منشور الجمارك المصري",
+      "by": "غرفة صناعة حمص، ملحق محفوظ لدى مصلحة الجمارك المصرية",
+      "year": "٢٠١٧",
+      "type": "كتاب غرفة مصوّر",
+      "locator": "الصورة ١٠، نصف الصفحة العلوي، أول سطر في عمود الاسم والمنصب",
+      "url": "https://customs.gov.eg/Upload/ECAAdminace/0a7c2ed2-acbd-475d-9c1f-7d4ac894027b.pdf#page=10",
+      "note": "يُقرأ اسم رئيس مجلس الإدارة محمد لبيب الإخوان من السطر المطبوع. وتحمل الوثيقة التي تليها ترويسة غرفة صناعة دمشق وريفها."
+    },
+    {
+      "id": "zaman-halim-akhras-homs-imports-2007",
+      "title": "إجازات الاستيراد في تصريح حليم الأخرس سنة ٢٠٠٧",
+      "by": "زمان الوصل",
+      "year": "٢٠٠٧",
+      "type": "خبر اقتصادي ينقل تصريحًا",
+      "locator": "المقالة ١٨٣٩، الفقرتان الأوليان، المواد والمشروعات التي شملها الخبر",
+      "url": "https://www.zamanalwsl.net/news/article/1839",
+      "note": "يصف الخبر حليم الأخرس بمدير الاقتصاد والتجارة الخارجية في حمص ويورد رقمًا يقارب ثلاثة آلاف إجازة منذ بداية العام حتى نشر الخبر."
+    },
+    {
+      "id": "syrian-book-ghassan-sibai-1954-akhras-circle",
+      "title": "غياث الأخرس في خبر البدايات الفنية لغسان السباعي",
+      "by": "ابتسام عيسى، مجلة المعرفة، الهيئة العامة السورية للكتاب",
+      "year": "نُشر رقميًا في ٢٠٢٣",
+      "type": "دراسة فنية منشورة في ملف دورية",
+      "locator": "الصورة ٢٩٢، فقرة مشغل غسان السباعي وزملائه ومعرضه الجماعي الأول",
+      "url": "https://syrbook.gov.sy/wp-content/uploads/2023/07/Book712-713.pdf#page=292",
+      "note": "يفرد النص تاريخ أول معرض جماعي للسباعي سنة ١٩٥٤، ويذكر غياث الأخرس وأحمد درّات السباعي بين زملائه."
+    },
+    {
+      "id": "ouruba-aoun-droubi-subhi-shuaib-2022",
+      "title": "عون الدروبي في صالة صبحي شعيب بحمص",
+      "by": "العروبة",
+      "year": "٢٠٢٢",
+      "type": "تغطية معرض فردي",
+      "locator": "خبر سبع وعشرين لوحة، اسم الصالة ومدة العرض",
+      "url": "https://ouruba.alwehda.gov.sy/?p=47275",
+      "note": "تحدد التغطية صالة صبحي شعيب وتذكر استعمال الزيت والأكريليك في معرض دام أسبوعًا."
+    },
+    {
+      "id": "sana-aoun-droubi-culture-directorate-2026",
+      "title": "افتتاح معرض عون الدروبي في مديرية ثقافة حمص",
+      "by": "سانا",
+      "year": "٢٠٢٦",
+      "type": "تغطية معرض وتصريح فنان",
+      "locator": "فقرتا افتتاح المعرض وتصريح عون الدروبي عن سنوات إنجاز الأعمال",
+      "url": "https://sana.sy/culture-and-arts/2665010/",
+      "note": "يضع الخبر العرض في صالة معارض مديرية الثقافة وينقل شرح الفنان لموضوع الأعمال ومدة إنجاز بعضها."
+    },
+    {
+      "id": "zaman-homs-sour-cafe-east-wall",
+      "title": "مقهى السور في وصف الجزء الشرقي من سور حمص",
+      "by": "زمان الوصل",
+      "year": "٢٠١٠",
+      "type": "تقرير موضعي وشهادة منشورة",
+      "locator": "المقالة ١٧٢٩٦، وصف البرجين والقول في استعمال الموضع",
+      "url": "https://www.zamanalwsl.net/news/article/17296/",
+      "note": "يربط التقرير المقهى بجزء شرقي من السور ويصف برجًا شبه دائري وآخر مربعًا. تبقى حدود بناء المقهى وطبقات السور بحاجة إلى رفع معماري."
+    },
+    {
+      "id": "syrmh-homs-hammam-cafe-sibai-quarter",
+      "title": "قهوة الحمام في حي بني السباعي",
+      "by": "التاريخ السوري المعاصر",
+      "year": "٢٠٢١",
+      "type": "بطاقة تاريخية وصور منقولة",
+      "locator": "١٧ أيلول، فقرة المكان والقول بتاريخ ورود الاسم",
+      "url": "https://syrmh.com/2021/09/17/مقهى-الحمام-في-حمص/",
+      "note": "تعيّن البطاقة الحي وتنقل قولًا في قدم المقهى. تُقابل الوثيقة التي يستند إليها التأريخ عند تعيين تاريخ البناء."
+    },
+    {
+      "id": "zaman-homs-hammam-cafe-arcade",
+      "title": "القنطرة ومادة البناء في وصف قهوة الحمام",
+      "by": "زمان الوصل",
+      "year": "٢٠١٤",
+      "type": "تقرير عن مقاهٍ أثرية",
+      "locator": "المقالة ٤٥٦٣٣، فقرة قهوة الحمام داخل السور ووصف بابها الغربي والقنطرة",
+      "url": "https://www.zamanalwsl.net/news/article/45633",
+      "note": "يصف التقرير الحجر الأسود والقنطرة الداخلية والاتجاه التقريبي للمدخل، ويورد سنة ١٨٥١ في سياق الحديث عن قدم المبنى."
+    },
+    {
+      "id": "gji-qatna-thermally-altered-structures-2006",
+      "title": "التنور ٢٤١١ ومنشآت التسخين الأخرى في المشرفة/قطنا",
+      "by": "سبيرانزا وماريتان ومازولي وموراندي بوناكوسي ودايللو كاراتشولو، Geophysical Journal International",
+      "year": "٢٠٠٦",
+      "type": "بحث محكّم في آثار الموقع",
+      "locator": "المجلد ١٦٥، ص ٤٨–٤٩، الجدول ١ وتعريف البنى ٢٤١١ و١٥٧٦ و٣٢١٥",
+      "url": "https://doi.org/10.1111/j.1365-246X.2006.02914.x",
+      "note": "يضع الجدول التنور ٢٤١١ في المبنى السادس من القطاع K، ويميزه من أفران أخرى ومن جدار مخزن الحبوب في القطاع H."
+    },
+    {
+      "id": "unive-qatna-operation-j-stratigraphy-2007",
+      "title": "مقطع طبقات القطاع J في تل المشرفة",
+      "by": "مستودع جامعة كا فوسكاري في البندقية",
+      "year": "حفرية ٢٠٠٧، في دراسة جامعية لاحقة",
+      "type": "مقطع طبقي منشور",
+      "locator": "الصورة الرقمية ١٦٦، الرسم الموسوم Tell Mishrifeh Qatna 2007، المقطع الغربي",
+      "url": "https://iris.unive.it/retrieve/abfaa385-4082-455f-aa44-503eee3694e4/956414-1242340.pdf#page=166",
+      "note": "يوضح المقطع الطبقي مواضع منشآت متعاقبة في القطاع J، ويدعم تحديد سياق مقارنة عينة الفرن ١٥٧٦."
+    },
+    {
+      "id": "study-sabaa-orontes-mill-inscription-864",
+      "title": "طاحونة السبعة ومحيطها تاريخيًا وسياحيًا",
+      "by": "دراسة منشورة، نسخة الباحثين في ResearchGate",
+      "year": "٢٠١٩",
+      "type": "بحث معماري وأثري",
+      "locator": "ملخص الدراسة وفقرة النقش على المدخل والمواد المعمارية",
+      "url": "https://www.researchgate.net/publication/333662440_tahwnt_alsbt_wmhytha_tarykhyaa_wsyahyaa",
+      "note": "تنسب الدراسة تاريخ ٨٦٤هـ إلى نقش عند المدخل، وتصف البازلت وتذكر تغيرات لاحقة في استعمال المبنى."
+    },
+    {
+      "id": "damascus-journal-hydraulic-mills-morphology",
+      "title": "الطواحين المائية بين أنماط التشغيل وفلسفة البناء",
+      "by": "خزامى زياد الحَضوة ومحمد شعلان الطيار، مجلة جامعة دمشق للدراسات التاريخية",
+      "year": "٢٠٢٤",
+      "type": "دراسة معمارية محكّمة",
+      "locator": "الصورة ١١، المقارنة بين مجرى إيصال الماء والجب ومباني الضفة",
+      "url": "https://political-encyclopedia.org/library/10440/download#page=11",
+      "note": "يعرض الباحثان مسار الماء إلى غرفة التشغيل ثم تصريفه، ويقارنان أنماطًا تعتمد درجات مختلفة من الانحدار والإيصال."
+    },
+    {
+      "id": "syrmh-banjakiya-nabi-mend-catalogued-photo",
+      "title": "بطاقة صورة الطاحونة البنجكية في تل النبي مندو",
+      "by": "التاريخ السوري المعاصر، من أرشيف نادي أصدقاء حمص",
+      "year": "٢٠٢٥",
+      "type": "فهرسة صورة منشورة",
+      "locator": "٢٨ آب، شرح الصورة واسم القرية",
+      "url": "https://syrmh.com/2025/08/28/الطاحونة-البنجكية-في-ريف-حمص/",
+      "note": "تسمي بطاقة الصورة الطاحونة والقرية. تاريخ التقاط الصورة مطلوب لتأريخ حال المبنى الظاهرة فيها."
+    },
+    {
+      "id": "ouruba-nebi-mend-banjakiya-orontes",
+      "title": "الطاحونة البنجكية والقناطر قرب تل النبي مندو",
+      "by": "العروبة",
+      "year": "٢٠٢٦",
+      "type": "تقرير عن معلم ومنظره النهري",
+      "locator": "الفقرتان المتعلقتان بالتل والطاحونة والقناطر الحجرية",
+      "url": "https://ouruba.alwehda.gov.sy/?p=154700",
+      "note": "يجمع التقرير النهر والطاحونة والقناطر في المشهد الطبيعي نفسه، ويذكر استعمال الأهالي المكان في الزيارات."
+    },
+    {
+      "id": "zaharawi-orontes-banjakiya-umm-raghif-report",
+      "title": "البنجكية وأم الرغيف في وصف لطواحين حمص",
+      "by": "خبر صحفي ينقل عن زهراوي، نسخة محفوظة في مجموعة أحب حمص",
+      "year": "٢٠١٠",
+      "type": "نقل صحفي في حفظ ثانوي",
+      "locator": "الفقرة التي تعين الطاحونتين قرب القصير وتسمي طواحين أثرية أخرى",
+      "url": "https://groups.google.com/g/ilovehoms/c/u5xPYRqUEJ8",
+      "note": "يسوق التقرير البنجكية وأم الرغيف في رواية واحدة ويورد وصفًا لزمن توقفهما بحسب وقت التصريح."
+    },
+    {
+      "id": "ouruba-homs-orontes-mills-traditional-work",
+      "title": "طواحين العاصي والعمل الزراعي في حمص وريفها",
+      "by": "العروبة",
+      "year": "٢٠٢٦",
+      "type": "تقرير عن التراث الصناعي والزراعي",
+      "locator": "الفقرة الافتتاحية عن ضفاف العاصي ودورها في طحن الحبوب",
+      "url": "https://ouruba.alwehda.gov.sy/?p=158450",
+      "note": "يربط الخبر الطواحين بالعمل والغذاء والاستعمال الاجتماعي لضفاف العاصي، ويميز في سياقه المظاهر الحالية والذاكرة المحلية."
+    },
+    {
+      "id": "talbiseh-said-ovens-wood-and-modernisation",
+      "title": "أفران تلبيسة والحطب وتحديث فرن الصدّي",
+      "by": "معالم وأعلام من تلبيسة، عبد اللطيف السعيد وأحمد أمين الضحّاك",
+      "year": "طبعة متاحة رقميًا منذ ٢٠١٤",
+      "type": "كتاب محلي مصوّر",
+      "locator": "ص ١٥٠ الرقمية، قسم الأفران في تلبيسة",
+      "url": "https://saaid.org/book/19/12655.pdf#page=150",
+      "note": "يصف النص خبز العجين القادم من البيوت على الحطب، ويسمي فرن شحود الفنجان وأفرانًا آلية لاحقة مع مواقع نسبية."
+    },
+    {
+      "id": "talbiseh-said-salim-nawaz-grain-mill",
+      "title": "طاحونة سليم ضاهر الخطيب في تلبيسة",
+      "by": "معالم وأعلام من تلبيسة، قسم الطواحين",
+      "year": "خبر عن ١٩٤٩ في كتاب محلي لاحق",
+      "type": "كتاب محلي مصوّر",
+      "locator": "ص ١٥١ الرقمية، سطر النواز وأوائل ١٩٤٩ وذكر الغنطو",
+      "url": "https://saaid.org/book/19/12655.pdf#page=151",
+      "note": "يؤرخ الكتاب إنشاء طاحونة تعمل بوقود البترول في تلبيسة بأوائل ١٩٤٩، ويربط الخبر بمقصد سابق لطحن الحبوب في الغنطو."
+    },
+    {
+      "id": "talbiseh-said-kuttab-bread-payment",
+      "title": "الرغيف اليومي في وصف كتاتيب تلبيسة",
+      "by": "معالم وأعلام من تلبيسة، باب المدارس والتعليم",
+      "year": "القرن العشرون كما يصفه الكتاب",
+      "type": "كتاب محلي مصوّر",
+      "locator": "ص ٤٤ الرقمية، فقرة أجر شيخ الكتاب والمنح العينية",
+      "url": "https://saaid.org/book/19/12655.pdf#page=44",
+      "note": "يسجل المؤلف رغيفًا يحمله التلميذ مع وجود بدل نقدي زهيد لشيخ الكتّاب في وصف التعليم قبل انتشاره النظامي."
+    },
+    {
+      "id": "talbiseh-said-bread-supply-agent-network",
+      "title": "معتمدو الخبز في وصف لجنة تموين تلبيسة",
+      "by": "معالم وأعلام من تلبيسة، ترجمة عبد الباسط عتّون",
+      "year": "طبعة متاحة رقميًا منذ ٢٠١٤",
+      "type": "ترجمة محلية في كتاب مصوّر",
+      "locator": "ص ١٨٩ الرقمية، فقرة اللجنة التموينية وتوسيع التوزيع",
+      "url": "https://saaid.org/book/19/12655.pdf#page=189",
+      "note": "تذكر الترجمة لجنة لتأمين الخبز وتوزيعه على معظم أحياء تلبيسة، مع عدد تقريبي للمعتمدين."
+    },
+    {
+      "id": "syrianprints-enabbaladi-449-homs-private-ovens",
+      "title": "عمل الأفران الخاصة في ريف حمص الشمالي في أيلول ٢٠٢٠",
+      "by": "عنب بلدي، العدد ٤٤٩، محفوظ في Syrian Prints",
+      "year": "٢٠٢٠",
+      "type": "صحيفة مصوّرة",
+      "locator": "٢٧ أيلول، ص ٥ المطبوعة والرقمية، تقرير أفران خاصة في حمص",
+      "url": "https://cdn.syrianprints.org/uploads/issue/pdf/9315/enab_baladi-issue_449_2020-09-27.pdf#page=5",
+      "note": "يعرض التحقيق تعثر تجديد الرخص في قرى من ريف حمص الشمالي ويذكر فرق الوصول إلى الخبز الحكومي والخبز الخاص."
+    },
+    {
+      "id": "sana-bayada-automatic-bakery-opening",
+      "title": "افتتاح المخبز الآلي في حي البياضة",
+      "by": "سانا",
+      "year": "٢٠٢٦",
+      "type": "خبر افتتاح وتصريحات تشغيل",
+      "locator": "العنوان والفقرة الأولى عن طاقة ٥٫٥ أطنان يوميًا، ثم شهادة فرع المؤسسة",
+      "url": "https://sana.sy/locals/2592890/",
+      "note": "يحدد الخبر الحي والطاقة المعلنة للفرن، وينسب تشغيله إلى منظومة الخدمة التي يشرف عليها فرع المؤسسة."
+    },
+    {
+      "id": "ouruba-bayada-bakery-september-29-2026",
+      "title": "خبر افتتاح مخبز البياضة في الصحافة المحلية",
+      "by": "العروبة",
+      "year": "٢٠٢٦",
+      "type": "خبر محلي مؤرخ",
+      "locator": "٢٩ أيلول، افتتاح المخبز بعد التأهيل وربطه بالأحياء المجاورة",
+      "url": "https://ouruba.alwehda.gov.sy/?p=154655",
+      "note": "يوضح الخبر طور الافتتاح في نهاية أيلول ويسجل الغرض الخدمي المعلن لأهالي البياضة وجوارها."
+    },
+    {
+      "id": "ouruba-homs-hakawati-public-memory",
+      "title": "الحكواتي في الذاكرة الشعبية الحمصية",
+      "by": "العروبة",
+      "year": "٢٠٢٦",
+      "type": "تقرير عن رواية ومهارة أداء",
+      "locator": "فقرتا صفات الحاكي والذاكرة الشعبية في مدينة حمص",
+      "url": "https://ouruba.alwehda.gov.sy/?p=143734",
+      "note": "يصف التقرير أداء الراوي وحركة صوته تحت نظر الجمهور، ويورد أخبار التداول في ذاكرة المدينة."
+    },
+    {
+      "id": "jazirah-biqai-rawda-wednesday-evenings",
+      "title": "أمسيات الأربعاء في مقهى الروضة في الرحلة الفرنسية",
+      "by": "محمد خير محمود البقاعي، الجزيرة",
+      "year": "٢٠٢٤",
+      "type": "ذكرى منشورة موقّعة",
+      "locator": "٣١ أيار، مطلع المقال، ذكر مكتبة الكاتب وملتقى الجندول وأمسيات الروضة",
+      "url": "https://www.al-jazirah.com/2024/20240531/cm32.htm",
+      "note": "يذكر الكاتب من إجازة قضاها في حمص جلسات الأربعاء المسائية في الروضة ولقاءاته في ملتقى الجندول."
+    },
+    {
+      "id": "alakhbar-homs-art-cafe-2009",
+      "title": "مقهى الفنون وصالة صبحي شعيب في شارع عبد الحميد الدروبي",
+      "by": "همام كدر، الأخبار",
+      "year": "٢٠٠٩",
+      "type": "تقرير يصف مقرًا ومقهى",
+      "locator": "٢٦ حزيران، الفقرات المعمارية ووصف الرواد والحفاظ على الحديقة",
+      "url": "https://www.al-akhbar.com/Archive_Nabad/135288/حمص--قلعة-المثقفين-مقهى",
+      "note": "يعين الخبر شارع عبد الحميد الدروبي وصالة صبحي شعيب في المبنى، ويصف استعمال طبقته الثانية لتعليم الرسم."
+    },
+    {
+      "id": "zaman-homs-art-cafe-garden-2009",
+      "title": "حديقة مقر الفنانين في تقرير عن مقهى الفنون",
+      "by": "زمان الوصل",
+      "year": "٢٠٠٩",
+      "type": "وصف ميداني منشور",
+      "locator": "٨ تموز، الفقرات الأولى وشهادتا محمود شيخاني وبسام الجبيلي",
+      "url": "https://www.zamanalwsl.net/news/article/11383",
+      "note": "يورد الخبر عناصر الحديقة واستعمالها للاجتماع، ويذكر صالة العرض وأماكن تعليم الرسم."
     }
   ],
   "articles": [
@@ -7866,7 +8166,8 @@
       "question": "nebi-mend-estate-boundaries",
       "related": [
         "bell-droubi-encounter",
-        "upper-orontes-tells-and-offsite"
+        "upper-orontes-tells-and-offsite",
+        "homs-banjakiya-nabi-mend-river-setting"
       ],
       "edition": 7,
       "sections": [
@@ -8022,7 +8323,8 @@
       "question": "nebi-mend-plant-context",
       "related": [
         "nebi-mend-excavation-sectors",
-        "upper-orontes-tells-and-offsite"
+        "upper-orontes-tells-and-offsite",
+        "qatna-granary-heated-wall-3215"
       ],
       "edition": 7,
       "sections": [
@@ -10237,7 +10539,9 @@
         "rastan-noria-1930-aqueduct",
         "upper-orontes-tells-and-offsite",
         "homs-orontes-crossing-mills-road-report",
-        "homs-kharkhar-mill-wheat-plots-1886"
+        "homs-kharkhar-mill-wheat-plots-1886",
+        "homs-sabaa-mill-entrance-inscription-864",
+        "homs-banjakiya-nabi-mend-river-setting"
       ],
       "batch": 2,
       "question": "upper-orontes-watermills-field-survey-evidence",
@@ -12715,7 +13019,8 @@
         "ghayath-akhras-printmaking-teaching",
         "ghayath-akhras-national-visual-arts-center",
         "ghayath-akhras-cairo-and-return-to-art-faculty",
-        "homs-sobhi-shuayb-art-institute-workshops"
+        "homs-sobhi-shuayb-art-institute-workshops",
+        "ghayath-akhras-ghassan-sibai-early-homs-circle"
       ],
       "focus": "أين كان المرسمان، ومتى يظهر معلّما الرسم في سجلات التجهيز الأولى؟",
       "question": "ghayath-akhras-homs-early-studios-evidence",
@@ -13613,7 +13918,9 @@
       "related": [
         "qattina-dam-awm-two-plates-1918",
         "upper-orontes-watermills-field-survey",
-        "homs-tripoli-rail-1911"
+        "homs-tripoli-rail-1911",
+        "homs-sabaa-mill-entrance-inscription-864",
+        "homs-umm-raghif-mill-upper-orontes-identification"
       ],
       "focus": "أين يظهر معبر الطريق والطاحونتان في خريطة أو صورة مؤرخة؟",
       "question": "homs-orontes-crossing-mills-road-report-evidence",
@@ -13773,7 +14080,8 @@
       "related": [
         "upper-orontes-watermills-field-survey",
         "homs-al-fahm-waqf-garden-water-1810",
-        "homs-garden-dress-and-irrigated-work"
+        "homs-garden-dress-and-irrigated-work",
+        "talbiseh-nawaz-petroleum-mill-1949"
       ],
       "focus": "أين تقع الطاحونة بين النهر والساقية وكيف كُتب اسمها في سجل ١٨٨٦؟",
       "question": "homs-kharkhar-mill-wheat-plots-1886-evidence",
@@ -19768,7 +20076,8 @@
         "ghayath-akhras-homs-early-studios",
         "ghayath-akhras-printmaking-teaching",
         "ghayath-akhras-national-visual-arts-center",
-        "homs-sobhi-shuayb-art-institute-workshops"
+        "homs-sobhi-shuayb-art-institute-workshops",
+        "ghayath-akhras-ghassan-sibai-early-homs-circle"
       ],
       "focus": "ما اسم المؤسسة المثبت في سجل دراسة غياث الأخرس بالقاهرة، وما قيد بداية خدمته بدمشق؟",
       "question": "ghayath-akhras-cairo-and-return-to-art-faculty-evidence",
@@ -22593,7 +22902,8 @@
         "husni-droubi-chamber-1935",
         "said-droubi-commerce-agriculture-salname-1318",
         "homs-mamdouh-droubi-awqaf-1947",
-        "homs-hama-trade-industry-decrees-1935"
+        "homs-hama-trade-industry-decrees-1935",
+        "mamdouh-droubi-damascus-chambers-congress-1953"
       ],
       "focus": "هل تذكر صفحة القرار أو محاضر جلسات غرفة حمص اسم والد عبد الوهاب الدروبي وصفته التجارية؟",
       "question": "homs-abdulwahhab-droubi-chamber-1938-evidence",
@@ -22696,7 +23006,8 @@
       "summary": "تثبت تغطيتان صفة حليم الأخرس في مديرية الاقتصاد، وتوضحان نوع البيانات التي كان يعرضها عن نشاطها.",
       "related": [
         "abdulbasit-akhras-municipal-1954",
-        "homs-rice-and-fuel-supply-petition-1947"
+        "homs-rice-and-fuel-supply-petition-1947",
+        "homs-halim-akhras-imports-october-2007"
       ],
       "focus": "متى باشر حليم الأخرس منصبه في حمص وما القرار الذي يعيّن صفته كاملة؟",
       "question": "homs-halim-akhras-import-licensing-evidence",
@@ -22731,6 +23042,15 @@
           "refs": [
             "economy2day-homs-halim-akhras-import-2016"
           ]
+        },
+        {
+          "id": "october-2007",
+          "title": "قيد أسبق من سنة ٢٠٠٧",
+          "text": "يذكر خبر ٣٠ تشرين الأول ٢٠٠٧ اسم حليم الأخرس بصفة مدير الاقتصاد والتجارة الخارجية في حمص. يوسع الشاهد نطاق التواريخ التي يمكن فيها البحث عن قرار التعيين.",
+          "refs": [
+            "zaman-halim-akhras-homs-imports-2007"
+          ],
+          "grade": "single"
         }
       ]
     },
@@ -23008,7 +23328,8 @@
       "related": [
         "homs-sabri-shukri-municipal-1934",
         "homs-abdulwahhab-droubi-chamber-1938",
-        "homs-awqaf-council-1947-representation"
+        "homs-awqaf-council-1947-representation",
+        "mamdouh-droubi-damascus-chambers-congress-1953"
       ],
       "focus": "هل يعيّن قرار الأوقاف اسم والد ممدوح الدروبي أو الفئة التي كان رديفًا عنها؟",
       "question": "homs-mamdouh-droubi-awqaf-1947-evidence",
@@ -23042,6 +23363,16 @@
             "syrmh-homs-awqaf-council-1947-election",
             "mardambey-homs-delegation-mamdouh-droubi"
           ]
+        },
+        {
+          "id": "conference-original",
+          "title": "قيد مؤتمر سنة ١٩٥٣",
+          "text": "تسمي صفحة المندوبين المصوّرة ممدوح الدروبي خامسًا عن غرفة تجارة وصناعة حمص. يضيف تاريخ المؤتمر من ٧ إلى ١٠ أيار ١٩٥٣ شاهدًا بين خبر الأوقاف وخبر الوفد المعاد نشره، مع بقاء الاسم الأبوي قيد التحقيق.",
+          "refs": [
+            "aco-arab-chambers-homs-delegate-list-1953",
+            "aco-arab-chambers-third-conference-title-1953"
+          ],
+          "grade": "original"
         }
       ]
     },
@@ -23356,7 +23687,8 @@
       "summary": "يعين مرسومان مؤرخان في اليوم نفسه قائمتين منفصلتين للتجارة والصناعة، ويثبت الأول موضع اسم حسني دروبي.",
       "related": [
         "husni-droubi-chamber-1935",
-        "homs-abdulwahhab-droubi-chamber-1938"
+        "homs-abdulwahhab-droubi-chamber-1938",
+        "homs-two-chambers-congress-delegates-1953"
       ],
       "focus": "أي قرار يعيّن مركز الغرفة واختصاصها والحدود التي لزم بها الأعضاء بعد التعيين؟",
       "question": "homs-hama-trade-industry-decrees-1935-evidence",
@@ -24154,7 +24486,8 @@
         "homs-makki-aub-manuscript-792",
         "homs-ramadan-ibn-abimadi-tab-dak",
         "homs-abdulghani-maghribi-new-market-cafe",
-        "homs-salam-bakery-bab-hud-frontage"
+        "homs-salam-bakery-bab-hud-frontage",
+        "homs-sour-cafe-east-wall-boundary"
       ],
       "focus": "هل يذكر المكّي اسم الحارة أو علامة ثانية بجوار الفرن؟",
       "question": "homs-muallaqa-oven-relative-location-evidence",
@@ -24204,7 +24537,8 @@
         "makki-coffee",
         "homs-muallaqa-oven-relative-location",
         "homs-farah-cafe-morning-afternoon",
-        "homs-farah-backgammon-2020-public"
+        "homs-farah-backgammon-2020-public",
+        "homs-hakawati-audience-cafe-memory"
       ],
       "focus": "كيف كُتب اسم اللعبة، وهل عيّن خبر الوفاة اسم المقهى؟",
       "question": "homs-ramadan-ibn-abimadi-tab-dak-evidence",
@@ -24354,7 +24688,8 @@
         "homs-mujahidiya-ditch-levy-and-waqf-decree",
         "homs-makki-seized-grains-market-households",
         "homs-makki-1711-funeral-walls-viewing",
-        "homs-makki-easter-and-cross-calendar"
+        "homs-makki-easter-and-cross-calendar",
+        "homs-sabaa-mill-water-inlet-questions"
       ],
       "focus": "ما تواريخ فتح المجاهدية التي نص عليها المكّي في كل سنة؟",
       "question": "homs-makki-mujahidiya-opening-season-evidence",
@@ -24645,7 +24980,9 @@
       "related": [
         "homs-salam-bakery-bab-hud-frontage",
         "homs-bab-hud-bread-ratl-memory",
-        "homs-alwalid-bakery-1969-service-record"
+        "homs-alwalid-bakery-1969-service-record",
+        "qatna-building-six-tannur-2411",
+        "talbiseh-household-dough-wood-oven-fee"
       ],
       "focus": "ما تاريخ تجهيز مخبز السلام بالآلات التي تصفها الشهادة؟",
       "question": "homs-salam-bakery-workshop-and-window-evidence",
@@ -24693,7 +25030,8 @@
       "related": [
         "homs-salam-bakery-workshop-and-window",
         "homs-makki-seized-grains-market-households",
-        "tarif-akhras-hassia-sugar-refinery-2010"
+        "tarif-akhras-hassia-sugar-refinery-2010",
+        "talbiseh-kuttab-pupils-bread-gifts"
       ],
       "focus": "كيف عُرّف الرطل في قوائم أسعار الخبز الحمصية في زمن الشهادة؟",
       "question": "homs-bab-hud-bread-ratl-memory-evidence",
@@ -24743,7 +25081,9 @@
         "homs-farah-backgammon-2020-public",
         "homs-farah-cafe-rear-plaque",
         "homs-brazil-cafe-reading-coffee-memory",
-        "homs-farah-cafe-theatre-published-memory"
+        "homs-farah-cafe-theatre-published-memory",
+        "homs-rawda-wednesday-evening-biqai",
+        "homs-art-cafe-union-garden-2009"
       ],
       "focus": "في أي سنوات اجتمع مكتب المختار وخدمة المقهى في الموضع نفسه؟",
       "question": "homs-farah-cafe-morning-afternoon-evidence",
@@ -24841,7 +25181,9 @@
         "homs-farah-backgammon-2020-public",
         "homs-farah-cafe-morning-afternoon",
         "homs-rawda-cafe-saraya-quwatli",
-        "homs-farah-cafe-theatre-published-memory"
+        "homs-farah-cafe-theatre-published-memory",
+        "homs-sour-cafe-east-wall-boundary",
+        "homs-hammam-cafe-basalt-arch-door"
       ],
       "focus": "ماذا تعيّن كتابة اللوحة، سنة البناء أم واقعة تخص منشأة أخرى؟",
       "question": "homs-farah-cafe-rear-plaque-evidence",
@@ -24889,7 +25231,8 @@
       "summary": "تسمي العروبة شارع شكري القوتلي موضعًا للمقهى وتذكر استعمال شارع السرايا في كلام أهل المدينة.",
       "related": [
         "homs-farah-cafe-rear-plaque",
-        "homs-brazil-cafe-reading-coffee-memory"
+        "homs-brazil-cafe-reading-coffee-memory",
+        "homs-rawda-wednesday-evening-biqai"
       ],
       "focus": "ما الاسم المكتوب للشارع في أقدم قيد معروف لمقهى الروضة؟",
       "question": "homs-rawda-cafe-saraya-quwatli-evidence",
@@ -24937,7 +25280,8 @@
       "summary": "يصف وائل السوّاح روادًا يقرؤون الصحف ويشربون القهوة في مشهد رآه من الشارع، ويقدّر زمن افتتاح المقهى.",
       "related": [
         "homs-rawda-cafe-saraya-quwatli",
-        "homs-farah-cafe-morning-afternoon"
+        "homs-farah-cafe-morning-afternoon",
+        "homs-banjakiya-holiday-river-outings"
       ],
       "focus": "ما أقدم إعلان مؤرّخ يظهر اسم البرازيل الحمصي؟",
       "question": "homs-brazil-cafe-reading-coffee-memory-evidence",
@@ -24984,7 +25328,9 @@
       "summary": "يذكر عرض منشور عن ذاكرة حمص أن مقهى الفرح استضاف عروضًا مسرحية تاريخية في الثلاثينيات.",
       "related": [
         "homs-farah-cafe-rear-plaque",
-        "homs-farah-cafe-morning-afternoon"
+        "homs-farah-cafe-morning-afternoon",
+        "aoun-droubi-homs-exhibitions-2022-2026",
+        "homs-hakawati-audience-cafe-memory"
       ],
       "focus": "ما اليوم والفرقة المختصة بأحد العروض المسرحية في الفرح؟",
       "question": "homs-farah-cafe-theatre-published-memory-evidence",
@@ -25032,7 +25378,9 @@
       "summary": "يرجع ممثل مؤسسة المخابز تاريخ مخبز الوليد في حمص إلى ١٩٦٩ ضمن تقرير يتناول الترميم واستمرار التشغيل.",
       "related": [
         "homs-salam-bakery-workshop-and-window",
-        "homs-jub-jandali-bakery-reopening-2018"
+        "homs-jub-jandali-bakery-reopening-2018",
+        "talbiseh-saddi-bakery-modernisation-1989",
+        "homs-bayada-automatic-bakery-september-2026"
       ],
       "focus": "هل تمثل سنة ١٩٦٩ إنشاء مبنى مخبز الوليد أم تشغيل خطه الأول؟",
       "question": "homs-alwalid-bakery-1969-service-record-evidence",
@@ -25079,7 +25427,9 @@
       "summary": "يعرض خبر العروبة افتتاح مخبز في جب الجندلي بعد تأهيله، ويسجل طاقة معلنة قدرها ٦٤٠ ربطة يوميًا.",
       "related": [
         "homs-alwalid-bakery-1969-service-record",
-        "homs-salam-bakery-bab-hud-frontage"
+        "homs-salam-bakery-bab-hud-frontage",
+        "homs-northern-countryside-bakery-licences-2020",
+        "homs-bayada-automatic-bakery-september-2026"
       ],
       "focus": "أي خط إنتاج استؤنف في جب الجندلي، وكم بلغت خدمة الفرن بعد الافتتاح؟",
       "question": "homs-jub-jandali-bakery-reopening-2018-evidence",
@@ -25126,7 +25476,8 @@
       "summary": "يسمّي فهرس النسخة سامي الدروبي وجمال الأتاسي مترجمين، وتبحث سو آن هاردنغ تاريخ هذه الترجمة وطبعاتها.",
       "related": [
         "sami-misbah-droubi-loom-translation",
-        "sami-droubi-dostoevsky-cairo-1967-edition"
+        "sami-droubi-dostoevsky-cairo-1967-edition",
+        "aoun-droubi-homs-exhibitions-2022-2026"
       ],
       "focus": "هل تبيّن مقدمة الطبعة الأولى توزيع أجزاء الترجمة بين الدروبي والأتاسي؟",
       "question": "sami-droubi-jamal-atassi-fanon-1963-evidence",
@@ -25175,7 +25526,8 @@
       "summary": "تعيّن تقارير رويترز طريف الأخرس رئيسًا للمجموعة في خبر يتوقع بدء التشغيل وآخر يعلن بدء إنتاج المعمل.",
       "related": [
         "jamil-akhras-homs-agriculture-tour-1947",
-        "homs-bab-hud-bread-ratl-memory"
+        "homs-bab-hud-bread-ratl-memory",
+        "homs-halim-akhras-imports-october-2007"
       ],
       "focus": "ما التاريخ الذي يثبته محضر التشغيل الأول لمعمل حسياء؟",
       "question": "tarif-akhras-hassia-sugar-refinery-2010-evidence",
@@ -25209,6 +25561,1222 @@
           "refs": [
             "alkhaleej-reuters-akhras-sugar-feb2010",
             "reuters-akhras-hassia-sugar-output-sep2010"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sour-cafe-east-wall-boundary",
+      "title": "مقهى السور وحدّ السور الشرقي في حمص",
+      "axis": "urban",
+      "also": [],
+      "period": "modern",
+      "topic": "الانتقال من أثر السور إلى استعمال مبنى بجواره",
+      "scope": "الموضع الشرقي كما وصفه تقرير ٢٠١٠",
+      "summary": "يربط التقرير المقهى ببقايا الجزء الشرقي من السور ويصف اختلاف هيئة برجين في هذا القسم.",
+      "related": [
+        "homs-farah-cafe-rear-plaque",
+        "homs-muallaqa-oven-relative-location",
+        "homs-hammam-cafe-basalt-arch-door"
+      ],
+      "focus": "أين تنتهي كتلة السور وتبدأ إضافات مبنى المقهى؟",
+      "question": "homs-sour-cafe-east-wall-boundary-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "wall",
+          "title": "هيئة البرجين في التقرير",
+          "text": "يصف تقرير المقهى برجًا شبه دائري وآخر مربعًا في وصف الباقي من السور. يفيد هذا الفارق في مقابلة الصور وتحديد وجهة النظر بالنسبة إلى المباني المجاورة.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-sour-cafe-east-wall"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "موضع المقهى بصفته استعمالًا لاحقًا",
+          "text": "يأتي اسم المقهى في الشاهد للدلالة على استعمال الموقع في زمن التقرير. يستلزم ضبط حدود العقار وتاريخ استعماله قيودًا معمارية وبلدية.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-homs-sour-cafe-east-wall"
+          ]
+        },
+        {
+          "id": "method",
+          "title": "قراءة تماس البنيتين",
+          "text": "تجمع المقابلة بين رسم السور وصف المبنى التجاري. يُفحص خط التماس من الداخل والخارج قبل تقدير المقدار الذي يدخل في المبنى القائم.",
+          "grade": "unresolved",
+          "refs": [
+            "zaman-homs-sour-cafe-east-wall"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mamdouh-droubi-damascus-chambers-congress-1953",
+      "title": "ممدوح الدروبي في وفد غرفة حمص إلى مؤتمر دمشق سنة ١٩٥٣",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "قيد أصلي في قائمة مندوبي الغرف",
+      "scope": "دمشق، ٧–١٠ أيار ١٩٥٣",
+      "summary": "تضع ص ٦ من محاضر المؤتمر ممدوح الدروبي خامسًا تحت عنوان غرفة تجارة وصناعة حمص.",
+      "related": [
+        "homs-mamdouh-droubi-awqaf-1947",
+        "homs-abdulwahhab-droubi-chamber-1938",
+        "homs-two-chambers-congress-delegates-1953"
+      ],
+      "focus": "هل يسمّي سجل غرفة حمص والد ممدوح الدروبي ومهنته عند انتدابه؟",
+      "question": "mamdouh-droubi-damascus-chambers-congress-1953-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "line",
+          "title": "السطر الخامس تحت عنوان غرفة حمص",
+          "text": "تظهر صيغة ممدوح الدروبي بعد عبد الكريم عباس وقبل عنوان غرفة زراعة حمص، في العمود الأيسر من ص ٦ المطبوعة. تضم قائمة غرفة التجارة والصناعة خمسة أسماء.",
+          "grade": "original",
+          "refs": [
+            "aco-arab-chambers-homs-delegate-list-1953"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تاريخ المؤتمر من صفحة العنوان",
+          "text": "تثبت صفحة العنوان أن المؤتمر انعقد في دمشق من ٧ إلى ١٠ أيار ١٩٥٣. ينسجم موضع القائمة مع عنوان الدورة الثالثة في المجلد المحفوظ.",
+          "grade": "original",
+          "refs": [
+            "aco-arab-chambers-third-conference-title-1953",
+            "aco-arab-chambers-homs-delegate-list-1953"
+          ]
+        },
+        {
+          "id": "related-records",
+          "title": "الاسم في أكثر من مهمة",
+          "text": "يضيف المحضر إلى قيد الأوقاف سنة ١٩٤٧ وخبر الوفد المعاد نشره سنة ١٩٦٠ شاهدًا مصوّرًا على المندوب التجاري. يبقى الاسم الأبوي وتعيين صلة أصحاب القيود الثلاثة مرهونين بمصدر مكمل.",
+          "grade": "corroborated",
+          "refs": [
+            "aco-arab-chambers-homs-delegate-list-1953",
+            "syrmh-homs-awqaf-council-1947-election",
+            "mardambey-homs-delegation-mamdouh-droubi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-halim-akhras-imports-october-2007",
+      "title": "حليم الأخرس وتصريح إجازات الاستيراد في تشرين الأول ٢٠٠٧",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "قيد مهني يسبق الأخبار اللاحقة",
+      "scope": "مديرية الاقتصاد والتجارة الخارجية في حمص",
+      "summary": "يسمي خبر ٣٠ تشرين الأول ٢٠٠٧ حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية ويصف نطاق الإجازات المحصاة حتى تاريخ النشر.",
+      "related": [
+        "homs-halim-akhras-import-licensing",
+        "tarif-akhras-hassia-sugar-refinery-2010",
+        "homs-industry-origin-certificates-circular-56-2017"
+      ],
+      "focus": "ما أقدم قرار تعيين يعين تاريخ مباشرة حليم الأخرس عمله في المديرية؟",
+      "question": "homs-halim-akhras-imports-october-2007-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "name",
+          "title": "الاسم والصفة في خبر ٢٠٠٧",
+          "text": "ينسب التقرير إلى حليم الأخرس الحديث عن الإجازات ومجالاتها، ويقرن اسمه بالمديرية في حمص. ويصف رقم الإجازات منذ أول السنة بصيغة التقريب.",
+          "grade": "single",
+          "refs": [
+            "zaman-halim-akhras-homs-imports-2007"
+          ]
+        },
+        {
+          "id": "categories",
+          "title": "فئات الواردات في التصريح",
+          "text": "يعرض الخبر مستوردات القطاعين العام والخاص، ومنها مواد غذائية وعلفية وأولية للصناعة. يعين ذلك مجال التقرير الاقتصادي من دون تخصيص الرقم بالأفران أو الحبوب.",
+          "grade": "single",
+          "refs": [
+            "zaman-halim-akhras-homs-imports-2007"
+          ]
+        },
+        {
+          "id": "timeline",
+          "title": "مقابلة القيد بذكر الاسم سنة ٢٠١٦",
+          "text": "يظهر الاسم والصفة نفسيهما في خبر صادرات المحافظة لاحقًا. يثبت الخبران صدور تصريحين في وقتين، ويُطلب قرار التعيين لضبط تسلسل الولاية.",
+          "grade": "corroborated",
+          "refs": [
+            "zaman-halim-akhras-homs-imports-2007",
+            "economy2day-homs-halim-akhras-import-2016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-ghassan-sibai-early-homs-circle",
+      "title": "غياث الأخرس في خبر بدايات غسان السباعي الفنية",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "شاهد على محيط فناني حمص في الخمسينيات",
+      "scope": "قراءة ابتسام عيسى لبدايات غسان السباعي",
+      "summary": "تذكر مقالة عن غسان السباعي غياث الأخرس وأحمد درّات السباعي بين زملائه عند سرد بداياته الفنية.",
+      "related": [
+        "ghayath-akhras-homs-early-studios",
+        "ghayath-akhras-cairo-and-return-to-art-faculty"
+      ],
+      "focus": "هل تسمي دعوة إلى معرض سنة ١٩٥٤ غياث الأخرس مشاركًا؟",
+      "question": "ghayath-akhras-ghassan-sibai-early-homs-circle-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "names",
+          "title": "الاسم في المحيط الفني",
+          "text": "تسوق المقالة أسماء من اشتغلوا في المحيط الفني نفسه. وتذكر صبحي شعيب وعبد الظاهر مراد في عرض البدايات التي ينطلق منها خبر السباعي في حمص.",
+          "grade": "single",
+          "refs": [
+            "syrian-book-ghassan-sibai-1954-akhras-circle"
+          ]
+        },
+        {
+          "id": "first-show",
+          "title": "ما الذي تؤرخه سنة ١٩٥٤؟",
+          "text": "تذكر الفقرة هذه السنة لأولى معارض غسان السباعي الجماعية. ويحتاج تعيين دور غياث الأخرس وأعماله في معرض بعينه إلى قائمة مشاركين أو كتالوج.",
+          "grade": "unresolved",
+          "refs": [
+            "syrian-book-ghassan-sibai-1954-akhras-circle"
+          ]
+        },
+        {
+          "id": "local-trace",
+          "title": "الانتقال من الزمالة إلى عمل محدد",
+          "text": "يمكن مقابلة الأسماء مع أخبار الصالات المحلية وأسماء المشاغل ومسار الدراسة، ثم تأريخ أقدم عمل لكل فنان من وثيقة تعيّنه بالاسم.",
+          "grade": "unresolved",
+          "refs": [
+            "syrian-book-ghassan-sibai-1954-akhras-circle",
+            "aljasrah-ghayath-akhras-homs-studios"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aoun-droubi-homs-exhibitions-2022-2026",
+      "title": "عون الدروبي بين صالة صبحي شعيب ومديرية ثقافة حمص",
+      "axis": "people",
+      "also": [],
+      "period": "recent",
+      "topic": "مسار عرض فني في موضعين حمصيين",
+      "scope": "تغطيتان لمعرضين فرديين في ٢٠٢٢ و٢٠٢٦",
+      "summary": "تسمّي العروبة عون الدروبي في صالة صبحي شعيب، وتسميه سانا في عرض بمقر مديرية ثقافة حمص.",
+      "related": [
+        "homs-farah-cafe-theatre-published-memory",
+        "sami-droubi-jamal-atassi-fanon-1963",
+        "homs-art-cafe-union-garden-2009"
+      ],
+      "focus": "ما الأعمال المؤرخة التي ترد في قائمة كل معرض؟",
+      "question": "aoun-droubi-homs-exhibitions-2022-2026-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "first-hall",
+          "title": "صالة صبحي شعيب",
+          "text": "تذكر العروبة سبعًا وعشرين لوحة في عرض فردي دام أسبوعًا، وتحدد الزيت والأكريليك من وسائط الأعمال المعروضة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-aoun-droubi-subhi-shuaib-2022"
+          ]
+        },
+        {
+          "id": "directorate",
+          "title": "صالة مديرية الثقافة",
+          "text": "يضع خبر سانا العرض اللاحق في مديرية الثقافة، وينقل شرح الفنان لعمل على لوحات اكتمل بعضها خلال سنوات.",
+          "grade": "single",
+          "refs": [
+            "sana-aoun-droubi-culture-directorate-2026"
+          ]
+        },
+        {
+          "id": "catalogues",
+          "title": "قوائم الأعمال بين المعرضين",
+          "text": "يحتاج وصل اللوحات التي قد تُعرض في وقتين إلى بطاقات الأعمال المؤرخة. وتقابل الدعوتان لإثبات اسم كل صالة وصيغة عنوان العرض.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-aoun-droubi-subhi-shuaib-2022",
+            "sana-aoun-droubi-culture-directorate-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qatna-building-six-tannur-2411",
+      "title": "التنور ٢٤١١ في المبنى السادس من تل المشرفة",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "موضع التنور في سياق التنقيب",
+      "scope": "القطاع K في المشرفة/قطنا، الغرفة C",
+      "summary": "يضع جدول البحث التنور ٢٤١١ داخل غرفة من مبنى، ويربط تعيين طبقته بخزف من القرن الخامس عشر قبل الميلاد.",
+      "related": [
+        "homs-salam-bakery-workshop-and-window",
+        "qatna-granary-heated-wall-3215"
+      ],
+      "focus": "هل حفظت الحفرية بقايا قابلة للنسبة إلى استعمال التنور ٢٤١١؟",
+      "question": "qatna-building-six-tannur-2411-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "context",
+          "title": "القطاع والغرفة والعينة",
+          "text": "يميز جدول البحث التنور من أفران مسماة بأرقام أخرى في القطاعات D وC وJ. تأتي العينة ٢٤١١ من القطاع K في الغرفة C من المبنى السادس.",
+          "grade": "single",
+          "refs": [
+            "gji-qatna-thermally-altered-structures-2006"
+          ]
+        },
+        {
+          "id": "dating",
+          "title": "الخزف قرينة التأريخ",
+          "text": "يربط الباحثون السياق بالقرن الخامس عشر قبل الميلاد بواسطة الخزف، ويدرسون اتجاه المغنطة المكتسبة بالتسخين. لكل قرينة وظيفة في ضبط قراءة التنور.",
+          "grade": "single",
+          "refs": [
+            "gji-qatna-thermally-altered-structures-2006"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "سؤال الاستعمال داخل الغرفة",
+          "text": "تستند تسمية البنية إلى تعريف الحفرية. ويحتاج تعيين ما خُبز أو طُهي فيها إلى بقايا نباتية أو تقرير استعمال يربط محتويات الغرفة بالتنور نفسه.",
+          "grade": "unresolved",
+          "refs": [
+            "gji-qatna-thermally-altered-structures-2006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qatna-granary-heated-wall-3215",
+      "title": "جدار مخزن الحبوب ٣٢١٥ والبنى التي درست في قطنا",
+      "axis": "archaeology",
+      "also": [],
+      "period": "ancient",
+      "topic": "تمييز تخزين الحبوب من آثار التسخين",
+      "scope": "القطاع H في المشرفة/قطنا",
+      "summary": "تأتي العينة ٣٢١٥ من حصى جيرية في جدار مخزن حبوب تعرّض للنار. ويضع البحث نتائجها ضمن العينات المتشتتة.",
+      "related": [
+        "qatna-building-six-tannur-2411",
+        "nebi-mend-plant-samples"
+      ],
+      "focus": "ما الدليل الطبقي على تفسير النار في مخزن الحبوب بالقطاع H؟",
+      "question": "qatna-granary-heated-wall-3215-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "granary",
+          "title": "وظيفة المبنى ومادة العينة",
+          "text": "يعرف الجدول ٣٢١٥ بوصفها عينة من جدار مخزن كبير للحبوب في القطاع H. ويورد القرن الثامن قبل الميلاد من قرائن الخزف.",
+          "grade": "single",
+          "refs": [
+            "gji-qatna-thermally-altered-structures-2006"
+          ]
+        },
+        {
+          "id": "signal",
+          "title": "ما تورده نتائج الاختبار",
+          "text": "يسجل البحث تشتت الاتجاهات في المواد المتاحة من الجدار. تبقى هذه النتيجة مرتبطة بالعينة والاختبار، بينما يظل تعريف المبنى مستندًا إلى أعمال التنقيب.",
+          "grade": "single",
+          "refs": [
+            "gji-qatna-thermally-altered-structures-2006"
+          ]
+        },
+        {
+          "id": "compare",
+          "title": "قطاع آخر على التل",
+          "text": "يبيّن المقطع الغربي للقطاع J توالي البنى في مجال مختلف عن منطقة المخزن. تُراجع تقارير كل قطاع قبل وصل طبقة الجدار بأفران من مواضع أخرى.",
+          "grade": "corroborated",
+          "refs": [
+            "gji-qatna-thermally-altered-structures-2006",
+            "unive-qatna-operation-j-stratigraphy-2007"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sabaa-mill-entrance-inscription-864",
+      "title": "نقش مدخل طاحونة السبعة وسنة ٨٦٤هـ",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "تأريخ جزء من مبنى طاحونة على العاصي",
+      "scope": "طاحونة السبعة غرب حمص",
+      "summary": "تنسب دراسة الطاحونة ٨٦٤هـ إلى نقش عند المدخل، وتصف استمرار الشكل الخارجي البازلتي مع إضافات لاحقة.",
+      "related": [
+        "upper-orontes-watermills-field-survey",
+        "homs-orontes-crossing-mills-road-report",
+        "homs-sabaa-mill-water-inlet-questions"
+      ],
+      "focus": "ما العبارة الكاملة للنقش، وأي جزء من العمل يؤرّخه؟",
+      "question": "homs-sabaa-mill-entrance-inscription-864-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "inscription",
+          "title": "السنة في قراءة الدراسة",
+          "text": "يثبت وصف الدراسة موضع النقش في المدخل ويضع السنة الهجرية بجانب مقابلة ميلادية. تُطلب الصورة المباشرة لقراءة باقي الكتابة وتعيين اليوم أو الشهر إن وردا.",
+          "grade": "single",
+          "refs": [
+            "study-sabaa-orontes-mill-inscription-864"
+          ]
+        },
+        {
+          "id": "fabric",
+          "title": "حجر المبنى وإضافاته",
+          "text": "تصف الدراسة الحجر البازلتي وبقاء المظهر العام، وتذكر تغيرات ناجمة عن استعمالات لاحقة. تحتاج نسبة كل جدار إلى طور إلى مقابلة صورة أو مسح يقيس تتابع البناء.",
+          "grade": "single",
+          "refs": [
+            "study-sabaa-orontes-mill-inscription-864"
+          ]
+        },
+        {
+          "id": "chronology",
+          "title": "زمن النقش وزمن تشغيل الرحى",
+          "text": "ينفع النقش في تأريخ عمل يحدده نصه. ويحتاج تاريخ أول تشغيل للطاحونة إلى شاهد يسمي العمل أو يصف المنشأة قيد الاستخدام.",
+          "grade": "unresolved",
+          "refs": [
+            "study-sabaa-orontes-mill-inscription-864",
+            "damascus-journal-hydraulic-mills-morphology"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hammam-cafe-basalt-arch-door",
+      "title": "الحجر الأسود والقنطرة في وصف قهوة الحمام",
+      "axis": "archaeology",
+      "also": [],
+      "period": "mandate",
+      "topic": "قراءة عناصر معمارية في مقهى من داخل السور",
+      "scope": "حي بني السباعي في حمص القديمة",
+      "summary": "تضع بطاقة تاريخية القهوة في حي بني السباعي، وتصف الصحافة قنطرتها الداخلية وبابها الغربي والحجر الأسود.",
+      "related": [
+        "homs-sour-cafe-east-wall-boundary",
+        "homs-farah-cafe-rear-plaque"
+      ],
+      "focus": "أي وثيقة تعيّن تاريخ القنطرة أو بدء استعمال المبنى مقهى؟",
+      "question": "homs-hammam-cafe-basalt-arch-door-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "elements",
+          "title": "القنطرة والباب",
+          "text": "يعطي التقرير اتجاهًا لباب يدخل منه الزائر، ويصف القنطرة في الداخل فاصلًا لقسمي القهوة. تفيد الصياغة في ترتيب المشاهد إذا ظهرت صور لنطاقي البناء.",
+          "grade": "single",
+          "refs": [
+            "zaman-homs-hammam-cafe-arcade"
+          ]
+        },
+        {
+          "id": "location",
+          "title": "حي بني السباعي",
+          "text": "تضع البطاقة القهوة في حي محدد من حمص القديمة. تُقابل تسمية الحي بالساحة والدكاكين التي يذكرها وصف المدخل.",
+          "grade": "corroborated",
+          "refs": [
+            "zaman-homs-hammam-cafe-arcade",
+            "syrmh-homs-hammam-cafe-sibai-quarter"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "سنة التشييد وخبر وجود أسبق",
+          "text": "يسوق التقرير سنة ١٨٥١ لتشييد القهوة، في حين تحيل بطاقة التاريخ السوري المعاصر إلى وثيقة تقول إنها تثبت وجودها في أوائل القرن التاسع عشر. يبقى مدلول التاريخين محتاجًا إلى فحص الوثيقة ومراحل البناء.",
+          "grade": "conflicting",
+          "refs": [
+            "zaman-homs-hammam-cafe-arcade",
+            "syrmh-homs-hammam-cafe-sibai-quarter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-sabaa-mill-water-inlet-questions",
+      "title": "مأخذ طاحونة السبعة ومجرى الماء في قراءة الطواحين",
+      "axis": "water",
+      "also": [],
+      "period": "medieval",
+      "topic": "علاقة المنشأة بمجرى العاصي",
+      "scope": "ضفة النهر غرب حمص",
+      "summary": "تسمّي الدراسة موضع طاحونة السبعة على العاصي، ويتيح بحث عمارة الطواحين تحديد أجزاء المسار التي تحتاج إلى معاينة.",
+      "related": [
+        "homs-sabaa-mill-entrance-inscription-864",
+        "homs-makki-mujahidiya-opening-season"
+      ],
+      "focus": "هل بقي مسار قابل للمعاينة بين مأخذ النهر وغرفة التشغيل ومخرج الماء؟",
+      "question": "homs-sabaa-mill-water-inlet-questions-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "site",
+          "title": "اتصال المبنى بالضفة",
+          "text": "تضع دراسة طاحونة السبعة المبنى غرب حمص بمحاذاة مجرى العاصي. ويعتمد تحديد موقع مأخذها ومخرج الماء على قراءة خط الضفة عند المنسوب المستخدم للتشغيل.",
+          "grade": "single",
+          "refs": [
+            "study-sabaa-orontes-mill-inscription-864"
+          ]
+        },
+        {
+          "id": "systems",
+          "title": "وظائف أجزاء المنظومة",
+          "text": "يفصّل البحث المقارن في أثر انحدار الماء، وكيف يقود المجرى الماء إلى موضع تشغيل الرحى ويصرفه بعد ذلك. تُستعمل هذه القراءة لوصف ما يثبت من أجزاء طاحونة السبعة.",
+          "grade": "single",
+          "refs": [
+            "damascus-journal-hydraulic-mills-morphology"
+          ]
+        },
+        {
+          "id": "measure",
+          "title": "توثيق الفرق بين المنسوبين",
+          "text": "تعطي مقارنة الرفع المعماري بمنسوب النهر في زمن معلوم طريقة لتعيين ارتفاع المأخذ قياسًا إلى غرفة التشغيل. يتطلب ذلك رفعًا لموقع الطاحونة نفسه.",
+          "grade": "unresolved",
+          "refs": [
+            "study-sabaa-orontes-mill-inscription-864",
+            "damascus-journal-hydraulic-mills-morphology"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-banjakiya-nabi-mend-river-setting",
+      "title": "البنجكية والقناطر عند ضفة تل النبي مندو",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "أوصاف موضع طاحونة وعبور على النهر",
+      "scope": "ريف القصير عند تل النبي مندو",
+      "summary": "تلتقي بطاقة الصورة وخبر التل على تعيين البنجكية قرب تل النبي مندو. وترد القناطر في وصف المشهد النهري.",
+      "related": [
+        "nebi-mend-bell-route",
+        "upper-orontes-watermills-field-survey",
+        "homs-umm-raghif-mill-upper-orontes-identification",
+        "homs-banjakiya-holiday-river-outings"
+      ],
+      "focus": "ما الفرق المكاني بين قناطر العبور وأجزاء جرّ الماء إلى الرحى؟",
+      "question": "homs-banjakiya-nabi-mend-river-setting-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "label",
+          "title": "بطاقة الصورة واسم الموضع",
+          "text": "تُسند بطاقة الأرشيف الصورة إلى نادي أصدقاء حمص وتذكر قرية تل النبي مندو. سنة نشر الصورة معلومة من البطاقة، فيما يبقى زمن التقاطها قيد التحقيق.",
+          "grade": "single",
+          "refs": [
+            "syrmh-banjakiya-nabi-mend-catalogued-photo"
+          ]
+        },
+        {
+          "id": "setting",
+          "title": "النهر والقناطر في وصف حديث",
+          "text": "يجمع التقرير الطاحونة والقناطر والتل في وصف واحد للموضع. التحقق من اتصال القناطر بمجرى تشغيل الطاحونة يحتاج إلى صورة أو مخطط يعين وظيفة كل بناء.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-banjakiya-nabi-mend-catalogued-photo",
+            "ouruba-nebi-mend-banjakiya-orontes"
+          ]
+        },
+        {
+          "id": "stop",
+          "title": "زمن العمل في شهادة أخرى",
+          "text": "يضع خبر أقدم البنجكية بين طاحونتين بقيتا قائمتين وقت وصفهما. يقيد الخبر حالها بحسب تاريخ الشهادة، ويظل تاريخ إيقاف الرحى بحاجة إلى دفتر تشغيل.",
+          "grade": "single",
+          "refs": [
+            "zaharawi-orontes-banjakiya-umm-raghif-report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-umm-raghif-mill-upper-orontes-identification",
+      "title": "أم الرغيف في أخبار طواحين القصير على العاصي",
+      "axis": "water",
+      "also": [],
+      "period": "modern",
+      "topic": "ضبط اسم طاحونة بجوار مجموعة من المنشآت النهرية",
+      "scope": "أعالي العاصي قرب القصير",
+      "summary": "يسمي خبر قديم أم الرغيف والبنجكية معًا، ويتيح وصف الطواحين في أزمنة أخرى البحث عن معالم التشغيل والتوقف.",
+      "related": [
+        "homs-banjakiya-nabi-mend-river-setting",
+        "homs-orontes-crossing-mills-road-report",
+        "talbiseh-nawaz-petroleum-mill-1949"
+      ],
+      "focus": "أين تضع خريطة عقارية أو بطاقة تسجيل طاحونة أم الرغيف على العاصي؟",
+      "question": "homs-umm-raghif-mill-upper-orontes-identification-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "two-names",
+          "title": "اسمان في خبر واحد",
+          "text": "يفرد الخبر اسم أم الرغيف إلى جانب البنجكية عند وصف طواحين القصير. ولا يحمل السياق إحداثيات تفصل الموضعين، فتُحفظ النسبة الجغرافية على نطاق القصير.",
+          "grade": "single",
+          "refs": [
+            "zaharawi-orontes-banjakiya-umm-raghif-report"
+          ]
+        },
+        {
+          "id": "works",
+          "title": "دليل تشغيل الرحى بالماء",
+          "text": "يربط التقرير الحديث طواحين العاصي بمؤونة الحبوب والعمل على الضفة. وتُحصى عناصر المأخذ وحجرة الرحى إذا توافرت معاينة تخص أم الرغيف.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-homs-orontes-mills-traditional-work",
+            "damascus-journal-hydraulic-mills-morphology"
+          ]
+        },
+        {
+          "id": "name-record",
+          "title": "الاسم في سجل التسجيل",
+          "text": "يتوقف تثبيت الموضع على مطابقة اسم الطاحونة باسمها في دفتر التسجيل الأثري أو خريطة الأرض المروية، ثم مراجعة حال البناء في زمن الصورة.",
+          "grade": "unresolved",
+          "refs": [
+            "zaharawi-orontes-banjakiya-umm-raghif-report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talbiseh-nawaz-petroleum-mill-1949",
+      "title": "طاحونة النواز سنة ١٩٤٩ وطريق الحبوب إلى الغنطو",
+      "axis": "trade",
+      "also": [],
+      "period": "modern",
+      "topic": "انتقال خدمة الطحن بين بلدتين",
+      "scope": "تلبيسة والغنطو شمال حمص",
+      "summary": "يؤرخ الكتاب المحلي طاحونة سليم ضاهر الخطيب المعروفة بالنواز إلى أوائل ١٩٤٩، ويذكر الغنطو مقصدًا للطحن في مرحلة سابقة.",
+      "related": [
+        "homs-kharkhar-mill-wheat-plots-1886",
+        "homs-umm-raghif-mill-upper-orontes-identification",
+        "talbiseh-saddi-bakery-modernisation-1989"
+      ],
+      "focus": "هل تحمل رخصة طاحونة النواز تاريخ مباشرتها العمل ومقدار الطحن؟",
+      "question": "talbiseh-nawaz-petroleum-mill-1949-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "fuel",
+          "title": "وقود الطاحونة وتعيين صاحبها",
+          "text": "يذكر مؤلفا الكتاب أن الطاحونة عملت بوقود البترول وينسبانها إلى سليم ضاهر الخطيب. يؤرخان إنشاءها ببداية سنة ١٩٤٩، ويذكران بطء دوران الخدمة قياسًا إلى الطلب.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-salim-nawaz-grain-mill"
+          ]
+        },
+        {
+          "id": "traffic",
+          "title": "الطحن بين الغنطو وتلبيسة",
+          "text": "يعرض الخبر الغنطو مقصدًا لأهالي تلبيسة قبل توفر الخدمة في بلدهم. تفيد الإشارة في تحديد حركة مرتبطة بالطحين عبر الريف.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-salim-nawaz-grain-mill"
+          ]
+        },
+        {
+          "id": "volume",
+          "title": "مقدار العمل في زمن التأسيس",
+          "text": "يصف النص ازدحامًا على الطاحونة ويترك حجم الحبوب في كل يوم مفتوحًا. تُطلب قيود المبيعات والرخصة لتعيين الطاقة وعدد الورديات.",
+          "grade": "unresolved",
+          "refs": [
+            "talbiseh-said-salim-nawaz-grain-mill",
+            "talbiseh-said-ovens-wood-and-modernisation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-two-chambers-congress-delegates-1953",
+      "title": "وفدا غرفتي حمص في قائمة مؤتمر الغرف العربية سنة ١٩٥٣",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "تمثيل التجارة والصناعة والزراعة في محضر واحد",
+      "scope": "العمود الأيسر من ص ٦ لمحاضر مؤتمر دمشق",
+      "summary": "تعطي صفحة المندوبين عنوانين متتابعين لحمص، وفيها خمسة عن التجارة والصناعة واثنان عن الزراعة.",
+      "related": [
+        "mamdouh-droubi-damascus-chambers-congress-1953",
+        "homs-hama-trade-industry-decrees-1935",
+        "homs-industry-origin-certificates-circular-56-2017"
+      ],
+      "focus": "هل تظهر أسماء مندوبي حمص في مداخلات جلسات المؤتمر؟",
+      "question": "homs-two-chambers-congress-delegates-1953-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "industry",
+          "title": "عنوان غرفة التجارة والصناعة",
+          "text": "تسرد القائمة عبد الحسيب رسلان ومحمد سعيد العوف وإحسان الرفاعي الجندلي وعبد الكريم عباس وممدوح الدروبي تحت عنوان واحد.",
+          "grade": "original",
+          "refs": [
+            "aco-arab-chambers-homs-delegate-list-1953"
+          ]
+        },
+        {
+          "id": "agriculture",
+          "title": "عنوان غرفة الزراعة",
+          "text": "في الفقرة التالية يرد نصوح رسلان ومختار الحسيني تحت عنوان غرفة زراعة حمص. تقبل المحاضر إضافة هذين القيدين إلى سجل التمثيل المؤسسي المؤرخ.",
+          "grade": "original",
+          "refs": [
+            "aco-arab-chambers-homs-delegate-list-1953",
+            "aco-arab-chambers-third-conference-title-1953"
+          ]
+        },
+        {
+          "id": "speaker",
+          "title": "حدود ما تثبته قائمة المندوبين",
+          "text": "يعيّن الجدول جهة تمثيل صاحب الاسم. تُقرأ المحاضر اللاحقة لتعيين من تكلم أو تقدم باقتراح أو حضر جلسة بعينها.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-arab-chambers-homs-delegate-list-1953",
+            "aco-arab-chambers-third-conference-title-1953"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talbiseh-saddi-bakery-modernisation-1989",
+      "title": "تحديث فرن الصدّي سنة ١٩٨٩ في خريطة أفران تلبيسة",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "تغير التجهيز مع استمرار اسم الفرن",
+      "scope": "شارع الكرامة وتوزع مخابز تلبيسة",
+      "summary": "يذكر الكتاب أن فرن شحود الفنجان الملقب بالصدّي حُدّث في ١٩٨٩، ويضعه في شارع الكرامة ضمن قائمة أفران المدينة.",
+      "related": [
+        "talbiseh-nawaz-petroleum-mill-1949",
+        "homs-alwalid-bakery-1969-service-record",
+        "homs-northern-countryside-bakery-licences-2020",
+        "talbiseh-household-dough-wood-oven-fee"
+      ],
+      "focus": "هل حفظ سجل فرن الصدّي بيانات الخطّ الذي أضيف سنة ١٩٨٩؟",
+      "question": "talbiseh-saddi-bakery-modernisation-1989-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "named-oven",
+          "title": "اسم الفرن وسنة التحديث",
+          "text": "يسمي الكتاب صاحب الفرن وشارعه، ثم يذكر سنة تحديثه. تدل هذه السنة في صياغة المصدر على تغيير الخدمة القائمة وتجهيزاتها.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-ovens-wood-and-modernisation"
+          ]
+        },
+        {
+          "id": "list",
+          "title": "انتشار المخابز الآلية",
+          "text": "يذكر المصدر مواقع في المشجر الجنوبي وإلى الغرب من الطريق العام وفي شمال المدينة. وتُقرأ القائمة بوصفها وصفًا في زمن إعداد الكتاب.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-ovens-wood-and-modernisation"
+          ]
+        },
+        {
+          "id": "technology",
+          "title": "ماذا تغير في معدات الصدّي؟",
+          "text": "يتطلب تحديد نوع الفرن والطاقة قبل التحديث وبعده سجل صيانة أو رخصة تشغيل، ويُفصل ذلك عن أسماء المحال التي بدأت تجهيزاتها الآلية في وقت لاحق.",
+          "grade": "unresolved",
+          "refs": [
+            "talbiseh-said-ovens-wood-and-modernisation",
+            "talbiseh-said-salim-nawaz-grain-mill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-industry-origin-certificates-circular-56-2017",
+      "title": "غرفة صناعة حمص في مرفق شهادات المنشأ سنة ٢٠١٧",
+      "axis": "administration",
+      "also": [],
+      "period": "recent",
+      "topic": "قراءة اسم مسؤول كما ورد في الكتاب المصوّر",
+      "scope": "مرفق حمص وكتاب الإحالة في منشور الاتفاقيات المصري رقم ٥٦",
+      "summary": "يظهر اسم محمد لبيب الإخوان رئيسًا لمجلس إدارة غرفة صناعة حمص في أول صف من المرفق، ويؤرخ منشور الإحالة سياق تبادله بين الجهات.",
+      "related": [
+        "homs-two-chambers-congress-delegates-1953",
+        "homs-halim-akhras-imports-october-2007"
+      ],
+      "focus": "كيف تُقابل القائمة مع محضر انتخاب مجلس الغرفة للفترة نفسها؟",
+      "question": "homs-industry-origin-certificates-circular-56-2017-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "row",
+          "title": "الاسم في السطر الأول",
+          "text": "تُقرأ شهرة «الإخوان» مباشرةً في عمود الاسم أعلى الصفحة ١٠ الرقمية. وتوافقها الصيغة التي نشرها خبر عن شهادات المنشأ وصادرات حمص سنة ٢٠١٦.",
+          "grade": "corroborated",
+          "refs": [
+            "egypt-customs-homs-industry-letter-2017",
+            "economy2day-homs-halim-akhras-import-2016"
+          ]
+        },
+        {
+          "id": "cover",
+          "title": "سبب إرسال المرفق وتاريخه",
+          "text": "يشرح منشور رقم ٥٦ أن الأوراق وردت للتصديق على شهادات المنشأ. يظهر في متن الصفحة الأولى تاريخ ١٩ كانون الأول ٢٠١٧ لكتاب الإحالة رقم ٤٠٩٤.",
+          "grade": "original",
+          "refs": [
+            "egypt-customs-circular-56-2017-cover"
+          ]
+        },
+        {
+          "id": "layout",
+          "title": "حدود مرفق حمص",
+          "text": "تبدأ بعد جدول حمص ترويسة غرفة صناعة دمشق وريفها في النصف الأسفل من الصورة الرقمية. يضبط موضع الترويسة اللاحقة نهاية الجدول الحمصي.",
+          "grade": "original",
+          "refs": [
+            "egypt-customs-homs-industry-letter-2017"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-northern-countryside-bakery-licences-2020",
+      "title": "تعثر تجديد رخص الأفران الخاصة في ريف حمص الشمالي سنة ٢٠٢٠",
+      "axis": "administration",
+      "also": [],
+      "period": "recent",
+      "topic": "إجراءات تُوثقها صحيفة مؤرخة",
+      "scope": "عنب بلدي، العدد ٤٤٩ في ٢٧ أيلول ٢٠٢٠",
+      "summary": "يصف التحقيق توقف أفران خاصة في قرى من ريف حمص الشمالي عند تعذر تجديد رخص العمل، ويسجل أثر ذلك على المشترين.",
+      "related": [
+        "talbiseh-saddi-bakery-modernisation-1989",
+        "homs-jub-jandali-bakery-reopening-2018",
+        "talbiseh-bread-agents-neighbourhood-routine"
+      ],
+      "focus": "ما الأفران التي يشملها الخبر، ومتى أعيدت إليها رخص العمل؟",
+      "question": "homs-northern-countryside-bakery-licences-2020-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "issue",
+          "title": "الخبر في عدد مؤرّخ",
+          "text": "تجمع الصفحة الخامسة بين رأس العدد وتاريخ النشر وعنوان التقرير. وتورد شهادات عن طول الانتظار وتعذّر شراء الخبز من بعض الأفران الخاصة.",
+          "grade": "original",
+          "refs": [
+            "syrianprints-enabbaladi-449-homs-private-ovens"
+          ]
+        },
+        {
+          "id": "process",
+          "title": "الموافقات في روايات التحقيق",
+          "text": "ينقل التحقيق ما ربطه أصحاب الأفران بتجديد الرخص والحصول على موافقات. تُسند هذه القراءة إلى التقرير حتى تُقابل بقرارات الترخيص في القطاعات المعنية.",
+          "grade": "single",
+          "refs": [
+            "syrianprints-enabbaladi-449-homs-private-ovens"
+          ]
+        },
+        {
+          "id": "cases",
+          "title": "اختلاف نفاذ الخدمة بحسب القرية",
+          "text": "يتوقف ضبط نطاق الخبر على تعيين الأفران التي ذكرتها الصحيفة، وما كانت تخدمه من القرى في وقت التقرير. ويطلب سجل محلي يعيّن الحالات التي استؤنف عملها لاحقًا.",
+          "grade": "unresolved",
+          "refs": [
+            "syrianprints-enabbaladi-449-homs-private-ovens"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talbiseh-household-dough-wood-oven-fee",
+      "title": "عجين البيوت وأجر الفرّان في تلبيسة",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "انتقال الرغيف بين البيت والفرن",
+      "scope": "الفترة السابقة لعموم تجهيز المخابز الآلية",
+      "summary": "يصف الكتاب كيف يصل العجين المقطع من البيوت إلى فرن يعمل بالحطب، وما يسدده أصحاب العجين مقابل الخَبز.",
+      "related": [
+        "homs-salam-bakery-workshop-and-window",
+        "talbiseh-saddi-bakery-modernisation-1989",
+        "talbiseh-kuttab-pupils-bread-gifts",
+        "talbiseh-bread-agents-neighbourhood-routine"
+      ],
+      "focus": "كيف عُيّنت أجرة الخَبز وعدد الأرغفة المستحقة في أفران تلبيسة؟",
+      "question": "talbiseh-household-dough-wood-oven-fee-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "preparation",
+          "title": "من يهيئ العجين؟",
+          "text": "يعطي الوصف الأسرة مهمة تجهيز العجين وتقسيمه، ويضع دخول الفرن في عهدة الفران. ويذكر الحطب والنباتات اليابسة وقودًا لبعض هذه الأفران.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-ovens-wood-and-modernisation"
+          ]
+        },
+        {
+          "id": "neighbours",
+          "title": "التنور في البيت أو لدى الجيران",
+          "text": "يذكر الكتاب أن بعض أهل البلدة استعانوا بأقرب جار يملك تنورًا. يتيح ذلك قراءة استعمال الفرن التجاري بجانب استعمال أدوات الخَبز المشتركة في الحي.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-ovens-wood-and-modernisation"
+          ]
+        },
+        {
+          "id": "fee",
+          "title": "الأجر النقدي وبعض الأرغفة",
+          "text": "يعرض المؤلفان أجرة صغيرة قد يصاحبها أخذ أرغفة. تُطلب شهادة مؤرخة أو قيد سعر لتعيين المقدار الذي ذكره أصحاب الأفران أو الزبائن.",
+          "grade": "unresolved",
+          "refs": [
+            "talbiseh-said-ovens-wood-and-modernisation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talbiseh-kuttab-pupils-bread-gifts",
+      "title": "الرغيف في أجر الكتّاب بتلبيسة",
+      "axis": "daily",
+      "also": [],
+      "period": "mandate",
+      "topic": "استعمال رغيف الخبز في معاملة تعليمية",
+      "scope": "الوصف المحلي للكتاتيب قبل انتشار التعليم النظامي",
+      "summary": "يضع الكتاب حمل رغيف يومي للتلميذ ضمن عرف تعليمي يجمع نقدًا ومنحًا عينية.",
+      "related": [
+        "talbiseh-household-dough-wood-oven-fee",
+        "homs-bab-hud-bread-ratl-memory"
+      ],
+      "focus": "هل حفظت إحدى روايات كتاتيب تلبيسة اسم شيخٍ بعينه ومقدار ما يتلقاه؟",
+      "question": "talbiseh-kuttab-pupils-bread-gifts-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "bread",
+          "title": "ما يحمله التلميذ",
+          "text": "يذكر المؤلفان أن الأولاد أحضروا معهم رغيفًا كل يوم. يرد ذلك في سياق وصف أجر شيخ الكتّاب وتعليم القراءة والحفظ.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-kuttab-bread-payment"
+          ]
+        },
+        {
+          "id": "term",
+          "title": "المنح العينية والمبلغ السنوي",
+          "text": "يفصل الوصف عدد الأرغفة بحسب أيام الحضور عن مبلغ صغير من الليرات يُذكر على السنة. يتطلب تعميم المقدارين على كتاتيب أخرى وثائق محلية موافقة.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-kuttab-bread-payment"
+          ]
+        },
+        {
+          "id": "time",
+          "title": "تقريب زمن العرف",
+          "text": "يقرب الكتاب زمن الممارسة من العقود الأولى إلى منتصف القرن العشرين. تُطلب شهادة تخص كتّابًا معلوم الموضع أو أسماء تلاميذ تعين حدود الزمن.",
+          "grade": "unresolved",
+          "refs": [
+            "talbiseh-said-kuttab-bread-payment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-banjakiya-holiday-river-outings",
+      "title": "السيران قرب البنجكية وتل النبي مندو",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "الزيارة العائلية عند منشأة مائية",
+      "scope": "مشهد العاصي في ريف القصير كما تصفه الصحافة المحلية",
+      "summary": "يذكر تقرير تل النبي مندو القعدات العائلية قرب النهر والطاحونة والقناطر في أيام العطلة.",
+      "related": [
+        "homs-banjakiya-nabi-mend-river-setting",
+        "homs-brazil-cafe-reading-coffee-memory"
+      ],
+      "focus": "ما أقرب موضع للجلسات العائلية بالنسبة إلى البنجكية والقناطر؟",
+      "question": "homs-banjakiya-holiday-river-outings-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "outing",
+          "title": "أيام الزيارة",
+          "text": "تربط الرواية المعاصرة الموضع بزيارة العائلات في العطل. وتورد اسم الطاحونة مع القناطر والتل في وصف الطريق والمنظر الذي يعرفه الزوار.",
+          "grade": "single",
+          "refs": [
+            "ouruba-nebi-mend-banjakiya-orontes"
+          ]
+        },
+        {
+          "id": "reference",
+          "title": "المبنى في ذاكرة الزيارة",
+          "text": "تُعين بطاقة الصور الطاحونة والقرية. وتستعمل الدراسة اسم الطاحونة معلمًا للزيارة، بينما يحدد دليل التشغيل متى أدت وظيفتها الأولى.",
+          "grade": "corroborated",
+          "refs": [
+            "syrmh-banjakiya-nabi-mend-catalogued-photo",
+            "ouruba-nebi-mend-banjakiya-orontes"
+          ]
+        },
+        {
+          "id": "season",
+          "title": "حدود الخبر عن العطلات",
+          "text": "يبقى اختيار الموسم وطريق الوصول ومكان الجلوس في ضوء شهادة صاحبه. ويمكن لصورة رحلة مؤرخة أن تعين الضفة ومقدار قربها من مبنى الطاحونة.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-nebi-mend-banjakiya-orontes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rawda-wednesday-evening-biqai",
+      "title": "أمسية الأربعاء في مقهى الروضة في ذكرى البقاعي",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "موعد أسبوعي للقاء",
+      "scope": "مقهى الروضة وملتقى الجندول في ذاكرة حمص",
+      "summary": "يسمّي البقاعي جلسات الأربعاء المسائية في الروضة ضمن ذكريات إجازة قضاها في حمص، ويذكر ملتقى الجندول في السياق نفسه.",
+      "related": [
+        "homs-rawda-cafe-saraya-quwatli",
+        "homs-farah-cafe-morning-afternoon"
+      ],
+      "focus": "في أي سنة قُيّدت جلسة الأربعاء في رحلة البقاعي؟",
+      "question": "homs-rawda-wednesday-evening-biqai-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "day",
+          "title": "جلسة مساء الأربعاء",
+          "text": "يعيّن صاحب الذكرى يوم الجلسة ووقتها باسم المقهى في مطلع المقال. يأتي المقهى في نص يوازن بين لقاءات المدينة ووقت القراءة والمراجعة.",
+          "grade": "single",
+          "refs": [
+            "jazirah-biqai-rawda-wednesday-evenings"
+          ]
+        },
+        {
+          "id": "places",
+          "title": "موضعان للقاء في ذاكرة واحدة",
+          "text": "يذكر المقال ملتقى الجندول والروضة. ويتيح وصف الروضة في شارع القوتلي قراءة مسار الزيارة من قرائن النص وأسماء المواضع.",
+          "grade": "corroborated",
+          "refs": [
+            "jazirah-biqai-rawda-wednesday-evenings",
+            "ouruba-rawda-cafe-homs-street"
+          ]
+        },
+        {
+          "id": "year",
+          "title": "سنة الجلسة وسنة نشر الذكرى",
+          "text": "يؤرخ النشر الصحفي سنة ٢٠٢٤، وترد الجلسة في استعادة سفر سابق. تعيين سنة الإجازة يحتاج كامل فصل الرحلة أو كتاب اليوميات الذي نُشر عنه النص.",
+          "grade": "unresolved",
+          "refs": [
+            "jazirah-biqai-rawda-wednesday-evenings"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-hakawati-audience-cafe-memory",
+      "title": "الحكواتي وأداء القصة في ذاكرة مجالس حمص",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "أثر الصوت والحركة في مجلس الحكاية",
+      "scope": "شهادات صحفية عن أداء الحاكي في الذاكرة المحلية",
+      "summary": "يصف تقرير العروبة الحاكي في حمص بوصفه مؤديًا يجمع السرد والصوت والحركة أمام الجالسين.",
+      "related": [
+        "homs-farah-cafe-theatre-published-memory",
+        "homs-ramadan-ibn-abimadi-tab-dak"
+      ],
+      "focus": "هل تُعرف شهادة مؤرخة تسمي راويًا ومقهى حمصيًا اجتمعا في أمسية محددة؟",
+      "question": "homs-hakawati-audience-cafe-memory-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "delivery",
+          "title": "عدة الراوي في الرواية المعاصرة",
+          "text": "ينسب التقرير إلى الحاكي استخدام النبرة وحركات اليد والإيماءة عند مخاطبة السامعين. تذكر المادة هذا الأداء في سياق الانتقال من القاص إلى الحكواتي.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-hakawati-public-memory"
+          ]
+        },
+        {
+          "id": "audience",
+          "title": "المجلس وأثر الجلوس",
+          "text": "تُقرأ صفة الجمهور عبر موضعه في المجلس والزمن الذي استعاد فيه الشاهد خبر الحكاية. يحتاج تعيين مكان حمصي بعينه إلى نص يسمّيه أو صورة للتجمع.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-homs-hakawati-public-memory"
+          ]
+        },
+        {
+          "id": "different-form",
+          "title": "الحكاية والعرض المسرحي",
+          "text": "توثق مادة الفرح أخبار مسرحيات ذات عناوين محددة. وتقابل الدراسة بينها وبين سرد الحكواتي لتعيين عمل الممثل وطريقة مشاركة الجالسين في كل شهادة.",
+          "grade": "corroborated",
+          "refs": [
+            "ouruba-homs-hakawati-public-memory",
+            "mawred-homs-seminars-cafes-1950s"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-art-cafe-union-garden-2009",
+      "title": "حديقة مقهى الفنون وروّادها في شارع عبد الحميد الدروبي سنة ٢٠٠٩",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "جلسة بجوار صالة العرض وتعليم الرسم",
+      "scope": "مقر فرع اتحاد الفنانين التشكيليين في حمص",
+      "summary": "يصف تقريران في ٢٠٠٩ عمل الحديقة مقهى يدخله فنانون وكتّاب وزوار، بجوار صالة العرض في المقر نفسه.",
+      "related": [
+        "aoun-droubi-homs-exhibitions-2022-2026",
+        "homs-farah-cafe-morning-afternoon"
+      ],
+      "focus": "هل تحفظ سجلات الفرع تاريخ بدء استعمال الحديقة مقهى وبرنامج اللقاءات؟",
+      "question": "homs-art-cafe-union-garden-2009-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "building",
+          "title": "الطابقان والحديقة",
+          "text": "تضع الروايتان صالة عرض في الطابق الأول ومكان تعليم الرسم في الثاني، وتعينان الحديقة موضعًا للجلوس. وتحدد الأخبار اسم شارع عبد الحميد الدروبي.",
+          "grade": "corroborated",
+          "refs": [
+            "alakhbar-homs-art-cafe-2009",
+            "zaman-homs-art-cafe-garden-2009"
+          ]
+        },
+        {
+          "id": "visitors",
+          "title": "من يجلس في المكان؟",
+          "text": "تصف الإفادات حضور رسامين وشعراء وصحافيين وزوار جاءوا مع معارفهم لرؤية الأعمال. يبقى وصف الرواد مرتبطًا بشهادات سنة النشر.",
+          "grade": "corroborated",
+          "refs": [
+            "alakhbar-homs-art-cafe-2009",
+            "zaman-homs-art-cafe-garden-2009"
+          ]
+        },
+        {
+          "id": "survey",
+          "title": "الاستعمال العام وحدود مقر الفرع",
+          "text": "يستفاد من التمييز بين الحديقة والصالة وموقع التعليم عند مراجعة صور المبنى. وتبقى مواعيد فتح كل قسم وتغيرها من مسائل سجل الفرع.",
+          "grade": "unresolved",
+          "refs": [
+            "alakhbar-homs-art-cafe-2009",
+            "zaman-homs-art-cafe-garden-2009"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talbiseh-bread-agents-neighbourhood-routine",
+      "title": "معتمدو توزيع الخبز وروتين الشراء في أحياء تلبيسة",
+      "axis": "daily",
+      "also": [],
+      "period": "modern",
+      "topic": "الشراء من الحي بعد إنشاء شبكة توزيع",
+      "scope": "ترجمة محلية عن لجنة تموين تلبيسة",
+      "summary": "تعرض ترجمة عبد الباسط عتّون إنشاء لجنة تموين وربط معظم أحياء تلبيسة بمعتمدين لتوزيع الخبز.",
+      "related": [
+        "talbiseh-household-dough-wood-oven-fee",
+        "homs-northern-countryside-bakery-licences-2020"
+      ],
+      "focus": "ما تاريخ أول قائمة منشورة لمعتمدي الخبز في تلبيسة؟",
+      "question": "talbiseh-bread-agents-neighbourhood-routine-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "points",
+          "title": "شبكة معتمدي الأحياء",
+          "text": "يعزو الكتاب تنظيم الوصول إلى الخبز للجنة محلية ومعتمدين في معظم أحياء البلدة. ويرد عدد يقارب خمسين في الترجمة بحسب زمن كتابة الخبر.",
+          "grade": "single",
+          "refs": [
+            "talbiseh-said-bread-supply-agent-network"
+          ]
+        },
+        {
+          "id": "households",
+          "title": "تغيّر وجهة شراء الرغيف",
+          "text": "يصف قسم الأفران حضور الأسرة إلى مكان الخَبز في أزمنة أسبق، بينما تشير الترجمة إلى نقاط توزيع أقرب للأحياء. يُبحث عن خرائط الأحياء ومواعيد توزيعها لمقابلة مسار الشراء.",
+          "grade": "corroborated",
+          "refs": [
+            "talbiseh-said-bread-supply-agent-network",
+            "talbiseh-said-ovens-wood-and-modernisation"
+          ]
+        },
+        {
+          "id": "time",
+          "title": "تاريخ قائمة المعتمدين",
+          "text": "تحتاج قراءة التغير عبر الأعوام إلى تاريخ إنشاء اللجنة وقائمة أسماء المعتمدين وعناوينهم، مع إبقاء العدد تقريبًا كما يورده الكتاب.",
+          "grade": "unresolved",
+          "refs": [
+            "talbiseh-said-bread-supply-agent-network"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bayada-automatic-bakery-september-2026",
+      "title": "افتتاح مخبز البياضة الآلي في أيلول ٢٠٢٦",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "عودة خدمة الخبز في حي البياضة",
+      "scope": "خبران عن افتتاح مخبز الحي في أيلول",
+      "summary": "يثبت خبر العروبة تاريخ ٢٩ أيلول للافتتاح، وتورد سانا طاقة معلنة قدرها ٥٫٥ أطنان يوميًا.",
+      "related": [
+        "homs-jub-jandali-bakery-reopening-2018",
+        "homs-alwalid-bakery-1969-service-record"
+      ],
+      "focus": "إلى أي نقاط بيع وصل إنتاج مخبز البياضة في شهره الأول؟",
+      "question": "homs-bayada-automatic-bakery-september-2026-evidence",
+      "batch": 8,
+      "edition": 26,
+      "sections": [
+        {
+          "id": "date",
+          "title": "افتتاح المخبز في نهاية أيلول",
+          "text": "تؤرخ العروبة الخبر في ٢٩ أيلول، وتربط الافتتاح بتهيئة خدمة حي البياضة والأحياء المجاورة. ويربطه خبر سانا بتجهيز مخبز آلي.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-bayada-automatic-bakery-opening",
+            "ouruba-bayada-bakery-september-29-2026"
+          ]
+        },
+        {
+          "id": "capacity",
+          "title": "الطاقة المعلنة في خبر الافتتاح",
+          "text": "تورد سانا وزنًا مقداره خمسة أطنان ونصف يوميًا. يُسجل في سياق الافتتاح، ويُطلب سجل الأيام الأولى لتعيين حجم الإنتاج الفعلي.",
+          "grade": "single",
+          "refs": [
+            "sana-bayada-automatic-bakery-opening"
+          ]
+        },
+        {
+          "id": "route",
+          "title": "مسار الخبز بعد خروجه من الفرن",
+          "text": "يذكر الخبر المحلي الأحياء المجاورة ضمن نطاق الإفادة. وتحتاج حدود التوزيع وعدد نقاط البيع إلى بيان مؤرخ من فرع المخابز.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-bayada-bakery-september-29-2026"
           ]
         }
       ]
@@ -29260,11 +30828,12 @@
       "title": "متى باشر حليم الأخرس منصبه في حمص وما القرار الذي يعيّن صفته كاملة؟",
       "period": "recent",
       "summary": "تثبت تغطيتان صفة حليم الأخرس في مديرية الاقتصاد، وتوضحان نوع البيانات التي كان يعرضها عن نشاطها.",
-      "next": "تُطلب قرارات التكليف والتسليم الرسمية مع حفظ كل تعداد في نطاقه وفترته.",
+      "next": "تُقابل التصريحات المنشورة في ٢٠٠٧ و٢٠١٦ و٢٠١٨ بقرارات التعيين وقيود المباشرة لتثبيت مدة العمل.",
       "status": "قيد التحقيق",
       "refs": [
         "economy2day-homs-halim-akhras-import-2016",
-        "ouruba-homs-halim-akhras-imports-and-sectors"
+        "ouruba-homs-halim-akhras-imports-and-sectors",
+        "zaman-halim-akhras-homs-imports-2007"
       ]
     },
     {
@@ -29338,11 +30907,13 @@
       "title": "هل يعيّن قرار الأوقاف اسم والد ممدوح الدروبي أو الفئة التي كان رديفًا عنها؟",
       "period": "modern",
       "summary": "يظهر ممدوح الدروبي في قائمة الردفاء، ويرد الاسم نفسه في خبر وفد حمصي سنة ١٩٦٠.",
-      "next": "يُطلب قرار الانتخاب الأصلي ومحضر مباشرته وأي سجل مهني يحمل الاسم الكامل.",
+      "next": "تُطلب وثيقة الانتداب أو قيد يحمل اسم الأب لتعيين صلة قيد الأوقاف بقيد غرفة التجارة والصناعة سنة ١٩٥٣ وخبر الوفد اللاحق.",
       "status": "قيد التحقيق",
       "refs": [
         "syrmh-homs-awqaf-council-1947-election",
-        "mardambey-homs-delegation-mamdouh-droubi"
+        "mardambey-homs-delegation-mamdouh-droubi",
+        "aco-arab-chambers-homs-delegate-list-1953",
+        "aco-arab-chambers-third-conference-title-1953"
       ]
     },
     {
@@ -29871,6 +31442,306 @@
         "reuters-akhras-hassia-sugar-output-sep2010",
         "manhom-hassia-middle-east-sugar-register"
       ]
+    },
+    {
+      "id": "homs-sour-cafe-east-wall-boundary-evidence",
+      "title": "أين تنتهي كتلة السور وتبدأ إضافات مبنى المقهى؟",
+      "period": "modern",
+      "summary": "يربط التقرير المقهى ببقايا الجزء الشرقي من السور ويصف اختلاف هيئة برجين في هذا القسم.",
+      "next": "يُطلب رفع معماري أو صور متصلة للواجهات، وتُقابل خريطة العقار برسم السور التاريخي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-sour-cafe-east-wall"
+      ]
+    },
+    {
+      "id": "mamdouh-droubi-damascus-chambers-congress-1953-evidence",
+      "title": "هل يسمّي سجل غرفة حمص والد ممدوح الدروبي ومهنته عند انتدابه؟",
+      "period": "modern",
+      "summary": "تضع ص ٦ من محاضر المؤتمر ممدوح الدروبي خامسًا تحت عنوان غرفة تجارة وصناعة حمص.",
+      "next": "تُطلب قيود الانتداب والعضوية وغرف التجارة المحلية، وتُراجع مداخلات المحضر للأسماء المسماة بالصفة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-arab-chambers-homs-delegate-list-1953",
+        "aco-arab-chambers-third-conference-title-1953",
+        "syrmh-homs-awqaf-council-1947-election",
+        "mardambey-homs-delegation-mamdouh-droubi"
+      ]
+    },
+    {
+      "id": "homs-halim-akhras-imports-october-2007-evidence",
+      "title": "ما أقدم قرار تعيين يعين تاريخ مباشرة حليم الأخرس عمله في المديرية؟",
+      "period": "modern",
+      "summary": "يسمي خبر ٣٠ تشرين الأول ٢٠٠٧ حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية ويصف نطاق الإجازات المحصاة حتى تاريخ النشر.",
+      "next": "تراجع قرارات وزارة الاقتصاد وسجل مديري الفرع، ويُقابل رقم الإجازات بمجاميع البيان السنوي.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-halim-akhras-homs-imports-2007",
+        "economy2day-homs-halim-akhras-import-2016"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-ghassan-sibai-early-homs-circle-evidence",
+      "title": "هل تسمي دعوة إلى معرض سنة ١٩٥٤ غياث الأخرس مشاركًا؟",
+      "period": "modern",
+      "summary": "تذكر مقالة عن غسان السباعي غياث الأخرس وأحمد درّات السباعي بين زملائه عند سرد بداياته الفنية.",
+      "next": "تُطلب مطبوعات معارض الخمسينيات والصفحات الفنية في صحافة حمص، وتُحفظ صيغة إسناد كل تاريخ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrian-book-ghassan-sibai-1954-akhras-circle",
+        "aljasrah-ghayath-akhras-homs-studios"
+      ]
+    },
+    {
+      "id": "aoun-droubi-homs-exhibitions-2022-2026-evidence",
+      "title": "ما الأعمال المؤرخة التي ترد في قائمة كل معرض؟",
+      "period": "recent",
+      "summary": "تسمّي العروبة عون الدروبي في صالة صبحي شعيب، وتسميه سانا في عرض بمقر مديرية ثقافة حمص.",
+      "next": "تُطلب دعوتا العرض وقائمتا الأعمال من الأرشيف الفني، ويُفصل زمن إنجاز اللوحة عن زمن عرضها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-aoun-droubi-subhi-shuaib-2022",
+        "sana-aoun-droubi-culture-directorate-2026"
+      ]
+    },
+    {
+      "id": "qatna-building-six-tannur-2411-evidence",
+      "title": "هل حفظت الحفرية بقايا قابلة للنسبة إلى استعمال التنور ٢٤١١؟",
+      "period": "ancient",
+      "summary": "يضع جدول البحث التنور ٢٤١١ داخل غرفة من مبنى، ويربط تعيين طبقته بخزف من القرن الخامس عشر قبل الميلاد.",
+      "next": "تراجع دفاتر القطاع K ورسوم المبنى السادس ووصف عينات نباتية تربطها الحفرية بالغرفة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gji-qatna-thermally-altered-structures-2006"
+      ]
+    },
+    {
+      "id": "qatna-granary-heated-wall-3215-evidence",
+      "title": "ما الدليل الطبقي على تفسير النار في مخزن الحبوب بالقطاع H؟",
+      "period": "ancient",
+      "summary": "تأتي العينة ٣٢١٥ من حصى جيرية في جدار مخزن حبوب تعرّض للنار. ويضع البحث نتائجها ضمن العينات المتشتتة.",
+      "next": "يُطلب وصف السياق ٣٢١٥ وخريطة المخزن وما رافق الجدار من آثار احتراق أو مواد مخزنة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "gji-qatna-thermally-altered-structures-2006",
+        "unive-qatna-operation-j-stratigraphy-2007"
+      ]
+    },
+    {
+      "id": "homs-sabaa-mill-entrance-inscription-864-evidence",
+      "title": "ما العبارة الكاملة للنقش، وأي جزء من العمل يؤرّخه؟",
+      "period": "medieval",
+      "summary": "تنسب دراسة الطاحونة ٨٦٤هـ إلى نقش عند المدخل، وتصف استمرار الشكل الخارجي البازلتي مع إضافات لاحقة.",
+      "next": "تُقابل قراءة الباحثين بصورة عالية الوضوح للمدخل، ويعاين موقع الحجر بالنسبة إلى البناء.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "study-sabaa-orontes-mill-inscription-864",
+        "damascus-journal-hydraulic-mills-morphology"
+      ]
+    },
+    {
+      "id": "homs-hammam-cafe-basalt-arch-door-evidence",
+      "title": "أي وثيقة تعيّن تاريخ القنطرة أو بدء استعمال المبنى مقهى؟",
+      "period": "mandate",
+      "summary": "تضع بطاقة تاريخية القهوة في حي بني السباعي، وتصف الصحافة قنطرتها الداخلية وبابها الغربي والحجر الأسود.",
+      "next": "يُطلب تسجيل الأثر أو قيد العقار وصورة للداخل تظهر صلة القنطرة بواجهة الباب.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaman-homs-hammam-cafe-arcade",
+        "syrmh-homs-hammam-cafe-sibai-quarter"
+      ]
+    },
+    {
+      "id": "homs-sabaa-mill-water-inlet-questions-evidence",
+      "title": "هل بقي مسار قابل للمعاينة بين مأخذ النهر وغرفة التشغيل ومخرج الماء؟",
+      "period": "medieval",
+      "summary": "تسمّي الدراسة موضع طاحونة السبعة على العاصي، ويتيح بحث عمارة الطواحين تحديد أجزاء المسار التي تحتاج إلى معاينة.",
+      "next": "تُطلب صورة توثيقية متناظرة للضفتين ومقطع رفع معماري يبين المأخذ والمخرج.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "study-sabaa-orontes-mill-inscription-864",
+        "damascus-journal-hydraulic-mills-morphology"
+      ]
+    },
+    {
+      "id": "homs-banjakiya-nabi-mend-river-setting-evidence",
+      "title": "ما الفرق المكاني بين قناطر العبور وأجزاء جرّ الماء إلى الرحى؟",
+      "period": "modern",
+      "summary": "تلتقي بطاقة الصورة وخبر التل على تعيين البنجكية قرب تل النبي مندو. وترد القناطر في وصف المشهد النهري.",
+      "next": "تُقابل صورة أرشيف النادي بمخطط الجسر ومجرى العاصي عند التل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrmh-banjakiya-nabi-mend-catalogued-photo",
+        "ouruba-nebi-mend-banjakiya-orontes",
+        "zaharawi-orontes-banjakiya-umm-raghif-report"
+      ]
+    },
+    {
+      "id": "homs-umm-raghif-mill-upper-orontes-identification-evidence",
+      "title": "أين تضع خريطة عقارية أو بطاقة تسجيل طاحونة أم الرغيف على العاصي؟",
+      "period": "modern",
+      "summary": "يسمي خبر قديم أم الرغيف والبنجكية معًا، ويتيح وصف الطواحين في أزمنة أخرى البحث عن معالم التشغيل والتوقف.",
+      "next": "يُبحث عن صور تعيّن موضعها واسمها، وتقابل ببطاقة الضفة وحدود الأراضي القريبة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "zaharawi-orontes-banjakiya-umm-raghif-report",
+        "ouruba-homs-orontes-mills-traditional-work",
+        "damascus-journal-hydraulic-mills-morphology"
+      ]
+    },
+    {
+      "id": "talbiseh-nawaz-petroleum-mill-1949-evidence",
+      "title": "هل تحمل رخصة طاحونة النواز تاريخ مباشرتها العمل ومقدار الطحن؟",
+      "period": "modern",
+      "summary": "يؤرخ الكتاب المحلي طاحونة سليم ضاهر الخطيب المعروفة بالنواز إلى أوائل ١٩٤٩، ويذكر الغنطو مقصدًا للطحن في مرحلة سابقة.",
+      "next": "يُطلب سجل الرخص المحلية ووثيقة عن طاحونة الغنطو لتأريخ الحركة بين الموضعين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "talbiseh-said-salim-nawaz-grain-mill",
+        "talbiseh-said-ovens-wood-and-modernisation"
+      ]
+    },
+    {
+      "id": "homs-two-chambers-congress-delegates-1953-evidence",
+      "title": "هل تظهر أسماء مندوبي حمص في مداخلات جلسات المؤتمر؟",
+      "period": "modern",
+      "summary": "تعطي صفحة المندوبين عنوانين متتابعين لحمص، وفيها خمسة عن التجارة والصناعة واثنان عن الزراعة.",
+      "next": "تراجع محاضر الجلسات ومحاضر انتداب الغرفتين بحثًا عن أسماء مطابقة للصفحة السادسة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-arab-chambers-homs-delegate-list-1953",
+        "aco-arab-chambers-third-conference-title-1953"
+      ]
+    },
+    {
+      "id": "talbiseh-saddi-bakery-modernisation-1989-evidence",
+      "title": "هل حفظ سجل فرن الصدّي بيانات الخطّ الذي أضيف سنة ١٩٨٩؟",
+      "period": "modern",
+      "summary": "يذكر الكتاب أن فرن شحود الفنجان الملقب بالصدّي حُدّث في ١٩٨٩، ويضعه في شارع الكرامة ضمن قائمة أفران المدينة.",
+      "next": "تُراجع رخصة الفرن وملف آلاته وتُقابل الأسماء ومواقعها قبل التحديث وبعده.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "talbiseh-said-ovens-wood-and-modernisation",
+        "talbiseh-said-salim-nawaz-grain-mill"
+      ]
+    },
+    {
+      "id": "homs-industry-origin-certificates-circular-56-2017-evidence",
+      "title": "كيف تُقابل القائمة مع محضر انتخاب مجلس الغرفة للفترة نفسها؟",
+      "period": "recent",
+      "summary": "يظهر اسم محمد لبيب الإخوان رئيسًا لمجلس إدارة غرفة صناعة حمص في أول صف من المرفق، ويؤرخ منشور الإحالة سياق تبادله بين الجهات.",
+      "next": "تراجع النسخة المحلية من محضر المجلس وسجل التفويضات. يُكتفى بنشر وصف الصفات والأسماء ومواقع قراءتها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "egypt-customs-homs-industry-letter-2017",
+        "economy2day-homs-halim-akhras-import-2016",
+        "egypt-customs-circular-56-2017-cover"
+      ]
+    },
+    {
+      "id": "homs-northern-countryside-bakery-licences-2020-evidence",
+      "title": "ما الأفران التي يشملها الخبر، ومتى أعيدت إليها رخص العمل؟",
+      "period": "recent",
+      "summary": "يصف التحقيق توقف أفران خاصة في قرى من ريف حمص الشمالي عند تعذر تجديد رخص العمل، ويسجل أثر ذلك على المشترين.",
+      "next": "تقابل شهادات التقرير بسجل متاح علنًا لرخص الأفران في المناطق المسماة وتواريخ التجديد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "syrianprints-enabbaladi-449-homs-private-ovens"
+      ]
+    },
+    {
+      "id": "talbiseh-household-dough-wood-oven-fee-evidence",
+      "title": "كيف عُيّنت أجرة الخَبز وعدد الأرغفة المستحقة في أفران تلبيسة؟",
+      "period": "modern",
+      "summary": "يصف الكتاب كيف يصل العجين المقطع من البيوت إلى فرن يعمل بالحطب، وما يسدده أصحاب العجين مقابل الخَبز.",
+      "next": "تُقابل رواية الكتاب بشهادات مأذونة ومؤرخة من الأفران القديمة وعائلات الزبائن.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "talbiseh-said-ovens-wood-and-modernisation"
+      ]
+    },
+    {
+      "id": "talbiseh-kuttab-pupils-bread-gifts-evidence",
+      "title": "هل حفظت إحدى روايات كتاتيب تلبيسة اسم شيخٍ بعينه ومقدار ما يتلقاه؟",
+      "period": "mandate",
+      "summary": "يضع الكتاب حمل رغيف يومي للتلميذ ضمن عرف تعليمي يجمع نقدًا ومنحًا عينية.",
+      "next": "تُقارن تراجم الشيوخ في الكتاب بما يرد من روايات عائلية أو دفتر تعليم محفوظ.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "talbiseh-said-kuttab-bread-payment"
+      ]
+    },
+    {
+      "id": "homs-banjakiya-holiday-river-outings-evidence",
+      "title": "ما أقرب موضع للجلسات العائلية بالنسبة إلى البنجكية والقناطر؟",
+      "period": "recent",
+      "summary": "يذكر تقرير تل النبي مندو القعدات العائلية قرب النهر والطاحونة والقناطر في أيام العطلة.",
+      "next": "تُقابل شهادة زيارة مأذون بها وصورة مؤرخة بأطلس مواضع النهر حول التل.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-nebi-mend-banjakiya-orontes",
+        "syrmh-banjakiya-nabi-mend-catalogued-photo"
+      ]
+    },
+    {
+      "id": "homs-rawda-wednesday-evening-biqai-evidence",
+      "title": "في أي سنة قُيّدت جلسة الأربعاء في رحلة البقاعي؟",
+      "period": "modern",
+      "summary": "يسمّي البقاعي جلسات الأربعاء المسائية في الروضة ضمن ذكريات إجازة قضاها في حمص، ويذكر ملتقى الجندول في السياق نفسه.",
+      "next": "تُقابل بداية الرحلة بترتيب فصولها وأي إعلان معاصر يثبت موعد اللقاء أو اسم الجهة المنظمة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jazirah-biqai-rawda-wednesday-evenings",
+        "ouruba-rawda-cafe-homs-street"
+      ]
+    },
+    {
+      "id": "homs-hakawati-audience-cafe-memory-evidence",
+      "title": "هل تُعرف شهادة مؤرخة تسمي راويًا ومقهى حمصيًا اجتمعا في أمسية محددة؟",
+      "period": "recent",
+      "summary": "يصف تقرير العروبة الحاكي في حمص بوصفه مؤديًا يجمع السرد والصوت والحركة أمام الجالسين.",
+      "next": "تُطلب مادة إذاعية أو صحفية أو رواية مأذونة تُعين الراوي والمجلس والوقت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-hakawati-public-memory",
+        "mawred-homs-seminars-cafes-1950s"
+      ]
+    },
+    {
+      "id": "homs-art-cafe-union-garden-2009-evidence",
+      "title": "هل تحفظ سجلات الفرع تاريخ بدء استعمال الحديقة مقهى وبرنامج اللقاءات؟",
+      "period": "modern",
+      "summary": "يصف تقريران في ٢٠٠٩ عمل الحديقة مقهى يدخله فنانون وكتّاب وزوار، بجوار صالة العرض في المقر نفسه.",
+      "next": "تُقابل تقارير ٢٠٠٩ برخصة المقهى أو برنامج نشاطات الفرع وصور الواجهة المؤرخة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "alakhbar-homs-art-cafe-2009",
+        "zaman-homs-art-cafe-garden-2009"
+      ]
+    },
+    {
+      "id": "talbiseh-bread-agents-neighbourhood-routine-evidence",
+      "title": "ما تاريخ أول قائمة منشورة لمعتمدي الخبز في تلبيسة؟",
+      "period": "modern",
+      "summary": "تعرض ترجمة عبد الباسط عتّون إنشاء لجنة تموين وربط معظم أحياء تلبيسة بمعتمدين لتوزيع الخبز.",
+      "next": "تُطلب قوائم التوزيع المؤرخة ومحضر بدء عمل اللجنة التموينية المشار إليها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "talbiseh-said-bread-supply-agent-network",
+        "talbiseh-said-ovens-wood-and-modernisation"
+      ]
+    },
+    {
+      "id": "homs-bayada-automatic-bakery-september-2026-evidence",
+      "title": "إلى أي نقاط بيع وصل إنتاج مخبز البياضة في شهره الأول؟",
+      "period": "recent",
+      "summary": "يثبت خبر العروبة تاريخ ٢٩ أيلول للافتتاح، وتورد سانا طاقة معلنة قدرها ٥٫٥ أطنان يوميًا.",
+      "next": "تقابل سجلات إنتاج الفرن بقائمة المعتمدين وبالأحياء المذكورة في خبر الافتتاح.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-bayada-automatic-bakery-opening",
+        "ouruba-bayada-bakery-september-29-2026"
+      ]
     }
   ],
   "releases": [
@@ -29998,6 +31869,11 @@
       "edition": 25,
       "count": 25,
       "notes": "بدأت دفعة المقهى والفرن في أخبار حمص. أضيفت إحالات يوميات المكّي وأخبار المقهى والخبز من العهد العثماني إلى القرن الحادي والعشرين، ووثقت دراستا الدروبي والأخرس بطبعة منتسبة وتقرير تشغيل مؤرخ."
+    },
+    {
+      "edition": 26,
+      "count": 25,
+      "notes": "اكتملت دفعة المقهى والفرن بخمسين دراسة. قوبلت شواهد الطواحين والأفران ومقاهي حمص، وأضيف محضر وفد ممدوح الدروبي في مؤتمر دمشق ومواد موثقة عن عون الدروبي وغياث الأخرس وحليم الأخرس."
     }
   ]
 }

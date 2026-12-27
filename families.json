@@ -391,6 +391,18 @@
         "kind": "record",
         "source": "cinii-fanon-droubi-atassi-1963",
         "info": "تسمي بطاقة نسخة معذبو الأرض سامي الدروبي وجمال الأتاسي مترجمين في طبعة بيروت سنة ١٩٦٣، وتبحث هاردنغ سياق عملهما المشترك."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "aco-arab-chambers-homs-delegate-list-1953",
+        "info": "تُثبت ص ٦ المصوّرة أن ممدوح الدروبي خامس مندوبي غرفة تجارة وصناعة حمص إلى مؤتمر دمشق المنعقد في ٧–١٠ أيار ١٩٥٣."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "ouruba-aoun-droubi-subhi-shuaib-2022",
+        "info": "وثقت العروبة معرض عون الدروبي في صالة صبحي شعيب سنة ٢٠٢٢، وسجلت سانا معرضًا له في مديرية ثقافة حمص في ٢٠٢٦."
       }
     ],
     "articles": [
@@ -436,7 +448,9 @@
       "homs-said-tahir-droubi-teachers-union",
       "homs-hama-trade-industry-decrees-1935",
       "homs-mamdouh-droubi-awqaf-1947",
-      "sami-droubi-jamal-atassi-fanon-1963"
+      "sami-droubi-jamal-atassi-fanon-1963",
+      "mamdouh-droubi-damascus-chambers-congress-1953",
+      "aoun-droubi-homs-exhibitions-2022-2026"
     ],
     "see": []
   },
@@ -683,6 +697,18 @@
         "kind": "record",
         "source": "alkhaleej-reuters-akhras-sugar-feb2010",
         "info": "يسمي خبران طريف الأخرس رئيسًا للمجموعة في إعلان متوقع للتشغيل في شباط ٢٠١٠ وفي تصريح بدء الإنتاج في أيلول من العام نفسه."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "zaman-halim-akhras-homs-imports-2007",
+        "info": "يسمي خبر ٣٠ تشرين الأول ٢٠٠٧ حليم الأخرس مديرًا للاقتصاد والتجارة الخارجية في حمص، وتظهر الصفة لاحقًا في خبر صادرات سنة ٢٠١٦."
+      },
+      {
+        "kind": "record",
+        "place": "homs",
+        "source": "syrian-book-ghassan-sibai-1954-akhras-circle",
+        "info": "تذكر مقالة ابتسام عيسى غياث الأخرس في زمالة غسان السباعي. تضع الفقرة سنة ١٩٥٤ عند معرض السباعي الجماعي الأول."
       }
     ],
     "articles": [
@@ -716,7 +742,9 @@
       "homs-raghib-municipal-name-1891-and-1900",
       "homs-mayoral-office-march-april-1954",
       "homs-halim-akhras-import-licensing",
-      "tarif-akhras-hassia-sugar-refinery-2010"
+      "tarif-akhras-hassia-sugar-refinery-2010",
+      "homs-halim-akhras-imports-october-2007",
+      "ghayath-akhras-ghassan-sibai-early-homs-circle"
     ],
     "see": []
   }

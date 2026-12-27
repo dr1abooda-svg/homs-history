@@ -1749,5 +1749,79 @@
     ],
     "article": "homs-jub-jandali-bakery-reopening-2018",
     "question": "homs-jub-jandali-bakery-reopening-2018-evidence"
+  },
+  {
+    "id": "damascus-arab-chambers-congress-1953-homs",
+    "title": "انعقاد المؤتمر الثالث لاتحاد الغرف العربية وتمثيل حمص",
+    "date": "٧ أيار ١٩٥٣",
+    "iso": "1953-05-07",
+    "sort": 1953,
+    "precision": "day",
+    "period": "modern",
+    "axis": "people",
+    "topic": "قيد أصلي في قائمة مندوبي الغرف",
+    "description": "تؤرخ صفحة العنوان بدء المؤتمر في السابع من أيار. وتثبت قائمة المندوبين تمثيل غرفتي حمص وورود ممدوح الدروبي بين مندوبي غرفة التجارة والصناعة.",
+    "source": "aco-arab-chambers-homs-delegate-list-1953",
+    "where": "دمشق",
+    "places": [],
+    "article": "mamdouh-droubi-damascus-chambers-congress-1953",
+    "question": "mamdouh-droubi-damascus-chambers-congress-1953-evidence"
+  },
+  {
+    "id": "homs-halim-akhras-imports-report-2007",
+    "title": "نشر تصريح حليم الأخرس عن إجازات الاستيراد",
+    "date": "٣٠ تشرين الأول ٢٠٠٧",
+    "iso": "2007-10-30",
+    "sort": 2007,
+    "precision": "day",
+    "period": "modern",
+    "axis": "people",
+    "topic": "قيد مهني يسبق الأخبار اللاحقة",
+    "description": "يورد الخبر الصفة المؤسسية لحليم الأخرس ويصف مجالات الإجازات الصادرة منذ بداية العام.",
+    "source": "zaman-halim-akhras-homs-imports-2007",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-halim-akhras-imports-october-2007",
+    "question": "homs-halim-akhras-imports-october-2007-evidence"
+  },
+  {
+    "id": "homs-aoun-droubi-subhi-shuaib-exhibition-2022",
+    "title": "عرض عون الدروبي في صالة صبحي شعيب",
+    "date": "٢٠٢٢",
+    "iso": "2022",
+    "sort": 2022,
+    "precision": "year",
+    "period": "recent",
+    "axis": "people",
+    "topic": "مسار عرض فني في موضعين حمصيين",
+    "description": "تسجل العروبة عرض سبع وعشرين لوحة للفنان في صالة صبحي شعيب.",
+    "source": "ouruba-aoun-droubi-subhi-shuaib-2022",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "aoun-droubi-homs-exhibitions-2022-2026",
+    "question": "aoun-droubi-homs-exhibitions-2022-2026-evidence"
+  },
+  {
+    "id": "homs-bayada-bakery-inauguration-2026",
+    "title": "افتتاح مخبز حي البياضة الآلي",
+    "date": "٢٩ أيلول ٢٠٢٦",
+    "iso": "2026-09-29",
+    "sort": 2026,
+    "precision": "day",
+    "period": "recent",
+    "axis": "services",
+    "topic": "عودة خدمة الخبز في حي البياضة",
+    "description": "يسجل الخبر المحلي افتتاح المخبز الآلي بعد التأهيل. تُطلب بيانات الإنتاج الفعلي لتوثيق الشهر الأول من الخدمة.",
+    "source": "ouruba-bayada-bakery-september-29-2026",
+    "where": "حي البياضة في حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-bayada-automatic-bakery-september-2026",
+    "question": "homs-bayada-automatic-bakery-september-2026-evidence"
   }
 ]

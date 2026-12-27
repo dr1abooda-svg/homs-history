@@ -1064,7 +1064,10 @@
       "homs-waer-orchard-crossing-zor-al-kharab",
       "upper-orontes-quaternary-terrace-staircase",
       "qattina-seasonal-lake-shore-measurements",
-      "upper-orontes-shared-water-accounting-1994-1997"
+      "upper-orontes-shared-water-accounting-1994-1997",
+      "homs-sabaa-mill-entrance-inscription-864",
+      "homs-sabaa-mill-water-inlet-questions",
+      "homs-umm-raghif-mill-upper-orontes-identification"
     ],
     "sources": [
       "yaqut-homs",
@@ -1100,7 +1103,10 @@
       "bridgland-upper-orontes-terrace-survey-2003",
       "kba-qattina-seasonal-reported-area",
       "escwa-bgr-orontes-shared-water-1994-annex",
-      "un-escwa-orontes-regional-cooperation-2021"
+      "un-escwa-orontes-regional-cooperation-2021",
+      "study-sabaa-orontes-mill-inscription-864",
+      "damascus-journal-hydraulic-mills-morphology",
+      "zaharawi-orontes-banjakiya-umm-raghif-report"
     ],
     "questions": [
       "orontes-channels",
@@ -1123,7 +1129,10 @@
       "homs-waer-orchard-crossing-zor-al-kharab-evidence",
       "upper-orontes-quaternary-terrace-staircase-evidence",
       "qattina-seasonal-lake-shore-measurements-evidence",
-      "upper-orontes-shared-water-accounting-1994-1997-evidence"
+      "upper-orontes-shared-water-accounting-1994-1997-evidence",
+      "homs-sabaa-mill-entrance-inscription-864-evidence",
+      "homs-sabaa-mill-water-inlet-questions-evidence",
+      "homs-umm-raghif-mill-upper-orontes-identification-evidence"
     ],
     "area": "unknown",
     "precision": "موضع تاريخي يحتاج إلى تعيين مستقلّ"
@@ -1645,19 +1654,25 @@
       "nebi-mend-bell-route",
       "nebi-mend-excavation-sectors",
       "qadesh-louvre-cylinder-seal",
-      "nebi-mend-plant-samples"
+      "nebi-mend-plant-samples",
+      "homs-banjakiya-nabi-mend-river-setting",
+      "homs-banjakiya-holiday-river-outings"
     ],
     "sources": [
       "oxford-nebi-mend-project",
       "louvre-qadesh-seal-22492",
       "bell-qadesh-route-1905",
-      "bell-droubi-autograph"
+      "bell-droubi-autograph",
+      "syrmh-banjakiya-nabi-mend-catalogued-photo",
+      "ouruba-nebi-mend-banjakiya-orontes"
     ],
     "questions": [
       "nebi-mend-estate-boundaries",
       "nebi-mend-early-sectors",
       "qadesh-seal-finds-inventory",
-      "nebi-mend-plant-context"
+      "nebi-mend-plant-context",
+      "homs-banjakiya-nabi-mend-river-setting-evidence",
+      "homs-banjakiya-holiday-river-outings-evidence"
     ]
   },
   {
@@ -1969,7 +1984,8 @@
       "homs-quwatli-street-1959-urban-axis",
       "homs-rawda-cafe-saraya-quwatli",
       "homs-farah-cafe-rear-plaque",
-      "homs-brazil-cafe-reading-coffee-memory"
+      "homs-brazil-cafe-reading-coffee-memory",
+      "homs-rawda-wednesday-evening-biqai"
     ],
     "sources": [
       "syrianhistory-quwatli-homs-photo-1959",
@@ -1977,13 +1993,15 @@
       "oxford-peter-clark-homs-postcards",
       "ouruba-rawda-cafe-homs-street",
       "zaman-farah-back-facade-plaque",
-      "syria-tv-sawah-feryal-toledo-cafes"
+      "syria-tv-sawah-feryal-toledo-cafes",
+      "jazirah-biqai-rawda-wednesday-evenings"
     ],
     "questions": [
       "homs-quwatli-street-1959-urban-axis-evidence",
       "homs-rawda-cafe-saraya-quwatli-evidence",
       "homs-farah-cafe-rear-plaque-evidence",
-      "homs-brazil-cafe-reading-coffee-memory-evidence"
+      "homs-brazil-cafe-reading-coffee-memory-evidence",
+      "homs-rawda-wednesday-evening-biqai-evidence"
     ],
     "area": "city",
     "lat": null,
@@ -3115,16 +3133,19 @@
     "lon": null,
     "articles": [
       "homs-qusayr-subdistrict-1308-to-1950",
-      "homs-rural-census-1950-village-total"
+      "homs-rural-census-1950-village-total",
+      "homs-umm-raghif-mill-upper-orontes-identification"
     ],
     "sources": [
       "isam-homs-agriculture-post-and-subdistricts-1308",
       "isam-homs-land-and-qusayr-register-salname-1312",
-      "syrmh-homs-villages-1950-census-tables"
+      "syrmh-homs-villages-1950-census-tables",
+      "zaharawi-orontes-banjakiya-umm-raghif-report"
     ],
     "questions": [
       "homs-qusayr-subdistrict-1308-to-1950-evidence",
-      "homs-rural-census-1950-village-total-evidence"
+      "homs-rural-census-1950-village-total-evidence",
+      "homs-umm-raghif-mill-upper-orontes-identification-evidence"
     ]
   },
   {
@@ -3264,6 +3285,84 @@
     "questions": [
       "homs-jusiya-qinnasrin-in-muqaddasi-and-yaqubi-evidence",
       "homs-jund-southern-entry-jusiya-qara-evidence"
+    ]
+  },
+  {
+    "id": "qatna-tell-mishrifeh-bread-structures",
+    "name": "التنور ومخزن الحبوب في تل المشرفة",
+    "aliases": [],
+    "kind": "مواضع حفرية",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يقع التنور ٢٤١١ في القطاع K، وتأتي عينة جدار مخزن الحبوب من القطاع H.",
+    "precision": "تحديد بالقطاع والغرفة بحسب تقرير الحفر. يتطلب الرسم الدقيق خريطة القطاعات.",
+    "articles": [
+      "qatna-building-six-tannur-2411",
+      "qatna-granary-heated-wall-3215"
+    ],
+    "sources": [
+      "gji-qatna-thermally-altered-structures-2006",
+      "unive-qatna-operation-j-stratigraphy-2007"
+    ],
+    "questions": [
+      "qatna-building-six-tannur-2411-evidence",
+      "qatna-granary-heated-wall-3215-evidence"
+    ]
+  },
+  {
+    "id": "homs-talbiseh-bread-and-mills",
+    "name": "أفران وطواحين تلبيسة",
+    "aliases": [],
+    "kind": "مواضع معيشية في بلدة",
+    "area": "near",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يصف الكتاب طاحونة النواز وفرن الصدّي وأحياء التوزيع في تلبيسة.",
+    "precision": "تعيين عام على مستوى البلدة ومواقع وصفية في الكتاب. تُطلب خرائط موثقة قبل وضع نقاط للأبنية.",
+    "articles": [
+      "talbiseh-nawaz-petroleum-mill-1949",
+      "talbiseh-saddi-bakery-modernisation-1989",
+      "talbiseh-bread-agents-neighbourhood-routine",
+      "talbiseh-household-dough-wood-oven-fee",
+      "talbiseh-kuttab-pupils-bread-gifts"
+    ],
+    "sources": [
+      "talbiseh-said-salim-nawaz-grain-mill",
+      "talbiseh-said-ovens-wood-and-modernisation",
+      "talbiseh-said-bread-supply-agent-network",
+      "talbiseh-said-kuttab-bread-payment"
+    ],
+    "questions": [
+      "talbiseh-nawaz-petroleum-mill-1949-evidence",
+      "talbiseh-saddi-bakery-modernisation-1989-evidence",
+      "talbiseh-bread-agents-neighbourhood-routine-evidence",
+      "talbiseh-household-dough-wood-oven-fee-evidence",
+      "talbiseh-kuttab-pupils-bread-gifts-evidence"
+    ]
+  },
+  {
+    "id": "homs-bayada-bakery-neighborhood",
+    "name": "مخبز البياضة في حي البياضة",
+    "aliases": [],
+    "kind": "مخبز آلي",
+    "area": "city",
+    "lat": null,
+    "lon": null,
+    "reference": null,
+    "description": "يعيّن خبرا الافتتاح اسم الحي وخدمة الأحياء المجاورة.",
+    "precision": "تحديد وصفي على مستوى الحي. عنوان العقار يُطلب من سجل المخبز.",
+    "articles": [
+      "homs-bayada-automatic-bakery-september-2026"
+    ],
+    "sources": [
+      "sana-bayada-automatic-bakery-opening",
+      "ouruba-bayada-bakery-september-29-2026"
+    ],
+    "questions": [
+      "homs-bayada-automatic-bakery-september-2026-evidence"
     ]
   }
 ]

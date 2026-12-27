@@ -1222,7 +1222,8 @@
       "atassi-ghayath-akhras-group-of-ten-dates",
       "artsyria-ghayath-akhras-visual-arts-workshop",
       "alwatan-ghayath-akhras-visual-arts-interview-2016",
-      "atassi-syrian-art-education-ghayath-faculty-context"
+      "atassi-syrian-art-education-ghayath-faculty-context",
+      "syrian-book-ghassan-sibai-1954-akhras-circle"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1234,7 +1235,8 @@
       "ghayath-akhras-group-of-ten-dates",
       "ghayath-akhras-mouna-ostiwani-siwann-gallery",
       "ghayath-akhras-national-visual-arts-center",
-      "ghayath-akhras-cairo-and-return-to-art-faculty"
+      "ghayath-akhras-cairo-and-return-to-art-faculty",
+      "ghayath-akhras-ghassan-sibai-early-homs-circle"
     ],
     "places": [
       "homs",
@@ -1637,12 +1639,16 @@
     "relation": "تثبت التغطية الصفة الوظيفية وقت التصريح. تُطلب قرارات التكليف لتثبيت مدته.",
     "refs": [
       "economy2day-homs-halim-akhras-import-2016",
-      "ouruba-homs-halim-akhras-imports-and-sectors"
+      "ouruba-homs-halim-akhras-imports-and-sectors",
+      "zaman-halim-akhras-homs-imports-2007"
     ],
     "articles": [
-      "homs-halim-akhras-import-licensing"
+      "homs-halim-akhras-import-licensing",
+      "homs-halim-akhras-imports-october-2007"
     ],
-    "events": [],
+    "events": [
+      "homs-halim-akhras-imports-report-2007"
+    ],
     "places": [
       "homs"
     ],
@@ -1654,21 +1660,26 @@
     "name": "ممدوح الدروبي",
     "aliases": [],
     "period": "modern",
-    "summary": "تذكره قراءة قرار سنة ١٩٤٧ في ردَفاء مجلس الأوقاف، ويظهر اسمه في خبر وفد آخر من حمص سنة ١٩٦٠.",
-    "relation": "تبقى الفئة التي ردَف عنها والاسم الأبوي ومطابقة القيدين في سجل مؤرّخ مسائل مفتوحة.",
+    "summary": "تسميه قراءة قرار الأوقاف سنة ١٩٤٧ بين الردفاء، وتسميه صورة محضر مؤتمر دمشق سنة ١٩٥٣ مندوِبًا عن غرفة تجارة وصناعة حمص.",
+    "relation": "تبقى مطابقة الاسم في خبر وفد حمص المعاد نشره سنة ١٩٦٠ وتعيين الاسم الأبوي والمهنة في سجل مؤرخ موضعَي تحقيق.",
     "places": [
       "homs"
     ],
     "refs": [
       "syrmh-homs-awqaf-council-1947-election",
-      "mardambey-homs-delegation-mamdouh-droubi"
+      "mardambey-homs-delegation-mamdouh-droubi",
+      "aco-arab-chambers-third-conference-title-1953",
+      "aco-arab-chambers-homs-delegate-list-1953"
     ],
     "articles": [
       "homs-mamdouh-droubi-awqaf-1947",
-      "homs-awqaf-council-1947-representation"
+      "homs-awqaf-council-1947-representation",
+      "mamdouh-droubi-damascus-chambers-congress-1953",
+      "homs-two-chambers-congress-delegates-1953"
     ],
     "events": [
-      "homs-awqaf-election-confirmation-1947"
+      "homs-awqaf-election-confirmation-1947",
+      "damascus-arab-chambers-congress-1953-homs"
     ],
     "links": []
   },
@@ -1695,6 +1706,32 @@
       "hassia-middle-east-sugar-output-sep-2010"
     ],
     "places": [],
+    "links": []
+  },
+  {
+    "id": "aoun-droubi-painter",
+    "type": "شخص",
+    "name": "عون الدروبي",
+    "aliases": [
+      "عون دروبي",
+      "Aoun Aldroubi"
+    ],
+    "period": "recent",
+    "summary": "فنان تشكيلي وثقت الصحافة عرضين فرديين له في صالة صبحي شعيب وفي مديرية ثقافة حمص.",
+    "relation": "يعين الملف مساره الفني في حمص بحسب أخبار العروض. تُطلب الدعوات المطبوعة وقوائم اللوحات لتعيين تاريخ كل عمل.",
+    "articles": [
+      "aoun-droubi-homs-exhibitions-2022-2026"
+    ],
+    "places": [
+      "homs"
+    ],
+    "refs": [
+      "ouruba-aoun-droubi-subhi-shuaib-2022",
+      "sana-aoun-droubi-culture-directorate-2026"
+    ],
+    "events": [
+      "homs-aoun-droubi-subhi-shuaib-exhibition-2022"
+    ],
     "links": []
   }
 ]
