@@ -1,6 +1,46 @@
 {
   "visuals": [
     {
+      "id": "homs-evangelical-college-1928-errata-aub",
+      "title": "صفحة إصلاح الخطأ في طبعة تاريخ كلية حمص",
+      "date": "١٩٢٨",
+      "period": "mandate",
+      "source": "aco-rafoul-nasser-college-1928-errata-pages-171-172",
+      "place": "homs-national-evangelical-college-site",
+      "article": "homs-rafoul-nasser-college-annals-errata-print-memory-1928",
+      "kind": "صورة صفحة من مطبوع",
+      "note": "صفحة ١٧١ في المطبوع. جدول يقابل رقم الصفحة والسطر بالخطأ والصواب في حقول متجاورة.",
+      "image": {
+        "path": "assets/homs-college-annals-1928-errata.png",
+        "width": 602,
+        "height": 973,
+        "alt": "صفحة ١٧١ في المطبوع. جدول يقابل رقم الصفحة والسطر بالخطأ والصواب في حقول متجاورة.",
+        "credit": "الجامعة الأميركية في بيروت، نسخة aub_aco004230، المجموعات العربية على الإنترنت. صورة من مجموعة الملكية العامة.",
+        "creditUrl": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_lo.pdf#page=197",
+        "licenseUrl": "https://aco.dlib.nyu.edu/about"
+      }
+    },
+    {
+      "id": "homs-evangelical-college-1928-title-aub",
+      "title": "صفحة عنوان تاريخ كلية حمص الوطنية الإنجيلية",
+      "date": "١٩٢٨",
+      "period": "mandate",
+      "source": "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+      "place": "homs-national-evangelical-college-site",
+      "article": "homs-rafoul-nasser-college-annals-new-press-1928",
+      "kind": "صورة صفحة من مطبوع",
+      "note": "صفحة عنوان مطبوعة تحدد رفول ناصر مؤلفًا، ولجنة الكلية جهة النفقة، والمطبعة الجديدة في حمص جهة الطبع سنة ١٩٢٨.",
+      "image": {
+        "path": "assets/homs-college-annals-1928-title.png",
+        "width": 547,
+        "height": 885,
+        "alt": "صفحة عنوان مطبوعة تحدد رفول ناصر مؤلفًا، ولجنة الكلية جهة النفقة، والمطبعة الجديدة في حمص جهة الطبع سنة ١٩٢٨.",
+        "credit": "الجامعة الأميركية في بيروت، نسخة aub_aco004230، المجموعات العربية على الإنترنت. صورة من مجموعة الملكية العامة.",
+        "creditUrl": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_lo.pdf#page=27",
+        "licenseUrl": "https://aco.dlib.nyu.edu/about"
+      }
+    },
+    {
       "id": "qattina-taqwim-paris-1840-page45",
       "title": "صفحة قياس سدّ بحيرة حمص في تقويم البلدان",
       "date": "١٨٤٠ للطبعة",

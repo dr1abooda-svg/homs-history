@@ -1663,5 +1663,169 @@
       "homs-media-children-library-mishkat-eight-thousand-cataloguing-2026",
       "alhurriyah-homs-zanubia-children-books-fair-may2025"
     ]
+  },
+  {
+    "id": "homs-national-evangelical-college",
+    "title": "كلية حمص الوطنية الإنجيلية",
+    "type": "مؤسسة تعليمية",
+    "summary": "يجمع تاريخ رفول ناصر تاريخ التعليم وتكوين الفرع الداخلي والأرض وتمويل طباعة الكتاب.",
+    "places": [
+      "homs-national-evangelical-college-site"
+    ],
+    "articles": [
+      "homs-rafoul-nasser-college-annals-new-press-1928",
+      "homs-evangelical-boarding-meals-and-recreation-1906-1907",
+      "homs-evangelical-school-from-rented-houses-to-land",
+      "homs-rafoul-nasser-college-annals-errata-print-memory-1928"
+    ],
+    "people": [],
+    "events": [
+      "homs-evangelical-annals-1928-printed"
+    ],
+    "docs": [
+      "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+      "aco-rafoul-nasser-1928-homs-new-press-catalogue-entry",
+      "aco-rafoul-evangelical-homs-boarding-pupils-kitchen-1906-1907",
+      "aco-rafoul-nasser-homs-school-land-sites-p21-23",
+      "aco-rafoul-nasser-college-1928-errata-pages-171-172"
+    ]
+  },
+  {
+    "id": "rastan-ahmad-khalaf-library-2018",
+    "title": "مكتبة أحمد خلف في الرستن",
+    "type": "مكتبة",
+    "summary": "تشكلت من كتب جُمعت بعد تضرر المركز القديم وأُتيح بعضها في قاعة سنة ٢٠١٨.",
+    "places": [
+      "rastan-library-and-cultural-centre-sites"
+    ],
+    "articles": [
+      "rastan-library-2018-book-rescue-and-opening-stock"
+    ],
+    "people": [],
+    "events": [
+      "rastan-open-ahmad-khalaf-library-2018"
+    ],
+    "docs": [
+      "enab-baladi-322-rastan-library-opening-and-old-collection-2018",
+      "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026"
+    ]
+  },
+  {
+    "id": "talkalakh-cultural-centre",
+    "title": "المركز الثقافي في تلكلخ",
+    "type": "مركز ثقافي",
+    "summary": "تضم قاعاته مكتبة ومطالعة، وأعيد افتتاحه في شباط ٢٠٢٦.",
+    "places": [
+      "talkalakh-cultural-centre-library-site"
+    ],
+    "articles": [
+      "talkalakh-cultural-centre-reading-library-halls-1978-2026"
+    ],
+    "people": [],
+    "events": [
+      "talkalakh-cultural-centre-reopens-2026"
+    ],
+    "docs": [
+      "sana-talkalakh-cultural-centre-1978-reopening-1-february-2026",
+      "homs-gov-talkalakh-reopening-library-reading-room-2026"
+    ]
+  },
+  {
+    "id": "homs-culture-centre-public-reading",
+    "title": "مكتبة المركز الثقافي بحمص",
+    "type": "مكتبة عامة",
+    "summary": "تجمع الدراسة بين المطالعة والإعارة وورشات القراءة ورقمنة الدوريات.",
+    "places": [
+      "homs-cultural-centre-reading-library-site"
+    ],
+    "articles": [
+      "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026",
+      "homs-youth-reading-paper-price-and-screen-accounts-2026",
+      "homs-cultural-centre-reading-club-and-lending-hours-2026",
+      "homs-children-book-week-story-writing-workshops-2026",
+      "homs-al-qafila-1951-and-homs-paper-1961-public-issues"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "sana-homs-cultural-centre-paper-newspapers-250-volumes-digitization-2026",
+      "homs-culture-sahafa-open-newspapers-catalogue",
+      "ouruba-homs-reading-youth-paper-and-digital-accounts-2026",
+      "homs-media-children-book-week-programme-16-november-2026",
+      "alsouriya-homs-children-book-exhibition-first-story-reading-drawing-2026",
+      "homs-media-al-qafila-public-digitization-notice-2026",
+      "sahafa-homs-al-qafila-volume-1-1951-guest-596-and-597",
+      "sahafa-homs-newspaper-volume-70-1961-guest-148-and-149"
+    ]
+  },
+  {
+    "id": "syriac-patriarchal-catalogue-homs-manuscripts",
+    "title": "مخطوطات ذات صلة بحمص في الفهرس البطريركي السرياني",
+    "type": "فهرس خزانة",
+    "summary": "تسجّل قيود الفهرس مواضع ووقائع النسخ والمقابلة والإهداء في حمص وريفها.",
+    "places": [
+      "homs",
+      "homs-umm-zunnar-cathedral",
+      "firqlus-harclean-gospel-provenance"
+    ],
+    "articles": [
+      "homs-bar-talli-treasures-nuh-shaba-copy-1934",
+      "firqlus-harclean-gospels-catalogue-two-parts-1475-1920",
+      "homs-nabk-hosoyos-liturgical-books-copy-1533",
+      "homs-john-damascene-two-copies-1939-1940",
+      "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701",
+      "homs-patriarchal-manuscripts-copy-and-collation-1929-1935"
+    ],
+    "people": [],
+    "events": [
+      "bar-talli-homs-treasures-copy-1934",
+      "gift-umm-al-zunnar-funeral-book-1701"
+    ],
+    "docs": [
+      "dss-patriarchal-catalogue-4-7-homs-bar-talli-treasures-1934",
+      "dss-patriarchal-catalogue-1-3-1-11-firqlus-harclean-gospels",
+      "dss-patriarchal-catalogue-5-39-5-40-hosoyos-homs-nabk-1533",
+      "dss-patriarchal-catalogue-4-47-6-16-damascene-homs-copies-1939-1940",
+      "dss-patriarchal-catalogue-5-65-umm-al-zunnar-funeral-book-gift-1701",
+      "dss-patriarchal-8-4-homs-ephesus-council-canons-1929",
+      "dss-patriarchal-9-24-homs-said-ibn-batriq-collation-1935"
+    ]
+  },
+  {
+    "id": "homs-salama-press-1940-books",
+    "title": "مطبعة السلامة في حمص",
+    "type": "مطبعة",
+    "summary": "تثبت الطبعات صدور حديث الحكمة واللؤلؤ المنثور بحمص سنة ١٩٤٠ وسنة ١٩٤٣.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-salama-press-barsoum-two-printed-titles-1940-1943"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "aco-aub-barhebraeus-hadith-hikma-1940-salama-homs-title",
+      "alrisala-448-homs-hadith-alhikma-salama-contemporary-review",
+      "aco-aub-barsoum-lulu-manthur-salama-homs-1943-imprint"
+    ]
+  },
+  {
+    "id": "homs-islamic-orphanage-press-adnan-1954",
+    "title": "مطبعة وزنكوغراف الميتم الإسلامي",
+    "type": "مطبعة",
+    "summary": "تظهر في سطر الطبع بصفحة عنوان كتاب أزمة الحكم في سورية.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "adnan-atassi-azmat-alhukm-homs-two-copies-1954"
+    ],
+    "people": [],
+    "events": [],
+    "docs": [
+      "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+      "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+    ]
   }
 ]

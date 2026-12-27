@@ -1618,5 +1618,50 @@
     },
     "synthesis": "يفصل زمن الكتاب الجغرافي من زمن الزيارة ويُطلب إسناد موضع كل برج بخريطة أو صورة.",
     "followup": "qattina-dam-abulfida-1287-cubits-and-two-towers-evidence"
+  },
+  {
+    "id": "sami-droubi-eternal-husband-dates-1958-1959",
+    "title": "تأريخ ترجمة «الزوج الأبدي» في بطاقتي قطر ودمشق",
+    "question": "هل تدل سجلات ١٩٥٨ و١٩٥٩ على طبعتين أو على اختلاف في تأريخ طبعة واحدة؟",
+    "left": {
+      "source": "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958",
+      "finding": "يظهر عام ١٩٥٨ في القيد ورقم الطلب."
+    },
+    "right": {
+      "source": "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959",
+      "finding": "تسجل سوريتنا دمشق ١٩٥٩ في قائمة الأعمال."
+    },
+    "synthesis": "تحدد صورة عنوان النسخة وظهرها ما إذا كان الوصفان متصلين بطبعة واحدة أو طبعتين.",
+    "followup": "sami-droubi-eternal-husband-three-edition-records-1958-1977-evidence"
+  },
+  {
+    "id": "ghayath-karkutli-1960-postcard-creator-field",
+    "title": "اسم المرسل في حقلين في سجل بطاقات غياث الأخرس",
+    "question": "أي البطاقات يتيح ختمها أو تاريخها المكتوب توسعة خط المراسلة الفني؟",
+    "left": {
+      "source": "masa-karkutli-postcard-ghayath-akhras-20091",
+      "finding": "يرد اسم غياث الأخرس في الوصف وخانة المنشئ في بطاقة ٢٧ آذار."
+    },
+    "right": {
+      "source": "masa-karkutli-postcard-ghayath-akhras-20088",
+      "finding": "يرد الاسم في وصف بطاقة ١٤ حزيران."
+    },
+    "synthesis": "تُذكر خانة الإسناد في كل قيد وتُفصل عن أي قراءة لاحقة لخط البطاقة.",
+    "followup": "ghayath-akhras-burhan-karkutli-seven-postcards-1960-evidence"
+  },
+  {
+    "id": "homs-adnan-atassi-1954-two-copy-imprints",
+    "title": "بيانات طباعة «أزمة الحكم في سورية» في نسختين",
+    "question": "إلى أي تقارير استندت أمثلة عدنان الأتاسي عن الإدارة والأشغال بعد الجلاء؟",
+    "left": {
+      "source": "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+      "finding": "تثبت صفحة كولومبيا مطبعة الميتم الإسلامي وشهر كانون الثاني ١٩٥٤."
+    },
+    "right": {
+      "source": "aco-princeton-adnan-atassi-1954-homs-title-and-introduction",
+      "finding": "توافق صفحة برنستون الشهر والمطبعة واسم المؤلف."
+    },
+    "synthesis": "يعضد توافق صفحتي العنوان تعريف الطبعة الحمصية التي تتعلق بها الدراسة.",
+    "followup": "adnan-atassi-azmat-alhukm-homs-two-copies-1954-evidence"
   }
 ]

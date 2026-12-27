@@ -3075,5 +3075,98 @@
     "article": "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022",
     "question": "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022-evidence",
     "description": "يذكر إعلان مكتبة هيل ٣٨٠ مادة عند نشر الخبر."
+  },
+  {
+    "id": "gift-umm-al-zunnar-funeral-book-1701",
+    "title": "إهداء كتاب الجناز إلى أم الزنار",
+    "date": "٢٧ حزيران ١٧٠١",
+    "sort": 1701,
+    "precision": "day",
+    "iso": "1701-06-27",
+    "period": "ottoman",
+    "axis": "institutions",
+    "topic": "الهبات وتملّك الكتب",
+    "source": "dss-patriarchal-catalogue-5-65-umm-al-zunnar-funeral-book-gift-1701",
+    "where": "كاتدرائية أم الزنار",
+    "places": [
+      "homs-umm-zunnar-cathedral"
+    ],
+    "article": "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701",
+    "question": "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701-evidence",
+    "description": "الفهرس يذكر الخوري يوحنا بن المقدسي منصور الحمصي في قيد الإهداء."
+  },
+  {
+    "id": "homs-evangelical-annals-1928-printed",
+    "title": "طباعة تاريخ كلية حمص الوطنية الإنجيلية",
+    "date": "١٩٢٨",
+    "sort": 1928,
+    "precision": "year",
+    "period": "mandate",
+    "axis": "trade",
+    "topic": "الطباعة والتمويل التعليمي",
+    "source": "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+    "where": "مقرّ كلية حمص الوطنية الإنجيلية",
+    "places": [
+      "homs-national-evangelical-college-site"
+    ],
+    "article": "homs-rafoul-nasser-college-annals-new-press-1928",
+    "question": "homs-rafoul-nasser-college-annals-new-press-1928-evidence",
+    "description": "تعيّن صفحة العنوان المؤلف ولجنة الكلية وجهة الطبع."
+  },
+  {
+    "id": "bar-talli-homs-treasures-copy-1934",
+    "title": "نسخ «الكنوز» في حمص",
+    "date": "١٩٣٤",
+    "sort": 1934,
+    "precision": "year",
+    "period": "modern",
+    "axis": "archaeology",
+    "topic": "مخطوطات",
+    "source": "dss-patriarchal-catalogue-4-7-homs-bar-talli-treasures-1934",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "homs-bar-talli-treasures-nuh-shaba-copy-1934",
+    "question": "homs-bar-talli-treasures-nuh-shaba-copy-1934-evidence",
+    "description": "يسند الفهرس العمل إلى نوح شابا البرطلي."
+  },
+  {
+    "id": "rastan-open-ahmad-khalaf-library-2018",
+    "title": "افتتاح مكتبة أحمد خلف في الرستن",
+    "date": "١٦ نيسان ٢٠١٨",
+    "sort": 2018,
+    "precision": "day",
+    "iso": "2018-04-16",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "إنقاذ مجموعات الكتب",
+    "source": "enab-baladi-322-rastan-library-opening-and-old-collection-2018",
+    "where": "مقرّا مكتبة الرستن ومركزها الثقافي",
+    "places": [
+      "rastan-library-and-cultural-centre-sites"
+    ],
+    "article": "rastan-library-2018-book-rescue-and-opening-stock",
+    "question": "rastan-library-2018-book-rescue-and-opening-stock-evidence",
+    "description": "يحدد الخبر مبنى القاعة ومقدار الكتب عند الافتتاح."
+  },
+  {
+    "id": "talkalakh-cultural-centre-reopens-2026",
+    "title": "إعادة افتتاح المركز الثقافي في تلكلخ",
+    "date": "١ شباط ٢٠٢٦",
+    "sort": 2026,
+    "precision": "day",
+    "iso": "2026-02-01",
+    "period": "recent",
+    "axis": "institutions",
+    "topic": "المراكز الثقافية وخزائنها",
+    "source": "sana-talkalakh-cultural-centre-1978-reopening-1-february-2026",
+    "where": "المركز الثقافي في تلكلخ",
+    "places": [
+      "talkalakh-cultural-centre-library-site"
+    ],
+    "article": "talkalakh-cultural-centre-reading-library-halls-1978-2026",
+    "question": "talkalakh-cultural-centre-reading-library-halls-1978-2026-evidence",
+    "description": "وردت المطالعة ضمن وظائف القاعات في المركز."
   }
 ]

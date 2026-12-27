@@ -627,6 +627,11 @@
         "kind": "record",
         "source": "rsl-korolenko-blind-musician-sami-droubi-progress-1980",
         "info": "يذكر فهرس مكتبة الدولة الروسية طبعة دار التقدم في موسكو سنة ١٩٨٠ بترجمة سامي الدروبي ورسوم باسوف في ٢٢٢ صفحة."
+      },
+      {
+        "kind": "record",
+        "source": "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345",
+        "info": "تفرد مكتبة الإسكندرية لترجمة سامي الدروبي قيدًا في روائع الهلال برقم ٣٤٥ وتضع سنة ١٩٧٧ بين معقوفين."
       }
     ],
     "articles": [
@@ -716,7 +721,8 @@
       "homs-west-quarter-water-share-boissiere-weulersse-300-lps",
       "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
       "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
-      "sami-droubi-korolenko-blind-musician-damascus-moscow"
+      "sami-droubi-korolenko-blind-musician-damascus-moscow",
+      "sami-droubi-eternal-husband-three-edition-records-1958-1977"
     ],
     "see": []
   },
@@ -1113,6 +1119,11 @@
         "kind": "record",
         "source": "masa-archive-atassi-gallery-ghayath-akhras-criticism-debates-finding-aid",
         "info": "يسمي دليل أوراق غاليري أتاسي غياث الأخرس بين المتحدثين في ندوتين. ويحتاج تعيين إحدى قصاصات التغطية إلى التعرف على الصحيفة التي نشرتها."
+      },
+      {
+        "kind": "record",
+        "source": "masa-karkutli-postcard-ghayath-akhras-20091",
+        "info": "تضع أربعة قيود من مجموعة كركوتلي غياث الأخرس في موضع المرسل بين ٢٧ آذار و١٤ حزيران ١٩٦٠."
       }
     ],
     "articles": [
@@ -1175,7 +1186,8 @@
       "farah-akhras-homs-textile-engineering-thesis-2021",
       "homs-akhras-textile-directory-commercial-address-bazarbashi",
       "homs-naim-zahrawi-textile-management-and-siham-akhras",
-      "ghayath-akhras-authority-name-variants-and-archive-catalogue"
+      "ghayath-akhras-authority-name-variants-and-archive-catalogue",
+      "ghayath-akhras-burhan-karkutli-seven-postcards-1960"
     ],
     "see": []
   },
@@ -1266,6 +1278,11 @@
         "kind": "record",
         "source": "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911",
         "info": "يذكر محمد كرد علي وصفي أفندي الأتاسي في خبر زيارة قرية بجوار بحيرة قدس. يبقى تعيين القرية بلفظها الحديث وحدودها قيد التحقيق."
+      },
+      {
+        "kind": "record",
+        "source": "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+        "info": "تسمي صفحتا كولومبيا وبرنستون عدنان الأتاسي مؤلفًا وتضعان الطباعة بحمص في كانون الثاني ١٩٥٤."
       }
     ],
     "articles": [
@@ -1282,7 +1299,8 @@
       "muhyiddin-droubi-homs-water-electricity-committee-1927",
       "homs-atassi-jamali-damawi-sibai-house-libraries-1914",
       "homs-sharh-majalla-atassi-volume-three-print-1934",
-      "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911"
+      "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911",
+      "adnan-atassi-azmat-alhukm-homs-two-copies-1954"
     ],
     "see": []
   }

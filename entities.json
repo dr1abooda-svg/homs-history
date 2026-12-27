@@ -1051,7 +1051,8 @@
       "droubi-bayyat-dictation-and-translation-household-work",
       "sami-droubi-dib-atlas-translation-reviewers-1960-1961",
       "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
-      "sami-droubi-korolenko-blind-musician-damascus-moscow"
+      "sami-droubi-korolenko-blind-musician-damascus-moscow",
+      "sami-droubi-eternal-husband-three-edition-records-1958-1977"
     ],
     "refs": [
       "princeton-dib-loom-droubi",
@@ -1076,7 +1077,10 @@
       "asjp-dib-droubi-talia-beirut-1967-bibliography",
       "asjp-dib-sami-droubi-trilogy-wahda-1985-bibliographic-table",
       "bnt-korolenko-blind-musician-sami-droubi-damascus-1458170",
-      "rsl-korolenko-blind-musician-sami-droubi-progress-1980"
+      "rsl-korolenko-blind-musician-sami-droubi-progress-1980",
+      "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958",
+      "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959",
+      "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345"
     ],
     "events": [
       "droubi-translation-loom-1961",
@@ -1313,7 +1317,14 @@
       "syrian-book-ghassan-sibai-1954-akhras-circle",
       "atassi-hammad-archive-akhras-with-students-1973",
       "daf-arab-art-authority-ghayath-akhras-000134-merged-000589",
-      "masa-archive-atassi-gallery-ghayath-akhras-criticism-debates-finding-aid"
+      "masa-archive-atassi-gallery-ghayath-akhras-criticism-debates-finding-aid",
+      "masa-karkutli-postcard-ghayath-akhras-20091",
+      "masa-karkutli-postcard-ghayath-akhras-20089",
+      "masa-karkutli-postcard-ghayath-akhras-20090",
+      "masa-karkutli-postcard-ghayath-akhras-20088",
+      "masa-karkutli-postcard-ghayath-akhras-20246",
+      "masa-karkutli-postcard-ghayath-akhras-20286",
+      "masa-karkutli-postcard-ghayath-akhras-20288"
     ],
     "articles": [
       "ghayath-akhras-printmaking-1965",
@@ -1328,7 +1339,8 @@
       "ghayath-akhras-cairo-and-return-to-art-faculty",
       "ghayath-akhras-ghassan-sibai-early-homs-circle",
       "ghayath-akhras-national-museum-student-exhibition-1973",
-      "ghayath-akhras-authority-name-variants-and-archive-catalogue"
+      "ghayath-akhras-authority-name-variants-and-archive-catalogue",
+      "ghayath-akhras-burhan-karkutli-seven-postcards-1960"
     ],
     "places": [
       "homs",
@@ -1342,7 +1354,13 @@
       "ghayath-akhras-visual-center-infographic-workshop-2017",
       "ghayath-akhras-fifth-students-art-exhibit-1973-04"
     ],
-    "links": []
+    "links": [
+      {
+        "to": "burhan-karkutli-postcards-ghayath-akhras",
+        "label": "متلقي البطاقة المؤرخة في ٢٧ آذار ١٩٦٠",
+        "source": "masa-karkutli-postcard-ghayath-akhras-20091"
+      }
+    ]
   },
   {
     "id": "abdulhalim-droubi",
@@ -2853,5 +2871,87 @@
     ],
     "events": [],
     "links": []
+  },
+  {
+    "id": "rafoul-nasser-homs-evangelical-college",
+    "name": "رفول ناصر",
+    "aliases": [
+      "رفول ناصر مؤسس كلية حمص"
+    ],
+    "type": "شخص",
+    "period": "mandate",
+    "summary": "تسميه صفحة كتاب ١٩٢٨ مؤلفًا وتعرّفه بمؤسس الكلية. وتعرض روايته تدبير الإقامة وشراء الأرض.",
+    "relation": "يحتاج التحقيق في مواليد المؤلف إلى مقابلة شروح الصور بتقييد رسمي أو وثيقة عائلية متاحة.",
+    "articles": [
+      "homs-rafoul-nasser-college-annals-new-press-1928",
+      "homs-evangelical-boarding-meals-and-recreation-1906-1907",
+      "homs-evangelical-school-from-rented-houses-to-land",
+      "homs-rafoul-nasser-college-annals-errata-print-memory-1928"
+    ],
+    "refs": [
+      "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+      "aco-rafoul-nasser-college-1928-errata-pages-171-172"
+    ],
+    "places": [
+      "homs-national-evangelical-college-site"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "adnan-atassi-azmat-alhukm",
+    "name": "عدنان الأتاسي",
+    "aliases": [
+      "الدكتور عدنان الأتاسي"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "تسميه نسختا الطبعة الحمصية الصادرة في كانون الثاني ١٩٥٤ مؤلف «أزمة الحكم في سورية».",
+    "relation": "تُقابل قراءته الإدارية بعد الجلاء بالتقارير والسجلات التي توثق أمثلتها.",
+    "articles": [
+      "adnan-atassi-azmat-alhukm-homs-two-copies-1954"
+    ],
+    "refs": [
+      "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+      "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [],
+    "links": []
+  },
+  {
+    "id": "burhan-karkutli-postcards-ghayath-akhras",
+    "name": "برهان كركوتلي",
+    "aliases": [
+      "برهان الدين كركوتلي",
+      "Burhan Karkutli"
+    ],
+    "type": "شخص",
+    "period": "modern",
+    "summary": "يرد في وصف البطاقات السبع في مجموعته متلقيًا لمراسلات غياث الأخرس.",
+    "relation": "تتصل الصلة هنا بالمراسلة المثبتة في الفهرس.",
+    "articles": [
+      "ghayath-akhras-burhan-karkutli-seven-postcards-1960"
+    ],
+    "refs": [
+      "masa-karkutli-postcard-ghayath-akhras-20091",
+      "masa-karkutli-postcard-ghayath-akhras-20089",
+      "masa-karkutli-postcard-ghayath-akhras-20090",
+      "masa-karkutli-postcard-ghayath-akhras-20088",
+      "masa-karkutli-postcard-ghayath-akhras-20246",
+      "masa-karkutli-postcard-ghayath-akhras-20286",
+      "masa-karkutli-postcard-ghayath-akhras-20288"
+    ],
+    "places": [],
+    "events": [],
+    "links": [
+      {
+        "to": "ghayath-akhras",
+        "label": "مرسل البطاقة المؤرخة في ٢٧ آذار ١٩٦٠",
+        "source": "masa-karkutli-postcard-ghayath-akhras-20091"
+      }
+    ]
   }
 ]

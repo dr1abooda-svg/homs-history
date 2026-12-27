@@ -1,5 +1,5 @@
 {
-  "version": "41.0.0",
+  "version": "42.0.0",
   "periods": [
     {
       "id": "ancient",
@@ -9561,6 +9561,466 @@
       "locator": "ص ٧ المطبوعة، ص ٨ الرقمية، شرح صورة الترجمان",
       "url": "https://hmml.org/assets/pdf/fall12_illuminations.pdf#page=8",
       "note": "يصف نسخة من معجم إيليا النصيبيني بثلاثة أعمدة، ويعين العمود الذي تكتب كلماته السريانية بحروف عربية."
+    },
+    {
+      "id": "dss-patriarchal-catalogue-4-7-homs-bar-talli-treasures-1934",
+      "title": "الكنوز لسويريوس يعقوب البرطلي في فهرس المخطوطات البطريركية",
+      "by": "دائرة الدراسات السريانية",
+      "year": "قيد نسخة ١٩٣٤",
+      "type": "فهرس مخطوطات",
+      "locator": "باب اللاهوت وقوانين الكنيسة، المخطوط ٤–٧",
+      "url": "https://dss-syriacpatriarchate.org/فهارس-المخطوطات/",
+      "note": "يسند القيد نسخ الكتاب في حمص سنة ١٩٣٤ إلى الربان نوح شابا البرطلي ويعد صفحاته ٣٣٠."
+    },
+    {
+      "id": "dss-patriarchal-catalogue-1-3-1-11-firqlus-harclean-gospels",
+      "title": "الإنجيل الحرقلي من فرقلس وقيد القسم الثاني في دير مار موسى",
+      "by": "دائرة الدراسات السريانية",
+      "year": "١٤٧٥ و١٩٢٠ في القيدين",
+      "type": "فهرس مخطوطات",
+      "locator": "قسم الكتب المقدسة، القيدان ١–٣ و١–١١",
+      "url": "https://dss-syriacpatriarchate.org/فهارس-المخطوطات/",
+      "note": "يحيل القيد ١–١١ صراحة إلى ١–٣، ويعين ناسخ القسم الثاني ومكانه وسنته. يذكر الأول جلب المخطوط من فرقلس سنة ١٩٢٠."
+    },
+    {
+      "id": "dss-patriarchal-catalogue-5-39-5-40-hosoyos-homs-nabk-1533",
+      "title": "قسمان من الحوسايات في الفهرس البطريركي وأثر نسخ حمصي سنة ١٥٣٣",
+      "by": "دائرة الدراسات السريانية",
+      "year": "قيد نسخة ١٥٣٣",
+      "type": "فهرس مخطوطات",
+      "locator": "قسم الطقوس، ٥–٣٩ و٥–٤٠",
+      "url": "https://dss-syriacpatriarchate.org/فهارس-المخطوطات/",
+      "note": "يتقارب قياس الكتابين ويصف الفهرس الثاني بأنه القسم التالي، ويثبت فيه موضعي النسخ في حمص ودير مار موسى بالنبك."
+    },
+    {
+      "id": "dss-patriarchal-catalogue-4-47-6-16-damascene-homs-copies-1939-1940",
+      "title": "نسختان حمصيتان من آثار يوحنا الدمشقي في فهرس المخطوطات",
+      "by": "دائرة الدراسات السريانية",
+      "year": "١٩٣٩–١٩٤٠",
+      "type": "فهرس مخطوطات",
+      "locator": "قيد ٤–٤٧ في اللاهوت وقيد ٦–١٦ في العلوم والطب والفلسفة",
+      "url": "https://dss-syriacpatriarchate.org/فهارس-المخطوطات/",
+      "note": "يرد اسم أنتيموس وسنة ١٧٩٤ في وصف النسختين، مع اختلاف الحجم وعدد الأقسام أو الفصول وتعريف دور الناسخ."
+    },
+    {
+      "id": "dss-patriarchal-catalogue-5-65-umm-al-zunnar-funeral-book-gift-1701",
+      "title": "إهداء كتاب الجناز لكنيسة أم الزنار في السابع والعشرين من حزيران ١٧٠١",
+      "by": "دائرة الدراسات السريانية",
+      "year": "١٧٠١",
+      "type": "فهرس مخطوطات",
+      "locator": "قسم الطقوس، ٥–٦٥",
+      "url": "https://dss-syriacpatriarchate.org/فهارس-المخطوطات/",
+      "note": "يذكر القيد خط موسى بن حنون وإهداء الخوري يوحنا بن المقدسي منصور الحمصي إلى الكنيسة."
+    },
+    {
+      "id": "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958",
+      "title": "الزوج الأبدي بترجمة سامي الدروبي في مكتبة قطر الوطنية",
+      "by": "مكتبة قطر الوطنية",
+      "year": "١٩٥٨ في الفهرس",
+      "type": "فهرس مكتبة",
+      "locator": "Item-ID i16099345، BIB-ID 2630644، رقم الطلب PG3327.A7 V5 1958",
+      "url": "https://ediscovery.qnl.qa/islandora/object/QNL%3ABOOKS?f%5B0%5D=dc.date%3A%221958%22&page=10",
+      "note": "ينسب الفهرس الترجمة إلى سامي الدروبي ويظهر سنة ١٩٥٨ في سجل النسخة."
+    },
+    {
+      "id": "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959",
+      "title": "الزوج الأبدي في قائمة أعمال سامي الدروبي المنشورة في سوريتنا",
+      "by": "سوريتنا · أرشيف المطبوعات السورية",
+      "year": "٢٠١٣",
+      "type": "دورية مصوّرة",
+      "locator": "العدد ٨١، ص ١٧، البند ٢٩ في قائمة المؤلفات والترجمات",
+      "url": "https://cdn.syrianprints.org/uploads/issue/pdf/441/souriatna_issue_81_07-04-2013.pdf#page=17",
+      "note": "تورد القائمة ترجمة الزوج الأبدي في دمشق سنة ١٩٥٩ بعد أكثر من نصف قرن من تاريخ النشر المنسوب."
+    },
+    {
+      "id": "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345",
+      "title": "الزوج الأبدي ضمن روائع الهلال برقم ٣٤٥",
+      "by": "مكتبة الإسكندرية · إعداد داليا أباظة",
+      "year": "٢٠٢٢",
+      "type": "ببليوغرافيا مكتبة",
+      "locator": "ببليوغرافيا فيودور دوستويفسكي، قسم المترجمات العربية، مادة الزوج الأبدي، DAF-Job:10418",
+      "url": "https://www.bibalex.org/Libraries/Presentation/Static/FyodorDostoevsky.pdf#page=10",
+      "note": "يثبت الفهرس دار الهلال في القاهرة واسم سامي الدروبي ويحدّد السنة بصيغة تقديرية بين معقوفين."
+    },
+    {
+      "id": "masa-karkutli-postcard-ghayath-akhras-20091",
+      "title": "بطاقة غياث الأخرس إلى برهان كركوتلي في ٢٧ آذار ١٩٦٠",
+      "by": "أرشيف الفن السوري الحديث · مؤسسة أتاسي",
+      "year": "٢٧ آذار ١٩٦٠",
+      "type": "بطاقة بريدية مفهرسة",
+      "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20091",
+      "url": "https://masaarchive.org/en/archive-details?item=2026_Bhurhan_Karkutli_Archive_Collection&open=BK_Postcards&object=20091",
+      "note": "يسجل الفهرس العربية لغة البطاقة ويسمّي الأخرس مرسلًا وكركوتلي متلقيًا في وصفها، ويظهر اسم الأخرس أيضًا في خانة المنشئ."
+    },
+    {
+      "id": "masa-karkutli-postcard-ghayath-akhras-20089",
+      "title": "بطاقة غياث الأخرس إلى برهان كركوتلي في ١٨ نيسان ١٩٦٠",
+      "by": "أرشيف الفن السوري الحديث · مؤسسة أتاسي",
+      "year": "١٨ نيسان ١٩٦٠",
+      "type": "بطاقة بريدية مفهرسة",
+      "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20089",
+      "url": "https://masaarchive.org/en/archive-details?item=2026_Bhurhan_Karkutli_Archive_Collection&open=BK_Postcards&object=20089",
+      "note": "يسجل الفهرس العربية لغة البطاقة ويسمّي الأخرس مرسلًا وكركوتلي متلقيًا في وصفها، ويظهر اسم الأخرس أيضًا في خانة المنشئ."
+    },
+    {
+      "id": "masa-karkutli-postcard-ghayath-akhras-20090",
+      "title": "بطاقة غياث الأخرس إلى برهان كركوتلي في ٢٠ نيسان ١٩٦٠",
+      "by": "أرشيف الفن السوري الحديث · مؤسسة أتاسي",
+      "year": "٢٠ نيسان ١٩٦٠",
+      "type": "بطاقة بريدية مفهرسة",
+      "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20090",
+      "url": "https://masaarchive.org/en/archive-details?item=2026_Bhurhan_Karkutli_Archive_Collection&open=BK_Postcards&object=20090",
+      "note": "يسجل الفهرس العربية لغة البطاقة ويسمّي الأخرس مرسلًا وكركوتلي متلقيًا في وصفها، ويظهر اسم الأخرس أيضًا في خانة المنشئ."
+    },
+    {
+      "id": "masa-karkutli-postcard-ghayath-akhras-20088",
+      "title": "بطاقة غياث الأخرس إلى برهان كركوتلي في ١٤ حزيران ١٩٦٠",
+      "by": "أرشيف الفن السوري الحديث · مؤسسة أتاسي",
+      "year": "١٤ حزيران ١٩٦٠",
+      "type": "بطاقة بريدية مفهرسة",
+      "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20088",
+      "url": "https://masaarchive.org/en/archive-details?item=2026_Bhurhan_Karkutli_Archive_Collection&open=BK_Postcards&object=20088",
+      "note": "يسجل الفهرس العربية لغة البطاقة ويسمّي الأخرس مرسلًا وكركوتلي متلقيًا في وصفها."
+    },
+    {
+      "id": "masa-karkutli-postcard-ghayath-akhras-20246",
+      "title": "بطاقة غياث الأخرس إلى برهان كركوتلي بمعرّف 20246",
+      "by": "أرشيف الفن السوري الحديث · مؤسسة أتاسي",
+      "year": "بلا تاريخ في الفهرس",
+      "type": "بطاقة بريدية مفهرسة",
+      "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20246",
+      "url": "https://masaarchive.org/en/archive-details?item=2026_Bhurhan_Karkutli_Archive_Collection&open=BK_Postcards&object=20246",
+      "note": "يسجل الفهرس العربية لغة البطاقة ويسمّي الأخرس مرسلًا وكركوتلي متلقيًا في وصفها."
+    },
+    {
+      "id": "masa-karkutli-postcard-ghayath-akhras-20286",
+      "title": "بطاقة غياث الأخرس إلى برهان كركوتلي بمعرّف 20286",
+      "by": "أرشيف الفن السوري الحديث · مؤسسة أتاسي",
+      "year": "بلا تاريخ في الفهرس",
+      "type": "بطاقة بريدية مفهرسة",
+      "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20286",
+      "url": "https://masaarchive.org/en/archive-details?item=2026_Bhurhan_Karkutli_Archive_Collection&open=BK_Postcards&object=20286",
+      "note": "يسجل الفهرس العربية لغة البطاقة ويسمّي الأخرس مرسلًا وكركوتلي متلقيًا في وصفها."
+    },
+    {
+      "id": "masa-karkutli-postcard-ghayath-akhras-20288",
+      "title": "بطاقة غياث الأخرس إلى برهان كركوتلي بمعرّف 20288",
+      "by": "أرشيف الفن السوري الحديث · مؤسسة أتاسي",
+      "year": "بلا تاريخ في الفهرس",
+      "type": "بطاقة بريدية مفهرسة",
+      "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20288",
+      "url": "https://masaarchive.org/en/archive-details?item=2026_Bhurhan_Karkutli_Archive_Collection&open=BK_Postcards&object=20288",
+      "note": "يسجل الفهرس العربية لغة البطاقة ويسمّي الأخرس مرسلًا وكركوتلي متلقيًا في وصفها."
+    },
+    {
+      "id": "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+      "title": "صفحة عنوان تاريخ كلية حمص الوطنية الإنجيلية في المطبعة الجديدة",
+      "by": "رفول ناصر · النسخة المحفوظة في الجامعة الأميركية في بيروت",
+      "year": "١٩٢٨",
+      "type": "طبعة مصورة",
+      "locator": "الملف aub_aco004230، الورقتان الرقميتان ٥ و٢٧، ورقم الطلب المكتوب على النسخة",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_lo.pdf#page=27",
+      "note": "تذكر الصفحة لجنة الكلية في سطر النفقة، والمطبعة الجديدة في سطر الطبع، وتسمي رفول ناصر مؤلفًا ومؤسسًا."
+    },
+    {
+      "id": "aco-rafoul-nasser-1928-homs-new-press-catalogue-entry",
+      "title": "قيد كتاب رفول ناصر في مجموعات العربية على الإنترنت",
+      "by": "الجامعة الأميركية في بيروت · جامعة نيويورك",
+      "year": "١٩٢٨",
+      "type": "فهرس مكتبة",
+      "locator": "نتيجة فهرسة موضوع كلية حمص الوطنية الإنجيلية، رفول ناصر، المطبعة الجديدة",
+      "url": "https://aco.dlib.nyu.edu/search?scope=matches&subject=كلية+حمص+الوطنية+الإنجيلية+--+تاريخ",
+      "note": "يسند الفهرس مكان النشر إلى حمص ويحدد جهة إتاحة صورة النسخة."
+    },
+    {
+      "id": "enab-baladi-322-rastan-library-opening-and-old-collection-2018",
+      "title": "افتتاح مكتبة الرستن وقصة جمع كتب المركز القديم",
+      "by": "عنب بلدي",
+      "year": "٢٠١٨",
+      "type": "جريدة مصورة",
+      "locator": "العدد ٣٢٢، ٢٢ نيسان، ص ٧، خبر افتتاح ١٦ نيسان وشهادات الجهات المشاركة",
+      "url": "https://cdn.enabbaladi.net/arabic/wp-content/uploads/2018/04/Enab_Baladi-Issue_322-22_04_2018.pdf#page=7",
+      "note": "يميّز الخبر بين حجم الخزانة القديمة والكتب السليمة التي جُمعت والعدد الموجود في قاعة المكتبة عند الافتتاح."
+    },
+    {
+      "id": "ouruba-homs-culture-rastan-site-visit-15-july-2026",
+      "title": "زيارة مديرية الثقافة إلى الرستن ودراسة المقرات البديلة",
+      "by": "العروبة",
+      "year": "٢٠٢٦",
+      "type": "خبر محلي",
+      "locator": "١٥ تموز، تصريح مدير الثقافة عن الرستن وتلبيسة وتدمر والقريتين",
+      "url": "https://ouruba.alwehda.gov.sy/?p=150420",
+      "note": "يصف الخبر الزيارة والاستطلاع ويذكر عدة مناطق تضررت مبانيها الثقافية."
+    },
+    {
+      "id": "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026",
+      "title": "مقرّا المركزين الثقافيين في الرستن وتلبيسة بعد إعادة الافتتاح",
+      "by": "دينا أيوب · صحيفة الثورة السورية",
+      "year": "٢٠٢٦",
+      "type": "جريدة مصورة",
+      "locator": "العدد ٢٥٨، ١٣ كانون الأول، ص ١٧، فقرتا المقرات البديلة وتلدو",
+      "url": "https://thawra.sy/wp-content/uploads/2026/12/العدد-رقم-258-لصحيفة-الثورة-السورية.pdf#page=17",
+      "note": "يُسمّي التحقيق مبنى إدارة المنطقة في الرستن ومبنى الناحية في تلبيسة ويورد تأجيل افتتاح تلدو في وقت تحريره."
+    },
+    {
+      "id": "sana-talkalakh-cultural-centre-1978-reopening-1-february-2026",
+      "title": "إعادة افتتاح المركز الثقافي في تلكلخ وذكر تأسيسه سنة ١٩٧٨",
+      "by": "سانا",
+      "year": "٢٠٢٦",
+      "type": "خبر وكالة",
+      "locator": "١ شباط، تصريح مدير المركز شبل الدندشي عن التأسيس والقاعات",
+      "url": "https://sana.sy/culture-and-arts/2389109/",
+      "note": "يذكر التقرير التأسيس سنة ١٩٧٨ وإعادة الافتتاح وسبع قاعات موزعة على وظائف ثقافية متعددة."
+    },
+    {
+      "id": "homs-gov-talkalakh-reopening-library-reading-room-2026",
+      "title": "قاعة المطالعة والمكتبة في بيان إعادة افتتاح مركز تلكلخ",
+      "by": "محافظة حمص",
+      "year": "٢٠٢٦",
+      "type": "بيان مؤسسي",
+      "locator": "منشور إعادة افتتاح المركز الثقافي في تلكلخ",
+      "url": "https://t.me/s/HomsGov1/6007",
+      "note": "يعين المنشور أقسامًا من المبنى بينها قاعة المطالعة والمكتبة وقاعات الرسم."
+    },
+    {
+      "id": "sana-homs-cultural-centre-paper-newspapers-250-volumes-digitization-2026",
+      "title": "جرد الصحف الورقية ورقمنتها في مكتبة المركز الثقافي بحمص",
+      "by": "سانا · مديرية ثقافة حمص",
+      "year": "٢٠٢٦",
+      "type": "خبر وكالة",
+      "locator": "تصريحات قسم المعلوماتية والمكتب الإعلامي عن حزيران ٢٠٢٥ وجرد نحو ٢٥٠ مجلدًا",
+      "url": "https://sana.sy/governorates/homs/2422076/",
+      "note": "تذكر الشهادات بدء العمل في حزيران ٢٠٢٥ وجمع المجلدات وترتيبها وتصويرها."
+    },
+    {
+      "id": "homs-culture-sahafa-open-newspapers-catalogue",
+      "title": "فهرس الصحف التاريخية المنشور من مديرية ثقافة حمص",
+      "by": "مديرية ثقافة حمص",
+      "year": "معاينة كانون الأول ٢٠٢٦",
+      "type": "فهرس إلكتروني",
+      "locator": "واجهة التصفح والبحث وقائمة الصحف",
+      "url": "https://sahafa.sy/all-newspapers",
+      "note": "تتيح الواجهة البحث في الأرشيف المتاح وتصفح عناوين الصحف. تحتاج مطابقة المجلد المصوّر بالأعداد المعروضة إلى جرد بالمعرّفات."
+    },
+    {
+      "id": "ouruba-homs-reading-youth-paper-and-digital-accounts-2026",
+      "title": "شهادات القراءة الورقية والرقمية وعضوية نادي القراء في حمص",
+      "by": "العروبة",
+      "year": "٢٠٢٦",
+      "type": "تحقيق محلي",
+      "locator": "فقرات شهادات الطلاب ومديرة المركز الثقافي ومكتبة زنوبيا",
+      "url": "https://ouruba.alwehda.gov.sy/?p=154684",
+      "note": "يعرض التقرير دوافع الاختيار من شهادات فردية وصفًا لساعات المكتبة والإعارة وعدد المنضمين للنادي، بحسب مديرته."
+    },
+    {
+      "id": "aco-aub-barhebraeus-hadith-hikma-1940-salama-homs-title",
+      "title": "صفحة عنوان «حديث الحكمة» في مطبعة السلامة بحمص",
+      "by": "غريغوريوس ابن العبري · نشر أفرام برصوم · نسخة الجامعة الأميركية في بيروت",
+      "year": "١٩٤٠",
+      "type": "طبعة مصورة",
+      "locator": "aub_aco002192، الورقة الرقمية ٧، سطر مطبعة السلامة وختم النسخة",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco002192/aub_aco002192_lo.pdf#page=7",
+      "note": "تجمع صفحة العنوان العربية والفرنسية اسم ابن العبري ودور أفرام برصوم ومكان الطبع وتاريخه."
+    },
+    {
+      "id": "aco-aub-barsoum-lulu-manthur-salama-homs-1943-imprint",
+      "title": "اللؤلؤ المنثور، سجل طبعة مطبعة السلامة في حمص سنة ١٩٤٣",
+      "by": "أفرام برصوم · الجامعة الأميركية في بيروت",
+      "year": "١٩٤٣",
+      "type": "فهرس طبعة مصورة",
+      "locator": "aub_aco001635، رقم النداء DS59.S94 I44 1943",
+      "url": "https://hdl.handle.net/2333.1/x69p8m7t",
+      "note": "يعين الفهرس طبعة حمص لسنة ١٩٤٣ واسم المطبعة ورقم طلب النسخة."
+    },
+    {
+      "id": "alrisala-448-homs-hadith-alhikma-salama-contemporary-review",
+      "title": "عرض حديث الحكمة ضمن باب الكتب في مجلة الرسالة",
+      "by": "مجلة الرسالة · ويكي مصدر",
+      "year": "العدد ٤٤٨",
+      "type": "دورية منسوخة",
+      "locator": "العدد ٤٤٨، باب الكتب، البند ٢١",
+      "url": "https://ar.wikisource.org/wiki/مجلة_الرسالة/العدد_448/الكتب",
+      "note": "يذكر باب الكتب طبعة مطبعة السلامة بحمص ودور أفرام برصوم في النشر والتصحيح، ويعطي عددًا في وصفه للمحتوى."
+    },
+    {
+      "id": "jubayr-homs-orontes-water-supply-and-gardens-580",
+      "title": "ذكر مدينة حمص وجلب الماء من العاصي في رحلة ابن جبير",
+      "by": "محمد بن أحمد ابن جبير",
+      "year": "زيارة ٥٨٠هـ",
+      "type": "رحلة تاريخية",
+      "locator": "ذكر مدينة حمص، فقرة العين والبساتين في أعقاب وصف حماة",
+      "url": "https://www.arabic-keyboard.info/books/ar/read-book/رحلة-ابن-جبير-ط-دار-بيروت",
+      "note": "يصف الرحالة جلب الماء عبر مسافة تقارب الميل في تقديره، وحزام البساتين حول النهر."
+    },
+    {
+      "id": "ksu-jabajki-homs-water-ibn-hawqal-jubayr-abu-al-fida-reading",
+      "title": "قراءة ابن حوقل وابن جبير وأبي الفداء في دراسة الانتفاع من العاصي",
+      "by": "سلام محمد بشر الجبجكي · مجلة العمارة والتخطيط",
+      "year": "٢٠١٦",
+      "type": "دراسة محكّمة",
+      "locator": "المجلد ٢٨، ص ٦٠، المقابلة بين مصادر المياه والزراعة بحمص وحماة",
+      "url": "https://direct.ksu.edu.sa/server/api/core/bitstreams/5ec0e87e-613b-4b71-9a39-486a8a6edb15/content#page=8",
+      "note": "تنقل الدراسة وصف جلب الماء عند ابن جبير وتعرض قول ابن حوقل في زرع بعض الرساتيق بمياه المطر ووصف أبي الفداء ري البساتين."
+    },
+    {
+      "id": "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918",
+      "title": "مياه الطريق من حسياء إلى حمص في وصف تشرين الأول ١٩١٨",
+      "by": "أرشيف النصب التذكاري الحربي الأسترالي",
+      "year": "١٩١٨",
+      "type": "ملف تاريخي مصوّر",
+      "locator": "RCDIG1005001، ص ٢٨ من الملف، Damascus–Homs (water available along Route)، ١٠ تشرين الأول",
+      "url": "https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1005001/bundled/RCDIG1005001.pdf#page=28",
+      "note": "يميز التقرير بين الماء الوارد إلى برك حسياء وصهاريج شمسين وشنشار وماء العاصي قرب حمص، ويورد قياسات في بعض المواضع."
+    },
+    {
+      "id": "aco-rafoul-evangelical-homs-boarding-pupils-kitchen-1906-1907",
+      "title": "ترتيب الفرع الداخلي في كلية حمص ودوام الطعام والإقامة",
+      "by": "رفول ناصر · النسخة المحفوظة في الجامعة الأميركية في بيروت",
+      "year": "١٩٢٨",
+      "type": "طبعة مصورة",
+      "locator": "ص ١٩–٢٠ في الأصل، الورقتان الرقميتان ٤٥–٤٦ في aub_aco004230",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_lo.pdf#page=45",
+      "note": "يفصّل وصف سنة ١٩٠٦–١٩٠٧ التدبير اليومي للداخلية، ويورد الغذاء والإقامة بحسب فئات الطلاب."
+    },
+    {
+      "id": "aco-rafoul-nasser-homs-school-land-sites-p21-23",
+      "title": "المقر المستأجر وشراء الأرض للمدرسة الإنجيلية بحمص",
+      "by": "رفول ناصر · النسخة المحفوظة في الجامعة الأميركية في بيروت",
+      "year": "١٩٢٨",
+      "type": "طبعة مصورة",
+      "locator": "ص ٢١–٢٣، الأوراق الرقمية ٤٧–٤٩، الفصل كيف اشترينا أرض المدرسة",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_lo.pdf#page=48",
+      "note": "يصف الناشر استعمال البيوت المستأجرة ثم شراء أرض مرتفعة جنوبي المدينة، ويعرض تفصيلًا للقطع في حساب الشراء."
+    },
+    {
+      "id": "dss-patriarchal-8-4-homs-ephesus-council-canons-1929",
+      "title": "قوانين المجمع الأفسسي في نسخة ميخائيل برجاع المكتوبة بحمص",
+      "by": "دائرة الدراسات السريانية",
+      "year": "١٩٢٩",
+      "type": "فهرس مخطوطات",
+      "locator": "قيد ٨–٤ في قسم رسائل الآباء والقوانين",
+      "url": "https://dss-syriacpatriarchate.org/فهارس-المخطوطات/",
+      "note": "يسمي القيد القس ميخائيل بن جرجس برجاع المارديني ويضع نسخة ٢٨٦ صفحة في حمص سنة ١٩٢٩."
+    },
+    {
+      "id": "dss-patriarchal-9-24-homs-said-ibn-batriq-collation-1935",
+      "title": "تقييد معارضة تاريخ سعيد ابن بطريق في حمص",
+      "by": "دائرة الدراسات السريانية",
+      "year": "١٩٣٥",
+      "type": "فهرس مخطوطات",
+      "locator": "قسم التاريخ، القيد ٩–٢٤",
+      "url": "https://dss-syriacpatriarchate.org/فهارس-المخطوطات/",
+      "note": "يذكر الفهرس المعارضة بأصل في حمص، ويورد ٢١٩ صفحة وقياس ١٨ في ٢٨٫٥ سنتيمترًا."
+    },
+    {
+      "id": "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+      "title": "أزمة الحكم في سورية، صفحة عنوان نسخة مكتبات كولومبيا",
+      "by": "عدنان الأتاسي · مكتبات جامعة كولومبيا",
+      "year": "١٩٥٤",
+      "type": "طبعة مصورة",
+      "locator": "columbia_aco001704، الورقة الرقمية ٥، بيانات كانون الثاني ١٩٥٤ وجمادى الأولى ١٣٧٣",
+      "url": "https://mc.dlib.nyu.edu/files/books/columbia_aco001704/columbia_aco001704_lo.pdf#page=5",
+      "note": "تسمي صفحة العنوان عدنان الأتاسي وتثبت مطبعة وزنكوغراف الميتم الإسلامي بحمص وتاريخ ١٩٥٤."
+    },
+    {
+      "id": "aco-princeton-adnan-atassi-1954-homs-title-and-introduction",
+      "title": "أزمة الحكم في سورية، صفحة العنوان والمدخل في نسخة برنستون",
+      "by": "عدنان الأتاسي · مكتبة جامعة برنستون",
+      "year": "١٩٥٤",
+      "type": "طبعة مصورة",
+      "locator": "princeton_aco004299، الورقة الرقمية ٥، والمدخل في الورقة ٩ ص ٣ من الأصل",
+      "url": "https://mc.dlib.nyu.edu/files/books/princeton_aco004299/princeton_aco004299_lo.pdf#page=5",
+      "note": "يطابق العنوان اسم المؤلف والمطبعة والتاريخين. يبدأ المدخل باستعراض التغير الاقتصادي والعمراني والإداري في عهد الاستقلال."
+    },
+    {
+      "id": "sana-mufid-al-amin-house-2008-documentation-centre-homs",
+      "title": "دار مفيد الأمين وتخصيصها لتوثيق تاريخ حمص بعد ترميم ٢٠٠٨",
+      "by": "سانا · مقابلة أمينة القصر رجاء البلال",
+      "year": "٢٠٢٥",
+      "type": "خبر وكالة",
+      "locator": "١٩ أيلول، وصف الموضع قرب جامع السراج وذكر تخصيص القصر بعد الترميم",
+      "url": "https://sana.sy/culture-and-arts/2289297/",
+      "note": "يرد ذكر الترميم عام ٢٠٠٨ وتخصيص الدار مركزًا لتوثيق تاريخ المدينة على لسان أمينة القصر."
+    },
+    {
+      "id": "thawra-mufid-al-amin-house-archaeological-study-centre-plan-2025",
+      "title": "دراسة إعادة تأهيل دار مفيد الأمين ومقترح مركز الدراسات الأثرية",
+      "by": "سهيلة إسماعيل · الثورة، نسخة محفوظة في نبض",
+      "year": "٢٠٢٥",
+      "type": "خبر منقول",
+      "locator": "١٣ تموز، تصريح حسام حاميش، فقرة دار مفيد الأمين",
+      "url": "https://nabd.com/s/157923604-9ab1f2/دارسة-هندسية-لترميم-وتأهيل-المواقع-الأثرية-يحمص",
+      "note": "يعين التقرير دراسة ترميم وتأهيل الدار بطموح تحويلها إلى مركز للدراسات الأثرية."
+    },
+    {
+      "id": "sana-mufid-al-amin-house-follow-up-urban-conservation-2026",
+      "title": "دار مفيد الأمين في خطة متابعة الترميم المعلنة في حمص",
+      "by": "سانا · رئيس دائرة الآثار والمتاحف في حمص",
+      "year": "٢٠٢٦",
+      "type": "خبر وكالة",
+      "locator": "٢١ تشرين الأول، فقرة الأعمال المتوقعة في دار مفيد الأمين",
+      "url": "https://sana.sy/culture-and-arts/2613330/",
+      "note": "يصف التقرير تأهيل الدار بأنه إجراء متوقع بعد العمل في قصر الزهراوي."
+    },
+    {
+      "id": "homs-media-children-book-week-programme-16-november-2026",
+      "title": "إعلان مديرية إعلام حمص عن معرض كتاب الطفل وورشاته",
+      "by": "مديرية إعلام حمص",
+      "year": "٢٠٢٦",
+      "type": "إعلان مؤسسي",
+      "locator": "١٦ تشرين الثاني، الخبر الذي يحدد استمرار المعرض إلى ١٩ تشرين الثاني",
+      "url": "https://homsmd.sy/news/ftht-mdyryh-thqafh-hms-abwab-mardh-ktab-altfl-ahtfaaan-basbwa-alktab-walywm-alaalmy-lltfl",
+      "note": "يصل الإعلان المعرض بأسبوع الكتاب واليوم العالمي للطفل، ويذكر ورشًا مرافقة."
+    },
+    {
+      "id": "alsouriya-homs-children-book-exhibition-first-story-reading-drawing-2026",
+      "title": "ورش كتابة القصة والقراءة والرسم المرافقة لمعرض كتاب الطفل بحمص",
+      "by": "قناة السورية",
+      "year": "٢٠٢٦",
+      "type": "مقابلة صحفية",
+      "locator": "١٦ تشرين الثاني، مقابلة عن برنامج المعرض وفعالياته",
+      "url": "https://alsouriya.tv/homs-culture-childrens-book-fair-interactive-experience-interview/",
+      "note": "تسمي المقابلة ورشة كتابة القصة الأولى وفعاليات القراءة والرسم التي تقام إلى جوار عرض الكتب."
+    },
+    {
+      "id": "aco-rafoul-nasser-college-1928-errata-pages-171-172",
+      "title": "جدول إصلاح الخطأ في آخر تاريخ كلية حمص الوطنية الإنجيلية",
+      "by": "رفول ناصر · النسخة المحفوظة في الجامعة الأميركية في بيروت",
+      "year": "١٩٢٨",
+      "type": "طبعة مصورة",
+      "locator": "ص ١٧١–١٧٢ من المطبوع، الورقتان الرقميتان ١٩٧–١٩٨",
+      "url": "https://mc.dlib.nyu.edu/files/books/aub_aco004230/aub_aco004230_lo.pdf#page=197",
+      "note": "يعيّن التصويب الصفحة والسطر والقراءة الخاطئة وتصحيحها، ويورِد تصويبًا لتاريخ في ص ١١."
+    },
+    {
+      "id": "homs-media-al-qafila-public-digitization-notice-2026",
+      "title": "بيان رقمنة جريدة القافلة الحمصية لإتاحتها عبر صحافة",
+      "by": "مديرية إعلام حمص",
+      "year": "٢٠٢٦",
+      "type": "إعلان مؤسسي",
+      "locator": "خبر عودة القافلة إلى الواجهة ونشأة مشروع الأرشفة الرقمية",
+      "url": "https://homsmd.sy/news/mn-thakrh-hms-alshfyh-tawd-shfyh-alqaflh-ila-alwajhh-hamlhan-byn-sfhatha-shwahd-mn-tarykh-alblad-w-althqafyh-walialamyh",
+      "note": "يعرض البيان خطة الإتاحة العامة للصحيفة في سياق مشروع رقمنة الصحافة المحلية."
+    },
+    {
+      "id": "sahafa-homs-al-qafila-volume-1-1951-guest-596-and-597",
+      "title": "نسخ القافلة المفهرسة في المجلد الأول لعام ١٩٥١",
+      "by": "مديرية ثقافة حمص · صحافة",
+      "year": "١٩٥١ في القيد",
+      "type": "فهرس أعداد",
+      "locator": "المجلد ١، العددان ١–١ و١–٢ ذوا المعرّفين ٥٩٦ و٥٩٧ في العرض العام",
+      "url": "https://sahafa.sy/newspapers/12/volumes/59/issues",
+      "note": "يصل فهرس المجلد بين أرقام الأعداد وعروضها العامة، ويحمل سجل العدد ١–١ سنة ١٩٥١."
+    },
+    {
+      "id": "sahafa-homs-newspaper-volume-70-1961-guest-148-and-149",
+      "title": "جريدة حمص في فهرس المجلد ٧٠ لسنة ١٩٦١",
+      "by": "مديرية ثقافة حمص · صحافة",
+      "year": "١٩٦١ في القيد",
+      "type": "فهرس أعداد",
+      "locator": "المجلد ٧٠، العددان ٧٠–١ و٧٠–٢ ذوا المعرّفين ١٤٨ و١٤٩",
+      "url": "https://sahafa.sy/newspapers/7/volumes/15/issues",
+      "note": "يعرض السجل سنة ١٩٦١ للعددين التجريبيين اللذين قوبلا في الفهرس."
     }
   ],
   "articles": [
@@ -14050,7 +14510,8 @@
         "homs-masdud-lintel",
         "homs-aga-farkouh-house-fabric",
         "emesa-infant-hercules-mosaic-catalogue",
-        "homs-zahrawi-school-basalt-and-roof-conservation-2025"
+        "homs-zahrawi-school-basalt-and-roof-conservation-2025",
+        "homs-mufid-al-amin-house-documentation-centre-reuse"
       ],
       "sections": [
         {
@@ -16595,7 +17056,8 @@
         "ghayath-akhras-homs-group-kamel-2009",
         "ghayath-akhras-village-one-london-1978",
         "ghayath-akhras-mouna-ostiwani-siwann-gallery",
-        "ghayath-akhras-authority-name-variants-and-archive-catalogue"
+        "ghayath-akhras-authority-name-variants-and-archive-catalogue",
+        "ghayath-akhras-burhan-karkutli-seven-postcards-1960"
       ],
       "batch": 3,
       "edition": 13,
@@ -17521,7 +17983,8 @@
         "homs-cadastre-levelling-register-345",
         "homs-aerial-1933-ifpo-21535",
         "homs-municipal-planning-contracts-1932-1934-and-1945-sheet",
-        "homs-1942-environs-sheet-and-1945-city-map-scale"
+        "homs-1942-environs-sheet-and-1945-city-map-scale",
+        "hasya-shamsin-homs-water-cisterns-route-note-1918"
       ],
       "focus": "أي معالم يمكن تعيينها في نسختَي اللوحة من ١٩٤١ و١٩٤٢؟",
       "question": "homs-topographic-maps-1934-1942-evidence",
@@ -19742,7 +20205,8 @@
         "khalil-droubi-qafilah-preservation-2026",
         "sami-droubi-dostoevsky-cairo-1967-edition",
         "homs-library-counts-public-and-private-zaydan-1914",
-        "homs-childrens-library-mishkat-digital-inventory-2026"
+        "homs-childrens-library-mishkat-digital-inventory-2026",
+        "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026"
       ],
       "focus": "أين حُفظت محاضر إنشاء الدار وفهارس مجموعاتها وإحصاءات الرواد الأولى؟",
       "question": "homs-national-library-first-decade-evidence",
@@ -20004,7 +20468,8 @@
         "sami-droubi-teachers-college-and-homs-classrooms",
         "sami-droubi-jamal-atassi-fanon-1963",
         "ihsan-bayyat-memoir-publication-and-droubi-house-memory",
-        "sami-droubi-korolenko-blind-musician-damascus-moscow"
+        "sami-droubi-korolenko-blind-musician-damascus-moscow",
+        "sami-droubi-eternal-husband-three-edition-records-1958-1977"
       ],
       "focus": "ما تواريخ الإيداع وصفحات العنوان التي توثق نشر كل جزء من ترجمة سامي الدروبي؟",
       "question": "sami-droubi-dostoevsky-cairo-1967-edition-evidence",
@@ -22986,7 +23451,8 @@
       "related": [
         "homs-medieval-water-journey-and-geography",
         "homs-bab-suq-noria-water-route",
-        "homs-five-roads-fountain-droubi"
+        "homs-five-roads-fountain-droubi",
+        "homs-orontes-distance-water-supply-ibn-jubayr-580"
       ],
       "focus": "أي حجّة وقف أو كشف إصلاح يسمّي سبيلًا قرب باب السوق أو الجامع النوري؟",
       "question": "homs-public-water-fountains-market-types-evidence",
@@ -24192,7 +24658,8 @@
         "homs-hud-dreib-walks",
         "omar-akhras-scientific-school-petition-1912",
         "homs-hashimiya-premises-saraya-hamidiyya-jurat",
-        "homs-manbaa-irfan-school-1913-and-muadh"
+        "homs-manbaa-irfan-school-1913-and-muadh",
+        "homs-evangelical-school-from-rented-houses-to-land"
       ],
       "focus": "أي خريطة أو دفتر أملاك يرسم حد الأرض التي طلبتها المدرسة قرب الخندق؟",
       "question": "homs-scientific-school-bab-hud-petition-site-1912-evidence",
@@ -24583,7 +25050,8 @@
         "hanna-khabbaz-at-homs-1905",
         "homs-boys-boarding-school-nelson-photo-1914",
         "homs-girls-schools-public-names-1935-1938",
-        "homs-jesuit-college-secondary-level-1961"
+        "homs-jesuit-college-secondary-level-1961",
+        "homs-evangelical-boarding-meals-and-recreation-1906-1907"
       ],
       "focus": "أي بطاقة أو تقرير من الإرسالية يثبت الاسم المحلي للمدرسة الداخلية للبنات وسنوات عملها في حمص؟",
       "question": "homs-girls-boarding-school-presbyterian-catalogues-evidence",
@@ -24967,7 +25435,8 @@
         "boarding-school-association",
         "hanna-khabbaz-at-homs-1905",
         "homs-girls-boarding-school-presbyterian-catalogues",
-        "homs-hashimiya-1920-photo-and-attribution"
+        "homs-hashimiya-1920-photo-and-attribution",
+        "homs-evangelical-boarding-meals-and-recreation-1906-1907"
       ],
       "focus": "أي خريطة أو بطاقة تصوير تحدد موقع داخلية البنين الظاهرة في طبعة ١٩١٤؟",
       "question": "homs-boys-boarding-school-nelson-photo-1914-evidence",
@@ -25393,7 +25862,8 @@
         "homs-qaysariyya-retail-after-restoration-2023",
         "homs-textbook-warehouse-and-local-printing",
         "homs-household-study-when-textbooks-were-missing",
-        "homs-children-book-selection-zanubia-fair-2025"
+        "homs-children-book-selection-zanubia-fair-2025",
+        "homs-youth-reading-paper-price-and-screen-accounts-2026"
       ],
       "focus": "أي قائمة أسبوعية متجانسة تتيح مقارنة أسعار القرطاسية في بداية العام ونهايته؟",
       "question": "homs-school-stationery-retail-2026-evidence",
@@ -28769,7 +29239,8 @@
       "summary": "يشبّه ابن جبير منظر حمص على البعد بإشبيلية في البسيط وهيئة الموضع، ويعزو خبر التسمية إلى ما يُذكر.",
       "related": [
         "homs-khan-al-sabil-travel-arrival-1184",
-        "homs-citadel-silhouette-muqaddasi-jubayr"
+        "homs-citadel-silhouette-muqaddasi-jubayr",
+        "homs-orontes-distance-water-supply-ibn-jubayr-580"
       ],
       "focus": "أي النصوص الأندلسية القديمة توثق استعمال اسم حمص لإشبيلية وسياقه؟",
       "question": "homs-seville-landscape-memory-ibn-jubayr-evidence",
@@ -29767,7 +30238,8 @@
       "related": [
         "homs-rawda-cafe-saraya-quwatli",
         "homs-farah-cafe-morning-afternoon",
-        "homs-banjakiya-holiday-river-outings"
+        "homs-banjakiya-holiday-river-outings",
+        "homs-youth-reading-paper-price-and-screen-accounts-2026"
       ],
       "focus": "ما أقدم إعلان مؤرّخ يظهر اسم البرازيل الحمصي؟",
       "question": "homs-brazil-cafe-reading-coffee-memory-evidence",
@@ -48947,7 +49419,8 @@
       "summary": "تصف بطاقة تونس طبعة دار اليقظة في ١٨٥ صفحة دون تعيين سنة نشر. وتؤرخ بطاقة مكتبة الدولة الروسية طبعة دار التقدم ذات ٢٢٢ صفحة إلى ١٩٨٠.",
       "related": [
         "sami-droubi-dostoevsky-cairo-1967-edition",
-        "sami-droubi-dib-collected-editions-talia-and-wahda-beirut"
+        "sami-droubi-dib-collected-editions-talia-and-wahda-beirut",
+        "sami-droubi-eternal-husband-three-edition-records-1958-1977"
       ],
       "focus": "أي صفحة طبع تعين سنة إصدار «الموسيقي الأعمى» في دمشق، وما الذي تبدّل في طبعة موسكو؟",
       "question": "sami-droubi-korolenko-blind-musician-damascus-moscow-evidence",
@@ -48995,7 +49468,8 @@
       "summary": "يفضل سجل الاستناد رسم «غياث الأخرس» بالعربية ويبيّن ضم معرّف لاتيني سابق إلى سجله. ويعرض دليل أوراق أتاسي ورود اسمه في ندوات المعارض.",
       "related": [
         "ghayath-akhras-atassi-exhibition-1993",
-        "ghayath-akhras-mouna-ostiwani-siwann-gallery"
+        "ghayath-akhras-mouna-ostiwani-siwann-gallery",
+        "ghayath-akhras-burhan-karkutli-seven-postcards-1960"
       ],
       "focus": "أي مطبوعة من أوراق المعارض تبين رسم الفنان لاسمه في التوقيع أو البيانات الثنائية اللغة؟",
       "question": "ghayath-akhras-authority-name-variants-and-archive-catalogue-evidence",
@@ -49241,7 +49715,12 @@
       "summary": "يذكر طرازي ضم مخطوطات من دير الزعفران إلى خزانة حمص عند إقامة أفرام برصوم فيها. ويعين مشروع هيل خزانة أبرشية حمص بأرقام مستقلة.",
       "related": [
         "homs-soah-archdiocese-manuscripts-catalogue-counts-2012-2022",
-        "ephrem-barsoum-1953-manuscript-and-published-works"
+        "ephrem-barsoum-1953-manuscript-and-published-works",
+        "homs-bar-talli-treasures-nuh-shaba-copy-1934",
+        "firqlus-harclean-gospels-catalogue-two-parts-1475-1920",
+        "homs-nabk-hosoyos-liturgical-books-copy-1533",
+        "homs-john-damascene-two-copies-1939-1940",
+        "homs-salama-press-barsoum-two-printed-titles-1940-1943"
       ],
       "focus": "أي مخطوطات في حمص تحمل قيدًا يربط حيازتها السابقة بدير الزعفران؟",
       "question": "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum-evidence",
@@ -49338,7 +49817,9 @@
       "related": [
         "homs-zaki-naddaf-printing-at-shaheen-and-handloom-career",
         "homs-library-counts-public-and-private-zaydan-1914",
-        "homs-1910-manaqib-book-imprint-bookseller-and-appendix"
+        "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
+        "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026",
+        "homs-al-qafila-1951-and-homs-paper-1961-public-issues"
       ],
       "focus": "أين تحفظ أعداد تشرين الثاني ١٩٠٩ ونيسان ١٩١٤، وكيف تسمي ترويساتها محرري الجريدة؟",
       "question": "homs-newspaper-1909-issue-date-editors-harvard-clue-evidence",
@@ -49390,7 +49871,8 @@
         "diaspora-printing-gift",
         "homs-newspaper-1909-issue-date-editors-harvard-clue",
         "homs-al-andalus-press-ratib-hakimi-ishfaq-and-itibar",
-        "homs-historical-bookshops-old-souks-dublan-juret-shayyah"
+        "homs-historical-bookshops-old-souks-dublan-juret-shayyah",
+        "homs-rafoul-nasser-college-annals-new-press-1928"
       ],
       "focus": "أي إعلان في جرائد المدينة يثبت اسم بائع الطبعة وثمنها أو أماكن توزيعها خارج حمص؟",
       "question": "homs-1910-manaqib-book-imprint-bookseller-and-appendix-evidence",
@@ -49440,7 +49922,9 @@
       "related": [
         "homs-atassi-jamali-damawi-sibai-house-libraries-1914",
         "homs-namli-scientific-school-rent-and-income",
-        "homs-al-andalus-press-ratib-hakimi-ishfaq-and-itibar"
+        "homs-al-andalus-press-ratib-hakimi-ishfaq-and-itibar",
+        "homs-salama-press-barsoum-two-printed-titles-1940-1943",
+        "adnan-atassi-azmat-alhukm-homs-two-copies-1954"
       ],
       "focus": "أين تحدد مقدمة الشرح المواد التي أكملها محمد طاهر الأتاسي وموضع بداية عمله؟",
       "question": "homs-sharh-majalla-atassi-volume-three-print-1934-evidence",
@@ -49489,7 +49973,8 @@
       "summary": "تسمي صفحة «الإشفاق» راتب حاكمي ناشرًا ومطبعة الأندلس موضعًا للطبع، ويثبت مدخل «الاعتبار» للمطبعة طبعة مؤرخة في ١٩٦٦.",
       "related": [
         "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
-        "homs-sharh-majalla-atassi-volume-three-print-1934"
+        "homs-sharh-majalla-atassi-volume-three-print-1934",
+        "homs-rafoul-nasser-college-annals-new-press-1928"
       ],
       "focus": "ما سنة طبعة «الإشفاق» في حمص، وأي قائمة تثبت العناوين التي نشرها راتب حاكمي في مطبعة الأندلس؟",
       "question": "homs-al-andalus-press-ratib-hakimi-ishfaq-and-itibar-evidence",
@@ -49681,7 +50166,8 @@
       "related": [
         "qattina-kurd-ali-wasfi-atassi-qadas-aswan-1911",
         "qattina-tower-benchmark-brosse-van-berchem-1923",
-        "qattina-dam-phases"
+        "qattina-dam-phases",
+        "homs-orontes-distance-water-supply-ibn-jubayr-580"
       ],
       "focus": "أي نقاط من مسح السد تقابل نقطتي القياس المذكورتين في تقويم البلدان وأين كان موضع البرجين؟",
       "question": "qattina-dam-abulfida-1287-cubits-and-two-towers-evidence",
@@ -49779,7 +50265,9 @@
       "summary": "يصف هيل ورقة صليب هندسي زينت نهاية كتاب قراءات مؤرخ إلى ١٧٩٦. ويذكر الشرح كتابات لاحقة تتعلق بأفرام برصوم وأعماله في حمص.",
       "related": [
         "ephrem-barsoum-1953-manuscript-and-published-works",
-        "homs-targuman-eliya-nisibis-three-column-manuscript"
+        "homs-targuman-eliya-nisibis-three-column-manuscript",
+        "homs-bar-talli-treasures-nuh-shaba-copy-1934",
+        "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701"
       ],
       "focus": "ما رقم المخطوط الذي يحمل الصليب، ومتى كتب التقييد اللاحق ومن وقعه؟",
       "question": "homs-gospel-lectionary-1796-cross-and-barsoum-later-writing-evidence",
@@ -49828,7 +50316,8 @@
       "related": [
         "homs-school-stationery-retail-2026",
         "homs-household-study-when-textbooks-were-missing",
-        "homs-childrens-library-mishkat-digital-inventory-2026"
+        "homs-childrens-library-mishkat-digital-inventory-2026",
+        "homs-children-book-week-story-writing-workshops-2026"
       ],
       "focus": "أي قوائم للجناح تحدد عناوين الأطفال المعروضة وما اختارته الأسر والطلاب في حمص؟",
       "question": "homs-children-book-selection-zanubia-fair-2025-evidence",
@@ -49876,7 +50365,9 @@
       "related": [
         "homs-children-book-selection-zanubia-fair-2025",
         "homs-national-library-first-decade",
-        "homs-private-library-preservation-family-2011-2026"
+        "homs-private-library-preservation-family-2011-2026",
+        "talkalakh-cultural-centre-reading-library-halls-1978-2026",
+        "homs-children-book-week-story-writing-workshops-2026"
       ],
       "focus": "هل تتوافر قائمة استعلام عن رصيد مكتبة الطفل، وما وحدة العد في خانة الثمانية آلاف؟",
       "question": "homs-childrens-library-mishkat-digital-inventory-2026-evidence",
@@ -49924,7 +50415,8 @@
       "summary": "تؤرخ رواية الأسرة إغلاق حجرة الكتب إلى تشرين الأول ٢٠١١، ويؤرخ خبر الجزيرة ظهورها بعد فتحها في أيلول ٢٠٢٦. ويذكر التقرير كتبًا وإجازات ووثائق عائلية.",
       "related": [
         "homs-childrens-library-mishkat-digital-inventory-2026",
-        "homs-atassi-jamali-damawi-sibai-house-libraries-1914"
+        "homs-atassi-jamali-damawi-sibai-house-libraries-1914",
+        "rastan-library-2018-book-rescue-and-opening-stock"
       ],
       "focus": "أي عناوين من المكتبة يمكن إسناد وصفها إلى فهرس منشور بموافقة أصحابها؟",
       "question": "homs-private-library-preservation-family-2011-2026-evidence",
@@ -49956,6 +50448,1228 @@
           "grade": "unresolved",
           "refs": [
             "aljazeera-homs-private-library-preserved-2011-2026-report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-bar-talli-treasures-nuh-shaba-copy-1934",
+      "title": "«الكنوز» بخط نوح شابا البرطلي في حمص سنة ١٩٣٤",
+      "axis": "archaeology",
+      "also": [],
+      "period": "modern",
+      "topic": "مخطوطات",
+      "scope": "حمص · فهرس البطريركية السريانية",
+      "summary": "تعيّن بطاقة واحدة من الخزانة كتاب «الكنوز» وأثر نسخه في حمص في الثلاثينيات، باسم ناسخه وعدد صفحاته ومقاسه.",
+      "related": [
+        "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+        "homs-gospel-lectionary-1796-cross-and-barsoum-later-writing",
+        "homs-john-damascene-two-copies-1939-1940",
+        "homs-patriarchal-manuscripts-copy-and-collation-1929-1935"
+      ],
+      "focus": "ماذا تقول خاتمة نسخة «الكنوز» عن من طلب النسخ؟",
+      "question": "homs-bar-talli-treasures-nuh-shaba-copy-1934-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "copy",
+          "title": "النسخة ٤–٧",
+          "text": "يفهرس الكتاب بعنوان «الكنوز» وينسب تأليفه إلى سويريوس يعقوب البرطلي. ويضع نسخ هذه النسخة في حمص سنة ١٩٣٤ على يد الربان نوح شابا البرطلي، في ٣٣٠ صفحة بقياس ١٦ في ٢٤٫٥ سنتيمترًا.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-4-7-homs-bar-talli-treasures-1934"
+          ]
+        },
+        {
+          "id": "catalogue",
+          "title": "مجاورة النسخ في الفهرس",
+          "text": "يسبق القيدَ كتابٌ آخر خطه يوحنا دولباني سنة ١٩٢٤. وتليه مادة يقدّر الفهرس تاريخ أصلها بالقرن الثاني عشر ويذكر تجديدها في قرون لاحقة. يضم هذا الباب آثارًا متفاوتة التاريخ، ويحفظ لكل كتاب رقمه.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-4-7-homs-bar-talli-treasures-1934"
+          ]
+        },
+        {
+          "id": "provenance",
+          "title": "من النسخ إلى القيد",
+          "text": "يحدد وصف الفهرس عمل الناسخ في زمن النسخة. وتبقى الجهة التي كُلّف لحسابها بالنسخ ومسار دخول المجلد إلى الخزانة رهني خاتمته أو سجل ضمه.",
+          "grade": "unresolved",
+          "refs": [
+            "dss-patriarchal-catalogue-4-7-homs-bar-talli-treasures-1934"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "firqlus-harclean-gospels-catalogue-two-parts-1475-1920",
+      "title": "إنجيل فرقلس والقسم الثاني المنسوخ في دير مار موسى",
+      "axis": "archaeology",
+      "also": [],
+      "period": "medieval",
+      "topic": "مخطوطات ومنشأ النسخ",
+      "scope": "فرقلس · النبك · الخزانة البطريركية",
+      "summary": "يربط الفهرس بين مخطوط حرقلي جُلب من فرقلس سنة ١٩٢٠ وجزء ثانٍ يحمل وصفًا لنسخه سنة ١٤٧٥ في دير مار موسى.",
+      "related": [
+        "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+        "homs-nabk-hosoyos-liturgical-books-copy-1533"
+      ],
+      "focus": "ما العلامة المادية التي تصل قيد فرقلس بالقسم المنسوخ في النبك؟",
+      "question": "firqlus-harclean-gospels-catalogue-two-parts-1475-1920-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "first",
+          "title": "الجزء الآتي من فرقلس",
+          "text": "يصف القيد ١–٣ واحدًا وعشرين كراسًا بقياس ٢٠ في ٣٠ سنتيمترًا، فيها نص سرياني وعربي كرشوني. يقدّر زمن الكتابة بالقرن الخامس عشر ويجعل فرقلس موضع الجلب سنة ١٩٢٠.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-1-3-1-11-firqlus-harclean-gospels"
+          ]
+        },
+        {
+          "id": "second",
+          "title": "لوقا ويوحنا في القيد الثاني",
+          "text": "يعرّف القيد ١–١١ المجلد بأنه القسم الثاني، ويذكر فيه إنجيلي لوقا ويوحنا. ويسمي الربان يوسف بن القس هرون، ويؤرخ عمله في دير مار موسى سنة ١٧٨٦ يونانية، الموافقة لعام ١٤٧٥ بحسب الفهرس.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-1-3-1-11-firqlus-harclean-gospels"
+          ]
+        },
+        {
+          "id": "joining",
+          "title": "وصل الجزأين",
+          "text": "يعتمد الوصل الحالي على إحالة الفهرس وتشابه المقاس. ومن شأن مقارنة تعاقب الكراريس ومقدمات الأناجيل أن تضبط مدى استمرار النسخة المادية بين القيدين.",
+          "grade": "unresolved",
+          "refs": [
+            "dss-patriarchal-catalogue-1-3-1-11-firqlus-harclean-gospels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-nabk-hosoyos-liturgical-books-copy-1533",
+      "title": "الحوسايات بين كنيسة حمص ودير مار موسى سنة ١٥٣٣",
+      "axis": "institutions",
+      "also": [],
+      "period": "ottoman",
+      "topic": "خزائن الكنائس",
+      "scope": "كنيسة حمص · دير مار موسى بالنبك",
+      "summary": "يؤرخ الفهرس نسخ القسم التالي من الحوسايات سنة ١٥٣٣ في موضعين، بما يفتح تحقيقًا في توزع العمل على الكنيسة والدير.",
+      "related": [
+        "firqlus-harclean-gospels-catalogue-two-parts-1475-1920",
+        "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+        "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701"
+      ],
+      "focus": "أين وقع الفصل بين الجزء المكتوب في الكنيسة والجزء المكتوب في الدير؟",
+      "question": "homs-nabk-hosoyos-liturgical-books-copy-1533-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "sequence",
+          "title": "ترتيب القسمين في الفهرس",
+          "text": "في القيد ٥–٣٩ تسع وثمانون حوساية تمتد من مطلع الصوم إلى أسبوع السعانين، مع تقدير زمن النسخة بالقرن الخامس عشر. ويليه قيد ٥–٤٠ بالقياس نفسه، ٢٠ في ٢٩ سنتيمترًا.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-5-39-5-40-hosoyos-homs-nabk-1533"
+          ]
+        },
+        {
+          "id": "places",
+          "title": "قيد حمص والنبك",
+          "text": "يؤرخ الفهرس ٥–٤٠ بسنة ١٨٤٤ يونانية ويقابلها بعام ١٥٣٣. ويذكر نسخ الكتاب في كنيسة حمص ودير مار موسى بالنبك.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-5-39-5-40-hosoyos-homs-nabk-1533"
+          ]
+        },
+        {
+          "id": "calendar",
+          "title": "حدود نسبة القسمين",
+          "text": "يخص خبر الموضعين قيد القسم الثاني، فيما يعود تقدير القرن الخامس عشر إلى القيد السابق. يتطلب توزيع أقسام النسخ وتعيين اسم الكنيسة قراءة الخاتمة وما يتصل بها.",
+          "grade": "unresolved",
+          "refs": [
+            "dss-patriarchal-catalogue-5-39-5-40-hosoyos-homs-nabk-1533"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-john-damascene-two-copies-1939-1940",
+      "title": "يوحنا الدمشقي في نسختين حمصيتين من عامي ١٩٣٩ و١٩٤٠",
+      "axis": "institutions",
+      "also": [],
+      "period": "modern",
+      "topic": "المقابلة والنسخ",
+      "scope": "حمص · فهرس المخطوطات البطريركية",
+      "summary": "تذكر بطاقتان ناسخًا سيناويًا واحدًا وسنة أصل واحدة لكتابين نُسخا بحمص. تُحفظ خصائص كل قيد لاستبانة علاقة المجلدين بأصلهما.",
+      "related": [
+        "homs-bar-talli-treasures-nuh-shaba-copy-1934",
+        "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+        "homs-patriarchal-manuscripts-copy-and-collation-1929-1935"
+      ],
+      "focus": "هل نُقل الكتابان الحمصيان من مجلد واحد مؤرخ بعام ١٧٩٤؟",
+      "question": "homs-john-damascene-two-copies-1939-1940-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "logic",
+          "title": "كتاب الفلسفة والمنطق",
+          "text": "يذكر القيد ٦–١٦ رسالة تتقدم ثلاثة وخمسين فصلًا في ١٠٢ صفحة، ويؤرخ الفراغ من النسخ في حمص بعام ١٩٣٩ عن نسخة بخط أنتيموس راهب دير طور سينا مؤرخة بعام ١٧٩٤.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-4-47-6-16-damascene-homs-copies-1939-1940"
+          ]
+        },
+        {
+          "id": "theology",
+          "title": "كتاب يوحنا بأربعة أبواب",
+          "text": "يسمي القيد ٤–٤٧ البطريرك سلبستروس مترجمًا والراهب جرجس بهنام ناسخًا في حمص سنة ١٩٤٠. يقع في ٢١٢ صفحة، وتقسم مادته إلى أربعة أبواب. ويرد فيه أيضًا اسم أنتيموس الدمشقي الراهب في دير سينا وعام ١٧٩٤.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-4-47-6-16-damascene-homs-copies-1939-1940"
+          ]
+        },
+        {
+          "id": "copytext",
+          "title": "شاهد الأصل",
+          "text": "يجتمع القيدان في اسم الناسخ القديم وسنة النسخ التي ينقلان عنها. يعيّن فهرس الأصل أو الخاتمتان ما إذا كان النقل عن مجلد واحد يجمع النصين أو عن نسختين للناسخ نفسه.",
+          "grade": "unresolved",
+          "refs": [
+            "dss-patriarchal-catalogue-4-47-6-16-damascene-homs-copies-1939-1940"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701",
+      "title": "كتاب الجناز المُهدى إلى أم الزنار سنة ١٧٠١",
+      "axis": "institutions",
+      "also": [],
+      "period": "ottoman",
+      "topic": "الهبات وتملّك الكتب",
+      "scope": "كنيسة أم الزنار · حمص",
+      "summary": "يعيّن قيد كتاب الجناز اسم الناسخ والمُهدي والكنيسة ويؤرخ الهبة بيومها، فيتيح تأريخ واقعة انتقال الكتاب إلى الكنيسة.",
+      "related": [
+        "homs-gospel-lectionary-1796-cross-and-barsoum-later-writing",
+        "homs-nabk-hosoyos-liturgical-books-copy-1533"
+      ],
+      "focus": "أين كُتب تقييد إهداء كتاب الجناز في المجلد؟",
+      "question": "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "names",
+          "title": "الخط والإهداء",
+          "text": "ينسب القيد ٥–٦٥ الخط إلى موسى بن حنون ويذكر قياس الكتاب، ١٩ في ٢٧ سنتيمترًا. ويسجل إهداء الخوري يوحنا بن المقدسي منصور الحمصي الكتاب إلى كنيسة العذراء أم الزنار في ٢٧ حزيران ١٧٠١.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-5-65-umm-al-zunnar-funeral-book-gift-1701"
+          ]
+        },
+        {
+          "id": "description",
+          "title": "تعيين الكتاب بين كتب الجناز",
+          "text": "يسجل الفهرس في الباب نفسه كتب جناز متعددة. ويجمع قيد النسخة الحمصية بين اسم الكنيسة وتاريخ الهبة واسم الخطاط، وهي قرائن تتيح تعيينها إذا تكرر عنوان «طقس الجناز» في فهرس آخر.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-catalogue-5-65-umm-al-zunnar-funeral-book-gift-1701"
+          ]
+        },
+        {
+          "id": "date",
+          "title": "تأريخ الهبة",
+          "text": "يتصل اليوم المذكور بفعل الإهداء في وصف الفهرس. وتبقى سنة نسخ الكتاب أو مدة بقائه في الكنيسة بحاجة إلى قراءة قيده المادي وسجلات انتقاله.",
+          "grade": "unresolved",
+          "refs": [
+            "dss-patriarchal-catalogue-5-65-umm-al-zunnar-funeral-book-gift-1701"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sami-droubi-eternal-husband-three-edition-records-1958-1977",
+      "title": "«الزوج الأبدي» بترجمة سامي الدروبي في ثلاثة سجلات نشر",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "ترجمات سامي الدروبي",
+      "scope": "حمص · دمشق · القاهرة · الدوحة",
+      "summary": "يسمّي فهرس قطر ترجمة الدروبي في قيد مؤرخ بعام ١٩٥٨، وتورد «سوريتنا» دمشق ١٩٥٩. وتعين ببليوغرافيا الإسكندرية إصدارًا قاهريًا لاحقًا في سلسلة روائع الهلال.",
+      "related": [
+        "sami-droubi-dostoevsky-cairo-1967-edition",
+        "sami-droubi-korolenko-blind-musician-damascus-moscow"
+      ],
+      "focus": "هل تدل سجلات ١٩٥٨ و١٩٥٩ على طبعتين أو على اختلاف في تأريخ طبعة واحدة؟",
+      "question": "sami-droubi-eternal-husband-three-edition-records-1958-1977-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "qatar",
+          "title": "تاريخ النسخة في فهرس قطر",
+          "text": "تجمع بطاقة i16099345 صيغة العنوان العربية مع عنوان الرواية اللاتيني واسم سامي الدروبي في خانة المسؤولية. وترد ١٩٥٨ في قيد الفهرس ورقم الطلب PG3327.A7 V5 1958.",
+          "grade": "single",
+          "refs": [
+            "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958"
+          ]
+        },
+        {
+          "id": "damascus",
+          "title": "إحالة دمشق لسنة ١٩٥٩",
+          "text": "تذكر قائمة «سوريتنا» ترجمة الكتاب في دمشق سنة ١٩٥٩. يحتاج الجمع بين التاريخين إلى صورة صفحة العنوان وظهرها للنسخة المفهرسة في قطر وإلى شاهد لطبعة دمشق.",
+          "grade": "conflicting",
+          "refs": [
+            "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959",
+            "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958"
+          ]
+        },
+        {
+          "id": "cairo",
+          "title": "عدد مستقل في روائع الهلال",
+          "text": "تذكر مكتبة الإسكندرية نسخة القاهرة لنفس الترجمة برقم ٣٤٥ في روائع الهلال، وتقدر نشرها بعام ١٩٧٧. رقم السلسلة وسيلة لتعيين هذه الطبعة عند فحص نسخها ومقارنتها بالشواهد المبكرة.",
+          "grade": "single",
+          "refs": [
+            "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ghayath-akhras-burhan-karkutli-seven-postcards-1960",
+      "title": "بطاقات غياث الأخرس إلى برهان كركوتلي في أرشيف ماسا",
+      "axis": "people",
+      "also": [],
+      "period": "modern",
+      "topic": "مراسلات الفنانين",
+      "scope": "ملف الأخرس · مجموعة برهان كركوتلي",
+      "summary": "يتيح فهرس مجموعة كركوتلي تعيين سبع بطاقات ينسبها إلى غياث الأخرس، أربع منها مؤرخة بين آذار وحزيران ١٩٦٠ وثلاث بلا تاريخ في الوصف.",
+      "related": [
+        "ghayath-akhras-authority-name-variants-and-archive-catalogue",
+        "ghayath-akhras-atassi-exhibition-1993"
+      ],
+      "focus": "أي البطاقات يتيح ختمها أو تاريخها المكتوب توسعة خط المراسلة الفني؟",
+      "question": "ghayath-akhras-burhan-karkutli-seven-postcards-1960-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "dated",
+          "title": "أربع بطاقات مؤرخة في سنة واحدة",
+          "text": "تظهر بطاقات ٢٠٠٩١ و٢٠٠٨٩ و٢٠٠٩٠ و٢٠٠٨٨ بأيام ٢٧ آذار و١٨ نيسان و٢٠ نيسان و١٤ حزيران ١٩٦٠ على الترتيب. يرد اسم الأخرس في خانة المنشئ للثلاث الأولى، وفي وصف البطاقة الرابعة.",
+          "grade": "corroborated",
+          "refs": [
+            "masa-karkutli-postcard-ghayath-akhras-20091",
+            "masa-karkutli-postcard-ghayath-akhras-20089",
+            "masa-karkutli-postcard-ghayath-akhras-20090",
+            "masa-karkutli-postcard-ghayath-akhras-20088"
+          ]
+        },
+        {
+          "id": "undated",
+          "title": "سجلات بقي تاريخها مفتوحًا",
+          "text": "تسمي الأوصاف الثلاثة الأخرس وكركوتلي بالاتجاه نفسه في المراسلة، وتحفظ لكل بطاقة رقمًا مستقلًا. يتطلب ربطها بتسلسل البطاقات المؤرخة قرينة على الأختام أو على تاريخ مسجل في المتن.",
+          "grade": "unresolved",
+          "refs": [
+            "masa-karkutli-postcard-ghayath-akhras-20246",
+            "masa-karkutli-postcard-ghayath-akhras-20286",
+            "masa-karkutli-postcard-ghayath-akhras-20288"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "شاهد على المراسلة الفنية",
+          "text": "تبيّن سجلات المجموعة وجود مراسلة من الأخرس إلى كركوتلي قبل المطبوعات الفنية المؤرخة للأخرس بسنة ١٩٦٥ في سجل دالول. وتبقى مواضع الإرسال وموضوعات البطاقات مرتبطة بفحص الوثيقة نفسها.",
+          "grade": "corroborated",
+          "refs": [
+            "masa-karkutli-postcard-ghayath-akhras-20091",
+            "masa-karkutli-postcard-ghayath-akhras-20088",
+            "dalloul-ghayath-untitled-1965-large"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rafoul-nasser-college-annals-new-press-1928",
+      "title": "تاريخ كلية حمص وطبعة المطبعة الجديدة سنة ١٩٢٨",
+      "axis": "trade",
+      "also": [],
+      "period": "mandate",
+      "topic": "الطباعة والتمويل التعليمي",
+      "scope": "المطبعة الجديدة · كلية حمص الوطنية الإنجيلية",
+      "summary": "تسمي صفحة عنوان كتاب رفول ناصر لجنة الكلية في سطر النفقة، ومطبعة حمص في سطر الطبع، وتؤرخ النسخة بسنة ١٩٢٨.",
+      "related": [
+        "homs-1910-manaqib-book-imprint-bookseller-and-appendix",
+        "homs-al-andalus-press-ratib-hakimi-ishfaq-and-itibar",
+        "homs-salama-press-barsoum-two-printed-titles-1940-1943",
+        "homs-evangelical-boarding-meals-and-recreation-1906-1907",
+        "homs-evangelical-school-from-rented-houses-to-land",
+        "homs-rafoul-nasser-college-annals-errata-print-memory-1928"
+      ],
+      "focus": "هل يعيّن سجل لجنة الكلية مقدار الطبعة ووجهات توزيعها؟",
+      "question": "homs-rafoul-nasser-college-annals-new-press-1928-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "imprint",
+          "title": "المؤلف والطابع ولجنة الكلية",
+          "text": "تعرّف صفحة العنوان رفول ناصر بمؤسس الكلية وتؤطر تاريخها بين ١٩٠١ و١٩٢٨. وفي أسفلها يرد التمويل من لجنة الكلية واسم المطبعة الجديدة بحمص، ثم تاريخ ١٩٢٨.",
+          "grade": "original",
+          "refs": [
+            "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding"
+          ]
+        },
+        {
+          "id": "copy",
+          "title": "تعيين النسخة المعروضة",
+          "text": "يوافق قيد مجموعات العربية على الإنترنت موضع الطباعة وتاريخها، ويربط العرض الرقمي بنسخة الجامعة الأميركية في بيروت. يفتح اسم المطبعة المحدد في العنوان مسارًا لفهرسة إنتاجها من مواد محلية أخرى.",
+          "grade": "corroborated",
+          "refs": [
+            "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+            "aco-rafoul-nasser-1928-homs-new-press-catalogue-entry"
+          ]
+        },
+        {
+          "id": "circulation",
+          "title": "حجم الطبعة وتوزيعها",
+          "text": "تفيد صفحة العنوان بجهة النفقة. تحتاج معرفة عدد النسخ وسعرها أو جهات إهدائها إلى سجل اللجنة أو إعلانات الكتاب عند صدوره ومقابلة علامات التملّك في نسخ أخرى.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rastan-library-2018-book-rescue-and-opening-stock",
+      "title": "مكتبة الرستن سنة ٢٠١٨ وما وصل إليها من كتب المركز القديم",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "إنقاذ مجموعات الكتب",
+      "scope": "الرستن · مكتبة أحمد خلف",
+      "summary": "يعرض العدد ٣٢٢ من «عنب بلدي» مراحل جمع كتب المركز القديم ثم افتتاح قاعة مطالعة وإعارة في الرستن في ١٦ نيسان ٢٠١٨.",
+      "related": [
+        "homs-private-library-preservation-family-2011-2026",
+        "talkalakh-cultural-centre-reading-library-halls-1978-2026",
+        "rastan-talbisah-cultural-centres-alternative-premises-2026"
+      ],
+      "focus": "أين استقرت الكتب التي فهرست في قاعة الرستن سنة ٢٠١٨؟",
+      "question": "rastan-library-2018-book-rescue-and-opening-stock-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "holding",
+          "title": "ثلاث مراحل بثلاثة أعداد",
+          "text": "ينسب الخبر إلى المشاركين وصف خزانة قديمة تجاوزت ثلاثين ألف كتاب وجمع ١٣ ألف كتاب سليم. ويجعل ما في قاعة الافتتاح أكثر من ثمانية آلاف. تتصل الأعداد بثلاث لحظات من مسار الكتب.",
+          "grade": "single",
+          "refs": [
+            "enab-baladi-322-rastan-library-opening-and-old-collection-2018"
+          ]
+        },
+        {
+          "id": "library",
+          "title": "المطالعة والإعارة في المقر الجديد",
+          "text": "وُضعت الرفوف في مبنى مدرسة الصناعة سابقًا، الذي كان يستعمل للتربية والتعليم وقت الخبر. يصف أحد القائمين على المشروع خدمة إعارة ومكانًا للمطالعة، ويذكر قربه من المعاهد التعليمية.",
+          "grade": "single",
+          "refs": [
+            "enab-baladi-322-rastan-library-opening-and-old-collection-2018"
+          ]
+        },
+        {
+          "id": "follow-up",
+          "title": "من قاعة ٢٠١٨ إلى مقرات ٢٠٢٦",
+          "text": "يظهر في تقرير لاحق مقر ثقافي في مبنى إدارة المنطقة. يلزم سجل تسليم أو جرد لمعرفة مصير المجموعة التي كانت معروضة في مقر ٢٠١٨.",
+          "grade": "unresolved",
+          "refs": [
+            "enab-baladi-322-rastan-library-opening-and-old-collection-2018",
+            "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talkalakh-cultural-centre-reading-library-halls-1978-2026",
+      "title": "مكتبة مركز تلكلخ وقاعة المطالعة عند إعادة الافتتاح",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "المراكز الثقافية وخزائنها",
+      "scope": "تلكلخ · ريف حمص الغربي",
+      "summary": "تعيّن روايتان لافتتاح ١ شباط ٢٠٢٦ موقع المطالعة داخل المركز، وتورد إحداهما تاريخ تأسيسه وعدد قاعاته.",
+      "related": [
+        "homs-childrens-library-mishkat-digital-inventory-2026",
+        "rastan-library-2018-book-rescue-and-opening-stock",
+        "rastan-talbisah-cultural-centres-alternative-premises-2026"
+      ],
+      "focus": "ما مواد المكتبة المتاحة بعد إعادة افتتاح مركز تلكلخ؟",
+      "question": "talkalakh-cultural-centre-reading-library-halls-1978-2026-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "record",
+          "title": "سنة التأسيس والقاعات",
+          "text": "ينسب خبر سانا إلى مدير المركز تأسيسه سنة ١٩٧٨. ويحصر في سبع قاعات وظائف من بينها المطالعة والمسرح والسينما، مع ذكر تهيئة مرافق للأطفال وذوي الاحتياجات الخاصة.",
+          "grade": "single",
+          "refs": [
+            "sana-talkalakh-cultural-centre-1978-reopening-1-february-2026"
+          ]
+        },
+        {
+          "id": "reopen",
+          "title": "عمل المكتبة في المقر المستعاد",
+          "text": "يعين بيان المحافظة مكتبة وقاعة مطالعة ضمن مرافق المبنى الذي عاد إلى العمل في ١ شباط ٢٠٢٦. ويلتقي الشاهدان على عودة مساحة مطالعة في المقر القائم.",
+          "grade": "corroborated",
+          "refs": [
+            "sana-talkalakh-cultural-centre-1978-reopening-1-february-2026",
+            "homs-gov-talkalakh-reopening-library-reading-room-2026"
+          ]
+        },
+        {
+          "id": "use",
+          "title": "معرفة مقتنيات القاعة",
+          "text": "تثبت التغطيتان وظيفة المطالعة في المبنى. ويمكن لجدول مقتنيات مؤرخ أن يبين مقدار ما أُعيد إلى المكتبة من الخزانة السابقة وما اقتُني بعد الترميم.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-talkalakh-cultural-centre-1978-reopening-1-february-2026",
+            "homs-gov-talkalakh-reopening-library-reading-room-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026",
+      "title": "من مجلدات الصحف في مكتبة حمص إلى فهرس صحافة",
+      "axis": "institutions",
+      "also": [],
+      "period": "recent",
+      "topic": "حفظ الصحف والرقمنة",
+      "scope": "مكتبة المركز الثقافي · مديرية ثقافة حمص",
+      "summary": "توثق مقابلة القائمين على المشروع جرد نحو ٢٥٠ مجلدًا، ويعرض الفهرس المنشور طريقًا لتعيين الصحيفة والبحث في الأعداد المتاحة.",
+      "related": [
+        "homs-newspaper-1909-issue-date-editors-harvard-clue",
+        "homs-national-library-first-decade",
+        "homs-cultural-centre-reading-club-and-lending-hours-2026",
+        "homs-al-qafila-1951-and-homs-paper-1961-public-issues"
+      ],
+      "focus": "أي أجزاء الجرد الورقي تظهر في الفهرس الرقمي على مستوى العدد؟",
+      "question": "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "workflow",
+          "title": "الجرد قبل التصوير",
+          "text": "بدأ المشروع بحسب مقابلة سانا في حزيران ٢٠٢٥، وجُمعت صحف المكتبة الثقافية ورتبت مجلداتها وفق أقدميتها وأولويتها. يشير رقم ٢٥٠ إلى نحو عدد المجلدات الورقية المحصورة في هذه المرحلة.",
+          "grade": "single",
+          "refs": [
+            "sana-homs-cultural-centre-paper-newspapers-250-volumes-digitization-2026"
+          ]
+        },
+        {
+          "id": "portal",
+          "title": "دلالة القيد المنشور",
+          "text": "يسمح موقع «صحافة» بتصفح عناوين وعمليات بحث مستقلة عن استعراض المجلدات الورقية في القاعة. يعيّن رقم العدد وتاريخه المقارنة بنسخ أخرى عند ورود معلوماتهما في القيد.",
+          "grade": "original",
+          "refs": [
+            "homs-culture-sahafa-open-newspapers-catalogue"
+          ]
+        },
+        {
+          "id": "inventory",
+          "title": "مطابقة المجلد والعدد",
+          "text": "قد يضم المجلد أكثر من عدد، وقد يعرض الفهرس الرقمي أعدادًا مفردة. يحتاج تقييم التغطية إلى وصل الأعداد المنشورة بمجلداتها ثم تعيين الفراغات في تسلسل كل عنوان.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-homs-cultural-centre-paper-newspapers-250-volumes-digitization-2026",
+            "homs-culture-sahafa-open-newspapers-catalogue"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rastan-talbisah-cultural-centres-alternative-premises-2026",
+      "title": "المقرات البديلة لثقافي الرستن وتلبيسة سنة ٢٠٢٦",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "فضاءات الثقافة والمطالعة",
+      "scope": "الرستن · تلبيسة · تلدو",
+      "summary": "تسمي جريدة «الثورة السورية» موقعين إداريين استُعملا لاستئناف الفعاليات الثقافية بعد تضرر مقارها السابقة، وتفصل عنهما افتتاح تلدو المؤجل.",
+      "related": [
+        "rastan-library-2018-book-rescue-and-opening-stock",
+        "talkalakh-cultural-centre-reading-library-halls-1978-2026",
+        "homs-mufid-al-amin-house-documentation-centre-reuse"
+      ],
+      "focus": "ما الحيز المخصص للمطالعة داخل كل من المقرين البديلين؟",
+      "question": "rastan-talbisah-cultural-centres-alternative-premises-2026-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "survey",
+          "title": "الزيارة ودراسة البدائل",
+          "text": "وثّق خبر ١٥ تموز زيارة مديرية الثقافة لإدارة منطقة الرستن، وذكر أن أضرارًا طالت مباني المراكز في الرستن وتلبيسة وبلدات أخرى. يصف الخبر مرحلة استطلاع الاحتياج قبل التشغيل.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-culture-rastan-site-visit-15-july-2026"
+          ]
+        },
+        {
+          "id": "premises",
+          "title": "إدارة المنطقة ومبنى الناحية",
+          "text": "تضع صحيفة الثورة مركز الرستن في مبنى إدارة المنطقة، وتضع مركز تلبيسة في مبنى الناحية. وتسجل أن افتتاح تلدو تأجل وقت نشر العدد في ١٣ كانون الأول ٢٠٢٦.",
+          "grade": "single",
+          "refs": [
+            "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026"
+          ]
+        },
+        {
+          "id": "rooms",
+          "title": "حدود وصف الحيز المتاح",
+          "text": "يثبت الخبر مبنيَي تشغيل بديلين. تعيين مساحة المطالعة وحركة الدخول في كل مقر يتطلب بيانًا من المركز أو رفعًا للمساحات المستخدمة.",
+          "grade": "unresolved",
+          "refs": [
+            "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-youth-reading-paper-price-and-screen-accounts-2026",
+      "title": "القراءة بين الرف والهاتف في شهادات من حمص",
+      "axis": "daily",
+      "also": [],
+      "period": "recent",
+      "topic": "القراءة في الحياة اليومية",
+      "scope": "مدينة حمص · قراء وطلاب وباعة كتب",
+      "summary": "تجمع «العروبة» شهادات عن ثمن الكتاب والتركيز في القراءة والذهاب إلى قاعة المطالعة، فتعطي صورة مؤرخة عن خيارات عدد من القراء.",
+      "related": [
+        "homs-brazil-cafe-reading-coffee-memory",
+        "homs-school-stationery-retail-2026",
+        "homs-cultural-centre-reading-club-and-lending-hours-2026"
+      ],
+      "focus": "كيف يختلف استعمال المكتبة والقراءة الرقمية بين الدراسة والقراءة الشخصية في حمص؟",
+      "question": "homs-youth-reading-paper-price-and-screen-accounts-2026-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "price",
+          "title": "قراءة الورق مع قيد السعر",
+          "text": "تصف طالبة في الأدب العربي حبها لقراءة القصص والكتب الورقية وصعوبة اقتنائها مع ارتفاع السعر. ويورد التحقيق دوافع أخرى لاختيار الشاشة، بينها الوصول السريع وقلة التكلفة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+          ]
+        },
+        {
+          "id": "choice",
+          "title": "الشاشة والرف وقاعة المطالعة",
+          "text": "في وصف مديرة المركز تتنوع القراءة بين الدراسة والإعارة والمطالعة في المكان. ويحدد حديث بائعة كتب الروايات ضمن أكثر المواد المطلوبة من زبائنها الشباب، بما يخص خبرتها في تلك المكتبة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+          ]
+        },
+        {
+          "id": "sample",
+          "title": "مسار القارئ بين أماكن مختلفة",
+          "text": "تختلف وحدة الرصد بين الزبون في محل الكتب والزائر في قاعة المطالعة والطالب الذي يختار صيغة النص. يلزم تكرار الشهادات في مدة معلومة لمقارنة هذه الأنماط على مستوى المدينة.",
+          "grade": "unresolved",
+          "refs": [
+            "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-cultural-centre-reading-club-and-lending-hours-2026",
+      "title": "ساعات المطالعة والإعارة ونادي القراء في المركز الثقافي بحمص",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "خدمات القراءة والإعارة",
+      "scope": "المركز الثقافي · مدينة حمص",
+      "summary": "تحدد مديرة المركز في تقرير محلي ساعة إغلاق المكتبة المعلنة وعدد المنضمين إلى نادي القراء وقت الخبر، وتصف استعمال قاعة المطالعة والإعارة.",
+      "related": [
+        "homs-youth-reading-paper-price-and-screen-accounts-2026",
+        "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026",
+        "homs-children-book-week-story-writing-workshops-2026"
+      ],
+      "focus": "كيف سُجلت الإعارة والعضوية وحضور لقاءات النادي في الفترة نفسها؟",
+      "question": "homs-cultural-centre-reading-club-and-lending-hours-2026-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "hours",
+          "title": "المطالعة المتاحة وقت الخبر",
+          "text": "يذكر التقرير فتح المكتبة حتى الخامسة مساء في الفترة التي يصفها، مع إتاحة استعارة الكتب وقاعات المطالعة. تُقرأ الساعة بوصفها بيانًا مؤرخًا عن الخدمة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+          ]
+        },
+        {
+          "id": "club",
+          "title": "العضوية في نادي القراء",
+          "text": "تعطي المديرة رقم ٢٤٠ للمنضمين إلى النادي وقت الحديث. تشير أيضًا إلى نشاط للأطفال واليافعين، ويظل عدد اللقاءات الفعلية والمشاركين فيها رهين سجلات منفصلة.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+          ]
+        },
+        {
+          "id": "programme",
+          "title": "دروس القراءة واللغة",
+          "text": "يذكر التقرير إمكانات أخرى في المركز، بينها تعليم القراءة والكتابة وتقوية العربية. يظل تعداد الملتحقين بالدروس سجلًا يختلف في وحدته عن رقم عضوية نادي القراء.",
+          "grade": "single",
+          "refs": [
+            "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-salama-press-barsoum-two-printed-titles-1940-1943",
+      "title": "طبعتان لأفرام برصوم في مطبعة السلامة بحمص",
+      "axis": "trade",
+      "also": [],
+      "period": "mandate",
+      "topic": "الطباعة والنشر العلمي",
+      "scope": "حمص · مطبعة السلامة",
+      "summary": "يصل قيد «حديث الحكمة» سنة ١٩٤٠ وقيد «اللؤلؤ المنثور» سنة ١٩٤٣ بين اسم مطبعة السلامة ودورين مختلفين لأفرام برصوم في النشر.",
+      "related": [
+        "homs-syriac-library-zaafaran-manuscripts-transfer-barsoum",
+        "homs-sharh-majalla-atassi-volume-three-print-1934",
+        "homs-rafoul-nasser-college-annals-new-press-1928",
+        "adnan-atassi-azmat-alhukm-homs-two-copies-1954"
+      ],
+      "focus": "أين توثق كميات كتب مطبعة السلامة التي طبعت في الأربعينيات وتوزيعها؟",
+      "question": "homs-salama-press-barsoum-two-printed-titles-1940-1943-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "edits",
+          "title": "ابن العبري بين النشر والتصحيح",
+          "text": "تعين صفحة عنوان «حديث الحكمة» ابن العبري مؤلفًا وأفرام برصوم ناشرًا ومصححًا للنقل، وتضع مطبعة السلامة في حمص سنة ١٩٤٠. وأشارت مجلة الرسالة إلى الطبعة في باب الكتب.",
+          "grade": "corroborated",
+          "refs": [
+            "aco-aub-barhebraeus-hadith-hikma-1940-salama-homs-title",
+            "alrisala-448-homs-hadith-alhikma-salama-contemporary-review"
+          ]
+        },
+        {
+          "id": "authorship",
+          "title": "أفرام برصوم مؤلفًا",
+          "text": "تأتي طبعة «اللؤلؤ المنثور» بعد ثلاث سنوات. في قيد النسخة يظهر أفرام برصوم مؤلفًا لتاريخ العلوم والآداب السريانية، مع المطبعة نفسها ورقم طلب يحدد النسخة المحفوظة في بيروت.",
+          "grade": "single",
+          "refs": [
+            "aco-aub-barsoum-lulu-manthur-salama-homs-1943-imprint"
+          ]
+        },
+        {
+          "id": "output",
+          "title": "امتداد إنتاج المطبعة",
+          "text": "تربط الصفحتان المطبعة بإخراج كتاب محقّق من تراث ابن العبري وكتاب تاريخ للآداب السريانية. وتبقى كمية الطبعتين وجهات توزيعهما مسألة تحتاج دفاتر المطبعة أو إعلاناتها.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-aub-barhebraeus-hadith-hikma-1940-salama-homs-title",
+            "aco-aub-barsoum-lulu-manthur-salama-homs-1943-imprint",
+            "alrisala-448-homs-hadith-alhikma-salama-contemporary-review"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-orontes-distance-water-supply-ibn-jubayr-580",
+      "title": "الميل بين حمص ومائها في رحلة ابن جبير",
+      "axis": "water",
+      "also": [],
+      "period": "medieval",
+      "topic": "جلب الماء والبساتين في كتب الرحلات",
+      "scope": "حمص · نهر العاصي",
+      "summary": "يصف ابن جبير الماء الآتي من العاصي وبساتينه في مقابل أرض المدينة، ويقدر المسافة بنحو ميل في شهادته.",
+      "related": [
+        "homs-seville-landscape-memory-ibn-jubayr",
+        "qattina-dam-abulfida-1287-cubits-and-two-towers",
+        "homs-public-water-fountains-market-types",
+        "hasya-shamsin-homs-water-cisterns-route-note-1918"
+      ],
+      "focus": "من أين كان يُقاس الميل في وصف ابن جبير؟",
+      "question": "homs-orontes-distance-water-supply-ibn-jubayr-580-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "supply",
+          "title": "الماء الآتي من النهر",
+          "text": "في فقرة ذكر حمص يسجل الرحالة جلب الماء من العاصي. يقدّر قرب النهر من حمص بميل تقريبًا ويسمي البساتين في موضع النهر. تحفظ القراءة تقديره التاريخي رهن تعيين نقطة البدء التي اعتدها.",
+          "grade": "original",
+          "refs": [
+            "jubayr-homs-orontes-water-supply-and-gardens-580"
+          ]
+        },
+        {
+          "id": "land",
+          "title": "تمييز شرب المدينة وسقي الأرض",
+          "text": "تورد الدراسة الحديثة إلى جانب وصف الرحلة خبر ابن حوقل عن زروع تسقى بالمطر في بعض الرساتيق وذكر أبي الفداء شرب البساتين من العاصي. لكل خبر موضع واستعمال يفسر مقدار ما يثبته.",
+          "grade": "corroborated",
+          "refs": [
+            "jubayr-homs-orontes-water-supply-and-gardens-580",
+            "ksu-jabajki-homs-water-ibn-hawqal-jubayr-abu-al-fida-reading"
+          ]
+        },
+        {
+          "id": "distance",
+          "title": "موضع القياس والمجرى",
+          "text": "يظهر مسار الجلب إجمالًا في الرحلة، ويبقى تعيين نقطة الأخذ والمسلك حتى العمران بحاجة إلى خريطة أو تقييد إضافي.",
+          "grade": "unresolved",
+          "refs": [
+            "jubayr-homs-orontes-water-supply-and-gardens-580"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hasya-shamsin-homs-water-cisterns-route-note-1918",
+      "title": "برك حسياء وصهاريج الطريق الجنوبي إلى حمص في وصف ١٩١٨",
+      "axis": "water",
+      "also": [],
+      "period": "mandate",
+      "topic": "مياه الطرق والصهاريج",
+      "scope": "حسياء · شمسين · شنشار · حمص",
+      "summary": "يفصّل تقرير تشرين الأول ١٩١٨ اختلاف مصادر الماء على الطريق، ويعطي قياسات تاريخية لبعض الصهاريج والبرك.",
+      "related": [
+        "homs-orontes-distance-water-supply-ibn-jubayr-580",
+        "homs-topographic-maps-1934-1942"
+      ],
+      "focus": "أي الصهاريج المذكورة في وصف ١٩١٨ يظهر في الخرائط المحلّية اللاحقة؟",
+      "question": "hasya-shamsin-homs-water-cisterns-route-note-1918-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "hasya",
+          "title": "بركتان عند الطريق وصهريج في الصخر",
+          "text": "يذكر تقرير حسياء مجرى تحت الأرض يغذي بركتين مبنيتين. ويقيس كل ضلع بنحو ثلاثين ياردة، ويورد صهريجًا محفورًا في الصخر جنوبي البلدة طوله أربعون قدمًا وعرضه عشر أقدام، مع تحديد عمق الماء في الربيع.",
+          "grade": "original",
+          "refs": [
+            "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918"
+          ]
+        },
+        {
+          "id": "stations",
+          "title": "شمسين وشنشار والعاصي",
+          "text": "يضع التقرير صهاريج في شمسين وشنشار، ويرصد شمال شنشار صهريجًا مبنيًا بأبعاد ١٧ في ٦ ياردات. وعند نهاية المقطع يشير إلى وفرة العاصي بالقرب من المدينة، في ميزان احتياجات المرور كما عرضه محرر التقرير.",
+          "grade": "original",
+          "refs": [
+            "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918"
+          ]
+        },
+        {
+          "id": "identification",
+          "title": "مسألة تعيين البقايا",
+          "text": "تحفظ المسافات والقراءات بوحداتها وتاريخها. يتطلب تعيين المنشآت على الأرض مقابلة رسومات المساحة القديمة وشهادات المواضع مع الخريطة الحالية.",
+          "grade": "unresolved",
+          "refs": [
+            "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-evangelical-boarding-meals-and-recreation-1906-1907",
+      "title": "الطعام والإقامة واللعب في الفرع الداخلي للمدرسة الإنجيلية",
+      "axis": "daily",
+      "also": [],
+      "period": "mandate",
+      "topic": "الحياة المدرسية اليومية",
+      "scope": "كلية حمص الوطنية الإنجيلية · الفرع الداخلي",
+      "summary": "تشرح صفحات رفول ناصر تقسيم يوم الطلاب بين الصف والمطبخ والمائدة والملعب، وتدل على اختلاف الإقامة عن تناول وجبة الغداء.",
+      "related": [
+        "homs-rafoul-nasser-college-annals-new-press-1928",
+        "homs-boys-boarding-school-nelson-photo-1914",
+        "homs-girls-boarding-school-presbyterian-catalogues"
+      ],
+      "focus": "كيف تغير عدد المشتركين في الغداء الداخلي في السنوات التالية؟",
+      "question": "homs-evangelical-boarding-meals-and-recreation-1906-1907-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "rooms",
+          "title": "أثاث الإقامة والعمل حول المائدة",
+          "text": "يذكر المؤلف شراء أسرّة وطاولات وأوانٍ، وتجهيز غرف وتهيئة أرض للملاعب. ويعين المطبخ والمائدة ضمن مهام إدارة الفرع الداخلي في ذلك العام.",
+          "grade": "original",
+          "refs": [
+            "aco-rafoul-evangelical-homs-boarding-pupils-kitchen-1906-1907"
+          ]
+        },
+        {
+          "id": "pupils",
+          "title": "الطلاب الداخليون ورواد الغداء",
+          "text": "يصف تاريخ المدرسة أهل الإقامة وطلاب الغداء والطلاب الخارجيين ضمن حساب الفرع. تحمل هذه التقسيمات دلالة على درجات الاشتراك في الحياة اليومية للمدرسة.",
+          "grade": "original",
+          "refs": [
+            "aco-rafoul-evangelical-homs-boarding-pupils-kitchen-1906-1907"
+          ]
+        },
+        {
+          "id": "catering",
+          "title": "تمييز مصروف المطبخ",
+          "text": "يفرد المؤلف مصاريف المطبخ في جدول السنة الأولى ويجاورها بأجور العمل والإصلاحات. يتيح تركيب الحساب تتبع حجم خدمة الطعام في سجلات الفروع إذا أمكن مقابلة أعوام لاحقة.",
+          "grade": "original",
+          "refs": [
+            "aco-rafoul-evangelical-homs-boarding-pupils-kitchen-1906-1907"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-evangelical-school-from-rented-houses-to-land",
+      "title": "من البيوت المستأجرة إلى أرض المدرسة الإنجيلية جنوبي حمص",
+      "axis": "urban",
+      "also": [],
+      "period": "mandate",
+      "topic": "تحول مباني التعليم",
+      "scope": "جنوب حمص · كلية حمص الوطنية الإنجيلية",
+      "summary": "يصف المؤسس رفول ناصر الانتقال من تدبير مبانٍ مستأجرة إلى شراء أرض مرتفعة تطل على السهل والجبل، وتسجل صفحته قطعًا منفصلة في حساب الشراء.",
+      "related": [
+        "homs-rafoul-nasser-college-annals-new-press-1928",
+        "homs-scientific-school-bab-hud-petition-site-1912",
+        "homs-rafoul-nasser-college-annals-errata-print-memory-1928"
+      ],
+      "focus": "أين تظهر القطع التي اشترتها المدرسة في سجل الطابو؟",
+      "question": "homs-evangelical-school-from-rented-houses-to-land-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "rented",
+          "title": "التوسع قبل شراء الأرض",
+          "text": "تذكر رواية ناصر استئجار بيوت وإجراء إصلاحات عندما صار المقر القائم يضيق بالطلاب. يوضح الفصل أن قرار التوسع جاء على مراحل في أثناء تدبير عام دراسي جديد.",
+          "grade": "original",
+          "refs": [
+            "aco-rafoul-nasser-homs-school-land-sites-p21-23"
+          ]
+        },
+        {
+          "id": "siting",
+          "title": "وصف الأرض والقطع",
+          "text": "يضع ناصر الأرض المرتفعة جنوب المدينة ويذكر ما يراه منها من السهل والجبل. ويفرد ثمن القطعة الأساسية وأراضي إضافية ونفقات الطابو في صفحة مستقلة.",
+          "grade": "original",
+          "refs": [
+            "aco-rafoul-nasser-homs-school-land-sites-p21-23"
+          ]
+        },
+        {
+          "id": "bounds",
+          "title": "تعيين الغرض وحدود الأرض",
+          "text": "تساعد رواية النزهة في شرح اختيار موضع مكشوف للمدرسة. يحتاج إسقاط القطع على المدينة المعاصرة إلى حدود مساحية يعيّنها السجل وتواريخ أي دمج أو تقسيم لاحق.",
+          "grade": "unresolved",
+          "refs": [
+            "aco-rafoul-nasser-homs-school-land-sites-p21-23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-patriarchal-manuscripts-copy-and-collation-1929-1935",
+      "title": "كتابة القوانين ومعارضة التاريخ في خزائن حمص",
+      "axis": "institutions",
+      "also": [],
+      "period": "mandate",
+      "topic": "النسخ والمقابلة في عمل الخزائن",
+      "scope": "حمص · الفهرس البطريركي السرياني",
+      "summary": "يحفظ الفهرس تاريخ نسخ كتاب في القوانين عام ١٩٢٩، وعمل معارضة كتاب في التاريخ عام ١٩٣٥. يوضح التمييز بين القيدين نوع العمل الذي أُنجز في المدينة.",
+      "related": [
+        "homs-john-damascene-two-copies-1939-1940",
+        "homs-bar-talli-treasures-nuh-shaba-copy-1934"
+      ],
+      "focus": "هل تحمل النسخة المتأخرة اسم من عارض تاريخ سعيد ابن بطريق على الأصل؟",
+      "question": "homs-patriarchal-manuscripts-copy-and-collation-1929-1935-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "writing",
+          "title": "نسخ كتاب في القوانين سنة ١٩٢٩",
+          "text": "ينسب القيد ٨–٤ كتابة كتاب قوانين المجمع الأفسسي الثاني إلى القس ميخائيل بن جرجس برجاع المارديني، ويسجل عدد صفحاته ٢٨٦ ومكان العمل في حمص.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-8-4-homs-ephesus-council-canons-1929"
+          ]
+        },
+        {
+          "id": "collation",
+          "title": "مقابلة كتاب في التاريخ سنة ١٩٣٥",
+          "text": "في القيد ٩–٢٤ يرد تاريخ سعيد ابن بطريق في ٢١٩ صفحة. يربط وصف الفهرس حمص بعمل مقابلته على أصل سنة ١٩٣٥. وتختلف هذه الواقعة عن تصريح القيد الأول بنسخ الكتاب في المدينة.",
+          "grade": "single",
+          "refs": [
+            "dss-patriarchal-9-24-homs-said-ibn-batriq-collation-1935"
+          ]
+        },
+        {
+          "id": "labels",
+          "title": "لغة النسخة والأصل",
+          "text": "وُصف تاريخ ابن بطريق في الفهرس بأنه بالعبرية. يُثبت الوصف إلى أن تقابل فاتحة المخطوط وتقييد المعارضة لتعيين اللغة واسم الأصل الذي استُعمل في حمص.",
+          "grade": "unresolved",
+          "refs": [
+            "dss-patriarchal-9-24-homs-said-ibn-batriq-collation-1935"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adnan-atassi-azmat-alhukm-homs-two-copies-1954",
+      "title": "«أزمة الحكم في سورية» لعدنان الأتاسي في طبعة حمص لسنة ١٩٥٤",
+      "axis": "administration",
+      "also": [],
+      "period": "modern",
+      "topic": "الكتابة في الإدارة والحكم",
+      "scope": "حمص · مطبعة الميتم الإسلامي",
+      "summary": "تتوافق صفحتا العنوان في كولومبيا وبرنستون على المؤلف ومطبعة حمص وشهر النشر. ويُقرأ مدخل الكتاب شاهدًا على طريقة المؤلف في وصف الإدارة والعمران في عهد الاستقلال.",
+      "related": [
+        "homs-sharh-majalla-atassi-volume-three-print-1934",
+        "homs-salama-press-barsoum-two-printed-titles-1940-1943"
+      ],
+      "focus": "إلى أي تقارير استندت أمثلة عدنان الأتاسي عن الإدارة والأشغال بعد الجلاء؟",
+      "question": "adnan-atassi-azmat-alhukm-homs-two-copies-1954-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "title",
+          "title": "اسم المؤلف وشهر الطبع",
+          "text": "كُتب اسم عدنان الأتاسي فوق العنوان في النسختين. ووضعت المطبعة التاريخين جمادى الأولى ١٣٧٣ وكانون الثاني ١٩٥٤، وأثبتت في أسفل الورقة اسم مطبعة وزنكوغراف الميتم الإسلامي بحمص.",
+          "grade": "corroborated",
+          "refs": [
+            "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+            "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+          ]
+        },
+        {
+          "id": "introduction",
+          "title": "السياق الإداري في المدخل",
+          "text": "يقارن المؤلف أحوال سورية بعد الجلاء بما قبل ١٩٤٥، ويستدل بالطرق والمدارس والمستشفيات ودور الحكومة. تُسند هذه الملاحظات إلى قراءته في مطلع الكتاب.",
+          "grade": "original",
+          "refs": [
+            "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+          ]
+        },
+        {
+          "id": "measurement",
+          "title": "المساحة المزروعة ووسائل الإنتاج",
+          "text": "يجاور المؤلف وصف العمران بإشارات إلى الزراعة ودخول الآلات وتعدد الصناعات. ويترك مقدار التوسع رهين ما يمكن التحقق منه من الإحصاءات، وهي خطوة تتطلب الرجوع إلى السلاسل الحكومية المقابلة.",
+          "grade": "original",
+          "refs": [
+            "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-mufid-al-amin-house-documentation-centre-reuse",
+      "title": "دار مفيد الأمين بين توثيق المدينة وإعادة التأهيل",
+      "axis": "urban",
+      "also": [],
+      "period": "recent",
+      "topic": "مباني التوثيق في المدينة القديمة",
+      "scope": "دار مفيد الأمين · حي الورشة والحميدية · حمص",
+      "summary": "تتابع ثلاثة أخبار استعمال دار مفيد الأمين المقترح أو المخصص للبحث والتوثيق ومراحل إعادة التأهيل التي أُعلن عنها.",
+      "related": [
+        "homs-zahrawi-palace-study",
+        "rastan-talbisah-cultural-centres-alternative-premises-2026"
+      ],
+      "focus": "أي غرف دار مفيد الأمين خُصصت للوثائق أو الاطلاع عليها؟",
+      "question": "homs-mufid-al-amin-house-documentation-centre-reuse-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "site",
+          "title": "الموضع والوظيفة الموثقة",
+          "text": "تضع سانا الدار قرب جامع السراج، وتنقل عن أمينة القصر ترميمه سنة ٢٠٠٨ وتخصيصه مركزًا لتوثيق تاريخ حمص. يصف هذا الشاهد التخصيص ولا يورد جرد المواد التي كانت في الدار.",
+          "grade": "single",
+          "refs": [
+            "sana-mufid-al-amin-house-2008-documentation-centre-homs"
+          ]
+        },
+        {
+          "id": "planning",
+          "title": "إعادة التأهيل والدراسة الأثرية",
+          "text": "يذكر تصريح تموز ٢٠٢٥ عملًا تحضيريًا لاستخدام الدار مركزًا للدراسات الأثرية. ويتحدث تصريح تشرين الأول ٢٠٢٦ عن توقع انتقال أعمال الترميم إليها وصون عناصرها الموروثة.",
+          "grade": "corroborated",
+          "refs": [
+            "thawra-mufid-al-amin-house-archaeological-study-centre-plan-2025",
+            "sana-mufid-al-amin-house-follow-up-urban-conservation-2026"
+          ]
+        },
+        {
+          "id": "rooms",
+          "title": "صلة المبنى بمجموعات التوثيق",
+          "text": "يظل تعيين مواضع الحفظ والمطالعة وغرف إتاحة الوثائق بحاجة إلى مخطط تشغيل وجرد. يفيد الفصل بين تخصيص الدار وبدء الخدمة وإتاحتها في تأريخ إعادة الاستعمال.",
+          "grade": "unresolved",
+          "refs": [
+            "sana-mufid-al-amin-house-2008-documentation-centre-homs",
+            "sana-mufid-al-amin-house-follow-up-urban-conservation-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-children-book-week-story-writing-workshops-2026",
+      "title": "من قراءة القصة إلى كتابتها في معرض كتاب الطفل بحمص",
+      "axis": "services",
+      "also": [],
+      "period": "recent",
+      "topic": "خدمات القراءة للطفل",
+      "scope": "المركز الثقافي بحمص · قاعة الطفل",
+      "summary": "تكشف إعلانات تشرين الثاني ٢٠٢٦ عن خدمات تعليمية مرافقة للمعرض، تصل تصفح الكتب بكتابة القصة ورسمها.",
+      "related": [
+        "homs-children-book-selection-zanubia-fair-2025",
+        "homs-childrens-library-mishkat-digital-inventory-2026",
+        "homs-cultural-centre-reading-club-and-lending-hours-2026"
+      ],
+      "focus": "هل سجل المركز نتائج ورش القصص المكتوبة أو المرسومة بعد المعرض؟",
+      "question": "homs-children-book-week-story-writing-workshops-2026-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "offer",
+          "title": "معرض وورشات في برنامج واحد",
+          "text": "ذكر الإعلان الرسمي استمرار المعرض إلى ١٩ تشرين الثاني مع أنشطة للقراءة والكتابة. ويحدد تقرير المقابلة ورشة «كيف تكتب قصتك الأولى؟» وفعالية قراءة القصص ورسمها وورشة «ارسم قصتك».",
+          "grade": "corroborated",
+          "refs": [
+            "homs-media-children-book-week-programme-16-november-2026",
+            "alsouriya-homs-children-book-exhibition-first-story-reading-drawing-2026"
+          ]
+        },
+        {
+          "id": "participation",
+          "title": "مواد للطفل يقرأها ويعيد صياغتها",
+          "text": "يجمع البرنامج بين عرض كتب الأطفال والعمل حول نصوص القصص. وتظهر القراءة والرسم والكتابة طرقًا مختلفة لتفاعل الأطفال مع المادة المعروضة كما وصفها القائمون على المعرض.",
+          "grade": "single",
+          "refs": [
+            "alsouriya-homs-children-book-exhibition-first-story-reading-drawing-2026"
+          ]
+        },
+        {
+          "id": "record",
+          "title": "ما الذي تسجله بطاقة البرنامج؟",
+          "text": "تعين هذه المواد أدوات الخدمة التي أُعلن عنها. يبقى توثيق انعقاد الجلسات وأعداد المستفيدين أو المواد التي أنجزوها محتاجًا إلى سجل نشاط مستقل عن الإعلان.",
+          "grade": "unresolved",
+          "refs": [
+            "homs-media-children-book-week-programme-16-november-2026",
+            "alsouriya-homs-children-book-exhibition-first-story-reading-drawing-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-rafoul-nasser-college-annals-errata-print-memory-1928",
+      "title": "جدول تصويب تاريخ كلية حمص في طبعة ١٩٢٨",
+      "axis": "memory",
+      "also": [],
+      "period": "mandate",
+      "topic": "ذاكرة الطبعات وتصويبها",
+      "scope": "حمص · المطبعة الجديدة · نسخة الجامعة الأميركية في بيروت",
+      "summary": "في آخر كتاب رفول ناصر جدول يربط التصحيح بالصفحة والسطر. يتيح ضبط ألفاظ وتواريخ عند الاستشهاد بطبعة حمص.",
+      "related": [
+        "homs-rafoul-nasser-college-annals-new-press-1928",
+        "homs-evangelical-school-from-rented-houses-to-land"
+      ],
+      "focus": "هل يطابق سجل التصويبات في النسخ الأخرى صورة نسخة بيروت؟",
+      "question": "homs-rafoul-nasser-college-annals-errata-print-memory-1928-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "layout",
+          "title": "أربع خانات للتحقيق",
+          "text": "يعرض الجدول الصفحة والسطر والخطأ والصواب في حقول متجاورة. وفي مثال من ص ١١، السطر ٨، يضع في الصواب سنة ١٩٠٢ حيث سقط الصفر من السنة في النص المطبوع.",
+          "grade": "original",
+          "refs": [
+            "aco-rafoul-nasser-college-1928-errata-pages-171-172"
+          ]
+        },
+        {
+          "id": "reading",
+          "title": "التصويب جزء من وصف النسخة",
+          "text": "صفحة العنوان وصفحة التصويب عنصرا ضبط في الطبعة نفسها. وعند الاستشهاد بعبارة مصوبة تُدوّن قراءة المتن وقراءة التصويب مع رقم السطر.",
+          "grade": "original",
+          "refs": [
+            "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+            "aco-rafoul-nasser-college-1928-errata-pages-171-172"
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "آخر الورق في النسخة الرقمية",
+          "text": "يقع الجدول في الورقتين الرقميتين ١٩٧ و١٩٨، بينما يبدأ من ص ١٧١ في ترقيم المطبوع. يفيد رصد الترقيمين في مقارنة النسخ ومعرفة ما إذا كانت أوراق التصويب حاضرة في كل واحدة.",
+          "grade": "original",
+          "refs": [
+            "aco-rafoul-nasser-college-1928-errata-pages-171-172"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homs-al-qafila-1951-and-homs-paper-1961-public-issues",
+      "title": "أعداد القافلة وحمص بين فهرس المجلد والرابط العام",
+      "axis": "memory",
+      "also": [],
+      "period": "modern",
+      "topic": "ذاكرة الصحف المحلية",
+      "scope": "حمص · جريدتا القافلة وحمص",
+      "summary": "تحدد عينة من العروض العامة مسار الاستشهاد بأعداد القافلة لعام ١٩٥١ وأعداد جريدة حمص لعام ١٩٦١، بوصل المجلد بالعدد ومعرّفه الرقمي.",
+      "related": [
+        "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026",
+        "homs-newspaper-1909-issue-date-editors-harvard-clue"
+      ],
+      "focus": "ما تاريخ اليوم والشهر في رؤوس الأعداد التي تظهر في الفهرس بالسنة فقط؟",
+      "question": "homs-al-qafila-1951-and-homs-paper-1961-public-issues-evidence",
+      "batch": 16,
+      "edition": 42,
+      "sections": [
+        {
+          "id": "qafila",
+          "title": "القافلة في مجلدها الأول",
+          "text": "يظهر في فهرس القافلة المجلد الأول، وتُفتح من خلاله عناوين أعداد منها ١–١ و١–٢ لعام ١٩٥١. وقد أفردت مديرية إعلام حمص خبرًا لعمل إتاحة هذه الصحيفة.",
+          "grade": "corroborated",
+          "refs": [
+            "homs-media-al-qafila-public-digitization-notice-2026",
+            "sahafa-homs-al-qafila-volume-1-1951-guest-596-and-597"
+          ]
+        },
+        {
+          "id": "homs",
+          "title": "جريدة حمص في مجلدها السبعين",
+          "text": "يحمل قيد العددين ٧٠–١ و٧٠–٢ تاريخ ١٩٦١، ولكل منهما معرّف عرض مختلف. ويتيح ضبط الرقم والسنة معًا إحالة قابلة للمراجعة عند المقارنة باقتباسات من الجريدة.",
+          "grade": "original",
+          "refs": [
+            "sahafa-homs-newspaper-volume-70-1961-guest-148-and-149"
+          ]
+        },
+        {
+          "id": "issue",
+          "title": "من سجل العدد إلى صفحة الخبر",
+          "text": "التاريخ الظاهر في العينة سنة فهرسية. يحتاج تعيين اليوم أو كاتب المقال أو موضعه إلى قراءة رأس العدد والصفحة المعنية من النسخة المصورة.",
+          "grade": "unresolved",
+          "refs": [
+            "sahafa-homs-al-qafila-volume-1-1951-guest-596-and-597",
+            "sahafa-homs-newspaper-volume-70-1961-guest-148-and-149"
           ]
         }
       ]
@@ -59497,6 +61211,306 @@
       "refs": [
         "aljazeera-homs-private-library-preserved-2011-2026-report"
       ]
+    },
+    {
+      "id": "homs-bar-talli-treasures-nuh-shaba-copy-1934-evidence",
+      "title": "ماذا تقول خاتمة نسخة «الكنوز» عن من طلب النسخ؟",
+      "period": "modern",
+      "summary": "تعيّن بطاقة واحدة من الخزانة كتاب «الكنوز» وأثر نسخه في حمص في الثلاثينيات، باسم ناسخه وعدد صفحاته ومقاسه.",
+      "next": "مقابلة بطاقة ٤–٧ بنص خاتمتها وتسجيل اسم الناسخ ومكانه ومصدر النسخة التي نقل عنها متى عيّنها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dss-patriarchal-catalogue-4-7-homs-bar-talli-treasures-1934"
+      ]
+    },
+    {
+      "id": "firqlus-harclean-gospels-catalogue-two-parts-1475-1920-evidence",
+      "title": "ما العلامة المادية التي تصل قيد فرقلس بالقسم المنسوخ في النبك؟",
+      "period": "medieval",
+      "summary": "يربط الفهرس بين مخطوط حرقلي جُلب من فرقلس سنة ١٩٢٠ وجزء ثانٍ يحمل وصفًا لنسخه سنة ١٤٧٥ في دير مار موسى.",
+      "next": "مقابلة ترقيم الكراريس ومطالع النصوص وتقييد النسخ، وفصل رواية جلب المجلد عن بيانات كتابته.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dss-patriarchal-catalogue-1-3-1-11-firqlus-harclean-gospels"
+      ]
+    },
+    {
+      "id": "homs-nabk-hosoyos-liturgical-books-copy-1533-evidence",
+      "title": "أين وقع الفصل بين الجزء المكتوب في الكنيسة والجزء المكتوب في الدير؟",
+      "period": "ottoman",
+      "summary": "يؤرخ الفهرس نسخ القسم التالي من الحوسايات سنة ١٥٣٣ في موضعين، بما يفتح تحقيقًا في توزع العمل على الكنيسة والدير.",
+      "next": "قراءة خواتم الكراريس وتحديد أسماء النساخ والمواضع بالرسم الذي يظهر في المخطوط.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dss-patriarchal-catalogue-5-39-5-40-hosoyos-homs-nabk-1533"
+      ]
+    },
+    {
+      "id": "homs-john-damascene-two-copies-1939-1940-evidence",
+      "title": "هل نُقل الكتابان الحمصيان من مجلد واحد مؤرخ بعام ١٧٩٤؟",
+      "period": "modern",
+      "summary": "تذكر بطاقتان ناسخًا سيناويًا واحدًا وسنة أصل واحدة لكتابين نُسخا بحمص. تُحفظ خصائص كل قيد لاستبانة علاقة المجلدين بأصلهما.",
+      "next": "مقابلة عنواني النصين وخاتمتي النسخ وأرقام الأصل إن ظهرت في الفهارس السيناوية أو البطريركية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dss-patriarchal-catalogue-4-47-6-16-damascene-homs-copies-1939-1940"
+      ]
+    },
+    {
+      "id": "umm-al-zunnar-funeral-book-gift-yuhanna-mansur-1701-evidence",
+      "title": "أين كُتب تقييد إهداء كتاب الجناز في المجلد؟",
+      "period": "ottoman",
+      "summary": "يعيّن قيد كتاب الجناز اسم الناسخ والمُهدي والكنيسة ويؤرخ الهبة بيومها، فيتيح تأريخ واقعة انتقال الكتاب إلى الكنيسة.",
+      "next": "مقابلة وصف ٥–٦٥ بصفحة التقييد وتسجيل نص التاريخ وأي إشارة إلى وقف أو ملك سابق.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dss-patriarchal-catalogue-5-65-umm-al-zunnar-funeral-book-gift-1701"
+      ]
+    },
+    {
+      "id": "sami-droubi-eternal-husband-three-edition-records-1958-1977-evidence",
+      "title": "هل تدل سجلات ١٩٥٨ و١٩٥٩ على طبعتين أو على اختلاف في تأريخ طبعة واحدة؟",
+      "period": "modern",
+      "summary": "يسمّي فهرس قطر ترجمة الدروبي في قيد مؤرخ بعام ١٩٥٨، وتورد «سوريتنا» دمشق ١٩٥٩. وتعين ببليوغرافيا الإسكندرية إصدارًا قاهريًا لاحقًا في سلسلة روائع الهلال.",
+      "next": "إثبات مكان الطبع والناشر والسنة من صور صفحات العنوان وظهرها، ثم مقارنة عدد الصفحات والفصول مع قيد القاهرة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958",
+        "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959",
+        "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345"
+      ]
+    },
+    {
+      "id": "ghayath-akhras-burhan-karkutli-seven-postcards-1960-evidence",
+      "title": "أي البطاقات يتيح ختمها أو تاريخها المكتوب توسعة خط المراسلة الفني؟",
+      "period": "modern",
+      "summary": "يتيح فهرس مجموعة كركوتلي تعيين سبع بطاقات ينسبها إلى غياث الأخرس، أربع منها مؤرخة بين آذار وحزيران ١٩٦٠ وثلاث بلا تاريخ في الوصف.",
+      "next": "قراءة قرائن التأريخ على النسخ المتاحة بإذن الحفظ، وقيد المكان والتاريخ فقط عند تعيّنهما.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "masa-karkutli-postcard-ghayath-akhras-20091",
+        "masa-karkutli-postcard-ghayath-akhras-20089",
+        "masa-karkutli-postcard-ghayath-akhras-20090",
+        "masa-karkutli-postcard-ghayath-akhras-20088",
+        "masa-karkutli-postcard-ghayath-akhras-20246",
+        "masa-karkutli-postcard-ghayath-akhras-20286",
+        "masa-karkutli-postcard-ghayath-akhras-20288",
+        "dalloul-ghayath-untitled-1965-large"
+      ]
+    },
+    {
+      "id": "homs-rafoul-nasser-college-annals-new-press-1928-evidence",
+      "title": "هل يعيّن سجل لجنة الكلية مقدار الطبعة ووجهات توزيعها؟",
+      "period": "mandate",
+      "summary": "تسمي صفحة عنوان كتاب رفول ناصر لجنة الكلية في سطر النفقة، ومطبعة حمص في سطر الطبع، وتؤرخ النسخة بسنة ١٩٢٨.",
+      "next": "مقابلة صفحة العنوان بحساب الطباعة أو إيصالات تسلّم النسخ وإعلان صدور الكتاب إذا بقيت في أوراق اللجنة والصحف.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding",
+        "aco-rafoul-nasser-1928-homs-new-press-catalogue-entry"
+      ]
+    },
+    {
+      "id": "rastan-library-2018-book-rescue-and-opening-stock-evidence",
+      "title": "أين استقرت الكتب التي فهرست في قاعة الرستن سنة ٢٠١٨؟",
+      "period": "recent",
+      "summary": "يعرض العدد ٣٢٢ من «عنب بلدي» مراحل جمع كتب المركز القديم ثم افتتاح قاعة مطالعة وإعارة في الرستن في ١٦ نيسان ٢٠١٨.",
+      "next": "مقارنة سجل إعارة المكتبة مع قوائم الاستلام أو مخزون المقر الثقافي الأحدث إذا أُتيح.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "enab-baladi-322-rastan-library-opening-and-old-collection-2018",
+        "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026"
+      ]
+    },
+    {
+      "id": "talkalakh-cultural-centre-reading-library-halls-1978-2026-evidence",
+      "title": "ما مواد المكتبة المتاحة بعد إعادة افتتاح مركز تلكلخ؟",
+      "period": "recent",
+      "summary": "تعيّن روايتان لافتتاح ١ شباط ٢٠٢٦ موقع المطالعة داخل المركز، وتورد إحداهما تاريخ تأسيسه وعدد قاعاته.",
+      "next": "إثبات أنواع المجموعات وإجراءات الاستعمال من بطاقة المكتبة أو الإعلان المؤرخ الصادر عنها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-talkalakh-cultural-centre-1978-reopening-1-february-2026",
+        "homs-gov-talkalakh-reopening-library-reading-room-2026"
+      ]
+    },
+    {
+      "id": "homs-cultural-centre-press-volume-inventory-to-sahafa-2025-2026-evidence",
+      "title": "أي أجزاء الجرد الورقي تظهر في الفهرس الرقمي على مستوى العدد؟",
+      "period": "recent",
+      "summary": "توثق مقابلة القائمين على المشروع جرد نحو ٢٥٠ مجلدًا، ويعرض الفهرس المنشور طريقًا لتعيين الصحيفة والبحث في الأعداد المتاحة.",
+      "next": "تسجيل المعرّف والعنوان والتاريخ لأول وآخر عدد متاح من كل مجلد وإثبات الفجوات في جدول المقابلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-homs-cultural-centre-paper-newspapers-250-volumes-digitization-2026",
+        "homs-culture-sahafa-open-newspapers-catalogue"
+      ]
+    },
+    {
+      "id": "rastan-talbisah-cultural-centres-alternative-premises-2026-evidence",
+      "title": "ما الحيز المخصص للمطالعة داخل كل من المقرين البديلين؟",
+      "period": "recent",
+      "summary": "تسمي جريدة «الثورة السورية» موقعين إداريين استُعملا لاستئناف الفعاليات الثقافية بعد تضرر مقارها السابقة، وتفصل عنهما افتتاح تلدو المؤجل.",
+      "next": "تعيين قاعات المركزين من وصف تشغيلي أو دليل مرافق مؤرخ وربطها بمدخلي المبنيين العامين.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-culture-rastan-site-visit-15-july-2026",
+        "thawra-258-rastan-talbisah-new-cultural-centre-sites-2026"
+      ]
+    },
+    {
+      "id": "homs-youth-reading-paper-price-and-screen-accounts-2026-evidence",
+      "title": "كيف يختلف استعمال المكتبة والقراءة الرقمية بين الدراسة والقراءة الشخصية في حمص؟",
+      "period": "recent",
+      "summary": "تجمع «العروبة» شهادات عن ثمن الكتاب والتركيز في القراءة والذهاب إلى قاعة المطالعة، فتعطي صورة مؤرخة عن خيارات عدد من القراء.",
+      "next": "جمع شهادات مؤرخة إضافية بإذن أصحابها ومقابلتها بإحصاءات زيارات وإعارات منشورة إن توفرت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+      ]
+    },
+    {
+      "id": "homs-cultural-centre-reading-club-and-lending-hours-2026-evidence",
+      "title": "كيف سُجلت الإعارة والعضوية وحضور لقاءات النادي في الفترة نفسها؟",
+      "period": "recent",
+      "summary": "تحدد مديرة المركز في تقرير محلي ساعة إغلاق المكتبة المعلنة وعدد المنضمين إلى نادي القراء وقت الخبر، وتصف استعمال قاعة المطالعة والإعارة.",
+      "next": "مقابلة وصف المديرة بأي تقرير نشاط منشور يبين عدد المستعيرين والأعضاء واللقاءات بحسب الشهر.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "ouruba-homs-reading-youth-paper-and-digital-accounts-2026"
+      ]
+    },
+    {
+      "id": "homs-salama-press-barsoum-two-printed-titles-1940-1943-evidence",
+      "title": "أين توثق كميات كتب مطبعة السلامة التي طبعت في الأربعينيات وتوزيعها؟",
+      "period": "mandate",
+      "summary": "يصل قيد «حديث الحكمة» سنة ١٩٤٠ وقيد «اللؤلؤ المنثور» سنة ١٩٤٣ بين اسم مطبعة السلامة ودورين مختلفين لأفرام برصوم في النشر.",
+      "next": "البحث في الإعلانات المعاصرة وتذييلات نسخ الطبعات عن اسم الموزع والسعر أو عدد المطبوع.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-aub-barhebraeus-hadith-hikma-1940-salama-homs-title",
+        "alrisala-448-homs-hadith-alhikma-salama-contemporary-review",
+        "aco-aub-barsoum-lulu-manthur-salama-homs-1943-imprint"
+      ]
+    },
+    {
+      "id": "homs-orontes-distance-water-supply-ibn-jubayr-580-evidence",
+      "title": "من أين كان يُقاس الميل في وصف ابن جبير؟",
+      "period": "medieval",
+      "summary": "يصف ابن جبير الماء الآتي من العاصي وبساتينه في مقابل أرض المدينة، ويقدر المسافة بنحو ميل في شهادته.",
+      "next": "مقارنة مسافة الرحلة بمواضع أعمار القنوات وأثر البساتين وتاريخ امتداد العمران في الشواهد المكانية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "jubayr-homs-orontes-water-supply-and-gardens-580",
+        "ksu-jabajki-homs-water-ibn-hawqal-jubayr-abu-al-fida-reading"
+      ]
+    },
+    {
+      "id": "hasya-shamsin-homs-water-cisterns-route-note-1918-evidence",
+      "title": "أي الصهاريج المذكورة في وصف ١٩١٨ يظهر في الخرائط المحلّية اللاحقة؟",
+      "period": "mandate",
+      "summary": "يفصّل تقرير تشرين الأول ١٩١٨ اختلاف مصادر الماء على الطريق، ويعطي قياسات تاريخية لبعض الصهاريج والبرك.",
+      "next": "مقارنة أسماء شمسين وشنشار في الخريطة وتسجيل موضع تقريبي للمباني المطابقة للقياس التاريخي إن وجدت.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "awm-rcdig1005001-hasya-shamsin-shimshar-homs-water-1918"
+      ]
+    },
+    {
+      "id": "homs-evangelical-boarding-meals-and-recreation-1906-1907-evidence",
+      "title": "كيف تغير عدد المشتركين في الغداء الداخلي في السنوات التالية؟",
+      "period": "mandate",
+      "summary": "تشرح صفحات رفول ناصر تقسيم يوم الطلاب بين الصف والمطبخ والمائدة والملعب، وتدل على اختلاف الإقامة عن تناول وجبة الغداء.",
+      "next": "فحص سجلات الحضور والداخلية أو جداول المصرف في أعوام متعاقبة للتأكد من استمرار استعمال الفئات نفسها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-rafoul-evangelical-homs-boarding-pupils-kitchen-1906-1907"
+      ]
+    },
+    {
+      "id": "homs-evangelical-school-from-rented-houses-to-land-evidence",
+      "title": "أين تظهر القطع التي اشترتها المدرسة في سجل الطابو؟",
+      "period": "mandate",
+      "summary": "يصف المؤسس رفول ناصر الانتقال من تدبير مبانٍ مستأجرة إلى شراء أرض مرتفعة تطل على السهل والجبل، وتسجل صفحته قطعًا منفصلة في حساب الشراء.",
+      "next": "مقابلة أسماء المشترين والقطع من رواية ناصر بقيود الطابو وخريطة حوض الأرض، إن أمكن الرجوع إليها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-rafoul-nasser-homs-school-land-sites-p21-23"
+      ]
+    },
+    {
+      "id": "homs-patriarchal-manuscripts-copy-and-collation-1929-1935-evidence",
+      "title": "هل تحمل النسخة المتأخرة اسم من عارض تاريخ سعيد ابن بطريق على الأصل؟",
+      "period": "mandate",
+      "summary": "يحفظ الفهرس تاريخ نسخ كتاب في القوانين عام ١٩٢٩، وعمل معارضة كتاب في التاريخ عام ١٩٣٥. يوضح التمييز بين القيدين نوع العمل الذي أُنجز في المدينة.",
+      "next": "قراءة تقييد المعارضة وتعيين لغات النص والأصل، ثم فهرسة موضع العلامات التي تبين عمل المقابلة.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "dss-patriarchal-8-4-homs-ephesus-council-canons-1929",
+        "dss-patriarchal-9-24-homs-said-ibn-batriq-collation-1935"
+      ]
+    },
+    {
+      "id": "adnan-atassi-azmat-alhukm-homs-two-copies-1954-evidence",
+      "title": "إلى أي تقارير استندت أمثلة عدنان الأتاسي عن الإدارة والأشغال بعد الجلاء؟",
+      "period": "modern",
+      "summary": "تتوافق صفحتا العنوان في كولومبيا وبرنستون على المؤلف ومطبعة حمص وشهر النشر. ويُقرأ مدخل الكتاب شاهدًا على طريقة المؤلف في وصف الإدارة والعمران في عهد الاستقلال.",
+      "next": "مقابلة صفحات المدخل وفصول الكتاب بما بقي من تقارير الأشغال العامة والإحصاءات السنوية وتحديد تاريخ كل شاهد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+        "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+      ]
+    },
+    {
+      "id": "homs-mufid-al-amin-house-documentation-centre-reuse-evidence",
+      "title": "أي غرف دار مفيد الأمين خُصصت للوثائق أو الاطلاع عليها؟",
+      "period": "recent",
+      "summary": "تتابع ثلاثة أخبار استعمال دار مفيد الأمين المقترح أو المخصص للبحث والتوثيق ومراحل إعادة التأهيل التي أُعلن عنها.",
+      "next": "طلب الخطة المنشورة للمركز أو محضر الجرد مع مخططات الترميم لتعيين وظيفة كل غرفة إذا أُتيح ذلك.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "sana-mufid-al-amin-house-2008-documentation-centre-homs",
+        "thawra-mufid-al-amin-house-archaeological-study-centre-plan-2025",
+        "sana-mufid-al-amin-house-follow-up-urban-conservation-2026"
+      ]
+    },
+    {
+      "id": "homs-children-book-week-story-writing-workshops-2026-evidence",
+      "title": "هل سجل المركز نتائج ورش القصص المكتوبة أو المرسومة بعد المعرض؟",
+      "period": "recent",
+      "summary": "تكشف إعلانات تشرين الثاني ٢٠٢٦ عن خدمات تعليمية مرافقة للمعرض، تصل تصفح الكتب بكتابة القصة ورسمها.",
+      "next": "البحث عن تقرير ما بعد الفعالية وتوثيق وصف الأعمال الجماعية التي أُذن بإتاحتها بعيدًا عن بيانات الأطفال الشخصية.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-media-children-book-week-programme-16-november-2026",
+        "alsouriya-homs-children-book-exhibition-first-story-reading-drawing-2026"
+      ]
+    },
+    {
+      "id": "homs-rafoul-nasser-college-annals-errata-print-memory-1928-evidence",
+      "title": "هل يطابق سجل التصويبات في النسخ الأخرى صورة نسخة بيروت؟",
+      "period": "mandate",
+      "summary": "في آخر كتاب رفول ناصر جدول يربط التصحيح بالصفحة والسطر. يتيح ضبط ألفاظ وتواريخ عند الاستشهاد بطبعة حمص.",
+      "next": "مقارنة وجود ورقتَي التصويب وترتيب موادهما في طبعات أو نسخ أخرى عند العثور عليها.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "aco-rafoul-nasser-college-1928-errata-pages-171-172",
+        "aco-aub-rafoul-nasser-homs-evangelical-college-1928-title-funding"
+      ]
+    },
+    {
+      "id": "homs-al-qafila-1951-and-homs-paper-1961-public-issues-evidence",
+      "title": "ما تاريخ اليوم والشهر في رؤوس الأعداد التي تظهر في الفهرس بالسنة فقط؟",
+      "period": "modern",
+      "summary": "تحدد عينة من العروض العامة مسار الاستشهاد بأعداد القافلة لعام ١٩٥١ وأعداد جريدة حمص لعام ١٩٦١، بوصل المجلد بالعدد ومعرّفه الرقمي.",
+      "next": "مقابلة واجهات الأعداد بمطبوعاتها المصورة، ثم ربط رقم الصفحة باسم المقال وتاريخ صدور العدد.",
+      "status": "قيد التحقيق",
+      "refs": [
+        "homs-media-al-qafila-public-digitization-notice-2026",
+        "sahafa-homs-al-qafila-volume-1-1951-guest-596-and-597",
+        "sahafa-homs-newspaper-volume-70-1961-guest-148-and-149"
+      ]
     }
   ],
   "releases": [
@@ -59704,6 +61718,11 @@
       "edition": 41,
       "count": 25,
       "notes": "افتتحت دفعة «كتب حمص وخزائنها» بخمس وعشرين دراسة. قوبلت أعداد خزائن المدينة عند زيدان وطرازي وجرد البلمند وهيل، وقُرئت نماذج من النسخ وهوامش التقييد وسجلات الطبعات. أضيفت طبعتان لترجمة سامي الدروبي وكُشف وصلٌ بين صيغ اسم غياث الأخرس في سجل الفن، وأدرجت صفحة طبعة حمص لعام ١٩١٠ وصفحة قياس السد من طبعة باريس لتقويم البلدان."
+    },
+    {
+      "edition": 42,
+      "count": 25,
+      "notes": "اكتملت دفعة «كتب حمص وخزائنها» بخمسين دراسة. أضيفت سبع بطاقات من غياث الأخرس إلى برهان كركوتلي، وقوبلت ثلاثة سجلات لترجمة سامي الدروبي رواية «الزوج الأبدي». وعُيّنت أوراق طبعة عدنان الأتاسي، وصفحات طباعة تاريخ كلية حمص وتصويبه، وقيود نسخ وهبات من الفهرس البطريركي. وتتبعت الدراسات عودة قاعات المطالعة ورقمنة الصحف في حمص وريفها."
     }
   ]
 }

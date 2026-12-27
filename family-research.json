@@ -2916,6 +2916,54 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-eternal-husband-qnl-1958-and-damascus-1959",
+      "section": "history",
+      "profile": "sami-misbah-droubi",
+      "text": "يحمل سجل مكتبة قطر معرّف i16099345 وتاريخ ١٩٥٨. وتذكر قائمة سوريتنا دمشق ١٩٥٩. يحتاج التمييز بين طبعتين أو اختلاف القيد إلى صورتي العنوان.",
+      "refs": [
+        "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958",
+        "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959"
+      ],
+      "assessment": {
+        "grade": "conflicting",
+        "gap": "إثبات مكان الطبع والناشر والسنة من صور صفحات العنوان وظهرها، ثم مقارنة عدد الصفحات والفصول مع قيد القاهرة.",
+        "question": "sami-droubi-eternal-husband-three-edition-records-1958-1977-evidence",
+        "witnesses": [
+          {
+            "source": "qnl-dostoevsky-eternal-husband-sami-droubi-i16099345-1958",
+            "type": "text",
+            "locator": "Item-ID i16099345، BIB-ID 2630644، رقم الطلب PG3327.A7 V5 1958"
+          },
+          {
+            "source": "syrianprints-souriatna-81-sami-droubi-eternal-husband-damascus-1959",
+            "type": "text",
+            "locator": "العدد ٨١، ص ١٧، البند ٢٩ في قائمة المؤلفات والترجمات"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-eternal-husband-hilal-345-alexandria",
+      "section": "history",
+      "profile": "sami-misbah-droubi",
+      "text": "تفرد مكتبة الإسكندرية لترجمة سامي الدروبي قيدًا في روائع الهلال برقم ٣٤٥ وتضع سنة ١٩٧٧ بين معقوفين.",
+      "refs": [
+        "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "إثبات مكان الطبع والناشر والسنة من صور صفحات العنوان وظهرها، ثم مقارنة عدد الصفحات والفصول مع قيد القاهرة.",
+        "question": "sami-droubi-eternal-husband-three-edition-records-1958-1977-evidence",
+        "witnesses": [
+          {
+            "source": "bibalex-dostoevsky-bibliography-eternal-husband-rawai-al-hilal-345",
+            "type": "text",
+            "locator": "ببليوغرافيا فيودور دوستويفسكي، قسم المترجمات العربية، مادة الزوج الأبدي، DAF-Job:10418"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -5032,6 +5080,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "akhras-ghayath-karkutli-four-dated-postcards-1960",
+      "section": "history",
+      "profile": "ghayath-akhras",
+      "text": "تضع أربعة قيود من مجموعة كركوتلي غياث الأخرس في موضع المرسل بين ٢٧ آذار و١٤ حزيران ١٩٦٠.",
+      "refs": [
+        "masa-karkutli-postcard-ghayath-akhras-20091",
+        "masa-karkutli-postcard-ghayath-akhras-20089",
+        "masa-karkutli-postcard-ghayath-akhras-20090",
+        "masa-karkutli-postcard-ghayath-akhras-20088"
+      ],
+      "assessment": {
+        "grade": "corroborated",
+        "gap": "قراءة قرائن التأريخ على النسخ المتاحة بإذن الحفظ، وقيد المكان والتاريخ فقط عند تعيّنهما.",
+        "question": "ghayath-akhras-burhan-karkutli-seven-postcards-1960-evidence",
+        "witnesses": [
+          {
+            "source": "masa-karkutli-postcard-ghayath-akhras-20091",
+            "type": "text",
+            "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20091"
+          },
+          {
+            "source": "masa-karkutli-postcard-ghayath-akhras-20089",
+            "type": "text",
+            "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20089"
+          },
+          {
+            "source": "masa-karkutli-postcard-ghayath-akhras-20090",
+            "type": "text",
+            "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20090"
+          },
+          {
+            "source": "masa-karkutli-postcard-ghayath-akhras-20088",
+            "type": "text",
+            "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20088"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-ghayath-karkutli-three-undated-postcards",
+      "section": "history",
+      "profile": "ghayath-akhras",
+      "text": "تعيّن أوصاف بطاقات ٢٠٢٤٦ و٢٠٢٨٦ و٢٠٢٨٨ المرسل والمتلقي. ويتطلب تأريخ كل منها قرينة على البطاقة نفسها.",
+      "refs": [
+        "masa-karkutli-postcard-ghayath-akhras-20246",
+        "masa-karkutli-postcard-ghayath-akhras-20286",
+        "masa-karkutli-postcard-ghayath-akhras-20288"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "قراءة قرائن التأريخ على النسخ المتاحة بإذن الحفظ، وقيد المكان والتاريخ فقط عند تعيّنهما.",
+        "question": "ghayath-akhras-burhan-karkutli-seven-postcards-1960-evidence",
+        "witnesses": [
+          {
+            "source": "masa-karkutli-postcard-ghayath-akhras-20246",
+            "type": "text",
+            "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20246"
+          },
+          {
+            "source": "masa-karkutli-postcard-ghayath-akhras-20286",
+            "type": "text",
+            "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20286"
+          },
+          {
+            "source": "masa-karkutli-postcard-ghayath-akhras-20288",
+            "type": "text",
+            "locator": "مجموعة برهان كركوتلي، قسم Postcards، المعرّف 20288"
+          }
+        ]
+      }
     }
   ],
   "family-atassi": [
@@ -5357,6 +5477,33 @@
             "source": "openarabicpe-muqtabas-71-kurd-ali-qadas-wasfi-atassi-1911",
             "type": "text",
             "locator": "ص ٧٥٨–٧٥٩، عنوان «يوم في بحيرة قدس» والفقرات التالية"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-adnan-azmat-alhukm-homs-1954-title-pages",
+      "section": "history",
+      "profile": "adnan-atassi-azmat-alhukm",
+      "text": "تسمي صفحتا كولومبيا وبرنستون عدنان الأتاسي مؤلفًا وتضعان الطباعة بحمص في كانون الثاني ١٩٥٤.",
+      "refs": [
+        "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+        "aco-princeton-adnan-atassi-1954-homs-title-and-introduction"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "مقابلة صفحات المدخل وفصول الكتاب بما بقي من تقارير الأشغال العامة والإحصاءات السنوية وتحديد تاريخ كل شاهد.",
+        "question": "adnan-atassi-azmat-alhukm-homs-two-copies-1954-evidence",
+        "witnesses": [
+          {
+            "source": "aco-columbia-adnan-atassi-azmat-alhukm-homs-january-1954-title",
+            "type": "original",
+            "locator": "columbia_aco001704، الورقة الرقمية ٥، بيانات كانون الثاني ١٩٥٤ وجمادى الأولى ١٣٧٣"
+          },
+          {
+            "source": "aco-princeton-adnan-atassi-1954-homs-title-and-introduction",
+            "type": "text",
+            "locator": "princeton_aco004299، الورقة الرقمية ٥، والمدخل في الورقة ٩ ص ٣ من الأصل"
           }
         ]
       }
