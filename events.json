@@ -2832,5 +2832,81 @@
     "article": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890",
     "question": "homs-droubi-zahrawi-orontes-irrigated-parcel-1890-evidence",
     "description": "تربط غينو تاريخ الوثيقة ١٠٨ بحدود القطعة وأسماء الأطراف والجيران."
+  },
+  {
+    "id": "qattina-oblique-flight-1933-11-22",
+    "title": "التقاط الصورة الجوية المائلة Ifpo 21561",
+    "date": "٢٢ تشرين الثاني ١٩٣٣",
+    "iso": "1933-11-22",
+    "sort": 1933,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "تمييز زاوية التصوير وتاريخ اللقطة قبل قراءة تغير الشاطئ والسد",
+    "source": "ifpo-qattina-21561-oblique-1933-11-22",
+    "where": "بحيرة قطّينة",
+    "places": [
+      "lake-qattina"
+    ],
+    "article": "qattina-oblique-ifpo-21561-21563-1933-1936",
+    "question": "qattina-oblique-ifpo-21561-21563-1933-1936-evidence",
+    "description": "تحفظ البطاقة تاريخ التصوير ورقم الأرشيف."
+  },
+  {
+    "id": "qattina-oblique-flight-1936-08-03",
+    "title": "التقاط الصورة الجوية المائلة Ifpo 21563",
+    "date": "٣ آب ١٩٣٦",
+    "iso": "1936-08-03",
+    "sort": 1936,
+    "precision": "day",
+    "period": "mandate",
+    "axis": "memory",
+    "topic": "تمييز زاوية التصوير وتاريخ اللقطة قبل قراءة تغير الشاطئ والسد",
+    "source": "ifpo-qattina-21563-oblique-1936-08-03",
+    "where": "بحيرة قطّينة",
+    "places": [
+      "lake-qattina"
+    ],
+    "article": "qattina-oblique-ifpo-21561-21563-1933-1936",
+    "question": "qattina-oblique-ifpo-21561-21563-1933-1936-evidence",
+    "description": "تحفظ البطاقة تاريخ التصوير ورقم الأرشيف."
+  },
+  {
+    "id": "homs-tarif-akhras-packaging-decision-2017-11-08",
+    "title": "تعديل معطيات مشروع تعبئة الخضر والفاكهة في حمص",
+    "date": "٨ تشرين الثاني ٢٠١٧",
+    "iso": "2017-11-08",
+    "sort": 2017,
+    "precision": "day",
+    "period": "recent",
+    "axis": "people",
+    "topic": "مقابلة اسم الشركة والموطن والطاقة المقررة في نص إداري مؤرخ",
+    "source": "syrian-gazette-48-2017-tarif-akhras-decision102-produce-packing",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "tarif-akhras-homs-fruit-packing-decisions-1991-2017",
+    "question": "tarif-akhras-homs-fruit-packing-decisions-1991-2017-evidence",
+    "description": "يحدد القرار ١٠٢/م.س/١ شركة طريف الأخرس وشركاه وموطن المشروع وحصص إنتاجه المقدرة."
+  },
+  {
+    "id": "homs-abdulqadir-droubi-court-house-1886-10-23",
+    "title": "قيد دار عبد القادر الدروبي في حدود عقار",
+    "date": "٢٣ تشرين الأول ١٨٨٦",
+    "iso": "1886-10-23",
+    "sort": 1886,
+    "precision": "day",
+    "period": "ottoman",
+    "axis": "people",
+    "topic": "ضبط اسم الجار كما ورد في القيد والبحث عن نسبته في وثائق أخرى",
+    "source": "gueno-homs-smbh1-32-abdulqadir-droubi-house-1886",
+    "where": "حمص",
+    "places": [
+      "homs"
+    ],
+    "article": "abdulqadir-droubi-jamal-al-din-house-boundary-1886",
+    "question": "abdulqadir-droubi-jamal-al-din-house-boundary-1886-evidence",
+    "description": "تحيل الحاشية إلى الوثيقة ٣٢ من سجل المحكمة ١، وتضع دار الدروبي عند الحد الغربي."
   }
 ]

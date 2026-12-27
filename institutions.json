@@ -454,11 +454,13 @@
       "homs"
     ],
     "articles": [
-      "homs-hama-electric-company-notice-1954"
+      "homs-hama-electric-company-notice-1954",
+      "muhyiddin-droubi-homs-water-electricity-committee-1927"
     ],
     "docs": [
       "fajr-467-homs-advertisements",
-      "muhyiddin-droubi-biography"
+      "muhyiddin-droubi-biography",
+      "frmae-1sl-500-292-orontes-hydroelectric-concession-1928"
     ],
     "people": [],
     "events": [
@@ -1209,10 +1211,13 @@
       "homs-qusayr-district"
     ],
     "articles": [
-      "qusayr-produce-cold-storage-in-escwa-fieldwork"
+      "qusayr-produce-cold-storage-in-escwa-fieldwork",
+      "homs-qusayr-potato-purchases-storage-2015-and-2016"
     ],
     "docs": [
-      "escwa-qusayr-cold-storage-center-survey"
+      "escwa-qusayr-cold-storage-center-survey",
+      "b2b-homs-potato-marketing-storage-july2015",
+      "syriandays-homs-spunta-potato-receiving-july2016"
     ],
     "people": [],
     "events": []
@@ -1401,5 +1406,22 @@
     "events": [
       "homs-sarc-first-dispensary-1949"
     ]
+  },
+  {
+    "id": "homs-forest-nursery-programme",
+    "title": "مشاتل دائرة الحراج في حمص",
+    "type": "مرفق زراعي",
+    "summary": "توزع خطة موسم ٢٠٢٦–٢٠٢٧ هدف الغراس بين خمسة مشاتل، وتذكر تير معلة موضعًا للتصريح بالخطة.",
+    "places": [
+      "homs"
+    ],
+    "articles": [
+      "homs-tir-maaleh-nurseries-forestry-production-programme-2026"
+    ],
+    "docs": [
+      "sana-homs-tir-maaleh-five-forest-nurseries-season-2026-2027"
+    ],
+    "people": [],
+    "events": []
   }
 ]

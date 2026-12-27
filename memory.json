@@ -1,6 +1,46 @@
 {
   "visuals": [
     {
+      "id": "qattina-ifpo-21561",
+      "title": "منظر جوي مائل لسد بحيرة حمص في تشرين الثاني ١٩٣٣",
+      "date": "٢٢ تشرين الثاني ١٩٣٣",
+      "source": "ifpo-qattina-21561-oblique-1933-11-22",
+      "place": "lake-qattina",
+      "article": "qattina-oblique-ifpo-21561-21563-1933-1936",
+      "kind": "صورة جوية مرخّصة",
+      "period": "mandate",
+      "note": "صورة مائلة تظهر أفق البحيرة وقطع أرض وممرات في الجزء الأقرب من المشهد.",
+      "image": {
+        "path": "assets/qattina-ifpo-21561.jpg",
+        "width": 2098,
+        "height": 1574,
+        "alt": "صورة مائلة تظهر أفق البحيرة وقطع أرض وممرات في الجزء الأقرب من المشهد.",
+        "credit": "صور جيش المشرق، المعهد الفرنسي للشرق الأدنى Ifpo وتحالف ALIPH، الصورة Ifpo 21561. نُقلت من ويكيميديا كومنز من دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ifpo_21561_Syrie,_gouvernorat_de_Homs,_digues_du_Lac_de_Homs,_vue_a%C3%A9rienne_oblique.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+      }
+    },
+    {
+      "id": "qattina-ifpo-21563",
+      "title": "منظر جوي مائل لسد بحيرة حمص في آب ١٩٣٦",
+      "date": "٣ آب ١٩٣٦",
+      "source": "ifpo-qattina-21563-oblique-1936-08-03",
+      "place": "lake-qattina",
+      "article": "qattina-oblique-ifpo-21561-21563-1933-1936",
+      "kind": "صورة جوية مرخّصة",
+      "period": "mandate",
+      "note": "صورة فضية مائلة، يظهر فيها الماء إلى اليسار وطريق منحنية عند حافته وقطع أرض في المقدمة.",
+      "image": {
+        "path": "assets/qattina-ifpo-21563.jpg",
+        "width": 2098,
+        "height": 1574,
+        "alt": "صورة فضية مائلة، يظهر فيها الماء إلى اليسار وطريق منحنية عند حافته وقطع أرض في المقدمة.",
+        "credit": "صور جيش المشرق، المعهد الفرنسي للشرق الأدنى Ifpo وتحالف ALIPH، الصورة Ifpo 21563. نُقلت من ويكيميديا كومنز من دون تعديل.",
+        "creditUrl": "https://commons.wikimedia.org/wiki/File:Ifpo_21563_Syrie,_gouvernorat_de_Homs,_digues_du_Lac_de_Homs,_vue_a%C3%A9rienne_oblique.jpg",
+        "licenseUrl": "https://www.etalab.gouv.fr/licence-ouverte-open-licence"
+      }
+    },
+    {
       "id": "qattina-ifpo-21546",
       "title": "بحيرة حمص في الصورة الجوية العمودية Ifpo 21546",
       "date": "١٨ أيار ١٩٣٢",

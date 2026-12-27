@@ -141,7 +141,8 @@
       "ouruba-sheikhani-said-zayn-and-khalid-mosque-builders",
       "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
       "zaman-homs-nuri-qawafa-sulhafah-roof-and-paving",
-      "gueno-duraffourd-1926-bab-hud-section1-canal-street"
+      "gueno-duraffourd-1926-bab-hud-section1-canal-street",
+      "ifpo-boissiere-weulersse-homs-city-canal-300-litres-second"
     ],
     "places": [
       "homs",
@@ -171,7 +172,8 @@
       "said-zayn-al-abidin-khalid-mosque-proposal-and-droubi-supervision",
       "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
       "homs-nuri-qawafa-shoemakers-and-later-small-textile-goods",
-      "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi"
+      "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
+      "homs-west-quarter-water-share-boissiere-weulersse-300-lps"
     ],
     "events": [
       "droubi-istanbul-1889",
@@ -892,11 +894,13 @@
     "refs": [
       "muhyiddin-droubi-biography",
       "anton-tripoli-biography",
-      "syrmh-homs-temporary-government-proclamation-1918"
+      "syrmh-homs-temporary-government-proclamation-1918",
+      "frmae-1sl-500-292-orontes-hydroelectric-concession-1928"
     ],
     "articles": [
       "muhyiddin-droubi-municipal-service",
-      "homs-muhyiddin-suburbs-proclamation-1918"
+      "homs-muhyiddin-suburbs-proclamation-1918",
+      "muhyiddin-droubi-homs-water-electricity-committee-1927"
     ],
     "events": [
       "homs-municipal-utilities-1927",
@@ -1527,14 +1531,16 @@
       "syrmh-alifba-syrian-american-experts-1947",
       "syrmh-homs-food-and-fuel-minister-1947",
       "dayan-syrian-press-scans-alif-ba-september-1947",
-      "dayan-microfilm-syrian-alif-ba-1944-1949"
+      "dayan-microfilm-syrian-alif-ba-1944-1949",
+      "sana-homs-tir-maaleh-five-forest-nurseries-season-2026-2027"
     ],
     "places": [
       "homs"
     ],
     "articles": [
       "jamil-akhras-homs-agriculture-tour-1947",
-      "alifba-september-1947-jamil-akhras-issue-holdings"
+      "alifba-september-1947-jamil-akhras-issue-holdings",
+      "homs-tir-maaleh-nurseries-forestry-production-programme-2026"
     ],
     "events": [
       "homs-agriculture-delegation-1947"
@@ -1778,14 +1784,17 @@
     "articles": [
       "tarif-akhras-hassia-sugar-refinery-2010",
       "tarif-morhaf-akhras-hassia-enterprise-listing",
-      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008"
+      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008",
+      "tarif-akhras-homs-fruit-packing-decisions-1991-2017"
     ],
     "refs": [
       "alkhaleej-reuters-akhras-sugar-feb2010",
       "reuters-akhras-hassia-sugar-output-sep2010",
       "manhom-hassia-middle-east-sugar-register",
       "syriadirectory-tarif-morhaf-akhras-hassia-listing",
-      "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008"
+      "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008",
+      "syrian-gazette-48-2017-tarif-akhras-decision102-produce-packing",
+      "eqtsad-tarif-akhras-citrus-processing-announcement-2018"
     ],
     "events": [
       "hassia-middle-east-sugar-output-sep-2010"
@@ -2552,6 +2561,30 @@
       "homs"
     ],
     "events": [],
+    "links": []
+  },
+  {
+    "id": "abdulqadir-droubi-jamal-al-din-house-1886",
+    "name": "عبد القادر الدروبي، قيد دار جمال الدين",
+    "aliases": [
+      "عبد القادر الدروبي"
+    ],
+    "type": "شخص",
+    "period": "ottoman",
+    "summary": "ينقل تفريغ وثيقة محكمة حمص المؤرخة في ٢٣ تشرين الأول ١٨٨٦ اسم عبد القادر عند ذكر داره في حدود عقار.",
+    "relation": "يحتاج وصل اسمه بأسماء تحمل الشهرة نفسها إلى قيد آخر يضبط اسم أبيه أو ورثته.",
+    "refs": [
+      "gueno-homs-smbh1-32-abdulqadir-droubi-house-1886"
+    ],
+    "articles": [
+      "abdulqadir-droubi-jamal-al-din-house-boundary-1886"
+    ],
+    "places": [
+      "homs"
+    ],
+    "events": [
+      "homs-abdulqadir-droubi-court-house-1886-10-23"
+    ],
     "links": []
   }
 ]

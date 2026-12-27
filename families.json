@@ -587,6 +587,21 @@
         "kind": "record",
         "source": "ird-hydromed-acsad-abdallah-droubi-team-list",
         "info": "يكتب فريق هيدروميد الاسم Droubi Abdallah. وينسب مرجعان إلى A. Droubi وO. Shamali إحالتين عن مياه العاصي سنة ٢٠١٣. تُطلب صفحتا العنوان لتثبيت مطابقة الإحالتين والاسم الكامل."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-homs-smbh1-32-abdulqadir-droubi-house-1886",
+        "info": "تضع قراءة غينو دار عبد القادر الدروبي غرب حصة عقارية في حي جمال الدين. وتحدد في الحاشية الوثيقة ٣٢، من سجل المحكمة الأول ص ٢٤، بتاريخ ٢٣ تشرين الأول ١٨٨٦."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-boissiere-zur-basha-droubi-atassi-garden-status-1930s",
+        "info": "تنقل غينو عن بواسيير ٩ هكتارات من بساتين الوقف و٣٤ من الملك للدروبي في الثلاثينيات والأربعينيات. ويحتاج تعيين القطع والمنتفعين إلى جدول العقارات."
+      },
+      {
+        "kind": "record",
+        "source": "anton-tripoli-biography",
+        "info": "تسمي ترجمة طرابلسي محيي الدين في لجنة المرافق سنة ١٩٢٧. ويعين فهرس الأرشيف الدبلوماسي ملف طلب الامتياز سنة ١٩٢٨. وتبقى أعمال محيي الدين الموقعة رهينة محضر اللجنة."
       }
     ],
     "articles": [
@@ -669,7 +684,11 @@
       "homs-droubi-zahrawi-orontes-irrigated-parcel-1890",
       "homs-smbh-najib-abdallah-droubi-village-iltizam-1892-1900",
       "homs-bab-hud-orontes-culvert-duraffourd-1926-droubi",
-      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013"
+      "abdallah-droubi-hydromed-and-beirut-orontes-citation-2013",
+      "abdulqadir-droubi-jamal-al-din-house-boundary-1886",
+      "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s",
+      "muhyiddin-droubi-homs-water-electricity-committee-1927",
+      "homs-west-quarter-water-share-boissiere-weulersse-300-lps"
     ],
     "see": []
   },
@@ -1031,6 +1050,11 @@
         "kind": "record",
         "source": "jornalcana-tarif-akhras-homs-brazil-sugar-machinery-2008",
         "info": "يسمي خبر التجارة طريف الأخرس مستقبِلًا للبعثة لمصلحة شركته، ويذكر السكر وتجهيزات المصفاة من البرازيل. ويفرد الخبر زيارة مستقلة إلى المصفاة الوطنية."
+      },
+      {
+        "kind": "record",
+        "source": "syrian-gazette-48-2017-tarif-akhras-decision102-produce-packing",
+        "info": "تعين ص ٧١٤ من الجريدة الرسمية شركة طريف الأخرس وشركاه وموطن مشروعها في حمص، وتحيل من القرار ١٠٢/م.س/١ لسنة ٢٠١٧ إلى القرار ٤٢/م.س المؤرخ في أيلول ١٩٩١."
       }
     ],
     "articles": [
@@ -1086,7 +1110,9 @@
       "shafiq-and-mohamad-akhras-french-company-register-name-forms",
       "shafiq-akhras-beyrouth-investment-promotion-and-paris-bank-chair",
       "alifba-september-1947-jamil-akhras-issue-holdings",
-      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008"
+      "tarif-akhras-homs-sugar-brazil-trade-mission-august-2008",
+      "tarif-akhras-homs-fruit-packing-decisions-1991-2017",
+      "homs-tir-maaleh-nurseries-forestry-production-programme-2026"
     ],
     "see": []
   },
@@ -1152,6 +1178,16 @@
         "kind": "record",
         "source": "syrmh-khalid-atassi-nazim-yildiz-and-droubi-1903-1905",
         "info": "تضع ترجمة خالد الأتاسي رئاسته للهيئة بعد مبادرة الوالي في أيار ١٩٠٣، وتنقل المراسلة تكريمه وأعضاء الهيئة في حزيران. تلي ذلك مرحلة الإشراف البلدي في رواية البناء."
+      },
+      {
+        "kind": "record",
+        "source": "gueno-boissiere-zur-basha-droubi-atassi-garden-status-1930s",
+        "info": "تعطي المقارنة المنقولة عن بواسيير ٥١ هكتارًا من بساتين الوقف و١١٥ من بساتين الملك للأتاسي في الثلاثينيات والأربعينيات."
+      },
+      {
+        "kind": "record",
+        "source": "anton-tripoli-biography",
+        "info": "يفرد خبر لجنة تموز ١٩٢٧ في ترجمة أنطون طرابلسي موضعين لهاشم الأتاسي ومحمد إبراهيم الأتاسي ويعين الثاني رئيسًا للبلدية في سياق الخبر."
       }
     ],
     "articles": [
@@ -1163,7 +1199,9 @@
       "rifat-atassi-bab-hood-to-jableh-municipal-practice",
       "subhiya-droubi-baria-husseini-two-family-records",
       "homs-1912-election-hasim-zayn-and-hasim-atassi",
-      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight"
+      "khalid-mosque-nazim-yildiz-telegram-and-droubi-municipal-oversight",
+      "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s",
+      "muhyiddin-droubi-homs-water-electricity-committee-1927"
     ],
     "see": []
   }

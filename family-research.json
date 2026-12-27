@@ -2692,6 +2692,101 @@
           }
         ]
       }
+    },
+    {
+      "id": "droubi-abdulqadir-house-jamal-al-din-smbh1-1886",
+      "section": "places",
+      "profile": "abdulqadir-droubi-jamal-al-din-house-1886",
+      "text": "تضع قراءة غينو دار عبد القادر الدروبي غرب حصة عقارية في حي جمال الدين. وتحدد في الحاشية الوثيقة ٣٢، من سجل المحكمة الأول ص ٢٤، بتاريخ ٢٣ تشرين الأول ١٨٨٦.",
+      "refs": [
+        "gueno-homs-smbh1-32-abdulqadir-droubi-house-1886"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع ص ٢٤ من سجل المحكمة ١ ويُطلب قيد عقاري أو قسمة مؤرخة لدار جمال الدين.",
+        "question": "abdulqadir-droubi-jamal-al-din-house-boundary-1886-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-homs-smbh1-32-abdulqadir-droubi-house-1886",
+            "type": "text",
+            "locator": "ص ١٦١ من الأطروحة، الحاشية ٧١؛ SMBH 1 وثيقة ٣٢ ص ٢٤"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-estates-waqf-and-mulk-homs-boissiere",
+      "section": "places",
+      "text": "تنقل غينو عن بواسيير ٩ هكتارات من بساتين الوقف و٣٤ من الملك للدروبي في الثلاثينيات والأربعينيات. ويحتاج تعيين القطع والمنتفعين إلى جدول العقارات.",
+      "refs": [
+        "gueno-boissiere-zur-basha-droubi-atassi-garden-status-1930s"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُراجع جدول بواسيير في ص ٥٣–٥٤ وتُطلب منه الإحالة إلى سجل الملك والوقف الذي قامت عليه المقارنة.",
+        "question": "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-boissiere-zur-basha-droubi-atassi-garden-status-1930s",
+            "type": "text",
+            "locator": "ص ٢٩٠، الفقرة التي تسبق تعداد الأسر والحاشيتان ٢١٠ و٢١٥"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-muhyiddin-committee-1927-orontes-concession-file",
+      "section": "history",
+      "profile": "muhyiddin-droubi",
+      "text": "تسمي ترجمة طرابلسي محيي الدين في لجنة المرافق سنة ١٩٢٧. ويعين فهرس الأرشيف الدبلوماسي ملف طلب الامتياز سنة ١٩٢٨. وتبقى أعمال محيي الدين الموقعة رهينة محضر اللجنة.",
+      "refs": [
+        "anton-tripoli-biography",
+        "frmae-1sl-500-292-orontes-hydroelectric-concession-1928"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُراجع محاضر البلدية والغرفة التجارية لتموز ١٩٢٧ وتُقابل بملف الامتياز اللاحق.",
+        "question": "muhyiddin-droubi-homs-water-electricity-committee-1927-evidence",
+        "witnesses": [
+          {
+            "source": "anton-tripoli-biography",
+            "type": "text",
+            "locator": "أقسام رئاسة الغرفة وجريدة حمص والحكومة المؤقتة"
+          },
+          {
+            "source": "frmae-1sl-500-292-orontes-hydroelectric-concession-1928",
+            "type": "text",
+            "locator": "ص ١٧ الرقمية، البنود ٢٩١–٢٩٤ ولا سيما ملف ٢٩٢"
+          }
+        ]
+      }
+    },
+    {
+      "id": "droubi-abdulhamid-city-water-plan-and-canal-share-context",
+      "section": "history",
+      "profile": "abdulhamid-droubi",
+      "text": "تذكر ترجمة عبد الحميد خطة جلب ماء إلى حمص. ويصف بواسيير تدفق حصة المدينة من القناة الكبرى في مرحلة تاريخية أخرى. ولكل شاهد نطاقه الزمني والقياسي الذي تُطلب وثيقته.",
+      "refs": [
+        "abdulhamid-droubi-lexicon",
+        "ifpo-boissiere-weulersse-homs-city-canal-300-litres-second"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "تُراجع ص ٥٠ من فولرس ومخططات مسار الماء إلى الأحياء الغربية، ويُوثق تاريخ كل قراءة.",
+        "question": "homs-west-quarter-water-share-boissiere-weulersse-300-lps-evidence",
+        "witnesses": [
+          {
+            "source": "abdulhamid-droubi-lexicon",
+            "type": "text",
+            "locator": "الموجز، تعييناته، خلافه مع قائمقام حمص، فترات البلدية، والحواشي ١–٢١"
+          },
+          {
+            "source": "ifpo-boissiere-weulersse-homs-city-canal-300-litres-second",
+            "type": "text",
+            "locator": "الفصل الثاني، الفقرتان ٤ و١١؛ Weulersse 1940 ص ٥٠"
+          }
+        ]
+      }
     }
   ],
   "family-akhras": [
@@ -4547,6 +4642,60 @@
           }
         ]
       }
+    },
+    {
+      "id": "akhras-tarif-homs-packing-official-gazette-1991-and-2017",
+      "section": "history",
+      "profile": "tarif-akhras-sugar-refinery-2010",
+      "text": "تعين ص ٧١٤ من الجريدة الرسمية شركة طريف الأخرس وشركاه وموطن مشروعها في حمص، وتحيل من القرار ١٠٢/م.س/١ لسنة ٢٠١٧ إلى القرار ٤٢/م.س المؤرخ في أيلول ١٩٩١.",
+      "refs": [
+        "syrian-gazette-48-2017-tarif-akhras-decision102-produce-packing",
+        "eqtsad-tarif-akhras-citrus-processing-announcement-2018"
+      ],
+      "assessment": {
+        "grade": "original",
+        "gap": "يُطلب القرار ٤٢/م.س وتُقابل بياناته بالسجل الصناعي ومحضر وضع خط العصائر في الخدمة.",
+        "question": "tarif-akhras-homs-fruit-packing-decisions-1991-2017-evidence",
+        "witnesses": [
+          {
+            "source": "syrian-gazette-48-2017-tarif-akhras-decision102-produce-packing",
+            "type": "original",
+            "locator": "ص ٧١٤ المطبوعة، ص ١٧ الرقمية، القرار ١٠٢/م.س/١، والقرار المحال إليه ٤٢/م.س"
+          },
+          {
+            "source": "eqtsad-tarif-akhras-citrus-processing-announcement-2018",
+            "type": "text",
+            "locator": "فقرتا قرار التشميل والطاقة الإنتاجية المعلنة"
+          }
+        ]
+      }
+    },
+    {
+      "id": "akhras-jamil-nursery-1947-homs-institution-historical-link",
+      "section": "places",
+      "profile": "jamil-akhras-agriculture-tour-1947",
+      "text": "يذكر خبر ١٩٤٧ زيارة وفد جميل الأخرس للمشتل الزراعي. ويصف خبر موسم ٢٠٢٦–٢٠٢٧ شبكة المشاتل الحراجية ويسمي تير معلة. ويبقى تعيين موضع المشتل القديم وصلته المؤسسية قيد البحث.",
+      "refs": [
+        "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+        "sana-homs-tir-maaleh-five-forest-nurseries-season-2026-2027"
+      ],
+      "assessment": {
+        "grade": "unresolved",
+        "gap": "يُطلب كشف المواقع وتواريخ التسجيل وجدول الإنتاج الفعلي، وتُراجع سجلات المشتل الذي ذكرته صحافة ١٩٤٧.",
+        "question": "homs-tir-maaleh-nurseries-forestry-production-programme-2026-evidence",
+        "witnesses": [
+          {
+            "source": "syrmh-alifba-jamil-akhras-agriculture-tour-1947",
+            "type": "text",
+            "locator": "العدد ٧٦١٤ من «ألف باء» بحسب الحاشية ٢؛ خبر مؤرخ في ٢٣ أيلول"
+          },
+          {
+            "source": "sana-homs-tir-maaleh-five-forest-nurseries-season-2026-2027",
+            "type": "text",
+            "locator": "مقدمة الخطة وفقرة توزيع العمل على المشاتل الخمسة"
+          }
+        ]
+      }
     }
   ],
   "family-atassi": [
@@ -4765,6 +4914,46 @@
             "source": "ottoman-khalid-works-panel-1903",
             "type": "text",
             "locator": "قلم الداخلية · وصف هيئة إنشاءات المسجد والمرقد وتوزيع رتب النيشان"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-estates-waqf-and-mulk-homs-boissiere",
+      "section": "places",
+      "text": "تعطي المقارنة المنقولة عن بواسيير ٥١ هكتارًا من بساتين الوقف و١١٥ من بساتين الملك للأتاسي في الثلاثينيات والأربعينيات.",
+      "refs": [
+        "gueno-boissiere-zur-basha-droubi-atassi-garden-status-1930s"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "يُراجع جدول بواسيير في ص ٥٣–٥٤ وتُطلب منه الإحالة إلى سجل الملك والوقف الذي قامت عليه المقارنة.",
+        "question": "homs-droubi-atassi-garden-waqf-and-mulk-1930s-1940s-evidence",
+        "witnesses": [
+          {
+            "source": "gueno-boissiere-zur-basha-droubi-atassi-garden-status-1930s",
+            "type": "text",
+            "locator": "ص ٢٩٠، الفقرة التي تسبق تعداد الأسر والحاشيتان ٢١٠ و٢١٥"
+          }
+        ]
+      }
+    },
+    {
+      "id": "atassi-hashim-muhammad-ibrahim-homs-utilities-committee-1927",
+      "section": "history",
+      "text": "يفرد خبر لجنة تموز ١٩٢٧ في ترجمة أنطون طرابلسي موضعين لهاشم الأتاسي ومحمد إبراهيم الأتاسي ويعين الثاني رئيسًا للبلدية في سياق الخبر.",
+      "refs": [
+        "anton-tripoli-biography"
+      ],
+      "assessment": {
+        "grade": "single",
+        "gap": "تُراجع محاضر البلدية والغرفة التجارية لتموز ١٩٢٧ وتُقابل بملف الامتياز اللاحق.",
+        "question": "muhyiddin-droubi-homs-water-electricity-committee-1927-evidence",
+        "witnesses": [
+          {
+            "source": "anton-tripoli-biography",
+            "type": "text",
+            "locator": "أقسام رئاسة الغرفة وجريدة حمص والحكومة المؤقتة"
           }
         ]
       }
